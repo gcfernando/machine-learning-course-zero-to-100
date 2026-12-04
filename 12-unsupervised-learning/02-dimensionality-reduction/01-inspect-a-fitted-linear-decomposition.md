@@ -1,16 +1,23 @@
 <!-- node-id: 12.2.1; role: section -->
 # Inspect a fitted linear decomposition
+
+**By the end of this unit, you can reuse a learned center and projection direction on a new input.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.2 Dimensionality Reduction](README.md#separate-compression-from-grouping) → 12.2.1 Linear Methods
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.2 · Dimensionality Reduction](README.md#separate-compression-from-grouping) introduces how to distinguish representing inputs with fewer numbers from assigning groups.
+
+**Before you start.** A projection represents a point with coordinates along chosen directions. It can discard information. [Revisit 2.1.1 · Vectors and Matrices](../../02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md#vectors-and-matrices).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Inspect a fitted linear decomposition](#lesson-12-2-1-part-1) · [2. Inspect a fitted linear decomposition](#lesson-12-2-1-part-2) · [3. What should you inspect before interpreting a principal direction?](#lesson-12-2-1-part-3) · [Practice and answers](#lesson-12-2-1-practice)
+[1. Inspect a fitted linear decomposition](#lesson-12-2-1-part-1) · [2. Work it out · Reuse a learned center and projection direction on a new input](#lesson-12-2-1-part-2) · [3. Model and app · What should you inspect before interpreting a principal direction?](#lesson-12-2-1-part-3) · [Practice and answers](#lesson-12-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.2.1 / Steps 1–3 · Inspect a fitted linear decomposition</strong></p>
 
 <a id="lesson-12-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which directions vary most in the fitting sample?
+A caller’s count of four is two above a training center of two. Which directions vary most in the fitting sample?
 
-Two indicator columns suffice for the four rows. In the worked program, start with <code>query</code> at <code>[1, 4]</code>. Follow that value to the result in step 5.
+Two indicator columns suffice for the four rows.
 
 <a id="lesson-12-2-1-step-2"></a>
 
@@ -63,11 +70,13 @@ In this fixture query is (component count, number of fitting rows). The worked (
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use fewer coordinates for representation or inspection. A good picture alone cannot establish predictive value or preserve every distance.
+
 Fit a linear decomposition on training inputs when a few directions capture useful variation.
 
 <a id="lesson-12-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.2.1 / Steps 4–5 · Inspect a fitted linear decomposition</strong></p>
+<p class="lesson-band"><strong>Section 12.2.1 / Steps 4–5 · Work it out · Reuse a learned center and projection direction on a new input</strong></p>
 
 <a id="lesson-12-2-1-step-4"></a>
 
@@ -98,6 +107,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A caller’s count of four is two above a training center of two. Use this case to reuse a learned center and projection direction on a new input.
+
+**Worked reasoning.** Replacing the center with tomorrow’s mean changes its coordinate on yesterday’s learned map.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -105,6 +120,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>query</code> | <code>[1, 4]</code> |
 | Line 4 · <code>X</code> | <code>[[0, 0], [1, 1], [2, 4], [3, 9]]</code> |
 | Terminal · final line | <code>0.046618</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -166,7 +183,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.2.1 / Steps 6–7 · What should you inspect before interpreting a principal direction?</strong></p>
+<p class="lesson-band"><strong>Section 12.2.1 / Steps 6–7 · Model and app · What should you inspect before interpreting a principal direction?</strong></p>
 
 <a id="lesson-12-2-1-step-6"></a>
 
@@ -209,6 +226,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-12-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -238,7 +257,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-2-1)
 
-**Continue.** [12.2.2 · Treat a neighborhood embedding as a visualization](02-treat-a-neighborhood-embedding-as-a-visualization.md#treat-a-neighborhood-embedding-as-a-visualization). A two-dimensional plot of neighbors describes local relationships. A new customer needs a defined out-of-sample transformation to use it online.
+**You’re ready to continue when you can reuse a learned center and projection direction on a new input** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.2.2 · Manifold Learning and Visualization](02-treat-a-neighborhood-embedding-as-a-visualization.md#treat-a-neighborhood-embedding-as-a-visualization). There you will interpret a neighborhood visualization without overreading long distances.
 
 <!-- learning-navigation: start 12.2.1 bottom -->
 

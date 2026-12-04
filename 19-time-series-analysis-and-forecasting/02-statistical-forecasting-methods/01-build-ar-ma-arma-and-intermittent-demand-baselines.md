@@ -1,14 +1,21 @@
 <!-- node-id: 19.2.1; role: section -->
 # Build AR, MA, ARMA and Intermittent-Demand Baselines
+
+**By the end of this unit, you can distinguish a lagged observation from a lagged forecast error.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [19 Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) → [19.2 Statistical Forecasting Methods](README.md#statistical-forecasting-methods) → 19.2.1 Build AR, MA, ARMA and Intermittent-Demand Baselines
+
+**Build on the parent lesson.** [19.2 · Statistical Forecasting Methods](README.md#statistical-forecasting-methods) introduces how to compare a last-observation forecast with a moving average.
+
+**Before you start.** A forecast origin is the time when a prediction is made. Its horizon is how far ahead the answer lies. [Revisit 9.3.2 · Structure-Aware Methods](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Build AR, MA, ARMA and Intermittent-Demand Baselines](#lesson-19-2-1-part-1) · [2. Build AR, MA, ARMA and Intermittent-Demand Baselines](#lesson-19-2-1-part-2) · [3. Why can a volume forecast use earlier call counts when confirmed subscriptions are unavailable?](#lesson-19-2-1-part-3) · [Practice and answers](#lesson-19-2-1-practice)
+[1. Build AR, MA, ARMA and Intermittent-Demand Baselines](#lesson-19-2-1-part-1) · [2. Work it out · Distinguish a lagged observation from a lagged forecast error](#lesson-19-2-1-part-2) · [3. Model and app · Why can a volume forecast use earlier call counts when confirmed subscriptions are unavailable?](#lesson-19-2-1-part-3) · [Practice and answers](#lesson-19-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-19-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 19.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 19.2.1 / Steps 1–3 · Build AR, MA, ARMA and Intermittent-Demand Baselines</strong></p>
 
 <a id="lesson-19-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What changes an ARMA forecast?
+Yesterday’s count was eight and its forecast was six. What changes an ARMA forecast?
 
-A forecast from January 8 may use prior call volume. In the worked program, start with <code>last_and_error</code> at <code>[8, 4]</code>. Follow that value to the result in step 5.
+A forecast from January 8 may use prior call volume.
 
 <a id="lesson-19-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ A zero-intercept ARMA(1,1) with fixed coefficients predicts half the last observ
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use time order to test a forecast. A later report may be useful for evaluation while still being unavailable at the original forecast time.
+
 Choose autoregressive, error-based or intermittent baselines according to the generating pattern and data available.
 
 <a id="lesson-19-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 19.2.1 / Steps 4–5 · Build AR, MA, ARMA and Intermittent-Demand Baselines</strong></p>
+<p class="lesson-band"><strong>Section 19.2.1 / Steps 4–5 · Work it out · Distinguish a lagged observation from a lagged forecast error</strong></p>
 
 <a id="lesson-19-2-1-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. An intermittent series has many zero inte
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Yesterday’s count was eight and its forecast was six. Use this case to distinguish a lagged observation from a lagged forecast error.
+
+**Worked reasoning.** The lagged count is eight, but the lagged error is two. A forecasting equation must specify which it uses.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 19.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. An intermittent series has many zero inte
 | Line 2 · <code>level</code> | <code>8</code> |
 | Line 2 · <code>error</code> | <code>4</code> |
 | Terminal · final line | <code>5.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-19-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 19.2.1 / Steps 6–7 · Why can a volume forecast use earlier call counts when confirmed subscriptions are unavailable?</strong></p>
+<p class="lesson-band"><strong>Section 19.2.1 / Steps 6–7 · Model and app · Why can a volume forecast use earlier call counts when confirmed subscriptions are unavailable?</strong></p>
 
 <a id="lesson-19-2-1-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-19-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-19-2-1)
 
-**Continue.** [19.3 · Machine Learning for Forecasting](../03-machine-learning-for-forecasting/README.md#machine-learning-for-forecasting). Create a lag feature as it would have existed at each prediction time. Computing a complete historical aggregate can include future answers.
+**You’re ready to continue when you can distinguish a lagged observation from a lagged forecast error** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19.3 · Machine Learning for Forecasting](../03-machine-learning-for-forecasting/README.md#machine-learning-for-forecasting). There you will construct a forecast feature as it would have existed at the forecast origin.
 
 <!-- learning-navigation: start 19.2.1 bottom -->
 

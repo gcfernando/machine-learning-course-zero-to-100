@@ -1,16 +1,23 @@
 <!-- node-id: 6.1.1; role: section -->
 # Profile a permitted fitting cohort
+
+**By the end of this unit, you can profile development rows without using the final group to make choices.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → [6.1 Goals of EDA](README.md#ask-questions-of-the-training-records) → 6.1.1 Profile Development Data
 
 **Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
 
+**Build on the parent lesson.** [6.1 · Goals of EDA](README.md#ask-questions-of-the-training-records) introduces how to use an observation from a development table to plan a follow-up check.
+
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Profile a permitted fitting cohort](#lesson-6-1-1-part-1) · [2. Profile a permitted fitting cohort](#lesson-6-1-1-part-2) · [3. Why avoid inspecting final outcomes when choosing an exploratory feature?](#lesson-6-1-1-part-3) · [Practice and answers](#lesson-6-1-1-practice)
+[1. Profile a permitted fitting cohort](#lesson-6-1-1-part-1) · [2. Work it out · Profile development rows without using the final group to make choices](#lesson-6-1-1-part-2) · [3. Model and app · Why avoid inspecting final outcomes when choosing an exploratory feature?](#lesson-6-1-1-part-3) · [Practice and answers](#lesson-6-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-6-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 6.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 6.1.1 / Steps 1–3 · Profile a permitted fitting cohort</strong></p>
 
 <a id="lesson-6-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Does the difference between two channel groups justify changing a delivery policy?
+Which table should suggest a new cleaning rule?
 
-Freeze which rows may inform exploration before looking for useful patterns. In the worked program, start with <code>intervals</code> at <code>[[0.299988, 0.903231], [0, 0.390343]]</code>. Follow that value to the result in step 5.
+Freeze which rows may inform exploration before looking for useful patterns.
 
 <a id="lesson-6-1-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Count the late orders in each channel. Web has zero late orders out of six and p
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Declare the fitting cutoff and customer groups before calculating a profile that will inform preprocessing.
 
 <a id="lesson-6-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 6.1.1 / Steps 4–5 · Profile a permitted fitting cohort</strong></p>
+<p class="lesson-band"><strong>Section 6.1.1 / Steps 4–5 · Work it out · Profile development rows without using the final group to make choices</strong></p>
 
 <a id="lesson-6-1-1-step-4"></a>
 
@@ -89,12 +98,20 @@ Intervals describe the assumed sampling procedure. They do not assign a probabil
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Which table should suggest a new cleaning rule?
+
+**Worked reasoning.** Inspect the development records, record the rule, and leave the final group for its independent check.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 6.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 12 · <code>intervals</code> | <code>[[0.299988, 0.903231], [0, 0.390343]]</code> |
 | Terminal · final line | <code>Wilson95 [[0.3, 0.903], [0.0, 0.39]]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 6.1.1 / Steps 6–7 · Why avoid inspecting final outcomes when choosing an exploratory feature?</strong></p>
+<p class="lesson-band"><strong>Section 6.1.1 / Steps 6–7 · Model and app · Why avoid inspecting final outcomes when choosing an exploratory feature?</strong></p>
 
 <a id="lesson-6-1-1-step-6"></a>
 
@@ -193,6 +210,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-6-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ You are ready when your output matches your hand calculation and your explanatio
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-1-1)
 
-**Continue.** [6.2 · Give each field a meaning before converting it](../02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it). Give each column a meaning and a time of availability before converting its type.
+**You’re ready to continue when you can profile development rows without using the final group to make choices** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6.2 · Understanding Data Types](../02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it). There you will choose an operation that respects what a column means.
 
 <!-- learning-navigation: start 6.1.1 bottom -->
 

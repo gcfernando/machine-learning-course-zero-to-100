@@ -1,5 +1,8 @@
 <!-- node-id: 10.4; role: topic -->
 # Use stored examples as the prediction rule
+
+**By the end of this unit, you can calculate a neighbor-based prediction from stored examples.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → 10.4 Instance-Based Learning
@@ -12,11 +15,15 @@
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10 · Supervised Learning](../README.md#supervised-learning) introduces how to explain what a supervised model can predict when equal inputs have different observed answers.
+
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Use stored examples as the prediction rule](#lesson-10-4-part-1) · [2. Use stored examples as the prediction rule](#lesson-10-4-part-2) · [3. What must a nearest-neighbor method retain to score another call?](#lesson-10-4-part-3) · [Practice and answers](#lesson-10-4-practice)
+[1. Use stored examples as the prediction rule](#lesson-10-4-part-1) · [2. Work it out · Calculate a neighbor-based prediction from stored examples](#lesson-10-4-part-2) · [3. Model and app · What must a nearest-neighbor method retain to score another call?](#lesson-10-4-part-3) · [Practice and answers](#lesson-10-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-10-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 10.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 10.4 / Steps 1–3 · Use stored examples as the prediction rule</strong></p>
 
 <a id="lesson-10-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What must a nearest-neighbor method retain to score another call?
+Suppose three equally weighted neighboring calls have outcomes 0, 0 and 1. What must a nearest-neighbor method retain to score another call?
 
-A nearest-neighbor method needs earlier examples when serving. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+A nearest-neighbor method needs earlier examples when serving.
 
 <a id="lesson-10-4-step-2"></a>
 
@@ -65,11 +72,13 @@ At a new x halfway between training inputs two and three, a two-neighbor regress
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Use example-based prediction when similarity is meaningful and the reference examples can be retained at serving time.
 
 <a id="lesson-10-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 10.4 / Steps 4–5 · Use stored examples as the prediction rule</strong></p>
+<p class="lesson-band"><strong>Topic 10.4 / Steps 4–5 · Work it out · Calculate a neighbor-based prediction from stored examples</strong></p>
 
 <a id="lesson-10-4-step-4"></a>
 
@@ -100,6 +109,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose three equally weighted neighboring calls have outcomes 0, 0 and 1. Use this case to calculate a neighbor-based prediction from stored examples.
+
+**Worked reasoning.** Their positive fraction is one third. A different neighbor set could give a different estimate.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -108,6 +123,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 11 · <code>y</code> | <code>[3, 5, 7, 9, 11, 13, 15, 17]</code> |
 | Line 19 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [10.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -170,7 +187,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 10.4 / Steps 6–7 · What must a nearest-neighbor method retain to score another call?</strong></p>
+<p class="lesson-band"><strong>Topic 10.4 / Steps 6–7 · Model and app · What must a nearest-neighbor method retain to score another call?</strong></p>
 
 <a id="lesson-10-4-step-6"></a>
 
@@ -213,6 +230,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -245,7 +264,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-4)
 
-**Continue.** [10.4.1 · Inspect the nearest neighbors before trusting a prediction](01-inspect-the-nearest-neighbors-before-trusting-a-prediction.md#inspect-the-nearest-neighbors-before-trusting-a-prediction). Both email rows carry identical inputs and different outcomes. A zero-distance neighbor supplies evidence without guaranteeing its label.
+**You’re ready to continue when you can calculate a neighbor-based prediction from stored examples** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.4.1 · K-Nearest Neighbors (KNN)](01-inspect-the-nearest-neighbors-before-trusting-a-prediction.md#inspect-the-nearest-neighbors-before-trusting-a-prediction). There you will inspect neighboring observations and their outcomes before trusting a prediction.
 
 <!-- learning-navigation: start 10.4 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 12.2.4; role: section -->
 # Identify the labels used by discriminant analysis
+
+**By the end of this unit, you can identify when a lower-dimensional representation used supervision.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.2 Dimensionality Reduction](README.md#separate-compression-from-grouping) → 12.2.4 Supervised Dimensionality Reduction
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.2 · Dimensionality Reduction](README.md#separate-compression-from-grouping) introduces how to distinguish representing inputs with fewer numbers from assigning groups.
+
+**Before you start.** A projection represents a point with coordinates along chosen directions. It can discard information. [Revisit 2.1.1 · Vectors and Matrices](../../02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md#vectors-and-matrices).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Identify the labels used by discriminant analysis](#lesson-12-2-4-part-1) · [2. Identify the labels used by discriminant analysis](#lesson-12-2-4-part-2) · [3. Why does discriminant analysis need the training labels?](#lesson-12-2-4-part-3) · [Practice and answers](#lesson-12-2-4-practice)
+[1. Identify the labels used by discriminant analysis](#lesson-12-2-4-part-1) · [2. Work it out · Identify when a lower-dimensional representation used supervision](#lesson-12-2-4-part-2) · [3. Model and app · Why does discriminant analysis need the training labels?](#lesson-12-2-4-part-3) · [Practice and answers](#lesson-12-2-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-2-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.2.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.2.4 / Steps 1–3 · Identify the labels used by discriminant analysis</strong></p>
 
 <a id="lesson-12-2-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why is Linear Discriminant Analysis supervised?
+Ask what information determined the new direction. Why is Linear Discriminant Analysis supervised?
 
-Discriminant analysis needs class labels when fitting a projection. In the worked program, start with <code>query</code> at <code>[3, 0]</code>. Follow that value to the result in step 5.
+Discriminant analysis needs class labels when fitting a projection.
 
 <a id="lesson-12-2-4-step-2"></a>
 
@@ -61,11 +68,13 @@ PCA ignores target labels and maximizes training variance, which can emphasize a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use fewer coordinates for representation or inspection. A good picture alone cannot establish predictive value or preserve every distance.
+
 Use discriminant analysis when class labels are available and class separation is the intended criterion.
 
 <a id="lesson-12-2-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.2.4 / Steps 4–5 · Identify the labels used by discriminant analysis</strong></p>
+<p class="lesson-band"><strong>Section 12.2.4 / Steps 4–5 · Work it out · Identify when a lower-dimensional representation used supervision</strong></p>
 
 <a id="lesson-12-2-4-step-4"></a>
 
@@ -92,6 +101,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Ask what information determined the new direction. Use this case to identify when a lower-dimensional representation used supervision.
+
+**Worked reasoning.** If subscription outcomes guided its choice, fitting the projection already used labels.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.2.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -100,6 +115,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>X</code> | <code>[[0, 0], [0, 1], [1, 0], [1, 2], [3, 0], [3, 1], [4, 0], [4, 2]]</code> |
 | Line 4 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
 | Terminal · final line | <code>[1]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -159,7 +176,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-2-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.2.4 / Steps 6–7 · Why does discriminant analysis need the training labels?</strong></p>
+<p class="lesson-band"><strong>Section 12.2.4 / Steps 6–7 · Model and app · Why does discriminant analysis need the training labels?</strong></p>
 
 <a id="lesson-12-2-4-step-6"></a>
 
@@ -202,6 +219,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-12-2-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -231,7 +250,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-2-4)
 
-**Continue.** [12.2.5 · Compare a random projection with a fitted variance direction](05-compare-a-random-projection-with-a-fitted-variance-direction.md#compare-a-random-projection-with-a-fitted-variance-direction). A fixed random direction can be chosen without fitting. A variance-maximizing direction must be learned from the training customers alone.
+**You’re ready to continue when you can identify when a lower-dimensional representation used supervision** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.2.5 · Compare Random Projections With PCA](05-compare-a-random-projection-with-a-fitted-variance-direction.md#compare-a-random-projection-with-a-fitted-variance-direction). There you will name the fitted quantities needed to reproduce a projection.
 
 <!-- learning-navigation: start 12.2.4 bottom -->
 

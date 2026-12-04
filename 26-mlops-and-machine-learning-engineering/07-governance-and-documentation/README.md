@@ -1,14 +1,21 @@
 <!-- node-id: 26.7; role: topic -->
 # Governance and Documentation
+
+**By the end of this unit, you can write a release record that distinguishes a policy change from a model change.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [26 MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) → 26.7 Governance and Documentation
+
+**Build on the parent lesson.** [26 · MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) introduces how to identify the artifacts needed to reproduce or roll back a model release.
+
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Governance and Documentation](#lesson-26-7-part-1) · [2. Governance and Documentation](#lesson-26-7-part-2) · [3. Which dataset facts should a reviewer see alongside the model version?](#lesson-26-7-part-3) · [Practice and answers](#lesson-26-7-practice)
+[1. Governance and Documentation](#lesson-26-7-part-1) · [2. Work it out · Write a release record that distinguishes a policy change from a model change](#lesson-26-7-part-2) · [3. Model and app · Which dataset facts should a reviewer see alongside the model version?](#lesson-26-7-part-3) · [Practice and answers](#lesson-26-7-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-26-7-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 26.7 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 26.7 / Steps 1–3 · Governance and Documentation</strong></p>
 
 <a id="lesson-26-7-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a reviewer trace a decision to an approved release?
+If only the cutoff moves, record both cutoffs and the policy versions. Can a reviewer trace a decision to an approved release?
 
-Document the synthetic origin, allowed uses and excluded fields. In the worked program, start with <code>fields</code> at <code>[&#x27;version&#x27;, &#x27;time&#x27;]</code>. Follow that value to the result in step 5.
+Document the synthetic origin, allowed uses and excluded fields.
 
 <a id="lesson-26-7-step-2"></a>
 
@@ -55,11 +62,13 @@ A governance record associates a request with a model version, data contract and
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Document who approved the data, model and decision policy whenever others will rely on them.
 
 <a id="lesson-26-7-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 26.7 / Steps 4–5 · Governance and Documentation</strong></p>
+<p class="lesson-band"><strong>Topic 26.7 / Steps 4–5 · Work it out · Write a release record that distinguishes a policy change from a model change</strong></p>
 
 <a id="lesson-26-7-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. Avoid storing raw personal data solely to
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If only the cutoff moves, record both cutoffs and the policy versions. Use this case to write a release record that distinguishes a policy change from a model change.
+
+**Worked reasoning.** The same saved probability can now give a different action.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 26.7.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>fields</code> | <code>[&#x27;version&#x27;, &#x27;time&#x27;]</code> |
 | Terminal · final line | <code>[&#x27;schema&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-7-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 26.7 / Steps 6–7 · Which dataset facts should a reviewer see alongside the model version?</strong></p>
+<p class="lesson-band"><strong>Topic 26.7 / Steps 6–7 · Model and app · Which dataset facts should a reviewer see alongside the model version?</strong></p>
 
 <a id="lesson-26-7-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-26-7"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-26-7)
 
-**Continue.** [27 · Model Deployment and Serving](../../27-model-deployment-and-serving/README.md#model-deployment-and-serving). A fitted rule becomes usable when another program can send a valid request and understand the result or error.
+**You’re ready to continue when you can write a release record that distinguishes a policy change from a model change** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [27 · Model Deployment and Serving](../../27-model-deployment-and-serving/README.md#model-deployment-and-serving). There you will show a useful result or error for the current browser request.
 
 <!-- learning-navigation: start 26.7 bottom -->
 

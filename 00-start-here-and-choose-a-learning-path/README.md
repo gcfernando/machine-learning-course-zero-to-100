@@ -1,5 +1,8 @@
 <!-- node-id: 0; role: chapter -->
 # Start here and choose a learning path
+
+**By the end of this unit, you can build a pre-call request using only what the caller knows before contact.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 ## Numbered learning map
@@ -18,11 +21,13 @@ You can begin by reading a small table on paper. The chapter overview is unit 0.
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A row is one recorded opportunity to contact a customer. A count of zero means someone knows there were no earlier contacts. A blank means the count is unknown.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Start here and choose a learning path](#lesson-0-part-1) · [2. Work through the example](#lesson-0-part-2) · [3. Follow the prediction to the client](#lesson-0-part-3) · [Practice and answers](#lesson-0-practice)
+[1. Start here and choose a learning path](#lesson-0-part-1) · [2. Work it out · Build a pre-call request using only what the caller knows before contact](#lesson-0-part-2) · [3. From the saved model to the browser](#lesson-0-part-3) · [Practice and answers](#lesson-0-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,7 +51,7 @@ You can begin by reading a small table on paper. The chapter overview is unit 0.
 
 <a id="lesson-0-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 0 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 0 / Steps 1–3 · Start here and choose a learning path</strong></p>
 
 <a id="lesson-0-step-1"></a>
 
@@ -66,11 +71,13 @@ A **record** describes one event. A **feature** is a fact available when you mak
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the call row to trace one example on paper. To decide whether a prediction rule works, you will need more rows with known outcomes.
+
 Start here if a spreadsheet is familiar but the journey from a row to an app feels mysterious. You can trace the example on paper before installing Python. Use the main route to study the whole subject in order. Use the optional beginner route when an operation such as saving a script or reading a fraction gets in the way.
 
 <a id="lesson-0-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 0 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Chapter 0 / Steps 4–5 · Work it out · Build a pre-call request using only what the caller knows before contact</strong></p>
 
 <a id="lesson-0-step-4"></a>
 
@@ -87,6 +94,10 @@ The first two calls leave the same count blank. Their eventual answers differ. E
 <a id="lesson-0-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Would an empty contact box tell you that nobody has called?
+
+**Worked reasoning.** A blank leaves the history unknown. Send a missing count and the planned channel. The subscription answer arrives later.
 
 **Work it through on paper.** A blank box travels as a missing value. Zero travels as a measured count. Keep the two requests separate even when every other field agrees.
 
@@ -105,7 +116,7 @@ From the course root this prints `phone ''`. The two quotes show an empty string
 
 <a id="lesson-0-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 0 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Chapter 0 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-0-step-6"></a>
 
@@ -135,7 +146,9 @@ At box 1 leave the count blank and choose phone. The request carries `null`. The
 
 [Check your answers](solutions.md)
 
-Next, find the page, file and specific field that support each part of that explanation.
+**You’re ready to continue when you can build a pre-call request using only what the caller knows before contact** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [0.1 · How the Course Is Organized](01-how-the-course-is-organized/README.md#find-the-page-that-teaches-your-next-skill). There you will find one recorded outcome by its file, call ID and column.
 
 <!-- learning-navigation: start 0 bottom -->
 

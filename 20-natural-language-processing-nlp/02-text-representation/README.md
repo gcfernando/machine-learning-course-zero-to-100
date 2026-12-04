@@ -1,16 +1,23 @@
 <!-- node-id: 20.2; role: topic -->
 # Fit a vocabulary on training documents
+
+**By the end of this unit, you can build a text vocabulary without learning from held-out messages.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.2 Text Representation
 
 **Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
 
+**Build on the parent lesson.** [20 · Natural Language Processing (NLP)](../README.md#natural-language-processing) introduces how to identify the text and target needed for a genuine language task.
+
+**Before you start.** A document is one text example. A token is one piece a language program reads. In the shared call table, email is a category name rather than a message. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Fit a vocabulary on training documents](#lesson-20-2-part-1) · [2. Fit a vocabulary on training documents](#lesson-20-2-part-2) · [3. Why fit a vocabulary only on training documents?](#lesson-20-2-part-3) · [Practice and answers](#lesson-20-2-practice)
+[1. Fit a vocabulary on training documents](#lesson-20-2-part-1) · [2. Work it out · Build a text vocabulary without learning from held-out messages](#lesson-20-2-part-2) · [3. Model and app · Why fit a vocabulary only on training documents?](#lesson-20-2-part-3) · [Practice and answers](#lesson-20-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-20-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 20.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 20.2 / Steps 1–3 · Fit a vocabulary on training documents</strong></p>
 
 <a id="lesson-20-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How does a sentence become a numerical row?
+Suppose a word first appears tomorrow. How does a sentence become a numerical row?
 
-A vocabulary learned from all dates can include future words. In the worked program, start with <code>query</code> at <code>&#x27;red parcel&#x27;</code>. Follow that value to the result in step 5.
+A vocabulary learned from all dates can include future words.
 
 <a id="lesson-20-2-step-2"></a>
 
@@ -61,11 +68,13 @@ Word2Vec’s CBOW/skip-gram, GloVe and fastText learn static vectors with differ
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a text method on actual language observations. When only channel and count are available, the tabular model is the appropriate comparison.
+
 Fit vocabularies and document statistics on training documents before transforming held-out messages.
 
 <a id="lesson-20-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 20.2 / Steps 4–5 · Fit a vocabulary on training documents</strong></p>
+<p class="lesson-band"><strong>Topic 20.2 / Steps 4–5 · Work it out · Build a text vocabulary without learning from held-out messages</strong></p>
 
 <a id="lesson-20-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose a word first appears tomorrow. Use this case to build a text vocabulary without learning from held-out messages.
+
+**Worked reasoning.** Today’s vocabulary cannot contain it by looking ahead. Apply the saved unknown-word policy when it arrives.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 20.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>query</code> | <code>&#x27;red parcel&#x27;</code> |
 | Line 4 · <code>training</code> | <code>[&#x27;red parcel&#x27;, &#x27;blue parcel&#x27;]</code> |
 | Terminal · final line | <code>[[0.0, 0.5797, 0.8148]]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -154,7 +171,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-20-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 20.2 / Steps 6–7 · Why fit a vocabulary only on training documents?</strong></p>
+<p class="lesson-band"><strong>Topic 20.2 / Steps 6–7 · Model and app · Why fit a vocabulary only on training documents?</strong></p>
 
 <a id="lesson-20-2-step-6"></a>
 
@@ -197,6 +214,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-20-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -226,7 +245,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-2)
 
-**Continue.** [20.3 · Build a classical text baseline before adding scale](../03-classical-methods/README.md#build-a-classical-text-baseline-before-adding-scale). A text model needs documents attached to opportunities and available before prediction. First measure the two-feature tabular baseline.
+**You’re ready to continue when you can build a text vocabulary without learning from held-out messages** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [20.3 · Classical NLP Methods](../03-classical-methods/README.md#build-a-classical-text-baseline-before-adding-scale). There you will test a simple text baseline on an example that challenges its representation.
 
 <!-- learning-navigation: start 20.2 bottom -->
 

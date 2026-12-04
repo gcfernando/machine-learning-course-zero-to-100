@@ -1,14 +1,21 @@
 <!-- node-id: 27.7.1; role: section -->
 # Test Serving Failure Modes and Edge Deployment
+
+**By the end of this unit, you can choose an explicit failure response when no trusted scorer is available.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [27 Model Deployment and Serving](../README.md#model-deployment-and-serving) → [27.7 Serving Concerns](README.md#serving-concerns) → 27.7.1 Test Serving Failure Modes and Edge Deployment
+
+**Build on the parent lesson.** [27.7 · Serving Concerns](README.md#serving-concerns) introduces how to reason about concurrent requests with frozen preprocessing.
+
+**Before you start.** A client sends a request to a service. The service validates it, prepares the inputs, scores a saved model and returns a response. [Revisit 25.1 · System Design Process](../../25-machine-learning-system-design/01-design-process/README.md#design-the-decision-and-its-interfaces).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Test Serving Failure Modes and Edge Deployment](#lesson-27-7-1-part-1) · [2. Test Serving Failure Modes and Edge Deployment](#lesson-27-7-1-part-2) · [3. What should the interface display after a server or artifact failure?](#lesson-27-7-1-part-3) · [Practice and answers](#lesson-27-7-1-practice)
+[1. Test Serving Failure Modes and Edge Deployment](#lesson-27-7-1-part-1) · [2. Work it out · Choose an explicit failure response when no trusted scorer is available](#lesson-27-7-1-part-2) · [3. Model and app · What should the interface display after a server or artifact failure?](#lesson-27-7-1-part-3) · [Practice and answers](#lesson-27-7-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-27-7-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 27.7.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 27.7.1 / Steps 1–3 · Test Serving Failure Modes and Edge Deployment</strong></p>
 
 <a id="lesson-27-7-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can an edge device load this model?
+If the network is down and local model verification fails, the service lacks an approved scoring path. Can an edge device load this model?
 
-Simulate an invalid artifact or missing backend and check the client's error state. In the worked program, start with <code>model_mib</code> at <code>48</code>. Follow that value to the result in step 5.
+Simulate an invalid artifact or missing backend and check the client's error state.
 
 <a id="lesson-27-7-1-step-2"></a>
 
@@ -55,11 +62,13 @@ A device reserves 16 MiB for the runtime out of 64 MiB total. The model and its 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use request-time scoring when fresh input matters. Scheduled results may suffice when inputs are stable and the decision need not be immediate.
+
 Test network loss, corruption and unavailable dependencies before relying on an edge fallback.
 
 <a id="lesson-27-7-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 27.7.1 / Steps 4–5 · Test Serving Failure Modes and Edge Deployment</strong></p>
+<p class="lesson-band"><strong>Section 27.7.1 / Steps 4–5 · Work it out · Choose an explicit failure response when no trusted scorer is available</strong></p>
 
 <a id="lesson-27-7-1-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. This fixture tests a memory contract. It 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If the network is down and local model verification fails, the service lacks an approved scoring path. Use this case to choose an explicit failure response when no trusted scorer is available.
+
+**Worked reasoning.** Show the failure rather than reusing an unrelated old result.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 27.7.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>model_mib</code> | <code>48</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -126,7 +143,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-27-7-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 27.7.1 / Steps 6–7 · What should the interface display after a server or artifact failure?</strong></p>
+<p class="lesson-band"><strong>Section 27.7.1 / Steps 6–7 · Model and app · What should the interface display after a server or artifact failure?</strong></p>
 
 <a id="lesson-27-7-1-step-6"></a>
 
@@ -169,6 +186,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-27-7-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-27-7-1)
 
-**Continue.** [28 · Monitoring and maintenance](../../28-monitoring-and-maintenance/README.md#monitoring-and-maintenance). A score is immediate and its answer arrives later. A monitoring report needs a clock for each.
+**You’re ready to continue when you can choose an explicit failure response when no trusted scorer is available** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [28 · Monitoring and Maintenance](../../28-monitoring-and-maintenance/README.md#monitoring-and-maintenance). There you will separate immediately observable service signals from outcomes that arrive later.
 
 <!-- learning-navigation: start 27.7.1 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 3.1; role: topic -->
 # Count possible outcomes
+
+**By the end of this unit, you can calculate a probability from equally likely recorded events.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → 3.1 Probability Theory
@@ -14,11 +17,15 @@
 | 3.1.4 | Section | [Compare individual outcomes with sample means](04-limit-theorems.md#compare-individual-outcomes-with-sample-means) |
 | 3.1.5 | Section | [Average within and across routes](05-conditional-expectation-and-transformed-variables.md#average-within-and-across-routes) |
 
+**Build on the parent lesson.** [3 · Probability and Statistics](../README.md#probability-and-statistics) introduces how to distinguish a fraction observed in a few calls from a prediction for future calls.
+
+**Before you start.** A sample is the set of observations you have. A population is the larger group you want to say something about. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Count possible outcomes](#lesson-3-1-part-1) · [2. Count possible outcomes](#lesson-3-1-part-2) · [3. What changes if you draw a customer and examine only their first call?](#lesson-3-1-part-3) · [Practice and answers](#lesson-3-1-practice)
+[1. Count possible outcomes](#lesson-3-1-part-1) · [2. Work it out · Calculate a probability from equally likely recorded events](#lesson-3-1-part-2) · [3. Model and app · What changes if you draw a customer and examine only their first call?](#lesson-3-1-part-3) · [Practice and answers](#lesson-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,15 +50,15 @@
 
 <a id="lesson-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 3.1 / Steps 1–3 · Count possible outcomes</strong></p>
 
 <a id="lesson-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-If you pick one of four equally likely tickets marked A, A, B and C, how often should A appear?
+If exactly one of four equally likely call IDs is circled, what is the chance of selecting it?
 
-Count equally weighted opportunities when the question concerns a random call. In the worked program, start with <code>tickets</code> at <code>[&#x27;A&#x27;, &#x27;A&#x27;, &#x27;B&#x27;, &#x27;C&#x27;]</code>. Follow that value to the result in step 5.
+Count equally weighted opportunities when the question concerns a random call.
 
 <a id="lesson-3-1-step-2"></a>
 
@@ -65,11 +72,13 @@ Circle both A tickets. Two of four tickets qualify. The probability is two divid
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use observed counts to describe the sample. Generalizing to new callers also requires a reason the sample represents them.
+
 Count outcomes directly when each eligible call has the same chance of selection. Use weights when some calls are sampled more often.
 
 <a id="lesson-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 3.1 / Steps 4–5 · Count possible outcomes</strong></p>
+<p class="lesson-band"><strong>Topic 3.1 / Steps 4–5 · Work it out · Calculate a probability from equally likely recorded events</strong></p>
 
 <a id="lesson-3-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Two subscriptions appear among four opportunities, and the same customer contrib
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If exactly one of four equally likely call IDs is circled, what is the chance of selecting it?
+
+**Worked reasoning.** Count one favorable ID and four possible IDs, giving one quarter.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Two subscriptions appear among four opportunities, and the same customer contrib
 | Line 1 · <code>tickets</code> | <code>[&#x27;A&#x27;, &#x27;A&#x27;, &#x27;B&#x27;, &#x27;C&#x27;]</code> |
 | Line 2 · <code>favorable</code> | <code>2</code> |
 | Terminal · final line | <code>0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -141,7 +158,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 3.1 / Steps 6–7 · What changes if you draw a customer and examine only their first call?</strong></p>
+<p class="lesson-band"><strong>Topic 3.1 / Steps 6–7 · Model and app · What changes if you draw a customer and examine only their first call?</strong></p>
 
 <a id="lesson-3-1-step-6"></a>
 
@@ -184,6 +201,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -215,7 +234,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-1)
 
-**Continue.** [3.1.1 · Reverse a conditional probability](01-fundamentals.md#reverse-a-conditional-probability). Reverse a condition by rebuilding its denominator. A filter on channel and a filter on outcome select different populations.
+**You’re ready to continue when you can calculate a probability from equally likely recorded events** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.1.1 · Fundamentals](01-fundamentals.md#reverse-a-conditional-probability). There you will choose the denominator that matches the condition in a probability question.
 
 <!-- learning-navigation: start 3.1 bottom -->
 

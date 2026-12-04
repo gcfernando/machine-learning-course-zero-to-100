@@ -1,5 +1,8 @@
 <!-- node-id: 13.1; role: topic -->
 # Learn with a small labeled subset
+
+**By the end of this unit, you can distinguish a guessed training label from a verified outcome.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [13 Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) → 13.1 Semi-Supervised Learning
@@ -15,11 +18,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [13 · Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) introduces how to design a label-scarce experiment while preserving genuine outcomes for evaluation.
+
+**Before you start.** A verified label is an observed answer. A pseudo-label is a guess offered as training information. [Revisit 10 · Supervised Learning](../../10-supervised-learning/README.md#supervised-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Learn with a small labeled subset](#lesson-13-1-part-1) · [2. Learn with a small labeled subset](#lesson-13-1-part-2) · [3. How can you create a reproducible partially labeled sample?](#lesson-13-1-part-3) · [Practice and answers](#lesson-13-1-practice)
+[1. Learn with a small labeled subset](#lesson-13-1-part-1) · [2. Work it out · Distinguish a guessed training label from a verified outcome](#lesson-13-1-part-2) · [3. Model and app · How can you create a reproducible partially labeled sample?](#lesson-13-1-part-3) · [Practice and answers](#lesson-13-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,15 +51,15 @@
 
 <a id="lesson-13-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 13.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 13.1 / Steps 1–3 · Learn with a small labeled subset</strong></p>
 
 <a id="lesson-13-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can unlabeled observations help identify a boundary?
+A neighboring call suggests yes for an unlabeled call. Can unlabeled observations help identify a boundary?
 
-Mask the second call from every training customer. In the worked program, start with <code>X</code> at <code>[[0], [0.1], [9.9], [10]]</code>. Follow that value to the result in step 5.
+Mask the second call from every training customer.
 
 <a id="lesson-13-1-step-2"></a>
 
@@ -68,11 +75,13 @@ Keep final test inputs outside graph fitting for an inductive claim. If a method
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use extra input-only examples when their relationship to the labeled task is defensible. Keep genuine held-out answers for judging the result.
+
 Use unlabeled data only when its structure can plausibly inform the labeled task.
 
 <a id="lesson-13-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 13.1 / Steps 4–5 · Learn with a small labeled subset</strong></p>
+<p class="lesson-band"><strong>Topic 13.1 / Steps 4–5 · Work it out · Distinguish a guessed training label from a verified outcome</strong></p>
 
 <a id="lesson-13-1-step-4"></a>
 
@@ -99,6 +108,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A neighboring call suggests yes for an unlabeled call. Use this case to distinguish a guessed training label from a verified outcome.
+
+**Worked reasoning.** Record that guess and its origin separately. It cannot serve as independent evidence that the prediction was correct.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 13.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -106,6 +121,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>X</code> | <code>[[0], [0.1], [9.9], [10]]</code> |
 | Line 3 · <code>y</code> | <code>[0, -1, -1, 1]</code> |
 | Terminal · final line | <code>[0, 1]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -155,7 +172,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-13-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 13.1 / Steps 6–7 · How can you create a reproducible partially labeled sample?</strong></p>
+<p class="lesson-band"><strong>Topic 13.1 / Steps 6–7 · Model and app · How can you create a reproducible partially labeled sample?</strong></p>
 
 <a id="lesson-13-1-step-6"></a>
 
@@ -198,6 +215,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-13-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -234,7 +253,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-13-1)
 
-**Continue.** [13.1.1 · Check smoothness and cluster assumptions](01-check-smoothness-and-cluster-assumptions.md#check-smoothness-and-cluster-assumptions). Identical features can accompany opposite outcomes. Require evidence before propagating one customer's subscription to a similar event.
+**You’re ready to continue when you can distinguish a guessed training label from a verified outcome** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [13.1.1 · Underlying Assumptions](01-check-smoothness-and-cluster-assumptions.md#check-smoothness-and-cluster-assumptions). There you will check an assumption behind transferring labels between nearby examples.
 
 <!-- learning-navigation: start 13.1 bottom -->
 

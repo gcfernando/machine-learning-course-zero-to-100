@@ -1,5 +1,8 @@
 <!-- node-id: 13; role: chapter -->
 # Learn with scarce labels and reusable representations
+
+**By the end of this unit, you can design a label-scarce experiment while preserving genuine outcomes for evaluation.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -14,11 +17,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A verified label is an observed answer. A pseudo-label is a guess offered as training information. [Revisit 10 · Supervised Learning](../10-supervised-learning/README.md#supervised-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Learn with scarce labels and reusable representations](#lesson-13-part-1) · [2. Learn with scarce labels and reusable representations](#lesson-13-part-2) · [3. What can a call with a hidden outcome still contribute?](#lesson-13-part-3) · [Practice and answers](#lesson-13-practice)
+[1. Learn with scarce labels and reusable representations](#lesson-13-part-1) · [2. Work it out · Design a label-scarce experiment while preserving genuine outcomes for evaluation](#lesson-13-part-2) · [3. Model and app · What can a call with a hidden outcome still contribute?](#lesson-13-part-3) · [Practice and answers](#lesson-13-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,7 +47,7 @@
 
 <a id="lesson-13-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 13 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 13 / Steps 1–3 · Learn with scarce labels and reusable representations</strong></p>
 
 <a id="lesson-13-step-1"></a>
 
@@ -75,6 +80,8 @@ Thirteen instructional units have their own example, local diagram, executable c
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use extra input-only examples when their relationship to the labeled task is defensible. Keep genuine held-out answers for judging the result.
+
 Use label-scarce methods when unlabeled inputs are available and the evaluation still has independent observed outcomes.
 
 Imagine knowing the outcome of just one call per customer.
@@ -83,7 +90,7 @@ Only observed training outcomes can supervise the classifier directly. The maski
 
 <a id="lesson-13-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 13 / Steps 4–5 · Learn with scarce labels and reusable representations</strong></p>
+<p class="lesson-band"><strong>Chapter 13 / Steps 4–5 · Work it out · Design a label-scarce experiment while preserving genuine outcomes for evaluation</strong></p>
 
 <a id="lesson-13-step-4"></a>
 
@@ -103,6 +110,10 @@ One customer contributes a first and a second opportunity. Hiding an outcome for
 <a id="lesson-13-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Hide selected training answers on a copy. Use this case to design a label-scarce experiment while preserving genuine outcomes for evaluation.
+
+**Worked reasoning.** Mark which were hidden and keep the held-out true outcomes separate from any guessed labels.
 
 **Work it through on paper.** There are 48 visible and 48 deliberately hidden outcomes. Keep those hidden values out of fitting. They can later tell you whether the method’s guessed labels were useful.
 
@@ -126,7 +137,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-13-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 13 / Steps 6–7 · What can a call with a hidden outcome still contribute?</strong></p>
+<p class="lesson-band"><strong>Chapter 13 / Steps 6–7 · Model and app · What can a call with a hidden outcome still contribute?</strong></p>
 
 <a id="lesson-13-step-6"></a>
 
@@ -179,7 +190,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-13)
 
-**Continue.** [13.1 · Learn with a small labeled subset](01-semi-supervised/README.md#learn-with-a-small-labeled-subset). Mask the second call from every training customer. The remaining labels form a reproducible small-label experiment.
+**You’re ready to continue when you can design a label-scarce experiment while preserving genuine outcomes for evaluation** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [13.1 · Semi-Supervised Learning](01-semi-supervised/README.md#learn-with-a-small-labeled-subset). There you will distinguish a guessed training label from a verified outcome.
 
 <!-- learning-navigation: start 13 bottom -->
 

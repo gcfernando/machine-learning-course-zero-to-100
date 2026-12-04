@@ -1,14 +1,21 @@
 <!-- node-id: 34.1.1; role: section -->
 # Distinguish Probability, Intervals and Abstention
+
+**By the end of this unit, you can distinguish a probability, an interval and a decision to defer.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [34 Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) → [34.1 Uncertainty and Decisions](README.md#uncertainty-and-decisions) → 34.1.1 Distinguish Probability, Intervals and Abstention
+
+**Build on the parent lesson.** [34.1 · Uncertainty and Decisions](README.md#uncertainty-and-decisions) introduces how to compare two possible decisions by their expected costs.
+
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Distinguish Probability, Intervals and Abstention](#lesson-34-1-1-part-1) · [2. Distinguish Probability, Intervals and Abstention](#lesson-34-1-1-part-2) · [3. Does the training-rate interval tell you which class to return for one new call?](#lesson-34-1-1-part-3) · [Practice and answers](#lesson-34-1-1-practice)
+[1. Distinguish Probability, Intervals and Abstention](#lesson-34-1-1-part-1) · [2. Work it out · Distinguish a probability, an interval and a decision to defer](#lesson-34-1-1-part-2) · [3. Model and app · Does the training-rate interval tell you which class to return for one new call?](#lesson-34-1-1-part-3) · [Practice and answers](#lesson-34-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-34-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 34.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 34.1.1 / Steps 1–3 · Distinguish Probability, Intervals and Abstention</strong></p>
 
 <a id="lesson-34-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What happens to observed risk when the system abstains?
+“One in three” estimates a chance. What happens to observed risk when the system abstains?
 
-The resampled interval describes variation in a training rate. In the worked program, start with <code>keep</code> at <code>4</code>. Follow that value to the result in step 5.
+The resampled interval describes variation in a training rate.
 
 <a id="lesson-34-1-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Order four cases by confidence. Their correctness indicators are 1,1,0,1. Retain
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Keep event probabilities, uncertainty intervals and review decisions distinct in the client.
 
 <a id="lesson-34-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 34.1.1 / Steps 4–5 · Distinguish Probability, Intervals and Abstention</strong></p>
+<p class="lesson-band"><strong>Section 34.1.1 / Steps 4–5 · Work it out · Distinguish a probability, an interval and a decision to defer</strong></p>
 
 <a id="lesson-34-1-1-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. Risk can rise for an intermediate cutoff 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** “One in three” estimates a chance. Use this case to distinguish a probability, an interval and a decision to defer.
+
+**Worked reasoning.** “Between two and four” supplies endpoints for a named quantity. “Send to review” specifies an action. Each needs its own meaning on a screen.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 34.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -94,6 +109,8 @@ Follow the input into the calculation. Risk can rise for an intermediate cutoff 
 | Line 3 · <code>correct</code> | <code>[1, 1, 0, 1]</code> |
 | Line 4 · <code>risk</code> | <code>0.25</code> |
 | Terminal · final line | <code>1.0 0.25</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 34.1.1 / Steps 6–7 · Does the training-rate interval tell you which class to return for one new call?</strong></p>
+<p class="lesson-band"><strong>Section 34.1.1 / Steps 6–7 · Model and app · Does the training-rate interval tell you which class to return for one new call?</strong></p>
 
 <a id="lesson-34-1-1-step-6"></a>
 
@@ -174,6 +191,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-34-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -200,7 +219,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-34-1-1)
 
-**Continue.** [34.2 · Probabilistic Regression](../02-probabilistic-regression/README.md#probabilistic-regression). A distribution for a continuous amount needs units and assumptions about noise. The call predictor instead estimates a binary event probability.
+**You’re ready to continue when you can distinguish a probability, an interval and a decision to defer** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34.2 · Probabilistic Regression](../02-probabilistic-regression/README.md#probabilistic-regression). There you will describe what a predictive distribution adds to a mean prediction.
 
 <!-- learning-navigation: start 34.1.1 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 2.2.3; role: section -->
 # Integrals as accumulated amounts
+
+**By the end of this unit, you can use a signed change to connect two values of a function.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.2 Calculus](README.md#calculus-measure-how-a-small-change-matters) → 2.2.3 Integral Calculus
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.2 · Calculus: measure how a small change matters](README.md#calculus-measure-how-a-small-change-matters) → 2.2.3 · Integral Calculus. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.2 · Calculus](README.md#calculus-measure-how-a-small-change-matters) introduces how to compare the loss of two guesses for the same outcomes.
+
+**Before you start.** A slope compares a change in output with the change in input that produced it. A derivative describes that slope very close to a given point. [Revisit 2.1 · Linear Algebra](../01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Integrals as accumulated amounts](#lesson-2-2-3-part-1) · [2. Work through the example](#lesson-2-2-3-part-2) · [3. Follow the prediction to the client](#lesson-2-2-3-part-3) · [Practice and answers](#lesson-2-2-3-practice)
+[1. Integrals as accumulated amounts](#lesson-2-2-3-part-1) · [2. Work it out · Use a signed change to connect two values of a function](#lesson-2-2-3-part-2) · [3. From the saved model to the browser](#lesson-2-2-3-part-3) · [Practice and answers](#lesson-2-2-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-2-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.2.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.2.3 / Steps 1–3 · Integrals as accumulated amounts</strong></p>
 
 <a id="lesson-2-2-3-step-1"></a>
 
@@ -53,11 +60,13 @@ A definite integral accumulates local change over an interval. Here integrating 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a slope to understand a small change. For a large change, calculate the result again because the slope can vary.
+
 Use integration for total change from a rate that varies. Multiplying the starting slope by the entire interval assumes the slope stays fixed. That would overstate the improvement in this example.
 
 <a id="lesson-2-2-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.2.3 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.2.3 / Steps 4–5 · Work it out · Use a signed change to connect two values of a function</strong></p>
 
 <a id="lesson-2-2-3-step-4"></a>
 
@@ -79,6 +88,10 @@ The curve evaluates constant guesses on these four observed outcomes. The square
 <a id="lesson-2-2-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** If a quantity rises by one quarter going forward, what happens when you retrace the same interval backward?
+
+**Worked reasoning.** The net change has the same size and the opposite sign.
 
 The interval width is 0.25. The average of the endpoint slopes is (−0.5 + 0)/2 = −0.25 because the slope changes linearly. Multiply width by average slope to get −0.0625. Check directly: 0.25 − 0.3125 = −0.0625.
 
@@ -123,6 +136,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -132,9 +147,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 3 · <code>expectation</code> | <code>1</code> |
 | Terminal · final line | <code>0.5 1.0</code> |
 
+</details>
+
 <a id="lesson-2-2-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.2.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.2.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-2-3-step-6"></a>
 
@@ -162,6 +179,8 @@ There is no integration step in a prediction request. A valid 1/email response s
 
 <a id="quiz-2-2-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -179,7 +198,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [2.2.4 · Matrix calculus and automatic differentiation](04-matrix-calculus-and-automatic-differentiation.md#matrix-calculus-and-automatic-differentiation).
+**You’re ready to continue when you can use a signed change to connect two values of a function** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.2.4 · Matrix Calculus](04-matrix-calculus-and-automatic-differentiation.md#matrix-calculus-and-automatic-differentiation). There you will calculate one row’s contribution to a squared-error gradient.
 
 <!-- learning-navigation: start 2.2.3 bottom -->
 

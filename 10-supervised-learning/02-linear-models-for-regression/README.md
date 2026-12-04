@@ -1,5 +1,8 @@
 <!-- node-id: 10.2; role: topic -->
 # A fitted line on measured inputs
+
+**By the end of this unit, you can read a prediction and its units from a fitted straight line.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → 10.2 Linear Models for Regression
@@ -18,11 +21,15 @@
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10 · Supervised Learning](../README.md#supervised-learning) introduces how to explain what a supervised model can predict when equal inputs have different observed answers.
+
+**Before you start.** A coefficient is a multiplier for one input. An intercept is the starting value added even when inputs are zero. [Revisit 2.1 · Linear Algebra](../../02-mathematical-foundations/01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. A fitted line on measured inputs](#lesson-10-2-part-1) · [2. A fitted line on measured inputs](#lesson-10-2-part-2) · [3. Why would a straight-line prediction be awkward as a percentage?](#lesson-10-2-part-3) · [Practice and answers](#lesson-10-2-practice)
+[1. A fitted line on measured inputs](#lesson-10-2-part-1) · [2. Work it out · Read a prediction and its units from a fitted straight line](#lesson-10-2-part-2) · [3. Model and app · Why would a straight-line prediction be awkward as a percentage?](#lesson-10-2-part-3) · [Practice and answers](#lesson-10-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -47,15 +54,15 @@
 
 <a id="lesson-10-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 10.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 10.2 / Steps 1–3 · A fitted line on measured inputs</strong></p>
 
 <a id="lesson-10-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why would a straight-line prediction be awkward as a percentage?
+A miniature line adds two minutes for each additional contact. Why would a straight-line prediction be awkward as a percentage?
 
-A line can predict a numerical amount outside its observed range. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+A line can predict a numerical amount outside its observed range.
 
 <a id="lesson-10-2-step-2"></a>
 
@@ -71,11 +78,13 @@ The synthetic relation is y equals two times x plus three. For x=2 the observed 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a fitted relationship to predict the specified numerical target. Change the evaluation and response if the user instead needs categories or several outputs.
+
 Fit a line when a simple slope is a plausible approximation. Inspect residuals for curvature or changing spread.
 
 <a id="lesson-10-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 10.2 / Steps 4–5 · A fitted line on measured inputs</strong></p>
+<p class="lesson-band"><strong>Topic 10.2 / Steps 4–5 · Work it out · Read a prediction and its units from a fitted straight line</strong></p>
 
 <a id="lesson-10-2-step-4"></a>
 
@@ -106,6 +115,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A miniature line adds two minutes for each additional contact. Use this case to read a prediction and its units from a fitted straight line.
+
+**Worked reasoning.** Moving from one to two contacts adds two minutes, whatever fixed starting value the line uses.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -114,6 +129,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 9 · <code>y</code> | <code>[3, 5, 7, 9, 11, 13, 15, 17]</code> |
 | Line 17 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [10.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -179,7 +196,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 10.2 / Steps 6–7 · Why would a straight-line prediction be awkward as a percentage?</strong></p>
+<p class="lesson-band"><strong>Topic 10.2 / Steps 6–7 · Model and app · Why would a straight-line prediction be awkward as a percentage?</strong></p>
 
 <a id="lesson-10-2-step-6"></a>
 
@@ -222,6 +239,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -260,7 +279,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-2)
 
-**Continue.** [10.2.1 · Fit linear regression with a stable solver](01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver). Fitting a straight line to both channel indicators and an intercept creates redundant columns. A stable solver matters even on a tiny table.
+**You’re ready to continue when you can read a prediction and its units from a fitted straight line** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.2.1 · Linear Regression](01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver). There you will recognize when a constant column is redundant with channel indicator columns.
 
 <!-- learning-navigation: start 10.2 bottom -->
 

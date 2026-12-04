@@ -1,5 +1,8 @@
 <!-- node-id: 2.3; role: topic -->
 # Optimization: choose a setting by a declared objective
+
+**By the end of this unit, you can choose a guess by comparing its training loss with another candidate’s.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → 2.3 Optimization Foundations
@@ -11,11 +14,15 @@
 3. **2.3.3** [Constraints and multipliers](03-constraints-and-multipliers.md#constraints-and-multipliers)
 4. **2.3.4** [Coordinate and proximal updates; when to stop](04-coordinate-and-proximal-updates-when-to-stop.md#coordinate-and-proximal-updates-when-to-stop)
 
+**Build on the parent lesson.** [2 · Mathematical Foundations](../README.md#mathematical-foundations) introduces how to use a small table of outcomes to calculate the squared error of a probability guess.
+
+**Before you start.** A loss is a numerical measure of error. Optimization searches the allowed choices for a smaller loss. [Revisit 2.2 · Calculus](../02-calculus/README.md#calculus-measure-how-a-small-change-matters).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Optimization: choose a setting by a declared objective](#lesson-2-3-part-1) · [2. Work through the example](#lesson-2-3-part-2) · [3. Follow the prediction to the client](#lesson-2-3-part-3) · [Practice and answers](#lesson-2-3-practice)
+[1. Optimization: choose a setting by a declared objective](#lesson-2-3-part-1) · [2. Work it out · Choose a guess by comparing its training loss with another candidate’s](#lesson-2-3-part-2) · [3. From the saved model to the browser](#lesson-2-3-part-3) · [Practice and answers](#lesson-2-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -40,7 +47,7 @@
 
 <a id="lesson-2-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 2.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 2.3 / Steps 1–3 · Optimization: choose a setting by a declared objective</strong></p>
 
 <a id="lesson-2-3-step-1"></a>
 
@@ -58,11 +65,13 @@ Optimization means finding a setting that best satisfies a stated criterion. Her
 
 ## 3. When and where to use it
 
+**Choose the situation.** Compare feasible choices using the same loss. A mathematical minimum cannot override a real constraint on an action.
+
 Optimize only after defining the target, allowed settings and data. A small grid is easy to inspect but can miss a good setting between grid points. An analytic solution is possible for this small squared-loss example.
 
 <a id="lesson-2-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 2.3 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 2.3 / Steps 4–5 · Work it out · Choose a guess by comparing its training loss with another candidate’s</strong></p>
 
 <a id="lesson-2-3-step-4"></a>
 
@@ -84,6 +93,10 @@ The curve evaluates constant guesses on these four observed outcomes. The square
 <a id="lesson-2-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** At equal numbers of zeros and ones, would 0.2 and 0.8 give different total squared errors?
+
+**Worked reasoning.** Exchanging the guesses swaps the two kinds of error. Their totals match.
 
 Try q = 0.25, 0.5 and 0.75. Their mean squared errors are 0.3125, 0.25 and 0.3125. Among these candidates 0.5 wins. Expanding the formula gives L(q) = (q−0.5)² + 0.25, showing why that value is also best between the grid points.
 
@@ -127,6 +140,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -136,9 +151,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 4 · <code>feasible</code> | <code>[[1, 4], [2, 1]]</code> |
 | Terminal · final line | <code>(2.0, 1.0)</code> |
 
+</details>
+
 <a id="lesson-2-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 2.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 2.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-3-step-6"></a>
 
@@ -166,6 +183,8 @@ A browser user chooses count and channel. Neither the probability nor the thresh
 
 <a id="quiz-2-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -190,7 +209,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 - [2.3.3 Constraints and multipliers](03-constraints-and-multipliers.md)
 - [2.3.4 Coordinate and proximal updates; when to stop](04-coordinate-and-proximal-updates-when-to-stop.md)
 
-Continue to [2.3.1 · Minima, convexity and existence](01-minima-convexity-and-existence.md#minima-convexity-and-existence).
+**You’re ready to continue when you can choose a guess by comparing its training loss with another candidate’s** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.3.1 · Optimization Problems](01-minima-convexity-and-existence.md#minima-convexity-and-existence). There you will choose the lowest-loss prediction from the values a problem permits.
 
 <!-- learning-navigation: start 2.3 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 2; role: chapter -->
 # Mathematical foundations
+
+**By the end of this unit, you can use a small table of outcomes to calculate the squared error of a probability guess.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Learning map** · 2 · Mathematical Foundations. [Full numbered map](../docs/seven-step-coverage.md)
@@ -14,11 +17,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A row of numbers keeps its entries in an agreed order. A formula names the operations to perform on those entries. [Revisit 1.2.1 · NumPy](../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Mathematical foundations](#lesson-2-part-1) · [2. Work through the example](#lesson-2-part-2) · [3. Follow the prediction to the client](#lesson-2-part-3) · [Practice and answers](#lesson-2-practice)
+[1. Mathematical foundations](#lesson-2-part-1) · [2. Work it out · Use a small table of outcomes to calculate the squared error of a probability guess](#lesson-2-part-2) · [3. From the saved model to the browser](#lesson-2-part-3) · [Practice and answers](#lesson-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,7 +47,7 @@
 
 <a id="lesson-2-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 2 / Steps 1–3 · Mathematical foundations</strong></p>
 
 <a id="lesson-2-step-1"></a>
 
@@ -61,6 +66,8 @@ A mathematical model assigns a numerical prediction to stated inputs. We will as
 <a id="lesson-2-step-3"></a>
 
 ## 3. When and where to use it
+
+**Choose the situation.** Start with a small numerical case to check signs and units. A correct calculation on one case does not establish accuracy on new calls.
 
 Read the arithmetic bridge first if a fraction is unfamiliar. Use algebra to trace a score and calculus to reason about a small adjustment. Simple row counts are often sufficient to spot an input problem before either tool is needed.
 
@@ -83,7 +90,7 @@ At the chapter checkpoint, explain why duplicating a design column changes coeff
 
 <a id="lesson-2-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Chapter 2 / Steps 4–5 · Work it out · Use a small table of outcomes to calculate the squared error of a probability guess</strong></p>
 
 <a id="lesson-2-step-4"></a>
 
@@ -102,6 +109,10 @@ Our two email rows have the same features and opposite outcomes. Any single prob
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose the guess is one half and the outcome is zero. Use this case to use a small table of outcomes to calculate the squared error of a probability guess.
+
+**Worked reasoning.** Square the difference to get one quarter. For an outcome of one the difference changes sign but its square is still one quarter.
+
 **Work it through on paper.** The difference is 0.5. Squaring gives 0.25. For an observed 0 the difference changes sign, but its square still equals 0.25. This gives a reference you can check without software.
 
 Copy the four outcomes into a list. As a pencil-and-paper comparison model, give every row probability 0.5. Its squared error is 0.25 for each call. Averaging the four values gives 0.25. We keep this tiny calculation separate from the fitted classifier.
@@ -116,7 +127,7 @@ Run `python projects/pre-call/foundations.py` from the course root. The program 
 
 <a id="lesson-2-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Chapter 2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-step-6"></a>
 
@@ -142,7 +153,9 @@ For 1/email the form shows 33.0%. Below you will recover this from the same save
 
 [Check the shared-project answers](shared-project-answers.md#answer-2)
 
-Continue to [2.1 · Linear algebra: calculate with ordered measurements](01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+**You’re ready to continue when you can use a small table of outcomes to calculate the squared error of a probability guess** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.1 · Linear Algebra](01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements). There you will assemble an ordered input vector and trace how it contributes to a score.
 
 <!-- learning-navigation: start 2 bottom -->
 

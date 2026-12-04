@@ -1,14 +1,21 @@
 <!-- node-id: 15.8.1; role: section -->
 # Check Which Outcomes You Can Observe
+
+**By the end of this unit, you can identify which outcomes a logging policy allows you to observe.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.8 Offline vs. Online Evaluation](README.md#offline-vs-online-evaluation) → 15.8.1 Check Which Outcomes You Can Observe
+
+**Build on the parent lesson.** [15.8 · Offline vs. Online Evaluation](README.md#offline-vs-online-evaluation) introduces how to distinguish estimating historical prediction quality from testing the effect of using a policy.
+
+**Before you start.** A score is a numerical prediction. A threshold turns it into an action. A metric summarizes a specified kind of success or error. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check Which Outcomes You Can Observe](#lesson-15-8-1-part-1) · [2. Check Which Outcomes You Can Observe](#lesson-15-8-1-part-2) · [3. Why can an unfinished follow-up window not supply a confirmed negative?](#lesson-15-8-1-part-3) · [Practice and answers](#lesson-15-8-1-practice)
+[1. Check Which Outcomes You Can Observe](#lesson-15-8-1-part-1) · [2. Work it out · Identify which outcomes a logging policy allows you to observe](#lesson-15-8-1-part-2) · [3. Model and app · Why can an unfinished follow-up window not supply a confirmed negative?](#lesson-15-8-1-part-3) · [Practice and answers](#lesson-15-8-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-8-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.8.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.8.1 / Steps 1–3 · Check Which Outcomes You Can Observe</strong></p>
 
 <a id="lesson-15-8-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Who can ever receive an observed outcome?
+If only contacted customers are followed up, draw an empty results column for the others. Who can ever receive an observed outcome?
 
-An unfinished seven-day window cannot provide a confirmed negative. In the worked program, start with <code>known</code> at <code>3</code>. Follow that value to the result in step 5.
+An unfinished seven-day window cannot provide a confirmed negative.
 
 <a id="lesson-15-8-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Twenty applications yield three known, two pending and fifteen unobserved decisi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a metric for the specific probability, decision or user outcome being assessed. A single number rarely measures all three.
+
 Inspect who can acquire an observed outcome before evaluating a policy from selectively labeled data.
 
 <a id="lesson-15-8-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.8.1 / Steps 4–5 · Check Which Outcomes You Can Observe</strong></p>
+<p class="lesson-band"><strong>Section 15.8.1 / Steps 4–5 · Work it out · Identify which outcomes a logging policy allows you to observe</strong></p>
 
 <a id="lesson-15-8-1-step-4"></a>
 
@@ -84,6 +93,12 @@ Follow the input into the calculation. Even when all five selected cases mature,
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If only contacted customers are followed up, draw an empty results column for the others. Use this case to identify which outcomes a logging policy allows you to observe.
+
+**Worked reasoning.** Success among contacted people cannot by itself fill in those missing outcomes.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.8.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -91,6 +106,8 @@ Follow the input into the calculation. Even when all five selected cases mature,
 | Line 1 · <code>known</code> | <code>3</code> |
 | Line 2 · <code>pending</code> | <code>2</code> |
 | Terminal · final line | <code>3 2 15</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-8-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.8.1 / Steps 6–7 · Why can an unfinished follow-up window not supply a confirmed negative?</strong></p>
+<p class="lesson-band"><strong>Section 15.8.1 / Steps 6–7 · Model and app · Why can an unfinished follow-up window not supply a confirmed negative?</strong></p>
 
 <a id="lesson-15-8-1-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-8-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-8-1)
 
-**Continue.** [16 · Interpretability and explainable AI](../../16-interpretability-and-explainable-ai-xai/README.md#interpretability-and-explainable-ai). A caller asks why the browser shows a percentage. Start by naming the output, the saved model and the reference request.
+**You’re ready to continue when you can identify which outcomes a logging policy allows you to observe** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [16 · Interpretability and Explainable AI (XAI)](../../16-interpretability-and-explainable-ai-xai/README.md#interpretability-and-explainable-ai). There you will distinguish an explanation of a model score from a claim about a real-world cause.
 
 <!-- learning-navigation: start 15.8.1 bottom -->
 

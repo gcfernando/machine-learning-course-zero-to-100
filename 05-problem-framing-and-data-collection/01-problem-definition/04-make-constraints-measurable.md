@@ -1,16 +1,23 @@
 <!-- node-id: 5.1.4; role: section -->
 # Make constraints measurable
+
+**By the end of this unit, you can turn a vague expectation into a measurable acceptance condition.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.1 Problem Definition](README.md#define-the-decision-before-fitting-a-model) → 5.1.4 Constraints and Assumptions
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.1 · Problem Definition](README.md#define-the-decision-before-fitting-a-model) introduces how to describe the user, action and deadline for a proposed prediction.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Make constraints measurable](#lesson-5-1-4-part-1) · [2. Make constraints measurable](#lesson-5-1-4-part-2) · [3. How can the count constraint be exercised without changing observations?](#lesson-5-1-4-part-3) · [Practice and answers](#lesson-5-1-4-practice)
+[1. Make constraints measurable](#lesson-5-1-4-part-1) · [2. Work it out · Turn a vague expectation into a measurable acceptance condition](#lesson-5-1-4-part-2) · [3. Model and app · How can the count constraint be exercised without changing observations?](#lesson-5-1-4-part-3) · [Practice and answers](#lesson-5-1-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-5-1-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.1.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.1.4 / Steps 1–3 · Make constraints measurable</strong></p>
 
 <a id="lesson-5-1-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Will a result arrive before the dispatcher acts?
+What would “fast enough” mean for a browser request?
 
-Turn a constraint into a measurable boundary, such as a permitted integer range or maximum request delay. In the worked program, start with <code>deadline_ms</code> at <code>100</code>. Follow that value to the result in step 5.
+Turn a constraint into a measurable boundary, such as a permitted integer range or maximum request delay.
 
 <a id="lesson-5-1-4-step-2"></a>
 
@@ -59,11 +66,13 @@ Convert the limits into checks. At 40 requests per second with .05 seconds of se
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Turn service constraints into measurable targets before selecting an architecture. Include the load and timing conditions in each target.
 
 <a id="lesson-5-1-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.1.4 / Steps 4–5 · Make constraints measurable</strong></p>
+<p class="lesson-band"><strong>Section 5.1.4 / Steps 4–5 · Work it out · Turn a vague expectation into a measurable acceptance condition</strong></p>
 
 <a id="lesson-5-1-4-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** What would “fast enough” mean for a browser request?
+
+**Worked reasoning.** Specify which elapsed time to measure, a numerical limit and what fraction of requests must meet it.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.1.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>measured_ms</code> | <code>[30, 45, 80, 120]</code> |
 | Line 3 · <code>violations</code> | <code>[120]</code> |
 | Terminal · final line | <code>serial capacity 20.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -139,7 +156,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-1-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.1.4 / Steps 6–7 · How can the count constraint be exercised without changing observations?</strong></p>
+<p class="lesson-band"><strong>Section 5.1.4 / Steps 6–7 · Model and app · How can the count constraint be exercised without changing observations?</strong></p>
 
 <a id="lesson-5-1-4-step-6"></a>
 
@@ -182,6 +199,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-1-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -211,7 +230,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-1-4)
 
-**Continue.** [5.1.5 · Draw the prediction and label timeline](05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline). Give prediction, end of the observation window and label availability their own timestamps.
+**You’re ready to continue when you can turn a vague expectation into a measurable acceptance condition** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.1.5 · Draw the Prediction and Label Timeline](05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline). There you will draw a timeline separating decision time, outcome window and label availability.
 
 <!-- learning-navigation: start 5.1.4 bottom -->
 

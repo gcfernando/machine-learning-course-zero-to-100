@@ -1,16 +1,23 @@
 <!-- node-id: 12.2.2; role: section -->
 # Treat a neighborhood embedding as a visualization
+
+**By the end of this unit, you can interpret a neighborhood visualization without overreading long distances.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.2 Dimensionality Reduction](README.md#separate-compression-from-grouping) → 12.2.2 Manifold Learning and Visualization
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.2 · Dimensionality Reduction](README.md#separate-compression-from-grouping) introduces how to distinguish representing inputs with fewer numbers from assigning groups.
+
+**Before you start.** A projection represents a point with coordinates along chosen directions. It can discard information. [Revisit 2.1.1 · Vectors and Matrices](../../02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md#vectors-and-matrices).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Treat a neighborhood embedding as a visualization](#lesson-12-2-2-part-1) · [2. Treat a neighborhood embedding as a visualization](#lesson-12-2-2-part-2) · [3. What would a neighborhood plot need to handle a new request?](#lesson-12-2-2-part-3) · [Practice and answers](#lesson-12-2-2-practice)
+[1. Treat a neighborhood embedding as a visualization](#lesson-12-2-2-part-1) · [2. Work it out · Interpret a neighborhood visualization without overreading long distances](#lesson-12-2-2-part-2) · [3. Model and app · What would a neighborhood plot need to handle a new request?](#lesson-12-2-2-part-3) · [Practice and answers](#lesson-12-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.2.2 / Steps 1–3 · Treat a neighborhood embedding as a visualization</strong></p>
 
 <a id="lesson-12-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a two-dimensional plot establish how far two clusters are apart?
+Two points that stay neighbors in a display suggest local similarity. Can a two-dimensional plot establish how far two clusters are apart?
 
-A two-dimensional plot of neighbors describes local relationships. In the worked program, start with <code>query</code> at <code>4</code>. Follow that value to the result in step 5.
+A two-dimensional plot of neighbors describes local relationships.
 
 <a id="lesson-12-2-2-step-2"></a>
 
@@ -61,11 +68,13 @@ UMAP supports a learned transform and uses neighborhood structure with different
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use fewer coordinates for representation or inspection. A good picture alone cannot establish predictive value or preserve every distance.
+
 Use neighborhood embeddings to explore local organization. Verify apparent global patterns in the original coordinates.
 
 <a id="lesson-12-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.2.2 / Steps 4–5 · Treat a neighborhood embedding as a visualization</strong></p>
+<p class="lesson-band"><strong>Section 12.2.2 / Steps 4–5 · Work it out · Interpret a neighborhood visualization without overreading long distances</strong></p>
 
 <a id="lesson-12-2-2-step-4"></a>
 
@@ -96,12 +105,20 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two points that stay neighbors in a display suggest local similarity. Use this case to interpret a neighborhood visualization without overreading long distances.
+
+**Worked reasoning.** A gap across the entire page need not preserve the original numerical distance.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 3 · <code>query</code> | <code>4</code> |
 | Terminal · final line | <code>new data transform False</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -165,7 +182,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.2.2 / Steps 6–7 · What would a neighborhood plot need to handle a new request?</strong></p>
+<p class="lesson-band"><strong>Section 12.2.2 / Steps 6–7 · Model and app · What would a neighborhood plot need to handle a new request?</strong></p>
 
 <a id="lesson-12-2-2-step-6"></a>
 
@@ -208,6 +225,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-12-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -237,7 +256,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-2-2)
 
-**Continue.** [12.2.3 · Train a small reconstruction network](03-train-a-small-reconstruction-network.md#train-a-small-reconstruction-network). A reconstruction network could reproduce channel indicators accurately while learning nothing about the later subscription.
+**You’re ready to continue when you can interpret a neighborhood visualization without overreading long distances** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.2.3 · Neural Methods](03-train-a-small-reconstruction-network.md#train-a-small-reconstruction-network). There you will inspect reconstruction quality separately for different fields.
 
 <!-- learning-navigation: start 12.2.2 bottom -->
 

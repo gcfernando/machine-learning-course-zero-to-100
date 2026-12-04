@@ -1,5 +1,8 @@
 <!-- node-id: 7.2; role: topic -->
 # Define one observation before deduplicating
+
+**By the end of this unit, you can decide whether two similar records represent one event or two.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → 7.2 Removing Duplicates
@@ -11,11 +14,15 @@
 | 7.2.1 | Section | [Prove replay safety](01-exact-duplicates.md#prove-replay-safety) |
 | 7.2.2 | Section | [Use a similarity match as a review candidate](02-near-duplicates.md#use-a-similarity-match-as-a-review-candidate) |
 
+**Build on the parent lesson.** [7 · Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) introduces how to choose how to handle a replay, a missing count and an invalid count.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Define one observation before deduplicating](#lesson-7-2-part-1) · [2. Define one observation before deduplicating](#lesson-7-2-part-2) · [3. Which pair should survive even though both rows say one previous contact and email?](#lesson-7-2-part-3) · [Practice and answers](#lesson-7-2-practice)
+[1. Define one observation before deduplicating](#lesson-7-2-part-1) · [2. Work it out · Decide whether two similar records represent one event or two](#lesson-7-2-part-2) · [3. Model and app · Which pair should survive even though both rows say one previous contact and email?](#lesson-7-2-part-3) · [Practice and answers](#lesson-7-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -40,15 +47,15 @@
 
 <a id="lesson-7-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 7.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 7.2 / Steps 1–3 · Define one observation before deduplicating</strong></p>
 
 <a id="lesson-7-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which pair should survive even though both rows say one previous contact and email?
+The same person can be contacted twice. Which pair should survive even though both rows say one previous contact and email?
 
-Deduplicate by the event identifier and payload together. In the worked program, start with <code>rows</code> at <code>[[&#x27;A&#x27;, 4], [&#x27;A&#x27;, 4], [&#x27;B&#x27;, 4]]</code>. Follow that value to the result in step 5.
+Deduplicate by the event identifier and payload together.
 
 <a id="lesson-7-2-step-2"></a>
 
@@ -62,11 +69,13 @@ A courier can deliver two parcels of the same size. Two rows with equal quantity
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Deduplicate by the identity of an event. Equal counts or repeated customer IDs alone do not identify a replay.
 
 <a id="lesson-7-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 7.2 / Steps 4–5 · Define one observation before deduplicating</strong></p>
+<p class="lesson-band"><strong>Topic 7.2 / Steps 4–5 · Work it out · Decide whether two similar records represent one event or two</strong></p>
 
 <a id="lesson-7-2-step-4"></a>
 
@@ -89,12 +98,20 @@ The same customer appears twice with equal inputs and different outcomes. The ev
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** The same person can be contacted twice. Use this case to decide whether two similar records represent one event or two.
+
+**Worked reasoning.** Compare event identity and source history before removing a record simply because the customer matches.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>rows</code> | <code>[[&#x27;A&#x27;, 4], [&#x27;A&#x27;, 4], [&#x27;B&#x27;, 4]]</code> |
 | Terminal · final line | <code>[(&#x27;A&#x27;, 4), (&#x27;B&#x27;, 4)]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -137,7 +154,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 7.2 / Steps 6–7 · Which pair should survive even though both rows say one previous contact and email?</strong></p>
+<p class="lesson-band"><strong>Topic 7.2 / Steps 6–7 · Model and app · Which pair should survive even though both rows say one previous contact and email?</strong></p>
 
 <a id="lesson-7-2-step-6"></a>
 
@@ -180,6 +197,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -211,7 +230,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-2)
 
-**Continue.** [7.2.1 · Prove replay safety](01-exact-duplicates.md#prove-replay-safety). Require a repeated identical event to have the same net effect as processing it once.
+**You’re ready to continue when you can decide whether two similar records represent one event or two** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.2.1 · Exact Duplicates](01-exact-duplicates.md#prove-replay-safety). There you will remove one replay of an event while retaining distinct opportunities.
 
 <!-- learning-navigation: start 7.2 bottom -->
 

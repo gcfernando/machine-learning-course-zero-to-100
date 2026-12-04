@@ -1,14 +1,21 @@
 <!-- node-id: 34.2.1; role: section -->
 # Bayesian Linear Regression
+
+**By the end of this unit, you can identify two sources of uncertainty in a Bayesian regression prediction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [34 Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) → [34.2 Probabilistic Regression](README.md#probabilistic-regression) → 34.2.1 Bayesian Linear Regression
+
+**Build on the parent lesson.** [34.2 · Probabilistic Regression](README.md#probabilistic-regression) introduces how to describe what a predictive distribution adds to a mean prediction.
+
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Bayesian Linear Regression](#lesson-34-2-1-part-1) · [2. Bayesian Linear Regression](#lesson-34-2-1-part-2) · [3. What distinguishes a Bayesian posterior from the customer bootstrap used here?](#lesson-34-2-1-part-3) · [Practice and answers](#lesson-34-2-1-practice)
+[1. Bayesian Linear Regression](#lesson-34-2-1-part-1) · [2. Work it out · Identify two sources of uncertainty in a Bayesian regression prediction](#lesson-34-2-1-part-2) · [3. Model and app · What distinguishes a Bayesian posterior from the customer bootstrap used here?](#lesson-34-2-1-part-3) · [Practice and answers](#lesson-34-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-34-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 34.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 34.2.1 / Steps 1–3 · Bayesian Linear Regression</strong></p>
 
 <a id="lesson-34-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How does one observation update a slope?
+Even if a fitted line were known exactly, new durations can vary around it. How does one observation update a slope?
 
-A Bayesian posterior changes prior beliefs using a likelihood. In the worked program, start with <code>y</code> at <code>4</code>. Follow that value to the result in step 5.
+A Bayesian posterior changes prior beliefs using a likelihood.
 
 <a id="lesson-34-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Take a zero-intercept line at x=1. The slope prior is normal with mean zero and 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Use Bayesian regression when uncertainty about fitted coefficients or prior knowledge matters.
 
 <a id="lesson-34-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 34.2.1 / Steps 4–5 · Bayesian Linear Regression</strong></p>
+<p class="lesson-band"><strong>Section 34.2.1 / Steps 4–5 · Work it out · Identify two sources of uncertainty in a Bayesian regression prediction</strong></p>
 
 <a id="lesson-34-2-1-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. Increasing information about the slope re
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Even if a fitted line were known exactly, new durations can vary around it. Use this case to identify two sources of uncertainty in a Bayesian regression prediction.
+
+**Worked reasoning.** Uncertainty about the line itself adds a second source of variation.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 34.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>y</code> | <code>4</code> |
 | Terminal · final line | <code>mean slope 2.0 predictive variance at 2 3.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -126,7 +143,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 34.2.1 / Steps 6–7 · What distinguishes a Bayesian posterior from the customer bootstrap used here?</strong></p>
+<p class="lesson-band"><strong>Section 34.2.1 / Steps 6–7 · Model and app · What distinguishes a Bayesian posterior from the customer bootstrap used here?</strong></p>
 
 <a id="lesson-34-2-1-step-6"></a>
 
@@ -169,6 +186,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-34-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-34-2-1)
 
-**Continue.** [34.2.2 · Gaussian Process Regression](02-gaussian-process-regression.md#gaussian-process-regression). A Gaussian process relies on a notion of closeness defined by its kernel. Contact scaling changes that geometry and should be fitted on training inputs.
+**You’re ready to continue when you can identify two sources of uncertainty in a Bayesian regression prediction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34.2.2 · Gaussian Process Regression](02-gaussian-process-regression.md#gaussian-process-regression). There you will explain how a kernel controls which inputs inform each other in Gaussian-process regression.
 
 <!-- learning-navigation: start 34.2.1 bottom -->
 

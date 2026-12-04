@@ -1,5 +1,8 @@
 <!-- node-id: 6.1; role: topic -->
 # Ask questions of the training records
+
+**By the end of this unit, you can use an observation from a development table to plan a follow-up check.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → 6.1 Goals of EDA
@@ -12,11 +15,15 @@
 
 **Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
 
+**Build on the parent lesson.** [6 · Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) introduces how to use a small exploratory summary to ask a specific question about the calls.
+
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Ask questions of the training records](#lesson-6-1-part-1) · [2. Ask questions of the training records](#lesson-6-1-part-2) · [3. How many positives occurred in each training channel?](#lesson-6-1-part-3) · [Practice and answers](#lesson-6-1-practice)
+[1. Ask questions of the training records](#lesson-6-1-part-1) · [2. Work it out · Use an observation from a development table to plan a follow-up check](#lesson-6-1-part-2) · [3. Model and app · How many positives occurred in each training channel?](#lesson-6-1-part-3) · [Practice and answers](#lesson-6-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-6-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 6.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 6.1 / Steps 1–3 · Ask questions of the training records</strong></p>
 
 <a id="lesson-6-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What could prevent these order records from supporting a useful prediction?
+A column contains many blanks. What could prevent these order records from supporting a useful prediction?
 
-Write a question whose population and denominator are available in the training rows. In the worked program, start with <code>counts</code> at <code>[12, 1, 4]</code>. Follow that value to the result in step 5.
+Write a question whose population and denominator are available in the training rows.
 
 <a id="lesson-6-1-step-2"></a>
 
@@ -65,11 +72,13 @@ There are twelve training orders. One distance is blank and four orders were lat
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Start a profile with a question about a named field, unit and population before selecting a statistic or chart.
 
 <a id="lesson-6-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 6.1 / Steps 4–5 · Ask questions of the training records</strong></p>
+<p class="lesson-band"><strong>Topic 6.1 / Steps 4–5 · Work it out · Use an observation from a development table to plan a follow-up check</strong></p>
 
 <a id="lesson-6-1-step-4"></a>
 
@@ -96,12 +105,20 @@ Read the all-orders bar as the denominator twelve. The other bars count properti
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A column contains many blanks. Use this case to use an observation from a development table to plan a follow-up check.
+
+**Worked reasoning.** Count them by channel before proposing a repair. An overall total could hide a collection problem specific to one channel.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 6.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 9 · <code>counts</code> | <code>[12, 1, 4]</code> |
 | Terminal · final line | <code>orders, blank distances, late [12, 1, 4]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -159,7 +176,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 6.1 / Steps 6–7 · How many positives occurred in each training channel?</strong></p>
+<p class="lesson-band"><strong>Topic 6.1 / Steps 6–7 · Model and app · How many positives occurred in each training channel?</strong></p>
 
 <a id="lesson-6-1-step-6"></a>
 
@@ -202,6 +219,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-6-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -234,7 +253,9 @@ You are ready when your output matches your hand calculation and your explanatio
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-1)
 
-**Continue.** [6.1.1 · Profile a permitted fitting cohort](01-profile-development-data.md#profile-a-permitted-fitting-cohort). Freeze which rows may inform exploration before looking for useful patterns.
+**You’re ready to continue when you can use an observation from a development table to plan a follow-up check** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6.1.1 · Profile Development Data](01-profile-development-data.md#profile-a-permitted-fitting-cohort). There you will profile development rows without using the final group to make choices.
 
 <!-- learning-navigation: start 6.1 bottom -->
 

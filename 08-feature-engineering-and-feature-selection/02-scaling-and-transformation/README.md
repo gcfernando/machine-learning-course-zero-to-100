@@ -1,5 +1,8 @@
 <!-- node-id: 8.2; role: topic -->
 # Choose a scale in the fitting partition
+
+**By the end of this unit, you can compare distances in raw contacts and on a fitted scale.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → 8.2 Feature Scaling and Transformation
@@ -18,11 +21,15 @@
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8 · Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) introduces how to turn the available call fields into an ordered row a model can use.
+
+**Before you start.** A scale specifies how far apart numbers appear. A fitted ruler takes its reference points from the training rows. [Revisit 2.1 · Linear Algebra](../../02-mathematical-foundations/01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a scale in the fitting partition](#lesson-8-2-part-1) · [2. Give the count a ruler](#lesson-8-2-part-2) · [3. Follow the prediction to the client](#lesson-8-2-part-3) · [Practice and answers](#lesson-8-2-practice)
+[1. Choose a scale in the fitting partition](#lesson-8-2-part-1) · [2. Give the count a ruler](#lesson-8-2-part-2) · [3. From the saved model to the browser](#lesson-8-2-part-3) · [Practice and answers](#lesson-8-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -47,7 +54,7 @@
 
 <a id="lesson-8-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 8.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 8.2 / Steps 1–3 · Choose a scale in the fitting partition</strong></p>
 
 <a id="lesson-8-2-step-1"></a>
 
@@ -70,6 +77,8 @@ KNN, K-Means, RBF SVMs, regularized linear models, gradient-based networks and P
 <a id="lesson-8-2-step-3"></a>
 
 ## 3. When and where to use it
+
+**Choose the situation.** Compare rulers when numerical distances or coefficient sizes matter. A scaling rule alone cannot decide whether a source measurement is wrong.
 
 Compare rules on the same held-out calls when the model uses distances or penalizes large coefficients. A tree split such as “count at most two” can choose the same division after a strictly increasing transformation.
 
@@ -110,6 +119,10 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** The distance from one to three contacts is two contacts. Use this case to compare distances in raw contacts and on a fitted scale.
+
+**Worked reasoning.** On a ruler spanning five contacts it occupies two fifths of the range.
+
 Work the calculation in step 2 before running the code. Fit the median replacement on the earliest 96 calls and reuse it wherever the count is blank. The experiment then applies the selected transformation to counts while preserving the ordered channel indicators.
 
 **Executed before and after.** The third column lets you check whether this operation changes other positions in the input vector.
@@ -132,12 +145,16 @@ Run `python projects/pre-call/scaling_lab.py` from the course folder. For the sh
     for count, values in zip(counts, vectors):
         print(count, values)
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>query</code> | <code>60</code> |
 | Terminal · final line | <code>[20.0] [100.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -175,7 +192,7 @@ The saved endpoints remain 20 and 100. Novel values can lie beyond the fitted ra
 
 <a id="lesson-8-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 8.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 8.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-8-2-step-6"></a>
 
@@ -217,6 +234,8 @@ The form sends 1 prior contacts and the name email. The raw experiment runs offl
 
 <a id="quiz-8-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -256,7 +275,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-2)
 
-**Continue.** [8.2.1 · Test min-max scaling beyond its fitted endpoints](01-test-min-max-scaling-beyond-its-fitted-endpoints.md#test-min-max-scaling-beyond-its-fitted-endpoints). Use training endpoints to understand min-max scaling and probe a valid value beyond them.
+**You’re ready to continue when you can compare distances in raw contacts and on a fitted scale** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.2.1 · Min-Max Scaling (Normalization)](01-test-min-max-scaling-beyond-its-fitted-endpoints.md#test-min-max-scaling-beyond-its-fitted-endpoints). There you will calculate a min–max coordinate and explain what happens beyond a fitted endpoint.
 
 <!-- learning-navigation: start 8.2 bottom -->
 

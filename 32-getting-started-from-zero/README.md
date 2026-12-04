@@ -1,5 +1,8 @@
 <!-- node-id: 32; role: chapter -->
 # Getting started from zero
+
+**By the end of this unit, you can run a supplied prediction and explain what the displayed number means.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -15,11 +18,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A file holds saved information. Its path identifies its folder and name. An editor changes text, and a terminal is a window for typing commands.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Getting started from zero](#lesson-32-part-1) · [2. Getting started from zero](#lesson-32-part-2) · [3. How does a saved program participate when you submit two numbers or names in a form?](#lesson-32-part-3) · [Practice and answers](#lesson-32-practice)
+[1. Getting started from zero](#lesson-32-part-1) · [2. Work it out · Run a supplied prediction and explain what the displayed number means](#lesson-32-part-2) · [3. Model and app · How does a saved program participate when you submit two numbers or names in a form?](#lesson-32-part-3) · [Practice and answers](#lesson-32-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,7 +48,7 @@
 
 <a id="lesson-32-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 32 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 32 / Steps 1–3 · Getting started from zero</strong></p>
 
 <a id="lesson-32-step-1"></a>
 
@@ -82,6 +87,8 @@ Use the [entry diagnostic](04-entry-diagnostic/README.md) to plan a later review
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a visible result that you can reproduce. Study the application internals later when you need to explain where its score comes from.
+
 Begin with a known example when paths, terminals and the difference between code and output are new.
 
 Imagine entering a count in a form for the first time.
@@ -90,7 +97,7 @@ Run input checks ahead of the stored imputer and encoder. Reject impossible valu
 
 <a id="lesson-32-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 32 / Steps 4–5 · Getting started from zero</strong></p>
+<p class="lesson-band"><strong>Chapter 32 / Steps 4–5 · Work it out · Run a supplied prediction and explain what the displayed number means</strong></p>
 
 <a id="lesson-32-step-4"></a>
 
@@ -109,6 +116,10 @@ A negative count in the file breaches a physical constraint. A valid row can sti
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Open the local demonstration and use a known count and channel. Use this case to run a supplied prediction and explain what the displayed number means.
+
+**Worked reasoning.** If it displays 33%, read that as an estimated chance for the stated event, not a promise about this caller.
+
 **Work it through on paper.** Enter 1 in the count field and email in the channel field. The model version in the response identifies the saved rule. You can compare the returned probability with the percentage on the screen.
 
 **Manual calculation or check.** Use the integer 1 and the string email with schema pre-call-v1. As constructed probes, replace 1 with −3 or add a fourth field. Both are rejected before scoring.
@@ -126,11 +137,15 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-32-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 32 / Steps 6–7 · How does a saved program participate when you submit two numbers or names in a form?</strong></p>
+<p class="lesson-band"><strong>Chapter 32 / Steps 6–7 · Model and app · How does a saved program participate when you submit two numbers or names in a form?</strong></p>
 
 <a id="lesson-32-step-6"></a>
 
 ## 6. Show how to apply the concept to a model
+
+Running the saved demonstration can establish that the pieces are connected. Judging the quality of its estimates needs calls with known outcomes.
+
+<details markdown="1"><summary>How the saved training procedure works</summary>
 
 Run input checks ahead of the stored imputer and encoder. Reject impossible values before they can be given a plausible-looking probability.
 
@@ -138,9 +153,15 @@ On reload the artifact must reproduce the score for one earlier contact and emai
 
 The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../projects/pre-call/evaluate.py) · [saved preprocessing and model](../projects/pre-call/evidence/approved-model.json)
 
+</details>
+
 <a id="lesson-32-step-7"></a>
 
 ## 7. Show the complete client-application-to-model flow
+
+On the form, choose email and one earlier contact. The browser sends those fields. The server checks them, applies the saved preparation, scores the call and returns a probability. The browser displays 33.0%.
+
+<details markdown="1"><summary>Inspect the request, response and backend files</summary>
 
 Follow the saved file that turns the submitted values into a response.
 
@@ -167,6 +188,8 @@ The backend validates field names, types and units, fills and scales the count, 
 
 The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../projects/pre-call/index.html) · [FastAPI handler](../projects/pre-call/browser_app.py) · [validator and frozen scorer](../projects/pre-call/service.py)
 
+</details>
+
 <a id="lesson-32-practice"></a>
 
 <p class="pause-heading"><strong>Pause and try</strong></p>
@@ -179,7 +202,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-32)
 
-**Continue.** [32.1 · Find a saved program](01-files-and-folders/README.md#find-a-saved-program). Find the program and the frozen model as separate files. The program tells the computer what to do with the saved numbers.
+**You’re ready to continue when you can run a supplied prediction and explain what the displayed number means** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [32.1 · Files, Folders and the Working Directory](01-files-and-folders/README.md#find-a-saved-program). There you will identify a saved program by its folder and filename.
 
 <!-- learning-navigation: start 32 bottom -->
 

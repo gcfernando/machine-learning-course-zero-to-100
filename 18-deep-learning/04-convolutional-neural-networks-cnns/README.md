@@ -1,16 +1,23 @@
 <!-- node-id: 18.4; role: topic -->
 # Slide one shared filter across a signal
+
+**By the end of this unit, you can apply one short convolution filter at consecutive positions.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → 18.4 Convolutional Neural Networks (CNNs)
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18 · Deep Learning](../README.md#deep-learning) introduces how to explain what a neural network can and cannot learn from the available call inputs.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Slide one shared filter across a signal](#lesson-18-4-part-1) · [2. Slide one shared filter across a signal](#lesson-18-4-part-2) · [3. Which property of a signal is missing from two named tabular features?](#lesson-18-4-part-3) · [Practice and answers](#lesson-18-4-practice)
+[1. Slide one shared filter across a signal](#lesson-18-4-part-1) · [2. Work it out · Apply one short convolution filter at consecutive positions](#lesson-18-4-part-2) · [3. Model and app · Which property of a signal is missing from two named tabular features?](#lesson-18-4-part-3) · [Practice and answers](#lesson-18-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 18.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 18.4 / Steps 1–3 · Slide one shared filter across a signal</strong></p>
 
 <a id="lesson-18-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which property of a signal is missing from two named tabular features?
+On [2, 5, 6], subtract the left value from the right within each adjacent pair. Which property of a signal is missing from two named tabular features?
 
-A convolution needs meaningful neighboring positions. In the worked program, start with <code>signal</code> at <code>[[[1, 2, 3, 4]]]</code>. Follow that value to the result in step 5.
+A convolution needs meaningful neighboring positions.
 
 <a id="lesson-18-4-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 A convolutional layer reuses a local kernel across positions. Framework Conv operations commonly compute cross-correlation with the stored kernel. Stride and padding determine output length; stacking layers changes the receptive field. Pooling summarizes regions. Parameter sharing supports translation equivariance under appropriate boundary and stride assumptions. LeNet, AlexNet, VGG, Inception, ResNet, DenseNet, MobileNet, EfficientNet and ConvNeXt make different tradeoffs in depth, connections and efficiency. One-, two- and three-dimensional variants serve sequences, images and volumes.
 
@@ -59,11 +66,13 @@ A convolutional layer reuses a local kernel across positions. Framework Conv ope
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Use convolution on ordered signals or grids with meaningful local neighborhoods.
 
 <a id="lesson-18-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 18.4 / Steps 4–5 · Slide one shared filter across a signal</strong></p>
+<p class="lesson-band"><strong>Topic 18.4 / Steps 4–5 · Work it out · Apply one short convolution filter at consecutive positions</strong></p>
 
 <a id="lesson-18-4-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** On [2, 5, 6], subtract the left value from the right within each adjacent pair. Use this case to apply one short convolution filter at consecutive positions.
+
+**Worked reasoning.** The outputs three and one describe two local changes.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 4 · <code>kernel</code> | <code>[[[1, 0, -1]]]</code> |
 | Line 6 · <code>values</code> | <code>[-2, -2]</code> |
 | Terminal · final line | <code>[-2.0, -2.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 18.4 / Steps 6–7 · Which property of a signal is missing from two named tabular features?</strong></p>
+<p class="lesson-band"><strong>Topic 18.4 / Steps 6–7 · Model and app · Which property of a signal is missing from two named tabular features?</strong></p>
 
 <a id="lesson-18-4-step-6"></a>
 
@@ -190,6 +207,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-4)
 
-**Continue.** [18.5 · Carry a state through ordered inputs](../05-sequence-models/README.md#carry-a-state-through-ordered-inputs). Order the customer's two calls by prediction time before proposing a recurrent input. The first call cannot see the second.
+**You’re ready to continue when you can apply one short convolution filter at consecutive positions** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.5 · Sequence Models](../05-sequence-models/README.md#carry-a-state-through-ordered-inputs). There you will order observations before using a sequence model.
 
 <!-- learning-navigation: start 18.4 bottom -->
 

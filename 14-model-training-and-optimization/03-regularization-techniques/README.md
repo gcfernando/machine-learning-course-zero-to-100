@@ -1,5 +1,8 @@
 <!-- node-id: 14.3; role: topic -->
 # Choose which complexity you constrain
+
+**By the end of this unit, you can distinguish different ways of limiting model complexity.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → 14.3 Regularization Techniques
@@ -14,11 +17,15 @@
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14 · Model Training and Optimization](../README.md#model-training-and-optimization) introduces how to predict how moving a probability toward its observed answer changes training loss.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose which complexity you constrain](#lesson-14-3-part-1) · [2. Choose which complexity you constrain](#lesson-14-3-part-2) · [3. How can tree depth limit model complexity?](#lesson-14-3-part-3) · [Practice and answers](#lesson-14-3-practice)
+[1. Choose which complexity you constrain](#lesson-14-3-part-1) · [2. Work it out · Distinguish different ways of limiting model complexity](#lesson-14-3-part-2) · [3. Model and app · How can tree depth limit model complexity?](#lesson-14-3-part-3) · [Practice and answers](#lesson-14-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,15 +50,15 @@
 
 <a id="lesson-14-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 14.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 14.3 / Steps 1–3 · Choose which complexity you constrain</strong></p>
 
 <a id="lesson-14-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How can tree depth limit model complexity?
+A shallow tree has fewer decisions along a path. How can tree depth limit model complexity?
 
-A shallow tree limits how finely the training calls can be divided. In the worked program, start with <code>training</code> at <code>[1, 0.6, 0.3]</code>. Follow that value to the result in step 5.
+A shallow tree limits how finely the training calls can be divided.
 
 <a id="lesson-14-3-step-2"></a>
 
@@ -67,11 +74,13 @@ A regularizer changes the fitted solution or training procedure to control compl
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Constrain the type of complexity responsible for unstable predictions, then compare validation behavior.
 
 <a id="lesson-14-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 14.3 / Steps 4–5 · Choose which complexity you constrain</strong></p>
+<p class="lesson-band"><strong>Topic 14.3 / Steps 4–5 · Work it out · Distinguish different ways of limiting model complexity</strong></p>
 
 <a id="lesson-14-3-step-4"></a>
 
@@ -102,6 +111,12 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A shallow tree has fewer decisions along a path. Use this case to distinguish different ways of limiting model complexity.
+
+**Worked reasoning.** A coefficient penalty discourages large numerical weights. Both restrict fitting but act on different model properties.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -110,6 +125,8 @@ Read each bar together with its category label and printed number. This picture 
 | Line 2 · <code>validation</code> | <code>[1.1, 0.8, 1]</code> |
 | Line 3 · <code>values</code> | <code>[1.1, 0.8, 1]</code> |
 | Terminal · final line | <code>[1.1, 0.8, 1.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -151,7 +168,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 14.3 / Steps 6–7 · How can tree depth limit model complexity?</strong></p>
+<p class="lesson-band"><strong>Topic 14.3 / Steps 6–7 · Model and app · How can tree depth limit model complexity?</strong></p>
 
 <a id="lesson-14-3-step-6"></a>
 
@@ -194,6 +211,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -231,7 +250,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-3)
 
-**Continue.** [14.3.1 · Compare coupled and decoupled adaptive decay](01-compare-coupled-and-decoupled-adaptive-decay.md#compare-coupled-and-decoupled-adaptive-decay). Shrinking a parameter directly and adding a penalty to a gradient can produce different updates under adaptive scaling. Log the chosen rule.
+**You’re ready to continue when you can distinguish different ways of limiting model complexity** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.3.1 · Parameter-Norm Penalties](01-compare-coupled-and-decoupled-adaptive-decay.md#compare-coupled-and-decoupled-adaptive-decay). There you will distinguish a gradient penalty from separately shrinking a weight.
 
 <!-- learning-navigation: start 14.3 bottom -->
 

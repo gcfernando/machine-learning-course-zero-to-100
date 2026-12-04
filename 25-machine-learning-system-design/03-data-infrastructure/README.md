@@ -1,16 +1,23 @@
 <!-- node-id: 25.3; role: topic -->
 # Keep online and historical features consistent
+
+**By the end of this unit, you can compute a feature using both event and availability times.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [25 Machine Learning System Design](../README.md#machine-learning-system-design) → 25.3 Data Infrastructure
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [25 · Machine Learning System Design](../README.md#machine-learning-system-design) introduces how to trace a decision deadline through the pieces of a prediction service.
+
+**Before you start.** A system consists of components that exchange data. An interface states what each component accepts and returns. [Revisit 5.1.4 · Constraints and Assumptions](../../05-problem-framing-and-data-collection/01-problem-definition/04-make-constraints-measurable.md#make-constraints-measurable).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Keep online and historical features consistent](#lesson-25-3-part-1) · [2. Keep online and historical features consistent](#lesson-25-3-part-2) · [3. Which saved feature values must match offline and online?](#lesson-25-3-part-3) · [Practice and answers](#lesson-25-3-practice)
+[1. Keep online and historical features consistent](#lesson-25-3-part-1) · [2. Work it out · Compute a feature using both event and availability times](#lesson-25-3-part-2) · [3. Model and app · Which saved feature values must match offline and online?](#lesson-25-3-part-3) · [Practice and answers](#lesson-25-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-25-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 25.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 25.3 / Steps 1–3 · Keep online and historical features consistent</strong></p>
 
 <a id="lesson-25-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which feature value did training use at a historical cutoff?
+An event happens at hour two but is first visible at hour five. Which feature value did training use at a historical cutoff?
 
-The training table and online request must map to the same scaled count and ordered indicators. In the worked program, start with <code>cutoff</code> at <code>10</code>. Follow that value to the result in step 5.
+The training table and online request must map to the same scaled count and ordered indicators.
 
 <a id="lesson-25-3-step-2"></a>
 
@@ -59,11 +66,13 @@ ETL transforms before loading;ELT loads before downstream transformation. Spark 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start design with the decision deadline and contract. More components can increase cost or delay without improving the user’s decision.
+
 Match historical feature construction to online availability whenever late arrivals or corrections are possible.
 
 <a id="lesson-25-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 25.3 / Steps 4–5 · Keep online and historical features consistent</strong></p>
+<p class="lesson-band"><strong>Topic 25.3 / Steps 4–5 · Work it out · Compute a feature using both event and availability times</strong></p>
 
 <a id="lesson-25-3-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An event happens at hour two but is first visible at hour five. Use this case to compute a feature using both event and availability times.
+
+**Worked reasoning.** A replay at hour three must leave it out, even though its event timestamp is earlier.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 25.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>records</code> | <code>[{&#x27;event&#x27;: 8, &#x27;arrival&#x27;: 9, &#x27;value&#x27;: 2}, {&#x27;event&#x27;: 9, &#x27;arrival&#x27;: 12, &#x27;value&#x27;: 5}]</code> |
 | Line 4 · <code>selected</code> | <code>{&#x27;event&#x27;: 8, &#x27;arrival&#x27;: 9, &#x27;value&#x27;: 2}</code> |
 | Terminal · final line | <code>2</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -137,7 +154,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-25-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 25.3 / Steps 6–7 · Which saved feature values must match offline and online?</strong></p>
+<p class="lesson-band"><strong>Topic 25.3 / Steps 6–7 · Model and app · Which saved feature values must match offline and online?</strong></p>
 
 <a id="lesson-25-3-step-6"></a>
 
@@ -180,6 +197,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-25-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -211,7 +230,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-25-3)
 
-**Continue.** [25.4 · Specify reliability,cost and ownership](../04-service-requirements/README.md#specify-reliabilitycost-and-ownership). Specify how a caller recognizes failure as well as success. The form clears an old score if a fresh estimate cannot be obtained.
+**You’re ready to continue when you can compute a feature using both event and availability times** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [25.4 · Non-Functional Requirements](../04-service-requirements/README.md#specify-reliabilitycost-and-ownership). There you will turn a reliability goal into a measurable service condition.
 
 <!-- learning-navigation: start 25.3 bottom -->
 

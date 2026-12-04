@@ -1,5 +1,8 @@
 <!-- node-id: 23.3; role: topic -->
 # Adapting Foundation Models
+
+**By the end of this unit, you can choose how to keep a generated explanation current when model facts change.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → 23.3 Adapting Foundation Models
@@ -15,11 +18,15 @@
 | 23.3.5 | Section | [Verify Grounded Answers and Tool Trajectories](05-verify-grounded-answers-and-tool-trajectories.md#verify-grounded-answers-and-tool-trajectories) |
 | 23.3.6 | Section | [Connect a Lesson Tool Through Model Context Protocol](06-connect-a-lesson-tool-through-model-context-protocol.md#connect-a-lesson-tool-through-model-context-protocol) |
 
+**Build on the parent lesson.** [23 · Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) introduces how to verify a generated explanation against the actual prediction response.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Adapting Foundation Models](#lesson-23-3-part-1) · [2. Adapting Foundation Models](#lesson-23-3-part-2) · [3. Why version an adapted model separately?](#lesson-23-3-part-3) · [Practice and answers](#lesson-23-3-practice)
+[1. Adapting Foundation Models](#lesson-23-3-part-1) · [2. Work it out · Choose how to keep a generated explanation current when model facts change](#lesson-23-3-part-2) · [3. Model and app · Why version an adapted model separately?](#lesson-23-3-part-3) · [Practice and answers](#lesson-23-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,15 +51,15 @@
 
 <a id="lesson-23-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 23.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 23.3 / Steps 1–3 · Adapting Foundation Models</strong></p>
 
 <a id="lesson-23-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which weights must a small adapter learn?
+A newly deployed version can be looked up at request time. Which weights must a small adapter learn?
 
-Adapting a model creates a new version whose capabilities need evaluation. In the worked program, start with <code>rank</code> at <code>1</code>. Follow that value to the result in step 5.
+Adapting a model creates a new version whose capabilities need evaluation.
 
 <a id="lesson-23-3-step-2"></a>
 
@@ -66,11 +73,13 @@ A square layer has width four and sixteen base parameters. A rank-r low-rank upd
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Choose prompting, retrieval or training according to whether the need is instructions, current evidence or learned behavior.
 
 <a id="lesson-23-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 23.3 / Steps 4–5 · Adapting Foundation Models</strong></p>
+<p class="lesson-band"><strong>Topic 23.3 / Steps 4–5 · Work it out · Choose how to keep a generated explanation current when model facts change</strong></p>
 
 <a id="lesson-23-3-step-4"></a>
 
@@ -95,12 +104,20 @@ Follow the input into the calculation. A larger rank increases capacity but can 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A newly deployed version can be looked up at request time. Use this case to choose how to keep a generated explanation current when model facts change.
+
+**Worked reasoning.** Keeping the current version in a retrieved record avoids teaching a language model a new version string each time.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>rank</code> | <code>1</code> |
 | Terminal · final line | <code>8</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 23.3 / Steps 6–7 · Why version an adapted model separately?</strong></p>
+<p class="lesson-band"><strong>Topic 23.3 / Steps 6–7 · Model and app · Why version an adapted model separately?</strong></p>
 
 <a id="lesson-23-3-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -211,7 +230,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-3)
 
-**Continue.** [23.3.1 · Prompt Engineering](01-prompt-engineering.md#prompt-engineering). Use the exact field names and units in a request template. A clear prompt alone cannot enforce the server's input contract.
+**You’re ready to continue when you can choose how to keep a generated explanation current when model facts change** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.3.1 · Prompt Engineering](01-prompt-engineering.md#prompt-engineering). There you will write an instruction that preserves a verified probability and decision.
 
 <!-- learning-navigation: start 23.3 bottom -->
 

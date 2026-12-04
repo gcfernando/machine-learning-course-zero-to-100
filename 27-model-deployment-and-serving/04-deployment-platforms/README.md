@@ -1,14 +1,21 @@
 <!-- node-id: 27.4; role: topic -->
 # Deployment Platforms
+
+**By the end of this unit, you can list the startup guarantees a platform must provide for this model.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [27 Model Deployment and Serving](../README.md#model-deployment-and-serving) → 27.4 Deployment Platforms
+
+**Build on the parent lesson.** [27 · Model Deployment and Serving](../README.md#model-deployment-and-serving) introduces how to show a useful result or error for the current browser request.
+
+**Before you start.** A client sends a request to a service. The service validates it, prepares the inputs, scores a saved model and returns a response. [Revisit 25.1 · System Design Process](../../25-machine-learning-system-design/01-design-process/README.md#design-the-decision-and-its-interfaces).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Deployment Platforms](#lesson-27-4-part-1) · [2. Deployment Platforms](#lesson-27-4-part-2) · [3. What needs checking beyond local success before hosting the service for others?](#lesson-27-4-part-3) · [Practice and answers](#lesson-27-4-practice)
+[1. Deployment Platforms](#lesson-27-4-part-1) · [2. Work it out · List the startup guarantees a platform must provide for this model](#lesson-27-4-part-2) · [3. Model and app · What needs checking beyond local success before hosting the service for others?](#lesson-27-4-part-3) · [Practice and answers](#lesson-27-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-27-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 27.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 27.4 / Steps 1–3 · Deployment Platforms</strong></p>
 
 <a id="lesson-27-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which platform meets the throughput requirement?
+The service needs access to a compatible runtime, the approved model bytes and the expected schema. Which platform meets the throughput requirement?
 
-Selecting a hosting platform also sets requirements for startup failure, authentication and service availability. In the worked program, start with <code>workers</code> at <code>3</code>. Follow that value to the result in step 5.
+Selecting a hosting platform also sets requirements for startup failure, authentication and service availability.
 
 <a id="lesson-27-4-step-2"></a>
 
@@ -55,11 +62,13 @@ A host serves two requests per second per worker in a small benchmark. At three 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use request-time scoring when fresh input matters. Scheduled results may suffice when inputs are stable and the decision need not be immediate.
+
 Compare serving platforms against measured workload, artifact integrity and operational requirements.
 
 <a id="lesson-27-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 27.4 / Steps 4–5 · Deployment Platforms</strong></p>
+<p class="lesson-band"><strong>Topic 27.4 / Steps 4–5 · Work it out · List the startup guarantees a platform must provide for this model</strong></p>
 
 <a id="lesson-27-4-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. This is an idealized planning calculation
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** The service needs access to a compatible runtime, the approved model bytes and the expected schema. Use this case to list the startup guarantees a platform must provide for this model.
+
+**Worked reasoning.** Check those before routing a real request to it.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 27.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>workers</code> | <code>3</code> |
 | Terminal · final line | <code>6 requests/s</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -125,7 +142,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-27-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 27.4 / Steps 6–7 · What needs checking beyond local success before hosting the service for others?</strong></p>
+<p class="lesson-band"><strong>Topic 27.4 / Steps 6–7 · Model and app · What needs checking beyond local success before hosting the service for others?</strong></p>
 
 <a id="lesson-27-4-step-6"></a>
 
@@ -168,6 +185,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-27-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -194,7 +213,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-27-4)
 
-**Continue.** [27.5 · Model Optimization for Inference](../05-model-optimization-for-inference/README.md#model-optimization-for-inference). Combine requests only if their scores and order survive the optimization. Time the actual implementation before claiming lower latency.
+**You’re ready to continue when you can list the startup guarantees a platform must provide for this model** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [27.5 · Model Optimization for Inference](../05-model-optimization-for-inference/README.md#model-optimization-for-inference). There you will evaluate the practical trade-offs of a compressed model.
 
 <!-- learning-navigation: start 27.4 bottom -->
 

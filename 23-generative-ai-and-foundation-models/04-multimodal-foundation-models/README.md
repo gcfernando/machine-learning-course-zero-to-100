@@ -1,14 +1,21 @@
 <!-- node-id: 23.4; role: topic -->
 # Multimodal Foundation Models
+
+**By the end of this unit, you can identify the evidence needed before asking a multimodal model about a call.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → 23.4 Multimodal Foundation Models
+
+**Build on the parent lesson.** [23 · Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) introduces how to verify a generated explanation against the actual prediction response.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Multimodal Foundation Models](#lesson-23-4-part-1) · [2. Multimodal Foundation Models](#lesson-23-4-part-2) · [3. What evidence would a multimodal explanation of the caller's speech need?](#lesson-23-4-part-3) · [Practice and answers](#lesson-23-4-practice)
+[1. Multimodal Foundation Models](#lesson-23-4-part-1) · [2. Work it out · Identify the evidence needed before asking a multimodal model about a call](#lesson-23-4-part-2) · [3. Model and app · What evidence would a multimodal explanation of the caller's speech need?](#lesson-23-4-part-3) · [Practice and answers](#lesson-23-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-23-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 23.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 23.4 / Steps 1–3 · Multimodal Foundation Models</strong></p>
 
 <a id="lesson-23-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Do the two modalities refer to the same observation?
+A record saying phone does not supply speech. Do the two modalities refer to the same observation?
 
-A claim about what the caller said needs audio or a transcript. In the worked program, start with <code>ids</code> at <code>[&#x27;p1&#x27;, &#x27;p1&#x27;]</code>. Follow that value to the result in step 5.
+A claim about what the caller said needs audio or a transcript.
 
 <a id="lesson-23-4-step-2"></a>
 
@@ -55,11 +62,13 @@ An image and caption each have an item ID. A contrastive training pair should de
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Use a multimodal model only when the necessary modalities are actually observed and permitted.
 
 <a id="lesson-23-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 23.4 / Steps 4–5 · Multimodal Foundation Models</strong></p>
+<p class="lesson-band"><strong>Topic 23.4 / Steps 4–5 · Work it out · Identify the evidence needed before asking a multimodal model about a call</strong></p>
 
 <a id="lesson-23-4-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. A matching ID checks linkage. Review cont
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A record saying phone does not supply speech. Use this case to identify the evidence needed before asking a multimodal model about a call.
+
+**Worked reasoning.** To answer what was said you need a correctly linked recording or transcript and an appropriate model input.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>ids</code> | <code>[&#x27;p1&#x27;, &#x27;p1&#x27;]</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 23.4 / Steps 6–7 · What evidence would a multimodal explanation of the caller's speech need?</strong></p>
+<p class="lesson-band"><strong>Topic 23.4 / Steps 6–7 · Model and app · What evidence would a multimodal explanation of the caller&#x27;s speech need?</strong></p>
 
 <a id="lesson-23-4-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-4)
 
-**Continue.** [23.5 · Evaluating Generative Models](../05-evaluating-generative-models/README.md#evaluating-generative-models). Evaluate a generated answer against the exact event record and the user's question. A correct call prediction does not certify the factual wording.
+**You’re ready to continue when you can identify the evidence needed before asking a multimodal model about a call** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.5 · Evaluating Generative Models](../05-evaluating-generative-models/README.md#evaluating-generative-models). There you will evaluate generated text for fidelity as well as readability.
 
 <!-- learning-navigation: start 23.4 bottom -->
 

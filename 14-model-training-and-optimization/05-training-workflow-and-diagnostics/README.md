@@ -1,5 +1,8 @@
 <!-- node-id: 14.5; role: topic -->
 # Compare training progress with development behavior
+
+**By the end of this unit, you can use development results to decide when to stop training.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → 14.5 Training Workflow and Diagnostics
@@ -12,11 +15,15 @@
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14 · Model Training and Optimization](../README.md#model-training-and-optimization) introduces how to predict how moving a probability toward its observed answer changes training loss.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare training progress with development behavior](#lesson-14-5-part-1) · [2. Compare training progress with development behavior](#lesson-14-5-part-2) · [3. Which comparison can reveal problems despite falling training loss?](#lesson-14-5-part-3) · [Practice and answers](#lesson-14-5-practice)
+[1. Compare training progress with development behavior](#lesson-14-5-part-1) · [2. Work it out · Use development results to decide when to stop training](#lesson-14-5-part-2) · [3. Model and app · Which comparison can reveal problems despite falling training loss?](#lesson-14-5-part-3) · [Practice and answers](#lesson-14-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-14-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 14.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 14.5 / Steps 1–3 · Compare training progress with development behavior</strong></p>
 
 <a id="lesson-14-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which comparison can reveal problems despite falling training loss?
+If the declared rule keeps the lowest validation loss, two worsening validation scores need not replace an earlier checkpoint. Which comparison can reveal problems despite falling training loss?
 
-Falling training error alone says little about later customers. In the worked program, start with <code>training</code> at <code>[1, 0.6, 0.3, 0.1]</code>. Follow that value to the result in step 5.
+Falling training error alone says little about later customers.
 
 <a id="lesson-14-5-step-2"></a>
 
@@ -65,11 +72,13 @@ A learning curve changes training-set size. A validation curve changes a hyperpa
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Compare learning curves when deciding whether to continue fitting, change capacity or investigate a bug.
 
 <a id="lesson-14-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 14.5 / Steps 4–5 · Compare training progress with development behavior</strong></p>
+<p class="lesson-band"><strong>Topic 14.5 / Steps 4–5 · Work it out · Use development results to decide when to stop training</strong></p>
 
 <a id="lesson-14-5-step-4"></a>
 
@@ -95,6 +104,12 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If the declared rule keeps the lowest validation loss, two worsening validation scores need not replace an earlier checkpoint. Use this case to use development results to decide when to stop training.
+
+**Worked reasoning.** The latest weights need not be the selected ones.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -103,6 +118,8 @@ Read each bar together with its category label and printed number. This picture 
 | Line 2 · <code>validation</code> | <code>[1.2, 0.9, 0.8, 1]</code> |
 | Line 3 · <code>values</code> | <code>[1.2, 0.9, 0.8, 1]</code> |
 | Terminal · final line | <code>[1.2, 0.9, 0.8, 1.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -142,7 +159,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 14.5 / Steps 6–7 · Which comparison can reveal problems despite falling training loss?</strong></p>
+<p class="lesson-band"><strong>Topic 14.5 / Steps 6–7 · Model and app · Which comparison can reveal problems despite falling training loss?</strong></p>
 
 <a id="lesson-14-5-step-6"></a>
 
@@ -185,6 +202,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -219,7 +238,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-5)
 
-**Continue.** [14.5.1 · Check a gradient and its update before tuning](01-check-a-gradient-and-its-update-before-tuning.md#check-a-gradient-and-its-update-before-tuning). A negative slope at the initial guess calls for an upward step. Compare the direction and the numerical change before tuning parameters.
+**You’re ready to continue when you can use development results to decide when to stop training** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.5.1 · Instrument Optimization and Tuning](01-check-a-gradient-and-its-update-before-tuning.md#check-a-gradient-and-its-update-before-tuning). There you will check an analytic gradient against a small numerical change in loss.
 
 <!-- learning-navigation: start 14.5 bottom -->
 

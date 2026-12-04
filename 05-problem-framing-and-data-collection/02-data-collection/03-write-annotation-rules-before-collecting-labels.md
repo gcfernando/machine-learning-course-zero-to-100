@@ -1,16 +1,23 @@
 <!-- node-id: 5.2.3; role: section -->
 # Write annotation rules before collecting labels
+
+**By the end of this unit, you can apply one written outcome definition consistently when assigning labels.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.2 Data Collection](README.md#collect-data-for-a-declared-observation) → 5.2.3 Data Labeling and Annotation
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.2 · Data Collection](README.md#collect-data-for-a-declared-observation) introduces how to collect one row per opportunity with enough information to trace its source.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Write annotation rules before collecting labels](#lesson-5-2-3-part-1) · [2. Write annotation rules before collecting labels](#lesson-5-2-3-part-2) · [3. May a pending subscription outcome be annotated as no?](#lesson-5-2-3-part-3) · [Practice and answers](#lesson-5-2-3-practice)
+[1. Write annotation rules before collecting labels](#lesson-5-2-3-part-1) · [2. Work it out · Apply one written outcome definition consistently when assigning labels](#lesson-5-2-3-part-2) · [3. Model and app · May a pending subscription outcome be annotated as no?](#lesson-5-2-3-part-3) · [Practice and answers](#lesson-5-2-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-5-2-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.2.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.2.3 / Steps 1–3 · Write annotation rules before collecting labels</strong></p>
 
 <a id="lesson-5-2-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Would two reviewers give the same answer?
+A subscription occurs after the agreed seven-day window. Would two reviewers give the same answer?
 
-Before labeling, define yes, no and the conditions under which an answer is still unknown. In the worked program, start with <code>rater_a</code> at <code>[0, 0, 1, 1]</code>. Follow that value to the result in step 5.
+Before labeling, define yes, no and the conditions under which an answer is still unknown.
 
 <a id="lesson-5-2-3-step-2"></a>
 
@@ -59,11 +66,13 @@ Experts supply domain judgments; crowdsourcing scales simpler tasks; programmati
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Write annotation rules before independent reviewers label ambiguous cases. Revise and version the rules when their interpretations diverge.
 
 <a id="lesson-5-2-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.2.3 / Steps 4–5 · Write annotation rules before collecting labels</strong></p>
+<p class="lesson-band"><strong>Section 5.2.3 / Steps 4–5 · Work it out · Apply one written outcome definition consistently when assigning labels</strong></p>
 
 <a id="lesson-5-2-3-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A subscription occurs after the agreed seven-day window. Use this case to apply one written outcome definition consistently when assigning labels.
+
+**Worked reasoning.** Consult the written window rule before assigning a value. Record unresolved disagreements separately.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>rater_a</code> | <code>[0, 0, 1, 1]</code> |
 | Line 3 · <code>rater_b</code> | <code>[0, 1, 1, 1]</code> |
 | Terminal · final line | <code>0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-2-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.2.3 / Steps 6–7 · May a pending subscription outcome be annotated as no?</strong></p>
+<p class="lesson-band"><strong>Section 5.2.3 / Steps 6–7 · Model and app · May a pending subscription outcome be annotated as no?</strong></p>
 
 <a id="lesson-5-2-3-step-6"></a>
 
@@ -188,6 +205,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-2-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -217,7 +236,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-2-3)
 
-**Continue.** [5.2.4 · Audit quality beyond missing cells](04-audit-quality-beyond-missing-cells.md#audit-quality-beyond-missing-cells). Test ranges, identifiers, times and repeat events in addition to counting missing cells.
+**You’re ready to continue when you can apply one written outcome definition consistently when assigning labels** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.2.4 · Data Quality Dimensions](04-audit-quality-beyond-missing-cells.md#audit-quality-beyond-missing-cells). There you will distinguish a missing, invalid or duplicated value when checking quality.
 
 <!-- learning-navigation: start 5.2.3 bottom -->
 

@@ -11,7 +11,7 @@
     python -m pip install Markdown==3.9
     python tools/build_workbook.py
 
-**Read the course like the sample lesson.** Each numbered unit moves through three groups: steps 1–3 explain the idea and when to use it; steps 4–5 inspect records and work the calculation; steps 6–7 follow the fitted model into the application. Attempt the check and exercise before opening the separate answers. [Browse companion files by chapter and folder](docs/companion-files/README.md)
+**How to study one unit.** Read the opening goal and try the small case in step 5 before looking at the worked reasoning or terminal output. Trace the same idea into the model and the browser. The closing “Try it” checks the stated goal; its answer opens separately. Use the readiness sentence to decide whether to move on. The additional assessed quiz gives you another case. [Find a lesson by its seven steps and first-read difficulty](docs/seven-step-coverage.md) · [Browse companion files by folder](docs/companion-files/README.md)
 
 **Evidence key.** *Observed rows* come from the synthetic CSV. A *manual calculation* shows the arithmetic. An *executed result* comes from running the program. A *probe* is a deliberately constructed input whose outcome is unknown.
 

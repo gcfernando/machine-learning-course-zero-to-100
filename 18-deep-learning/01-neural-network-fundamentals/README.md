@@ -1,5 +1,8 @@
 <!-- node-id: 18.1; role: topic -->
 # Read a weighted input
+
+**By the end of this unit, you can calculate a neuron’s weighted input before its activation.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → 18.1 Neural Network Fundamentals
@@ -16,11 +19,15 @@
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18 · Deep Learning](../README.md#deep-learning) introduces how to explain what a neural network can and cannot learn from the available call inputs.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read a weighted input](#lesson-18-1-part-1) · [2. Read a weighted input](#lesson-18-1-part-2) · [3. Which numeric value is actually multiplied by the fitted count weight?](#lesson-18-1-part-3) · [Practice and answers](#lesson-18-1-practice)
+[1. Read a weighted input](#lesson-18-1-part-1) · [2. Work it out · Calculate a neuron’s weighted input before its activation](#lesson-18-1-part-2) · [3. Model and app · Which numeric value is actually multiplied by the fitted count weight?](#lesson-18-1-part-3) · [Practice and answers](#lesson-18-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,21 +52,21 @@
 
 <a id="lesson-18-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 18.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 18.1 / Steps 1–3 · Read a weighted input</strong></p>
 
 <a id="lesson-18-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which numeric value is actually multiplied by the fitted count weight?
+Treat a weight as a multiplier and a bias as a fixed addition. Which numeric value is actually multiplied by the fitted count weight?
 
-A weighted input multiplies a fitted weight by a number in the model's training units. In the worked program, start with <code>x</code> at <code>[3]</code>. Follow that value to the result in step 5.
+A weighted input multiplies a fitted weight by a number in the model's training units.
 
 <a id="lesson-18-1-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 A neuron combines weighted inputs and a bias before an activation. With input three, weight two and bias one, its preactivation is seven. A network composes these transformations. Parameters must be fitted using the permitted training data, and the layer's shape must agree with the input contract.
 
@@ -69,11 +76,13 @@ A neuron combines weighted inputs and a bias before an activation. With input th
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Trace a weighted sum before adding nonlinear activations, layers or learning rules.
 
 <a id="lesson-18-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 18.1 / Steps 4–5 · Read a weighted input</strong></p>
+<p class="lesson-band"><strong>Topic 18.1 / Steps 4–5 · Work it out · Calculate a neuron’s weighted input before its activation</strong></p>
 
 <a id="lesson-18-1-step-4"></a>
 
@@ -98,6 +107,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Treat a weight as a multiplier and a bias as a fixed addition. Use this case to calculate a neuron’s weighted input before its activation.
+
+**Worked reasoning.** Input two, weight three and bias one give seven before applying the next rule.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -106,6 +121,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 4 · <code>weight</code> | <code>[2]</code> |
 | Line 7 · <code>values</code> | <code>[7]</code> |
 | Terminal · final line | <code>[7.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -151,7 +168,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 18.1 / Steps 6–7 · Which numeric value is actually multiplied by the fitted count weight?</strong></p>
+<p class="lesson-band"><strong>Topic 18.1 / Steps 6–7 · Model and app · Which numeric value is actually multiplied by the fitted count weight?</strong></p>
 
 <a id="lesson-18-1-step-6"></a>
 
@@ -194,6 +211,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -230,7 +249,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-1)
 
-**Continue.** [18.1.1 · Compose two layers with an activation](01-compose-two-layers-with-an-activation.md#compose-two-layers-with-an-activation). A hidden layer constructs a new representation from the scaled count and indicators. The next layer consumes those values in a fixed order.
+**You’re ready to continue when you can calculate a neuron’s weighted input before its activation** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.1.1 · From Perceptrons to Multilayer Networks](01-compose-two-layers-with-an-activation.md#compose-two-layers-with-an-activation). There you will trace one value through two layers and a nonlinear activation.
 
 <!-- learning-navigation: start 18.1 bottom -->
 

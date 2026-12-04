@@ -1,14 +1,21 @@
 <!-- node-id: 34.4.3; role: section -->
 # Return a Set of Plausible Classes
+
+**By the end of this unit, you can explain a set-valued prediction to the client.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [34 Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) → [34.4 Predictive Uncertainty Methods](README.md#predictive-uncertainty-methods) → 34.4.3 Return a Set of Plausible Classes
+
+**Build on the parent lesson.** [34.4 · Predictive Uncertainty Methods](README.md#predictive-uncertainty-methods) introduces how to check what evidence supports an uncertainty estimate on an unfamiliar input.
+
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Return a Set of Plausible Classes](#lesson-34-4-3-part-1) · [2. Return a Set of Plausible Classes](#lesson-34-4-3-part-2) · [3. What contract would the browser need for a set of plausible subscription labels?](#lesson-34-4-3-part-3) · [Practice and answers](#lesson-34-4-3-practice)
+[1. Return a Set of Plausible Classes](#lesson-34-4-3-part-1) · [2. Work it out · Explain a set-valued prediction to the client](#lesson-34-4-3-part-2) · [3. Model and app · What contract would the browser need for a set of plausible subscription labels?](#lesson-34-4-3-part-3) · [Practice and answers](#lesson-34-4-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-34-4-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 34.4.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 34.4.3 / Steps 1–3 · Return a Set of Plausible Classes</strong></p>
 
 <a id="lesson-34-4-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which plausible labels survive the conformal cutoff?
+If a binary prediction set contains both yes and no, both remain plausible under that set rule. Which plausible labels survive the conformal cutoff?
 
-A prediction set for a call could contain both binary labels. In the worked program, start with <code>probabilities</code> at <code>[0.55, 0.35, 0.1]</code>. Follow that value to the result in step 5.
+A prediction set for a call could contain both binary labels.
 
 <a id="lesson-34-4-3-step-2"></a>
 
@@ -55,11 +62,13 @@ Use scores 1-p for each proposed label with a cutoff of 0.7 obtained on separate
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Return a prediction set when several classes can remain plausible at the chosen coverage level.
 
 <a id="lesson-34-4-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 34.4.3 / Steps 4–5 · Return a Set of Plausible Classes</strong></p>
+<p class="lesson-band"><strong>Section 34.4.3 / Steps 4–5 · Work it out · Explain a set-valued prediction to the client</strong></p>
 
 <a id="lesson-34-4-3-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. Report membership of the true label and t
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If a binary prediction set contains both yes and no, both remain plausible under that set rule. Use this case to explain a set-valued prediction to the client.
+
+**Worked reasoning.** The set does not rank them or assign each probability one half.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 34.4.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>probabilities</code> | <code>[0.55, 0.35, 0.1]</code> |
 | Terminal · final line | <code>[0, 1]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-4-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 34.4.3 / Steps 6–7 · What contract would the browser need for a set of plausible subscription labels?</strong></p>
+<p class="lesson-band"><strong>Section 34.4.3 / Steps 6–7 · Model and app · What contract would the browser need for a set of plausible subscription labels?</strong></p>
 
 <a id="lesson-34-4-3-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-34-4-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -201,7 +220,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-34-4-3)
 
-**Continue.** [35 · Survival and Time-to-Event Analysis](../../35-survival-and-time-to-event-analysis/README.md#survival-and-time-to-event-analysis). Ask whether the table records the exact time someone subscribed. A yes within seven days only locates the event within a window.
+**You’re ready to continue when you can explain a set-valued prediction to the client** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [35 · Survival and Time-to-Event Analysis](../../35-survival-and-time-to-event-analysis/README.md#survival-and-time-to-event-analysis). There you will identify what a seven-day subscription flag leaves unknown about time to an event.
 
 <!-- learning-navigation: start 34.4.3 bottom -->
 

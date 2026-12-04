@@ -1,16 +1,23 @@
 <!-- node-id: 5.2.4; role: section -->
 # Audit quality beyond missing cells
+
+**By the end of this unit, you can distinguish a missing, invalid or duplicated value when checking quality.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.2 Data Collection](README.md#collect-data-for-a-declared-observation) → 5.2.4 Data Quality Dimensions
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.2 · Data Collection](README.md#collect-data-for-a-declared-observation) introduces how to collect one row per opportunity with enough information to trace its source.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Audit quality beyond missing cells](#lesson-5-2-4-part-1) · [2. Audit quality beyond missing cells](#lesson-5-2-4-part-2) · [3. Which defective record would a blank-cell check overlook?](#lesson-5-2-4-part-3) · [Practice and answers](#lesson-5-2-4-practice)
+[1. Audit quality beyond missing cells](#lesson-5-2-4-part-1) · [2. Work it out · Distinguish a missing, invalid or duplicated value when checking quality](#lesson-5-2-4-part-2) · [3. Model and app · Which defective record would a blank-cell check overlook?](#lesson-5-2-4-part-3) · [Practice and answers](#lesson-5-2-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-5-2-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.2.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.2.4 / Steps 1–3 · Audit quality beyond missing cells</strong></p>
 
 <a id="lesson-5-2-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Is a complete table accurate?
+A blank count and a negative count both deserve inspection. Is a complete table accurate?
 
-Test ranges, identifiers, times and repeat events in addition to counting missing cells. In the worked program, start with <code>rows</code> at <code>[[&#x27;A&#x27;, 2], [&#x27;B&#x27;, None], [&#x27;C&#x27;, -1], [&#x27;A&#x27;, 2]]</code>. Follow that value to the result in step 5.
+Test ranges, identifiers, times and repeat events in addition to counting missing cells.
 
 <a id="lesson-5-2-4-step-2"></a>
 
@@ -59,11 +66,13 @@ Representativeness asks whether observations cover the deployment population. If
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Check identity, validity, timeliness and consistency in addition to missingness during intake.
 
 <a id="lesson-5-2-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.2.4 / Steps 4–5 · Audit quality beyond missing cells</strong></p>
+<p class="lesson-band"><strong>Section 5.2.4 / Steps 4–5 · Work it out · Distinguish a missing, invalid or duplicated value when checking quality</strong></p>
 
 <a id="lesson-5-2-4-step-4"></a>
 
@@ -94,12 +103,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A blank count and a negative count both deserve inspection. Use this case to distinguish a missing, invalid or duplicated value when checking quality.
+
+**Worked reasoning.** The blank denotes missing history. A negative violates the allowed range. They need different handling.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.2.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>rows</code> | <code>[[&#x27;A&#x27;, 2], [&#x27;B&#x27;, None], [&#x27;C&#x27;, -1], [&#x27;A&#x27;, 2]]</code> |
 | Terminal · final line | <code>repeated IDs 1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-2-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.2.4 / Steps 6–7 · Which defective record would a blank-cell check overlook?</strong></p>
+<p class="lesson-band"><strong>Section 5.2.4 / Steps 6–7 · Model and app · Which defective record would a blank-cell check overlook?</strong></p>
 
 <a id="lesson-5-2-4-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-2-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-2-4)
 
-**Continue.** [5.2.5 · Minimize data and control its use](05-minimize-data-and-control-its-use.md#minimize-data-and-control-its-use). Collect only fields with an explicit use and keep audit identifiers out of the model payload.
+**You’re ready to continue when you can distinguish a missing, invalid or duplicated value when checking quality** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.2.5 · Data Privacy, Security, and Governance](05-minimize-data-and-control-its-use.md#minimize-data-and-control-its-use). There you will limit a dataset to the fields needed for a declared use.
 
 <!-- learning-navigation: start 5.2.4 bottom -->
 

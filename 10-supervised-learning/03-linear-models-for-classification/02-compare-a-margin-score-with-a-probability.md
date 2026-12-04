@@ -1,16 +1,23 @@
 <!-- node-id: 10.3.2; role: section -->
 # Compare a margin score with a probability
+
+**By the end of this unit, you can tell whether a linear classifier returns a margin or a probability.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → [10.3 Linear Models for Classification](README.md#predict-an-event-before-choosing-an-action) → 10.3.2 Other Linear Classifiers
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10.3 · Linear Models for Classification](README.md#predict-an-event-before-choosing-an-action) introduces how to separate a classifier’s numerical score from its chosen action.
+
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare a margin score with a probability](#lesson-10-3-2-part-1) · [2. Compare a margin score with a probability](#lesson-10-3-2-part-2) · [3. Can a signed margin be displayed as a percentage directly?](#lesson-10-3-2-part-3) · [Practice and answers](#lesson-10-3-2-practice)
+[1. Compare a margin score with a probability](#lesson-10-3-2-part-1) · [2. Work it out · Tell whether a linear classifier returns a margin or a probability](#lesson-10-3-2-part-2) · [3. Model and app · Can a signed margin be displayed as a percentage directly?](#lesson-10-3-2-part-3) · [Practice and answers](#lesson-10-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-10-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 10.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 10.3.2 / Steps 1–3 · Compare a margin score with a probability</strong></p>
 
 <a id="lesson-10-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a signed margin be displayed as a percentage directly?
+A signed margin of −2 can indicate a side of the decision boundary. Can a signed margin be displayed as a percentage directly?
 
-A large signed margin means a point is farther from a decision boundary. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+A large signed margin means a point is farther from a decision boundary.
 
 <a id="lesson-10-3-2-step-2"></a>
 
@@ -59,11 +66,13 @@ The perceptron updates its linear rule after a classification mistake. It is an 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Use margins for separation or ranking. A percentage display requires a separately justified probability interpretation.
 
 <a id="lesson-10-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 10.3.2 / Steps 4–5 · Compare a margin score with a probability</strong></p>
+<p class="lesson-band"><strong>Section 10.3.2 / Steps 4–5 · Work it out · Tell whether a linear classifier returns a margin or a probability</strong></p>
 
 <a id="lesson-10-3-2-step-4"></a>
 
@@ -88,6 +97,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A signed margin of −2 can indicate a side of the decision boundary. Use this case to tell whether a linear classifier returns a margin or a probability.
+
+**Worked reasoning.** A probability cannot be negative. Check the output definition before adding a percent sign.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 11 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
 | Line 19 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -156,7 +173,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 10.3.2 / Steps 6–7 · Can a signed margin be displayed as a percentage directly?</strong></p>
+<p class="lesson-band"><strong>Section 10.3.2 / Steps 6–7 · Model and app · Can a signed margin be displayed as a percentage directly?</strong></p>
 
 <a id="lesson-10-3-2-step-6"></a>
 
@@ -199,6 +216,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -229,7 +248,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-3-2)
 
-**Continue.** [10.4 · Use stored examples as the prediction rule](../04-instance-based-learning/README.md#use-stored-examples-as-the-prediction-rule). A nearest-neighbor method needs earlier examples when serving. Evaluate its probabilities before accepting the additional storage requirement.
+**You’re ready to continue when you can tell whether a linear classifier returns a margin or a probability** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.4 · Instance-Based Learning](../04-instance-based-learning/README.md#use-stored-examples-as-the-prediction-rule). There you will calculate a neighbor-based prediction from stored examples.
 
 <!-- learning-navigation: start 10.3.2 bottom -->
 

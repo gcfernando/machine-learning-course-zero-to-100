@@ -18,6 +18,25 @@
 
 Extract the complete ZIP first. Open a terminal in the folder containing the course README. Use Python 3.12. The three environments below keep the core libraries separate from the optional inference-runtime dependencies. Creating them beside the extracted folder keeps the verification copy small.
 
+## Verify the beginner learning units
+
+From the repository root, run `python tools/seven_step_coverage.py --check`. The check matches each goal with its readiness statement, checks the three local navigation labels, locates the paper exercise before its worked answer, and verifies all seven step anchors. To rebuild and verify the offline pages, run `python tools/build_workbook.py`. The [coverage table](seven-step-coverage.md) records each first-read judgment.
+
+For the content check, compare the opening goal, the worked case in step 5 and the closing exercise. The [first-read review](beginner-readability-review.html) brings these together for each of the 579 units. Each goal and paper example were written against the unit’s actual closing task. The source checks verify their placement and links. The difficulty ratings are editorial judgments; understanding and transfer have not been independently measured with first-time learners.
+
+### Results of the beginner revision
+
+| Check | Executed result |
+|---|---|
+| Lesson examples | All 538 non-chapter Python examples ran. 537 matched the displayed output directly. The debugging lesson raised its expected error and the corrected program produced the expected result. |
+| Shared model | The training and evaluation program fitted on 96 synthetic calls. Separate groups of 96 supplied calibration, policy selection and final evaluation. The training-only preprocessing and customer-group checks passed. |
+| API | FastAPI accepted the valid and missing-count cases, handled an unfamiliar channel and rejected invalid fields. The separate loopback HTTP suite checked 18 prediction-parity cases, reload, rollback and 40 concurrent requests. |
+| Browser | Headless Edge followed a nested step link, opened the file-saving lesson’s optional backend explanation, reached its answer key, displayed four live form results and showed validation and connection-failure feedback. |
+| Worked values | The synthetic training records contain 88 measured counts. Their range is 0–5, median is 3 and inclusive quartiles are 1 and 4. A six-contact probe maps to 1.2 on the min–max ruler; nine crosses the outlier fence of 8.5. Both are valid counts. |
+| Coverage | All 579 checked units have one opening goal, a named practice and answer, a matching readiness statement, distinct local navigation labels and seven individually reachable steps. |
+
+Runtime for the checks was Python 3.12.10 on Windows. The source and navigation checks ran on the course inventory, and the integrity checks used a distribution copy with the manifest’s recorded line endings. The handful of live browser interactions supplement the automated link check. They do not measure whether a learner can complete all 579 exercises independently.
+
 ## Install the CPU dependencies
 
 | Environment | Packages |

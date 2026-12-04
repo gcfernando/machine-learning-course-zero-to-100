@@ -1,14 +1,21 @@
 <!-- node-id: 3.2; role: topic -->
 # Choose a summary that fits the question
+
+**By the end of this unit, you can compare the mean and median when a contact count is unusually large.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → 3.2 Descriptive Statistics
+
+**Build on the parent lesson.** [3 · Probability and Statistics](../README.md#probability-and-statistics) introduces how to distinguish a fraction observed in a few calls from a prediction for future calls.
+
+**Before you start.** A sample is the set of observations you have. A population is the larger group you want to say something about. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a summary that fits the question](#lesson-3-2-part-1) · [2. Choose a summary that fits the question](#lesson-3-2-part-2) · [3. Would making all eight blanks zero leave the meaning of the median intact?](#lesson-3-2-part-3) · [Practice and answers](#lesson-3-2-practice)
+[1. Choose a summary that fits the question](#lesson-3-2-part-1) · [2. Work it out · Compare the mean and median when a contact count is unusually large](#lesson-3-2-part-2) · [3. Model and app · Would making all eight blanks zero leave the meaning of the median intact?](#lesson-3-2-part-3) · [Practice and answers](#lesson-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 3.2 / Steps 1–3 · Choose a summary that fits the question</strong></p>
 
 <a id="lesson-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Would making all eight blanks zero leave the meaning of the median intact?
+For illustrative counts 1, 2 and 12, the middle count is 2. Would making all eight blanks zero leave the meaning of the median intact?
 
-Choose a summary only after deciding how to represent an unrecorded count. In the worked program, start with <code>times</code> at <code>[2, 2, 3, 4, 19]</code>. Follow that value to the result in step 5.
+Choose a summary only after deciding how to represent an unrecorded count.
 
 <a id="lesson-3-2-step-2"></a>
 
@@ -55,11 +62,13 @@ A bowl of five delivery times contains 2, 2, 3, 4 and 19 minutes. Most customers
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use observed counts to describe the sample. Generalizing to new callers also requires a reason the sample represents them.
+
 Use the median for a typical skewed count. Use a mean when the total expected workload across comparable calls matters.
 
 <a id="lesson-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 3.2 / Steps 4–5 · Choose a summary that fits the question</strong></p>
+<p class="lesson-band"><strong>Topic 3.2 / Steps 4–5 · Work it out · Compare the mean and median when a contact count is unusually large</strong></p>
 
 <a id="lesson-3-2-step-4"></a>
 
@@ -83,6 +92,12 @@ The first two count cells are empty. A recorded count of one appears on the thir
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For illustrative counts 1, 2 and 12, the middle count is 2. Use this case to compare the mean and median when a contact count is unusually large.
+
+**Worked reasoning.** Add all three and divide by three to get a mean of 5. Only the mean directly includes the full magnitude of 12.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -90,6 +105,8 @@ The first two count cells are empty. A recorded count of one appears on the thir
 | Line 2 · <code>times</code> | <code>[2, 2, 3, 4, 19]</code> |
 | Line 3 · <code>center</code> | <code>3</code> |
 | Terminal · final line | <code>17 1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 3.2 / Steps 6–7 · Would making all eight blanks zero leave the meaning of the median intact?</strong></p>
+<p class="lesson-band"><strong>Topic 3.2 / Steps 6–7 · Model and app · Would making all eight blanks zero leave the meaning of the median intact?</strong></p>
 
 <a id="lesson-3-2-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -212,7 +231,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-2)
 
-**Continue.** [3.3 · Infer from a sample](../03-inferential-statistics/README.md#infer-from-a-sample). Use interval estimates when the uncertainty of a group rate matters. Four hand-picked rows are useful for arithmetic but too small for a performance claim.
+**You’re ready to continue when you can compare the mean and median when a contact count is unusually large** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.3 · Inferential Statistics](../03-inferential-statistics/README.md#infer-from-a-sample). There you will explain what uncertainty remains when a population rate is estimated from a sample.
 
 <!-- learning-navigation: start 3.2 bottom -->
 

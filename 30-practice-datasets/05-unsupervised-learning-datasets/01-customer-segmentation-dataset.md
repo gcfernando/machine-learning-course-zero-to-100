@@ -1,14 +1,21 @@
 <!-- node-id: 30.5.1; role: section -->
 # Customer Segmentation Dataset
+
+**By the end of this unit, you can describe a customer segment using observed characteristics.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.5 Unsupervised Learning Datasets](README.md#unsupervised-learning-datasets) → 30.5.1 Customer Segmentation Dataset
+
+**Build on the parent lesson.** [30.5 · Unsupervised Learning Datasets](README.md#unsupervised-learning-datasets) introduces how to evaluate an unlabeled grouping without inventing target labels.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Customer Segmentation Dataset](#lesson-30-5-1-part-1) · [2. Customer Segmentation Dataset](#lesson-30-5-1-part-2) · [3. Can a contact-based cluster alone establish a difference in subscriptions?](#lesson-30-5-1-part-3) · [Practice and answers](#lesson-30-5-1-practice)
+[1. Customer Segmentation Dataset](#lesson-30-5-1-part-1) · [2. Work it out · Describe a customer segment using observed characteristics](#lesson-30-5-1-part-2) · [3. Model and app · Can a contact-based cluster alone establish a difference in subscriptions?](#lesson-30-5-1-part-3) · [Practice and answers](#lesson-30-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.5.1 / Steps 1–3 · Customer Segmentation Dataset</strong></p>
 
 <a id="lesson-30-5-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What happens if spending dominates the distance?
+Cluster 2 is an arbitrary name. What happens if spending dominates the distance?
 
-A cluster of customers with similar contacts may be useful for exploration. In the worked program, start with <code>spend_diff</code> at <code>100</code>. Follow that value to the result in step 5.
+A cluster of customers with similar contacts may be useful for exploration.
 
 <a id="lesson-30-5-1-step-2"></a>
 
@@ -55,11 +62,13 @@ For synthetic customer segments, annual spending and visit counts have different
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Interpret customer clusters through observed profiles and stability before assigning business names.
 
 <a id="lesson-30-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.5.1 / Steps 4–5 · Customer Segmentation Dataset</strong></p>
+<p class="lesson-band"><strong>Section 30.5.1 / Steps 4–5 · Work it out · Describe a customer segment using observed characteristics</strong></p>
 
 <a id="lesson-30-5-1-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. A spending difference of 100 and two visi
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Cluster 2 is an arbitrary name. Use this case to describe a customer segment using observed characteristics.
+
+**Worked reasoning.** Check the records and their measured behavior before describing it as loyal or using it to choose actions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. A spending difference of 100 and two visi
 | Line 1 · <code>spend_diff</code> | <code>100</code> |
 | Line 2 · <code>visit_diff</code> | <code>2</code> |
 | Terminal · final line | <code>1.414</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.5.1 / Steps 6–7 · Can a contact-based cluster alone establish a difference in subscriptions?</strong></p>
+<p class="lesson-band"><strong>Section 30.5.1 / Steps 6–7 · Model and app · Can a contact-based cluster alone establish a difference in subscriptions?</strong></p>
 
 <a id="lesson-30-5-1-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-5-1)
 
-**Continue.** [30.6 · Data Cleaning Practice Datasets](../06-data-cleaning-practice-datasets/README.md#data-cleaning-practice-datasets). Start with a raw file and reconcile each cleaning decision. This makes deliberate damage in a teaching dataset observable.
+**You’re ready to continue when you can describe a customer segment using observed characteristics** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.6 · Data Cleaning Practice Datasets](../06-data-cleaning-practice-datasets/README.md#data-cleaning-practice-datasets). There you will reconcile a cleaning exercise against the starting records and logged decisions.
 
 <!-- learning-navigation: start 30.5.1 bottom -->
 

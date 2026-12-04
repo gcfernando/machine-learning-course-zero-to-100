@@ -1,0 +1,2897 @@
+[
+  {
+    "id": "0",
+    "difficulty": "Approachable",
+    "reason": "An empty box and a measured zero provide an everyday distinction you can trace on paper."
+  },
+  {
+    "id": "0.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Match the call ID first and read the outcome in that row."
+  },
+  {
+    "id": "0.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Can you open a saved file but cannot start it? The next useful check is to run a one-line program from its folder. Model training can wait."
+  },
+  {
+    "id": "0.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A search over conversations needs the actual words and a way to identify their source."
+  },
+  {
+    "id": "0.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Repeated delivery of the same event deserves a separate audit entry."
+  },
+  {
+    "id": "0.5",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Reordering two intact records changes their display order while preserving their individual scores."
+  },
+  {
+    "id": "0.6",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. There are two marks among four boxes, so the recorded share is one half."
+  },
+  {
+    "id": "0.7",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Otherwise a score difference could come from either change."
+  },
+  {
+    "id": "1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Learning that replacement belongs to training."
+  },
+  {
+    "id": "1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Only the last entry raises it to two."
+  },
+  {
+    "id": "1.1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. A count was never recorded. Should its value be the number 0? Use Python’s None for missing information. The corresponding request value is null. A measured zero stays 0."
+  },
+  {
+    "id": "1.1.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Its addition leaves the sum unchanged, although reading and storing another value still takes work."
+  },
+  {
+    "id": "1.1.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A negative count should give a clear input error before scoring."
+  },
+  {
+    "id": "1.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Select the email rows from the table, extract the numerical outcomes, then plot them with labels."
+  },
+  {
+    "id": "1.2.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Swapping only the headings changes its meaning."
+  },
+  {
+    "id": "1.2.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. A new row number after filtering cannot identify the original event by itself."
+  },
+  {
+    "id": "1.2.3",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. You have two observations at the same input, showing different outcomes."
+  },
+  {
+    "id": "1.2.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Neither value should be learned from the new call."
+  },
+  {
+    "id": "1.2.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A second name for the original slip would behave differently because both names refer to the same storage."
+  },
+  {
+    "id": "1.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The text “null” would be a word rather than a missing value."
+  },
+  {
+    "id": "1.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Record that folder along with the command and Python version."
+  },
+  {
+    "id": "1.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare their content fingerprints separately for the data and the saved model."
+  },
+  {
+    "id": "1.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Count both events, sum the outcomes to one, and divide one by two."
+  },
+  {
+    "id": "1.3.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Each uses eight bytes, so the values use 24 bytes before array metadata or temporary copies."
+  },
+  {
+    "id": "1.3.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. That outcome is unknown at decision time and is outside the request contract."
+  },
+  {
+    "id": "2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. For an outcome of one the difference changes sign but its square is still one quarter."
+  },
+  {
+    "id": "2.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Calculate the count coordinate before multiplying entries by their matching weights."
+  },
+  {
+    "id": "2.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A matrix containing only model inputs leaves out the event ID and can contain repeated rows."
+  },
+  {
+    "id": "2.1.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. That is a restriction on the fitted pattern."
+  },
+  {
+    "id": "2.1.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. It cannot also carry the earlier-contact count."
+  },
+  {
+    "id": "2.1.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Their squared contributions add to one half."
+  },
+  {
+    "id": "2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Guessing one half makes each squared error one quarter."
+  },
+  {
+    "id": "2.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The upward slope tells you to step down."
+  },
+  {
+    "id": "2.2.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Keep the two slope components in that same order."
+  },
+  {
+    "id": "2.2.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The net change has the same size and the opposite sign."
+  },
+  {
+    "id": "2.2.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Differentiating its square doubles that residual, giving one before any averaging."
+  },
+  {
+    "id": "2.2.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Reversing only the numerator flips the sign."
+  },
+  {
+    "id": "2.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. At equal numbers of zeros and ones, would 0.2 and 0.8 give different total squared errors? Exchanging the guesses swaps the two kinds of error. Their totals match."
+  },
+  {
+    "id": "2.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If the permitted range ends at 0.8, the best allowed guess stops at 0.8."
+  },
+  {
+    "id": "2.3.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Subtracting −0.04 raises the guess by 0.04."
+  },
+  {
+    "id": "2.3.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Raise the cap above one half and the original optimum becomes available."
+  },
+  {
+    "id": "2.3.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. An input smaller than 0.1 in magnitude becomes zero."
+  },
+  {
+    "id": "2.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Naming one particular two-toss outcome takes two yes-or-no choices."
+  },
+  {
+    "id": "2.4.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Cross out email rows before counting positives and before counting the denominator."
+  },
+  {
+    "id": "2.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare their original numerical values before rounding the display."
+  },
+  {
+    "id": "2.5.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A finite score still corresponds mathematically to a positive probability even when numerical output displays zero."
+  },
+  {
+    "id": "3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Applying its fraction elsewhere needs an argument about how those calls were selected."
+  },
+  {
+    "id": "3.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Count one favorable ID and four possible IDs, giving one quarter."
+  },
+  {
+    "id": "3.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Use six phone calls as the denominator, even if the table also contains email."
+  },
+  {
+    "id": "3.1.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Their sum is one because the two categories exhaust the possibilities."
+  },
+  {
+    "id": "3.1.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. In the second the total number of arrivals can vary."
+  },
+  {
+    "id": "3.1.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A group with one yes among four calls has an average of one quarter."
+  },
+  {
+    "id": "3.1.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Giving both fractions equal weight would answer a different question."
+  },
+  {
+    "id": "3.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Only the mean directly includes the full magnitude of 12."
+  },
+  {
+    "id": "3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Describe the sampling process and the variation that another sample could produce."
+  },
+  {
+    "id": "3.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Changing how common each group is changes that combined estimate."
+  },
+  {
+    "id": "3.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The independence assumption matters."
+  },
+  {
+    "id": "3.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Define a unit and a denominator for each measure."
+  },
+  {
+    "id": "3.3.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Eight circles in ten runs give an observed coverage of 80% for those ten runs."
+  },
+  {
+    "id": "3.3.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Assign that person to a policy once so their calls do not mix the two treatments."
+  },
+  {
+    "id": "3.3.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Assignment and an observed response count different events."
+  },
+  {
+    "id": "3.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Starting at (1,1), one yes increments the first parameter and one no increments the second, giving (2,2)."
+  },
+  {
+    "id": "3.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. First consider how earlier contact history differs between the two groups."
+  },
+  {
+    "id": "3.5.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A model would need additional assumptions to fill the gap."
+  },
+  {
+    "id": "4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Score both on the same unused calls and count mistakes in the same way."
+  },
+  {
+    "id": "4.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Predicting a future subscription requires evidence from calls with known outcomes."
+  },
+  {
+    "id": "4.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Checking a prediction against the actual subscription now requires recovering the covered answer."
+  },
+  {
+    "id": "4.3",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. With cutoffs of 0.2 and 0.4 they can choose different actions while agreeing about the prediction."
+  },
+  {
+    "id": "4.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Reserve a fresh group for the final check."
+  },
+  {
+    "id": "4.4.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A classifier supplies candidate prediction rules."
+  },
+  {
+    "id": "4.4.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Good recall of the original answers gives no answer to this new test."
+  },
+  {
+    "id": "4.4.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Acceptance of a new value by software does not establish accuracy on that value."
+  },
+  {
+    "id": "4.4.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A nearest-neighbor method also needs the stored neighbors."
+  },
+  {
+    "id": "4.4.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Compare actions in the same cost units before choosing."
+  },
+  {
+    "id": "4.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A fresh unused evaluation is needed for an independent result."
+  },
+  {
+    "id": "4.5.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. The target can concern the following week, but input facts must be available before the decision."
+  },
+  {
+    "id": "5",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Leave that field out even if it is perfectly filled in the historical file."
+  },
+  {
+    "id": "5.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. State the decision time before selecting inputs."
+  },
+  {
+    "id": "5.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It needs the training fraction but no details about the next caller."
+  },
+  {
+    "id": "5.1.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. There are two prediction opportunities and one person."
+  },
+  {
+    "id": "5.1.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Count each mistake before multiplying by its own cost."
+  },
+  {
+    "id": "5.1.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Specify which elapsed time to measure, a numerical limit and what fraction of requests must meet it."
+  },
+  {
+    "id": "5.1.5",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Mark the event and its reporting date separately before deciding which rows can train a model."
+  },
+  {
+    "id": "5.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Preserve each call ID so records can be distinguished before deduplication."
+  },
+  {
+    "id": "5.2.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. One delivery is not necessarily one opportunity."
+  },
+  {
+    "id": "5.2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare a fingerprint of their contents and retain the version used for training so a later result can be reproduced."
+  },
+  {
+    "id": "5.2.3",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Record unresolved disagreements separately."
+  },
+  {
+    "id": "5.2.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. They need different handling."
+  },
+  {
+    "id": "5.2.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. First identify the actual purpose, permitted access and retention need."
+  },
+  {
+    "id": "5.2.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Keep the correction for later uses."
+  },
+  {
+    "id": "5.2.7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Agreement alone cannot repair an unclear definition."
+  },
+  {
+    "id": "5.2.8",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check the right-side key and reconcile repeated matches before counting calls."
+  },
+  {
+    "id": "6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. That gives you a question about uncertainty before fitting any model."
+  },
+  {
+    "id": "6.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. An overall total could hide a collection problem specific to one channel."
+  },
+  {
+    "id": "6.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Inspect the development records, record the rule, and leave the final group for its independent check."
+  },
+  {
+    "id": "6.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Averaging identifiers does not describe any call."
+  },
+  {
+    "id": "6.2.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Count category frequencies without inventing a distance between the names."
+  },
+  {
+    "id": "6.2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Preserve the difference before choosing a replacement."
+  },
+  {
+    "id": "6.3",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Zero is the most frequent value even though the arithmetic mean is positive."
+  },
+  {
+    "id": "6.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare their group sizes and earlier-contact histories before attributing the difference to channel."
+  },
+  {
+    "id": "6.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Reversing a rising series preserves its average but changes the pattern."
+  },
+  {
+    "id": "6.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check that the two tools received the same filtered rows before interpreting the bars."
+  },
+  {
+    "id": "7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A replay needs deduplication, a permitted blank can be retained, and an impossible count needs its own recorded disposition."
+  },
+  {
+    "id": "7.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. If one record actually contains 0 and the other has no value, keep those two source states distinct before fitting."
+  },
+  {
+    "id": "7.1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. A test based on truthiness can misclassify zero."
+  },
+  {
+    "id": "7.1.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. It cannot tell you the unrecorded counts themselves."
+  },
+  {
+    "id": "7.1.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare that loss with a documented training-fitted replacement."
+  },
+  {
+    "id": "7.1.3.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Check its channel and outcome before assuming the smaller sample represents the original group."
+  },
+  {
+    "id": "7.1.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The real call model learned its replacement of 3 from its own training rows."
+  },
+  {
+    "id": "7.1.3.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Choose neighbors using only permitted information available at the time."
+  },
+  {
+    "id": "7.1.3.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The two rows become distinguishable."
+  },
+  {
+    "id": "7.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Compare event identity and source history before removing a record simply because the customer matches."
+  },
+  {
+    "id": "7.2.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Keep one accepted event and record the replay."
+  },
+  {
+    "id": "7.2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It does not by itself establish identity."
+  },
+  {
+    "id": "7.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Preserve the originals and apply a declared normalization so later readers can trace the change."
+  },
+  {
+    "id": "7.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A standardized wrong date still gives the wrong day."
+  },
+  {
+    "id": "7.3.1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Keep an identifier as text if its leading zeros carry meaning."
+  },
+  {
+    "id": "7.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A guess could silently combine two real categories."
+  },
+  {
+    "id": "7.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Zero passes the lower bound and −1 fails it before any model calculation."
+  },
+  {
+    "id": "7.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check its meaning and source before editing it."
+  },
+  {
+    "id": "7.4.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A detector supplies the flag, while the domain evidence determines what to do."
+  },
+  {
+    "id": "7.4.1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. The larger gap identifies a value to inspect before deciding whether it is an error."
+  },
+  {
+    "id": "7.4.1.2",
+    "difficulty": "Needs guidance",
+    "reason": "Testing six and nine is straightforward once you know how to compute quartiles and the upper fence."
+  },
+  {
+    "id": "7.4.1.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A high count on a phone call can be unfamiliar as a pair even if each field alone is ordinary."
+  },
+  {
+    "id": "7.4.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Preserve the raw count when comparing these choices."
+  },
+  {
+    "id": "7.4.3",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. The mean becomes 2 while the median stays 2."
+  },
+  {
+    "id": "7.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Handle text categories separately."
+  },
+  {
+    "id": "7.5.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check the purpose of the text before removing words or changing case."
+  },
+  {
+    "id": "7.5.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Use an explicit mapping if the source defines “0” as false."
+  },
+  {
+    "id": "7.5.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Convert to one common time basis before subtracting timestamps."
+  },
+  {
+    "id": "7.5.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check whether the field is a measurement or an identifier before choosing storage."
+  },
+  {
+    "id": "7.5.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A speech task needs an actual recording with a matching event ID."
+  },
+  {
+    "id": "7.5.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check identity as well as file format."
+  },
+  {
+    "id": "7.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Keep final calls in their original proportions."
+  },
+  {
+    "id": "7.6.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. That one fraction cannot verify every individual probability."
+  },
+  {
+    "id": "8",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Put the prepared count in the first slot."
+  },
+  {
+    "id": "8.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Use indicators when that distinction matters."
+  },
+  {
+    "id": "8.1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Draw a box around the headings so the two positions retain their meaning."
+  },
+  {
+    "id": "8.1.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Assign ordered numbers only when the field supplies a meaningful ranking."
+  },
+  {
+    "id": "8.1.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Calculate training encodings without that row’s outcome."
+  },
+  {
+    "id": "8.1.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Use the fitted encoding policy."
+  },
+  {
+    "id": "8.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. On a ruler spanning five contacts it occupies two fifths of the range."
+  },
+  {
+    "id": "8.2.1",
+    "difficulty": "Approachable",
+    "reason": "One division on a known zero-to-five ruler explains why six can produce 1.2."
+  },
+  {
+    "id": "8.2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Use the actual fitted values for the course calculation."
+  },
+  {
+    "id": "8.2.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The first step is larger."
+  },
+  {
+    "id": "8.2.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Subtract first, then divide."
+  },
+  {
+    "id": "8.2.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The gap belongs to the fitted ruler, so it need not equal the original gap in contacts."
+  },
+  {
+    "id": "8.2.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare this with an ordinary ruler that continues past one."
+  },
+  {
+    "id": "8.2.7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. This operation depends on the other entry in the same row."
+  },
+  {
+    "id": "8.3",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. You cannot calculate a feature from the current call’s final duration at that time."
+  },
+  {
+    "id": "8.3.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Write the boundary rule before assigning counts."
+  },
+  {
+    "id": "8.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Multiply two by an email indicator of one to obtain two, or by zero to obtain zero for a non-email row."
+  },
+  {
+    "id": "8.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A call exactly after the decision cannot contribute to “earlier contacts.” Write the beginning and end of the lookback window and say whether each boundary is included."
+  },
+  {
+    "id": "8.3.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If it includes tomorrow’s call the feature is unavailable today."
+  },
+  {
+    "id": "8.3.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. End the counting window just before the third."
+  },
+  {
+    "id": "8.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Choose a rule that uses available fields and saved training parameters."
+  },
+  {
+    "id": "8.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A field that disappears under that test cannot be part of the serving inputs."
+  },
+  {
+    "id": "8.5.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check the representation before interpreting the statistic."
+  },
+  {
+    "id": "8.5.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Changing the split at the same time obscures the contribution of the extra feature."
+  },
+  {
+    "id": "8.5.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Relearn selection on each fold’s training rows."
+  },
+  {
+    "id": "8.5.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The difference measures sensitivity to breaking the association in that sample."
+  },
+  {
+    "id": "8.5.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It equals one raw contact only when the fitted deviation is exactly one contact."
+  },
+  {
+    "id": "8.5.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. It describes stability across those fits, without proving causation."
+  },
+  {
+    "id": "8.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Keep it outside the fit and transform it afterward using the training rule."
+  },
+  {
+    "id": "8.7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Save its fitted center and scale alongside the weights so incoming traffic cannot move its ruler."
+  },
+  {
+    "id": "8.7.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The fallback can change their values, but the model still needs its fitted number and order of inputs."
+  },
+  {
+    "id": "9",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. To simulate future new customers, place later customer groups after earlier groups and keep each pair on one side of the boundary."
+  },
+  {
+    "id": "9.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Use a different untouched group to report the performance of that fixed threshold."
+  },
+  {
+    "id": "9.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A test on that row cannot by itself show how the model handles a customer it has never encountered."
+  },
+  {
+    "id": "9.2.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. With a larger fixed denominator one changed prediction moves the fraction by less."
+  },
+  {
+    "id": "9.2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check both the label proportions and the sets of customer IDs."
+  },
+  {
+    "id": "9.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Rotate the held-out group so each customer is evaluated once."
+  },
+  {
+    "id": "9.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Stratification spreads the labels subject to grouping and sample-size constraints."
+  },
+  {
+    "id": "9.3.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Its label release time rules it out of that fit."
+  },
+  {
+    "id": "9.3.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Open it after the selection decision."
+  },
+  {
+    "id": "9.3.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. To support the latter, check both calendar time and customer identity."
+  },
+  {
+    "id": "9.3.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Holding out both calls tests a new person."
+  },
+  {
+    "id": "9.3.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Average within each person first to give each person equal weight."
+  },
+  {
+    "id": "9.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If it was added after the outcome, it cannot help a real pre-call decision."
+  },
+  {
+    "id": "9.4.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Sharing a customer can contaminate a split even if all fields are timely. Call duration can leak the future even if customer groups are disjoint. Check both boundaries."
+  },
+  {
+    "id": "9.4.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. If that changes your training median, the final row entered the fit and must be removed from it."
+  },
+  {
+    "id": "9.4.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Select them in their assigned groups before the final evaluation."
+  },
+  {
+    "id": "9.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Collect appropriately labeled later examples."
+  },
+  {
+    "id": "10",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It can estimate a chance while lacking evidence to distinguish the individuals."
+  },
+  {
+    "id": "10.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. The mean is the constant that minimizes their squared errors."
+  },
+  {
+    "id": "10.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Moving from one to two contacts adds two minutes, whatever fixed starting value the line uses."
+  },
+  {
+    "id": "10.2.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Each sum gives one, so the two columns together reproduce the constant column."
+  },
+  {
+    "id": "10.2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The squared term changes faster, giving a fitted curve a different shape."
+  },
+  {
+    "id": "10.2.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A smaller fitted coefficient alone does not establish a better model."
+  },
+  {
+    "id": "10.2.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The choice changes the influence of the larger miss."
+  },
+  {
+    "id": "10.2.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Write the required output and its unit before choosing a regression model."
+  },
+  {
+    "id": "10.2.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Subtract one more before displaying the estimated cost."
+  },
+  {
+    "id": "10.2.7",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The two parts answer different questions."
+  },
+  {
+    "id": "10.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Changing the threshold changes the action without refitting the probability model."
+  },
+  {
+    "id": "10.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare that probability with the declared policy cutoff."
+  },
+  {
+    "id": "10.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check the output definition before adding a percent sign."
+  },
+  {
+    "id": "10.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A different neighbor set could give a different estimate."
+  },
+  {
+    "id": "10.4.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Equal proximity alone cannot identify a certain outcome."
+  },
+  {
+    "id": "10.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Record these initial frequencies before comparing the feature evidence."
+  },
+  {
+    "id": "10.5.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Treating them as independent pieces of evidence can count one measurement twice."
+  },
+  {
+    "id": "10.5.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A shared spread forces both groups to use the same description of this variation."
+  },
+  {
+    "id": "10.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The scaler and penalty must be considered together."
+  },
+  {
+    "id": "10.7",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Count three takes the other branch."
+  },
+  {
+    "id": "10.8",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. One exclusive category could hide it."
+  },
+  {
+    "id": "10.8.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Keep their order, time windows and evaluation measures explicit before comparing models."
+  },
+  {
+    "id": "10.9",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check both against the declared acceptance conditions before choosing what to serve."
+  },
+  {
+    "id": "11",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Check that they predict the same event."
+  },
+  {
+    "id": "11.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. A majority tells you which side won, yet says nothing about whether the individual scores were near or far from their thresholds."
+  },
+  {
+    "id": "11.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Drawing individual calls instead would represent a different sampling assumption."
+  },
+  {
+    "id": "11.2.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. B remains available for an out-of-bag check."
+  },
+  {
+    "id": "11.2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Sometimes offering only other eligible features can lead trees to use different splits."
+  },
+  {
+    "id": "11.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A bagged fit starts from its sampled training records."
+  },
+  {
+    "id": "11.3.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. AdaBoost increases its weight relative to correctly classified cases for the next round."
+  },
+  {
+    "id": "11.3.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Subtract 0.4 from 1 to get a positive correction of 0.6 under squared error."
+  },
+  {
+    "id": "11.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Align the data, tuning budget and metric."
+  },
+  {
+    "id": "11.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Generate that training input from a fit excluding the call’s group."
+  },
+  {
+    "id": "11.4.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Check the call IDs before training the combining rule."
+  },
+  {
+    "id": "11.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare the measured change in held-out error with the measured response time under the same conditions."
+  },
+  {
+    "id": "12",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. To measure subscription prediction accuracy you would need the answers again."
+  },
+  {
+    "id": "12.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. A grouping based only on those inputs cannot distinguish them by their hidden subscription outcomes."
+  },
+  {
+    "id": "12.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If its cluster contains one and three, their new mean center is two."
+  },
+  {
+    "id": "12.1.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The smallest initial gap is between one and two, so that pair merges first under ordinary distance."
+  },
+  {
+    "id": "12.1.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Handling a new browser input still needs a defined rule."
+  },
+  {
+    "id": "12.1.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. They concern component identity, whereas the app’s probability concerns subscription."
+  },
+  {
+    "id": "12.1.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Calls from different channels grow farther apart."
+  },
+  {
+    "id": "12.1.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Test a subscription objective separately."
+  },
+  {
+    "id": "12.1.7",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Unequal prior component weights break that tie."
+  },
+  {
+    "id": "12.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. There is still no group label until a separate grouping rule is applied."
+  },
+  {
+    "id": "12.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Replacing the center with tomorrow’s mean changes its coordinate on yesterday’s learned map."
+  },
+  {
+    "id": "12.2.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A gap across the entire page need not preserve the original numerical distance."
+  },
+  {
+    "id": "12.2.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Compare reconstructed and original values column by column."
+  },
+  {
+    "id": "12.2.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If subscription outcomes guided its choice, fitting the projection already used labels."
+  },
+  {
+    "id": "12.2.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A centered principal-component projection also needs its training center and fitted directions."
+  },
+  {
+    "id": "12.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The alert alone cannot establish that the call record is incorrect."
+  },
+  {
+    "id": "12.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. An unusually high first reading beside a low second reading may be more surprising than two jointly high readings."
+  },
+  {
+    "id": "12.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Freeze the reference fit first and score the candidate afterward."
+  },
+  {
+    "id": "12.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. You still need evidence about unflagged records to say how many anomalies were missed."
+  },
+  {
+    "id": "12.3.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Comparing all alerts rewards or penalizes different workloads."
+  },
+  {
+    "id": "12.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Reversing the rule changes the denominator."
+  },
+  {
+    "id": "12.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The interval width is part of the calculation."
+  },
+  {
+    "id": "12.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Flagging a rare pattern calls for anomaly detection."
+  },
+  {
+    "id": "13",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Mark which were hidden and keep the held-out true outcomes separate from any guessed labels."
+  },
+  {
+    "id": "13.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It cannot serve as independent evidence that the prediction was correct."
+  },
+  {
+    "id": "13.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Copying a neighbor’s label is therefore an assumption, even when the input distance is zero."
+  },
+  {
+    "id": "13.1.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Preserve that uncertainty instead of treating either as verified."
+  },
+  {
+    "id": "13.1.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Test the assumption before requiring identical predictions."
+  },
+  {
+    "id": "13.1.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Use held-out measured durations to judge prediction quality."
+  },
+  {
+    "id": "13.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The original channel supplies the answer without using the later subscription outcome."
+  },
+  {
+    "id": "13.2.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Covering a genuinely unknown value gives no reference for this check."
+  },
+  {
+    "id": "13.2.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Two edits of the same call may change that information."
+  },
+  {
+    "id": "13.2.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Freeze the encoder and fit only the small evaluation model."
+  },
+  {
+    "id": "13.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Until the reviewer supplies a verified answer, keep its label missing."
+  },
+  {
+    "id": "13.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Reversing the order leaks the answer."
+  },
+  {
+    "id": "13.3.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Giving every call equal weight assigns the sites one quarter and three quarters respectively."
+  },
+  {
+    "id": "13.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Change only the order from shuffled to easy-first, then compare on the same held-out calls."
+  },
+  {
+    "id": "14",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Squaring these misses preserves the improvement."
+  },
+  {
+    "id": "14.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If missing a subscription costs more, give that type of error its declared cost before adding losses."
+  },
+  {
+    "id": "14.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Squaring first gives an average of eight squared minutes."
+  },
+  {
+    "id": "14.1.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The contribution is 0.09, computed before any yes-or-no action is chosen."
+  },
+  {
+    "id": "14.1.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Their errors as probability estimates can differ."
+  },
+  {
+    "id": "14.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The direction is downhill for a sufficiently small step."
+  },
+  {
+    "id": "14.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A batch calculation uses the original weight for both."
+  },
+  {
+    "id": "14.2.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Check the convention before applying the velocity to a weight."
+  },
+  {
+    "id": "14.2.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The second pass uses 0.2 and the third uses 0.1."
+  },
+  {
+    "id": "14.2.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Use −1 for the clipped signal and keep −5 in the diagnostic record to explain what happened."
+  },
+  {
+    "id": "14.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Both restrict fitting but act on different model properties."
+  },
+  {
+    "id": "14.3.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Direct decay of a weight follows its separate decay rule."
+  },
+  {
+    "id": "14.3.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A lowest-validation-loss rule keeps the second checkpoint, even if training loss kept falling afterward."
+  },
+  {
+    "id": "14.3.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Compare their errors on the same development calls to test whether that limit helped."
+  },
+  {
+    "id": "14.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Testing each on four folds takes 24 fits before any final refit."
+  },
+  {
+    "id": "14.4.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Keep the final test outside the choice."
+  },
+  {
+    "id": "14.4.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. This explores different orders of magnitude without crowding the entire budget around large values."
+  },
+  {
+    "id": "14.4.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Save those choices with the winning settings."
+  },
+  {
+    "id": "14.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The latest weights need not be the selected ones."
+  },
+  {
+    "id": "14.5.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Their difference divided by 0.02 gives two, matching the slope at one."
+  },
+  {
+    "id": "15",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Identical actions then give identical action counts, even when the probabilities differ in quality."
+  },
+  {
+    "id": "15.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A recommended call without a subscription belongs in the false-positive box."
+  },
+  {
+    "id": "15.1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Precision is 3/4 and recall is 3/5."
+  },
+  {
+    "id": "15.1.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The ordering used for a ranking measure remains the same."
+  },
+  {
+    "id": "15.1.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare the observed fraction and the group size before drawing a conclusion."
+  },
+  {
+    "id": "15.1.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A score just below 0.3 does not."
+  },
+  {
+    "id": "15.1.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Fit the probability mapping first, then select the cutoff using the separate policy group."
+  },
+  {
+    "id": "15.1.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. State which cases contribute to any reported error."
+  },
+  {
+    "id": "15.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Its absolute error is two minutes and its squared error is four squared minutes."
+  },
+  {
+    "id": "15.2.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A ratio that divides by their total squared deviation needs special handling."
+  },
+  {
+    "id": "15.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Write the expected answer type before selecting a metric."
+  },
+  {
+    "id": "15.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Predicting one misses by three steps, even though both are incorrect categories."
+  },
+  {
+    "id": "15.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Two such points with ten and a thousand cases have very different amounts of supporting evidence."
+  },
+  {
+    "id": "15.5",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Compute error separately for marked and unmarked calls, then compare their sizes and uncertainty."
+  },
+  {
+    "id": "15.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Specify the required response time and how to compare accuracy before inspecting the final test result."
+  },
+  {
+    "id": "15.6.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Use a separate development group to choose it."
+  },
+  {
+    "id": "15.6.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. When resampling a customer, carry both models’ entries for all of that customer’s calls together."
+  },
+  {
+    "id": "15.6.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A count of correct actions alone cannot distinguish their likelihoods or complexity penalties."
+  },
+  {
+    "id": "15.6.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A negative difference favors the candidate when lower loss is better."
+  },
+  {
+    "id": "15.7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Test acceptance and the appropriate response separately from any claim about prediction accuracy."
+  },
+  {
+    "id": "15.8",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A controlled comparison can test what changes when a different action policy is actually used."
+  },
+  {
+    "id": "15.8.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Success among contacted people cannot by itself fill in those missing outcomes."
+  },
+  {
+    "id": "16",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It does not show what would happen if someone intervened in a customer’s life."
+  },
+  {
+    "id": "16.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. To explain the action, record the score and the cutoff applied."
+  },
+  {
+    "id": "16.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Interpret the coefficient on its fitted scale."
+  },
+  {
+    "id": "16.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Report how you shuffled before interpreting a change in error."
+  },
+  {
+    "id": "16.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. State the baseline before comparing contributions."
+  },
+  {
+    "id": "16.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. On that same output scale, contributions claimed to be additive should sum to 0.15."
+  },
+  {
+    "id": "16.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A model sensitivity check can vary that field, but an actionable recommendation needs a feasible change."
+  },
+  {
+    "id": "16.6.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Changing two together makes disagreement harder to locate."
+  },
+  {
+    "id": "17",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Name who can recover the original record, judge the correction and tell the caller what happened."
+  },
+  {
+    "id": "17.1",
+    "difficulty": "Approachable",
+    "reason": "A disputed count gives the reviewer a concrete record to check and a person to contact."
+  },
+  {
+    "id": "17.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Identify the eligible group members first."
+  },
+  {
+    "id": "17.2.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. A later model cannot evaluate everyone else using outcomes that were never collected."
+  },
+  {
+    "id": "17.2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. False-positive rate uses actual negatives as its denominator instead."
+  },
+  {
+    "id": "17.2.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A smaller gap in one measure does not describe the whole intervention."
+  },
+  {
+    "id": "17.2.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Showing the denominators reveals how little evidence the first group supplies."
+  },
+  {
+    "id": "17.2.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A visible review button alone does not demonstrate that the process works."
+  },
+  {
+    "id": "17.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Track the mechanism, privacy assumptions and cumulative privacy accounting, even if raw rows never appear."
+  },
+  {
+    "id": "17.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If the bytes differ, stop that load and retain the documented failure for review."
+  },
+  {
+    "id": "17.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The other two cases still require a defined response."
+  },
+  {
+    "id": "18",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Extra layers cannot reveal information absent from those inputs."
+  },
+  {
+    "id": "18.1",
+    "difficulty": "Needs guidance",
+    "reason": "The weighted sum can be calculated by hand, but the activation and the model input scale add new ideas."
+  },
+  {
+    "id": "18.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A following rule that doubles its input and adds one now returns one."
+  },
+  {
+    "id": "18.1.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Their output ranges make them useful for different purposes."
+  },
+  {
+    "id": "18.1.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. For nonlinear stages, use each stage’s local slope at the current value."
+  },
+  {
+    "id": "18.1.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If the loss already applies that transformation, pass the raw score to it once."
+  },
+  {
+    "id": "18.1.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. With a step size of 0.1, subtract 0.4 to predict the updated weight of 1.6."
+  },
+  {
+    "id": "18.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The resulting array has two rows and three columns, containing six numbers in total."
+  },
+  {
+    "id": "18.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Plot its loss on untouched development calls at the same checkpoints before interpreting a falling training curve."
+  },
+  {
+    "id": "18.3.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Initial weight sizes affect whether the total stays in a useful numerical range."
+  },
+  {
+    "id": "18.3.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Working across a row combines different features of one call."
+  },
+  {
+    "id": "18.3.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. For a standard repeatability check, switch to evaluation mode and use the same prepared request twice."
+  },
+  {
+    "id": "18.3.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Add their totals two and twelve, then divide by four to get 3.5."
+  },
+  {
+    "id": "18.3.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If their training loss cannot fall, inspect labels, shapes and updates before scaling the experiment."
+  },
+  {
+    "id": "18.3.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Starting halfway through could miss a preprocessing error."
+  },
+  {
+    "id": "18.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The outputs three and one describe two local changes."
+  },
+  {
+    "id": "18.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Reversing the sequence makes the model read a different history even though the same two events remain."
+  },
+  {
+    "id": "18.5.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Time steps and state width play different roles."
+  },
+  {
+    "id": "18.5.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A representation used for that decision may combine only information available through that position."
+  },
+  {
+    "id": "18.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A good count reconstruction can coexist with a lost channel, so report errors by field."
+  },
+  {
+    "id": "18.7",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Reconstruct the earlier graph before aggregating neighbors."
+  },
+  {
+    "id": "18.7.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Trace how and when every edge was created."
+  },
+  {
+    "id": "18.8",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The head may change; a frozen parameter should keep its value."
+  },
+  {
+    "id": "18.9",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A learned embedding gives categories adjustable coordinates whose meaning comes from training evidence."
+  },
+  {
+    "id": "19",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Counting Thursday as its occurrence would turn reporting delays into an apparent change in demand."
+  },
+  {
+    "id": "19.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Plot the first as zero and flag the second as unknown until its coverage is established."
+  },
+  {
+    "id": "19.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Write down which rule produced each number."
+  },
+  {
+    "id": "19.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A forecasting equation must specify which it uses."
+  },
+  {
+    "id": "19.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A weekly total using Friday evening’s calls cannot be known at that origin."
+  },
+  {
+    "id": "19.3.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A Thursday backtest must treat that label as unavailable, even though it appears in the finished CSV."
+  },
+  {
+    "id": "19.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Split by the evaluation date and inspect window endpoints before allowing them into fitting."
+  },
+  {
+    "id": "19.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Pair forecasts made at the same origin for the same future time."
+  },
+  {
+    "id": "19.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If the events were spread over a week, the release spike describes logging, not necessarily demand."
+  },
+  {
+    "id": "19.7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Without the origin you cannot reproduce which observations the forecaster could see."
+  },
+  {
+    "id": "20",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. To classify a message, obtain the text and a reference label for that message."
+  },
+  {
+    "id": "20.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Dropping “not” would make their remaining words identical and erase a critical difference."
+  },
+  {
+    "id": "20.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Apply the saved unknown-word policy when it arrives."
+  },
+  {
+    "id": "20.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Check the baseline predictions on this pair before attributing an improvement to a more complex model."
+  },
+  {
+    "id": "20.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Cover everything after “will” in “will call tomorrow.” A model predicting the next word at that point can use the prefix, but cannot peek at the hidden suffix."
+  },
+  {
+    "id": "20.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A single subscription probability cannot tell the client where a name begins or ends."
+  },
+  {
+    "id": "20.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The reference is “West Street” and the prediction is “Street.” An exact-span match fails because the start differs, even though one word matches."
+  },
+  {
+    "id": "20.6.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Assign them to the same split before scoring performance on unseen messages."
+  },
+  {
+    "id": "20.7",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A channel label alone contains neither measurement."
+  },
+  {
+    "id": "20.8",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Save the tokenizer, vocabulary and configuration used for fitting."
+  },
+  {
+    "id": "21",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The existing call form supplies a count and a channel, neither of which holds the picture."
+  },
+  {
+    "id": "21.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. A single-channel image of the same size has six."
+  },
+  {
+    "id": "21.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. An unchanged left-hand label now points to the wrong place."
+  },
+  {
+    "id": "21.2.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Keep color if their distinction determines the answer."
+  },
+  {
+    "id": "21.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Asking “what is in this picture?” may need one label. Asking “where?” needs a location. Asking “which pixels?” needs a mask covering the corresponding positions."
+  },
+  {
+    "id": "21.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Try new labeled images with varied brightness and backgrounds to see if the intended pattern transfers."
+  },
+  {
+    "id": "21.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Intersection over union is two fourths."
+  },
+  {
+    "id": "21.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Give their pixels different instance identifiers when the task requires counting or separating them."
+  },
+  {
+    "id": "21.3.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. For two nonzero offsets, square both, add, then take the square root."
+  },
+  {
+    "id": "21.3.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Keep the scene together before using overlap scores to judge performance on new scenes."
+  },
+  {
+    "id": "21.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Decide what time resolution the task requires."
+  },
+  {
+    "id": "21.4.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Under a common translation assumption, the object moves about three pixels relative to the background."
+  },
+  {
+    "id": "21.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A useful pairing score should distinguish the matches across a suitable set of such cases."
+  },
+  {
+    "id": "21.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Apply the same division to a new white pixel before comparing outputs."
+  },
+  {
+    "id": "22",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Keep exposure information with any response."
+  },
+  {
+    "id": "22.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Missing both does not tell you what the person would have preferred."
+  },
+  {
+    "id": "22.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A history-only method lacks that item’s observed interactions."
+  },
+  {
+    "id": "22.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. On this score the first item ranks higher."
+  },
+  {
+    "id": "22.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Measure missing relevant candidates before tuning the ranker."
+  },
+  {
+    "id": "22.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. An item-level click score alone does not evaluate that ordering."
+  },
+  {
+    "id": "22.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Recall at four is three sixths."
+  },
+  {
+    "id": "22.6.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. An item with eight clicks in eighty displays has a lower click rate than one with four clicks in ten displays, even though it has more total clicks."
+  },
+  {
+    "id": "22.7",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Estimating the effect of recommending it requires additional evidence or assumptions."
+  },
+  {
+    "id": "23",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The scorer is the source for that particular prediction."
+  },
+  {
+    "id": "23.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. To test real predictions, compare them with outcomes from the relevant users and time period."
+  },
+  {
+    "id": "23.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Read the actual response or approved model record before naming that version."
+  },
+  {
+    "id": "23.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. After the prefix “will,” the next observed token is “call.” Slide the boundary one place to make the next training example."
+  },
+  {
+    "id": "23.2.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Parse its structure, then compare its fields against the verified response."
+  },
+  {
+    "id": "23.2.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Match the probability, action and version against the same source response in both."
+  },
+  {
+    "id": "23.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Keeping the current version in a retrieved record avoids teaching a language model a new version string each time."
+  },
+  {
+    "id": "23.3.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Then compare the generated numbers and action with the original fields."
+  },
+  {
+    "id": "23.3.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A version number that changes each release is better read from the current service record."
+  },
+  {
+    "id": "23.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Use the live result for this prediction and flag outdated documentation before citing it as current."
+  },
+  {
+    "id": "23.3.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. It has no reason to change a model or edit the caller’s history."
+  },
+  {
+    "id": "23.3.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A correct filename with a value that does not appear there fails the evidence check."
+  },
+  {
+    "id": "23.3.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Check permission and argument shape before calling it, then compare the returned fields with the documented result."
+  },
+  {
+    "id": "23.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. To answer what was said you need a correctly linked recording or transcript and an appropriate model input."
+  },
+  {
+    "id": "23.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If the response says skip and the text says contact, the explanation fails a factual requirement however fluent it sounds."
+  },
+  {
+    "id": "23.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Tally coverage of rare categories separately from surface variation."
+  },
+  {
+    "id": "23.6.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Converting that ranking into probabilities requires normalization over the possible candidates."
+  },
+  {
+    "id": "23.7",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A change in the wording can originate in any of these components."
+  },
+  {
+    "id": "23.8",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Keep the event and seven-day window visible in the sentence."
+  },
+  {
+    "id": "24",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It cannot directly show what would have happened to that same customer under the other action."
+  },
+  {
+    "id": "24.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A later observed subscription can contribute to a reward under a declared rule."
+  },
+  {
+    "id": "24.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. At a discount of one half, the two-step return is one plus three, or four."
+  },
+  {
+    "id": "24.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. With discount one half, its one-step lookahead value is two plus two."
+  },
+  {
+    "id": "24.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. These observations can form a learning target even when no complete transition table is known."
+  },
+  {
+    "id": "24.4.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The updated value is two."
+  },
+  {
+    "id": "24.4.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. In a basic policy-gradient update its positive advantage favors that action in similar states."
+  },
+  {
+    "id": "24.4.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Its assessment provides a learning signal to the actor."
+  },
+  {
+    "id": "24.4.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Agreement on arithmetic and good policy performance answer different questions."
+  },
+  {
+    "id": "24.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Check its predictions against independent observations before trusting the policy."
+  },
+  {
+    "id": "24.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If email today and a phone call tomorrow precede a subscription, a final reward alone does not say which action contributed how much."
+  },
+  {
+    "id": "24.6.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A zero logging probability provides no example for that candidate action."
+  },
+  {
+    "id": "24.7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. An interactive environment must define what follows each allowed action."
+  },
+  {
+    "id": "25",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A correct answer arriving after the call cannot guide that call."
+  },
+  {
+    "id": "25.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. An API can return both results so a caller can distinguish a model change from a policy change."
+  },
+  {
+    "id": "25.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Include the relevant version and policy in the cache identity or invalidate stale entries."
+  },
+  {
+    "id": "25.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A replay at hour three must leave it out, even though its event timestamp is earlier."
+  },
+  {
+    "id": "25.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Then a team can count the numerator and denominator consistently."
+  },
+  {
+    "id": "25.4.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Its ideal rate is ten per second before queueing, retries or other overhead."
+  },
+  {
+    "id": "25.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A single contact flag cannot express which item comes second."
+  },
+  {
+    "id": "26",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Restoring it without its feature order, preprocessing and compatible service can change the result."
+  },
+  {
+    "id": "26.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Resolve that version to an approved artifact fingerprint before claiming you can reproduce the prediction."
+  },
+  {
+    "id": "26.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Under frozen preprocessing and a deterministic scorer the two blank results should agree."
+  },
+  {
+    "id": "26.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Put the split before it and fit only within the training portion of each run."
+  },
+  {
+    "id": "26.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Record the input fingerprint, code, environment and settings as well."
+  },
+  {
+    "id": "26.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Writing a candidate is distinct from activating it."
+  },
+  {
+    "id": "26.4.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Use an explicit compatible translation or reject the incompatible version clearly before scoring."
+  },
+  {
+    "id": "26.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Confirm artifact identity and expected response fields before changing the active release."
+  },
+  {
+    "id": "26.5.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. After recovery, check both the reported version and the repeated score."
+  },
+  {
+    "id": "26.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A startup check should report the missing artifact before the service claims readiness."
+  },
+  {
+    "id": "26.7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The same saved probability can now give a different action."
+  },
+  {
+    "id": "27",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Clear the first result and display the second request’s failure so the old estimate cannot be mistaken for a new one."
+  },
+  {
+    "id": "27.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Match the method to when the final input becomes available."
+  },
+  {
+    "id": "27.1.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Reconcile by event ID and version rather than by raw attempt count."
+  },
+  {
+    "id": "27.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Restoring the coefficients alone cannot resolve the ambiguity."
+  },
+  {
+    "id": "27.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The validator should reject that extra field before the scorer receives it."
+  },
+  {
+    "id": "27.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Check those before routing a real request to it."
+  },
+  {
+    "id": "27.5",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Compare size, measured latency and outputs on the same inputs using the intended hardware."
+  },
+  {
+    "id": "27.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The active version supplies the user’s displayed recommendation."
+  },
+  {
+    "id": "27.7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Treat fitted state as read-only throughout both predictions."
+  },
+  {
+    "id": "27.7.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Show the failure rather than reusing an unrelated old result."
+  },
+  {
+    "id": "28",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The seven-day subscription label cannot be scored until its observation window and reporting process permit it."
+  },
+  {
+    "id": "28.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. An error computed from those two is provisional for the larger group."
+  },
+  {
+    "id": "28.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Before the outcome arrives there is no observed error for that call."
+  },
+  {
+    "id": "28.1.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare source records and collection rules before changing the model."
+  },
+  {
+    "id": "28.1.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The observed success fraction is eighteen twentieths."
+  },
+  {
+    "id": "28.1.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Use the event-level identifier and check uniqueness."
+  },
+  {
+    "id": "28.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Record window lengths, group sizes and the reference population before interpreting a drift statistic."
+  },
+  {
+    "id": "28.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. This can distinguish a source spelling change from a change in users."
+  },
+  {
+    "id": "28.3.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Do not silently fill the remaining labels with zeros."
+  },
+  {
+    "id": "28.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Replay the contract tests as well as the evaluation metric before promotion."
+  },
+  {
+    "id": "28.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Show the numerator, denominator and observation window so the reader can distinguish new evidence from a changed model."
+  },
+  {
+    "id": "28.6",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Using a different metric label for every customer creates a separate series per person and makes the aggregate hard to use."
+  },
+  {
+    "id": "29",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Attaching scores by arrival order can swap their actions."
+  },
+  {
+    "id": "29.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Divide eighteen by six to get a pooled mean of three."
+  },
+  {
+    "id": "29.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Their combined mean is (2 + 18) / 4 = 5."
+  },
+  {
+    "id": "29.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Replicas, gradients and optimizer state add separate costs."
+  },
+  {
+    "id": "29.2.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. After an interruption check that record before accepting the same update again."
+  },
+  {
+    "id": "29.2.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Canceling trials based on final labels would still leak evaluation information even though the trials run on different machines."
+  },
+  {
+    "id": "29.2.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Restoring only the weights can produce a different next update."
+  },
+  {
+    "id": "29.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Individual callers may also wait for the batch to fill."
+  },
+  {
+    "id": "29.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Failed attempts can consume cost without increasing that denominator."
+  },
+  {
+    "id": "30",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Matching column names alone cannot align different tasks."
+  },
+  {
+    "id": "30.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Reporting both counts explains why a random row split may reuse a person."
+  },
+  {
+    "id": "30.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. For the shared data write “subscribes within seven days” and “fictional calls.” Those two statements prevent confusing the intended target with real-world performance."
+  },
+  {
+    "id": "30.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It finds none of the positives, giving zero positive recall."
+  },
+  {
+    "id": "30.2.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Hide it when recreating the earlier passenger decision, just as you hide the eventual call duration."
+  },
+  {
+    "id": "30.2.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Reestablish the target, costs and evaluation population before choosing a cutoff for the calls."
+  },
+  {
+    "id": "30.2.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A model trained to use it may look accurate on a historical file while lacking that input when the operator needs a score."
+  },
+  {
+    "id": "30.2.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It supplies no independent evidence that a system works for a different patient population or clinical use."
+  },
+  {
+    "id": "30.2.5",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Tabulate the reference and predicted species so the reader can see which classes are confused."
+  },
+  {
+    "id": "30.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Read the target definition before interpreting the size of that error."
+  },
+  {
+    "id": "30.3.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Record currency and period before comparing annual entries."
+  },
+  {
+    "id": "30.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Reconstruct the information known at the valuation date."
+  },
+  {
+    "id": "30.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare models on the same benchmark before attributing an error difference to the model."
+  },
+  {
+    "id": "30.3.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A distance in rating levels preserves information lost in a simple correct-or-incorrect count."
+  },
+  {
+    "id": "30.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Assign the original and all copies to one partition before checking generalization."
+  },
+  {
+    "id": "30.4.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Reading it column by column at prediction rearranges its pixels even when the vector length matches."
+  },
+  {
+    "id": "30.4.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Read the saved label map before displaying a name."
+  },
+  {
+    "id": "30.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. There is no verified class accuracy without class labels."
+  },
+  {
+    "id": "30.5.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Check the records and their measured behavior before describing it as loyal or using it to choose actions."
+  },
+  {
+    "id": "30.6",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The categories should account for all ten if each input receives exactly one disposition."
+  },
+  {
+    "id": "30.6.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Keep that meaning when storing a numerical representation instead of silently turning it into an exact observation."
+  },
+  {
+    "id": "30.7",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Define the new data contract first."
+  },
+  {
+    "id": "31",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Another learner can now locate the steps that produced the example."
+  },
+  {
+    "id": "31.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Compare the returned probability with the browser display."
+  },
+  {
+    "id": "31.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Score both on the same held-out calls before deciding whether the extra complexity helped."
+  },
+  {
+    "id": "31.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Test expected load, failure handling, monitoring and recovery under the intended environment before claiming operational readiness."
+  },
+  {
+    "id": "31.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A subscription label cannot evaluate that new task."
+  },
+  {
+    "id": "31.5",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Name the metric, comparison baseline, evaluation population and a case where the model struggled."
+  },
+  {
+    "id": "31.5.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Attach the input version, run command and output record so the claim can be checked."
+  },
+  {
+    "id": "32",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If it displays 33%, read that as an estimated chance for the stated event, not a promise about this caller."
+  },
+  {
+    "id": "32.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. On the computer that combination is the path."
+  },
+  {
+    "id": "32.1.1",
+    "difficulty": "Approachable",
+    "reason": "The filename, extension and printed sentence are visible checks you can perform in an editor and terminal."
+  },
+  {
+    "id": "32.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Check the interpreter command and version in the same terminal where you will run the lesson."
+  },
+  {
+    "id": "32.2.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Check the current folder and the exact filename before reinstalling anything."
+  },
+  {
+    "id": "32.3",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Check equality explicitly."
+  },
+  {
+    "id": "32.3.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Follow the same comparison for the demo’s own cutoff."
+  },
+  {
+    "id": "32.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If you compare cutoffs against past labeled cases, those examples help choose the rule."
+  },
+  {
+    "id": "32.4",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Trace the comparison with the cutoff before revisiting how files are saved."
+  },
+  {
+    "id": "32.4.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Practice turning one half into 50% before changing the model or the Python installation."
+  },
+  {
+    "id": "33",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Neither number establishes what will happen on the next four calls."
+  },
+  {
+    "id": "33.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Make a tally per row for events, per yes for positives, and once per new name for customers."
+  },
+  {
+    "id": "33.1.st01",
+    "difficulty": "Approachable",
+    "reason": "Marking two percentages on a line makes the sign and size of the change visible."
+  },
+  {
+    "id": "33.1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. They cannot be put into a field counting earlier calls."
+  },
+  {
+    "id": "33.1.1.1",
+    "difficulty": "Approachable",
+    "reason": "The same four tally marks let you count calls, subscriptions and customers without introducing another dataset."
+  },
+  {
+    "id": "33.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A percentage alone cannot tell you which request produced it."
+  },
+  {
+    "id": "33.2.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Drawing a line does not change the app’s actual policy."
+  },
+  {
+    "id": "33.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The sum counts positives, not rows."
+  },
+  {
+    "id": "33.3.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Divide by the three observed opportunities to get a positive share of two thirds."
+  },
+  {
+    "id": "33.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Move seven steps and you return to that same mark and the same coordinate pair."
+  },
+  {
+    "id": "33.4.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If the period doubles, the time to that peak doubles as well."
+  },
+  {
+    "id": "33.5",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It does not show that every model version or every possible request gives that number."
+  },
+  {
+    "id": "33.5.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Changing the fitted scaler creates a new case to check."
+  },
+  {
+    "id": "34",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It is one number, not a pair of endpoints describing the uncertainty of an estimated performance metric."
+  },
+  {
+    "id": "34.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Compare this with one under the stated assumptions."
+  },
+  {
+    "id": "34.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Each needs its own meaning on a screen."
+  },
+  {
+    "id": "34.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A prediction distribution can distinguish them."
+  },
+  {
+    "id": "34.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Uncertainty about the line itself adds a second source of variation."
+  },
+  {
+    "id": "34.2.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The chosen relationship is a modeling assumption."
+  },
+  {
+    "id": "34.2.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A partially pooled estimate also uses evidence about other groups, reducing dependence on this single outcome."
+  },
+  {
+    "id": "34.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. To interpret it as the effect of an intervention requires additional design or assumptions."
+  },
+  {
+    "id": "34.3.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If the chance of email is one half and the chance of yes given email is one quarter, the joint chance of email and yes is one eighth."
+  },
+  {
+    "id": "34.4",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Inspect coverage on relevant held-out cases before treating their agreement as evidence of low error."
+  },
+  {
+    "id": "34.4.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Those errors supply the interval width under the method’s sampling assumptions."
+  },
+  {
+    "id": "34.4.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If one group varies much more, a constant-noise assumption may give misleading interval widths."
+  },
+  {
+    "id": "34.4.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The set does not rank them or assign each probability one half."
+  },
+  {
+    "id": "35",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. It does not say on which day the subscription occurred."
+  },
+  {
+    "id": "35.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Their later outcome remains unknown."
+  },
+  {
+    "id": "35.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Include only people still under observation and event-free just before that time."
+  },
+  {
+    "id": "35.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A binary flag alone cannot reconstruct every risk set."
+  },
+  {
+    "id": "35.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Three of the four survive that step, so multiply the preceding survival estimate by three quarters."
+  },
+  {
+    "id": "35.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. One last seen working on day two supplies no confirmed day-seven status."
+  },
+  {
+    "id": "35.3.1",
+    "difficulty": "Hard",
+    "reason": "You must hold the evaluation day fixed while distinguishing a known event, confirmed survival and incomplete follow-up."
+  },
+  {
+    "id": "36",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Predicting a later subscription is a different task."
+  },
+  {
+    "id": "36.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A textually similar identifier can describe a different call."
+  },
+  {
+    "id": "36.1.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. The index entry for email lists A and C so a later lookup does not need to rescan every document."
+  },
+  {
+    "id": "36.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Semantic similarity may find it despite the word difference, while exact identifiers remain useful for precise matches."
+  },
+  {
+    "id": "36.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Inspect the shortlist before changing how its entries are scored."
+  },
+  {
+    "id": "36.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. State the display cutoff before reporting success."
+  },
+  {
+    "id": "36.3.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. If it has the right channel but the displayed explanation names another, inspect how the answer was built from the evidence."
+  },
+  {
+    "id": "37",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Duration and a phone label do not supply the waveform needed to measure a frequency."
+  },
+  {
+    "id": "37.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A thousand such samples represent one second of audio under the usual sample-count convention."
+  },
+  {
+    "id": "37.1.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A 200 Hz tone lies at bin 20 when the window covers an integer number of cycles."
+  },
+  {
+    "id": "37.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A transcript requires reference words and a system trained to produce words."
+  },
+  {
+    "id": "37.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Keep recordings from a shared source together for an appropriate generalization test."
+  },
+  {
+    "id": "38",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Fix the data split and repeat on evidence that did not select the original finding."
+  },
+  {
+    "id": "38.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A changed target already changes the experiment."
+  },
+  {
+    "id": "38.1.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The baseline, metric and test group make the claim checkable."
+  },
+  {
+    "id": "38.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A smaller or negative result is still evidence about the stated experiment."
+  },
+  {
+    "id": "38.2.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Keep data splits, fitting procedure and metric fixed so the comparison addresses the contribution of channel."
+  },
+  {
+    "id": "38.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A method’s name alone does not establish a useful extension of the call project."
+  },
+  {
+    "id": "38.3.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Hold out appropriate regions to test transfer to new places."
+  },
+  {
+    "id": "38.3.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A bare numerical difference cannot resolve incompatible measurements."
+  },
+  {
+    "id": "38.3.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Enforce that rule during validation before letting any learned scoring rule interpret the request."
+  },
+  {
+    "id": "39",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Record the input fields, model version, command and returned value together."
+  },
+  {
+    "id": "39.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Later try a fresh input and predict how it should be handled before opening the solution."
+  },
+  {
+    "id": "39.1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Explain that one arithmetic step while pointing to the response and display."
+  },
+  {
+    "id": "39.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The practice changes the age and still asks the reader to use those same bounds."
+  },
+  {
+    "id": "39.2.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A value beyond one can still be a valid original count."
+  },
+  {
+    "id": "39.3",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Keep both linked to the same model version."
+  },
+  {
+    "id": "39.3.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. Evaluate probability error and decision outcomes separately."
+  },
+  {
+    "id": "39.3.2",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A clear error followed by the expected result demonstrates both stages."
+  },
+  {
+    "id": "39.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Keep the explicit split, baseline and repeatable run that made the tabular comparison checkable."
+  },
+  {
+    "id": "39.4.1",
+    "difficulty": "Hard",
+    "reason": "Follow the intermediate reasoning carefully. A claim of general superiority would require a broader independent comparison."
+  },
+  {
+    "id": "40",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Apply the same reconciliation to the full file."
+  },
+  {
+    "id": "40.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Preserve the blank as observed so you can explain any later replacement."
+  },
+  {
+    "id": "40.1.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Compare event keys and source history before dropping a row."
+  },
+  {
+    "id": "40.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Save that learned number for later records."
+  },
+  {
+    "id": "40.2.1",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. Repeated delivery of an accepted event should not add another observation."
+  },
+  {
+    "id": "40.2.2",
+    "difficulty": "Approachable",
+    "reason": "The example gives a concrete check. A later blank can receive four without using later values to recalculate it."
+  },
+  {
+    "id": "40.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If a positive count satisfies the contract, keep its real value and record the appropriate high-value flag instead of silently clipping it."
+  },
+  {
+    "id": "40.3.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. The large value supplies no new fitting information."
+  },
+  {
+    "id": "40.3.2",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Matching totals alone could hide a swapped record."
+  },
+  {
+    "id": "40.3.3",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. If the parsed table shows a blank instead, inspect the importer’s missing-value policy and preserve the original token."
+  },
+  {
+    "id": "40.4",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. Predict its replacement on paper before running the cleaner."
+  },
+  {
+    "id": "40.4.1",
+    "difficulty": "Needs guidance",
+    "reason": "Work through the distinction in the example. A later valid 80 stays 80 and can be flagged for inspection."
+  }
+]

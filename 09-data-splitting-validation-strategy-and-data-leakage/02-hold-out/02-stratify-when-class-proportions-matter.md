@@ -1,16 +1,23 @@
 <!-- node-id: 9.2.2; role: section -->
 # Stratify when class proportions matter
+
+**By the end of this unit, you can check class proportions and customer overlap as separate split properties.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → [9.2 Hold-Out Splitting](README.md#create-a-holdout-from-the-intended-population) → 9.2.2 Stratified Sampling
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9.2 · Hold-Out Splitting](README.md#create-a-holdout-from-the-intended-population) introduces how to choose a held-out group that matches who will receive predictions.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Stratify when class proportions matter](#lesson-9-2-2-part-1) · [2. Stratify when class proportions matter](#lesson-9-2-2-part-2) · [3. May a later customer be moved into training just to equalize positive rates?](#lesson-9-2-2-part-3) · [Practice and answers](#lesson-9-2-2-practice)
+[1. Stratify when class proportions matter](#lesson-9-2-2-part-1) · [2. Work it out · Check class proportions and customer overlap as separate split properties](#lesson-9-2-2-part-2) · [3. Model and app · May a later customer be moved into training just to equalize positive rates?](#lesson-9-2-2-part-3) · [Practice and answers](#lesson-9-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-9-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 9.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 9.2.2 / Steps 1–3 · Stratify when class proportions matter</strong></p>
 
 <a id="lesson-9-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Will a rare positive appear in both partitions?
+Each half might contain exactly half positives and still include calls from the same person. Will a rare positive appear in both partitions?
 
-Stratification can balance class proportions if it is compatible with time and entity constraints. In the worked program, start with <code>y</code> at <code>[0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1]</code>. Follow that value to the result in step 5.
+Stratification can balance class proportions if it is compatible with time and entity constraints.
 
 <a id="lesson-9-2-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Stratification cannot create enough rare cases when there are only one or two, a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Stratify when preserving rare classes matters, while separately enforcing customer and time boundaries.
 
 <a id="lesson-9-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 9.2.2 / Steps 4–5 · Stratify when class proportions matter</strong></p>
+<p class="lesson-band"><strong>Section 9.2.2 / Steps 4–5 · Work it out · Check class proportions and customer overlap as separate split properties</strong></p>
 
 <a id="lesson-9-2-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Each half might contain exactly half positives and still include calls from the same person. Use this case to check class proportions and customer overlap as separate split properties.
+
+**Worked reasoning.** Check both the label proportions and the sets of customer IDs.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 4 · <code>train</code> | <code>[5, 6, 11, 2, 9, 0]</code> |
 | Line 4 · <code>test</code> | <code>[1, 7, 4, 10, 8, 3]</code> |
 | Terminal · final line | <code>Counter({0: 4, 1: 2})</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 9.2.2 / Steps 6–7 · May a later customer be moved into training just to equalize positive rates?</strong></p>
+<p class="lesson-band"><strong>Section 9.2.2 / Steps 6–7 · Model and app · May a later customer be moved into training just to equalize positive rates?</strong></p>
 
 <a id="lesson-9-2-2-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-2-2)
 
-**Continue.** [9.3 · Rotate development folds while preserving the contract](../03-cross-validation/README.md#rotate-development-folds-while-preserving-the-contract). Generate out-of-fold predictions to compare candidate families within development.
+**You’re ready to continue when you can check class proportions and customer overlap as separate split properties** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.3 · Cross-Validation](../03-cross-validation/README.md#rotate-development-folds-while-preserving-the-contract). There you will trace which customers are fitted and which are held out in one validation round.
 
 <!-- learning-navigation: start 9.2.2 bottom -->
 

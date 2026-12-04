@@ -1,16 +1,23 @@
 <!-- node-id: 8.2.3; role: section -->
 # State the logarithm base and its domain
+
+**By the end of this unit, you can compare two equal raw increments after a logarithmic transformation.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.2 Feature Scaling and Transformation](README.md#choose-a-scale-in-the-fitting-partition) → 8.2.3 Log Transformation (Log Scaling)
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.2 · Feature Scaling and Transformation](README.md#choose-a-scale-in-the-fitting-partition) introduces how to compare distances in raw contacts and on a fitted scale.
+
+**Before you start.** A scale specifies how far apart numbers appear. A fitted ruler takes its reference points from the training rows. [Revisit 2.1 · Linear Algebra](../../02-mathematical-foundations/01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. State the logarithm base and its domain](#lesson-8-2-3-part-1) · [2. Make small count changes visible](#lesson-8-2-3-part-2) · [3. Follow the prediction to the client](#lesson-8-2-3-part-3) · [Practice and answers](#lesson-8-2-3-practice)
+[1. State the logarithm base and its domain](#lesson-8-2-3-part-1) · [2. Make small count changes visible](#lesson-8-2-3-part-2) · [3. From the saved model to the browser](#lesson-8-2-3-part-3) · [Practice and answers](#lesson-8-2-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-8-2-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.2.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.2.3 / Steps 1–3 · State the logarithm base and its domain</strong></p>
 
 <a id="lesson-8-2-3-step-1"></a>
 
@@ -58,6 +65,8 @@ For counts or positive prices, a log can compress a long right tail and express 
 <a id="lesson-8-2-3-step-3"></a>
 
 ## 3. When and where to use it
+
+**Choose the situation.** Compare rulers when numerical distances or coefficient sizes matter. A scaling rule alone cannot decide whether a source measurement is wrong.
 
 Use this fixed transformation when you want smaller gaps at larger counts and the raw domain permits it. Choosing a logarithm is a modeling decision. The observed contact counts run only from zero to five, so measure whether it helps.
 
@@ -88,6 +97,10 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** On a log(1 + count) ruler, moving from zero to one doubles the quantity inside the logarithm. Use this case to compare two equal raw increments after a logarithmic transformation.
+
+**Worked reasoning.** Moving from five to six changes it only from six to seven. The first step is larger.
+
 Work the calculation in step 2 before running the code. Fit the median replacement on the earliest 96 calls and reuse it wherever the count is blank. The experiment then applies the selected transformation to counts while preserving the ordered channel indicators.
 
 **Executed before and after.** The third column lets you check whether this operation changes other positions in the input vector.
@@ -110,12 +123,16 @@ Run `python projects/pre-call/scaling_lab.py` from the course folder. For the sh
     for count, values in zip(counts, vectors):
         print(count, values)
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>query</code> | <code>100</code> |
 | Terminal · final line | <code>100.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -156,7 +173,7 @@ Natural and base-ten logs differ. expm1 inverts log1p for this exact determinist
 
 <a id="lesson-8-2-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.2.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 8.2.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-8-2-3-step-6"></a>
 
@@ -198,6 +215,8 @@ The form sends 0 prior contacts and the name email. The log1p experiment runs of
 
 <a id="quiz-8-2-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -227,7 +246,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-2-3)
 
-**Continue.** [8.2.4 · Measure robust scaling with an explicit quartile rule](04-measure-robust-scaling-with-an-explicit-quartile-rule.md#measure-robust-scaling-with-an-explicit-quartile-rule). If extremes matter, compare median and interquartile range with mean and standard deviation.
+**You’re ready to continue when you can compare two equal raw increments after a logarithmic transformation** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.2.4 · Robust Scaling (Median and IQR Scaling)](04-measure-robust-scaling-with-an-explicit-quartile-rule.md#measure-robust-scaling-with-an-explicit-quartile-rule). There you will calculate a coordinate using the training median and middle-half spread.
 
 <!-- learning-navigation: start 8.2.3 bottom -->
 

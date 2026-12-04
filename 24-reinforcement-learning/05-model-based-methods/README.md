@@ -1,14 +1,21 @@
 <!-- node-id: 24.5; role: topic -->
 # Model-Based Methods
+
+**By the end of this unit, you can distinguish successful simulation from evidence about a real environment.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → 24.5 Model-Based Methods
+
+**Build on the parent lesson.** [24 · Reinforcement Learning](../README.md#reinforcement-learning) introduces how to identify which action outcomes a historical contact table cannot show.
+
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Model-Based Methods](#lesson-24-5-part-1) · [2. Model-Based Methods](#lesson-24-5-part-2) · [3. Why can't the label generator automatically serve as an intervention simulator?](#lesson-24-5-part-3) · [Practice and answers](#lesson-24-5-practice)
+[1. Model-Based Methods](#lesson-24-5-part-1) · [2. Work it out · Distinguish successful simulation from evidence about a real environment](#lesson-24-5-part-2) · [3. Model and app · Why can't the label generator automatically serve as an intervention simulator?](#lesson-24-5-part-3) · [Practice and answers](#lesson-24-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-24-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 24.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 24.5 / Steps 1–3 · Model-Based Methods</strong></p>
 
 <a id="lesson-24-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does an empirical transition model estimate?
+A learned simulator may overestimate responses to contact. What does an empirical transition model estimate?
 
-A learned simulator needs evidence about transitions after actions. In the worked program, start with <code>next_states</code> at <code>[&#x27;left&#x27;, &#x27;right&#x27;, &#x27;right&#x27;]</code>. Follow that value to the result in step 5.
+A learned simulator needs evidence about transitions after actions.
 
 <a id="lesson-24-5-step-2"></a>
 
@@ -55,11 +62,13 @@ A planning system learns how the environment changes. At one state-action pair, 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Use planning with an estimated model only after testing how its errors affect candidate actions.
 
 <a id="lesson-24-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 24.5 / Steps 4–5 · Model-Based Methods</strong></p>
+<p class="lesson-band"><strong>Topic 24.5 / Steps 4–5 · Work it out · Distinguish successful simulation from evidence about a real environment</strong></p>
 
 <a id="lesson-24-5-step-4"></a>
 
@@ -89,12 +98,20 @@ Follow the input into the calculation. State-action pairs absent from the log ha
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A learned simulator may overestimate responses to contact. Use this case to distinguish successful simulation from evidence about a real environment.
+
+**Worked reasoning.** A policy rewarded by that simulator inherits the assumption. Check its predictions against independent observations before trusting the policy.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 24.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>next_states</code> | <code>[&#x27;left&#x27;, &#x27;right&#x27;, &#x27;right&#x27;]</code> |
 | Terminal · final line | <code>0.667</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 24.5 / Steps 6–7 · Why can't the label generator automatically serve as an intervention simulator?</strong></p>
+<p class="lesson-band"><strong>Topic 24.5 / Steps 6–7 · Model and app · Why can&#x27;t the label generator automatically serve as an intervention simulator?</strong></p>
 
 <a id="lesson-24-5-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-24-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-5)
 
-**Continue.** [24.6 · Advanced Topics (Optional)](../06-advanced-topics-optional/README.md#advanced-topics-optional). More resamples can stabilize uncertainty calculations, but cannot create evidence for channels never tried at a given count.
+**You’re ready to continue when you can distinguish successful simulation from evidence about a real environment** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [24.6 · Advanced Topics (Optional)](../06-advanced-topics-optional/README.md#advanced-topics-optional). There you will explain why a delayed reward is difficult to attribute to one action.
 
 <!-- learning-navigation: start 24.5 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 3.3.1; role: section -->
 # Correct an uneven sample
+
+**By the end of this unit, you can calculate a population estimate using declared group weights.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.3 Inferential Statistics](README.md#infer-from-a-sample) → 3.3.1 Sampling and Estimation
+
+**Build on the parent lesson.** [3.3 · Inferential Statistics](README.md#infer-from-a-sample) introduces how to explain what uncertainty remains when a population rate is estimated from a sample.
+
+**Before you start.** An estimate uses a sample to describe an unknown quantity. It would often change if you drew a new sample. [Revisit 3.1 · Probability Theory](../01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Correct an uneven sample](#lesson-3-3-1-part-1) · [2. Correct an uneven sample](#lesson-3-3-1-part-2) · [3. If three quarters of future calls were emails, what weighted estimate would these rates give?](#lesson-3-3-1-part-3) · [Practice and answers](#lesson-3-3-1-practice)
+[1. Correct an uneven sample](#lesson-3-3-1-part-1) · [2. Work it out · Calculate a population estimate using declared group weights](#lesson-3-3-1-part-2) · [3. Model and app · If three quarters of future calls were emails, what weighted estimate would these rates give?](#lesson-3-3-1-part-3) · [Practice and answers](#lesson-3-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-3-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.3.1 / Steps 1–3 · Correct an uneven sample</strong></p>
 
 <a id="lesson-3-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-If three quarters of future calls were emails, what weighted estimate would these rates give?
+If two groups have rates of zero and one half and are equally common, the weighted rate is one quarter. If three quarters of future calls were emails, what weighted estimate would these rates give?
 
-Weight channel-specific estimates by a justified target mix when the sampled mix differs from the intended population. In the worked program, start with <code>rates</code> at <code>[0.25, 0.75]</code>. Follow that value to the result in step 5.
+Weight channel-specific estimates by a justified target mix when the sampled mix differs from the intended population.
 
 <a id="lesson-3-3-1-step-2"></a>
 
@@ -55,11 +62,13 @@ One out of four inspected weekday trips and three out of four weekend trips run 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sampling argument for uncertainty. If a group had no chance to enter the data, collecting representative records may matter more than a narrower interval.
+
 Weight a sample when its inclusion process or target group proportions are known. Extreme weights reduce the effective amount of evidence.
 
 <a id="lesson-3-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.3.1 / Steps 4–5 · Correct an uneven sample</strong></p>
+<p class="lesson-band"><strong>Section 3.3.1 / Steps 4–5 · Work it out · Calculate a population estimate using declared group weights</strong></p>
 
 <a id="lesson-3-3-1-step-4"></a>
 
@@ -80,6 +89,12 @@ The channel groups each contain a subscription and a non-subscription in this sl
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If two groups have rates of zero and one half and are equally common, the weighted rate is one quarter. Use this case to calculate a population estimate using declared group weights.
+
+**Worked reasoning.** Changing how common each group is changes that combined estimate.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -87,6 +102,8 @@ The channel groups each contain a subscription and a non-subscription in this sl
 | Line 1 · <code>rates</code> | <code>[0.25, 0.75]</code> |
 | Line 2 · <code>weights</code> | <code>[0.8, 0.2]</code> |
 | Terminal · final line | <code>0.35</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.3.1 / Steps 6–7 · If three quarters of future calls were emails, what weighted estimate would these rates give?</strong></p>
+<p class="lesson-band"><strong>Section 3.3.1 / Steps 6–7 · Model and app · If three quarters of future calls were emails, what weighted estimate would these rates give?</strong></p>
 
 <a id="lesson-3-3-1-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -207,7 +226,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-3-1)
 
-**Continue.** [3.3.2 · Check how surprising a result is](02-hypothesis-testing.md#check-how-surprising-a-result-is). Set a null hypothesis and choose the randomization unit before computing a surprise probability.
+**You’re ready to continue when you can calculate a population estimate using declared group weights** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.3.2 · Hypothesis Testing](02-hypothesis-testing.md#check-how-surprising-a-result-is). There you will calculate how surprising a small outcome pattern is under a stated hypothesis.
 
 <!-- learning-navigation: start 3.3.1 bottom -->
 

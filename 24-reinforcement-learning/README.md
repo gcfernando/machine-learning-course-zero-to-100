@@ -1,5 +1,8 @@
 <!-- node-id: 24; role: chapter -->
 # Reinforcement Learning
+
+**By the end of this unit, you can identify which action outcomes a historical contact table cannot show.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -18,11 +21,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Reinforcement Learning](#lesson-24-part-1) · [2. Reinforcement Learning](#lesson-24-part-2) · [3. Why does an observed channel outcome fail to tell you the effect of changing the channel?](#lesson-24-part-3) · [Practice and answers](#lesson-24-practice)
+[1. Reinforcement Learning](#lesson-24-part-1) · [2. Work it out · Identify which action outcomes a historical contact table cannot show](#lesson-24-part-2) · [3. Model and app · Why does an observed channel outcome fail to tell you the effect of changing the channel?](#lesson-24-part-3) · [Practice and answers](#lesson-24-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,7 +51,7 @@
 
 <a id="lesson-24-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 24 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 24 / Steps 1–3 · Reinforcement Learning</strong></p>
 
 <a id="lesson-24-step-1"></a>
 
@@ -92,6 +97,8 @@ Reinforcement learning studies an agent choosing actions over time. Its state de
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Use sequential decision methods when an action changes future state or reward. A one-off supervised prediction may be sufficient otherwise.
 
 A decision-maker might ask what would happen if a different channel had been chosen.
@@ -100,7 +107,7 @@ Inspect whether relevant combinations occur before judging behavior on them. A f
 
 <a id="lesson-24-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 24 / Steps 4–5 · Reinforcement Learning</strong></p>
+<p class="lesson-band"><strong>Chapter 24 / Steps 4–5 · Work it out · Identify which action outcomes a historical contact table cannot show</strong></p>
 
 <a id="lesson-24-step-4"></a>
 
@@ -124,6 +131,10 @@ The recorded channel describes what happened. It supplies no probability for how
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A customer received a call rather than an email. Use this case to identify which action outcomes a historical contact table cannot show.
+
+**Worked reasoning.** The table records the result of that action. It cannot directly show what would have happened to that same customer under the other action.
+
 **Work it through on paper.** Only one action and its subsequent outcome were observed for that opportunity. The unchosen action has no recorded outcome. A proposed policy needs additional assumptions or evidence before it can claim a benefit.
 
 **Manual calculation or check.** Count training calls with one prior contact and email: 14. With one prior contact and phone: zero. A comparison of outcomes between these two observed groups has an empty denominator on the phone side.
@@ -146,7 +157,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 24 / Steps 6–7 · Why does an observed channel outcome fail to tell you the effect of changing the channel?</strong></p>
+<p class="lesson-band"><strong>Chapter 24 / Steps 6–7 · Model and app · Why does an observed channel outcome fail to tell you the effect of changing the channel?</strong></p>
 
 <a id="lesson-24-step-6"></a>
 
@@ -199,7 +210,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-24)
 
-**Continue.** [24.1 · Key Concepts](01-key-concepts/README.md#key-concepts). Define the action and reward explicitly. This course's retrospective contact utility is a scoring rule, not evidence that the action changed behavior.
+**You’re ready to continue when you can identify which action outcomes a historical contact table cannot show** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [24.1 · Key Concepts](01-key-concepts/README.md#key-concepts). There you will name a state, an action and a delayed reward for a toy policy.
 
 <!-- learning-navigation: start 24 bottom -->
 

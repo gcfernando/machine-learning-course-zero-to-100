@@ -1,5 +1,8 @@
 <!-- node-id: 35.2; role: topic -->
 # Estimation and Modeling
+
+**By the end of this unit, you can identify the times and indicators needed to estimate a survival curve.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [35 Survival and Time-to-Event Analysis](../README.md#survival-and-time-to-event-analysis) → 35.2 Estimation and Modeling
@@ -10,11 +13,15 @@
 |---|---|---|
 | 35.2.1 | Section | [Estimate Survival and Fit a Cox Model](01-estimate-survival-and-fit-a-cox-model.md#estimate-survival-and-fit-a-cox-model) |
 
+**Build on the parent lesson.** [35 · Survival and Time-to-Event Analysis](../README.md#survival-and-time-to-event-analysis) introduces how to identify what a seven-day subscription flag leaves unknown about time to an event.
+
+**Before you start.** Follow-up is the time a subject is observed. Censoring means observation ended before the event was seen. A risk set contains subjects still observed and event-free at a stated time. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Estimation and Modeling](#lesson-35-2-part-1) · [2. Estimation and Modeling](#lesson-35-2-part-2) · [3. Why isn't the label release time a usable timestamp for the subscription event?](#lesson-35-2-part-3) · [Practice and answers](#lesson-35-2-practice)
+[1. Estimation and Modeling](#lesson-35-2-part-1) · [2. Work it out · Identify the times and indicators needed to estimate a survival curve](#lesson-35-2-part-2) · [3. Model and app · Why isn't the label release time a usable timestamp for the subscription event?](#lesson-35-2-part-3) · [Practice and answers](#lesson-35-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-35-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 35.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 35.2 / Steps 1–3 · Estimation and Modeling</strong></p>
 
 <a id="lesson-35-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How do successive conditional chances combine?
+For each subject record the observation start, the event or last-observed time, and whether an event occurred. How do successive conditional chances combine?
 
-Estimating a survival curve requires event or censoring times. In the worked program, start with <code>next_risk</code> at <code>3</code>. Follow that value to the result in step 5.
+Estimating a survival curve requires event or censoring times.
 
 <a id="lesson-35-2-step-2"></a>
 
@@ -61,11 +68,13 @@ Kaplan–Meier multiplies the fractions surviving each event time. Suppose five 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use event-time methods when timing and follow-up are recorded. A seven-day yes-or-no flag alone cannot specify every event time.
+
 Choose survival estimators when event and censoring information supports the intended time scale.
 
 <a id="lesson-35-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 35.2 / Steps 4–5 · Estimation and Modeling</strong></p>
+<p class="lesson-band"><strong>Topic 35.2 / Steps 4–5 · Work it out · Identify the times and indicators needed to estimate a survival curve</strong></p>
 
 <a id="lesson-35-2-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. Censoring reduces future risk sets. It ca
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For each subject record the observation start, the event or last-observed time, and whether an event occurred. Use this case to identify the times and indicators needed to estimate a survival curve.
+
+**Worked reasoning.** A binary flag alone cannot reconstruct every risk set.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 35.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>next_risk</code> | <code>3</code> |
 | Terminal · final line | <code>0.533</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-35-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 35.2 / Steps 6–7 · Why isn't the label release time a usable timestamp for the subscription event?</strong></p>
+<p class="lesson-band"><strong>Topic 35.2 / Steps 6–7 · Model and app · Why isn&#x27;t the label release time a usable timestamp for the subscription event?</strong></p>
 
 <a id="lesson-35-2-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-35-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -209,7 +228,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-35-2)
 
-**Continue.** [35.2.1 · Estimate Survival and Fit a Cox Model](01-estimate-survival-and-fit-a-cox-model.md#estimate-survival-and-fit-a-cox-model). A Cox model needs durations and event indicators tied to a defined origin. Call duration in seconds measures a different event altogether.
+**You’re ready to continue when you can identify the times and indicators needed to estimate a survival curve** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [35.2.1 · Estimate Survival and Fit a Cox Model](01-estimate-survival-and-fit-a-cox-model.md#estimate-survival-and-fit-a-cox-model). There you will update a survival estimate after an event in a known risk set.
 
 <!-- learning-navigation: start 35.2 bottom -->
 

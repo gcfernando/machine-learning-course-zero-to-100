@@ -1,14 +1,21 @@
 <!-- node-id: 30.4.1; role: section -->
 # MNIST Dataset
+
+**By the end of this unit, you can preserve pixel position when converting a digit image into a row of numbers.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.4 Image Datasets](README.md#image-datasets) → 30.4.1 MNIST Dataset
+
+**Build on the parent lesson.** [30.4 · Image Datasets](README.md#image-datasets) introduces how to split image examples by original source before augmenting them.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. MNIST Dataset](#lesson-30-4-1-part-1) · [2. MNIST Dataset](#lesson-30-4-1-part-2) · [3. Why do adjacent digit pixels have a relationship that adjacent tabular fields may lack?](#lesson-30-4-1-part-3) · [Practice and answers](#lesson-30-4-1-practice)
+[1. MNIST Dataset](#lesson-30-4-1-part-1) · [2. Work it out · Preserve pixel position when converting a digit image into a row of numbers](#lesson-30-4-1-part-2) · [3. Model and app · Why do adjacent digit pixels have a relationship that adjacent tabular fields may lack?](#lesson-30-4-1-part-3) · [Practice and answers](#lesson-30-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.4.1 / Steps 1–3 · MNIST Dataset</strong></p>
 
 <a id="lesson-30-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How large is a flattened digit image?
+Flatten a two-by-two image row by row. How large is a flattened digit image?
 
-Digit pixels occupy a spatial grid. In the worked program, start with <code>side</code> at <code>28</code>. Follow that value to the result in step 5.
+Digit pixels occupy a spatial grid.
 
 <a id="lesson-30-4-1-step-2"></a>
 
@@ -55,11 +62,13 @@ An MNIST digit sample occupies a 28 by 28 grayscale grid. Flattening yields one 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use a digit dataset to verify input dimensions, pixel normalization and the mapping from classes to symbols.
 
 <a id="lesson-30-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.4.1 / Steps 4–5 · MNIST Dataset</strong></p>
+<p class="lesson-band"><strong>Section 30.4.1 / Steps 4–5 · Work it out · Preserve pixel position when converting a digit image into a row of numbers</strong></p>
 
 <a id="lesson-30-4-1-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. Resizing changes the grid dimensions. Fla
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Flatten a two-by-two image row by row. Use this case to preserve pixel position when converting a digit image into a row of numbers.
+
+**Worked reasoning.** Reading it column by column at prediction rearranges its pixels even when the vector length matches.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>side</code> | <code>28</code> |
 | Terminal · final line | <code>784 features</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -136,7 +153,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.4.1 / Steps 6–7 · Why do adjacent digit pixels have a relationship that adjacent tabular fields may lack?</strong></p>
+<p class="lesson-band"><strong>Section 30.4.1 / Steps 6–7 · Model and app · Why do adjacent digit pixels have a relationship that adjacent tabular fields may lack?</strong></p>
 
 <a id="lesson-30-4-1-step-6"></a>
 
@@ -179,6 +196,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -205,7 +224,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-4-1)
 
-**Continue.** [30.4.2 · Fashion-MNIST](02-fashion-mnist.md#fashion-mnist). Fashion classes name distinct items. Keep the mapping from category name to training label fixed, just as this project preserves channel order.
+**You’re ready to continue when you can preserve pixel position when converting a digit image into a row of numbers** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.4.2 · Fashion-MNIST](02-fashion-mnist.md#fashion-mnist). There you will match a predicted class index to the model’s own label vocabulary.
 
 <!-- learning-navigation: start 30.4.1 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 30.1; role: topic -->
 # How to Use These Datasets
+
+**By the end of this unit, you can describe a dataset using both its rows and the entities behind them.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → 30.1 How to Use These Datasets
@@ -10,11 +13,15 @@
 |---|---|---|
 | 30.1.1 | Section | [Specify and Verify a Dataset Card](01-specify-and-verify-a-dataset-card.md#specify-and-verify-a-dataset-card) |
 
+**Build on the parent lesson.** [30 · Practice Datasets](../README.md#practice-datasets) introduces how to check whether a second dataset supports the same prediction question.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. How to Use These Datasets](#lesson-30-1-part-1) · [2. How to Use These Datasets](#lesson-30-1-part-2) · [3. What does one row mean in the call dataset and why check that in a new dataset?](#lesson-30-1-part-3) · [Practice and answers](#lesson-30-1-practice)
+[1. How to Use These Datasets](#lesson-30-1-part-1) · [2. Work it out · Describe a dataset using both its rows and the entities behind them](#lesson-30-1-part-2) · [3. Model and app · What does one row mean in the call dataset and why check that in a new dataset?](#lesson-30-1-part-3) · [Practice and answers](#lesson-30-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-30-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 30.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 30.1 / Steps 1–3 · How to Use These Datasets</strong></p>
 
 <a id="lesson-30-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What is one observation?
+Four calls made to two people give four opportunities and two customers. What is one observation?
 
-Read a dataset card alongside a few raw rows. In the worked program, start with <code>ids</code> at <code>[&#x27;a&#x27;, &#x27;a&#x27;, &#x27;b&#x27;]</code>. Follow that value to the result in step 5.
+Read a dataset card alongside a few raw rows.
 
 <a id="lesson-30-1-step-2"></a>
 
@@ -61,11 +68,13 @@ Before choosing a dataset, write down the prediction time, unit, intended decisi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Read the dataset card and identify repeated observational units before splitting examples.
 
 <a id="lesson-30-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 30.1 / Steps 4–5 · How to Use These Datasets</strong></p>
+<p class="lesson-band"><strong>Topic 30.1 / Steps 4–5 · Work it out · Describe a dataset using both its rows and the entities behind them</strong></p>
 
 <a id="lesson-30-1-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. Explain whether the deployment question c
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Four calls made to two people give four opportunities and two customers. Use this case to describe a dataset using both its rows and the entities behind them.
+
+**Worked reasoning.** Reporting both counts explains why a random row split may reuse a person.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>ids</code> | <code>[&#x27;a&#x27;, &#x27;a&#x27;, &#x27;b&#x27;]</code> |
 | Terminal · final line | <code>3 rows; 2 entities</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -137,7 +154,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 30.1 / Steps 6–7 · What does one row mean in the call dataset and why check that in a new dataset?</strong></p>
+<p class="lesson-band"><strong>Topic 30.1 / Steps 6–7 · Model and app · What does one row mean in the call dataset and why check that in a new dataset?</strong></p>
 
 <a id="lesson-30-1-step-6"></a>
 
@@ -182,6 +199,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -210,7 +229,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-1)
 
-**Continue.** [30.1.1 · Specify and Verify a Dataset Card](01-specify-and-verify-a-dataset-card.md#specify-and-verify-a-dataset-card). State when each label becomes available and which fields are available at prediction. Verify the statement against actual timestamps.
+**You’re ready to continue when you can describe a dataset using both its rows and the entities behind them** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.1.1 · Specify and Verify a Dataset Card](01-specify-and-verify-a-dataset-card.md#specify-and-verify-a-dataset-card). There you will write a dataset description that identifies the target and limits of its evidence.
 
 <!-- learning-navigation: start 30.1 bottom -->
 

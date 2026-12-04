@@ -1,14 +1,21 @@
 <!-- node-id: 26.2.1; role: section -->
 # Move a Notebook Into Tested Software
+
+**By the end of this unit, you can turn a notebook into a repeatable training procedure with a proper split.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [26 MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) → [26.2 Software Engineering for ML](README.md#software-engineering-for-ml) → 26.2.1 Move a Notebook Into Tested Software
+
+**Build on the parent lesson.** [26.2 · Software Engineering for ML](README.md#software-engineering-for-ml) introduces how to write a regression check that detects request-time refitting.
+
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Move a Notebook Into Tested Software](#lesson-26-2-1-part-1) · [2. Move a Notebook Into Tested Software](#lesson-26-2-1-part-2) · [3. How can you show that moving a notebook calculation into software preserved it?](#lesson-26-2-1-part-3) · [Practice and answers](#lesson-26-2-1-practice)
+[1. Move a Notebook Into Tested Software](#lesson-26-2-1-part-1) · [2. Work it out · Turn a notebook into a repeatable training procedure with a proper split](#lesson-26-2-1-part-2) · [3. Model and app · How can you show that moving a notebook calculation into software preserved it?](#lesson-26-2-1-part-3) · [Practice and answers](#lesson-26-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-26-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 26.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 26.2.1 / Steps 1–3 · Move a Notebook Into Tested Software</strong></p>
 
 <a id="lesson-26-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can you extract a notebook cell into a tested function?
+Identify the first operation that learns a number from the data. Can you extract a notebook cell into a tested function?
 
-Move the computation behind a callable function, retain a small input and compare its output with the original worked calculation. In the worked program, start with <code>centimetres</code> at <code>100</code>. Follow that value to the result in step 5.
+Move the computation behind a callable function, retain a small input and compare its output with the original worked calculation.
 
 <a id="lesson-26-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Move the unit conversion into a function whose input unit is explicit. Write a d
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Extract notebook logic into explicit training and inference paths before scheduling or serving it.
 
 <a id="lesson-26-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 26.2.1 / Steps 4–5 · Move a Notebook Into Tested Software</strong></p>
+<p class="lesson-band"><strong>Section 26.2.1 / Steps 4–5 · Work it out · Turn a notebook into a repeatable training procedure with a proper split</strong></p>
 
 <a id="lesson-26-2-1-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. The actual operations module validates th
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Identify the first operation that learns a number from the data. Use this case to turn a notebook into a repeatable training procedure with a proper split.
+
+**Worked reasoning.** Put the split before it and fit only within the training portion of each run.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 26.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>centimetres</code> | <code>100</code> |
 | Terminal · final line | <code>1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -127,7 +144,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 26.2.1 / Steps 6–7 · How can you show that moving a notebook calculation into software preserved it?</strong></p>
+<p class="lesson-band"><strong>Section 26.2.1 / Steps 6–7 · Model and app · How can you show that moving a notebook calculation into software preserved it?</strong></p>
 
 <a id="lesson-26-2-1-step-6"></a>
 
@@ -170,6 +187,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-26-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -196,7 +215,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-26-2-1)
 
-**Continue.** [26.3 · Versioning and Reproducibility](../03-versioning-and-reproducibility/README.md#versioning-and-reproducibility). Track the schema and artifact versions separately. A byte-integrity check identifies the saved artifact used for a particular result.
+**You’re ready to continue when you can turn a notebook into a repeatable training procedure with a proper split** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26.3 · Versioning and Reproducibility](../03-versioning-and-reproducibility/README.md#versioning-and-reproducibility). There you will identify the versions required to reproduce an experiment.
 
 <!-- learning-navigation: start 26.2.1 bottom -->
 

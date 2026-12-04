@@ -1,16 +1,23 @@
 <!-- node-id: 18.1.5; role: section -->
 # Check one update three ways
+
+**By the end of this unit, you can check a one-weight training update by hand.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → [18.1 Neural Network Fundamentals](README.md#read-a-weighted-input) → 18.1.5 Trace One Forward and Backward Step
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18.1 · Neural Network Fundamentals](README.md#read-a-weighted-input) introduces how to calculate a neuron’s weighted input before its activation.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check one update three ways](#lesson-18-1-5-part-1) · [2. Check one update three ways](#lesson-18-1-5-part-2) · [3. Which three computations can check a proposed training update?](#lesson-18-1-5-part-3) · [Practice and answers](#lesson-18-1-5-practice)
+[1. Check one update three ways](#lesson-18-1-5-part-1) · [2. Work it out · Check a one-weight training update by hand](#lesson-18-1-5-part-2) · [3. Model and app · Which three computations can check a proposed training update?](#lesson-18-1-5-part-3) · [Practice and answers](#lesson-18-1-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-1-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 18.1.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 18.1.5 / Steps 1–3 · Check one update three ways</strong></p>
 
 <a id="lesson-18-1-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which three computations can check a proposed training update?
+For a squared-weight loss at two, the slope is four. Which three computations can check a proposed training update?
 
-Compare a hand derivative, a small numerical perturbation and a program update on the same initial value. In the worked program, start with <code>weight</code> at <code>2</code>. Follow that value to the result in step 5.
+Compare a hand derivative, a small numerical perturbation and a program update on the same initial value.
 
 <a id="lesson-18-1-5-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 At input three, weight two and target five, prediction is six and squared error is one. The manual gradient is two times residual one times input three, giving six. Compare it with autograd and a central finite difference using float64. Rate 0.1 moves the weight to 1.4, prediction to 4.2 and squared error to 0.64.
 
@@ -59,11 +66,13 @@ At input three, weight two and target five, prediction is six and squared error 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Check a manual step against automatic differentiation and finite differences on a small, well-behaved example.
 
 <a id="lesson-18-1-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 18.1.5 / Steps 4–5 · Check one update three ways</strong></p>
+<p class="lesson-band"><strong>Section 18.1.5 / Steps 4–5 · Work it out · Check a one-weight training update by hand</strong></p>
 
 <a id="lesson-18-1-5-step-4"></a>
 
@@ -94,6 +103,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For a squared-weight loss at two, the slope is four. Use this case to check a one-weight training update by hand.
+
+**Worked reasoning.** With a step size of 0.1, subtract 0.4 to predict the updated weight of 1.6.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.1.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 4 · <code>loss</code> | <code>1</code> |
 | Line 11 · <code>values</code> | <code>[1, 0.64]</code> |
 | Terminal · final line | <code>[1.0, 0.64]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -156,7 +173,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-1-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 18.1.5 / Steps 6–7 · Which three computations can check a proposed training update?</strong></p>
+<p class="lesson-band"><strong>Section 18.1.5 / Steps 6–7 · Model and app · Which three computations can check a proposed training update?</strong></p>
 
 <a id="lesson-18-1-5-step-6"></a>
 
@@ -199,6 +216,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-1-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -227,7 +246,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-1-5)
 
-**Continue.** [18.2 · Read a batch and its device](../02-deep-learning-frameworks/README.md#read-a-batch-and-its-device). Four calls can be evaluated together if they share the same feature order. Changing device does not redefine a row.
+**You’re ready to continue when you can check a one-weight training update by hand** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.2 · Deep Learning Frameworks](../02-deep-learning-frameworks/README.md#read-a-batch-and-its-device). There you will write the shape of an input batch using calls as rows and features as columns.
 
 <!-- learning-navigation: start 18.1.5 bottom -->
 

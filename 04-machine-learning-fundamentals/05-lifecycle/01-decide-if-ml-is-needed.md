@@ -1,16 +1,23 @@
 <!-- node-id: 4.5.1; role: section -->
 # Write a decision brief before fitting
+
+**By the end of this unit, you can write a decision brief identifying who acts, when they act and what outcome matters.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [4 Machine Learning Fundamentals](../README.md#machine-learning-fundamentals) → [4.5 The Machine Learning Lifecycle](README.md#put-the-evaluation-boundary-into-the-workflow) → 4.5.1 Decide Whether ML Is Needed
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule) · [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals)
 
+**Build on the parent lesson.** [4.5 · The Machine Learning Lifecycle](README.md#put-the-evaluation-boundary-into-the-workflow) introduces how to keep model selection separate from final evaluation throughout a project.
+
+**Before you start.** A feature is information available when predicting. A target is the answer the learner will later compare with the prediction. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Write a decision brief before fitting](#lesson-4-5-1-part-1) · [2. Write a decision brief before fitting](#lesson-4-5-1-part-2) · [3. What time window must the result label on the form mention?](#lesson-4-5-1-part-3) · [Practice and answers](#lesson-4-5-1-practice)
+[1. Write a decision brief before fitting](#lesson-4-5-1-part-1) · [2. Work it out · Write a decision brief identifying who acts, when they act and what outcome matters](#lesson-4-5-1-part-2) · [3. Model and app · What time window must the result label on the form mention?](#lesson-4-5-1-part-3) · [Practice and answers](#lesson-4-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-4-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 4.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 4.5.1 / Steps 1–3 · Write a decision brief before fitting</strong></p>
 
 <a id="lesson-4-5-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Would a model improve the decision enough to justify its operation?
+A dispatcher must act before a call starts. Would a model improve the decision enough to justify its operation?
 
-Use a decision brief to fix the prediction time, beneficiary, action and target window before data extraction. In the worked program, start with <code>candidates</code> at <code>[[&#x27;A&#x27;, 0.9], [&#x27;B&#x27;, 0.7], [&#x27;C&#x27;, 0.7], [&#x27;D&#x27;, 0.2]]</code>. Follow that value to the result in step 5.
+Use a decision brief to fix the prediction time, beneficiary, action and target window before data extraction.
 
 <a id="lesson-4-5-1-step-2"></a>
 
@@ -63,11 +70,13 @@ A short decision brief records the action owner, unit, input cutoff, target defi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use learned rules when past examples can inform future cases. Use a written rule directly for a fixed requirement such as rejecting negative counts.
+
 Write a decision brief while the task is still negotiable, especially when collecting a label will take time or money.
 
 <a id="lesson-4-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 4.5.1 / Steps 4–5 · Write a decision brief before fitting</strong></p>
+<p class="lesson-band"><strong>Section 4.5.1 / Steps 4–5 · Work it out · Write a decision brief identifying who acts, when they act and what outcome matters</strong></p>
 
 <a id="lesson-4-5-1-step-4"></a>
 
@@ -92,6 +101,12 @@ The label is released ten days after each call. Duration is recorded after conta
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A dispatcher must act before a call starts. Use this case to write a decision brief identifying who acts, when they act and what outcome matters.
+
+**Worked reasoning.** Write that time first. The target can concern the following week, but input facts must be available before the decision.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 4.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -100,6 +115,8 @@ The label is released ten days after each call. Duration is recorded after conta
 | Line 2 · <code>capacity</code> | <code>3</code> |
 | Line 3 · <code>ordered</code> | <code>[[&#x27;A&#x27;, 0.9], [&#x27;B&#x27;, 0.7], [&#x27;C&#x27;, 0.7], [&#x27;D&#x27;, 0.2]]</code> |
 | Terminal · final line | <code>3</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -158,7 +175,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-4-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 4.5.1 / Steps 6–7 · What time window must the result label on the form mention?</strong></p>
+<p class="lesson-band"><strong>Section 4.5.1 / Steps 6–7 · Model and app · What time window must the result label on the form mention?</strong></p>
 
 <a id="lesson-4-5-1-step-6"></a>
 
@@ -201,6 +218,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-4-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -230,7 +249,9 @@ Write one row of the calculation on paper first. Identify its unit, output contr
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-4-5-1)
 
-**Continue.** [5 · Problem framing and data collection](../../05-problem-framing-and-data-collection/README.md#problem-framing-and-data-collection). Frame a question around an identifiable event before collecting explanatory fields.
+**You’re ready to continue when you can write a decision brief identifying who acts, when they act and what outcome matters** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5 · Problem Framing and Data Collection](../../05-problem-framing-and-data-collection/README.md#problem-framing-and-data-collection). There you will recognize fields that would give a pre-call prediction information from the future.
 
 <!-- learning-navigation: start 4.5.1 bottom -->
 

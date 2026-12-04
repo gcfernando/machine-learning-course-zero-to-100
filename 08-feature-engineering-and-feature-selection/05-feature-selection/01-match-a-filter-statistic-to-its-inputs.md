@@ -1,16 +1,23 @@
 <!-- node-id: 8.5.1; role: section -->
 # Match a filter statistic to its inputs
+
+**By the end of this unit, you can choose a feature-screening statistic that respects the meaning of its values.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.5 Feature Selection](README.md#keep-a-feature-only-for-a-stated-reason) → 8.5.1 Filter Methods
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.5 · Feature Selection](README.md#keep-a-feature-only-for-a-stated-reason) introduces how to decide whether a proposed feature can survive selection and deployment.
+
+**Before you start.** Feature selection chooses which inputs a model may use. A held-out group consists of records excluded from fitting. [Revisit 4.4.2 · Generalization](../../04-machine-learning-fundamentals/04-core-concepts/02-generalization.md#compare-training-success-with-new-cases).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Match a filter statistic to its inputs](#lesson-8-5-1-part-1) · [2. Match a filter statistic to its inputs](#lesson-8-5-1-part-2) · [3. What makes a two-by-two count table useful for channel and subscription?](#lesson-8-5-1-part-3) · [Practice and answers](#lesson-8-5-1-practice)
+[1. Match a filter statistic to its inputs](#lesson-8-5-1-part-1) · [2. Work it out · Choose a feature-screening statistic that respects the meaning of its values](#lesson-8-5-1-part-2) · [3. Model and app · What makes a two-by-two count table useful for channel and subscription?](#lesson-8-5-1-part-3) · [Practice and answers](#lesson-8-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.5.1 / Steps 1–3 · Match a filter statistic to its inputs</strong></p>
 
 <a id="lesson-8-5-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which association statistic matches the target and feature domain?
+Swap arbitrary numeric codes for email and phone. Which association statistic matches the target and feature domain?
 
-Match a filter statistic to the input and target types and inspect the underlying counts. In the worked program, start with <code>query</code> at <code>[3, 0]</code>. Follow that value to the result in step 5.
+Match a filter statistic to the input and target types and inspect the underlying counts.
 
 <a id="lesson-8-5-1-step-2"></a>
 
@@ -59,11 +66,13 @@ The fixture gives count [1,2,3,4,5,6], a constant feature and target [2,4,6,8,10
 
 ## 3. When and where to use it
 
+**Choose the situation.** Select inputs within development data. A useful-looking feature that arrives after the decision still fails the availability requirement.
+
 Match filter statistics to feature and target types. Arbitrary numeric codes can manufacture an ordered relationship.
 
 <a id="lesson-8-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 8.5.1 / Steps 4–5 · Match a filter statistic to its inputs</strong></p>
+<p class="lesson-band"><strong>Section 8.5.1 / Steps 4–5 · Work it out · Choose a feature-screening statistic that respects the meaning of its values</strong></p>
 
 <a id="lesson-8-5-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Swap arbitrary numeric codes for email and phone. Use this case to choose a feature-screening statistic that respects the meaning of its values.
+
+**Worked reasoning.** A numeric correlation changes sign even though the categories did not change. Check the representation before interpreting the statistic.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 4 · <code>training</code> | <code>[[0, 1], [1, 1], [2, 1], [3, 1]]</code> |
 | Line 7 · <code>selected</code> | <code>0</code> |
 | Terminal · final line | <code>3</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -160,7 +177,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.5.1 / Steps 6–7 · What makes a two-by-two count table useful for channel and subscription?</strong></p>
+<p class="lesson-band"><strong>Section 8.5.1 / Steps 6–7 · Model and app · What makes a two-by-two count table useful for channel and subscription?</strong></p>
 
 <a id="lesson-8-5-1-step-6"></a>
 
@@ -203,6 +220,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -232,7 +251,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-5-1)
 
-**Continue.** [8.5.2 · Compare feature subsets within development](02-compare-feature-subsets-within-development.md#compare-feature-subsets-within-development). Choose feature subsets within development data and include selection inside validation.
+**You’re ready to continue when you can choose a feature-screening statistic that respects the meaning of its values** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.5.2 · Wrapper Methods](02-compare-feature-subsets-within-development.md#compare-feature-subsets-within-development). There you will compare feature subsets on the same development examples.
 
 <!-- learning-navigation: start 8.5.1 bottom -->
 

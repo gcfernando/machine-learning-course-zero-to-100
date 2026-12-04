@@ -1,16 +1,23 @@
 <!-- node-id: 22.3; role: topic -->
 # Inspect a two-tower retrieval score
+
+**By the end of this unit, you can rank two items using a learned user vector and item vectors.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [22 Recommender Systems](../README.md#recommender-systems) → 22.3 Deep Learning for Recommendations
 
 **Before you begin.** [9.3.2 · Respect group and time structure](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure) · [15.1.1 · Confusion-Matrix-Based Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics) · [18.5.2 · Mask future positions before attention](../../18-deep-learning/05-sequence-models/02-mask-future-positions-before-attention.md#mask-future-positions-before-attention)
 
+**Build on the parent lesson.** [22 · Recommender Systems](../README.md#recommender-systems) introduces how to distinguish no recorded interaction from a recorded rejection.
+
+**Before you start.** Exposure means the user had an opportunity to see an item. A recommendation ranks or selects items for such opportunities. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Inspect a two-tower retrieval score](#lesson-22-3-part-1) · [2. Inspect a two-tower retrieval score](#lesson-22-3-part-2) · [3. What representations are required on the two sides of a two-tower score?](#lesson-22-3-part-3) · [Practice and answers](#lesson-22-3-practice)
+[1. Inspect a two-tower retrieval score](#lesson-22-3-part-1) · [2. Work it out · Rank two items using a learned user vector and item vectors](#lesson-22-3-part-2) · [3. Model and app · What representations are required on the two sides of a two-tower score?](#lesson-22-3-part-3) · [Practice and answers](#lesson-22-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-22-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 22.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 22.3 / Steps 1–3 · Inspect a two-tower retrieval score</strong></p>
 
 <a id="lesson-22-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What representations are required on the two sides of a two-tower score?
+For user [2, 1], the dot product with [1, 0] is two and with [0, 1] is one. What representations are required on the two sides of a two-tower score?
 
-A two-tower score requires both a user representation and an item representation. In the worked program, start with <code>user</code> at <code>[1, 0]</code>. Follow that value to the result in step 5.
+A two-tower score requires both a user representation and an item representation.
 
 <a id="lesson-22-3-step-2"></a>
 
@@ -59,11 +66,13 @@ A dual encoder maps user context and an item into compatible embedding spaces, a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Evaluate recommendations against what was available and shown. A missing interaction alone cannot establish dislike.
+
 Use two-tower retrieval when many candidates must be scored efficiently with compatible embeddings.
 
 <a id="lesson-22-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 22.3 / Steps 4–5 · Inspect a two-tower retrieval score</strong></p>
+<p class="lesson-band"><strong>Topic 22.3 / Steps 4–5 · Work it out · Rank two items using a learned user vector and item vectors</strong></p>
 
 <a id="lesson-22-3-step-4"></a>
 
@@ -94,6 +103,12 @@ Read the printed quantities with the denominator and candidate set stated above.
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For user [2, 1], the dot product with [1, 0] is two and with [0, 1] is one. Use this case to rank two items using a learned user vector and item vectors.
+
+**Worked reasoning.** On this score the first item ranks higher.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 22.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the printed quantities with the denominator and candidate set stated above.
 | Line 3 · <code>item_vectors</code> | <code>[[0.8, 0.2], [0.1, 0.9], [0.6, 0.4]]</code> |
 | Line 5 · <code>values</code> | <code>[0.8, 0.1, 0.6]</code> |
 | Terminal · final line | <code>[0.8, 0.1, 0.6]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -149,7 +166,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-22-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 22.3 / Steps 6–7 · What representations are required on the two sides of a two-tower score?</strong></p>
+<p class="lesson-band"><strong>Topic 22.3 / Steps 6–7 · Model and app · What representations are required on the two sides of a two-tower score?</strong></p>
 
 <a id="lesson-22-3-step-6"></a>
 
@@ -192,6 +209,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-22-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ You are ready when your result agrees and your interpretation respects the candi
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-22-3)
 
-**Continue.** [22.4 · Measure what candidate generation leaves out](../04-candidate-retrieval-and-vector-search/README.md#measure-what-candidate-generation-leaves-out). Inspect the candidate set before ranking it. A correct option omitted by retrieval can never appear at the top after re-ranking.
+**You’re ready to continue when you can rank two items using a learned user vector and item vectors** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [22.4 · Candidate Retrieval and Vector Search](../04-candidate-retrieval-and-vector-search/README.md#measure-what-candidate-generation-leaves-out). There you will separate candidate retrieval from ranking the retrieved items.
 
 <!-- learning-navigation: start 22.3 bottom -->
 

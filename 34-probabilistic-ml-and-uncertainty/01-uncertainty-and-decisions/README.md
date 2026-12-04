@@ -1,5 +1,8 @@
 <!-- node-id: 34.1; role: topic -->
 # Uncertainty and Decisions
+
+**By the end of this unit, you can compare two possible decisions by their expected costs.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [34 Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) → 34.1 Uncertainty and Decisions
@@ -10,11 +13,15 @@
 |---|---|---|
 | 34.1.1 | Section | [Distinguish Probability, Intervals and Abstention](01-distinguish-probability-intervals-and-abstention.md#distinguish-probability-intervals-and-abstention) |
 
+**Build on the parent lesson.** [34 · Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) introduces how to distinguish a probability for one outcome from a measure of uncertainty about a model.
+
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Uncertainty and Decisions](#lesson-34-1-part-1) · [2. Uncertainty and Decisions](#lesson-34-1-part-2) · [3. How can the same probability support different actions?](#lesson-34-1-part-3) · [Practice and answers](#lesson-34-1-practice)
+[1. Uncertainty and Decisions](#lesson-34-1-part-1) · [2. Work it out · Compare two possible decisions by their expected costs](#lesson-34-1-part-2) · [3. Model and app · How can the same probability support different actions?](#lesson-34-1-part-3) · [Practice and answers](#lesson-34-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-34-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 34.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 34.1 / Steps 1–3 · Uncertainty and Decisions</strong></p>
 
 <a id="lesson-34-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-When should a sorting machine ask for help?
+In an illustration contact costs one and skipping a subscriber costs five. When should a sorting machine ask for help?
 
-One calibrated probability can guide different actions under different costs. In the worked program, start with <code>p</code> at <code>0.6</code>. Follow that value to the result in step 5.
+One calibrated probability can guide different actions under different costs.
 
 <a id="lesson-34-1-step-2"></a>
 
@@ -61,11 +68,13 @@ A prediction of 0.6 means the model assigns 60% probability to the named class. 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Combine probabilities with stated costs when choosing among actions with different consequences.
 
 <a id="lesson-34-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 34.1 / Steps 4–5 · Uncertainty and Decisions</strong></p>
+<p class="lesson-band"><strong>Topic 34.1 / Steps 4–5 · Work it out · Compare two possible decisions by their expected costs</strong></p>
 
 <a id="lesson-34-1-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. Review capacity can limit how often an ot
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** In an illustration contact costs one and skipping a subscriber costs five. Use this case to compare two possible decisions by their expected costs.
+
+**Worked reasoning.** At a chance of 0.1, the expected miss cost is 0.5. Compare this with one under the stated assumptions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 34.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>p</code> | <code>0.6</code> |
 | Terminal · final line | <code>review</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -130,7 +147,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 34.1 / Steps 6–7 · How can the same probability support different actions?</strong></p>
+<p class="lesson-band"><strong>Topic 34.1 / Steps 6–7 · Model and app · How can the same probability support different actions?</strong></p>
 
 <a id="lesson-34-1-step-6"></a>
 
@@ -173,6 +190,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-34-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -201,7 +220,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-34-1)
 
-**Continue.** [34.1.1 · Distinguish Probability, Intervals and Abstention](01-distinguish-probability-intervals-and-abstention.md#distinguish-probability-intervals-and-abstention). The resampled interval describes variation in a training rate. It does not list possible labels for one new call or decide when to abstain.
+**You’re ready to continue when you can compare two possible decisions by their expected costs** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34.1.1 · Distinguish Probability, Intervals and Abstention](01-distinguish-probability-intervals-and-abstention.md#distinguish-probability-intervals-and-abstention). There you will distinguish a probability, an interval and a decision to defer.
 
 <!-- learning-navigation: start 34.1 bottom -->
 

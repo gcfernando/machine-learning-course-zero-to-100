@@ -1,5 +1,8 @@
 <!-- node-id: 20; role: chapter -->
 # Natural language processing
+
+**By the end of this unit, you can identify the text and target needed for a genuine language task.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -19,11 +22,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A document is one text example. A token is one piece a language program reads. In the shared call table, email is a category name rather than a message. [Revisit 6.2.1 · Statistical Data Types](../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Natural language processing](#lesson-20-part-1) · [2. Natural language processing](#lesson-20-part-2) · [3. Why does the phone label fail as an input for speech transcription?](#lesson-20-part-3) · [Practice and answers](#lesson-20-practice)
+[1. Natural language processing](#lesson-20-part-1) · [2. Work it out · Identify the text and target needed for a genuine language task](#lesson-20-part-2) · [3. Model and app · Why does the phone label fail as an input for speech transcription?](#lesson-20-part-3) · [Practice and answers](#lesson-20-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -47,7 +52,7 @@
 
 <a id="lesson-20-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 20 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 20 / Steps 1–3 · Natural language processing</strong></p>
 
 <a id="lesson-20-step-1"></a>
 
@@ -91,6 +96,8 @@ Use the fresh retries in 20.1, 20.2 and 20.6 if character representation, unseen
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a text method on actual language observations. When only channel and count are available, the tabular model is the appropriate comparison.
+
 Use language methods when the observation includes permitted text and the target depends on its meaning.
 
 A phone channel is a short category name.
@@ -99,7 +106,7 @@ Use the worked miniature below when you need the technique's original input type
 
 <a id="lesson-20-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 20 / Steps 4–5 · Natural language processing</strong></p>
+<p class="lesson-band"><strong>Chapter 20 / Steps 4–5 · Work it out · Identify the text and target needed for a genuine language task</strong></p>
 
 <a id="lesson-20-step-4"></a>
 
@@ -117,6 +124,10 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 <a id="lesson-20-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** A field reading email names a channel. Use this case to identify the text and target needed for a genuine language task.
+
+**Worked reasoning.** It contains no subject or message body. To classify a message, obtain the text and a reference label for that message.
 
 **Work it through on paper.** It supplies one category name. There is no message body in that field. Use the chapter’s labeled text miniature for token counts and keep raw text out of the subscription request.
 
@@ -141,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-20-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 20 / Steps 6–7 · Why does the phone label fail as an input for speech transcription?</strong></p>
+<p class="lesson-band"><strong>Chapter 20 / Steps 6–7 · Model and app · Why does the phone label fail as an input for speech transcription?</strong></p>
 
 <a id="lesson-20-step-6"></a>
 
@@ -196,7 +207,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-20)
 
-**Continue.** [20.1 · Preserve text meaning before normalizing it](01-text-preprocessing/README.md#preserve-text-meaning-before-normalizing-it). Lowercasing can be sensible for declared channel names. In free text, changing case can erase meaningful distinctions.
+**You’re ready to continue when you can identify the text and target needed for a genuine language task** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [20.1 · Text Preprocessing](01-text-preprocessing/README.md#preserve-text-meaning-before-normalizing-it). There you will check whether a text-cleaning choice preserves meaning.
 
 <!-- learning-navigation: start 20 bottom -->
 

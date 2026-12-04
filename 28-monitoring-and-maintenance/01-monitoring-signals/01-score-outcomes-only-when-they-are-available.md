@@ -1,16 +1,23 @@
 <!-- node-id: 28.1.1; role: section -->
 # Score outcomes only when they are available
+
+**By the end of this unit, you can add a prediction to a performance metric after its outcome arrives.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [28 Monitoring and Maintenance](../README.md#monitoring-and-maintenance) → [28.1 What to Monitor](README.md#monitor-datadecisionsoutcomes-and-service-together) → 28.1.1 Model Performance Monitoring
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [28.1 · What to Monitor](README.md#monitor-datadecisionsoutcomes-and-service-together) introduces how to report how many predictions are actually covered by an outcome metric.
+
+**Before you start.** Monitoring records what a running service does. A label is the observed outcome, which may arrive days after a prediction. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Score outcomes only when they are available](#lesson-28-1-1-part-1) · [2. Score outcomes only when they are available](#lesson-28-1-1-part-2) · [3. What is the denominator of known outcomes on January 8?](#lesson-28-1-1-part-3) · [Practice and answers](#lesson-28-1-1-practice)
+[1. Score outcomes only when they are available](#lesson-28-1-1-part-1) · [2. Work it out · Add a prediction to a performance metric after its outcome arrives](#lesson-28-1-1-part-2) · [3. Model and app · What is the denominator of known outcomes on January 8?](#lesson-28-1-1-part-3) · [Practice and answers](#lesson-28-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-28-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 28.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 28.1.1 / Steps 1–3 · Score outcomes only when they are available</strong></p>
 
 <a id="lesson-28-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does an interim Brier score describe?
+A score of 0.3 paired later with a zero contributes 0.09 squared error. What does an interim Brier score describe?
 
-As of January 8 none of the first training calls has a released outcome. In the worked program, start with <code>probabilities</code> at <code>[0.2, 0.8, 0.6, 0.4]</code>. Follow that value to the result in step 5.
+As of January 8 none of the first training calls has a released outcome.
 
 <a id="lesson-28-1-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Report slices when sample counts support them and investigate systematic label d
 
 ## 3. When and where to use it
 
+**Choose the situation.** Monitor request behavior immediately. Wait for sufficiently mature, correctly linked outcomes before interpreting prediction error.
+
 Score saved predictions only after the appropriate event label matures.
 
 <a id="lesson-28-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 28.1.1 / Steps 4–5 · Score outcomes only when they are available</strong></p>
+<p class="lesson-band"><strong>Section 28.1.1 / Steps 4–5 · Work it out · Add a prediction to a performance metric after its outcome arrives</strong></p>
 
 <a id="lesson-28-1-1-step-4"></a>
 
@@ -89,6 +98,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A score of 0.3 paired later with a zero contributes 0.09 squared error. Use this case to add a prediction to a performance metric after its outcome arrives.
+
+**Worked reasoning.** Before the outcome arrives there is no observed error for that call.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 28.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 1 · <code>probabilities</code> | <code>[0.2, 0.8, 0.6, 0.4]</code> |
 | Line 3 · <code>errors</code> | <code>[0.04, 0.04, 0.16, 0.16]</code> |
 | Terminal · final line | <code>0.1 on 4 labelled cases</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -144,7 +161,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-28-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 28.1.1 / Steps 6–7 · What is the denominator of known outcomes on January 8?</strong></p>
+<p class="lesson-band"><strong>Section 28.1.1 / Steps 6–7 · Model and app · What is the denominator of known outcomes on January 8?</strong></p>
 
 <a id="lesson-28-1-1-step-6"></a>
 
@@ -187,6 +204,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-28-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-28-1-1)
 
-**Continue.** [28.1.2 · Distinguish observable shift from its cause](02-distinguish-observable-shift-from-its-cause.md#distinguish-observable-shift-from-its-cause). A change in the proportion of emails is observable. A change in why customers subscribe requires additional evidence.
+**You’re ready to continue when you can add a prediction to a performance metric after its outcome arrives** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [28.1.2 · Data and Prediction Monitoring](02-distinguish-observable-shift-from-its-cause.md#distinguish-observable-shift-from-its-cause). There you will investigate a change in observed inputs before interpreting its cause.
 
 <!-- learning-navigation: start 28.1.1 bottom -->
 

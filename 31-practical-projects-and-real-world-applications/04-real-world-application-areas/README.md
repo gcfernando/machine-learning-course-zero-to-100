@@ -1,14 +1,21 @@
 <!-- node-id: 31.4; role: topic -->
 # Real-World Application Areas
+
+**By the end of this unit, you can reframe the project for a new decision before reusing its machinery.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [31 Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) → 31.4 Real-World Application Areas
+
+**Build on the parent lesson.** [31 · Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) introduces how to assemble evidence that lets another learner repeat one complete project.
+
+**Before you start.** A baseline is a simple reference method. A repeatable project includes the inputs, runnable steps, outputs and a defined comparison. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Real-World Application Areas](#lesson-31-4-part-1) · [2. Real-World Application Areas](#lesson-31-4-part-2) · [3. Which domain-specific assumptions matter when transferring this project?](#lesson-31-4-part-3) · [Practice and answers](#lesson-31-4-practice)
+[1. Real-World Application Areas](#lesson-31-4-part-1) · [2. Work it out · Reframe the project for a new decision before reusing its machinery](#lesson-31-4-part-2) · [3. Model and app · Which domain-specific assumptions matter when transferring this project?](#lesson-31-4-part-3) · [Practice and answers](#lesson-31-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-31-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 31.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 31.4 / Steps 1–3 · Real-World Application Areas</strong></p>
 
 <a id="lesson-31-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which operational constraint rules out a model?
+A late-delivery estimate needs an order, a prediction time and a definition of late. Which operational constraint rules out a model?
 
-Translating the project to a new application requires checking when that application's measurements arrive and what its outcomes mean. In the worked program, start with <code>budget_ms</code> at <code>30</code>. Follow that value to the result in step 5.
+Translating the project to a new application requires checking when that application's measurements arrive and what its outcomes mean.
 
 <a id="lesson-31-4-step-2"></a>
 
@@ -55,11 +62,13 @@ Two projects share the same average error but have different deadlines. A 40 ms 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Build the smallest project that tests your claim. Add deployment or monitoring work when the claim requires evidence about operational behavior.
+
 Reframe the decision, target and observation time before moving a method to another domain.
 
 <a id="lesson-31-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 31.4 / Steps 4–5 · Real-World Application Areas</strong></p>
+<p class="lesson-band"><strong>Topic 31.4 / Steps 4–5 · Work it out · Reframe the project for a new decision before reusing its machinery</strong></p>
 
 <a id="lesson-31-4-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. A real system should compare the relevant
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A late-delivery estimate needs an order, a prediction time and a definition of late. Use this case to reframe the project for a new decision before reusing its machinery.
+
+**Worked reasoning.** A subscription label cannot evaluate that new task.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 31.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>budget_ms</code> | <code>30</code> |
 | Terminal · final line | <code>False</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-31-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 31.4 / Steps 6–7 · Which domain-specific assumptions matter when transferring this project?</strong></p>
+<p class="lesson-band"><strong>Topic 31.4 / Steps 6–7 · Model and app · Which domain-specific assumptions matter when transferring this project?</strong></p>
 
 <a id="lesson-31-4-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-31-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-31-4)
 
-**Continue.** [31.5 · Building a Portfolio and Professional Practice](../05-building-a-portfolio-and-professional-practice/README.md#building-a-portfolio-and-professional-practice). Report the negative result alongside the working interface. A baseline can be more accurate even when the trained project runs correctly.
+**You’re ready to continue when you can reframe the project for a new decision before reusing its machinery** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [31.5 · Building a Portfolio and Professional Practice](../05-building-a-portfolio-and-professional-practice/README.md#building-a-portfolio-and-professional-practice). There you will present a result alongside the information needed to judge it.
 
 <!-- learning-navigation: start 31.4 bottom -->
 

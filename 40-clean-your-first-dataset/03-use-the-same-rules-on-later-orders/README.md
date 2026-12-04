@@ -1,5 +1,8 @@
 <!-- node-id: 40.3; role: topic -->
 # Use the same rules on later orders
+
+**By the end of this unit, you can apply the saved cleaning rules when a later valid value exceeds the training maximum.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [40 Clean Your First Dataset](../README.md#clean-your-first-dataset) → 40.3 Use the Same Rules on Later Orders
@@ -14,11 +17,15 @@
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [40 · Clean Your First Dataset](../README.md#clean-your-first-dataset) introduces how to account for every input record when cleaning a messy dataset.
+
+**Before you start.** Raw records are the values as delivered. A cleaning contract records what to accept, transform or quarantine and any replacements learned from training. [Revisit 7.1.1 · Identifying Missing Values](../../07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md#which-tokens-carry-missing-information).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Use the same rules on later orders](#lesson-40-3-part-1) · [2. Use the same rules on later orders](#lesson-40-3-part-2) · [3. How can two probes test whether the fitted rules survived reuse?](#lesson-40-3-part-3) · [Practice and answers](#lesson-40-3-practice)
+[1. Use the same rules on later orders](#lesson-40-3-part-1) · [2. Work it out · Apply the saved cleaning rules when a later valid value exceeds the training maximum](#lesson-40-3-part-2) · [3. Model and app · How can two probes test whether the fitted rules survived reuse?](#lesson-40-3-part-3) · [Practice and answers](#lesson-40-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,15 +50,15 @@
 
 <a id="lesson-40-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 40.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 40.3 / Steps 1–3 · Use the same rules on later orders</strong></p>
 
 <a id="lesson-40-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How can two probes test whether the fitted rules survived reuse?
+A stock level can grow. How can two probes test whether the fitted rules survived reuse?
 
-Later inputs must pass through the same fitted rules in the same order. In the worked program, start with <code>replacement</code> at <code>4</code>. Follow that value to the result in step 5.
+Later inputs must pass through the same fitted rules in the same order.
 
 <a id="lesson-40-3-step-2"></a>
 
@@ -67,11 +74,13 @@ B001 records 100 items. Keep it and flag its size for source review. B002 has a 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Preserve a raw copy and an audit trail. Reuse learned quantities on later records unless intentionally training a new version.
+
 Reuse the declared training contract when a new order file arrives.
 
 <a id="lesson-40-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 40.3 / Steps 4–5 · Use the same rules on later orders</strong></p>
+<p class="lesson-band"><strong>Topic 40.3 / Steps 4–5 · Work it out · Apply the saved cleaning rules when a later valid value exceeds the training maximum</strong></p>
 
 <a id="lesson-40-3-step-4"></a>
 
@@ -96,6 +105,12 @@ Read each labeled card separately. The printed values describe the worked record
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A stock level can grow. Use this case to apply the saved cleaning rules when a later valid value exceeds the training maximum.
+
+**Worked reasoning.** If a positive count satisfies the contract, keep its real value and record the appropriate high-value flag instead of silently clipping it.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 40.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -104,6 +119,8 @@ Read each labeled card separately. The printed values describe the worked record
 | Line 2 · <code>later</code> | <code>[100, None]</code> |
 | Line 3 · <code>filled</code> | <code>[100, 4]</code> |
 | Terminal · final line | <code>[100, 4]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-40-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 40.3 / Steps 6–7 · How can two probes test whether the fitted rules survived reuse?</strong></p>
+<p class="lesson-band"><strong>Topic 40.3 / Steps 6–7 · Model and app · How can two probes test whether the fitted rules survived reuse?</strong></p>
 
 <a id="lesson-40-3-step-6"></a>
 
@@ -190,6 +207,8 @@ The backend validates field names, types and units, fills and scales the count, 
 The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-40.3"></a>
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -227,7 +246,9 @@ Sources read for this lesson are Python csv, Python statistics and scikit-learn 
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-40-3)
 
-**Continue.** [40.3.1 · Apply the saved contract without fitting again](01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again). Apply the saved email and phone mapping to an unseen channel. Keep the all-zero representation and report the unfamiliar value.
+**You’re ready to continue when you can apply the saved cleaning rules when a later valid value exceeds the training maximum** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [40.3.1 · Apply the Saved Contract Without Fitting Again](01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again). There you will fill a later blank using the frozen replacement while checking the filled flag in the cleaned row.
 
 <!-- learning-navigation: start 40.3 bottom -->
 

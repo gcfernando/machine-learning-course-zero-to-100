@@ -1,14 +1,21 @@
 <!-- node-id: 24.7; role: topic -->
 # Applications and Tools
+
+**By the end of this unit, you can identify the pieces needed to turn a static decision problem into an interactive experiment.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → 24.7 Applications and Tools
+
+**Build on the parent lesson.** [24 · Reinforcement Learning](../README.md#reinforcement-learning) introduces how to identify which action outcomes a historical contact table cannot show.
+
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Applications and Tools](#lesson-24-7-part-1) · [2. Applications and Tools](#lesson-24-7-part-2) · [3. What contract fields would a sequential decision system need beyond the current query?](#lesson-24-7-part-3) · [Practice and answers](#lesson-24-7-practice)
+[1. Applications and Tools](#lesson-24-7-part-1) · [2. Work it out · Identify the pieces needed to turn a static decision problem into an interactive experiment](#lesson-24-7-part-2) · [3. Model and app · What contract fields would a sequential decision system need beyond the current query?](#lesson-24-7-part-3) · [Practice and answers](#lesson-24-7-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-24-7-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 24.7 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 24.7 / Steps 1–3 · Applications and Tools</strong></p>
 
 <a id="lesson-24-7-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What ends a simulator episode?
+Choosing a different action in a spreadsheet does not generate a new next state or reward. What ends a simulator episode?
 
-A real sequential decision client would need a defined state, action and reward record. In the worked program, start with <code>ending</code> at <code>&#x27;bay&#x27;</code>. Follow that value to the result in step 5.
+A real sequential decision client would need a defined state, action and reward record.
 
 <a id="lesson-24-7-step-2"></a>
 
@@ -55,11 +62,13 @@ In a small warehouse simulator, reaching the delivery bay terminates the task. R
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Choose an environment whose dynamics, episode boundaries and reward represent the intended decision.
 
 <a id="lesson-24-7-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 24.7 / Steps 4–5 · Applications and Tools</strong></p>
+<p class="lesson-band"><strong>Topic 24.7 / Steps 4–5 · Work it out · Identify the pieces needed to turn a static decision problem into an interactive experiment</strong></p>
 
 <a id="lesson-24-7-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. The flags identify different causes of ep
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Choosing a different action in a spreadsheet does not generate a new next state or reward. Use this case to identify the pieces needed to turn a static decision problem into an interactive experiment.
+
+**Worked reasoning.** An interactive environment must define what follows each allowed action.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 24.7.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>ending</code> | <code>&#x27;bay&#x27;</code> |
 | Terminal · final line | <code>True False</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -125,7 +142,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-7-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 24.7 / Steps 6–7 · What contract fields would a sequential decision system need beyond the current query?</strong></p>
+<p class="lesson-band"><strong>Topic 24.7 / Steps 6–7 · Model and app · What contract fields would a sequential decision system need beyond the current query?</strong></p>
 
 <a id="lesson-24-7-step-6"></a>
 
@@ -168,6 +185,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-24-7"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -194,7 +213,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-7)
 
-**Continue.** [25 · Machine learning system design](../../25-machine-learning-system-design/README.md#machine-learning-system-design). Start with what the user must decide before designing the service: enter two known facts and receive a probability before contact.
+**You’re ready to continue when you can identify the pieces needed to turn a static decision problem into an interactive experiment** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [25 · Machine Learning System Design](../../25-machine-learning-system-design/README.md#machine-learning-system-design). There you will trace a decision deadline through the pieces of a prediction service.
 
 <!-- learning-navigation: start 24.7 bottom -->
 

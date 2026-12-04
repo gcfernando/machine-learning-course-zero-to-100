@@ -1,16 +1,23 @@
 <!-- node-id: 4.4.2; role: section -->
 # Compare training success with new cases
+
+**By the end of this unit, you can design a check for whether a rule works on previously unseen customers.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [4 Machine Learning Fundamentals](../README.md#machine-learning-fundamentals) → [4.4 Core Concepts of Learning](README.md#separate-choosing-a-model-from-checking-it) → 4.4.2 Generalization
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule) · [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals)
 
+**Build on the parent lesson.** [4.4 · Core Concepts of Learning](README.md#separate-choosing-a-model-from-checking-it) introduces how to assign distinct roles to the data used to choose and to judge a model.
+
+**Before you start.** A feature is information available when predicting. A target is the answer the learner will later compare with the prediction. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare training success with new cases](#lesson-4-4-2-part-1) · [2. Compare training success with new cases](#lesson-4-4-2-part-2) · [3. How many out-of-fold predictions does each candidate make here?](#lesson-4-4-2-part-3) · [Practice and answers](#lesson-4-4-2-practice)
+[1. Compare training success with new cases](#lesson-4-4-2-part-1) · [2. Work it out · Design a check for whether a rule works on previously unseen customers](#lesson-4-4-2-part-2) · [3. Model and app · How many out-of-fold predictions does each candidate make here?](#lesson-4-4-2-part-3) · [Practice and answers](#lesson-4-4-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-4-4-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 4.4.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 4.4.2 / Steps 1–3 · Compare training success with new cases</strong></p>
 
 <a id="lesson-4-4-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a model remember examples perfectly and still fail on a new one?
+A lookup table remembers each training call. Can a model remember examples perfectly and still fail on a new one?
 
-Measure generalization with predictions on people absent from the fitting fold. In the worked program, start with <code>new_x</code> at <code>4</code>. Follow that value to the result in step 5.
+Measure generalization with predictions on people absent from the fitting fold.
 
 <a id="lesson-4-4-2-step-2"></a>
 
@@ -65,11 +72,13 @@ Modern over-parameterized models can exhibit **double descent** as capacity grow
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use learned rules when past examples can inform future cases. Use a written rule directly for a fixed requirement such as rejecting negative counts.
+
 Compare performance on new customers whenever the claim concerns future callers. A training score mainly describes fit.
 
 <a id="lesson-4-4-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 4.4.2 / Steps 4–5 · Compare training success with new cases</strong></p>
+<p class="lesson-band"><strong>Section 4.4.2 / Steps 4–5 · Work it out · Design a check for whether a rule works on previously unseen customers</strong></p>
 
 <a id="lesson-4-4-2-step-4"></a>
 
@@ -100,6 +109,12 @@ Both outcomes occur for the same two email features. A candidate that memorizes 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A lookup table remembers each training call. Use this case to design a check for whether a rule works on previously unseen customers.
+
+**Worked reasoning.** Cover its IDs and offer a call from a new customer. Good recall of the original answers gives no answer to this new test.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 4.4.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -107,6 +122,8 @@ Both outcomes occur for the same two email features. A candidate that memorizes 
 | Line 4 · <code>new_x</code> | <code>4</code> |
 | Line 4 · <code>new_y</code> | <code>8</code> |
 | Terminal · final line | <code>0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -162,7 +179,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-4-4-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 4.4.2 / Steps 6–7 · How many out-of-fold predictions does each candidate make here?</strong></p>
+<p class="lesson-band"><strong>Section 4.4.2 / Steps 6–7 · Model and app · How many out-of-fold predictions does each candidate make here?</strong></p>
 
 <a id="lesson-4-4-2-step-6"></a>
 
@@ -205,6 +222,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-4-4-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -234,7 +253,9 @@ Write one row of the calculation on paper first. Identify its unit, output contr
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-4-4-2)
 
-**Continue.** [4.4.3 · State the assumptions behind a successful learner](03-limits-and-principles.md#state-the-assumptions-behind-a-successful-learner). Describe how the future input mix could differ from the examples that taught the rule.
+**You’re ready to continue when you can design a check for whether a rule works on previously unseen customers** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [4.4.3 · Fundamental Limits and Principles](03-limits-and-principles.md#state-the-assumptions-behind-a-successful-learner). There you will identify when a future request falls outside the evidence used for training.
 
 <!-- learning-navigation: start 4.4.2 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 40.2.1; role: section -->
 # Agree on rules for text counts and duplicates
+
+**By the end of this unit, you can assign a disposition to a malformed count, an empty count and a replay.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [40 Clean Your First Dataset](../README.md#clean-your-first-dataset) → [40.2 Clean the Training File](README.md#clean-the-training-file) → 40.2.1 Agree on Rules for Text, Counts, and Duplicates
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [40.2 · Clean the Training File](README.md#clean-the-training-file) introduces how to separate fixed cleaning rules from quantities learned on training records.
+
+**Before you start.** Raw records are the values as delivered. A cleaning contract records what to accept, transform or quarantine and any replacements learned from training. [Revisit 7.1.1 · Identifying Missing Values](../../07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md#which-tokens-carry-missing-information).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Agree on rules for text counts and duplicates](#lesson-40-2-1-part-1) · [2. Agree on rules for text counts and duplicates](#lesson-40-2-1-part-2) · [3. Why do a replay and a negative count need different dispositions?](#lesson-40-2-1-part-3) · [Practice and answers](#lesson-40-2-1-practice)
+[1. Agree on rules for text counts and duplicates](#lesson-40-2-1-part-1) · [2. Work it out · Assign a disposition to a malformed count, an empty count and a replay](#lesson-40-2-1-part-2) · [3. Model and app · Why do a replay and a negative count need different dispositions?](#lesson-40-2-1-part-3) · [Practice and answers](#lesson-40-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-40-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 40.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 40.2.1 / Steps 1–3 · Agree on rules for text counts and duplicates</strong></p>
 
 <a id="lesson-40-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why do a replay and a negative count need different dispositions?
+A declared blank can be retained for filling. Why do a replay and a negative count need different dispositions?
 
-A replayed event ID and a negative count need different handling. In the worked program, start with <code>service</code> at <code>&#x27;std&#x27;</code>. Follow that value to the result in step 5.
+A replayed event ID and a negative count need different handling.
 
 <a id="lesson-40-2-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Strip surrounding spaces and lowercase service names. STD means standard in this
 
 ## 3. When and where to use it
 
+**Choose the situation.** Preserve a raw copy and an audit trail. Reuse learned quantities on later records unless intentionally training a new version.
+
 Agree on missing, invalid and duplicate cases before applying a single cleanup operation.
 
 <a id="lesson-40-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 40.2.1 / Steps 4–5 · Agree on rules for text counts and duplicates</strong></p>
+<p class="lesson-band"><strong>Section 40.2.1 / Steps 4–5 · Work it out · Assign a disposition to a malformed count, an empty count and a replay</strong></p>
 
 <a id="lesson-40-2-1-step-4"></a>
 
@@ -94,6 +103,12 @@ Read each labeled card separately. The printed values describe the worked record
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A declared blank can be retained for filling. Use this case to assign a disposition to a malformed count, an empty count and a replay.
+
+**Worked reasoning.** An unreadable word needs an audit reason. Repeated delivery of an accepted event should not add another observation.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 40.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -101,6 +116,8 @@ Read each labeled card separately. The printed values describe the worked record
 | Line 1 · <code>service</code> | <code>&#x27;std&#x27;</code> |
 | Line 2 · <code>aliases</code> | <code>{&#x27;std&#x27;: &#x27;standard&#x27;}</code> |
 | Terminal · final line | <code>standard</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-40-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 40.2.1 / Steps 6–7 · Why do a replay and a negative count need different dispositions?</strong></p>
+<p class="lesson-band"><strong>Section 40.2.1 / Steps 6–7 · Model and app · Why do a replay and a negative count need different dispositions?</strong></p>
 
 <a id="lesson-40-2-1-step-6"></a>
 
@@ -188,6 +205,8 @@ The backend validates field names, types and units, fills and scales the count, 
 The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-40.2.1"></a>
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -219,7 +238,9 @@ Sources read for this lesson are Python csv, Python statistics and scikit-learn 
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-40-2-1)
 
-**Continue.** [40.2.2 · Learn a replacement for a blank count](02-learn-a-replacement-for-a-blank-count.md#learn-a-replacement-for-a-blank-count). Calculate the median from known training counts and save it. A missing value at prediction time reuses the saved replacement.
+**You’re ready to continue when you can assign a disposition to a malformed count, an empty count and a replay** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [40.2.2 · Learn a Replacement for a Blank Count](02-learn-a-replacement-for-a-blank-count.md#learn-a-replacement-for-a-blank-count). There you will calculate a median replacement from accepted measured training counts.
 
 <!-- learning-navigation: start 40.2.1 bottom -->
 

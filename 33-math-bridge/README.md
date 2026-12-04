@@ -1,5 +1,8 @@
 <!-- node-id: 33; role: chapter -->
 # A bridge into mathematics
+
+**By the end of this unit, you can describe the same calls using a count and a fraction with named units.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Learning map** · 33 · Elementary Mathematics for ML. [Full numbered map](../docs/seven-step-coverage.md)
@@ -14,11 +17,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. A bridge into mathematics](#lesson-33-part-1) · [2. Work through the example](#lesson-33-part-2) · [3. Follow the prediction to the client](#lesson-33-part-3) · [Practice and answers](#lesson-33-practice)
+[1. A bridge into mathematics](#lesson-33-part-1) · [2. Work it out · Describe the same calls using a count and a fraction with named units](#lesson-33-part-2) · [3. From the saved model to the browser](#lesson-33-part-3) · [Practice and answers](#lesson-33-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,7 +47,7 @@
 
 <a id="lesson-33-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 33 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 33 / Steps 1–3 · A bridge into mathematics</strong></p>
 
 <a id="lesson-33-step-1"></a>
 
@@ -62,6 +67,8 @@ Mathematics gives us ways to describe quantities and check reasoning. Start by n
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use the arithmetic and notation topics before fitting a model if fractions or symbols feel unfamiliar. Use the cycle topics when a question involves repeating time. The reasoning topics help you decide how much a small example actually establishes.
 
 > [!NOTE]
@@ -79,7 +86,7 @@ The first three topics support the core path. The last two are specialization pr
 
 <a id="lesson-33-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 33 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Chapter 33 / Steps 4–5 · Work it out · Describe the same calls using a count and a fraction with named units</strong></p>
 
 <a id="lesson-33-step-4"></a>
 
@@ -98,6 +105,10 @@ The first four rows mix missing counts with known outcomes. Losing the unit atta
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two subscriptions among four opportunities give a count of two and a share of one half. Use this case to describe the same calls using a count and a fraction with named units.
+
+**Worked reasoning.** Neither number establishes what will happen on the next four calls.
+
 **Work it through on paper.** Two divided by four equals one half, 0.5 or 50%. The denominator is four opportunities. Keep it attached to the percentage when describing the example.
 
 Read one outcome at a time: yes, no, no, yes. Count four opportunities and two yes answers. Two out of four means one half. Compare your two tallies with the first line of the bridge program.
@@ -110,7 +121,7 @@ Run `python projects/pre-call/math_bridge.py` from the course root. The program 
 
 <a id="lesson-33-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 33 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Chapter 33 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-step-6"></a>
 
@@ -136,7 +147,9 @@ A probability of 0.294899 from blank/phone becomes 29.5% on the screen. A percen
 
 [Check the shared-project answers](shared-project-answers.md#answer-33)
 
-Continue to [33.1 · Count the parcels](01-arithmetic/README.md#count-the-parcels).
+**You’re ready to continue when you can describe the same calls using a count and a fraction with named units** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.1 · Arithmetic, Measurement and Rates](01-arithmetic/README.md#count-the-parcels). There you will count events, positive outcomes and distinct customers separately.
 
 <!-- learning-navigation: start 33 bottom -->
 

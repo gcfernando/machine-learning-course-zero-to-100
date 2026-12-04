@@ -1,5 +1,8 @@
 <!-- node-id: 8.7; role: topic -->
 # Keep preprocessing and prediction together
+
+**By the end of this unit, you can reuse a complete fitted preprocessing chain for prediction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → 8.7 Preprocessing Pipelines
@@ -12,11 +15,15 @@
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8 · Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) introduces how to turn the available call fields into an ordered row a model can use.
+
+**Before you start.** A feature is an input to a model. A transformation expresses that input in a form the model can use. [Revisit 7 · Data Cleaning and Preprocessing](../../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Keep preprocessing and prediction together](#lesson-8-7-part-1) · [2. Keep preprocessing and prediction together](#lesson-8-7-part-2) · [3. What would two identical coefficient arrays fail to establish about two services?](#lesson-8-7-part-3) · [Practice and answers](#lesson-8-7-practice)
+[1. Keep preprocessing and prediction together](#lesson-8-7-part-1) · [2. Work it out · Reuse a complete fitted preprocessing chain for prediction](#lesson-8-7-part-2) · [3. Model and app · What would two identical coefficient arrays fail to establish about two services?](#lesson-8-7-part-3) · [Practice and answers](#lesson-8-7-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-8-7-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 8.7 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 8.7 / Steps 1–3 · Keep preprocessing and prediction together</strong></p>
 
 <a id="lesson-8-7-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What exactly must a serving process reload?
+One count should enter the same model with the same coordinate tomorrow. What exactly must a serving process reload?
 
-Persist feature construction and scoring parameters together to prevent a mismatch at serving time. In the worked program, start with <code>query</code> at <code>[3, &#x27;express&#x27;]</code>. Follow that value to the result in step 5.
+Persist feature construction and scoring parameters together to prevent a mismatch at serving time.
 
 <a id="lesson-8-7-step-2"></a>
 
@@ -67,11 +74,13 @@ This lesson serializes only an artifact generated in the same process, checks it
 
 ## 3. When and where to use it
 
+**Choose the situation.** Transform information that exists at prediction time. If the raw observation is unavailable or invalid, address that before choosing a numerical representation.
+
 Package transformations and prediction together when either one depends on fitted values or feature order.
 
 <a id="lesson-8-7-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 8.7 / Steps 4–5 · Keep preprocessing and prediction together</strong></p>
+<p class="lesson-band"><strong>Topic 8.7 / Steps 4–5 · Work it out · Reuse a complete fitted preprocessing chain for prediction</strong></p>
 
 <a id="lesson-8-7-step-4"></a>
 
@@ -96,6 +105,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** One count should enter the same model with the same coordinate tomorrow. Use this case to reuse a complete fitted preprocessing chain for prediction.
+
+**Worked reasoning.** Save its fitted center and scale alongside the weights so incoming traffic cannot move its ruler.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.7.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -104,6 +119,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 14 · <code>before</code> | <code>[[0.522737, 0.477263]]</code> |
 | Line 16 · <code>approved</code> | <code>&#x27;2bf700dadcda60408bb4843739ba4400917ef922d4b85c5cf626671165b6bf27&#x27;</code> |
 | Terminal · final line | <code>reload parity True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -170,7 +187,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-7-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 8.7 / Steps 6–7 · What would two identical coefficient arrays fail to establish about two services?</strong></p>
+<p class="lesson-band"><strong>Topic 8.7 / Steps 6–7 · Model and app · What would two identical coefficient arrays fail to establish about two services?</strong></p>
 
 <a id="lesson-8-7-step-6"></a>
 
@@ -213,6 +230,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-7"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -246,7 +265,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-7)
 
-**Continue.** [8.7.1 · Trace feature names, unknowns and schema at inference](01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference). Trace a named feature through validation, its saved encoded position and the response warning.
+**You’re ready to continue when you can reuse a complete fitted preprocessing chain for prediction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.7.1 · Verify a Fitted Transformation at Inference](01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference). There you will verify feature order and width when an incoming category is unfamiliar.
 
 <!-- learning-navigation: start 8.7 bottom -->
 

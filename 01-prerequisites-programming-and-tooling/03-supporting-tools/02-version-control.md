@@ -1,5 +1,8 @@
 <!-- node-id: 1.3.2; role: section -->
 # Inspect a saved revision
+
+**By the end of this unit, you can identify which project artifact changed between two runs.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.3 Supporting Tools](README.md#move-a-record-between-representations) → 1.3.2 Version Control and Collaboration
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.3 · Supporting Tools](README.md#move-a-record-between-representations) introduces how to turn a raw row into a request that can be exchanged between programs.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Inspect a saved revision](#lesson-1-3-2-part-1) · [2. Work through the example](#lesson-1-3-2-part-2) · [3. Follow the prediction to the client](#lesson-1-3-2-part-3) · [Practice and answers](#lesson-1-3-2-practice)
+[1. Inspect a saved revision](#lesson-1-3-2-part-1) · [2. Work it out · Identify which project artifact changed between two runs](#lesson-1-3-2-part-2) · [3. From the saved model to the browser](#lesson-1-3-2-part-3) · [Practice and answers](#lesson-1-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.3.2 / Steps 1–3 · Inspect a saved revision</strong></p>
 
 <a id="lesson-1-3-2-step-1"></a>
 
@@ -55,11 +62,13 @@ Version control records related file changes as revisions. A diff shows changed 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 Use Git status and a diff for human-readable edits. Use a digest for exact identity, including line endings. A matching digest tells you which bytes you have. It cannot tell you whether the data collection was scientifically sound.
 
 <a id="lesson-1-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.3.2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.3.2 / Steps 4–5 · Work it out · Identify which project artifact changed between two runs</strong></p>
 
 <a id="lesson-1-3-2-step-4"></a>
 
@@ -77,6 +86,10 @@ The two leading phone records have distinct call IDs and outcomes even though th
 <a id="lesson-1-3-2-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Two files have the same name. Use this case to identify which project artifact changed between two runs.
+
+**Worked reasoning.** How can you check whether the contents changed? Compare their content fingerprints separately for the data and the saved model.
 
 Locate the CSV and calculate its SHA-256 digest, as the chapter program does with `hashlib`. Compare it with `raw_sha256` in the contract report. For a proposed source change, inspect `git diff` on that file. Keep a proposed model artifact distinct from the trusted original during review.
 
@@ -165,6 +178,8 @@ with tempfile.TemporaryDirectory() as folder:
 
 **Guided change.** Change the expected doubled input to four with answer eight in a copy. Inspect the diff before merging and show the final saved line. [Check your answer](solutions/git_extensions.md).
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.3.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -172,9 +187,11 @@ with tempfile.TemporaryDirectory() as folder:
 | Terminal · first line | <code>M count.txt</code> |
 | Terminal · final line | <code>?? notes.txt</code> |
 
+</details>
+
 <a id="lesson-1-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.3.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.3.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-3-2-step-6"></a>
 
@@ -202,6 +219,8 @@ Include model version `pre-call-model-1` with a reported 29.5% so a colleague ca
 
 <a id="quiz-1-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -224,7 +243,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [summarize the observed records with a database query](03-data-access.md#ask-a-small-database-for-totals).
+**You’re ready to continue when you can identify which project artifact changed between two runs** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.3.3 · Data Access](03-data-access.md#ask-a-small-database-for-totals). There you will count events and positive outcomes within one group of a table.
 
 <!-- learning-navigation: start 1.3.2 bottom -->
 

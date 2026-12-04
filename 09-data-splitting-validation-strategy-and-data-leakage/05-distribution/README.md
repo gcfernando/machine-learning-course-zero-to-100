@@ -1,16 +1,23 @@
 <!-- node-id: 9.5; role: topic -->
 # Evaluate the distribution you intend to serve
+
+**By the end of this unit, you can identify new evaluation evidence needed when deployment inputs change.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → 9.5 Distribution Considerations
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9 · Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) introduces how to design a split that tests future calls from previously unseen customers.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Evaluate the distribution you intend to serve](#lesson-9-5-part-1) · [2. Evaluate the distribution you intend to serve](#lesson-9-5-part-2) · [3. Can similar overall error hide a shift in which channel dominates?](#lesson-9-5-part-3) · [Practice and answers](#lesson-9-5-practice)
+[1. Evaluate the distribution you intend to serve](#lesson-9-5-part-1) · [2. Work it out · Identify new evaluation evidence needed when deployment inputs change](#lesson-9-5-part-2) · [3. Model and app · Can similar overall error hide a shift in which channel dominates?](#lesson-9-5-part-3) · [Practice and answers](#lesson-9-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-9-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 9.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 9.5 / Steps 1–3 · Evaluate the distribution you intend to serve</strong></p>
 
 <a id="lesson-9-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What if tomorrow's inputs look different?
+If half of incoming calls use a new channel, an earlier test with none of that channel gives no direct performance measurement for that half. What if tomorrow's inputs look different?
 
-Evaluate on the mixture of people and opportunities you actually intend to serve. In the worked program, start with <code>train_items</code> at <code>[1, 2, 3, 4]</code>. Follow that value to the result in step 5.
+Evaluate on the mixture of people and opportunities you actually intend to serve.
 
 <a id="lesson-9-5-step-2"></a>
 
@@ -59,11 +66,13 @@ Compare production-like validation and deliberately shifted stress sets separate
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Evaluate the expected deployment distribution or report the limits when new groups lack observations.
 
 <a id="lesson-9-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 9.5 / Steps 4–5 · Evaluate the distribution you intend to serve</strong></p>
+<p class="lesson-band"><strong>Topic 9.5 / Steps 4–5 · Work it out · Identify new evaluation evidence needed when deployment inputs change</strong></p>
 
 <a id="lesson-9-5-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If half of incoming calls use a new channel, an earlier test with none of that channel gives no direct performance measurement for that half. Use this case to identify new evaluation evidence needed when deployment inputs change.
+
+**Worked reasoning.** Collect appropriately labeled later examples.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>train_items</code> | <code>[1, 2, 3, 4]</code> |
 | Line 3 · <code>future_items</code> | <code>[5, 6, 7, 8]</code> |
 | Terminal · final line | <code>outside training range 4 of 4</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 9.5 / Steps 6–7 · Can similar overall error hide a shift in which channel dominates?</strong></p>
+<p class="lesson-band"><strong>Topic 9.5 / Steps 6–7 · Model and app · Can similar overall error hide a shift in which channel dominates?</strong></p>
 
 <a id="lesson-9-5-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-5)
 
-**Continue.** [10 · Supervised learning](../../10-supervised-learning/README.md#supervised-learning). A decision is due before the call. Compare rules on customers the rules have never seen.
+**You’re ready to continue when you can identify new evaluation evidence needed when deployment inputs change** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10 · Supervised Learning](../../10-supervised-learning/README.md#supervised-learning). There you will explain what a supervised model can predict when equal inputs have different observed answers.
 
 <!-- learning-navigation: start 9.5 bottom -->
 

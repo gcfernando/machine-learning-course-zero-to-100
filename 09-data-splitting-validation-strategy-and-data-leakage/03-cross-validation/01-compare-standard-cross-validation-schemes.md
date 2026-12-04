@@ -1,16 +1,23 @@
 <!-- node-id: 9.3.1; role: section -->
 # Compare standard cross-validation schemes
+
+**By the end of this unit, you can choose a fold design that represents a rare outcome when the rows permit it.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → [9.3 Cross-Validation](README.md#rotate-development-folds-while-preserving-the-contract) → 9.3.1 Standard Methods
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9.3 · Cross-Validation](README.md#rotate-development-folds-while-preserving-the-contract) introduces how to trace which customers are fitted and which are held out in one validation round.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare standard cross-validation schemes](#lesson-9-3-1-part-1) · [2. Compare standard cross-validation schemes](#lesson-9-3-1-part-2) · [3. What question do the three grouped folds answer here?](#lesson-9-3-1-part-3) · [Practice and answers](#lesson-9-3-1-practice)
+[1. Compare standard cross-validation schemes](#lesson-9-3-1-part-1) · [2. Work it out · Choose a fold design that represents a rare outcome when the rows permit it](#lesson-9-3-1-part-2) · [3. Model and app · What question do the three grouped folds answer here?](#lesson-9-3-1-part-3) · [Practice and answers](#lesson-9-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-9-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 9.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 9.3.1 / Steps 1–3 · Compare standard cross-validation schemes</strong></p>
 
 <a id="lesson-9-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which rotations fit your record structure?
+If all positives land in one evaluation fold, other folds cannot test how well positives are detected. Which rotations fit your record structure?
 
-Choose ordinary, stratified, grouped or time-based folds according to what would constitute a genuinely new case. In the worked program, start with <code>y</code> at <code>[0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]</code>. Follow that value to the result in step 5.
+Choose ordinary, stratified, grouped or time-based folds according to what would constitute a genuinely new case.
 
 <a id="lesson-9-3-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Count model fits before launching a search. Five folds and ten candidates requir
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Use ordinary folds only where exchangeability is credible. Stratified folds address class balance rather than dependence.
 
 <a id="lesson-9-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 9.3.1 / Steps 4–5 · Compare standard cross-validation schemes</strong></p>
+<p class="lesson-band"><strong>Section 9.3.1 / Steps 4–5 · Work it out · Choose a fold design that represents a rare outcome when the rows permit it</strong></p>
 
 <a id="lesson-9-3-1-step-4"></a>
 
@@ -94,12 +103,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If all positives land in one evaluation fold, other folds cannot test how well positives are detected. Use this case to choose a fold design that represents a rare outcome when the rows permit it.
+
+**Worked reasoning.** Stratification spreads the labels subject to grouping and sample-size constraints.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 3 · <code>y</code> | <code>[0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1]</code> |
 | Terminal · final line | <code>8 Counter({0: 2, 1: 2})</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 9.3.1 / Steps 6–7 · What question do the three grouped folds answer here?</strong></p>
+<p class="lesson-band"><strong>Section 9.3.1 / Steps 6–7 · Model and app · What question do the three grouped folds answer here?</strong></p>
 
 <a id="lesson-9-3-1-step-6"></a>
 
@@ -188,6 +205,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -217,7 +236,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-3-1)
 
-**Continue.** [9.3.2 · Respect group and time structure](02-respect-group-and-time-structure.md#respect-group-and-time-structure). Respect both customer boundaries and label availability when constructing evaluation groups.
+**You’re ready to continue when you can choose a fold design that represents a rare outcome when the rows permit it** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.3.2 · Structure-Aware Methods](02-respect-group-and-time-structure.md#respect-group-and-time-structure). There you will respect time and label availability when constructing a validation fold.
 
 <!-- learning-navigation: start 9.3.1 bottom -->
 

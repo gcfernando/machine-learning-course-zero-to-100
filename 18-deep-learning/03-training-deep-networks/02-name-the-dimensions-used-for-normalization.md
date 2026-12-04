@@ -1,16 +1,23 @@
 <!-- node-id: 18.3.2; role: section -->
 # Name the dimensions used for normalization
+
+**By the end of this unit, you can identify which values are summarized when normalizing along an axis.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → [18.3 Training Deep Networks](README.md#observe-loss-under-repeated-updates) → 18.3.2 Normalization Layers
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18.3 · Training Deep Networks](README.md#observe-loss-under-repeated-updates) introduces how to compare training and held-out losses to judge whether improvement transfers.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Name the dimensions used for normalization](#lesson-18-3-2-part-1) · [2. Name the dimensions used for normalization](#lesson-18-3-2-part-2) · [3. How could batch normalization make independently served calls disagree with training behavior?](#lesson-18-3-2-part-3) · [Practice and answers](#lesson-18-3-2-practice)
+[1. Name the dimensions used for normalization](#lesson-18-3-2-part-1) · [2. Work it out · Identify which values are summarized when normalizing along an axis](#lesson-18-3-2-part-2) · [3. Model and app · How could batch normalization make independently served calls disagree with training behavior?](#lesson-18-3-2-part-3) · [Practice and answers](#lesson-18-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 18.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 18.3.2 / Steps 1–3 · Name the dimensions used for normalization</strong></p>
 
 <a id="lesson-18-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How could batch normalization make independently served calls disagree with training behavior?
+Write two calls as rows and three features as columns. How could batch normalization make independently served calls disagree with training behavior?
 
-Normalizing across a batch can make a prediction depend on its companions. In the worked program, start with <code>x</code> at <code>[[1, 3]]</code>. Follow that value to the result in step 5.
+Normalizing across a batch can make a prediction depend on its companions.
 
 <a id="lesson-18-3-2-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 Batch normalization uses batch statistics during training and stored running statistics during evaluation under its configuration. Layer normalization uses within-example feature statistics. Group normalization partitions channels; RMSNorm scales by root mean square without subtracting the mean. Different normalization axes produce different models.
 
@@ -59,11 +66,13 @@ Batch normalization uses batch statistics during training and stored running sta
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Specify which axes define normalization statistics and how those statistics behave during inference.
 
 <a id="lesson-18-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 18.3.2 / Steps 4–5 · Name the dimensions used for normalization</strong></p>
+<p class="lesson-band"><strong>Section 18.3.2 / Steps 4–5 · Work it out · Identify which values are summarized when normalizing along an axis</strong></p>
 
 <a id="lesson-18-3-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Write two calls as rows and three features as columns. Use this case to identify which values are summarized when normalizing along an axis.
+
+**Worked reasoning.** Working down a column compares the same feature across calls. Working across a row combines different features of one call.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 5 · <code>normalized</code> | <code>[[-0.999995, 0.999995]]</code> |
 | Line 6 · <code>values</code> | <code>[-0.999995, 0.999995]</code> |
 | Terminal · final line | <code>[-0.999995, 0.999995]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -141,7 +158,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 18.3.2 / Steps 6–7 · How could batch normalization make independently served calls disagree with training behavior?</strong></p>
+<p class="lesson-band"><strong>Section 18.3.2 / Steps 6–7 · Model and app · How could batch normalization make independently served calls disagree with training behavior?</strong></p>
 
 <a id="lesson-18-3-2-step-6"></a>
 
@@ -184,6 +201,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -212,7 +231,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-3-2)
 
-**Continue.** [18.3.3 · Distinguish dropout training and evaluation](03-distinguish-dropout-training-and-evaluation.md#distinguish-dropout-training-and-evaluation). Random dropout masks belong to the stated training procedure. A frozen serving path needs deterministic evaluation behavior.
+**You’re ready to continue when you can identify which values are summarized when normalizing along an axis** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.3.3 · Regularization in Deep Learning](03-distinguish-dropout-training-and-evaluation.md#distinguish-dropout-training-and-evaluation). There you will choose the proper prediction mode for a network trained with dropout.
 
 <!-- learning-navigation: start 18.3.2 bottom -->
 

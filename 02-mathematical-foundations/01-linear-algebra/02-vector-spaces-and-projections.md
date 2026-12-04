@@ -1,16 +1,23 @@
 <!-- node-id: 2.1.2; role: section -->
 # Vector spaces and projections
+
+**By the end of this unit, you can project outcomes onto one channel indicator and interpret the retained component.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.1 Linear Algebra](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.2 Vector Spaces
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.1 · Linear algebra: calculate with ordered measurements](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.2 · Vector Spaces. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.1 · Linear Algebra](README.md#linear-algebra-calculate-with-ordered-measurements) introduces how to assemble an ordered input vector and trace how it contributes to a score.
+
+**Before you start.** A row of numbers keeps its entries in an agreed order. A formula names the operations to perform on those entries. [Revisit 1.2.1 · NumPy](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Vector spaces and projections](#lesson-2-1-2-part-1) · [2. Work through the example](#lesson-2-1-2-part-2) · [3. Follow the prediction to the client](#lesson-2-1-2-part-3) · [Practice and answers](#lesson-2-1-2-practice)
+[1. Vector spaces and projections](#lesson-2-1-2-part-1) · [2. Work it out · Project outcomes onto one channel indicator and interpret the retained component](#lesson-2-1-2-part-2) · [3. From the saved model to the browser](#lesson-2-1-2-part-3) · [Practice and answers](#lesson-2-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.1.2 / Steps 1–3 · Vector spaces and projections</strong></p>
 
 <a id="lesson-2-1-2-step-1"></a>
 
@@ -53,11 +60,13 @@ A vector space is a collection of vectors closed under addition and scaling. All
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a small numerical case to check signs and units. A correct calculation on one case does not establish accuracy on new calls.
+
 Use projection to understand what a restricted set of patterns can capture. A phone-only direction cannot also describe the email outcomes. Adding directions increases what can be represented but can also make a model harder to estimate.
 
 <a id="lesson-2-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.1.2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.1.2 / Steps 4–5 · Work it out · Project outcomes onto one channel indicator and interpret the retained component</strong></p>
 
 <a id="lesson-2-1-2-step-4"></a>
 
@@ -75,6 +84,10 @@ Write the phone indicator as v = [1, 1, 0, 0] and the outcomes as y = [1, 0, 0, 
 <a id="lesson-2-1-2-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Write an indicator with 1 on email rows and 0 on phone rows. Use this case to project outcomes onto one channel indicator and interpret the retained component.
+
+**Worked reasoning.** Multiplying it by any one number always gives zero on the phone rows. That is a restriction on the fitted pattern.
 
 The dot product v·y is 1 and v·v is 2. Divide 1 by 2 and multiply v by that result. The projected pattern is [0.5, 0.5, 0, 0]. Subtract it from y. Its residual has dot product zero with v, the check for perpendicularity. This formula requires v to be nonzero.
 
@@ -122,6 +135,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -131,9 +146,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 6 · <code>A</code> | <code>[[1, 2], [0, 0]]</code> |
 | Terminal · final line | <code>1 [0.0, 0.0]</code> |
 
+</details>
+
 <a id="lesson-2-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.1.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.1.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-1-2-step-6"></a>
 
@@ -161,6 +178,8 @@ A user should still submit a count and channel. Substituting the projected phone
 
 <a id="quiz-2-1-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -178,7 +197,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [2.1.3 · Decompose a matrix into simpler maps](03-decompose-a-matrix-into-simpler-maps.md#decompose-a-matrix-into-simpler-maps).
+**You’re ready to continue when you can project outcomes onto one channel indicator and interpret the retained component** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.1.3 · Matrix Decompositions](03-decompose-a-matrix-into-simpler-maps.md#decompose-a-matrix-into-simpler-maps). There you will describe what information a reduced matrix representation keeps.
 
 <!-- learning-navigation: start 2.1.2 bottom -->
 

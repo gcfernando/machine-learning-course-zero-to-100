@@ -1,5 +1,8 @@
 <!-- node-id: 1.3.1; role: section -->
 # Record the environment that runs your code
+
+**By the end of this unit, you can record the interpreter, folder and command needed to reproduce a Python run.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.3 Supporting Tools](README.md#move-a-record-between-representations) → 1.3.1 Development Environment
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.3 · Supporting Tools](README.md#move-a-record-between-representations) introduces how to turn a raw row into a request that can be exchanged between programs.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Record the environment that runs your code](#lesson-1-3-1-part-1) · [2. Work through the example](#lesson-1-3-1-part-2) · [3. Follow the prediction to the client](#lesson-1-3-1-part-3) · [Practice and answers](#lesson-1-3-1-practice)
+[1. Record the environment that runs your code](#lesson-1-3-1-part-1) · [2. Work it out · Record the interpreter, folder and command needed to reproduce a Python run](#lesson-1-3-1-part-2) · [3. From the saved model to the browser](#lesson-1-3-1-part-3) · [Practice and answers](#lesson-1-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.3.1 / Steps 1–3 · Record the environment that runs your code</strong></p>
 
 <a id="lesson-1-3-1-step-1"></a>
 
@@ -55,11 +62,13 @@ An interpreter runs Python code. A virtual environment gives a project its own i
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 Record versions and the command when reproducing a result. Use an isolated environment if projects require different packages. Changing the data to fix an import error confuses two unrelated causes.
 
 <a id="lesson-1-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.3.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.3.1 / Steps 4–5 · Work it out · Record the interpreter, folder and command needed to reproduce a Python run</strong></p>
 
 <a id="lesson-1-3-1-step-4"></a>
 
@@ -77,6 +86,10 @@ Reading the first four rows should yield [1, 0, 0, 1] regardless of the path fro
 <a id="lesson-1-3-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Why can a command work in one folder and fail in another?
+
+**Worked reasoning.** A relative filename starts at the current folder. Record that folder along with the command and Python version.
 
 Run the setup commands in the shared project guide. In programming.py compare `platform.python_version()` and `Path.cwd()` with the instructions. The data path is anchored to the script’s project directory, so launching it from another folder can change the printed working directory without changing the CSV.
 
@@ -131,6 +144,8 @@ environment recorded True
 
 `sys.executable` identifies the actual interpreter. Display it when an installed package cannot be imported. In VS Code or PyCharm select that interpreter before running. Jupyter is useful for exploration, but a scheduled job needs explicit inputs, orderly execution and error reporting. In PowerShell, `Get-Location` shows your folder, `Get-ChildItem` lists files and `Set-Location` changes folders. On a Unix shell the corresponding commands are pwd, ls and cd. Quotes protect a path containing spaces. SSH connects a shell to another machine using an account and host supplied by its owner. A remote shell has its own files and interpreter. Never infer that a local package is installed remotely. Run `python -m ruff check` with a script path for lint findings and `python -m black --check` with the path to check formatting after installing those optional tools. Review the suggested edits and rerun the program. A linter checks selected rules; its success does not establish a correct calculation.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.3.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -138,9 +153,11 @@ environment recorded True
 | Terminal · first line | <code>[2, 4, 6] 12</code> |
 | Terminal · final line | <code>12</code> |
 
+</details>
+
 <a id="lesson-1-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.3.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.3.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-3-1-step-6"></a>
 
@@ -168,6 +185,8 @@ Launch Uvicorn using the same interpreter as the requirements installation. If t
 
 <a id="quiz-1-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -186,7 +205,9 @@ You are ready when your changed program runs and you can explain its result. If 
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [track which input or source file changed](02-version-control.md#inspect-a-saved-revision).
+**You’re ready to continue when you can record the interpreter, folder and command needed to reproduce a Python run** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.3.2 · Version Control and Collaboration](02-version-control.md#inspect-a-saved-revision). There you will identify which project artifact changed between two runs.
 
 <!-- learning-navigation: start 1.3.1 bottom -->
 

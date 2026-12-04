@@ -1,14 +1,21 @@
 <!-- node-id: 11.4.1; role: section -->
 # Build and Verify an Out-of-Fold Stack
+
+**By the end of this unit, you can check coverage and group separation in out-of-fold predictions.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [11 Ensemble Learning](../README.md#ensemble-learning) → [11.4 Stacking and Blending](README.md#stacking-and-blending) → 11.4.1 Build and Verify an Out-of-Fold Stack
+
+**Build on the parent lesson.** [11.4 · Stacking and Blending](README.md#stacking-and-blending) introduces how to identify overly optimistic inputs to a stacking model.
+
+**Before you start.** An ensemble combines several fitted rules. A base learner is one contributing rule. [Revisit 10.7 · Decision Trees](../../10-supervised-learning/07-decision-trees/README.md#read-a-root-split-and-its-leaves).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Build and Verify an Out-of-Fold Stack](#lesson-11-4-1-part-1) · [2. Build and Verify an Out-of-Fold Stack](#lesson-11-4-1-part-2) · [3. How can you assemble a second-stage training table without exposing its labels to the base fits?](#lesson-11-4-1-part-3) · [Practice and answers](#lesson-11-4-1-practice)
+[1. Build and Verify an Out-of-Fold Stack](#lesson-11-4-1-part-1) · [2. Work it out · Check coverage and group separation in out-of-fold predictions](#lesson-11-4-1-part-2) · [3. Model and app · How can you assemble a second-stage training table without exposing its labels to the base fits?](#lesson-11-4-1-part-3) · [Practice and answers](#lesson-11-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-11-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 11.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 11.4.1 / Steps 1–3 · Build and Verify an Out-of-Fold Stack</strong></p>
 
 <a id="lesson-11-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Did a fold see the row it predicted?
+For a two-call customer held out together, each call should receive one prediction made without that customer in the fit. Did a fold see the row it predicted?
 
-For each held-out customer, fit every base pipeline on the other folds. In the worked program, start with <code>targets</code> at <code>[2, 4, 6, 8]</code>. Follow that value to the result in step 5.
+For each held-out customer, fit every base pipeline on the other folds.
 
 <a id="lesson-11-4-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Split four training targets into two folds of two. For this transparent baseline
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use an ensemble when its members provide useful differences. Evaluate whether the improvement pays for the added computation.
+
 Build out-of-fold stacking inputs when the combiner would otherwise see predictions from a model fitted on its own labels.
 
 <a id="lesson-11-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 11.4.1 / Steps 4–5 · Build and Verify an Out-of-Fold Stack</strong></p>
+<p class="lesson-band"><strong>Section 11.4.1 / Steps 4–5 · Work it out · Check coverage and group separation in out-of-fold predictions</strong></p>
 
 <a id="lesson-11-4-1-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. Adding a final test row to either slice w
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For a two-call customer held out together, each call should receive one prediction made without that customer in the fit. Use this case to check coverage and group separation in out-of-fold predictions.
+
+**Worked reasoning.** Check the call IDs before training the combining rule.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 11.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -92,6 +107,8 @@ Follow the input into the calculation. Adding a final test row to either slice w
 | Line 1 · <code>targets</code> | <code>[2, 4, 6, 8]</code> |
 | Line 3 · <code>out</code> | <code>[7, 7, 3, 3]</code> |
 | Terminal · final line | <code>[7, 7, 3, 3]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -129,7 +146,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-11-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 11.4.1 / Steps 6–7 · How can you assemble a second-stage training table without exposing its labels to the base fits?</strong></p>
+<p class="lesson-band"><strong>Section 11.4.1 / Steps 6–7 · Model and app · How can you assemble a second-stage training table without exposing its labels to the base fits?</strong></p>
 
 <a id="lesson-11-4-1-step-6"></a>
 
@@ -172,6 +189,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-11-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -198,7 +217,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-11-4-1)
 
-**Continue.** [11.5 · Practical Considerations](../05-practical-considerations/README.md#practical-considerations). An ensemble has several fitted pieces. Every component, its order and its preprocessing must survive a reload before it can replace the compact model.
+**You’re ready to continue when you can check coverage and group separation in out-of-fold predictions** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [11.5 · Practical Considerations](../05-practical-considerations/README.md#practical-considerations). There you will compare an ensemble’s predictive benefit with its cost to serve.
 
 <!-- learning-navigation: start 11.4.1 bottom -->
 

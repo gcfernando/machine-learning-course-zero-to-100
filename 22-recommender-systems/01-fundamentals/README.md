@@ -1,16 +1,23 @@
 <!-- node-id: 22.1; role: topic -->
 # Distinguish a missing interaction from a rejection
+
+**By the end of this unit, you can interpret a recommendation outcome in the context of what the user saw.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [22 Recommender Systems](../README.md#recommender-systems) → 22.1 Fundamentals
 
 **Before you begin.** [9.3.2 · Respect group and time structure](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure) · [15.1.1 · Confusion-Matrix-Based Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics) · [18.5.2 · Mask future positions before attention](../../18-deep-learning/05-sequence-models/02-mask-future-positions-before-attention.md#mask-future-positions-before-attention)
 
+**Build on the parent lesson.** [22 · Recommender Systems](../README.md#recommender-systems) introduces how to distinguish no recorded interaction from a recorded rejection.
+
+**Before you start.** Exposure means the user had an opportunity to see an item. A recommendation ranks or selects items for such opportunities. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Distinguish a missing interaction from a rejection](#lesson-22-1-part-1) · [2. Distinguish a missing interaction from a rejection](#lesson-22-1-part-2) · [3. What does the empty phone/count-one cell actually tell you?](#lesson-22-1-part-3) · [Practice and answers](#lesson-22-1-practice)
+[1. Distinguish a missing interaction from a rejection](#lesson-22-1-part-1) · [2. Work it out · Interpret a recommendation outcome in the context of what the user saw](#lesson-22-1-part-2) · [3. Model and app · What does the empty phone/count-one cell actually tell you?](#lesson-22-1-part-3) · [Practice and answers](#lesson-22-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-22-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 22.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 22.1 / Steps 1–3 · Distinguish a missing interaction from a rejection</strong></p>
 
 <a id="lesson-22-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does the empty phone/count-one cell actually tell you?
+Draw two boxes labeled displayed and clicked. What does the empty phone/count-one cell actually tell you?
 
-Zero recorded phone events at count one means missing evidence. In the worked program, start with <code>observed</code> at <code>[[True, True, False], [True, False, True]]</code>. Follow that value to the result in step 5.
+Zero recorded phone events at count one means missing evidence.
 
 <a id="lesson-22-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Explicit feedback records a rating under its scale. An implicit click or view re
 
 ## 3. When and where to use it
 
+**Choose the situation.** Evaluate recommendations against what was available and shown. A missing interaction alone cannot establish dislike.
+
 Track display and response separately whenever unobserved items could otherwise look rejected.
 
 <a id="lesson-22-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 22.1 / Steps 4–5 · Distinguish a missing interaction from a rejection</strong></p>
+<p class="lesson-band"><strong>Topic 22.1 / Steps 4–5 · Work it out · Interpret a recommendation outcome in the context of what the user saw</strong></p>
 
 <a id="lesson-22-1-step-4"></a>
 
@@ -93,6 +102,12 @@ Read the printed quantities with the denominator and candidate set stated above.
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Draw two boxes labeled displayed and clicked. Use this case to interpret a recommendation outcome in the context of what the user saw.
+
+**Worked reasoning.** A click implies a display in ordinary logging. Missing both does not tell you what the person would have preferred.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 22.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -100,6 +115,8 @@ Read the printed quantities with the denominator and candidate set stated above.
 | Line 3 · <code>observed</code> | <code>[[True, True, False], [True, False, True]]</code> |
 | Line 4 · <code>values</code> | <code>[4, 2]</code> |
 | Terminal · final line | <code>[4.0, 2.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-22-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 22.1 / Steps 6–7 · What does the empty phone/count-one cell actually tell you?</strong></p>
+<p class="lesson-band"><strong>Topic 22.1 / Steps 6–7 · Model and app · What does the empty phone/count-one cell actually tell you?</strong></p>
 
 <a id="lesson-22-1-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-22-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -217,7 +236,9 @@ You are ready when your result agrees and your interpretation respects the candi
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-22-1)
 
-**Continue.** [22.2 · Compare a popularity score and content similarity](../02-classical-approaches/README.md#compare-a-popularity-score-and-content-similarity). A popularity count can rank frequently seen options. Success conditional on exposure is a separate quantity with a different denominator.
+**You’re ready to continue when you can interpret a recommendation outcome in the context of what the user saw** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [22.2 · Classical Approaches](../02-classical-approaches/README.md#compare-a-popularity-score-and-content-similarity). There you will choose a recommendation baseline for an item with no interaction history.
 
 <!-- learning-navigation: start 22.1 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 23; role: chapter -->
 # Generative AI and Foundation Models
+
+**By the end of this unit, you can verify a generated explanation against the actual prediction response.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -19,11 +22,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../20-natural-language-processing-nlp/README.md#natural-language-processing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Generative AI and Foundation Models](#lesson-23-part-1) · [2. Generative AI and Foundation Models](#lesson-23-part-2) · [3. How could a fluent statement about a call be unsupported by its record?](#lesson-23-part-3) · [Practice and answers](#lesson-23-practice)
+[1. Generative AI and Foundation Models](#lesson-23-part-1) · [2. Work it out · Verify a generated explanation against the actual prediction response](#lesson-23-part-2) · [3. Model and app · How could a fluent statement about a call be unsupported by its record?](#lesson-23-part-3) · [Practice and answers](#lesson-23-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -47,7 +52,7 @@
 
 <a id="lesson-23-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 23 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 23 / Steps 1–3 · Generative AI and Foundation Models</strong></p>
 
 <a id="lesson-23-step-1"></a>
 
@@ -99,6 +104,8 @@ Vaswani et al., 2017, [Transformer architecture](https://arxiv.org/abs/1706.0376
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Use generation when the application needs text or other synthesized content. Retrieve verified facts for numerical claims.
 
 A colleague asks a model to explain a call.
@@ -107,7 +114,7 @@ Use the worked miniature below when you need the technique's original input type
 
 <a id="lesson-23-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 23 / Steps 4–5 · Generative AI and Foundation Models</strong></p>
+<p class="lesson-band"><strong>Chapter 23 / Steps 4–5 · Work it out · Verify a generated explanation against the actual prediction response</strong></p>
 
 <a id="lesson-23-step-4"></a>
 
@@ -125,6 +132,10 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 <a id="lesson-23-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** The service returns 0.33 and the text says 70%. Use this case to verify a generated explanation against the actual prediction response.
+
+**Worked reasoning.** Convert the returned number to 33% and correct the explanation. The scorer is the source for that particular prediction.
 
 **Work it through on paper.** It needs the returned probability and model version for the specific request. Generated text is an explanation presented to the learner. The saved scorer supplies the numerical estimate.
 
@@ -149,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 23 / Steps 6–7 · How could a fluent statement about a call be unsupported by its record?</strong></p>
+<p class="lesson-band"><strong>Chapter 23 / Steps 6–7 · Model and app · How could a fluent statement about a call be unsupported by its record?</strong></p>
 
 <a id="lesson-23-step-6"></a>
 
@@ -204,7 +215,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-23)
 
-**Continue.** [23.1 · Generative Modeling Foundations](01-generative-modeling-foundations/README.md#generative-modeling-foundations). Generating a sequence samples successive choices. The call predictor returns one probability for a defined event and generates no text.
+**You’re ready to continue when you can verify a generated explanation against the actual prediction response** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.1 · Generative Modeling Foundations](01-generative-modeling-foundations/README.md#generative-modeling-foundations). There you will distinguish plausible generated examples from independent evidence of performance.
 
 <!-- learning-navigation: start 23 bottom -->
 

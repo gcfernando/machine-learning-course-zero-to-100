@@ -1,5 +1,8 @@
 <!-- node-id: 38.2; role: topic -->
 # Execute and Report
+
+**By the end of this unit, you can report a reproduction even when the improvement is smaller than expected.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [38 Research and Experimental Practice](../README.md#research-and-experimental-practice) → 38.2 Execute and Report
@@ -10,11 +13,15 @@
 |---|---|---|
 | 38.2.1 | Section | [Run an Ablation and Write a Negative-Results Report](01-run-an-ablation-and-write-a-negative-results-report.md#run-an-ablation-and-write-a-negative-results-report) |
 
+**Build on the parent lesson.** [38 · Research and Experimental Practice](../README.md#research-and-experimental-practice) introduces how to turn an exploratory improvement into a repeatable comparison.
+
+**Before you start.** A protocol states in advance what you will compare and how. An independent result comes from evidence that did not select the original finding. [Revisit 15.6.1 · Selection Principles](../../15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/01-selection-principles.md#selection-principles).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Execute and Report](#lesson-38-2-part-1) · [2. Execute and Report](#lesson-38-2-part-2) · [3. Which evidence should accompany a negative result?](#lesson-38-2-part-3) · [Practice and answers](#lesson-38-2-practice)
+[1. Execute and Report](#lesson-38-2-part-1) · [2. Work it out · Report a reproduction even when the improvement is smaller than expected](#lesson-38-2-part-2) · [3. Model and app · Which evidence should accompany a negative result?](#lesson-38-2-part-3) · [Practice and answers](#lesson-38-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-38-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 38.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 38.2 / Steps 1–3 · Execute and Report</strong></p>
 
 <a id="lesson-38-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Is the improvement paired across seeds?
+Record the observed difference, uncertainty and departures from the original protocol. Is the improvement paired across seeds?
 
-Report the baseline, the new result and their difference even when the experiment disappoints. In the worked program, start with <code>new_scores</code> at <code>[0.72, 0.68, 0.74]</code>. Follow that value to the result in step 5.
+Report the baseline, the new result and their difference even when the experiment disappoints.
 
 <a id="lesson-38-2-step-2"></a>
 
@@ -61,11 +68,13 @@ Two methods run on identical splits and seeds. Subtract the baseline score for e
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use controlled comparisons for a research claim. When multiple things change, describe the result as a combined change until you can isolate its cause.
+
 Report discrepancies and unsuccessful comparisons whenever explaining an experimental result.
 
 <a id="lesson-38-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 38.2 / Steps 4–5 · Execute and Report</strong></p>
+<p class="lesson-band"><strong>Topic 38.2 / Steps 4–5 · Work it out · Report a reproduction even when the improvement is smaller than expected</strong></p>
 
 <a id="lesson-38-2-step-4"></a>
 
@@ -91,12 +100,20 @@ Follow the input into the calculation. A claim of universal improvement is contr
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Record the observed difference, uncertainty and departures from the original protocol. Use this case to report a reproduction even when the improvement is smaller than expected.
+
+**Worked reasoning.** A smaller or negative result is still evidence about the stated experiment.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 38.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>new_scores</code> | <code>[0.72, 0.68, 0.74]</code> |
 | Terminal · final line | <code>[0.02, -0.02, 0.04]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-38-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 38.2 / Steps 6–7 · Which evidence should accompany a negative result?</strong></p>
+<p class="lesson-band"><strong>Topic 38.2 / Steps 6–7 · Model and app · Which evidence should accompany a negative result?</strong></p>
 
 <a id="lesson-38-2-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-38-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -206,7 +225,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-38-2)
 
-**Continue.** [38.2.1 · Run an Ablation and Write a Negative-Results Report](01-run-an-ablation-and-write-a-negative-results-report.md#run-an-ablation-and-write-a-negative-results-report). Removing the features and predicting the training fraction provides a simple reference. Report its lower final error and equal contact actions.
+**You’re ready to continue when you can report a reproduction even when the improvement is smaller than expected** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [38.2.1 · Run an Ablation and Write a Negative-Results Report](01-run-an-ablation-and-write-a-negative-results-report.md#run-an-ablation-and-write-a-negative-results-report). There you will isolate one feature’s contribution with an ablation comparison.
 
 <!-- learning-navigation: start 38.2 bottom -->
 

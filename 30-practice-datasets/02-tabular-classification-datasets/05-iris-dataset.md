@@ -1,14 +1,21 @@
 <!-- node-id: 30.2.5; role: section -->
 # Iris Dataset
+
+**By the end of this unit, you can choose an evaluation that matches a multiclass prediction task.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.2 Tabular Classification Datasets](README.md#tabular-classification-datasets) → 30.2.5 Iris Dataset
+
+**Build on the parent lesson.** [30.2 · Tabular Classification Datasets](README.md#tabular-classification-datasets) introduces how to compare accuracy with positive-class recall on an imbalanced task.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Iris Dataset](#lesson-30-2-5-part-1) · [2. Iris Dataset](#lesson-30-2-5-part-2) · [3. How does a measured flower length differ from a channel indicator?](#lesson-30-2-5-part-3) · [Practice and answers](#lesson-30-2-5-practice)
+[1. Iris Dataset](#lesson-30-2-5-part-1) · [2. Work it out · Choose an evaluation that matches a multiclass prediction task](#lesson-30-2-5-part-2) · [3. Model and app · How does a measured flower length differ from a channel indicator?](#lesson-30-2-5-part-3) · [Practice and answers](#lesson-30-2-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-2-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.2.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.2.5 / Steps 1–3 · Iris Dataset</strong></p>
 
 <a id="lesson-30-2-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a classifier distinguish three flower species?
+A flower model can confuse one species with another. Can a classifier distinguish three flower species?
 
-A flower measurement carries length units while a channel indicator takes values zero and one. In the worked program, start with <code>petal_cm</code> at <code>1.4</code>. Follow that value to the result in step 5.
+A flower measurement carries length units while a channel indicator takes values zero and one.
 
 <a id="lesson-30-2-5-step-2"></a>
 
@@ -55,11 +62,13 @@ Iris includes four flower measurements and three species. Compute one input feat
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use a multiclass example to practice label mappings and per-class errors rather than one positive-class cutoff.
 
 <a id="lesson-30-2-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.2.5 / Steps 4–5 · Iris Dataset</strong></p>
+<p class="lesson-band"><strong>Section 30.2.5 / Steps 4–5 · Work it out · Choose an evaluation that matches a multiclass prediction task</strong></p>
 
 <a id="lesson-30-2-5-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. The classifier expects the same units dur
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A flower model can confuse one species with another. Use this case to choose an evaluation that matches a multiclass prediction task.
+
+**Worked reasoning.** Tabulate the reference and predicted species so the reader can see which classes are confused.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.2.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>petal_cm</code> | <code>1.4</code> |
 | Terminal · final line | <code>14.0 mm</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -136,7 +153,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-2-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.2.5 / Steps 6–7 · How does a measured flower length differ from a channel indicator?</strong></p>
+<p class="lesson-band"><strong>Section 30.2.5 / Steps 6–7 · Model and app · How does a measured flower length differ from a channel indicator?</strong></p>
 
 <a id="lesson-30-2-5-step-6"></a>
 
@@ -179,6 +196,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-2-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -205,7 +224,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-2-5)
 
-**Continue.** [30.3 · Tabular Regression Datasets](../03-tabular-regression-datasets/README.md#tabular-regression-datasets). A continuous response has units and a range. A binary subscription outcome instead makes squared error a measure of probability accuracy.
+**You’re ready to continue when you can choose an evaluation that matches a multiclass prediction task** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.3 · Tabular Regression Datasets](../03-tabular-regression-datasets/README.md#tabular-regression-datasets). There you will interpret a numerical prediction error in the target’s units.
 
 <!-- learning-navigation: start 30.2.5 bottom -->
 

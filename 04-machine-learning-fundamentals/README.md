@@ -1,5 +1,8 @@
 <!-- node-id: 4; role: chapter -->
 # Machine learning fundamentals
+
+**By the end of this unit, you can compare a learned prediction rule against a simple baseline on fresh calls.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -16,11 +19,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A feature is information available when predicting. A target is the answer the learner will later compare with the prediction. [Revisit 0 · Start Here and Choose a Learning Path](../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Machine learning fundamentals](#lesson-4-part-1) · [2. Machine learning fundamentals](#lesson-4-part-2) · [3. Does fitting coefficients guarantee a better probability estimate?](#lesson-4-part-3) · [Practice and answers](#lesson-4-practice)
+[1. Machine learning fundamentals](#lesson-4-part-1) · [2. Work it out · Compare a learned prediction rule against a simple baseline on fresh calls](#lesson-4-part-2) · [3. Model and app · Does fitting coefficients guarantee a better probability estimate?](#lesson-4-part-3) · [Practice and answers](#lesson-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,7 +49,7 @@
 
 <a id="lesson-4-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 4 / Steps 1–3 · Machine learning fundamentals</strong></p>
 
 <a id="lesson-4-step-1"></a>
 
@@ -85,6 +90,8 @@ An acceptable duration brief uses submitted item count as a feature, one order a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use learned rules when past examples can inform future cases. Use a written rule directly for a fixed requirement such as rejecting negative counts.
+
 Use machine learning for a recurring prediction with suitable historical examples. A fixed contract is preferable for enforcing a known input rule.
 
 A learned rule needs a repeatable comparison against a simple alternative on later customers.
@@ -93,7 +100,7 @@ Fit the constant and the logistic model using the same allowed training informat
 
 <a id="lesson-4-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 4 / Steps 4–5 · Machine learning fundamentals</strong></p>
+<p class="lesson-band"><strong>Chapter 4 / Steps 4–5 · Work it out · Compare a learned prediction rule against a simple baseline on fresh calls</strong></p>
 
 <a id="lesson-4-step-4"></a>
 
@@ -113,6 +120,10 @@ The outcome can vary at the same inputs. A simple benchmark makes measurable wha
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Would a complicated rule help if it performed exactly like a constant guess?
+
+**Worked reasoning.** Score both on the same unused calls and count mistakes in the same way.
+
 **Work it through on paper.** The training group contains 28 positive outcomes among 96 calls. Its constant estimate is 28/96, about 0.292, for every later request. That gives a feature-based model a comparison it must earn.
 
 **Manual calculation or check.** Estimate the constant from training alone: 28/96 ≈ 0.291667. For each later call square the difference between the estimate and its zero-or-one outcome, then average the 96 errors. The model scores 0.215159 and the constant 0.210938.
@@ -129,7 +140,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-4-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 4 / Steps 6–7 · Does fitting coefficients guarantee a better probability estimate?</strong></p>
+<p class="lesson-band"><strong>Chapter 4 / Steps 6–7 · Model and app · Does fitting coefficients guarantee a better probability estimate?</strong></p>
 
 <a id="lesson-4-step-6"></a>
 
@@ -182,7 +193,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-4)
 
-**Continue.** [4.1 · Decide whether examples should choose the rule](01-what-is-machine-learning/README.md#decide-whether-examples-should-choose-the-rule). Choose learning when examples can improve a rule and outcomes will arrive for checking. A measured baseline is a valid result.
+**You’re ready to continue when you can compare a learned prediction rule against a simple baseline on fresh calls** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [4.1 · What Is Machine Learning?](01-what-is-machine-learning/README.md#decide-whether-examples-should-choose-the-rule). There you will decide which parts of an application need a learned rule.
 
 <!-- learning-navigation: start 4 bottom -->
 

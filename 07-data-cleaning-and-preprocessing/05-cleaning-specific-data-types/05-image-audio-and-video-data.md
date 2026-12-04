@@ -1,14 +1,21 @@
 <!-- node-id: 7.5.5; role: section -->
 # Check a media asset against its label
+
+**By the end of this unit, you can identify which media measurements a call row actually supplies.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.5 Cleaning Specific Data Types](README.md#give-each-field-a-contract) → 7.5.5 Image, Audio, and Video Data
+
+**Build on the parent lesson.** [7.5 · Cleaning Specific Data Types](README.md#give-each-field-a-contract) introduces how to write a validation rule appropriate to a field’s data type.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check a media asset against its label](#lesson-7-5-5-part-1) · [2. Check a media asset against its label](#lesson-7-5-5-part-2) · [3. Can an email channel value stand in for the contents of an email attachment?](#lesson-7-5-5-part-3) · [Practice and answers](#lesson-7-5-5-practice)
+[1. Check a media asset against its label](#lesson-7-5-5-part-1) · [2. Work it out · Identify which media measurements a call row actually supplies](#lesson-7-5-5-part-2) · [3. Model and app · Can an email channel value stand in for the contents of an email attachment?](#lesson-7-5-5-part-3) · [Practice and answers](#lesson-7-5-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-7-5-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.5.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.5.5 / Steps 1–3 · Check a media asset against its label</strong></p>
 
 <a id="lesson-7-5-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can an email channel value stand in for the contents of an email attachment?
+A channel value of phone tells you how contact was planned. Can an email channel value stand in for the contents of an email attachment?
 
-For a media task, validate the asset, label and ownership of the example together. In the worked program, start with <code>pixels</code> at <code>[[10, 20, 30], [0, 255, 90]]</code>. Follow that value to the result in step 5.
+For a media task, validate the asset, label and ownership of the example together.
 
 <a id="lesson-7-5-5-step-2"></a>
 
@@ -55,11 +62,13 @@ This tiny grayscale image has two rows of three pixels. Each pixel must have an 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Check asset identity, decoding and the label link before treating a recording or image as training evidence.
 
 <a id="lesson-7-5-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.5.5 / Steps 4–5 · Check a media asset against its label</strong></p>
+<p class="lesson-band"><strong>Section 7.5.5 / Steps 4–5 · Work it out · Identify which media measurements a call row actually supplies</strong></p>
 
 <a id="lesson-7-5-5-step-4"></a>
 
@@ -78,12 +87,20 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A channel value of phone tells you how contact was planned. Use this case to identify which media measurements a call row actually supplies.
+
+**Worked reasoning.** It supplies neither sound samples nor a transcript. A speech task needs an actual recording with a matching event ID.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.5.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>pixels</code> | <code>[[10, 20, 30], [0, 255, 90]]</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -129,7 +146,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-5-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.5.5 / Steps 6–7 · Can an email channel value stand in for the contents of an email attachment?</strong></p>
+<p class="lesson-band"><strong>Section 7.5.5 / Steps 6–7 · Model and app · Can an email channel value stand in for the contents of an email attachment?</strong></p>
 
 <a id="lesson-7-5-5-step-6"></a>
 
@@ -174,6 +191,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-5-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-5-5)
 
-**Continue.** [7.5.6 · Validate coordinates and links](06-prepare-spatial-and-graph-records.md#validate-coordinates-and-links). Require coordinate conventions and link endpoints before treating a record as spatial or relational data.
+**You’re ready to continue when you can identify which media measurements a call row actually supplies** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.5.6 · Prepare Spatial and Graph Records](06-prepare-spatial-and-graph-records.md#validate-coordinates-and-links). There you will verify that a linked observation belongs to the intended event and is valid for its type.
 
 <!-- learning-navigation: start 7.5.5 bottom -->
 

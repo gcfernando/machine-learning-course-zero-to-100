@@ -1,14 +1,21 @@
 <!-- node-id: 24.2; role: topic -->
 # Mathematical Framework
+
+**By the end of this unit, you can calculate a discounted return from a short reward sequence.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → 24.2 Mathematical Framework
+
+**Build on the parent lesson.** [24 · Reinforcement Learning](../README.md#reinforcement-learning) introduces how to identify which action outcomes a historical contact table cannot show.
+
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Mathematical Framework](#lesson-24-2-part-1) · [2. Mathematical Framework](#lesson-24-2-part-2) · [3. Which transition information is absent from two successive call rows?](#lesson-24-2-part-3) · [Practice and answers](#lesson-24-2-practice)
+[1. Mathematical Framework](#lesson-24-2-part-1) · [2. Work it out · Calculate a discounted return from a short reward sequence](#lesson-24-2-part-2) · [3. Model and app · Which transition information is absent from two successive call rows?](#lesson-24-2-part-3) · [Practice and answers](#lesson-24-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-24-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 24.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 24.2 / Steps 1–3 · Mathematical Framework</strong></p>
 
 <a id="lesson-24-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What is the expected return of a risky move?
+Receive one unit now and six one step later. What is the expected return of a risky move?
 
-A transition model needs state, action and next state. In the worked program, start with <code>p</code> at <code>0.5</code>. Follow that value to the result in step 5.
+A transition model needs state, action and next state.
 
 <a id="lesson-24-2-step-2"></a>
 
@@ -55,11 +62,13 @@ A Markov decision process specifies states, actions, rewards and next-state prob
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Use a discounted return when the objective explicitly weights near and distant rewards differently.
 
 <a id="lesson-24-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 24.2 / Steps 4–5 · Mathematical Framework</strong></p>
+<p class="lesson-band"><strong>Topic 24.2 / Steps 4–5 · Work it out · Calculate a discounted return from a short reward sequence</strong></p>
 
 <a id="lesson-24-2-step-4"></a>
 
@@ -89,12 +98,20 @@ Follow the input into the calculation. This averages across possible transitions
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Receive one unit now and six one step later. Use this case to calculate a discounted return from a short reward sequence.
+
+**Worked reasoning.** At a discount of one half, the two-step return is one plus three, or four.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 24.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>p</code> | <code>0.5</code> |
 | Terminal · final line | <code>2.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 24.2 / Steps 6–7 · Which transition information is absent from two successive call rows?</strong></p>
+<p class="lesson-band"><strong>Topic 24.2 / Steps 6–7 · Model and app · Which transition information is absent from two successive call rows?</strong></p>
 
 <a id="lesson-24-2-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-24-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-2)
 
-**Continue.** [24.3 · Dynamic Programming (Known Model)](../03-dynamic-programming-known-model/README.md#dynamic-programming-known-model). Planning by dynamic programming needs known transition and reward tables. The CSV's missing channel choices leave those tables unidentified.
+**You’re ready to continue when you can calculate a discounted return from a short reward sequence** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [24.3 · Dynamic Programming (Known Model)](../03-dynamic-programming-known-model/README.md#dynamic-programming-known-model). There you will combine an immediate reward with the discounted value of a known next state.
 
 <!-- learning-navigation: start 24.2 bottom -->
 

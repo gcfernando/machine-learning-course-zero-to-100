@@ -1,5 +1,8 @@
 <!-- node-id: 30.4; role: topic -->
 # Image Datasets
+
+**By the end of this unit, you can split image examples by original source before augmenting them.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → 30.4 Image Datasets
@@ -11,11 +14,15 @@
 | 30.4.1 | Section | [MNIST Dataset](01-mnist-dataset.md#mnist-dataset) |
 | 30.4.2 | Section | [Fashion-MNIST](02-fashion-mnist.md#fashion-mnist) |
 
+**Build on the parent lesson.** [30 · Practice Datasets](../README.md#practice-datasets) introduces how to check whether a second dataset supports the same prediction question.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Image Datasets](#lesson-30-4-part-1) · [2. Image Datasets](#lesson-30-4-part-2) · [3. What data and labels are required before trying an image dataset?](#lesson-30-4-part-3) · [Practice and answers](#lesson-30-4-practice)
+[1. Image Datasets](#lesson-30-4-part-1) · [2. Work it out · Split image examples by original source before augmenting them](#lesson-30-4-part-2) · [3. Model and app · What data and labels are required before trying an image dataset?](#lesson-30-4-part-3) · [Practice and answers](#lesson-30-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -40,15 +47,15 @@
 
 <a id="lesson-30-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 30.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 30.4 / Steps 1–3 · Image Datasets</strong></p>
 
 <a id="lesson-30-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does scaling a grayscale pixel do?
+A flipped copy of a training image keeps much of the original evidence. What does scaling a grayscale pixel do?
 
-An image record must point to pixels and a label. In the worked program, start with <code>pixel</code> at <code>255</code>. Follow that value to the result in step 5.
+An image record must point to pixels and a label.
 
 <a id="lesson-30-4-step-2"></a>
 
@@ -62,11 +69,13 @@ An 8-bit intensity ranges from 0 to 255. Dividing by 255 places the value in [0,
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Keep related images or derived versions together when evaluating generalization.
 
 <a id="lesson-30-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 30.4 / Steps 4–5 · Image Datasets</strong></p>
+<p class="lesson-band"><strong>Topic 30.4 / Steps 4–5 · Work it out · Split image examples by original source before augmenting them</strong></p>
 
 <a id="lesson-30-4-step-4"></a>
 
@@ -91,12 +100,20 @@ Follow the input into the calculation. The scaled intensity still belongs to the
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A flipped copy of a training image keeps much of the original evidence. Use this case to split image examples by original source before augmenting them.
+
+**Worked reasoning.** Assign the original and all copies to one partition before checking generalization.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>pixel</code> | <code>255</code> |
 | Terminal · final line | <code>1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 30.4 / Steps 6–7 · What data and labels are required before trying an image dataset?</strong></p>
+<p class="lesson-band"><strong>Topic 30.4 / Steps 6–7 · Model and app · What data and labels are required before trying an image dataset?</strong></p>
 
 <a id="lesson-30-4-step-6"></a>
 
@@ -183,6 +200,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -212,7 +231,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-4)
 
-**Continue.** [30.4.1 · MNIST Dataset](01-mnist-dataset.md#mnist-dataset). Digit pixels occupy a spatial grid. Laying channel and count side by side in an array does not give them spatial locality.
+**You’re ready to continue when you can split image examples by original source before augmenting them** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.4.1 · MNIST Dataset](01-mnist-dataset.md#mnist-dataset). There you will preserve pixel position when converting a digit image into a row of numbers.
 
 <!-- learning-navigation: start 30.4 bottom -->
 

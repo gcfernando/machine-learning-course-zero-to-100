@@ -1,5 +1,8 @@
 <!-- node-id: 23.2; role: topic -->
 # Large Language Models (LLMs)
+
+**By the end of this unit, you can identify when a generated answer requires current application data.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → 23.2 Large Language Models (LLMs)
@@ -12,11 +15,15 @@
 | 23.2.2 | Section | [Post-Training and Alignment](02-post-training-and-alignment.md#post-training-and-alignment) |
 | 23.2.3 | Section | [Inference and Decoding](03-inference-and-decoding.md#inference-and-decoding) |
 
+**Build on the parent lesson.** [23 · Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) introduces how to verify a generated explanation against the actual prediction response.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Large Language Models (LLMs)](#lesson-23-2-part-1) · [2. Large Language Models (LLMs)](#lesson-23-2-part-2) · [3. What input is missing for language-model pretraining on conversations?](#lesson-23-2-part-3) · [Practice and answers](#lesson-23-2-practice)
+[1. Large Language Models (LLMs)](#lesson-23-2-part-1) · [2. Work it out · Identify when a generated answer requires current application data](#lesson-23-2-part-2) · [3. Model and app · What input is missing for language-model pretraining on conversations?](#lesson-23-2-part-3) · [Practice and answers](#lesson-23-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-23-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 23.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 23.2 / Steps 1–3 · Large Language Models (LLMs)</strong></p>
 
 <a id="lesson-23-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why count tokens instead of words?
+A word such as email does not encode which model version is loaded. Why count tokens instead of words?
 
-A language model needs tokens and a vocabulary. In the worked program, start with <code>pieces</code> at <code>[&#x27;pack&#x27;, &#x27;ing&#x27;]</code>. Follow that value to the result in step 5.
+A language model needs tokens and a vocabulary.
 
 <a id="lesson-23-2-step-2"></a>
 
@@ -63,11 +70,13 @@ A tiny vocabulary splits packing into pack and ing. The two pieces occupy separa
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Use a language model to interpret or generate text and a trusted scorer for release-specific numeric outputs.
 
 <a id="lesson-23-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 23.2 / Steps 4–5 · Large Language Models (LLMs)</strong></p>
+<p class="lesson-band"><strong>Topic 23.2 / Steps 4–5 · Work it out · Identify when a generated answer requires current application data</strong></p>
 
 <a id="lesson-23-2-step-4"></a>
 
@@ -92,12 +101,20 @@ Follow the input into the calculation. The supplied pieces already represent tok
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A word such as email does not encode which model version is loaded. Use this case to identify when a generated answer requires current application data.
+
+**Worked reasoning.** Read the actual response or approved model record before naming that version.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>pieces</code> | <code>[&#x27;pack&#x27;, &#x27;ing&#x27;]</code> |
 | Terminal · final line | <code>2</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 23.2 / Steps 6–7 · What input is missing for language-model pretraining on conversations?</strong></p>
+<p class="lesson-band"><strong>Topic 23.2 / Steps 6–7 · Model and app · What input is missing for language-model pretraining on conversations?</strong></p>
 
 <a id="lesson-23-2-step-6"></a>
 
@@ -188,6 +205,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-2)
 
-**Continue.** [23.2.1 · Architecture and Pre-Training](01-architecture-and-pre-training.md#architecture-and-pre-training). Pretraining a next-token model shifts the text target one position ahead and masks the future. The analogous call boundary excludes post-call duration.
+**You’re ready to continue when you can identify when a generated answer requires current application data** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.2.1 · Architecture and Pre-Training](01-architecture-and-pre-training.md#architecture-and-pre-training). There you will construct the target for one next-token prediction.
 
 <!-- learning-navigation: start 23.2 bottom -->
 

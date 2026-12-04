@@ -1,16 +1,23 @@
 <!-- node-id: 29.3; role: topic -->
 # Scale inference under a measured latency contract
+
+**By the end of this unit, you can distinguish batch throughput from a caller’s waiting time.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [29 Distributed and Scalable Machine Learning](../README.md#distributed-and-scalable-machine-learning) → 29.3 Scaling Inference
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [29 · Distributed and Scalable Machine Learning](../README.md#distributed-and-scalable-machine-learning) introduces how to preserve event identity when recombining distributed predictions.
+
+**Before you start.** A worker handles part of a computation. A batch groups several records. A mean is a total divided by a count. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Scale inference under a measured latency contract](#lesson-29-3-part-1) · [2. Scale inference under a measured latency contract](#lesson-29-3-part-2) · [3. Which latency matters to a person submitting a single browser request?](#lesson-29-3-part-3) · [Practice and answers](#lesson-29-3-practice)
+[1. Scale inference under a measured latency contract](#lesson-29-3-part-1) · [2. Work it out · Distinguish batch throughput from a caller’s waiting time](#lesson-29-3-part-2) · [3. Model and app · Which latency matters to a person submitting a single browser request?](#lesson-29-3-part-3) · [Practice and answers](#lesson-29-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-29-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 29.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 29.3 / Steps 1–3 · Scale inference under a measured latency contract</strong></p>
 
 <a id="lesson-29-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Should extra requests use more replicas or a larger batch?
+A batch of eight completing in 0.04 second gives ideal throughput of 200 calls per second. Should extra requests use more replicas or a larger batch?
 
-Preserve event order under concurrent serving and measure latency for individual requests as well as total work. In the worked program, start with <code>batch_size</code> at <code>8</code>. Follow that value to the result in step 5.
+Preserve event order under concurrent serving and measure latency for individual requests as well as total work.
 
 <a id="lesson-29-3-step-2"></a>
 
@@ -59,11 +66,13 @@ Autoscaling responds to measured demand with delay and a finite resource budget.
 
 ## 3. When and where to use it
 
+**Choose the situation.** Distribute work when one process is insufficient. Verify against a small single-process calculation before interpreting speed or cost gains.
+
 Scale inference only after measuring the end-to-end delay for individual requests as well as batch throughput.
 
 <a id="lesson-29-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 29.3 / Steps 4–5 · Scale inference under a measured latency contract</strong></p>
+<p class="lesson-band"><strong>Topic 29.3 / Steps 4–5 · Work it out · Distinguish batch throughput from a caller’s waiting time</strong></p>
 
 <a id="lesson-29-3-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A batch of eight completing in 0.04 second gives ideal throughput of 200 calls per second. Use this case to distinguish batch throughput from a caller’s waiting time.
+
+**Worked reasoning.** Individual callers may also wait for the batch to fill.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 29.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>batch_seconds</code> | <code>0.04</code> |
 | Line 4 · <code>replicas</code> | <code>2</code> |
 | Terminal · final line | <code>ideal replicas 400.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -141,7 +158,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-29-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 29.3 / Steps 6–7 · Which latency matters to a person submitting a single browser request?</strong></p>
+<p class="lesson-band"><strong>Topic 29.3 / Steps 6–7 · Model and app · Which latency matters to a person submitting a single browser request?</strong></p>
 
 <a id="lesson-29-3-step-6"></a>
 
@@ -184,6 +201,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-29-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -215,7 +234,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-29-3)
 
-**Continue.** [29.4 · Profile cost per useful result](../04-efficiency/README.md#profile-cost-per-useful-result). Four predictions are useful only if all four map back to their events. Report cost per correctly reconciled result.
+**You’re ready to continue when you can distinguish batch throughput from a caller’s waiting time** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [29.4 · Efficiency and Cost](../04-efficiency/README.md#profile-cost-per-useful-result). There you will calculate compute cost per useful result.
 
 <!-- learning-navigation: start 29.3 bottom -->
 

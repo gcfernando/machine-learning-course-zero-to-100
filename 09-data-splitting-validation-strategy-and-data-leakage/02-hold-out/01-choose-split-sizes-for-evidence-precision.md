@@ -1,16 +1,23 @@
 <!-- node-id: 9.2.1; role: section -->
 # Choose split sizes for evidence precision
+
+**By the end of this unit, you can calculate how one changed decision affects a held-out accuracy estimate.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → [9.2 Hold-Out Splitting](README.md#create-a-holdout-from-the-intended-population) → 9.2.1 Common Split Ratios
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9.2 · Hold-Out Splitting](README.md#create-a-holdout-from-the-intended-population) introduces how to choose a held-out group that matches who will receive predictions.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose split sizes for evidence precision](#lesson-9-2-1-part-1) · [2. Choose split sizes for evidence precision](#lesson-9-2-1-part-2) · [3. Do 96 calls provide 96 independent customer histories?](#lesson-9-2-1-part-3) · [Practice and answers](#lesson-9-2-1-practice)
+[1. Choose split sizes for evidence precision](#lesson-9-2-1-part-1) · [2. Work it out · Calculate how one changed decision affects a held-out accuracy estimate](#lesson-9-2-1-part-2) · [3. Model and app · Do 96 calls provide 96 independent customer histories?](#lesson-9-2-1-part-3) · [Practice and answers](#lesson-9-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-9-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 9.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 9.2.1 / Steps 1–3 · Choose split sizes for evidence precision</strong></p>
 
 <a id="lesson-9-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How many final cases are enough?
+On ten test calls each correct answer contributes one tenth to accuracy. How many final cases are enough?
 
-Size an evaluation set for the precision of the claimed metric and its important subgroups. In the worked program, start with <code>total</code> at <code>100</code>. Follow that value to the result in step 5.
+Size an evaluation set for the precision of the claimed metric and its important subgroups.
 
 <a id="lesson-9-2-1-step-2"></a>
 
@@ -59,11 +66,13 @@ On a million observations, one percent can still provide ten thousand final case
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Choose holdout size for the precision needed as well as the training data available.
 
 <a id="lesson-9-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 9.2.1 / Steps 4–5 · Choose split sizes for evidence precision</strong></p>
+<p class="lesson-band"><strong>Section 9.2.1 / Steps 4–5 · Work it out · Calculate how one changed decision affects a held-out accuracy estimate</strong></p>
 
 <a id="lesson-9-2-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** On ten test calls each correct answer contributes one tenth to accuracy. Use this case to calculate how one changed decision affects a held-out accuracy estimate.
+
+**Worked reasoning.** With a larger fixed denominator one changed prediction moves the fraction by less.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 1 · <code>total</code> | <code>100</code> |
 | Line 2 · <code>counts</code> | <code>[60, 20]</code> |
 | Terminal · final line | <code>one final error changes rate by 5.0 percentage points</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -139,7 +156,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 9.2.1 / Steps 6–7 · Do 96 calls provide 96 independent customer histories?</strong></p>
+<p class="lesson-band"><strong>Section 9.2.1 / Steps 6–7 · Model and app · Do 96 calls provide 96 independent customer histories?</strong></p>
 
 <a id="lesson-9-2-1-step-6"></a>
 
@@ -182,6 +199,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -211,7 +230,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-2-1)
 
-**Continue.** [9.2.2 · Stratify when class proportions matter](02-stratify-when-class-proportions-matter.md#stratify-when-class-proportions-matter). Stratification can balance class proportions if it is compatible with time and entity constraints.
+**You’re ready to continue when you can calculate how one changed decision affects a held-out accuracy estimate** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.2.2 · Stratified Sampling](02-stratify-when-class-proportions-matter.md#stratify-when-class-proportions-matter). There you will check class proportions and customer overlap as separate split properties.
 
 <!-- learning-navigation: start 9.2.1 bottom -->
 

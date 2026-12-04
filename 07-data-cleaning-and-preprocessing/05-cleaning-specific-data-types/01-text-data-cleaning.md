@@ -1,14 +1,21 @@
 <!-- node-id: 7.5.1; role: section -->
 # Preserve meaning when cleaning text
+
+**By the end of this unit, you can decide whether a text normalization preserves the meaning of a field.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.5 Cleaning Specific Data Types](README.md#give-each-field-a-contract) → 7.5.1 Text Data Cleaning
+
+**Build on the parent lesson.** [7.5 · Cleaning Specific Data Types](README.md#give-each-field-a-contract) introduces how to write a validation rule appropriate to a field’s data type.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Preserve meaning when cleaning text](#lesson-7-5-1-part-1) · [2. Preserve meaning when cleaning text](#lesson-7-5-1-part-2) · [3. Would changing arbitrary input text to lowercase reproduce the current backend exactly?](#lesson-7-5-1-part-3) · [Practice and answers](#lesson-7-5-1-practice)
+[1. Preserve meaning when cleaning text](#lesson-7-5-1-part-1) · [2. Work it out · Decide whether a text normalization preserves the meaning of a field](#lesson-7-5-1-part-2) · [3. Model and app · Would changing arbitrary input text to lowercase reproduce the current backend exactly?](#lesson-7-5-1-part-3) · [Practice and answers](#lesson-7-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-7-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.5.1 / Steps 1–3 · Preserve meaning when cleaning text</strong></p>
 
 <a id="lesson-7-5-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Would changing arbitrary input text to lowercase reproduce the current backend exactly?
+Would deleting “not” leave “not subscribed” unchanged?
 
-Decide which text differences matter before stripping or changing characters. In the worked program, start with <code>raw</code> at <code>&#x27;NOT late&#x27;</code>. Follow that value to the result in step 5.
+Decide which text differences matter before stripping or changing characters.
 
 <a id="lesson-7-5-1-step-2"></a>
 
@@ -55,11 +62,13 @@ A bag of words for delay reports may normalize case and split words. In 'not lat
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Normalize text only where the transformation preserves the distinction required by the task.
 
 <a id="lesson-7-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.5.1 / Steps 4–5 · Preserve meaning when cleaning text</strong></p>
+<p class="lesson-band"><strong>Section 7.5.1 / Steps 4–5 · Work it out · Decide whether a text normalization preserves the meaning of a field</strong></p>
 
 <a id="lesson-7-5-1-step-4"></a>
 
@@ -78,6 +87,12 @@ The two recorded names identify categories. The letters in their names imply nei
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Would deleting “not” leave “not subscribed” unchanged?
+
+**Worked reasoning.** It reverses the intended meaning. Check the purpose of the text before removing words or changing case.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -85,6 +100,8 @@ The two recorded names identify categories. The letters in their names imply nei
 | Line 2 · <code>raw</code> | <code>&#x27;NOT late&#x27;</code> |
 | Line 3 · <code>tokens</code> | <code>[&#x27;not&#x27;, &#x27;late&#x27;]</code> |
 | Terminal · final line | <code>1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -126,7 +143,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.5.1 / Steps 6–7 · Would changing arbitrary input text to lowercase reproduce the current backend exactly?</strong></p>
+<p class="lesson-band"><strong>Section 7.5.1 / Steps 6–7 · Model and app · Would changing arbitrary input text to lowercase reproduce the current backend exactly?</strong></p>
 
 <a id="lesson-7-5-1-step-6"></a>
 
@@ -169,6 +186,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-7-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -197,7 +216,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-5-1)
 
-**Continue.** [7.5.2 · Do not turn every nonempty string into true](02-boolean-data.md#do-not-turn-every-nonempty-string-into-true). Parse booleans by meaning. A language’s treatment of a nonempty string can be misleading.
+**You’re ready to continue when you can decide whether a text normalization preserves the meaning of a field** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.5.2 · Boolean Data](02-boolean-data.md#do-not-turn-every-nonempty-string-into-true). There you will parse a yes-or-no field using its declared vocabulary.
 
 <!-- learning-navigation: start 7.5.1 bottom -->
 

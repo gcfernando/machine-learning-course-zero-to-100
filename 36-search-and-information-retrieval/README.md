@@ -1,5 +1,8 @@
 <!-- node-id: 36; role: chapter -->
 # Search and Information Retrieval
+
+**By the end of this unit, you can choose between retrieving a known fact and predicting an unknown outcome.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -14,11 +17,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** Retrieval finds existing records. Ranking orders the records found. A relevant document is one that helps answer the particular query. [Revisit 20.2 · Text Representation](../20-natural-language-processing-nlp/02-text-representation/README.md#fit-a-vocabulary-on-training-documents).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Search and Information Retrieval](#lesson-36-part-1) · [2. Search and Information Retrieval](#lesson-36-part-2) · [3. What distinguishes recovering yesterday's event from estimating tomorrow's outcome?](#lesson-36-part-3) · [Practice and answers](#lesson-36-practice)
+[1. Search and Information Retrieval](#lesson-36-part-1) · [2. Work it out · Choose between retrieving a known fact and predicting an unknown outcome](#lesson-36-part-2) · [3. Model and app · What distinguishes recovering yesterday's event from estimating tomorrow's outcome?](#lesson-36-part-3) · [Practice and answers](#lesson-36-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,7 +47,7 @@
 
 <a id="lesson-36-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 36 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 36 / Steps 1–3 · Search and Information Retrieval</strong></p>
 
 <a id="lesson-36-step-1"></a>
 
@@ -82,6 +87,8 @@ Retrieval finds records relevant to a query. An index is a structure for looking
 
 ## 3. When and where to use it
 
+**Choose the situation.** Look up recorded facts directly when an identifier is known. A prediction model serves a different purpose when the answer is still unknown.
+
 Use retrieval when the answer already exists in recorded material. Use prediction when estimating an unknown outcome.
 
 A user wants the channel of a past event.
@@ -90,7 +97,7 @@ Use event keys to join a prediction back to the right source row and later answe
 
 <a id="lesson-36-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 36 / Steps 4–5 · Search and Information Retrieval</strong></p>
+<p class="lesson-band"><strong>Chapter 36 / Steps 4–5 · Work it out · Choose between retrieving a known fact and predicting an unknown outcome</strong></p>
 
 <a id="lesson-36-step-4"></a>
 
@@ -108,6 +115,10 @@ Searching for a customer gives two matching events. A particular event has one c
 <a id="lesson-36-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** For a known event ID, the channel is already in its row. Use this case to choose between retrieving a known fact and predicting an unknown outcome.
+
+**Worked reasoning.** Look it up directly. Predicting a later subscription is a different task.
 
 **Work it through on paper.** Look up the unique call ID. The row with call-0-01-0 records email. Looking up the customer alone could return more than one event.
 
@@ -131,7 +142,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-36-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 36 / Steps 6–7 · What distinguishes recovering yesterday's event from estimating tomorrow's outcome?</strong></p>
+<p class="lesson-band"><strong>Chapter 36 / Steps 6–7 · Model and app · What distinguishes recovering yesterday&#x27;s event from estimating tomorrow&#x27;s outcome?</strong></p>
 
 <a id="lesson-36-step-6"></a>
 
@@ -184,7 +195,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-36)
 
-**Continue.** [36.1 · Lexical Retrieval](01-lexical-retrieval/README.md#lexical-retrieval). Searching by an exact event identifier works for this file. Lexical retrieval becomes useful when the query describes words in documents.
+**You’re ready to continue when you can choose between retrieving a known fact and predicting an unknown outcome** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [36.1 · Lexical Retrieval](01-lexical-retrieval/README.md#lexical-retrieval). There you will use an exact term to retrieve matching records.
 
 <!-- learning-navigation: start 36 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 0.2; role: topic -->
 # Choose the next required step
+
+**By the end of this unit, you can choose a preparation lesson for the first operation you cannot yet perform.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.2 Exact Default Path for Absolute Beginners
 
 **Learning map** · [0 · Orientation](../README.md) → 0.2 · Exact Default Path for Absolute Beginners. [All planned units and step coverage](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [0 · Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) introduces how to build a pre-call request using only what the caller knows before contact.
+
+**Before you start.** A row is one recorded opportunity to contact a customer. A count of zero means someone knows there were no earlier contacts. A blank means the count is unknown.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose the next required step](#lesson-0-2-part-1) · [2. Work through the example](#lesson-0-2-part-2) · [3. Follow the prediction to the client](#lesson-0-2-part-3) · [Practice and answers](#lesson-0-2-practice)
+[1. Choose the next required step](#lesson-0-2-part-1) · [2. Work it out · Choose a preparation lesson for the first operation you cannot yet perform](#lesson-0-2-part-2) · [3. From the saved model to the browser](#lesson-0-2-part-3) · [Practice and answers](#lesson-0-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-0-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 0.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 0.2 / Steps 1–3 · Choose the next required step</strong></p>
 
 <a id="lesson-0-2-step-1"></a>
 
@@ -53,6 +60,8 @@ A **prerequisite** is a skill an activity assumes. Running a saved Python progra
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the call row to trace one example on paper. To decide whether a prediction rule works, you will need more rows with known outcomes.
+
 Use the six-phase route below if you are starting from zero. The numbered main route is useful for systematic study or revisiting a subject. If you already perform a skill unaided, demonstrate it on a fresh row and move on. Keep the order when a later choice depends on an earlier one, particularly learning from past calls before testing on later ones.
 
 | Phase | Required teaching order | Evidence that the learner can continue |
@@ -66,7 +75,7 @@ Use the six-phase route below if you are starting from zero. The numbered main r
 
 <a id="lesson-0-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 0.2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 0.2 / Steps 4–5 · Work it out · Choose a preparation lesson for the first operation you cannot yet perform</strong></p>
 
 <a id="lesson-0-2-step-4"></a>
 
@@ -82,6 +91,10 @@ The same customer ID appears twice. There are two calls, one customer and one su
 <a id="lesson-0-2-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Can you open a saved file but cannot start it?
+
+**Worked reasoning.** The next useful check is to run a one-line program from its folder. Model training can wait.
 
 First circle the two distinct call IDs on paper. Then underline the customer ID each time it appears and count different underlined names. The totals are 2 calls and 1 customer. When running the Python check, `len` counts entries and braces around the customer names form a set, which keeps each distinct name once. If you cannot run the check yet, follow the first phase below.
 
@@ -115,6 +128,8 @@ Expected output
 
 **At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(len(pair), len({r["customer_id"] for r in pair}))`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 0.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -122,9 +137,11 @@ Expected output
 | Terminal · first line | <code>32.1.1 Save a file</code> |
 | Terminal · final line | <code>33.1.1 Compare units</code> |
 
+</details>
+
 <a id="lesson-0-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 0.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 0.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-0-2-step-6"></a>
 
@@ -139,6 +156,8 @@ Apply the same distinction when testing. The two calls come from one customer. I
 Each form submission asks about one opportunity. Enter 1 and email for each of the two calls. Both requests validate, receive the same fitted preprocessing and score, and display 33.0%. The answers observed later differ. This is a question about prediction uncertainty even when your setup and application are working correctly. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-2"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -169,7 +188,9 @@ Find 32.1.1 in the Phase 1 row and move one required step forward.
 
 [Check your answers](solutions/answer.md)
 
-Next, use the same prerequisite test to decide whether a specialist branch fits a project.
+**You’re ready to continue when you can choose a preparation lesson for the first operation you cannot yet perform** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [0.3 · Specialization Paths](../03-specialization-paths/README.md#pick-a-specialization-after-its-bridge). There you will choose a specialization by naming the evidence its task needs.
 
 <!-- learning-navigation: start 0.2 bottom -->
 

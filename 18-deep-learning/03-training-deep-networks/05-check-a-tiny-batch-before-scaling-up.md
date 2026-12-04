@@ -1,16 +1,23 @@
 <!-- node-id: 18.3.5; role: section -->
 # Check a tiny batch before scaling up
+
+**By the end of this unit, you can use a tiny fitting test to diagnose a broken training setup.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → [18.3 Training Deep Networks](README.md#observe-loss-under-repeated-updates) → 18.3.5 Debugging Neural Networks
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18.3 · Training Deep Networks](README.md#observe-loss-under-repeated-updates) introduces how to compare training and held-out losses to judge whether improvement transfers.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check a tiny batch before scaling up](#lesson-18-3-5-part-1) · [2. Check a tiny batch before scaling up](#lesson-18-3-5-part-2) · [3. Can a deterministic model perfectly classify these two email events?](#lesson-18-3-5-part-3) · [Practice and answers](#lesson-18-3-5-practice)
+[1. Check a tiny batch before scaling up](#lesson-18-3-5-part-1) · [2. Work it out · Use a tiny fitting test to diagnose a broken training setup](#lesson-18-3-5-part-2) · [3. Model and app · Can a deterministic model perfectly classify these two email events?](#lesson-18-3-5-part-3) · [Practice and answers](#lesson-18-3-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-3-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 18.3.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 18.3.5 / Steps 1–3 · Check a tiny batch before scaling up</strong></p>
 
 <a id="lesson-18-3-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a deterministic model perfectly classify these two email events?
+Choose a few consistent examples the network should be able to fit. Can a deterministic model perfectly classify these two email events?
 
-Try fitting the two identical email inputs with opposite labels. In the worked program, start with <code>x</code> at <code>[[-1], [0], [1]]</code>. Follow that value to the result in step 5.
+Try fitting the two identical email inputs with opposite labels.
 
 <a id="lesson-18-3-5-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 Inspect loss, gradient norms and activation distributions on a tiny controlled batch. A model unable to fit a trivial batch may have a bad loss interface, optimizer state, missing gradients, a shape mismatch or insufficient capacity. Evaluation mode changes some layers, while disabled gradient recording is a separate setting. TensorBoard, MLflow and Weights & Biases can record events but cannot decide whether a split is valid.
 
@@ -59,11 +66,13 @@ Inspect loss, gradient norms and activation distributions on a tiny controlled b
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Verify a tiny batch before scaling an experiment. A label conflict can resemble an implementation failure.
 
 <a id="lesson-18-3-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 18.3.5 / Steps 4–5 · Check a tiny batch before scaling up</strong></p>
+<p class="lesson-band"><strong>Section 18.3.5 / Steps 4–5 · Work it out · Use a tiny fitting test to diagnose a broken training setup</strong></p>
 
 <a id="lesson-18-3-5-step-4"></a>
 
@@ -92,6 +101,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Choose a few consistent examples the network should be able to fit. Use this case to use a tiny fitting test to diagnose a broken training setup.
+
+**Worked reasoning.** If their training loss cannot fall, inspect labels, shapes and updates before scaling the experiment.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.3.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -99,6 +114,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 5 · <code>x</code> | <code>[[-1], [0], [1]]</code> |
 | Line 6 · <code>y</code> | <code>[[-1], [1], [3]]</code> |
 | Terminal · final line | <code>[5.05133, 0.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -158,7 +175,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-3-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 18.3.5 / Steps 6–7 · Can a deterministic model perfectly classify these two email events?</strong></p>
+<p class="lesson-band"><strong>Section 18.3.5 / Steps 6–7 · Model and app · Can a deterministic model perfectly classify these two email events?</strong></p>
 
 <a id="lesson-18-3-5-step-6"></a>
 
@@ -201,6 +218,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-3-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -229,7 +248,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-3-5)
 
-**Continue.** [18.3.6 · Prove a saved parameter set reloads correctly](06-prove-a-saved-parameter-set-reloads-correctly.md#prove-a-saved-parameter-set-reloads-correctly). Compare the actual probabilities before and after reload. Matching array shapes alone cannot detect swapped channel columns.
+**You’re ready to continue when you can use a tiny fitting test to diagnose a broken training setup** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.3.6 · Debug, Checkpoint and Reload a Training Run](06-prove-a-saved-parameter-set-reloads-correctly.md#prove-a-saved-parameter-set-reloads-correctly). There you will verify a reloaded neural model from the original user fields.
 
 <!-- learning-navigation: start 18.3.5 bottom -->
 

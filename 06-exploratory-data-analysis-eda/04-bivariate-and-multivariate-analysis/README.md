@@ -1,16 +1,23 @@
 <!-- node-id: 6.4; role: topic -->
 # Describe association without claiming its cause
+
+**By the end of this unit, you can compare two variables without treating an association as proof of cause.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → 6.4 Bivariate and Multivariate Analysis
 
 **Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
 
+**Build on the parent lesson.** [6 · Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) introduces how to use a small exploratory summary to ask a specific question about the calls.
+
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Describe association without claiming its cause](#lesson-6-4-part-1) · [2. Describe association without claiming its cause](#lesson-6-4-part-2) · [3. Does the higher observed email rate prove that sending email improves subscriptions?](#lesson-6-4-part-3) · [Practice and answers](#lesson-6-4-practice)
+[1. Describe association without claiming its cause](#lesson-6-4-part-1) · [2. Work it out · Compare two variables without treating an association as proof of cause](#lesson-6-4-part-2) · [3. Model and app · Does the higher observed email rate prove that sending email improves subscriptions?](#lesson-6-4-part-3) · [Practice and answers](#lesson-6-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-6-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 6.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 6.4 / Steps 1–3 · Describe association without claiming its cause</strong></p>
 
 <a id="lesson-6-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Do more parcels cause later arrival?
+Two channels have different observed subscription rates. Do more parcels cause later arrival?
 
-Compare conditional rates before investigating explanations, then examine how the records were generated. In the worked program, start with <code>chi2</code> at <code>6</code>. Follow that value to the result in step 5.
+Compare conditional rates before investigating explanations, then examine how the records were generated.
 
 <a id="lesson-6-4-step-2"></a>
 
@@ -59,11 +66,13 @@ Place items on the horizontal axis and route length on the vertical axis. Each m
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Use association to generate hypotheses. Strong evidence about a cause requires an appropriate design and comparison.
 
 <a id="lesson-6-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 6.4 / Steps 4–5 · Describe association without claiming its cause</strong></p>
+<p class="lesson-band"><strong>Topic 6.4 / Steps 4–5 · Work it out · Compare two variables without treating an association as proof of cause</strong></p>
 
 <a id="lesson-6-4-step-4"></a>
 
@@ -90,6 +99,12 @@ Cramer's V measures association between categories, using a contingency table; s
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two channels have different observed subscription rates. Use this case to compare two variables without treating an association as proof of cause.
+
+**Worked reasoning.** Compare their group sizes and earlier-contact histories before attributing the difference to channel.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 6.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Cramer's V measures association between categories, using a contingency table; s
 | Line 17 · <code>chi2</code> | <code>6</code> |
 | Line 18 · <code>v</code> | <code>0.707107</code> |
 | Terminal · final line | <code>Cramer V 0.707</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -173,7 +190,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 6.4 / Steps 6–7 · Does the higher observed email rate prove that sending email improves subscriptions?</strong></p>
+<p class="lesson-band"><strong>Topic 6.4 / Steps 6–7 · Model and app · Does the higher observed email rate prove that sending email improves subscriptions?</strong></p>
 
 <a id="lesson-6-4-step-6"></a>
 
@@ -216,6 +233,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-6-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -244,7 +263,9 @@ You are ready when your output matches your hand calculation and your explanatio
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-4)
 
-**Continue.** [6.5 · Respect order, space and representation](../05-specialized-eda/README.md#respect-order-space-and-representation). Preserve time and grouping when exploring a sequence. Sorting a copy of the table can reveal gaps.
+**You’re ready to continue when you can compare two variables without treating an association as proof of cause** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6.5 · Specialized EDA](../05-specialized-eda/README.md#respect-order-space-and-representation). There you will choose an exploratory view that respects time or another structure in the data.
 
 <!-- learning-navigation: start 6.4 bottom -->
 

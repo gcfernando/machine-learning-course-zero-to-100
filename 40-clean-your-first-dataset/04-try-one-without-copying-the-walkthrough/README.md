@@ -1,5 +1,8 @@
 <!-- node-id: 40.4; role: topic -->
 # Try one without copying the walkthrough
+
+**By the end of this unit, you can design a fresh input that checks a cleaning rule independently of the walkthrough.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [40 Clean Your First Dataset](../README.md#clean-your-first-dataset) → 40.4 Try One Without Copying the Walkthrough
@@ -12,11 +15,15 @@
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [40 · Clean Your First Dataset](../README.md#clean-your-first-dataset) introduces how to account for every input record when cleaning a messy dataset.
+
+**Before you start.** Raw records are the values as delivered. A cleaning contract records what to accept, transform or quarantine and any replacements learned from training. [Revisit 7.1.1 · Identifying Missing Values](../../07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md#which-tokens-carry-missing-information).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Try one without copying the walkthrough](#lesson-40-4-part-1) · [2. Try one without copying the walkthrough](#lesson-40-4-part-2) · [3. How can you show an invalid value was rejected before scoring?](#lesson-40-4-part-3) · [Practice and answers](#lesson-40-4-practice)
+[1. Try one without copying the walkthrough](#lesson-40-4-part-1) · [2. Work it out · Design a fresh input that checks a cleaning rule independently of the walkthrough](#lesson-40-4-part-2) · [3. Model and app · How can you show an invalid value was rejected before scoring?](#lesson-40-4-part-3) · [Practice and answers](#lesson-40-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-40-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 40.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 40.4 / Steps 1–3 · Try one without copying the walkthrough</strong></p>
 
 <a id="lesson-40-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How can you show an invalid value was rejected before scoring?
+Choose a new training median and a later batch containing a blank. How can you show an invalid value was rejected before scoring?
 
-Practice with one valid and one deliberately invalid request. In the worked program, start with <code>counts</code> at <code>[2, 4, 8]</code>. Follow that value to the result in step 5.
+Practice with one valid and one deliberately invalid request.
 
 <a id="lesson-40-4-step-2"></a>
 
@@ -65,11 +72,13 @@ Transfer means using an idea in a changed situation. Read stock-train.csv and st
 
 ## 3. When and where to use it
 
+**Choose the situation.** Preserve a raw copy and an audit trail. Reuse learned quantities on later records unless intentionally training a new version.
+
 Use a changed fixture to test whether the cleaning procedure generalizes beyond the walkthrough.
 
 <a id="lesson-40-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 40.4 / Steps 4–5 · Try one without copying the walkthrough</strong></p>
+<p class="lesson-band"><strong>Topic 40.4 / Steps 4–5 · Work it out · Design a fresh input that checks a cleaning rule independently of the walkthrough</strong></p>
 
 <a id="lesson-40-4-step-4"></a>
 
@@ -94,12 +103,20 @@ Read each labeled card separately. The printed values describe the worked record
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Choose a new training median and a later batch containing a blank. Use this case to design a fresh input that checks a cleaning rule independently of the walkthrough.
+
+**Worked reasoning.** Predict its replacement on paper before running the cleaner.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 40.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>counts</code> | <code>[2, 4, 8]</code> |
 | Terminal · final line | <code>4</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-40-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 40.4 / Steps 6–7 · How can you show an invalid value was rejected before scoring?</strong></p>
+<p class="lesson-band"><strong>Topic 40.4 / Steps 6–7 · Model and app · How can you show an invalid value was rejected before scoring?</strong></p>
 
 <a id="lesson-40-4-step-6"></a>
 
@@ -185,6 +202,8 @@ The backend validates field names, types and units, fills and scales the count, 
 The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-40.4"></a>
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -232,7 +251,9 @@ Open outputs/stock-training-clean.csv, outputs/stock-training-review.csv, output
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-40-4)
 
-**Continue.** [40.4.1 · Clean new stock records](01-clean-new-stock-records.md#clean-new-stock-records). Transfer the difference between entity ID and event ID to stock records. Two transactions on one item need not be duplicates.
+**You’re ready to continue when you can design a fresh input that checks a cleaning rule independently of the walkthrough** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [40.4.1 · Clean New Stock Records](01-clean-new-stock-records.md#clean-new-stock-records). There you will transfer a training-fitted cleaning rule to a fresh stock file.
 
 <!-- learning-navigation: start 40.4 bottom -->
 

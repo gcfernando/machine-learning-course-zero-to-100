@@ -1,16 +1,23 @@
 <!-- node-id: 4.4.3; role: section -->
 # State the assumptions behind a successful learner
+
+**By the end of this unit, you can identify when a future request falls outside the evidence used for training.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [4 Machine Learning Fundamentals](../README.md#machine-learning-fundamentals) → [4.4 Core Concepts of Learning](README.md#separate-choosing-a-model-from-checking-it) → 4.4.3 Fundamental Limits and Principles
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule) · [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals)
 
+**Build on the parent lesson.** [4.4 · Core Concepts of Learning](README.md#separate-choosing-a-model-from-checking-it) introduces how to assign distinct roles to the data used to choose and to judge a model.
+
+**Before you start.** A feature is information available when predicting. A target is the answer the learner will later compare with the prediction. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. State the assumptions behind a successful learner](#lesson-4-4-3-part-1) · [2. State the assumptions behind a successful learner](#lesson-4-4-3-part-2) · [3. Which one-contact input has no exact phone example in training?](#lesson-4-4-3-part-3) · [Practice and answers](#lesson-4-4-3-practice)
+[1. State the assumptions behind a successful learner](#lesson-4-4-3-part-1) · [2. Work it out · Identify when a future request falls outside the evidence used for training](#lesson-4-4-3-part-2) · [3. Model and app · Which one-contact input has no exact phone example in training?](#lesson-4-4-3-part-3) · [Practice and answers](#lesson-4-4-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-4-4-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 4.4.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 4.4.3 / Steps 1–3 · State the assumptions behind a successful learner</strong></p>
 
 <a id="lesson-4-4-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why can a method work well on one task and poorly on another?
+If the training list contains only email and phone, where could a model have learned about postal contacts?
 
-Describe how the future input mix could differ from the examples that taught the rule. In the worked program, start with <code>labelings</code> at <code>[[0, 0], [0, 1], [1, 0], [1, 1]]</code>. Follow that value to the result in step 5.
+Describe how the future input mix could differ from the examples that taught the rule.
 
 <a id="lesson-4-4-3-step-2"></a>
 
@@ -65,11 +72,13 @@ Advanced bridge. **PAC learning** asks for probably approximately correct perfor
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use learned rules when past examples can inform future cases. Use a written rule directly for a fixed requirement such as rejecting negative counts.
+
 Test whether new requests resemble the fitting population before relying on learned patterns under a new channel or policy.
 
 <a id="lesson-4-4-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 4.4.3 / Steps 4–5 · State the assumptions behind a successful learner</strong></p>
+<p class="lesson-band"><strong>Section 4.4.3 / Steps 4–5 · Work it out · Identify when a future request falls outside the evidence used for training</strong></p>
 
 <a id="lesson-4-4-3-step-4"></a>
 
@@ -99,12 +108,20 @@ The recorded channel describes what happened. It supplies no probability for how
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If the training list contains only email and phone, where could a model have learned about postal contacts?
+
+**Worked reasoning.** Acceptance of a new value by software does not establish accuracy on that value.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 4.4.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>labelings</code> | <code>[[0, 0], [0, 1], [1, 0], [1, 1]]</code> |
 | Terminal · final line | <code>6 1000000</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -162,7 +179,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-4-4-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 4.4.3 / Steps 6–7 · Which one-contact input has no exact phone example in training?</strong></p>
+<p class="lesson-band"><strong>Section 4.4.3 / Steps 6–7 · Model and app · Which one-contact input has no exact phone example in training?</strong></p>
 
 <a id="lesson-4-4-3-step-6"></a>
 
@@ -205,6 +222,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-4-4-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -234,7 +253,9 @@ Write one row of the calculation on paper first. Identify its unit, output contr
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-4-4-3)
 
-**Continue.** [4.4.4 · Compare fixed parameters with stored examples](04-parametric-and-non-parametric.md#compare-fixed-parameters-with-stored-examples). Compare a stored-neighbor rule with a compact fitted equation on the same customer folds.
+**You’re ready to continue when you can identify when a future request falls outside the evidence used for training** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [4.4.4 · Parametric vs. Non-Parametric Models](04-parametric-and-non-parametric.md#compare-fixed-parameters-with-stored-examples). There you will distinguish a fixed set of learned coefficients from a method that stores examples.
 
 <!-- learning-navigation: start 4.4.3 bottom -->
 

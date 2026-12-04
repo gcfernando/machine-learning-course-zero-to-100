@@ -1,14 +1,21 @@
 <!-- node-id: 24.1; role: topic -->
 # Key Concepts
+
+**By the end of this unit, you can name a state, an action and a delayed reward for a toy policy.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → 24.1 Key Concepts
+
+**Build on the parent lesson.** [24 · Reinforcement Learning](../README.md#reinforcement-learning) introduces how to identify which action outcomes a historical contact table cannot show.
+
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Key Concepts](#lesson-24-1-part-1) · [2. Key Concepts](#lesson-24-1-part-2) · [3. How does the demo's retrospective utility differ from an intervention reward?](#lesson-24-1-part-3) · [Practice and answers](#lesson-24-1-practice)
+[1. Key Concepts](#lesson-24-1-part-1) · [2. Work it out · Name a state, an action and a delayed reward for a toy policy](#lesson-24-1-part-2) · [3. Model and app · How does the demo's retrospective utility differ from an intervention reward?](#lesson-24-1-part-3) · [Practice and answers](#lesson-24-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-24-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 24.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 24.1 / Steps 1–3 · Key Concepts</strong></p>
 
 <a id="lesson-24-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Should a cart take an immediate reward or wait for a larger one?
+Before a call, prior contact count can describe part of the state. Should a cart take an immediate reward or wait for a larger one?
 
-Define the action and reward explicitly. In the worked program, start with <code>gamma</code> at <code>0.9</code>. Follow that value to the result in step 5.
+Define the action and reward explicitly.
 
 <a id="lesson-24-1-step-2"></a>
 
@@ -55,11 +62,13 @@ The agent observes a state, chooses an action and receives a reward and next sta
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Specify states, actions, transitions, rewards and timing before simulating a policy.
 
 <a id="lesson-24-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 24.1 / Steps 4–5 · Key Concepts</strong></p>
+<p class="lesson-band"><strong>Topic 24.1 / Steps 4–5 · Work it out · Name a state, an action and a delayed reward for a toy policy</strong></p>
 
 <a id="lesson-24-1-step-4"></a>
 
@@ -85,12 +94,20 @@ Follow the input into the calculation. The preferred action depends on the objec
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Before a call, prior contact count can describe part of the state. Use this case to name a state, an action and a delayed reward for a toy policy.
+
+**Worked reasoning.** Contact or skip can be actions. A later observed subscription can contribute to a reward under a declared rule.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 24.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>gamma</code> | <code>0.9</code> |
 | Terminal · final line | <code>4.5 vs 2</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -129,7 +146,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 24.1 / Steps 6–7 · How does the demo's retrospective utility differ from an intervention reward?</strong></p>
+<p class="lesson-band"><strong>Topic 24.1 / Steps 6–7 · Model and app · How does the demo&#x27;s retrospective utility differ from an intervention reward?</strong></p>
 
 <a id="lesson-24-1-step-6"></a>
 
@@ -172,6 +189,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-24-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -198,7 +217,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-1)
 
-**Continue.** [24.2 · Mathematical Framework](../02-mathematical-framework/README.md#mathematical-framework). A transition model needs state, action and next state. Two rows from a customer do not identify how an intervention caused the transition.
+**You’re ready to continue when you can name a state, an action and a delayed reward for a toy policy** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [24.2 · Mathematical Framework](../02-mathematical-framework/README.md#mathematical-framework). There you will calculate a discounted return from a short reward sequence.
 
 <!-- learning-navigation: start 24.1 bottom -->
 

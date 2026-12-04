@@ -1,16 +1,23 @@
 <!-- node-id: 21.5; role: topic -->
 # Inspect image-text similarity and grounding
+
+**By the end of this unit, you can test whether a model uses the relationship between an image and its caption.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → 21.5 Multimodal Vision
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [21 · Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) introduces how to identify what an image model needs beyond the call form’s two inputs.
+
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Inspect image-text similarity and grounding](#lesson-21-5-part-1) · [2. Inspect image-text similarity and grounding](#lesson-21-5-part-2) · [3. What evidence would a grounded image-text result require beyond a shared ID?](#lesson-21-5-part-3) · [Practice and answers](#lesson-21-5-practice)
+[1. Inspect image-text similarity and grounding](#lesson-21-5-part-1) · [2. Work it out · Test whether a model uses the relationship between an image and its caption](#lesson-21-5-part-2) · [3. Model and app · What evidence would a grounded image-text result require beyond a shared ID?](#lesson-21-5-part-3) · [Practice and answers](#lesson-21-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-21-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 21.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 21.5 / Steps 1–3 · Inspect image-text similarity and grounding</strong></p>
 
 <a id="lesson-21-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which caption matches an image representation?
+Hold one picture fixed and swap its caption for an unrelated one. Which caption matches an image representation?
 
-A call ID retrieves a known event exactly. In the worked program, start with <code>image</code> at <code>[1, 0]</code>. Follow that value to the result in step 5.
+A call ID retrieves a known event exactly.
 
 <a id="lesson-21-5-step-2"></a>
 
@@ -59,11 +66,13 @@ A high embedding similarity alone does not establish a caption's factual accurac
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Use image–text similarity for retrieval and region-level evidence for claims about specific objects.
 
 <a id="lesson-21-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 21.5 / Steps 4–5 · Inspect image-text similarity and grounding</strong></p>
+<p class="lesson-band"><strong>Topic 21.5 / Steps 4–5 · Work it out · Test whether a model uses the relationship between an image and its caption</strong></p>
 
 <a id="lesson-21-5-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Hold one picture fixed and swap its caption for an unrelated one. Use this case to test whether a model uses the relationship between an image and its caption.
+
+**Worked reasoning.** A useful pairing score should distinguish the matches across a suitable set of such cases.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 21.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 3 · <code>captions</code> | <code>[[1, 0], [0, 1]]</code> |
 | Line 4 · <code>similarities</code> | <code>[1, 0]</code> |
 | Terminal · final line | <code>0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 21.5 / Steps 6–7 · What evidence would a grounded image-text result require beyond a shared ID?</strong></p>
+<p class="lesson-band"><strong>Topic 21.5 / Steps 6–7 · Model and app · What evidence would a grounded image-text result require beyond a shared ID?</strong></p>
 
 <a id="lesson-21-5-step-6"></a>
 
@@ -188,6 +205,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-21-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -219,7 +238,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-5)
 
-**Continue.** [21.6 · Preserve preprocessing through deployment](../06-deployment/README.md#preserve-preprocessing-through-deployment). A vision model would need its resize, normalization and channel conventions frozen. Check the corresponding saved order in the tabular model.
+**You’re ready to continue when you can test whether a model uses the relationship between an image and its caption** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21.6 · Deploying Vision Models](../06-deployment/README.md#preserve-preprocessing-through-deployment). There you will preserve training-time pixel preprocessing when serving an exported model.
 
 <!-- learning-navigation: start 21.5 bottom -->
 

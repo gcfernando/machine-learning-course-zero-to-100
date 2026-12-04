@@ -1,5 +1,8 @@
 <!-- node-id: 9; role: chapter -->
 # Split data for the question you will answer
+
+**By the end of this unit, you can design a split that tests future calls from previously unseen customers.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -16,11 +19,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Split data for the question you will answer](#lesson-9-part-1) · [2. Split data for the question you will answer](#lesson-9-part-2) · [3. Why are four groups used in the project?](#lesson-9-part-3) · [Practice and answers](#lesson-9-practice)
+[1. Split data for the question you will answer](#lesson-9-part-1) · [2. Work it out · Design a split that tests future calls from previously unseen customers](#lesson-9-part-2) · [3. Model and app · Why are four groups used in the project?](#lesson-9-part-3) · [Practice and answers](#lesson-9-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,7 +49,7 @@
 
 <a id="lesson-9-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 9 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 9 / Steps 1–3 · Split data for the question you will answer</strong></p>
 
 <a id="lesson-9-step-1"></a>
 
@@ -81,6 +86,8 @@ At the checkpoint, write a split contract for future new customers, assert group
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Choose a split that reproduces the deployment population and information available at decision time.
 
 Match the split to the intended deployment claim and reserve final outcomes until choices are frozen.
@@ -89,7 +96,7 @@ Use four time-ordered, customer-disjoint cohorts. Fit coefficients on the first,
 
 <a id="lesson-9-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 9 / Steps 4–5 · Split data for the question you will answer</strong></p>
+<p class="lesson-band"><strong>Chapter 9 / Steps 4–5 · Work it out · Design a split that tests future calls from previously unseen customers</strong></p>
 
 <a id="lesson-9-step-4"></a>
 
@@ -109,6 +116,10 @@ Two events share one customer. The first call from the next cohort comes later a
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Put each customer’s two cards together. Use this case to design a split that tests future calls from previously unseen customers.
+
+**Worked reasoning.** To simulate future new customers, place later customer groups after earlier groups and keep each pair on one side of the boundary.
+
 **Work it through on paper.** Yes. Keeping both rows in one group removes this route across the boundary. A separate date check makes sure the training outcomes were available before the later prediction.
 
 **Manual calculation or check.** Keep each customer's events together. Compare the latest training label, January 27, with the first calibration call, February 5. All 96 training answers are available before calibration begins.
@@ -126,7 +137,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 9 / Steps 6–7 · Why are four groups used in the project?</strong></p>
+<p class="lesson-band"><strong>Chapter 9 / Steps 6–7 · Model and app · Why are four groups used in the project?</strong></p>
 
 <a id="lesson-9-step-6"></a>
 
@@ -179,7 +190,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-9)
 
-**Continue.** [9.1 · Give every split a declared job](01-purpose-of-splits/README.md#give-every-split-a-declared-job). Write the role of each partition before any fitting or error inspection.
+**You’re ready to continue when you can design a split that tests future calls from previously unseen customers** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.1 · Purpose of Each Split](01-purpose-of-splits/README.md#give-every-split-a-declared-job). There you will assign distinct data groups to fitting, calibration, cutoff choice and final evaluation.
 
 <!-- learning-navigation: start 9 bottom -->
 

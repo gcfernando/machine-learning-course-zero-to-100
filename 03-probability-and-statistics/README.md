@@ -1,5 +1,8 @@
 <!-- node-id: 3; role: chapter -->
 # Probability and statistics
+
+**By the end of this unit, you can distinguish a fraction observed in a few calls from a prediction for future calls.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -16,11 +19,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A sample is the set of observations you have. A population is the larger group you want to say something about. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Probability and statistics](#lesson-3-part-1) · [2. Probability and statistics](#lesson-3-part-2) · [3. What is the population behind the first four calls’ 50%?](#lesson-3-part-3) · [Practice and answers](#lesson-3-practice)
+[1. Probability and statistics](#lesson-3-part-1) · [2. Work it out · Distinguish a fraction observed in a few calls from a prediction for future calls](#lesson-3-part-2) · [3. Model and app · What is the population behind the first four calls’ 50%?](#lesson-3-part-3) · [Practice and answers](#lesson-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,7 +49,7 @@
 
 <a id="lesson-3-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 3 / Steps 1–3 · Probability and statistics</strong></p>
 
 <a id="lesson-3-step-1"></a>
 
@@ -95,6 +100,8 @@ Probability is a number from zero to one describing how likely an event is under
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use observed counts to describe the sample. Generalizing to new callers also requires a reason the sample represents them.
+
 Use a frequency to describe observed calls. To make a claim about future callers, define the population and quantify sampling uncertainty.
 
 Start with an observed fraction before attaching uncertainty to a future estimate.
@@ -103,7 +110,7 @@ The training subscription fraction supplies the constant benchmark. Save it befo
 
 <a id="lesson-3-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 3 / Steps 4–5 · Probability and statistics</strong></p>
+<p class="lesson-band"><strong>Chapter 3 / Steps 4–5 · Work it out · Distinguish a fraction observed in a few calls from a prediction for future calls</strong></p>
 
 <a id="lesson-3-step-4"></a>
 
@@ -123,6 +130,10 @@ Two subscriptions appear among four opportunities, and the same customer contrib
 <a id="lesson-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Would a second set of four calls have to contain two subscriptions?
+
+**Worked reasoning.** The first set describes what happened there. Applying its fraction elsewhere needs an argument about how those calls were selected.
 
 **Work it through on paper.** Divide two observed subscriptions by four opportunities. These four rows describe calls. A returning customer can contribute two rows, so a claim about people needs a different denominator.
 
@@ -145,7 +156,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 3 / Steps 6–7 · What is the population behind the first four calls’ 50%?</strong></p>
+<p class="lesson-band"><strong>Chapter 3 / Steps 6–7 · Model and app · What is the population behind the first four calls’ 50%?</strong></p>
 
 <a id="lesson-3-step-6"></a>
 
@@ -198,7 +209,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-3)
 
-**Continue.** [3.1 · Count possible outcomes](01-probability-theory/README.md#count-possible-outcomes). Count equally weighted opportunities when the question concerns a random call.
+**You’re ready to continue when you can distinguish a fraction observed in a few calls from a prediction for future calls** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.1 · Probability Theory](01-probability-theory/README.md#count-possible-outcomes). There you will calculate a probability from equally likely recorded events.
 
 <!-- learning-navigation: start 3 bottom -->
 

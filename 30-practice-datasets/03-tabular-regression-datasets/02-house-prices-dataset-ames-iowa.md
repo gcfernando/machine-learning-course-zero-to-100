@@ -1,14 +1,21 @@
 <!-- node-id: 30.3.2; role: section -->
 # House Prices Dataset (Ames, Iowa)
+
+**By the end of this unit, you can check when house-price features became available relative to the intended prediction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.3 Tabular Regression Datasets](README.md#tabular-regression-datasets) → 30.3.2 House Prices Dataset (Ames, Iowa)
+
+**Build on the parent lesson.** [30.3 · Tabular Regression Datasets](README.md#tabular-regression-datasets) introduces how to interpret a numerical prediction error in the target’s units.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. House Prices Dataset (Ames, Iowa)](#lesson-30-3-2-part-1) · [2. House Prices Dataset (Ames, Iowa)](#lesson-30-3-2-part-2) · [3. When would a random row split misrepresent a housing evaluation?](#lesson-30-3-2-part-3) · [Practice and answers](#lesson-30-3-2-practice)
+[1. House Prices Dataset (Ames, Iowa)](#lesson-30-3-2-part-1) · [2. Work it out · Check when house-price features became available relative to the intended prediction](#lesson-30-3-2-part-2) · [3. Model and app · When would a random row split misrepresent a housing evaluation?](#lesson-30-3-2-part-3) · [Practice and answers](#lesson-30-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.3.2 / Steps 1–3 · House Prices Dataset (Ames, Iowa)</strong></p>
 
 <a id="lesson-30-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Does a price model transport to a new neighborhood?
+If the price must be estimated before sale, a figure finalized at closing may be unavailable. Does a price model transport to a new neighborhood?
 
-House measurements from related places or periods may require grouped evaluation. In the worked program, start with <code>predicted</code> at <code>[190, 220]</code>. Follow that value to the result in step 5.
+House measurements from related places or periods may require grouped evaluation.
 
 <a id="lesson-30-3-2-step-2"></a>
 
@@ -55,11 +62,13 @@ For an Ames-style project, housing prices are measured at sale time. Freeze prop
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Define the valuation moment before selecting fields for a housing-price prediction.
 
 <a id="lesson-30-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.3.2 / Steps 4–5 · House Prices Dataset (Ames, Iowa)</strong></p>
+<p class="lesson-band"><strong>Section 30.3.2 / Steps 4–5 · Work it out · Check when house-price features became available relative to the intended prediction</strong></p>
 
 <a id="lesson-30-3-2-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. The fixture uses invented prices. Distinc
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If the price must be estimated before sale, a figure finalized at closing may be unavailable. Use this case to check when house-price features became available relative to the intended prediction.
+
+**Worked reasoning.** Reconstruct the information known at the valuation date.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -92,6 +107,8 @@ Follow the input into the calculation. The fixture uses invented prices. Distinc
 | Line 1 · <code>predicted</code> | <code>[190, 220]</code> |
 | Line 2 · <code>actual</code> | <code>[200, 220]</code> |
 | Terminal · final line | <code>5.0 thousands</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -128,7 +145,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.3.2 / Steps 6–7 · When would a random row split misrepresent a housing evaluation?</strong></p>
+<p class="lesson-band"><strong>Section 30.3.2 / Steps 6–7 · Model and app · When would a random row split misrepresent a housing evaluation?</strong></p>
 
 <a id="lesson-30-3-2-step-6"></a>
 
@@ -171,6 +188,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -197,7 +216,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-3-2)
 
-**Continue.** [30.3.3 · Boston Housing Dataset (Deprecated) → California Housing](03-boston-housing-dataset-deprecated-california-housing.md#boston-housing-dataset-deprecated-california-housing). Changing housing datasets changes provenance, population and target. Record those changes before comparing results with a prior benchmark.
+**You’re ready to continue when you can check when house-price features became available relative to the intended prediction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.3.3 · Boston Housing Dataset (Deprecated) → California Housing](03-boston-housing-dataset-deprecated-california-housing.md#boston-housing-dataset-deprecated-california-housing). There you will distinguish a changed benchmark from an improved model.
 
 <!-- learning-navigation: start 30.3.2 bottom -->
 

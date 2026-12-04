@@ -1,16 +1,23 @@
 <!-- node-id: 5.1.2; role: section -->
 # Choose a task, target and observation unit
+
+**By the end of this unit, you can count prediction opportunities separately from the number of people.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.1 Problem Definition](README.md#define-the-decision-before-fitting-a-model) → 5.1.2 Framing the ML Task
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.1 · Problem Definition](README.md#define-the-decision-before-fitting-a-model) introduces how to describe the user, action and deadline for a proposed prediction.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a task, target and observation unit](#lesson-5-1-2-part-1) · [2. Choose a task, target and observation unit](#lesson-5-1-2-part-2) · [3. Can we collapse both email events into one customer row without changing the task?](#lesson-5-1-2-part-3) · [Practice and answers](#lesson-5-1-2-practice)
+[1. Choose a task, target and observation unit](#lesson-5-1-2-part-1) · [2. Work it out · Count prediction opportunities separately from the number of people](#lesson-5-1-2-part-2) · [3. Model and app · Can we collapse both email events into one customer row without changing the task?](#lesson-5-1-2-part-3) · [Practice and answers](#lesson-5-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-5-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.1.2 / Steps 1–3 · Choose a task, target and observation unit</strong></p>
 
 <a id="lesson-5-1-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What exactly does one prediction describe?
+One customer receives two distinct calls. What exactly does one prediction describe?
 
-Fix the prediction unit before counting labels or splitting examples. In the worked program, start with <code>records</code> at <code>[[&#x27;A&#x27;, 2, 3], [&#x27;B&#x27;, 2, 4], [&#x27;C&#x27;, 3, 3]]</code>. Follow that value to the result in step 5.
+Fix the prediction unit before counting labels or splitting examples.
 
 <a id="lesson-5-1-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Classification predicts a category; regression predicts a number such as minutes
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Choose the row unit before counting labels. Predicting per call and predicting per customer require different tables.
 
 <a id="lesson-5-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.1.2 / Steps 4–5 · Choose a task, target and observation unit</strong></p>
+<p class="lesson-band"><strong>Section 5.1.2 / Steps 4–5 · Work it out · Count prediction opportunities separately from the number of people</strong></p>
 
 <a id="lesson-5-1-2-step-4"></a>
 
@@ -92,12 +101,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** One customer receives two distinct calls. Use this case to count prediction opportunities separately from the number of people.
+
+**Worked reasoning.** Draw two rows under one customer name. There are two prediction opportunities and one person.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>records</code> | <code>[[&#x27;A&#x27;, 2, 3], [&#x27;B&#x27;, 2, 4], [&#x27;C&#x27;, 3, 3]]</code> |
 | Terminal · final line | <code>[(&#x27;A&#x27;, 0), (&#x27;B&#x27;, 1), (&#x27;C&#x27;, 0)]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.1.2 / Steps 6–7 · Can we collapse both email events into one customer row without changing the task?</strong></p>
+<p class="lesson-band"><strong>Section 5.1.2 / Steps 6–7 · Model and app · Can we collapse both email events into one customer row without changing the task?</strong></p>
 
 <a id="lesson-5-1-2-step-6"></a>
 
@@ -186,6 +203,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-1-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -215,7 +234,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-1-2)
 
-**Continue.** [5.1.3 · Connect model errors to decision costs](03-connect-model-errors-to-decision-costs.md#connect-model-errors-to-decision-costs). Describe each action/outcome combination in units meaningful to the decision maker.
+**You’re ready to continue when you can count prediction opportunities separately from the number of people** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.1.3 · Success Metrics](03-connect-model-errors-to-decision-costs.md#connect-model-errors-to-decision-costs). There you will translate different kinds of decision mistakes into a common cost.
 
 <!-- learning-navigation: start 5.1.2 bottom -->
 

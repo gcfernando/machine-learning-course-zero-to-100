@@ -1,5 +1,8 @@
 <!-- node-id: 20.6; role: topic -->
 # Score complete entity spans separately from tokens
+
+**By the end of this unit, you can score a text prediction using the declared matching rule.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.6 NLP Evaluation
@@ -12,11 +15,15 @@
 
 **Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
 
+**Build on the parent lesson.** [20 · Natural Language Processing (NLP)](../README.md#natural-language-processing) introduces how to identify the text and target needed for a genuine language task.
+
+**Before you start.** A document is one text example. A token is one piece a language program reads. In the shared call table, email is a category name rather than a message. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Score complete entity spans separately from tokens](#lesson-20-6-part-1) · [2. Score complete entity spans separately from tokens](#lesson-20-6-part-2) · [3. What annotations are required for entity-span evaluation?](#lesson-20-6-part-3) · [Practice and answers](#lesson-20-6-practice)
+[1. Score complete entity spans separately from tokens](#lesson-20-6-part-1) · [2. Work it out · Score a text prediction using the declared matching rule](#lesson-20-6-part-2) · [3. Model and app · What annotations are required for entity-span evaluation?](#lesson-20-6-part-3) · [Practice and answers](#lesson-20-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-20-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 20.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 20.6 / Steps 1–3 · Score complete entity spans separately from tokens</strong></p>
 
 <a id="lesson-20-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What counts as a correct entity?
+The reference is “West Street” and the prediction is “Street.” An exact-span match fails because the start differs, even though one word matches. What counts as a correct entity?
 
-Entity evaluation requires the original text plus labeled span boundaries. In the worked program, start with <code>query</code> at <code>[0, 3, &#x27;PER&#x27;]</code>. Follow that value to the result in step 5.
+Entity evaluation requires the original text plus labeled span boundaries.
 
 <a id="lesson-20-6-step-2"></a>
 
@@ -67,11 +74,13 @@ BLEU compares modified n-gram precision with a brevity penalty under tokenizatio
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a text method on actual language observations. When only channel and count are available, the tabular model is the appropriate comparison.
+
 Evaluate complete entities when a partially correct span is unusable downstream.
 
 <a id="lesson-20-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 20.6 / Steps 4–5 · Score complete entity spans separately from tokens</strong></p>
+<p class="lesson-band"><strong>Topic 20.6 / Steps 4–5 · Work it out · Score a text prediction using the declared matching rule</strong></p>
 
 <a id="lesson-20-6-step-4"></a>
 
@@ -96,6 +105,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** How would you score a text prediction using the declared matching rule?
+
+**Worked reasoning.** The reference is “West Street” and the prediction is “Street.” An exact-span match fails because the start differs, even though one word matches.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 20.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -104,6 +119,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 4 · <code>tp</code> | <code>0</code> |
 | Line 12 · <code>kind</code> | <code>&#x27;PER&#x27;</code> |
 | Terminal · final line | <code>0.75</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -175,7 +192,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-20-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 20.6 / Steps 6–7 · What annotations are required for entity-span evaluation?</strong></p>
+<p class="lesson-band"><strong>Topic 20.6 / Steps 6–7 · Model and app · What annotations are required for entity-span evaluation?</strong></p>
 
 <a id="lesson-20-6-step-6"></a>
 
@@ -220,6 +237,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-20-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -253,7 +272,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-6)
 
-**Continue.** [20.6.1 · Keep documents disjoint and align subwords to characters](01-keep-documents-disjoint-and-align-subwords-to-characters.md#keep-documents-disjoint-and-align-subwords-to-characters). To assess entity extraction keep whole documents together, much as paired calls stay with their customer. Subwords need offsets into the original text.
+**You’re ready to continue when you can score a text prediction using the declared matching rule** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [20.6.1 · Evaluate Multilingual and Document-Level NLP](01-keep-documents-disjoint-and-align-subwords-to-characters.md#keep-documents-disjoint-and-align-subwords-to-characters). There you will keep related text fragments together during evaluation.
 
 <!-- learning-navigation: start 20.6 bottom -->
 

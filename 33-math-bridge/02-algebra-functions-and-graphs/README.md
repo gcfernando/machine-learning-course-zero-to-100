@@ -1,5 +1,8 @@
 <!-- node-id: 33.2; role: topic -->
 # Use a rule with a changing input
+
+**By the end of this unit, you can read a plotted estimate together with the inputs that produced it.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → 33.2 Algebra, Functions and Graphs
@@ -8,11 +11,15 @@
 
 1. **33.2.1** [Read a graph and evaluate a function](01-read-a-graph.md#read-a-graph-and-evaluate-a-function)
 
+**Build on the parent lesson.** [33 · Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) introduces how to describe the same calls using a count and a fraction with named units.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Use a rule with a changing input](#lesson-33-2-part-1) · [2. Work through the example](#lesson-33-2-part-2) · [3. Follow the prediction to the client](#lesson-33-2-part-3) · [Practice and answers](#lesson-33-2-practice)
+[1. Use a rule with a changing input](#lesson-33-2-part-1) · [2. Work it out · Read a plotted estimate together with the inputs that produced it](#lesson-33-2-part-2) · [3. From the saved model to the browser](#lesson-33-2-part-3) · [Practice and answers](#lesson-33-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@
 
 <a id="lesson-33-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 33.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 33.2 / Steps 1–3 · Use a rule with a changing input</strong></p>
 
 <a id="lesson-33-2-step-1"></a>
 
@@ -55,11 +62,13 @@ A function is a rule that assigns one output to each allowed input. Let f(c) den
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use a function to describe how a fixed rule responds to an input. Record the fixed conditions: here channel, model version and preprocessing. A deterministic prediction does not mean an individual customer’s eventual choice is determined.
 
 <a id="lesson-33-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 33.2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 33.2 / Steps 4–5 · Work it out · Read a plotted estimate together with the inputs that produced it</strong></p>
 
 <a id="lesson-33-2-step-4"></a>
 
@@ -81,6 +90,10 @@ These four marks are model outputs for constructed requests. Counts 0 and 1 reac
 <a id="lesson-33-2-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Locate the highest plotted point and follow its marks back to the count and channel. Use this case to read a plotted estimate together with the inputs that produced it.
+
+**Worked reasoning.** A percentage alone cannot tell you which request produced it.
 
 Hold phone fixed and evaluate at counts 0, 1, 2 and 3. The measured percentages rounded to two decimals are 34.84, 33.00, 31.22 and 29.49. The bridge program calls the saved scorer each time. Count 3 is an input and 29.49% is an output.
 
@@ -118,6 +131,8 @@ Expected output
 
 The first line stores the input. The second calculates the time and stores it. A star is Python's multiplication sign. In Python a single equals sign stores a value. In a written mathematical equation it states equality. The last two lines display the input and calculated output. If Python reports an unknown name, run the assignment first and compare the spelling. Try changing the input to 1. The output time becomes 5 minutes.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -126,9 +141,11 @@ The first line stores the input. The second calculates the time and stores it. A
 | Line 2 · <code>minutes</code> | <code>7</code> |
 | Terminal · final line | <code>7</code> |
 
+</details>
+
 <a id="lesson-33-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 33.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 33.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-2-step-6"></a>
 
@@ -156,6 +173,8 @@ Try count 2 and phone. The client sends an integer, the backend validates and sc
 
 <a id="quiz-33-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -174,7 +193,9 @@ Calculate the per-parcel work first, then add setup.
 
 [Research record](../../docs/math-language-sources.md)
 
-Continue to [33.2.1 · Read a graph and evaluate a function](01-read-a-graph.md#read-a-graph-and-evaluate-a-function).
+**You’re ready to continue when you can read a plotted estimate together with the inputs that produced it** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.2.1 · Read a Graph and Evaluate a Function](01-read-a-graph.md#read-a-graph-and-evaluate-a-function). There you will read which plotted inputs reach a chosen horizontal level.
 
 <!-- learning-navigation: start 33.2 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 8.2.5; role: section -->
 # Fit a power transform inside training
+
+**By the end of this unit, you can read a fitted power transformation and compare its output gaps.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.2 Feature Scaling and Transformation](README.md#choose-a-scale-in-the-fitting-partition) → 8.2.5 Power Transformations (Box-Cox and Yeo-Johnson)
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.2 · Feature Scaling and Transformation](README.md#choose-a-scale-in-the-fitting-partition) introduces how to compare distances in raw contacts and on a fitted scale.
+
+**Before you start.** A scale specifies how far apart numbers appear. A fitted ruler takes its reference points from the training rows. [Revisit 2.1 · Linear Algebra](../../02-mathematical-foundations/01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Fit a power transform inside training](#lesson-8-2-5-part-1) · [2. Learn the curve on earlier customers](#lesson-8-2-5-part-2) · [3. Follow the prediction to the client](#lesson-8-2-5-part-3) · [Practice and answers](#lesson-8-2-5-practice)
+[1. Fit a power transform inside training](#lesson-8-2-5-part-1) · [2. Learn the curve on earlier customers](#lesson-8-2-5-part-2) · [3. From the saved model to the browser](#lesson-8-2-5-part-3) · [Practice and answers](#lesson-8-2-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-8-2-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.2.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.2.5 / Steps 1–3 · Fit a power transform inside training</strong></p>
 
 <a id="lesson-8-2-5-step-1"></a>
 
@@ -58,6 +65,8 @@ The fixture fits Yeo-Johnson on [-2,-1,0,1,4,10]. Check inverse-transform parity
 <a id="lesson-8-2-5-step-3"></a>
 
 ## 3. When and where to use it
+
+**Choose the situation.** Compare rulers when numerical distances or coefficient sizes matter. A scaling rule alone cannot decide whether a source measurement is wrong.
 
 Fit the curve inside each training partition if its shape is a candidate choice. Record lambda, the transformed mean and spread. Starting over on one incoming request would change its representation.
 
@@ -88,6 +97,10 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Take two rows in the executed coordinate table. Use this case to read a fitted power transformation and compare its output gaps.
+
+**Worked reasoning.** Subtract the first transformed value from the second. The gap belongs to the fitted ruler, so it need not equal the original gap in contacts.
+
 Work the calculation in step 2 before running the code. Fit the median replacement on the earliest 96 calls and reuse it wherever the count is blank. The experiment then applies the selected transformation to counts while preserving the ordered channel indicators.
 
 **Executed before and after.** The third column lets you check whether this operation changes other positions in the input vector.
@@ -110,6 +123,8 @@ Run `python projects/pre-call/scaling_lab.py` from the course folder. For the sh
     for count, values in zip(counts, vectors):
         print(count, values)
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.2.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -118,6 +133,8 @@ Run `python projects/pre-call/scaling_lab.py` from the course folder. For the sh
 | Line 5 · <code>encoded</code> | <code>[[-0.761375]]</code> |
 | Line 8 · <code>restored</code> | <code>[[-1]]</code> |
 | Terminal · final line | <code>-1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -160,7 +177,7 @@ The lambda is learned from the fixed training array. Inverse parity checks arith
 
 <a id="lesson-8-2-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.2.5 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 8.2.5 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-8-2-5-step-6"></a>
 
@@ -202,6 +219,8 @@ The form sends 0 prior contacts and the name email. The power experiment runs of
 
 <a id="quiz-8-2-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -231,7 +250,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-2-5)
 
-**Continue.** [8.2.6 · Inspect rank mapping and boundary behavior](06-inspect-rank-mapping-and-boundary-behavior.md#inspect-rank-mapping-and-boundary-behavior). A rank transformation depends on the fitted empirical distribution. Inspect ties and boundary behavior.
+**You’re ready to continue when you can read a fitted power transformation and compare its output gaps** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.2.6 · Quantile Transformation (Rank Scaling)](06-inspect-rank-mapping-and-boundary-behavior.md#inspect-rank-mapping-and-boundary-behavior). There you will check whether a rank-based transformation distinguishes two large inputs.
 
 <!-- learning-navigation: start 8.2.5 bottom -->
 

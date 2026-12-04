@@ -1,14 +1,21 @@
 <!-- node-id: 26.6; role: topic -->
 # Containers and Infrastructure
+
+**By the end of this unit, you can recognize an incomplete serving environment at startup.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [26 MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) → 26.6 Containers and Infrastructure
+
+**Build on the parent lesson.** [26 · MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) introduces how to identify the artifacts needed to reproduce or roll back a model release.
+
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Containers and Infrastructure](#lesson-26-6-part-1) · [2. Containers and Infrastructure](#lesson-26-6-part-2) · [3. Does packaging the app in a container measure throughput?](#lesson-26-6-part-3) · [Practice and answers](#lesson-26-6-practice)
+[1. Containers and Infrastructure](#lesson-26-6-part-1) · [2. Work it out · Recognize an incomplete serving environment at startup](#lesson-26-6-part-2) · [3. Model and app · Does packaging the app in a container measure throughput?](#lesson-26-6-part-3) · [Practice and answers](#lesson-26-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-26-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 26.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 26.6 / Steps 1–3 · Containers and Infrastructure</strong></p>
 
 <a id="lesson-26-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Will a packaged worker fit its memory budget?
+Code without the required approved model cannot produce a trustworthy estimate. Will a packaged worker fit its memory budget?
 
-Packaging a service in a container does not establish its throughput. In the worked program, start with <code>budget</code> at <code>500</code>. Follow that value to the result in step 5.
+Packaging a service in a container does not establish its throughput.
 
 <a id="lesson-26-6-step-2"></a>
 
@@ -55,11 +62,13 @@ A packaged runtime needs room for library code, model weights and working arrays
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Package and verify runtime dependencies and artifacts on the infrastructure that will actually serve them.
 
 <a id="lesson-26-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 26.6 / Steps 4–5 · Containers and Infrastructure</strong></p>
+<p class="lesson-band"><strong>Topic 26.6 / Steps 4–5 · Work it out · Recognize an incomplete serving environment at startup</strong></p>
 
 <a id="lesson-26-6-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. This arithmetic checks a planning assumpt
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Code without the required approved model cannot produce a trustworthy estimate. Use this case to recognize an incomplete serving environment at startup.
+
+**Worked reasoning.** A startup check should report the missing artifact before the service claims readiness.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 26.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -94,6 +109,8 @@ Follow the input into the calculation. This arithmetic checks a planning assumpt
 | Line 2 · <code>weights</code> | <code>200</code> |
 | Line 2 · <code>buffers</code> | <code>120</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -130,7 +147,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 26.6 / Steps 6–7 · Does packaging the app in a container measure throughput?</strong></p>
+<p class="lesson-band"><strong>Topic 26.6 / Steps 6–7 · Model and app · Does packaging the app in a container measure throughput?</strong></p>
 
 <a id="lesson-26-6-step-6"></a>
 
@@ -173,6 +190,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-26-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -199,7 +218,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-26-6)
 
-**Continue.** [26.7 · Governance and Documentation](../07-governance-and-documentation/README.md#governance-and-documentation). Document the synthetic origin, allowed uses and excluded fields. That record helps a reviewer trace a surprising prediction to its assumptions.
+**You’re ready to continue when you can recognize an incomplete serving environment at startup** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26.7 · Governance and Documentation](../07-governance-and-documentation/README.md#governance-and-documentation). There you will write a release record that distinguishes a policy change from a model change.
 
 <!-- learning-navigation: start 26.6 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 22.5; role: topic -->
 # State whether the objective scores items or orders
+
+**By the end of this unit, you can choose a ranking measure that reflects the position of relevant recommendations.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [22 Recommender Systems](../README.md#recommender-systems) → 22.5 Learning to Rank
 
 **Before you begin.** [9.3.2 · Respect group and time structure](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure) · [15.1.1 · Confusion-Matrix-Based Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics) · [18.5.2 · Mask future positions before attention](../../18-deep-learning/05-sequence-models/02-mask-future-positions-before-attention.md#mask-future-positions-before-attention)
 
+**Build on the parent lesson.** [22 · Recommender Systems](../README.md#recommender-systems) introduces how to distinguish no recorded interaction from a recorded rejection.
+
+**Before you start.** Exposure means the user had an opportunity to see an item. A recommendation ranks or selects items for such opportunities. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. State whether the objective scores items or orders](#lesson-22-5-part-1) · [2. State whether the objective scores items or orders](#lesson-22-5-part-2) · [3. How does scoring an individual opportunity differ from scoring an ordering?](#lesson-22-5-part-3) · [Practice and answers](#lesson-22-5-practice)
+[1. State whether the objective scores items or orders](#lesson-22-5-part-1) · [2. Work it out · Choose a ranking measure that reflects the position of relevant recommendations](#lesson-22-5-part-2) · [3. Model and app · How does scoring an individual opportunity differ from scoring an ordering?](#lesson-22-5-part-3) · [Practice and answers](#lesson-22-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-22-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 22.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 22.5 / Steps 1–3 · State whether the objective scores items or orders</strong></p>
 
 <a id="lesson-22-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How does scoring an individual opportunity differ from scoring an ordering?
+Two lists contain one relevant item each. How does scoring an individual opportunity differ from scoring an ordering?
 
-A probability estimate for one call is a pointwise score. In the worked program, start with <code>score_difference</code> at <code>[2, -2]</code>. Follow that value to the result in step 5.
+A probability estimate for one call is a pointwise score.
 
 <a id="lesson-22-5-step-2"></a>
 
@@ -59,11 +66,13 @@ Pointwise losses fit per-item outcomes. Pairwise losses favor a preferred item o
 
 ## 3. When and where to use it
 
+**Choose the situation.** Evaluate recommendations against what was available and shown. A missing interaction alone cannot establish dislike.
+
 Choose a score for individual items or an objective for their ordered list according to the product decision.
 
 <a id="lesson-22-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 22.5 / Steps 4–5 · State whether the objective scores items or orders</strong></p>
+<p class="lesson-band"><strong>Topic 22.5 / Steps 4–5 · Work it out · Choose a ranking measure that reflects the position of relevant recommendations</strong></p>
 
 <a id="lesson-22-5-step-4"></a>
 
@@ -89,6 +98,12 @@ Read the printed quantities with the denominator and candidate set stated above.
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two lists contain one relevant item each. Use this case to choose a ranking measure that reflects the position of relevant recommendations.
+
+**Worked reasoning.** Putting it first versus tenth can matter to the user. An item-level click score alone does not evaluate that ordering.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 22.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the printed quantities with the denominator and candidate set stated above.
 | Line 2 · <code>score_difference</code> | <code>[2, -2]</code> |
 | Line 3 · <code>values</code> | <code>[0.126928, 2.12693]</code> |
 | Terminal · final line | <code>[0.126928, 2.126928]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-22-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 22.5 / Steps 6–7 · How does scoring an individual opportunity differ from scoring an ordering?</strong></p>
+<p class="lesson-band"><strong>Topic 22.5 / Steps 6–7 · Model and app · How does scoring an individual opportunity differ from scoring an ordering?</strong></p>
 
 <a id="lesson-22-5-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-22-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -206,7 +225,9 @@ You are ready when your result agrees and your interpretation respects the candi
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-22-5)
 
-**Continue.** [22.6 · Read a ranking metric with its denominator](../06-evaluation/README.md#read-a-ranking-metric-with-its-denominator). A ranking metric needs a candidate set and relevance judgments. Here we observe outcomes only for the recorded channel.
+**You’re ready to continue when you can choose a ranking measure that reflects the position of relevant recommendations** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [22.6 · Evaluation](../06-evaluation/README.md#read-a-ranking-metric-with-its-denominator). There you will calculate precision and recall at a declared recommendation cutoff.
 
 <!-- learning-navigation: start 22.5 bottom -->
 

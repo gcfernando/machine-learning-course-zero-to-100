@@ -1,14 +1,21 @@
 <!-- node-id: 3.1.5; role: section -->
 # Average within and across routes
+
+**By the end of this unit, you can combine group-specific subscription rates using group sizes.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.1 Probability Theory](README.md#count-possible-outcomes) → 3.1.5 Conditional Expectation and Transformed Variables
+
+**Build on the parent lesson.** [3.1 · Probability Theory](README.md#count-possible-outcomes) introduces how to calculate a probability from equally likely recorded events.
+
+**Before you start.** A sample is the set of observations you have. A population is the larger group you want to say something about. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Average within and across routes](#lesson-3-1-5-part-1) · [2. Average within and across routes](#lesson-3-1-5-part-2) · [3. How do 15 email positives and 13 phone positives give the overall rate?](#lesson-3-1-5-part-3) · [Practice and answers](#lesson-3-1-5-practice)
+[1. Average within and across routes](#lesson-3-1-5-part-1) · [2. Work it out · Combine group-specific subscription rates using group sizes](#lesson-3-1-5-part-2) · [3. Model and app · How do 15 email positives and 13 phone positives give the overall rate?](#lesson-3-1-5-part-3) · [Practice and answers](#lesson-3-1-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-3-1-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.1.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.1.5 / Steps 1–3 · Average within and across routes</strong></p>
 
 <a id="lesson-3-1-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How do 15 email positives and 13 phone positives give the overall rate?
+Suppose one group has one positive in two calls and another has one in four. How do 15 email positives and 13 phone positives give the overall rate?
 
-Combine conditional averages using the share of calls in each channel. In the worked program, start with <code>groups</code> at <code>[[2, 4], [6, 8]]</code>. Follow that value to the result in step 5.
+Combine conditional averages using the share of calls in each channel.
 
 <a id="lesson-3-1-5-step-2"></a>
 
@@ -55,11 +62,13 @@ Two local trips take two and four minutes. Two express trips take six and eight.
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use observed counts to describe the sample. Generalizing to new callers also requires a reason the sample represents them.
+
 Pool counts when the aim is the average opportunity. Average group rates with explicit weights when the intended mix of channels differs.
 
 <a id="lesson-3-1-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.1.5 / Steps 4–5 · Average within and across routes</strong></p>
+<p class="lesson-band"><strong>Section 3.1.5 / Steps 4–5 · Work it out · Combine group-specific subscription rates using group sizes</strong></p>
 
 <a id="lesson-3-1-5-step-4"></a>
 
@@ -80,6 +89,12 @@ The channel groups each contain a subscription and a non-subscription in this sl
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose one group has one positive in two calls and another has one in four. Use this case to combine group-specific subscription rates using group sizes.
+
+**Worked reasoning.** Pool the events to get two in six. Giving both fractions equal weight would answer a different question.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.1.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -87,6 +102,8 @@ The channel groups each contain a subscription and a non-subscription in this sl
 | Line 2 · <code>groups</code> | <code>[[2, 4], [6, 8]]</code> |
 | Line 3 · <code>centers</code> | <code>[3, 7]</code> |
 | Terminal · final line | <code>5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-1-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.1.5 / Steps 6–7 · How do 15 email positives and 13 phone positives give the overall rate?</strong></p>
+<p class="lesson-band"><strong>Section 3.1.5 / Steps 6–7 · Model and app · How do 15 email positives and 13 phone positives give the overall rate?</strong></p>
 
 <a id="lesson-3-1-5-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-1-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -208,7 +227,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-1-5)
 
-**Continue.** [3.2 · Choose a summary that fits the question](../02-descriptive-statistics/README.md#choose-a-summary-that-fits-the-question). Choose a summary only after deciding how to represent an unrecorded count. The median requires ordered observed values.
+**You’re ready to continue when you can combine group-specific subscription rates using group sizes** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.2 · Descriptive Statistics](../02-descriptive-statistics/README.md#choose-a-summary-that-fits-the-question). There you will compare the mean and median when a contact count is unusually large.
 
 <!-- learning-navigation: start 3.1.5 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 33.4; role: topic -->
 # Use angles and complex coordinates
+
+**By the end of this unit, you can represent a repeating weekly position with a pair of circle coordinates.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → 33.4 Trigonometry and Complex Numbers
@@ -8,11 +11,15 @@
 
 1. **33.4.1** [Read amplitude,frequency and phase](01-read-amplitude-frequency-and-phase.md#read-amplitudefrequency-and-phase)
 
+**Build on the parent lesson.** [33 · Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) introduces how to describe the same calls using a count and a fraction with named units.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Use angles and complex coordinates](#lesson-33-4-part-1) · [2. Work through the example](#lesson-33-4-part-2) · [3. Follow the prediction to the client](#lesson-33-4-part-3) · [Practice and answers](#lesson-33-4-practice)
+[1. Use angles and complex coordinates](#lesson-33-4-part-1) · [2. Work it out · Represent a repeating weekly position with a pair of circle coordinates](#lesson-33-4-part-2) · [3. From the saved model to the browser](#lesson-33-4-part-3) · [Practice and answers](#lesson-33-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@
 
 <a id="lesson-33-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 33.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 33.4 / Steps 1–3 · Use angles and complex coordinates</strong></p>
 
 <a id="lesson-33-4-step-1"></a>
 
@@ -55,11 +62,13 @@ An angle measures a turn. In radians, one full turn is 2π, where π is the rati
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use a circular representation for a genuinely periodic variable such as weekday. It places Sunday next to Monday. An ID or a count of prior contacts has no such wraparound. A timestamp can still be valuable for splitting even when weekday is excluded from a model.
 
 <a id="lesson-33-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 33.4 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 33.4 / Steps 4–5 · Work it out · Represent a repeating weekly position with a pair of circle coordinates</strong></p>
 
 <a id="lesson-33-4-step-4"></a>
 
@@ -75,6 +84,10 @@ The first two prediction timestamps are January 1 and 8, 2025, both Wednesdays. 
 <a id="lesson-33-4-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Place a mark for one weekday on a circle with seven equal steps. Use this case to represent a repeating weekly position with a pair of circle coordinates.
+
+**Worked reasoning.** Move seven steps and you return to that same mark and the same coordinate pair.
 
 Number weekdays from Monday = 0 through Sunday = 6. Wednesday is 2/7 of a turn from Monday. Its angle is 2π × 2/7. The code computes (cosine, sine), about (−0.2225, 0.9749), for each Wednesday. At Monday the angle is 0 and the point is (1, 0).
 
@@ -119,6 +132,8 @@ Expected output
 
 **Read the result.** The complex point with components 3 and 4 lies five units from the origin. A quarter turn preserves that distance and moves the coordinates to −4 and 3.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -126,9 +141,11 @@ Expected output
 | Line 2 · <code>angle</code> | <code>1.5708</code> |
 | Terminal · final line | <code>5.0 (-4+3j)</code> |
 
+</details>
+
 <a id="lesson-33-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 33.4 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 33.4 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-4-step-6"></a>
 
@@ -156,6 +173,8 @@ The current form has no weekday input. Sending an extra weekday field fails vali
 
 <a id="quiz-33-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -177,7 +196,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 - [33.4.1 Read amplitude,frequency and phase](01-read-amplitude-frequency-and-phase.md)
 
-Continue to [33.4.1 · Read amplitude,frequency and phase](01-read-amplitude-frequency-and-phase.md#read-amplitudefrequency-and-phase).
+**You’re ready to continue when you can represent a repeating weekly position with a pair of circle coordinates** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.4.1 · Read a Periodic Signal](01-read-amplitude-frequency-and-phase.md#read-amplitudefrequency-and-phase). There you will read a cycle’s period and relate it to the location of a peak.
 
 <!-- learning-navigation: start 33.4 bottom -->
 

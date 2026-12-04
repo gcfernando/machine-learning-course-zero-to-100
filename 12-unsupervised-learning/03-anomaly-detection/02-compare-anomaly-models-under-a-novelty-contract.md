@@ -1,16 +1,23 @@
 <!-- node-id: 12.3.2; role: section -->
 # Compare anomaly models under a novelty contract
+
+**By the end of this unit, you can score a candidate against a boundary learned before that candidate arrived.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.3 Anomaly and Outlier Detection](README.md#investigate-an-unusual-observation-before-acting) → 12.3.2 Machine Learning Methods
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.3 · Anomaly and Outlier Detection](README.md#investigate-an-unusual-observation-before-acting) introduces how to interpret an anomaly alert as an invitation to inspect a record.
+
+**Before you start.** Unsupervised methods use patterns in input fields without a reference answer for every row. Distance depends on how those fields are represented. [Revisit 6.4 · Bivariate and Multivariate Analysis](../../06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare anomaly models under a novelty contract](#lesson-12-3-2-part-1) · [2. Compare anomaly models under a novelty contract](#lesson-12-3-2-part-2) · [3. What does the unknown-category warning establish?](#lesson-12-3-2-part-3) · [Practice and answers](#lesson-12-3-2-practice)
+[1. Compare anomaly models under a novelty contract](#lesson-12-3-2-part-1) · [2. Work it out · Score a candidate against a boundary learned before that candidate arrived](#lesson-12-3-2-part-2) · [3. Model and app · What does the unknown-category warning establish?](#lesson-12-3-2-part-3) · [Practice and answers](#lesson-12-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.3.2 / Steps 1–3 · Compare anomaly models under a novelty contract</strong></p>
 
 <a id="lesson-12-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What kind of normality does each detector learn?
+If you add a new call before fitting the boundary, it can alter the very definition of familiar. What kind of normality does each detector learn?
 
-A previously unobserved category is a novelty for the encoder. In the worked program, start with <code>query</code> at <code>40</code>. Follow that value to the result in step 5.
+A previously unobserved category is a novelty for the encoder.
 
 <a id="lesson-12-3-2-step-2"></a>
 
@@ -61,11 +68,13 @@ LOF normally provides fit_predict for outlier detection on its fitting sample. W
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use such methods to describe or flag patterns. If your claim is about subscribers, evaluate it separately against recorded subscription outcomes.
+
 Fit novelty detectors on reference data when evaluating genuinely new inputs.
 
 <a id="lesson-12-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.3.2 / Steps 4–5 · Compare anomaly models under a novelty contract</strong></p>
+<p class="lesson-band"><strong>Section 12.3.2 / Steps 4–5 · Work it out · Score a candidate against a boundary learned before that candidate arrived</strong></p>
 
 <a id="lesson-12-3-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If you add a new call before fitting the boundary, it can alter the very definition of familiar. Use this case to score a candidate against a boundary learned before that candidate arrived.
+
+**Worked reasoning.** Freeze the reference fit first and score the candidate afterward.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 4 · <code>query</code> | <code>40</code> |
 | Line 5 · <code>training</code> | <code>[[10], [12], [14], [16], [18], [13], [15], [11]]</code> |
 | Terminal · final line | <code>LocalOutlierFactor -1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -153,7 +170,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.3.2 / Steps 6–7 · What does the unknown-category warning establish?</strong></p>
+<p class="lesson-band"><strong>Section 12.3.2 / Steps 6–7 · Model and app · What does the unknown-category warning establish?</strong></p>
 
 <a id="lesson-12-3-2-step-6"></a>
 
@@ -196,6 +213,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-12-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -225,7 +244,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-3-2)
 
-**Continue.** [12.3.3 · Report alert precision with its denominator](03-report-alert-precision-with-its-denominator.md#report-alert-precision-with-its-denominator). A queue of flagged records needs confirmed outcomes and an explicit denominator. Counting flags alone cannot measure alert precision.
+**You’re ready to continue when you can score a candidate against a boundary learned before that candidate arrived** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.3.3 · Evaluating Anomaly Detectors](03-report-alert-precision-with-its-denominator.md#report-alert-precision-with-its-denominator). There you will compute alert precision and identify an unanswered evaluation question.
 
 <!-- learning-navigation: start 12.3.2 bottom -->
 

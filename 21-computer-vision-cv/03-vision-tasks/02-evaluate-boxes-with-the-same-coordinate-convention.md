@@ -1,16 +1,23 @@
 <!-- node-id: 21.3.2; role: section -->
 # Evaluate boxes with the same coordinate convention
+
+**By the end of this unit, you can calculate overlap between two boxes without double-counting shared area.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → [21.3 Core Vision Tasks](README.md#choose-outputs-for-the-vision-question) → 21.3.2 Object Detection
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [21.3 · Core Vision Tasks](README.md#choose-outputs-for-the-vision-question) introduces how to match a vision question to a class, a box or a pixel mask.
+
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Evaluate boxes with the same coordinate convention](#lesson-21-3-2-part-1) · [2. Evaluate boxes with the same coordinate convention](#lesson-21-3-2-part-2) · [3. Why is the coordinate convention essential when scoring boxes?](#lesson-21-3-2-part-3) · [Practice and answers](#lesson-21-3-2-practice)
+[1. Evaluate boxes with the same coordinate convention](#lesson-21-3-2-part-1) · [2. Work it out · Calculate overlap between two boxes without double-counting shared area](#lesson-21-3-2-part-2) · [3. Model and app · Why is the coordinate convention essential when scoring boxes?](#lesson-21-3-2-part-3) · [Practice and answers](#lesson-21-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-21-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 21.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 21.3.2 / Steps 1–3 · Evaluate boxes with the same coordinate convention</strong></p>
 
 <a id="lesson-21-3-2-step-1"></a>
 
@@ -59,11 +66,13 @@ Anchors supply candidate box shapes; NMS removes overlapping candidate detection
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Declare the box coordinate convention before comparing localization scores.
 
 <a id="lesson-21-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 21.3.2 / Steps 4–5 · Evaluate boxes with the same coordinate convention</strong></p>
+<p class="lesson-band"><strong>Section 21.3.2 / Steps 4–5 · Work it out · Calculate overlap between two boxes without double-counting shared area</strong></p>
 
 <a id="lesson-21-3-2-step-4"></a>
 
@@ -88,11 +97,19 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two boxes cover three pixels each and share two. Use this case to calculate overlap between two boxes without double-counting shared area.
+
+**Worked reasoning.** Their union has three plus three minus two, or four pixels. Intersection over union is two fourths.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 21.3.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · final line | <code>0.142857</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -144,7 +161,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 21.3.2 / Steps 6–7 · Why is the coordinate convention essential when scoring boxes?</strong></p>
+<p class="lesson-band"><strong>Section 21.3.2 / Steps 6–7 · Model and app · Why is the coordinate convention essential when scoring boxes?</strong></p>
 
 <a id="lesson-21-3-2-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-21-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-3-2)
 
-**Continue.** [21.3.3 · Separate pixel classes and object instances](03-separate-pixel-classes-and-object-instances.md#separate-pixel-classes-and-object-instances). Pixel classes and distinct instances require spatial annotations. A single binary subscription outcome cannot supervise either task by itself.
+**You’re ready to continue when you can calculate overlap between two boxes without double-counting shared area** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21.3.3 · Segmentation](03-separate-pixel-classes-and-object-instances.md#separate-pixel-classes-and-object-instances). There you will distinguish labeling foreground pixels from separating individual objects.
 
 <!-- learning-navigation: start 21.3.2 bottom -->
 

@@ -1,10 +1,17 @@
 <!-- node-id: 37.1.1; role: section -->
 # Read time and frequency representations
+
+**By the end of this unit, you can locate a tone on a spectrogram using the sample rate and frame length.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [37 Audio and Speech ML](../README.md#audio-and-speech-machine-learning) → [37.1 Audio Signals and Representations](README.md#sample-a-waveform-with-units-and-an-identity) → 37.1.1 From Waveform to Spectrogram
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+**Build on the parent lesson.** [37.1 · Audio Signals and Representations](README.md#sample-a-waveform-with-units-and-an-identity) introduces how to convert between sample count, sample rate and recording duration.
+
+**Before you start.** A waveform is a sequence of measured amplitudes. Sample rate counts those measurements per second. Frequency counts cycles per second, measured in hertz. [Revisit 33.4.1 · Read a Periodic Signal](../../33-math-bridge/04-trigonometry-complex/01-read-amplitude-frequency-and-phase.md#read-amplitudefrequency-and-phase).
 
 <!-- unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-37-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 37.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 37.1.1 / Steps 1–3 · Read time and frequency representations</strong></p>
 
 <a id="lesson-37-1-1-step-1"></a>
 
@@ -56,6 +63,8 @@ To see whether the pitch changes, cut the waveform into short overlapping pieces
 <a id="lesson-37-1-1-step-3"></a>
 
 ## 3. When and where to use it
+
+**Choose the situation.** Use signal calculations on actual samples with a known rate. A channel name or total duration cannot recover the sound.
 
 Use a waveform to locate the instant a sound begins. Use a spectrogram to see whether its pitch changes. A longer frame can distinguish closer frequencies, at the cost of averaging over a longer interval. The pre-call table records the dates of contact opportunities. It cannot answer either sound question.
 
@@ -87,6 +96,10 @@ Start with the two upper panels. The left shows ten cycles in 0.05 seconds, givi
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** At 2,000 samples per second with 200 samples per frame, frequency bins are ten hertz apart. Use this case to locate a tone on a spectrogram using the sample rate and frame length.
+
+**Worked reasoning.** A 200 Hz tone lies at bin 20 when the window covers an integer number of cycles.
+
 **Manual calculation.** Number the samples from 0 to 1,999. A whole frame can start at 0, 100, 200, and so on through 1,800. That makes (2,000 − 200)/100 + 1 = 19 frames. A real-valued 200-sample frame has 200/2 + 1 = 101 nonnegative frequency bins, including zero and 1,000 Hz. Neighboring bins are 2,000/200 = 10 Hz apart. The tone falls at bin 200/10 = 20, counting from zero.
 
 The program below uses only complete frames. Padding the boundary with extra samples changes the number of frames. A signal shorter than one frame needs an explicit policy before you compare shapes.
@@ -115,6 +128,8 @@ Expected output
 
 The first printed value, 200.0, is the frequency in hertz with the greatest average magnitude. The pair (101, 19) gives the measured array shape. Changing the pure tone while keeping the rate, duration and frame settings fixed moves the strongest bin and preserves the shape.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 37.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -122,6 +137,8 @@ The first printed value, 200.0, is the frequency in hertz with the greatest aver
 | Line 3 · <code>sample_rate</code> | <code>2000</code> |
 | Line 7 · <code>dominant</code> | <code>200</code> |
 | Terminal · final line | <code>200.0 (101, 19)</code> |
+
+</details>
 
 <a id="lesson-37-1-1-part-3"></a>
 
@@ -164,6 +181,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-37-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-37-1-1)
 
-**Continue.** [37.2 · Match the audio task to its outputs](../02-audio-tasks/README.md#match-the-audio-task-to-its-outputs). Decide whether the output should be a transcript, a class or a timestamped event. The call app currently returns a probability and a decision.
+**You’re ready to continue when you can locate a tone on a spectrogram using the sample rate and frame length** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [37.2 · Audio and Speech Tasks](../02-audio-tasks/README.md#match-the-audio-task-to-its-outputs). There you will choose a speech or audio target that answers the user’s actual question.
 
 <!-- learning-navigation: start 37.1.1 bottom -->
 

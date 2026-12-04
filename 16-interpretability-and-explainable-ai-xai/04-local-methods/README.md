@@ -1,16 +1,23 @@
 <!-- node-id: 16.4; role: topic -->
 # Compute a local attribution and its baseline
+
+**By the end of this unit, you can explain why the reference input matters to a local explanation.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [16 Interpretability and Explainable AI (XAI)](../README.md#interpretability-and-explainable-ai) → 16.4 Local Explanation Methods
 
 **Before you begin.** [4.4.5 · Choose an action using expected loss](../../04-machine-learning-fundamentals/04-core-concepts/05-risk-and-decisions.md#choose-an-action-using-expected-loss) · [8.5.4 · Measure importance on a held-out development set](../../08-feature-engineering-and-feature-selection/05-feature-selection/04-measure-importance-on-a-held-out-development-set.md#measure-importance-on-a-held-out-development-set)
 
+**Build on the parent lesson.** [16 · Interpretability and Explainable AI (XAI)](../README.md#interpretability-and-explainable-ai) introduces how to distinguish an explanation of a model score from a claim about a real-world cause.
+
+**Before you start.** An explanation describes how a particular model uses information. A causal effect would describe what changes in the world after an intervention. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compute a local attribution and its baseline](#lesson-16-4-part-1) · [2. Compute a local attribution and its baseline](#lesson-16-4-part-2) · [3. Which reference do you need to interpret a local score difference?](#lesson-16-4-part-3) · [Practice and answers](#lesson-16-4-practice)
+[1. Compute a local attribution and its baseline](#lesson-16-4-part-1) · [2. Work it out · Explain why the reference input matters to a local explanation](#lesson-16-4-part-2) · [3. Model and app · Which reference do you need to interpret a local score difference?](#lesson-16-4-part-3) · [Practice and answers](#lesson-16-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-16-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 16.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 16.4 / Steps 1–3 · Compute a local attribution and its baseline</strong></p>
 
 <a id="lesson-16-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which reference makes a contribution meaningful?
+A prediction is 0.4. Which reference makes a contribution meaningful?
 
-A local explanation needs a reference request and output scale. In the worked program, start with <code>query</code> at <code>[2, 3]</code>. Follow that value to the result in step 5.
+A local explanation needs a reference request and output scale.
 
 <a id="lesson-16-4-step-2"></a>
 
@@ -61,11 +68,13 @@ LIME fits a local surrogate to weighted perturbations and needs neighborhood/fid
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use explanations to inspect the fitted rule. Use a separate causal design before recommending an intervention based on that explanation.
+
 Use a local attribution for one decision and specify its comparison point.
 
 <a id="lesson-16-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 16.4 / Steps 4–5 · Compute a local attribution and its baseline</strong></p>
+<p class="lesson-band"><strong>Topic 16.4 / Steps 4–5 · Work it out · Explain why the reference input matters to a local explanation</strong></p>
 
 <a id="lesson-16-4-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A prediction is 0.4. Use this case to explain why the reference input matters to a local explanation.
+
+**Worked reasoning.** Relative to 0.1 its difference is 0.3; relative to 0.3 it is 0.1. State the baseline before comparing contributions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 16.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 2 · <code>x1</code> | <code>2</code> |
 | Line 6 · <code>phi2</code> | <code>3</code> |
 | Terminal · final line | <code>0 5.0 3.0 8</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-16-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 16.4 / Steps 6–7 · Which reference do you need to interpret a local score difference?</strong></p>
+<p class="lesson-band"><strong>Topic 16.4 / Steps 6–7 · Model and app · Which reference do you need to interpret a local score difference?</strong></p>
 
 <a id="lesson-16-4-step-6"></a>
 
@@ -193,6 +210,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-16-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -222,7 +241,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-16-4)
 
-**Continue.** [16.5 · Check a gradient attribution against its output difference](../05-deep-learning/README.md#check-a-gradient-attribution-against-its-output-difference). A local derivative describes an infinitesimal change. A finite probe over several contacts also depends on how the slope varies.
+**You’re ready to continue when you can explain why the reference input matters to a local explanation** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [16.5 · Deep Learning Interpretability](../05-deep-learning/README.md#check-a-gradient-attribution-against-its-output-difference). There you will check whether additive contributions account for the difference from a baseline.
 
 <!-- learning-navigation: start 16.4 bottom -->
 

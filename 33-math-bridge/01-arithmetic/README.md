@@ -1,5 +1,8 @@
 <!-- node-id: 33.1; role: topic -->
 # Count the parcels
+
+**By the end of this unit, you can count events, positive outcomes and distinct customers separately.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → 33.1 Arithmetic, Measurement and Rates
@@ -9,11 +12,15 @@
 1. **33.1.st01** [Read a change on a number line](README.md#read-a-change-on-a-number-line)
 2. **33.1.1** [Compare numbers with meaningful units](01-compare-units.md#compare-numbers-with-meaningful-units)
 
+**Build on the parent lesson.** [33 · Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) introduces how to describe the same calls using a count and a fraction with named units.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Count the parcels](#lesson-33-1-part-1) · [2. Work through the example](#lesson-33-1-part-2) · [3. Follow the prediction to the client](#lesson-33-1-part-3) · [Practice and answers](#lesson-33-1-practice)
+[1. Count the parcels](#lesson-33-1-part-1) · [2. Work it out · Count events, positive outcomes and distinct customers separately](#lesson-33-1-part-2) · [3. From the saved model to the browser](#lesson-33-1-part-3) · [Practice and answers](#lesson-33-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -38,7 +45,7 @@
 
 <a id="lesson-33-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 33.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 33.1 / Steps 1–3 · Count the parcels</strong></p>
 
 <a id="lesson-33-1-step-1"></a>
 
@@ -56,11 +63,13 @@ Counting visits each intended object once. Addition combines those counts. The t
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Count event IDs to describe historical opportunities and customer IDs to describe distinct people. An exact replay in the raw table needs cleaning before either total supports training.
 
 <a id="lesson-33-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 33.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 33.1 / Steps 4–5 · Work it out · Count events, positive outcomes and distinct customers separately</strong></p>
 
 <a id="lesson-33-1-step-4"></a>
 
@@ -78,6 +87,10 @@ The first two records have the same customer and different event IDs. One outcom
 <a id="lesson-33-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** A customer can appear on two rows. Use this case to count events, positive outcomes and distinct customers separately.
+
+**Worked reasoning.** Make a tally per row for events, per yes for positives, and once per new name for customers.
 
 For outcomes 1, 0, 0, 1, move the bead to positions 1, 1, 1, 2. Compare each intermediate position, then compare the final 2 with the program’s running list. Starting at 1 would count an imaginary earlier positive.
 
@@ -114,6 +127,8 @@ Your screen should show
 
 Each of the first two lines gives a number a name. The underscore joins words in a name. In Python the equals sign stores a value. The word `print` displays what is inside the round brackets. The plus sign adds the two counts. If Python reports an unknown name, compare its spelling with the first two lines. Try replacing 2 by 1. The total becomes 4.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -122,9 +137,11 @@ Each of the first two lines gives a number a name. The underscore joins words in
 | Line 2 · <code>tray_b</code> | <code>3</code> |
 | Terminal · final line | <code>5</code> |
 
+</details>
+
 <a id="lesson-33-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 33.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 33.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-1-step-6"></a>
 
@@ -151,6 +168,8 @@ Each form submission asks about one opportunity. Sending the same request twice 
 [Check the shared-project answers](../shared-project-answers.md#answer-33-1)
 
 <a id="quiz-33-1"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -179,7 +198,9 @@ The first line is 0. The total is 5 parcels because everything is on the second 
 
 </details>
 
-Continue to [33.1.st01 · Read a change on a number line](README.md#read-a-change-on-a-number-line).
+**You’re ready to continue when you can count events, positive outcomes and distinct customers separately** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.1.st01 · Read a change on a number line](README.md#read-a-change-on-a-number-line). There you will calculate a signed change between two displayed probabilities in percentage points.
 
 <!-- learning-navigation: start 33.1 bottom -->
 
@@ -198,15 +219,22 @@ Continue to [33.1.st01 · Read a change on a number line](README.md#read-a-chang
 <!-- learning-navigation: end 33.1 bottom -->
 <!-- node-id: 33.1.st01; role: subtopic -->
 ## Read a change on a number line
+
+**By the end of this unit, you can calculate a signed change between two displayed probabilities in percentage points.**
+
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.1 Arithmetic, Measurement and Rates](README.md#count-the-parcels) → 33.1.st01 Read a change on a number line
 
 **Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → [33.1 · Count the parcels](README.md#count-the-parcels) → 33.1.st01 · Read a change on a number line. [Full numbered map](../../docs/seven-step-coverage.md)
+
+**Build on the parent lesson.** [33.1 · Arithmetic, Measurement and Rates](README.md#count-the-parcels) introduces how to count events, positive outcomes and distinct customers separately.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read a change on a number line](#lesson-33-1-st01-part-1) · [2. Work through the example](#lesson-33-1-st01-part-2) · [3. Follow the prediction to the client](#lesson-33-1-st01-part-3) · [Practice and answers](#lesson-33-1-st01-practice)
+[1. Read a change on a number line](#lesson-33-1-st01-part-1) · [2. Work it out · Calculate a signed change between two displayed probabilities in percentage points](#lesson-33-1-st01-part-2) · [3. From the saved model to the browser](#lesson-33-1-st01-part-3) · [Practice and answers](#lesson-33-1-st01-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -231,7 +259,7 @@ Continue to [33.1.st01 · Read a change on a number line](README.md#read-a-chang
 
 <a id="lesson-33-1-st01-part-1"></a>
 
-<p class="lesson-band"><strong>Subtopic 33.1.st01 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subtopic 33.1.st01 / Steps 1–3 · Read a change on a number line</strong></p>
 
 <a id="lesson-33-1-st01-step-1"></a>
 
@@ -249,11 +277,13 @@ A signed change is the later or second quantity minus the starting quantity. A d
 
 ### 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use percentage points when comparing two probabilities displayed as percentages. Use a relative percentage change only when the question specifies the starting quantity as a reference. A change across constructed inputs describes model behavior and cannot establish the effect of contacting a real person.
 
 <a id="lesson-33-1-st01-part-2"></a>
 
-<p class="lesson-band"><strong>Subtopic 33.1.st01 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Subtopic 33.1.st01 / Steps 4–5 · Work it out · Calculate a signed change between two displayed probabilities in percentage points</strong></p>
 
 <a id="lesson-33-1-st01-step-4"></a>
 
@@ -275,6 +305,10 @@ These four marks are model outputs for constructed requests. Counts 0 and 1 reac
 <a id="lesson-33-1-st01-step-5"></a>
 
 ### 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Moving from 35% down to 30% gives 30 minus 35, or −5 percentage points. Use this case to calculate a signed change between two displayed probabilities in percentage points.
+
+**Worked reasoning.** Reversing the direction gives +5 points.
 
 Hold channel at phone. Score known counts 0 and 3. The starting estimate is 34.8396% and the ending estimate is 29.4899%. Subtract the former from the latter to get about −5.35 percentage points. Compute the difference before rounding individual displays.
 
@@ -311,6 +345,8 @@ It prints
 
 The minus sign between names asks for subtraction. The minus sign in the output tells you the count went down. Swapping the two names would report the change in the opposite direction. Try changing after to 6. The output becomes 1.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.1.st01.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -319,9 +355,11 @@ The minus sign between names asks for subtraction. The minus sign in the output 
 | Line 2 · <code>after</code> | <code>3</code> |
 | Terminal · final line | <code>-2</code> |
 
+</details>
+
 <a id="lesson-33-1-st01-part-3"></a>
 
-<p class="lesson-band"><strong>Subtopic 33.1.st01 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Subtopic 33.1.st01 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-1-st01-step-6"></a>
 
@@ -348,6 +386,8 @@ The browser shows 34.8% and 29.5% respectively. Subtracting these rounded labels
 [Check the shared-project answers](../shared-project-answers.md#answer-33-1-st01)
 
 <a id="quiz-33-1-st01"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ### Practical quiz
 
@@ -376,7 +416,9 @@ Four remain. The change is −2 parcels.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
-Continue to [33.1.1 · Compare numbers with meaningful units](01-compare-units.md#compare-numbers-with-meaningful-units).
+**You’re ready to continue when you can calculate a signed change between two displayed probabilities in percentage points** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.1.1 · Compare Numbers With Meaningful Units](01-compare-units.md#compare-numbers-with-meaningful-units). There you will compare measurements only after identifying and reconciling their units.
 
 <!-- learning-navigation: start 33.1.st01 bottom -->
 

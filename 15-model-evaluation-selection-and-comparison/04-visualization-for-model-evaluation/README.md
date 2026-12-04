@@ -1,14 +1,21 @@
 <!-- node-id: 15.4; role: topic -->
 # Visualization for Model Evaluation
+
+**By the end of this unit, you can read a reliability plot by checking its two axes and the number of cases behind each point.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → 15.4 Visualization for Model Evaluation
+
+**Build on the parent lesson.** [15 · Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) introduces how to choose a measure that evaluates the part of a prediction system you care about.
+
+**Before you start.** A score is a numerical prediction. A threshold turns it into an action. A metric summarizes a specified kind of success or error. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Visualization for Model Evaluation](#lesson-15-4-part-1) · [2. Visualization for Model Evaluation](#lesson-15-4-part-2) · [3. What belongs beside two plotted channel rates?](#lesson-15-4-part-3) · [Practice and answers](#lesson-15-4-practice)
+[1. Visualization for Model Evaluation](#lesson-15-4-part-1) · [2. Work it out · Read a reliability plot by checking its two axes and the number of cases behind each point](#lesson-15-4-part-2) · [3. Model and app · What belongs beside two plotted channel rates?](#lesson-15-4-part-3) · [Practice and answers](#lesson-15-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 15.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 15.4 / Steps 1–3 · Visualization for Model Evaluation</strong></p>
 
 <a id="lesson-15-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What belongs on a reliability diagram?
+A point at predicted 0.3 and observed 0.2 describes a group. What belongs on a reliability diagram?
 
-Put channel denominators beside rates on a plot. In the worked program, start with <code>late</code> at <code>6</code>. Follow that value to the result in step 5.
+Put channel denominators beside rates on a plot.
 
 <a id="lesson-15-4-step-2"></a>
 
@@ -55,11 +62,13 @@ The horizontal axis shows a forecast probability. The vertical axis shows the ob
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a metric for the specific probability, decision or user outcome being assessed. A single number rarely measures all three.
+
 Use a plot to expose a pattern hidden by an aggregate score, retaining units and denominators.
 
 <a id="lesson-15-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 15.4 / Steps 4–5 · Visualization for Model Evaluation</strong></p>
+<p class="lesson-band"><strong>Topic 15.4 / Steps 4–5 · Work it out · Read a reliability plot by checking its two axes and the number of cases behind each point</strong></p>
 
 <a id="lesson-15-4-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. Mark placement above the diagonal indicat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A point at predicted 0.3 and observed 0.2 describes a group. Use this case to read a reliability plot by checking its two axes and the number of cases behind each point.
+
+**Worked reasoning.** Two such points with ten and a thousand cases have very different amounts of supporting evidence.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>late</code> | <code>6</code> |
 | Terminal · final line | <code>(0.7, 0.6)</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 15.4 / Steps 6–7 · What belongs beside two plotted channel rates?</strong></p>
+<p class="lesson-band"><strong>Topic 15.4 / Steps 6–7 · Model and app · What belongs beside two plotted channel rates?</strong></p>
 
 <a id="lesson-15-4-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-4)
 
-**Continue.** [15.5 · Error Analysis](../05-error-analysis/README.md#error-analysis). Trace two identical requests with opposite outcomes. Observing an error is easier than attributing it to a particular input.
+**You’re ready to continue when you can read a reliability plot by checking its two axes and the number of cases behind each point** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.5 · Error Analysis](../05-error-analysis/README.md#error-analysis). There you will compare errors across a meaningful slice of evaluation calls.
 
 <!-- learning-navigation: start 15.4 bottom -->
 

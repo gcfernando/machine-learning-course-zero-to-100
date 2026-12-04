@@ -1,14 +1,21 @@
 <!-- node-id: 7.1.2; role: section -->
 # Why might values be absent?
+
+**By the end of this unit, you can explain what observed data can and cannot reveal about why counts are missing.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.1 Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) → 7.1.2 Understanding Missingness Mechanisms
+
+**Build on the parent lesson.** [7.1 · Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) introduces how to preserve the distinction between an unknown count and a measured zero.
+
+**Before you start.** A missing observation has no recorded value. Filling it supplies a substitute, and the original missing status can still matter. [Revisit 6.2.2 · Data Types, Common Issues, and Preprocessing Techniques](../../06-exploratory-data-analysis-eda/02-understanding-data-types/02-issues-and-preprocessing.md#match-a-data-issue-to-a-checked-action).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Why might values be absent?](#lesson-7-1-2-part-1) · [2. Why might values be absent?](#lesson-7-1-2-part-2) · [3. Why are counts absent for some synthetic customers?](#lesson-7-1-2-part-3) · [Practice and answers](#lesson-7-1-2-practice)
+[1. Why might values be absent?](#lesson-7-1-2-part-1) · [2. Work it out · Explain what observed data can and cannot reveal about why counts are missing](#lesson-7-1-2-part-2) · [3. Model and app · Why are counts absent for some synthetic customers?](#lesson-7-1-2-part-3) · [Practice and answers](#lesson-7-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,7 +40,7 @@
 
 <a id="lesson-7-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.1.2 / Steps 1–3 · Why might values be absent?</strong></p>
 
 <a id="lesson-7-1-2-step-1"></a>
 
@@ -55,11 +62,13 @@ A sensor fails on one of two night shifts and none of two day shifts. A pattern 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a missing-value rule when information is absent. If the recorded value is impossible or the event is duplicated, investigate that different problem.
+
 Investigate how missingness arises before choosing a remedy. The observed blanks alone cannot distinguish every mechanism.
 
 <a id="lesson-7-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.1.2 / Steps 4–5 · Why might values be absent?</strong></p>
+<p class="lesson-band"><strong>Section 7.1.2 / Steps 4–5 · Work it out · Explain what observed data can and cannot reveal about why counts are missing</strong></p>
 
 <a id="lesson-7-1-2-step-4"></a>
 
@@ -83,12 +92,20 @@ The first two count cells are empty. A recorded count of one appears on the thir
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If all visible blanks occur on phone calls, the pattern suggests checking collection by channel. Use this case to explain what observed data can and cannot reveal about why counts are missing.
+
+**Worked reasoning.** It cannot tell you the unrecorded counts themselves.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.1.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>day 0.0</code> |
 | Terminal · final line | <code>night 0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.1.2 / Steps 6–7 · Why are counts absent for some synthetic customers?</strong></p>
+<p class="lesson-band"><strong>Section 7.1.2 / Steps 6–7 · Model and app · Why are counts absent for some synthetic customers?</strong></p>
 
 <a id="lesson-7-1-2-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-1-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-1-2)
 
-**Continue.** [7.1.3 · Choose a rule you can reuse tomorrow](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow). Fit one replacement on the training partition and reuse it during evaluation and serving.
+**You’re ready to continue when you can explain what observed data can and cannot reveal about why counts are missing** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.1.3 · Handling Strategies](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow). There you will choose between retaining, removing and filling a missing observation.
 
 <!-- learning-navigation: start 7.1.2 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 39.2; role: topic -->
 # Reference Lessons
+
+**By the end of this unit, you can check that a reference lesson’s worked example prepares you for its practice task.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [39 Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) → 39.2 Reference Lessons
@@ -10,11 +13,15 @@
 |---|---|---|
 | 39.2.1 | Section | [Demonstrate Intuition, Manual Work, Code and Transfer](01-demonstrate-intuition-manual-work-code-and-transfer.md#demonstrate-intuition-manual-work-code-and-transfer) |
 
+**Build on the parent lesson.** [39 · Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) introduces how to provide evidence that another learner can use to check a claimed result.
+
+**Before you start.** A capstone brings earlier skills together. A reviewer needs a record that links a claim to the exact input, procedure and observable result. [Revisit 31.5.1 · Document Portfolio Evidence](../../31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md#document-portfolio-evidence).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Reference Lessons](#lesson-39-2-part-1) · [2. Reference Lessons](#lesson-39-2-part-2) · [3. How can a slide or lesson connect a probability with a real request and action?](#lesson-39-2-part-3) · [Practice and answers](#lesson-39-2-practice)
+[1. Reference Lessons](#lesson-39-2-part-1) · [2. Work it out · Check that a reference lesson’s worked example prepares you for its practice task](#lesson-39-2-part-2) · [3. Model and app · How can a slide or lesson connect a probability with a real request and action?](#lesson-39-2-part-3) · [Practice and answers](#lesson-39-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-39-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 39.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 39.2 / Steps 1–3 · Reference Lessons</strong></p>
 
 <a id="lesson-39-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How do you diagnose an incorrect reference answer?
+In the sample, the worked case holds the fitted age bounds fixed. How do you diagnose an incorrect reference answer?
 
-Show a concrete request, convert its probability to a percentage and explain the role of the threshold. In the worked program, start with <code>cutoff</code> at <code>0.5</code>. Follow that value to the result in step 5.
+Show a concrete request, convert its probability to a percentage and explain the role of the threshold.
 
 <a id="lesson-39-2-step-2"></a>
 
@@ -61,11 +68,13 @@ A learner predicts that a threshold will accept two of three rows. Trace individ
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the capstone to demonstrate transfer to a fresh case. If the check fails, revisit the specific skill it exposed before increasing the project scope.
+
 Use a reference lesson to judge the connection between intuition, worked evidence and the final task.
 
 <a id="lesson-39-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 39.2 / Steps 4–5 · Reference Lessons</strong></p>
+<p class="lesson-band"><strong>Topic 39.2 / Steps 4–5 · Work it out · Check that a reference lesson’s worked example prepares you for its practice task</strong></p>
 
 <a id="lesson-39-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Follow the input into the calculation. Explain how the chosen comparison handles
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** In the sample, the worked case holds the fitted age bounds fixed. Use this case to check that a reference lesson’s worked example prepares you for its practice task.
+
+**Worked reasoning.** The practice changes the age and still asks the reader to use those same bounds.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 39.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Follow the input into the calculation. Explain how the chosen comparison handles
 | Line 1 · <code>cutoff</code> | <code>0.5</code> |
 | Line 2 · <code>scores</code> | <code>[0.2, 0.5, 0.8]</code> |
 | Terminal · final line | <code>[0, 1, 1]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-39-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 39.2 / Steps 6–7 · How can a slide or lesson connect a probability with a real request and action?</strong></p>
+<p class="lesson-band"><strong>Topic 39.2 / Steps 6–7 · Model and app · How can a slide or lesson connect a probability with a real request and action?</strong></p>
 
 <a id="lesson-39-2-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-39-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-39-2)
 
-**Continue.** [39.2.1 · Demonstrate Intuition, Manual Work, Code and Transfer](01-demonstrate-intuition-manual-work-code-and-transfer.md#demonstrate-intuition-manual-work-code-and-transfer). Predict a blank count's replacement by hand, run the saved scorer and transfer the rule to a different known input.
+**You’re ready to continue when you can check that a reference lesson’s worked example prepares you for its practice task** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [39.2.1 · Demonstrate Intuition, Manual Work, Code and Transfer](01-demonstrate-intuition-manual-work-code-and-transfer.md#demonstrate-intuition-manual-work-code-and-transfer). There you will transfer a fitted transformation to a new constructed input.
 
 <!-- learning-navigation: start 39.2 bottom -->
 

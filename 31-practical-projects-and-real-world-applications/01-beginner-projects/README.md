@@ -1,14 +1,21 @@
 <!-- node-id: 31.1; role: topic -->
 # Beginner Projects
+
+**By the end of this unit, you can build the smallest repeatable path from one call row to one displayed estimate.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [31 Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) → 31.1 Beginner Projects
+
+**Build on the parent lesson.** [31 · Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) introduces how to assemble evidence that lets another learner repeat one complete project.
+
+**Before you start.** A baseline is a simple reference method. A repeatable project includes the inputs, runnable steps, outputs and a defined comparison. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Beginner Projects](#lesson-31-1-part-1) · [2. Beginner Projects](#lesson-31-1-part-2) · [3. Which small deliverables make a first project reproducible?](#lesson-31-1-part-3) · [Practice and answers](#lesson-31-1-practice)
+[1. Beginner Projects](#lesson-31-1-part-1) · [2. Work it out · Build the smallest repeatable path from one call row to one displayed estimate](#lesson-31-1-part-2) · [3. Model and app · Which small deliverables make a first project reproducible?](#lesson-31-1-part-3) · [Practice and answers](#lesson-31-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-31-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 31.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 31.1 / Steps 1–3 · Beginner Projects</strong></p>
 
 <a id="lesson-31-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a beginner project beat a simple baseline?
+Choose one known call, omit its future label, and score the remaining inputs with the saved model. Can a beginner project beat a simple baseline?
 
-Start with counts, a constant baseline and one repeatable prediction. In the worked program, start with <code>actual</code> at <code>[2, 3, 4, 3]</code>. Follow that value to the result in step 5.
+Start with counts, a constant baseline and one repeatable prediction.
 
 <a id="lesson-31-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Predict four packing times with a constant of three minutes. Report absolute err
 
 ## 3. When and where to use it
 
+**Choose the situation.** Build the smallest project that tests your claim. Add deployment or monitoring work when the claim requires evidence about operational behavior.
+
 Use a first project to connect one record, one prediction and one intelligible decision.
 
 <a id="lesson-31-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 31.1 / Steps 4–5 · Beginner Projects</strong></p>
+<p class="lesson-band"><strong>Topic 31.1 / Steps 4–5 · Work it out · Build the smallest repeatable path from one call row to one displayed estimate</strong></p>
 
 <a id="lesson-31-1-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. Report the unit and denominator. Attach a
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Choose one known call, omit its future label, and score the remaining inputs with the saved model. Use this case to build the smallest repeatable path from one call row to one displayed estimate.
+
+**Worked reasoning.** Compare the returned probability with the browser display.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 31.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>actual</code> | <code>[2, 3, 4, 3]</code> |
 | Terminal · final line | <code>0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-31-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 31.1 / Steps 6–7 · Which small deliverables make a first project reproducible?</strong></p>
+<p class="lesson-band"><strong>Topic 31.1 / Steps 6–7 · Model and app · Which small deliverables make a first project reproducible?</strong></p>
 
 <a id="lesson-31-1-step-6"></a>
 
@@ -174,6 +191,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-31-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -200,7 +219,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-31-1)
 
-**Continue.** [31.2 · Intermediate Projects](../02-intermediate-projects/README.md#intermediate-projects). Extend the project with a training-only comparison while keeping later calibration, policy and final cohorts untouched.
+**You’re ready to continue when you can build the smallest repeatable path from one call row to one displayed estimate** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [31.2 · Intermediate Projects](../02-intermediate-projects/README.md#intermediate-projects). There you will extend a working predictor with a fair baseline comparison.
 
 <!-- learning-navigation: start 31.1 bottom -->
 

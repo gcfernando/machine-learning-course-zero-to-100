@@ -1,14 +1,21 @@
 <!-- node-id: 15.1.3; role: section -->
 # Probability Calibration
+
+**By the end of this unit, you can compare a predicted probability with the observed frequency in a group.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.1 Classification Metrics](README.md#classification-metrics) → 15.1.3 Probability Calibration
+
+**Build on the parent lesson.** [15.1 · Classification Metrics](README.md#classification-metrics) introduces how to derive true and false decisions by crossing actions with observed outcomes.
+
+**Before you start.** A positive case has the target event. A positive prediction is the model or policy saying yes. These two groups can contain different calls. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Probability Calibration](#lesson-15-1-3-part-1) · [2. Probability Calibration](#lesson-15-1-3-part-2) · [3. Can a single successful call prove a 33% forecast was calibrated?](#lesson-15-1-3-part-3) · [Practice and answers](#lesson-15-1-3-practice)
+[1. Probability Calibration](#lesson-15-1-3-part-1) · [2. Work it out · Compare a predicted probability with the observed frequency in a group](#lesson-15-1-3-part-2) · [3. Model and app · Can a single successful call prove a 33% forecast was calibrated?](#lesson-15-1-3-part-3) · [Practice and answers](#lesson-15-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.1.3 / Steps 1–3 · Probability Calibration</strong></p>
 
 <a id="lesson-15-1-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Are probabilities reliable within a score group?
+Ten calls near 0.4 would yield four subscriptions on average if that chance described them well. Are probabilities reliable within a score group?
 
-A 33% estimate concerns a group of similar opportunities. In the worked program, start with <code>late</code> at <code>1</code>. Follow that value to the result in step 5.
+A 33% estimate concerns a group of similar opportunities.
 
 <a id="lesson-15-1-3-step-2"></a>
 
@@ -55,11 +62,13 @@ Four orders receive probability 0.25. One later arrives late. The group's observ
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with the cases your denominator describes. Change the metric when the decision question changes.
+
 Check calibration when users interpret model output as a probability.
 
 <a id="lesson-15-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.1.3 / Steps 4–5 · Probability Calibration</strong></p>
+<p class="lesson-band"><strong>Section 15.1.3 / Steps 4–5 · Work it out · Compare a predicted probability with the observed frequency in a group</strong></p>
 
 <a id="lesson-15-1-3-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. Subtract predicted probability from obser
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Ten calls near 0.4 would yield four subscriptions on average if that chance described them well. Use this case to compare a predicted probability with the observed frequency in a group.
+
+**Worked reasoning.** Compare the observed fraction and the group size before drawing a conclusion.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>late</code> | <code>1</code> |
 | Terminal · final line | <code>0.25 0.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -124,7 +141,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.1.3 / Steps 6–7 · Can a single successful call prove a 33% forecast was calibrated?</strong></p>
+<p class="lesson-band"><strong>Section 15.1.3 / Steps 6–7 · Model and app · Can a single successful call prove a 33% forecast was calibrated?</strong></p>
 
 <a id="lesson-15-1-3-step-6"></a>
 
@@ -167,6 +184,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-1-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -193,7 +212,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-1-3)
 
-**Continue.** [15.1.4 · Decision Thresholds](04-decision-thresholds.md#decision-thresholds). If the cutoff crosses a probability, the action can flip while the probability remains fixed. Write down the costs that justify a cutoff.
+**You’re ready to continue when you can compare a predicted probability with the observed frequency in a group** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.1.4 · Decision Thresholds](04-decision-thresholds.md#decision-thresholds). There you will apply a declared cutoff including its boundary value.
 
 <!-- learning-navigation: start 15.1.3 bottom -->
 

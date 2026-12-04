@@ -1,16 +1,23 @@
 <!-- node-id: 2.4.1; role: section -->
 # Read information from a joint table
+
+**By the end of this unit, you can compute a conditional probability by restricting a joint table to the relevant rows.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.4 Information Theory](README.md#information-as-surprise-and-uncertainty) → 2.4.1 Compute Information From a Small Joint Table
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.4 · Information as surprise and uncertainty](README.md#information-as-surprise-and-uncertainty) → 2.4.1 · Compute Information From a Small Joint Table. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.4 · Information Theory](README.md#information-as-surprise-and-uncertainty) introduces how to compare the information carried by likely and unlikely events.
+
+**Before you start.** Probability measures a share of possible outcomes. One bit of information distinguishes two equally likely possibilities. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read information from a joint table](#lesson-2-4-1-part-1) · [2. Work through the example](#lesson-2-4-1-part-2) · [3. Follow the prediction to the client](#lesson-2-4-1-part-3) · [Practice and answers](#lesson-2-4-1-practice)
+[1. Read information from a joint table](#lesson-2-4-1-part-1) · [2. Work it out · Compute a conditional probability by restricting a joint table to the relevant rows](#lesson-2-4-1-part-2) · [3. From the saved model to the browser](#lesson-2-4-1-part-3) · [Practice and answers](#lesson-2-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.4.1 / Steps 1–3 · Read information from a joint table</strong></p>
 
 <a id="lesson-2-4-1-step-1"></a>
 
@@ -53,11 +60,13 @@ A joint table counts combinations of two quantities. Mutual information compares
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use information calculations when uncertainty itself is the question. Use an action-cost measure when deciding whom to contact.
+
 Use joint tables for small categorical variables and inspect cell counts before interpreting the result. Sparse samples can hide relationships or suggest chance ones. The table cannot establish whether changing channel causes a subscription.
 
 <a id="lesson-2-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.4.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.4.1 / Steps 4–5 · Work it out · Compute a conditional probability by restricting a joint table to the relevant rows</strong></p>
 
 <a id="lesson-2-4-1-step-4"></a>
 
@@ -75,6 +84,10 @@ There is one call in each of four cells: phone/yes, phone/no, email/yes, email/n
 <a id="lesson-2-4-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Suppose a table contains four calls but a question concerns phone only. Use this case to compute a conditional probability by restricting a joint table to the relevant rows.
+
+**Worked reasoning.** Cross out email rows before counting positives and before counting the denominator.
 
 Every joint cell has probability 1/4. Both its matching channel and outcome have marginal probability 1/2, whose product is also 1/4. The ratio is 1, its base-two logarithm is 0, and all four weighted contributions sum to 0 bits.
 
@@ -125,6 +138,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -134,9 +149,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 5 · <code>conditional</code> | <code>1</code> |
 | Terminal · final line | <code>JS bits 1.0</code> |
 
+</details>
+
 <a id="lesson-2-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.4.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.4.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-4-1-step-6"></a>
 
@@ -164,6 +181,8 @@ Continue sending the required channel field. Deleting it from a request on the b
 
 <a id="quiz-2-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -181,7 +200,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [2.5 · Numerical computing: recognize finite precision](../05-numerical-computing/README.md#numerical-computing-recognize-finite-precision).
+**You’re ready to continue when you can compute a conditional probability by restricting a joint table to the relevant rows** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.5 · Numerical Computing](../05-numerical-computing/README.md#numerical-computing-recognize-finite-precision). There you will test whether rounding a score changes a threshold decision.
 
 <!-- learning-navigation: start 2.4.1 bottom -->
 

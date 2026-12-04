@@ -1,14 +1,21 @@
 <!-- node-id: 24.4.1; role: section -->
 # Value-Based Methods
+
+**By the end of this unit, you can move an action value part of the way toward a learning target.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → [24.4 Model-Free Methods](README.md#model-free-methods) → 24.4.1 Value-Based Methods
+
+**Build on the parent lesson.** [24.4 · Model-Free Methods](README.md#model-free-methods) introduces how to update an action estimate from an observed transition.
+
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Value-Based Methods](#lesson-24-4-1-part-1) · [2. Value-Based Methods](#lesson-24-4-1-part-2) · [3. How does a subscription probability differ from an action-value?](#lesson-24-4-1-part-3) · [Practice and answers](#lesson-24-4-1-practice)
+[1. Value-Based Methods](#lesson-24-4-1-part-1) · [2. Work it out · Move an action value part of the way toward a learning target](#lesson-24-4-1-part-2) · [3. Model and app · How does a subscription probability differ from an action-value?](#lesson-24-4-1-part-3) · [Practice and answers](#lesson-24-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-24-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 24.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 24.4.1 / Steps 1–3 · Value-Based Methods</strong></p>
 
 <a id="lesson-24-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How far does a Q value move on one transition?
+Start at one with a target of five. How far does a Q value move on one transition?
 
-An action-value estimates a future return under an action. In the worked program, start with <code>best_next</code> at <code>6</code>. Follow that value to the result in step 5.
+An action-value estimates a future return under an action.
 
 <a id="lesson-24-4-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Q-learning updates the chosen state-action value toward reward plus the best est
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Estimate action values when the policy can select among actions by their expected return.
 
 <a id="lesson-24-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 24.4.1 / Steps 4–5 · Value-Based Methods</strong></p>
+<p class="lesson-band"><strong>Section 24.4.1 / Steps 4–5 · Work it out · Move an action value part of the way toward a learning target</strong></p>
 
 <a id="lesson-24-4-1-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. At an actual terminal transition, omit th
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Start at one with a target of five. Use this case to move an action value part of the way toward a learning target.
+
+**Worked reasoning.** A quarter-step closes one quarter of the gap of four. The updated value is two.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 24.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. At an actual terminal transition, omit th
 | Line 2 · <code>old</code> | <code>2</code> |
 | Line 3 · <code>target</code> | <code>4</code> |
 | Terminal · final line | <code>3.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 24.4.1 / Steps 6–7 · How does a subscription probability differ from an action-value?</strong></p>
+<p class="lesson-band"><strong>Section 24.4.1 / Steps 6–7 · Model and app · How does a subscription probability differ from an action-value?</strong></p>
 
 <a id="lesson-24-4-1-step-6"></a>
 
@@ -174,6 +191,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-24-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -200,7 +219,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-4-1)
 
-**Continue.** [24.4.2 · Policy-Based Methods (Policy Optimization)](02-policy-based-methods-policy-optimization.md#policy-based-methods-policy-optimization). A policy-gradient estimate needs the probability of the sampled action. The pre-call table does not log those selection probabilities.
+**You’re ready to continue when you can move an action value part of the way toward a learning target** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [24.4.2 · Policy-Based Methods (Policy Optimization)](02-policy-based-methods-policy-optimization.md#policy-based-methods-policy-optimization). There you will predict the direction of a simple policy update after an unexpectedly good return.
 
 <!-- learning-navigation: start 24.4.1 bottom -->
 

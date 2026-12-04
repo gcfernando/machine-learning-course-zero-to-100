@@ -1,16 +1,23 @@
 <!-- node-id: 22.4; role: topic -->
 # Measure what candidate generation leaves out
+
+**By the end of this unit, you can separate candidate retrieval from ranking the retrieved items.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [22 Recommender Systems](../README.md#recommender-systems) → 22.4 Candidate Retrieval and Vector Search
 
 **Before you begin.** [9.3.2 · Respect group and time structure](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure) · [15.1.1 · Confusion-Matrix-Based Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics) · [18.5.2 · Mask future positions before attention](../../18-deep-learning/05-sequence-models/02-mask-future-positions-before-attention.md#mask-future-positions-before-attention)
 
+**Build on the parent lesson.** [22 · Recommender Systems](../README.md#recommender-systems) introduces how to distinguish no recorded interaction from a recorded rejection.
+
+**Before you start.** Exposure means the user had an opportunity to see an item. A recommendation ranks or selects items for such opportunities. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Measure what candidate generation leaves out](#lesson-22-4-part-1) · [2. Measure what candidate generation leaves out](#lesson-22-4-part-2) · [3. What happens when the only relevant candidate never reaches the ranking stage?](#lesson-22-4-part-3) · [Practice and answers](#lesson-22-4-practice)
+[1. Measure what candidate generation leaves out](#lesson-22-4-part-1) · [2. Work it out · Separate candidate retrieval from ranking the retrieved items](#lesson-22-4-part-2) · [3. Model and app · What happens when the only relevant candidate never reaches the ranking stage?](#lesson-22-4-part-3) · [Practice and answers](#lesson-22-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-22-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 22.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 22.4 / Steps 1–3 · Measure what candidate generation leaves out</strong></p>
 
 <a id="lesson-22-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What happens when the only relevant candidate never reaches the ranking stage?
+Write a shortlist containing A and B. What happens when the only relevant candidate never reaches the ranking stage?
 
-Inspect the candidate set before ranking it. In the worked program, start with <code>exact</code> at <code>[&#x27;A&#x27;, &#x27;E&#x27;]</code>. Follow that value to the result in step 5.
+Inspect the candidate set before ranking it.
 
 <a id="lesson-22-4-step-2"></a>
 
@@ -59,11 +66,13 @@ Candidate generation limits the items available to the ranker. A reranker cannot
 
 ## 3. When and where to use it
 
+**Choose the situation.** Evaluate recommendations against what was available and shown. A missing interaction alone cannot establish dislike.
+
 Measure candidate recall before tuning a ranker restricted to those candidates.
 
 <a id="lesson-22-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 22.4 / Steps 4–5 · Measure what candidate generation leaves out</strong></p>
+<p class="lesson-band"><strong>Topic 22.4 / Steps 4–5 · Work it out · Separate candidate retrieval from ranking the retrieved items</strong></p>
 
 <a id="lesson-22-4-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the printed quantities with the denominator and candidate set stated above.
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Write a shortlist containing A and B. Use this case to separate candidate retrieval from ranking the retrieved items.
+
+**Worked reasoning.** No reordering of that shortlist can return C. Measure missing relevant candidates before tuning the ranker.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 22.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the printed quantities with the denominator and candidate set stated above.
 | Line 2 · <code>approximate</code> | <code>[&#x27;A&#x27;, &#x27;B&#x27;]</code> |
 | Line 4 · <code>values</code> | <code>[0.5]</code> |
 | Terminal · final line | <code>[0.5]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -144,7 +161,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-22-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 22.4 / Steps 6–7 · What happens when the only relevant candidate never reaches the ranking stage?</strong></p>
+<p class="lesson-band"><strong>Topic 22.4 / Steps 6–7 · Model and app · What happens when the only relevant candidate never reaches the ranking stage?</strong></p>
 
 <a id="lesson-22-4-step-6"></a>
 
@@ -187,6 +204,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-22-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -215,7 +234,9 @@ You are ready when your result agrees and your interpretation respects the candi
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-22-4)
 
-**Continue.** [22.5 · State whether the objective scores items or orders](../05-learning-to-rank/README.md#state-whether-the-objective-scores-items-or-orders). A probability estimate for one call is a pointwise score. Comparing two entire lists requires an objective defined over ordering.
+**You’re ready to continue when you can separate candidate retrieval from ranking the retrieved items** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [22.5 · Learning to Rank](../05-learning-to-rank/README.md#state-whether-the-objective-scores-items-or-orders). There you will choose a ranking measure that reflects the position of relevant recommendations.
 
 <!-- learning-navigation: start 22.4 bottom -->
 

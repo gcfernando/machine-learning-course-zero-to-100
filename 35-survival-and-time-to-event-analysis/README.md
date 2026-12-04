@@ -1,5 +1,8 @@
 <!-- node-id: 35; role: chapter -->
 # Survival and Time-to-Event Analysis
+
+**By the end of this unit, you can identify what a seven-day subscription flag leaves unknown about time to an event.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -14,11 +17,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** Follow-up is the time a subject is observed. Censoring means observation ended before the event was seen. A risk set contains subjects still observed and event-free at a stated time. [Revisit 3.1 · Probability Theory](../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Survival and Time-to-Event Analysis](#lesson-35-part-1) · [2. Survival and Time-to-Event Analysis](#lesson-35-part-2) · [3. What time information is actually given by the seven-day target?](#lesson-35-part-3) · [Practice and answers](#lesson-35-practice)
+[1. Survival and Time-to-Event Analysis](#lesson-35-part-1) · [2. Work it out · Identify what a seven-day subscription flag leaves unknown about time to an event](#lesson-35-part-2) · [3. Model and app · What time information is actually given by the seven-day target?](#lesson-35-part-3) · [Practice and answers](#lesson-35-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,7 +47,7 @@
 
 <a id="lesson-35-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 35 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 35 / Steps 1–3 · Survival and Time-to-Event Analysis</strong></p>
 
 <a id="lesson-35-step-1"></a>
 
@@ -88,6 +93,8 @@ The eight-asset lab estimates an in-sample Kaplan–Meier curve and a one-covari
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use event-time methods when timing and follow-up are recorded. A seven-day yes-or-no flag alone cannot specify every event time.
+
 Use time-to-event methods for event timing with incomplete follow-up. A seven-day flag answers a different question.
 
 Ask whether the table records the exact time someone subscribed.
@@ -96,7 +103,7 @@ Exclude eventual call duration from fitting. On this synthetic file it reveals t
 
 <a id="lesson-35-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 35 / Steps 4–5 · Survival and Time-to-Event Analysis</strong></p>
+<p class="lesson-band"><strong>Chapter 35 / Steps 4–5 · Work it out · Identify what a seven-day subscription flag leaves unknown about time to an event</strong></p>
 
 <a id="lesson-35-step-4"></a>
 
@@ -114,6 +121,10 @@ The label is released ten days after each call. Duration is recorded after conta
 <a id="lesson-35-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Knowing that someone subscribed within a week narrows the time to a window. Use this case to identify what a seven-day subscription flag leaves unknown about time to an event.
+
+**Worked reasoning.** It does not say on which day the subscription occurred.
 
 **Work it through on paper.** The event falls somewhere in the outcome window. Its release date tells you when the label became available, which is a different quantity. A time-to-event analysis needs an appropriate event or censoring record.
 
@@ -139,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-35-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 35 / Steps 6–7 · What time information is actually given by the seven-day target?</strong></p>
+<p class="lesson-band"><strong>Chapter 35 / Steps 6–7 · Model and app · What time information is actually given by the seven-day target?</strong></p>
 
 <a id="lesson-35-step-6"></a>
 
@@ -192,7 +203,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-35)
 
-**Continue.** [35.1 · Time-to-Event Data and Observation](01-time-to-event-data-and-observation/README.md#time-to-event-data-and-observation). A call still inside its observation window may later subscribe. Distinguish incomplete follow-up from an observed negative.
+**You’re ready to continue when you can identify what a seven-day subscription flag leaves unknown about time to an event** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [35.1 · Time-to-Event Data and Observation](01-time-to-event-data-and-observation/README.md#time-to-event-data-and-observation). There you will record when observation ended and whether the event was actually seen.
 
 <!-- learning-navigation: start 35 bottom -->
 

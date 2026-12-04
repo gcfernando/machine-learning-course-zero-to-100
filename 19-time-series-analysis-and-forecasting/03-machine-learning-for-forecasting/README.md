@@ -1,5 +1,8 @@
 <!-- node-id: 19.3; role: topic -->
 # Machine Learning for Forecasting
+
+**By the end of this unit, you can construct a forecast feature as it would have existed at the forecast origin.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [19 Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) → 19.3 Machine Learning for Forecasting
@@ -10,11 +13,15 @@
 |---|---|---|
 | 19.3.1 | Section | [Backtest With a Fixed Forecast Origin](01-backtest-with-a-fixed-forecast-origin.md#backtest-with-a-fixed-forecast-origin) |
 
+**Build on the parent lesson.** [19 · Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) introduces how to choose a time axis that matches what a forecast is meant to predict.
+
+**Before you start.** A forecast origin is the time when a prediction is made. Its horizon is how far ahead the answer lies. [Revisit 9.3.2 · Structure-Aware Methods](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Machine Learning for Forecasting](#lesson-19-3-part-1) · [2. Machine Learning for Forecasting](#lesson-19-3-part-2) · [3. How could a historical aggregate leak future outcomes into a lag?](#lesson-19-3-part-3) · [Practice and answers](#lesson-19-3-practice)
+[1. Machine Learning for Forecasting](#lesson-19-3-part-1) · [2. Work it out · Construct a forecast feature as it would have existed at the forecast origin](#lesson-19-3-part-2) · [3. Model and app · How could a historical aggregate leak future outcomes into a lag?](#lesson-19-3-part-3) · [Practice and answers](#lesson-19-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-19-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 19.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 19.3 / Steps 1–3 · Machine Learning for Forecasting</strong></p>
 
 <a id="lesson-19-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a rolling feature see tomorrow?
+Stand at Friday morning on the timeline and cover everything to the right. Can a rolling feature see tomorrow?
 
-Create a lag feature as it would have existed at each prediction time. In the worked program, start with <code>history</code> at <code>[5, 7, 9]</code>. Follow that value to the result in step 5.
+Create a lag feature as it would have existed at each prediction time.
 
 <a id="lesson-19-3-step-2"></a>
 
@@ -61,11 +68,13 @@ Train a predictor of the next day using a rolling average of the two most recent
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use time order to test a forecast. A later report may be useful for evaluation while still being unavailable at the original forecast time.
+
 Use lagged features only when the same histories would be known at the deployment origin.
 
 <a id="lesson-19-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 19.3 / Steps 4–5 · Machine Learning for Forecasting</strong></p>
+<p class="lesson-band"><strong>Topic 19.3 / Steps 4–5 · Work it out · Construct a forecast feature as it would have existed at the forecast origin</strong></p>
 
 <a id="lesson-19-3-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. Shift lagged features before the target a
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Stand at Friday morning on the timeline and cover everything to the right. Use this case to construct a forecast feature as it would have existed at the forecast origin.
+
+**Worked reasoning.** A weekly total using Friday evening’s calls cannot be known at that origin.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 19.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>history</code> | <code>[5, 7, 9]</code> |
 | Terminal · final line | <code>8.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-19-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 19.3 / Steps 6–7 · How could a historical aggregate leak future outcomes into a lag?</strong></p>
+<p class="lesson-band"><strong>Topic 19.3 / Steps 6–7 · Model and app · How could a historical aggregate leak future outcomes into a lag?</strong></p>
 
 <a id="lesson-19-3-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-19-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -209,7 +228,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-19-3)
 
-**Continue.** [19.3.1 · Backtest With a Fixed Forecast Origin](01-backtest-with-a-fixed-forecast-origin.md#backtest-with-a-fixed-forecast-origin). At every forecast origin refit only on available earlier information. Reusing the final training table for earlier dates can move answers back in time.
+**You’re ready to continue when you can construct a forecast feature as it would have existed at the forecast origin** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19.3.1 · Backtest With a Fixed Forecast Origin](01-backtest-with-a-fixed-forecast-origin.md#backtest-with-a-fixed-forecast-origin). There you will replay a forecast using only observations and labels released by its origin.
 
 <!-- learning-navigation: start 19.3 bottom -->
 

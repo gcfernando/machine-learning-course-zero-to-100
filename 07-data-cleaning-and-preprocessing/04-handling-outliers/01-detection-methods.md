@@ -1,5 +1,8 @@
 <!-- node-id: 7.4.1; role: section -->
 # Detection methods
+
+**By the end of this unit, you can distinguish a detection signal from evidence that a record is wrong.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.4 Handling Outliers](README.md#handling-outliers) → 7.4.1 Detection Methods
@@ -14,11 +17,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [7.4 · Handling Outliers](README.md#handling-outliers) introduces how to investigate an extreme measurement before choosing a response.
+
+**Before you start.** An unusual value is far from many others. An invalid value breaks a rule about what can happen. The two judgments use different evidence. [Revisit 6.3 · Univariate Analysis](../../06-exploratory-data-analysis-eda/03-univariate-analysis/README.md#inspect-one-distribution-at-a-time).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Detection methods](#lesson-7-4-1-part-1) · [2. Detection methods](#lesson-7-4-1-part-2) · [3. Why compare a count with training values before looking at final outcomes?](#lesson-7-4-1-part-3) · [Practice and answers](#lesson-7-4-1-practice)
+[1. Detection methods](#lesson-7-4-1-part-1) · [2. Work it out · Distinguish a detection signal from evidence that a record is wrong](#lesson-7-4-1-part-2) · [3. Model and app · Why compare a count with training values before looking at final outcomes?](#lesson-7-4-1-part-3) · [Practice and answers](#lesson-7-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,15 +50,15 @@
 
 <a id="lesson-7-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.4.1 / Steps 1–3 · Detection methods</strong></p>
 
 <a id="lesson-7-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How can a simple review policy point you toward an unusual value?
+A single large value stands apart on a plot. How can a simple review policy point you toward an unusual value?
 
-Choose a detection rule that identifies a reason for investigation. In the worked program, start with <code>readings</code> at <code>[10, 12, 14, 16, 18, 40]</code>. Follow that value to the result in step 5.
+Choose a detection rule that identifies a reason for investigation.
 
 <a id="lesson-7-4-1-step-2"></a>
 
@@ -65,11 +72,13 @@ Freeze a practice review limit of 30 units before checking these observations. F
 
 ## 3. When and where to use it
 
+**Choose the situation.** Flag an unusual value for source review. Change its stored measurement only when the evidence justifies the change.
+
 Choose a detector that matches the suspected failure: an extreme count and an uncommon count-channel combination are different cases.
 
 <a id="lesson-7-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.4.1 / Steps 4–5 · Detection methods</strong></p>
+<p class="lesson-band"><strong>Section 7.4.1 / Steps 4–5 · Work it out · Distinguish a detection signal from evidence that a record is wrong</strong></p>
 
 <a id="lesson-7-4-1-step-4"></a>
 
@@ -94,12 +103,20 @@ Look first at the marks from 10 to 18, then follow the empty gap to 40. Each dot
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A single large value stands apart on a plot. Use this case to distinguish a detection signal from evidence that a record is wrong.
+
+**Worked reasoning.** Mark it for inspection and recover its source record. A detector supplies the flag, while the domain evidence determines what to do.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>readings</code> | <code>[10, 12, 14, 16, 18, 40]</code> |
 | Terminal · final line | <code>40 True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -142,7 +159,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.4.1 / Steps 6–7 · Why compare a count with training values before looking at final outcomes?</strong></p>
+<p class="lesson-band"><strong>Section 7.4.1 / Steps 6–7 · Model and app · Why compare a count with training values before looking at final outcomes?</strong></p>
 
 <a id="lesson-7-4-1-step-6"></a>
 
@@ -185,6 +202,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7.4.1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ Greater than excludes equality.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-4-1)
 
-**Continue.** [7.4.1.1 · Visual methods](01-detection-methods.md#visual-methods). Plot the observed training distribution with units and an explicit mark for an outside-range probe.
+**You’re ready to continue when you can distinguish a detection signal from evidence that a record is wrong** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.4.1.1 · Visual Methods](01-detection-methods.md#visual-methods). There you will locate the largest gap between plotted counts and propose a source check.
 
 <!-- learning-navigation: start 7.4.1 bottom -->
 
@@ -233,15 +254,22 @@ Greater than excludes equality.
 <!-- learning-navigation: end 7.4.1 bottom -->
 <!-- node-id: 7.4.1.1; role: subsection -->
 ## Visual methods
+
+**By the end of this unit, you can locate the largest gap between plotted counts and propose a source check.**
+
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.4 Handling Outliers](README.md#handling-outliers) → [7.4.1 Detection Methods](01-detection-methods.md#detection-methods) → 7.4.1.1 Visual Methods
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
+
+**Build on the parent lesson.** [7.4.1 · Detection Methods](01-detection-methods.md#detection-methods) introduces how to distinguish a detection signal from evidence that a record is wrong.
+
+**Before you start.** An unusual value is far from many others. An invalid value breaks a rule about what can happen. The two judgments use different evidence. [Revisit 6.3 · Univariate Analysis](../../06-exploratory-data-analysis-eda/03-univariate-analysis/README.md#inspect-one-distribution-at-a-time).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Visual methods](#lesson-7-4-1-1-part-1) · [2. Visual methods](#lesson-7-4-1-1-part-2) · [3. Where would six sit on the contact-count axis?](#lesson-7-4-1-1-part-3) · [Practice and answers](#lesson-7-4-1-1-practice)
+[1. Visual methods](#lesson-7-4-1-1-part-1) · [2. Work it out · Locate the largest gap between plotted counts and propose a source check](#lesson-7-4-1-1-part-2) · [3. Model and app · Where would six sit on the contact-count axis?](#lesson-7-4-1-1-part-3) · [Practice and answers](#lesson-7-4-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -266,15 +294,15 @@ Greater than excludes equality.
 
 <a id="lesson-7-4-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Subsection 7.4.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subsection 7.4.1.1 / Steps 1–3 · Visual methods</strong></p>
 
 <a id="lesson-7-4-1-1-step-1"></a>
 
 ### 1. Introduction: build intuition
 
-Where should you look first on the number line?
+Place 1, 2 and 9 on a number line. Where should you look first on the number line?
 
-Plot the observed training distribution with units and an explicit mark for an outside-range probe. In the worked program, start with <code>readings</code> at <code>[10, 12, 14, 16, 18, 40]</code>. Follow that value to the result in step 5.
+Plot the observed training distribution with units and an explicit mark for an outside-range probe.
 
 <a id="lesson-7-4-1-1-step-2"></a>
 
@@ -288,11 +316,13 @@ Start at zero, then follow the marks to 10 through 18. The mark at 40 is separat
 
 ### 3. When and where to use it
 
+**Choose the situation.** Flag an unusual value for source review. Change its stored measurement only when the evidence justifies the change.
+
 Use a number line or distribution plot to see gaps, clusters and isolated values before setting a cutoff.
 
 <a id="lesson-7-4-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Subsection 7.4.1.1 / Steps 4–5 · Visual methods</strong></p>
+<p class="lesson-band"><strong>Subsection 7.4.1.1 / Steps 4–5 · Work it out · Locate the largest gap between plotted counts and propose a source check</strong></p>
 
 <a id="lesson-7-4-1-1-step-4"></a>
 
@@ -317,12 +347,20 @@ Look first at the marks from 10 to 18, then follow the empty gap to 40. Each dot
 
 ### 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Place 1, 2 and 9 on a number line. Use this case to locate the largest gap between plotted counts and propose a source check.
+
+**Worked reasoning.** The gaps are one and seven. The larger gap identifies a value to inspect before deciding whether it is an error.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.4.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>readings</code> | <code>[10, 12, 14, 16, 18, 40]</code> |
 | Terminal · final line | <code>22</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -359,7 +397,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-4-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Subsection 7.4.1.1 / Steps 6–7 · Where would six sit on the contact-count axis?</strong></p>
+<p class="lesson-band"><strong>Subsection 7.4.1.1 / Steps 6–7 · Model and app · Where would six sit on the contact-count axis?</strong></p>
 
 <a id="lesson-7-4-1-1-step-6"></a>
 
@@ -402,6 +440,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7.4.1.1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ### Practical quiz
 
 > [!TIP]
@@ -431,7 +471,9 @@ Compare neighboring values in sorted order.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-4-1-1)
 
-**Continue.** [7.4.1.2 · Statistical methods](01-detection-methods.md#statistical-methods). Statistical cutoffs depend on the reference distribution and its sample size.
+**You’re ready to continue when you can locate the largest gap between plotted counts and propose a source check** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.4.1.2 · Statistical Methods](01-detection-methods.md#statistical-methods). There you will calculate an outlier fence and test a new count against it.
 
 <!-- learning-navigation: start 7.4.1.1 bottom -->
 
@@ -450,9 +492,16 @@ Compare neighboring values in sorted order.
 <!-- learning-navigation: end 7.4.1.1 bottom -->
 <!-- node-id: 7.4.1.2; role: subsection -->
 ## Statistical methods
+
+**By the end of this unit, you can calculate an outlier fence and test a new count against it.**
+
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.4 Handling Outliers](README.md#handling-outliers) → [7.4.1 Detection Methods](01-detection-methods.md#detection-methods) → 7.4.1.2 Statistical Methods
 
 **Before you begin.** [7.4.1.1 · Visual methods](01-detection-methods.md#visual-methods) · [7.4.3 · Choose a robust response to an extreme value](03-choose-a-response.md#choose-a-robust-response-to-an-extreme-value)
+
+**Build on the parent lesson.** [7.4.1 · Detection Methods](01-detection-methods.md#detection-methods) introduces how to distinguish a detection signal from evidence that a record is wrong.
+
+**Before you start.** Sort the observed counts. The lower and upper quartiles mark approximately one quarter and three quarters of the way through that ordered list. Their difference is the interquartile range. [Revisit 7.4.1.1 · Visual Methods](01-detection-methods.md#visual-methods).
 
 <!-- unit-reading-map -->
 
@@ -483,15 +532,15 @@ Compare neighboring values in sorted order.
 
 <a id="lesson-7-4-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Subsection 7.4.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subsection 7.4.1.2 / Steps 1–3 · Statistical methods</strong></p>
 
 <a id="lesson-7-4-1-2-step-1"></a>
 
 ### 1. Introduction: build intuition
 
-Can the largest value hide inside the average used to detect it?
+With lower and upper quartiles 1 and 4, the middle spread is 3. Can the largest value hide inside the average used to detect it?
 
-Statistical cutoffs depend on the reference distribution and its sample size. In the worked program, start with <code>readings</code> at <code>[10, 15, 20, 1000]</code>. Follow that value to the result in step 5.
+Statistical cutoffs depend on the reference distribution and its sample size.
 
 <a id="lesson-7-4-1-2-step-2"></a>
 
@@ -510,6 +559,8 @@ Quartiles split a sorted distribution into four parts. For this demonstration, P
 <a id="lesson-7-4-1-2-step-3"></a>
 
 ### 3. When and where to use it
+
+**Choose the situation.** Use the statistical fence to screen measured counts. A negative count already breaks a domain rule before its statistical position matters.
 
 Use a fitted statistical fence to flag observations for review. Validate impossible values separately with the input contract.
 
@@ -544,6 +595,10 @@ Read each rule and its result. The ordinary z-score flags no reading. The modifi
 
 ### 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** With lower and upper quartiles 1 and 4, the middle spread is 3. Use this case to calculate an outlier fence and test a new count against it.
+
+**Worked reasoning.** Add 1.5 times 3 to 4 to get 8.5. Six stays inside and nine crosses the fence.
+
 **Manual calculation on the call data.** Use only the 88 measured counts in the first 96 accepted opportunities. Keep the eight blanks out of this distribution. With inclusive quartiles, the lower quartile is 1 contact and the upper quartile is 4. Their difference, the interquartile range (IQR), is 3 contacts. Multiply that difference by 1.5 to get 4.5. Subtract 4.5 from 1 and add 4.5 to 4 to get the review fences −3.5 and 8.5.
 
 | Constructed probe | Beyond the observed maximum of 5? | Above the upper fence of 8.5? |
@@ -555,6 +610,8 @@ Run `python projects/pre-call/count_fences.py` from the course root. The program
 
 **Compare detectors on the miniature.** The next program uses four separate illustrative readings to show why the choice of center and spread matters. Trace the ordinary z-score, then compare its conclusion with the median-based score and the IQR fence.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.4.1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -563,6 +620,8 @@ Run `python projects/pre-call/count_fences.py` from the course root. The program
 | Line 3 · <code>center</code> | <code>261.25</code> |
 | Line 12 · <code>upper</code> | <code>641.875</code> |
 | Terminal · final line | <code>IQR flag True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -639,6 +698,8 @@ The client displays **20.4%** and the contact decision. A negative count sent di
 
 <a id="quiz-7.4.1.2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ### Practical quiz
 
 > [!TIP]
@@ -668,7 +729,9 @@ The z score uses the mean and spread of all four fitting readings. Sorting place
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-4-1-2)
 
-**Continue.** [7.4.1.3 · Model-based methods](01-detection-methods.md#model-based-methods). An anomaly detector can also flag an unusual combination of individually familiar values.
+**You’re ready to continue when you can calculate an outlier fence and test a new count against it** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.4.1.3 · Model-Based Methods](01-detection-methods.md#model-based-methods). There you will explain why an unusual pair of individually familiar values can trigger an anomaly detector.
 
 <!-- learning-navigation: start 7.4.1.2 bottom -->
 
@@ -687,15 +750,22 @@ The z score uses the mean and spread of all four fitting readings. Sorting place
 <!-- learning-navigation: end 7.4.1.2 bottom -->
 <!-- node-id: 7.4.1.3; role: subsection -->
 ## Model-based methods
+
+**By the end of this unit, you can explain why an unusual pair of individually familiar values can trigger an anomaly detector.**
+
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.4 Handling Outliers](README.md#handling-outliers) → [7.4.1 Detection Methods](01-detection-methods.md#detection-methods) → 7.4.1.3 Model-Based Methods
 
 **Before you begin.** [7.4.1.1 · Visual methods](01-detection-methods.md#visual-methods) · [7.4.3 · Choose a robust response to an extreme value](03-choose-a-response.md#choose-a-robust-response-to-an-extreme-value)
+
+**Build on the parent lesson.** [7.4.1 · Detection Methods](01-detection-methods.md#detection-methods) introduces how to distinguish a detection signal from evidence that a record is wrong.
+
+**Before you start.** An unusual value is far from many others. An invalid value breaks a rule about what can happen. The two judgments use different evidence. [Revisit 6.3 · Univariate Analysis](../../06-exploratory-data-analysis-eda/03-univariate-analysis/README.md#inspect-one-distribution-at-a-time).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Model-based methods](#lesson-7-4-1-3-part-1) · [2. Model-based methods](#lesson-7-4-1-3-part-2) · [3. Why might one prior contact and phone be unusual despite both values appearing individually?](#lesson-7-4-1-3-part-3) · [Practice and answers](#lesson-7-4-1-3-practice)
+[1. Model-based methods](#lesson-7-4-1-3-part-1) · [2. Work it out · Explain why an unusual pair of individually familiar values can trigger an anomaly detector](#lesson-7-4-1-3-part-2) · [3. Model and app · Why might one prior contact and phone be unusual despite both values appearing individually?](#lesson-7-4-1-3-part-3) · [Practice and answers](#lesson-7-4-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -720,15 +790,15 @@ The z score uses the mean and spread of all four fitting readings. Sorting place
 
 <a id="lesson-7-4-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Subsection 7.4.1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subsection 7.4.1.3 / Steps 1–3 · Model-based methods</strong></p>
 
 <a id="lesson-7-4-1-3-step-1"></a>
 
 ### 1. Introduction: build intuition
 
-Can a fitted detector help identify an unfamiliar reading?
+Suppose all observed phone records have small counts and all high counts are emails. Can a fitted detector help identify an unfamiliar reading?
 
-An anomaly detector can also flag an unusual combination of individually familiar values. In the worked program, start with <code>training</code> at <code>[[10], [12], [14], [16], [18]]</code>. Follow that value to the result in step 5.
+An anomaly detector can also flag an unusual combination of individually familiar values.
 
 <a id="lesson-7-4-1-3-step-2"></a>
 
@@ -748,11 +818,13 @@ Local Outlier Factor compares local density with neighboring observations. Use `
 
 ### 3. When and where to use it
 
+**Choose the situation.** Flag an unusual value for source review. Change its stored measurement only when the evidence justifies the change.
+
 Use a fitted anomaly model when combinations matter and representative reference observations exist.
 
 <a id="lesson-7-4-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Subsection 7.4.1.3 / Steps 4–5 · Model-based methods</strong></p>
+<p class="lesson-band"><strong>Subsection 7.4.1.3 / Steps 4–5 · Work it out · Explain why an unusual pair of individually familiar values can trigger an anomaly detector</strong></p>
 
 <a id="lesson-7-4-1-3-step-4"></a>
 
@@ -782,6 +854,12 @@ Find zero on the horizontal score axis. The later reading of 14 scores 0.129, to
 
 ### 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose all observed phone records have small counts and all high counts are emails. Use this case to explain why an unusual pair of individually familiar values can trigger an anomaly detector.
+
+**Worked reasoning.** A high count on a phone call can be unfamiliar as a pair even if each field alone is ordinary.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.4.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -789,6 +867,8 @@ Find zero on the horizontal score axis. The later reading of 14 scores 0.129, to
 | Line 2 · <code>training</code> | <code>[[10], [12], [14], [16], [18]]</code> |
 | Line 5 · <code>later</code> | <code>[[14], [40]]</code> |
 | Terminal · final line | <code>[np.float64(0.129), np.float64(-0.01)]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -837,7 +917,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-4-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Subsection 7.4.1.3 / Steps 6–7 · Why might one prior contact and phone be unusual despite both values appearing individually?</strong></p>
+<p class="lesson-band"><strong>Subsection 7.4.1.3 / Steps 6–7 · Model and app · Why might one prior contact and phone be unusual despite both values appearing individually?</strong></p>
 
 <a id="lesson-7-4-1-3-step-6"></a>
 
@@ -880,6 +960,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7.4.1.3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ### Practical quiz
 
 > [!TIP]
@@ -909,7 +991,9 @@ The new normal reading lies inside the training range. The large reading lies ou
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-4-1-3)
 
-**Continue.** [7.4.2 · Handling strategies](02-handling-strategies.md#handling-strategies). Distinguish retaining, flagging, clipping and quarantining. Each implies a different treatment of an incoming value.
+**You’re ready to continue when you can explain why an unusual pair of individually familiar values can trigger an anomaly detector** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.4.2 · Handling Strategies](02-handling-strategies.md#handling-strategies). There you will choose a documented response when an unusual value is verified as real.
 
 <!-- learning-navigation: start 7.4.1.3 bottom -->
 

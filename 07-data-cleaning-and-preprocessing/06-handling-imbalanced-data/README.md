@@ -1,5 +1,8 @@
 <!-- node-id: 7.6; role: topic -->
 # Count the rare class before resampling
+
+**By the end of this unit, you can change the class balance of training data without altering the final evaluation group.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → 7.6 Handling Imbalanced Data
@@ -10,11 +13,15 @@
 |---|---|---|
 | 7.6.1 | Section | [Check the probability behind a high alert count](01-check-probabilities-after-resampling.md#check-the-probability-behind-a-high-alert-count) |
 
+**Build on the parent lesson.** [7 · Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) introduces how to choose how to handle a replay, a missing count and an invalid count.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Count the rare class before resampling](#lesson-7-6-part-1) · [2. Count the rare class before resampling](#lesson-7-6-part-2) · [3. Would oversampling positives change the natural seven-day prevalence seen during fitting?](#lesson-7-6-part-3) · [Practice and answers](#lesson-7-6-practice)
+[1. Count the rare class before resampling](#lesson-7-6-part-1) · [2. Work it out · Change the class balance of training data without altering the final evaluation group](#lesson-7-6-part-2) · [3. Model and app · Would oversampling positives change the natural seven-day prevalence seen during fitting?](#lesson-7-6-part-3) · [Practice and answers](#lesson-7-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,7 +46,7 @@
 
 <a id="lesson-7-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 7.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 7.6 / Steps 1–3 · Count the rare class before resampling</strong></p>
 
 <a id="lesson-7-6-step-1"></a>
 
@@ -61,11 +68,13 @@ Two positive cases among twenty observations give a positive fraction of one ten
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Measure class counts in the fitting population before considering weighting or resampling. Preserve evaluation prevalence.
 
 <a id="lesson-7-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 7.6 / Steps 4–5 · Count the rare class before resampling</strong></p>
+<p class="lesson-band"><strong>Topic 7.6 / Steps 4–5 · Work it out · Change the class balance of training data without altering the final evaluation group</strong></p>
 
 <a id="lesson-7-6-step-4"></a>
 
@@ -86,11 +95,19 @@ Filtering to email leaves two events here, with different outcomes. Filtering to
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose rare positive training calls are sampled twice. Use this case to change the class balance of training data without altering the final evaluation group.
+
+**Worked reasoning.** Their apparent training share rises even though the population has not changed. Keep final calls in their original proportions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.6.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · final line | <code>0.1 0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -141,7 +158,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 7.6 / Steps 6–7 · Would oversampling positives change the natural seven-day prevalence seen during fitting?</strong></p>
+<p class="lesson-band"><strong>Topic 7.6 / Steps 6–7 · Model and app · Would oversampling positives change the natural seven-day prevalence seen during fitting?</strong></p>
 
 <a id="lesson-7-6-step-6"></a>
 
@@ -184,6 +201,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-6)
 
-**Continue.** [7.6.1 · Check the probability behind a high alert count](01-check-probabilities-after-resampling.md#check-the-probability-behind-a-high-alert-count). Read an alert in the context of prevalence, false alarms and the chosen threshold.
+**You’re ready to continue when you can change the class balance of training data without altering the final evaluation group** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.6.1 · Check Probabilities After Resampling](01-check-probabilities-after-resampling.md#check-the-probability-behind-a-high-alert-count). There you will distinguish the positive rate among alerts from the probability assigned to each alert.
 
 <!-- learning-navigation: start 7.6 bottom -->
 

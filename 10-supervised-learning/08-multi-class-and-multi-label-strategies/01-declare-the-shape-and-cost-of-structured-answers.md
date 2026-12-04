@@ -1,16 +1,23 @@
 <!-- node-id: 10.8.1; role: section -->
 # Declare the shape and cost of structured answers
+
+**By the end of this unit, you can specify and evaluate each part of a structured prediction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → [10.8 Multi-Class and Multi-Label Strategies](README.md#choose-whether-labels-can-occur-together) → 10.8.1 Choose a Structured Prediction Formulation
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10.8 · Multi-Class and Multi-Label Strategies](README.md#choose-whether-labels-can-occur-together) introduces how to choose an output representation when more than one label may apply.
+
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Declare the shape and cost of structured answers](#lesson-10-8-1-part-1) · [2. Declare the shape and cost of structured answers](#lesson-10-8-1-part-2) · [3. What contract changes if one scalar answer becomes several answers?](#lesson-10-8-1-part-3) · [Practice and answers](#lesson-10-8-1-practice)
+[1. Declare the shape and cost of structured answers](#lesson-10-8-1-part-1) · [2. Work it out · Specify and evaluate each part of a structured prediction](#lesson-10-8-1-part-2) · [3. Model and app · What contract changes if one scalar answer becomes several answers?](#lesson-10-8-1-part-3) · [Practice and answers](#lesson-10-8-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-10-8-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 10.8.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 10.8.1 / Steps 1–3 · Declare the shape and cost of structured answers</strong></p>
 
 <a id="lesson-10-8-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What contract changes if one scalar answer becomes several answers?
+A screen showing two probabilities needs names for both outcomes. What contract changes if one scalar answer becomes several answers?
 
-Adding a vector of responses would require a definition for each entry and changes to both the response and its display. In the worked program, start with <code>true_rating</code> at <code>[5, 5]</code>. Follow that value to the result in step 5.
+Adding a vector of responses would require a definition for each entry and changes to both the response and its display.
 
 <a id="lesson-10-8-1-step-2"></a>
 
@@ -59,11 +66,13 @@ An ordinal rating orders classes but does not automatically make adjacent steps 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Define shape, ordering, validation and error costs when outputs have multiple parts.
 
 <a id="lesson-10-8-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 10.8.1 / Steps 4–5 · Declare the shape and cost of structured answers</strong></p>
+<p class="lesson-band"><strong>Section 10.8.1 / Steps 4–5 · Work it out · Specify and evaluate each part of a structured prediction</strong></p>
 
 <a id="lesson-10-8-1-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the vertical axis as ordered rating steps under an equal-step assumption. A
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A screen showing two probabilities needs names for both outcomes. Use this case to specify and evaluate each part of a structured prediction.
+
+**Worked reasoning.** Keep their order, time windows and evaluation measures explicit before comparing models.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.8.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the vertical axis as ordered rating steps under an equal-step assumption. A
 | Line 8 · <code>prediction</code> | <code>[4, 1]</code> |
 | Line 12 · <code>sequence</code> | <code>[[1, 2, 3]]</code> |
 | Terminal · final line | <code>sequence shape (1, 3)</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -155,7 +172,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-8-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 10.8.1 / Steps 6–7 · What contract changes if one scalar answer becomes several answers?</strong></p>
+<p class="lesson-band"><strong>Section 10.8.1 / Steps 6–7 · Model and app · What contract changes if one scalar answer becomes several answers?</strong></p>
 
 <a id="lesson-10-8-1-step-6"></a>
 
@@ -198,6 +215,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-8-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -228,7 +247,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-8-1)
 
-**Continue.** [10.9 · Choose from evidence and constraints](../09-algorithm-selection-guide/README.md#choose-from-evidence-and-constraints). Use held-out probability error and the actual decision costs together. Equal contact decisions can hide different probability accuracy.
+**You’re ready to continue when you can specify and evaluate each part of a structured prediction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.9 · Algorithm Selection Guide (Classical Supervised Learning)](../09-algorithm-selection-guide/README.md#choose-from-evidence-and-constraints). There you will choose between candidate models under accuracy and serving constraints.
 
 <!-- learning-navigation: start 10.8.1 bottom -->
 

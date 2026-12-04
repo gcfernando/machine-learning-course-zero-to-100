@@ -1,16 +1,23 @@
 <!-- node-id: 18.8; role: topic -->
 # Freeze a feature extractor deliberately
+
+**By the end of this unit, you can verify which parameters may change during transfer learning.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → 18.8 Transfer Learning and Fine-Tuning
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18 · Deep Learning](../README.md#deep-learning) introduces how to explain what a neural network can and cannot learn from the available call inputs.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Freeze a feature extractor deliberately](#lesson-18-8-part-1) · [2. Freeze a feature extractor deliberately](#lesson-18-8-part-2) · [3. What do you need to know about a supposedly frozen extractor?](#lesson-18-8-part-3) · [Practice and answers](#lesson-18-8-practice)
+[1. Freeze a feature extractor deliberately](#lesson-18-8-part-1) · [2. Work it out · Verify which parameters may change during transfer learning](#lesson-18-8-part-2) · [3. Model and app · What do you need to know about a supposedly frozen extractor?](#lesson-18-8-part-3) · [Practice and answers](#lesson-18-8-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-8-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 18.8 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 18.8 / Steps 1–3 · Freeze a feature extractor deliberately</strong></p>
 
 <a id="lesson-18-8-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What do you need to know about a supposedly frozen extractor?
+Save a copy of the frozen feature extractor before training the new head. What do you need to know about a supposedly frozen extractor?
 
-A frozen extractor still has a training history. In the worked program, start with <code>x</code> at <code>[[3]]</code>. Follow that value to the result in step 5.
+A frozen extractor still has a training history.
 
 <a id="lesson-18-8-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 A pretrained extractor can supply fixed features while a new head learns. Full fine-tuning updates more parameters and needs an appropriate data and compute budget. Discriminative rates assign different rates to parameter groups. Domain adaptation requires checking changes in population and labels. Parameter-efficient adapters update a limited subspace. Model hubs supply artifacts with their own version, preprocessing and license requirements. This exercise initializes a tiny local extractor and verifies freezing, without downloading a pretrained model.
 
@@ -59,11 +66,13 @@ A pretrained extractor can supply fixed features while a new head learns. Full f
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Freeze a feature extractor when evaluating or reusing its learned representation under a controlled head.
 
 <a id="lesson-18-8-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 18.8 / Steps 4–5 · Freeze a feature extractor deliberately</strong></p>
+<p class="lesson-band"><strong>Topic 18.8 / Steps 4–5 · Work it out · Verify which parameters may change during transfer learning</strong></p>
 
 <a id="lesson-18-8-step-4"></a>
 
@@ -89,6 +98,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Save a copy of the frozen feature extractor before training the new head. Use this case to verify which parameters may change during transfer learning.
+
+**Worked reasoning.** Compare it afterward. The head may change; a frozen parameter should keep its value.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.8.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 7 · <code>feature</code> | <code>[[6]]</code> |
 | Line 9 · <code>values</code> | <code>[6]</code> |
 | Terminal · final line | <code>[6.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-8-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 18.8 / Steps 6–7 · What do you need to know about a supposedly frozen extractor?</strong></p>
+<p class="lesson-band"><strong>Topic 18.8 / Steps 6–7 · Model and app · What do you need to know about a supposedly frozen extractor?</strong></p>
 
 <a id="lesson-18-8-step-6"></a>
 
@@ -188,6 +205,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-8"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -216,7 +235,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-8)
 
-**Continue.** [18.9 · Represent a category without inventing order](../09-deep-learning-for-tabular-data-specialized/README.md#represent-a-category-without-inventing-order). Email and phone have names without a natural numerical order. Keep the saved indicator order intact from training to the browser.
+**You’re ready to continue when you can verify which parameters may change during transfer learning** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.9 · Deep Learning for Tabular Data (Specialized)](../09-deep-learning-for-tabular-data-specialized/README.md#represent-a-category-without-inventing-order). There you will distinguish a learned category representation from a fabricated numerical order.
 
 <!-- learning-navigation: start 18.8 bottom -->
 

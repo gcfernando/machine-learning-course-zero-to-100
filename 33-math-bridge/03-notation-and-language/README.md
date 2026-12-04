@@ -1,5 +1,8 @@
 <!-- node-id: 33.3; role: topic -->
 # Read a compact calculation
+
+**By the end of this unit, you can expand a compact sum into the individual outcomes it counts.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → 33.3 Notation and Mathematical Language
@@ -8,11 +11,15 @@
 
 1. **33.3.1** [Read symbols and expand compact expressions](01-expand-symbols.md#read-symbols-and-expand-compact-expressions)
 
+**Build on the parent lesson.** [33 · Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) introduces how to describe the same calls using a count and a fraction with named units.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read a compact calculation](#lesson-33-3-part-1) · [2. Work through the example](#lesson-33-3-part-2) · [3. Follow the prediction to the client](#lesson-33-3-part-3) · [Practice and answers](#lesson-33-3-practice)
+[1. Read a compact calculation](#lesson-33-3-part-1) · [2. Work it out · Expand a compact sum into the individual outcomes it counts](#lesson-33-3-part-2) · [3. From the saved model to the browser](#lesson-33-3-part-3) · [Practice and answers](#lesson-33-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@
 
 <a id="lesson-33-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 33.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 33.3 / Steps 1–3 · Read a compact calculation</strong></p>
 
 <a id="lesson-33-3-step-1"></a>
 
@@ -55,11 +62,13 @@ A symbol is a named placeholder. Write y for an observed outcome, using 1 for ye
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use notation when operations repeat, especially across many records. For four records, the expanded addition is an excellent check. An expression without a definition of its index set can silently refer to the wrong calls.
 
 <a id="lesson-33-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 33.3 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 33.3 / Steps 4–5 · Work it out · Expand a compact sum into the individual outcomes it counts</strong></p>
 
 <a id="lesson-33-3-step-4"></a>
 
@@ -77,6 +86,10 @@ The four chronological dates are not in increasing order in the file slice. Here
 <a id="lesson-33-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Write 1 + 0 + 1 in place of a sum over three illustrative outcomes. Use this case to expand a compact sum into the individual outcomes it counts.
+
+**Worked reasoning.** The result is two positive events. The sum counts positives, not rows.
 
 In source order write y₁ = 1, y₂ = 0, y₃ = 0 and y₄ = 1. Expand the sum as 1 + 0 + 0 + 1 = 2. The bridge program prints the expanded expression. The four named events stay in the same order.
 
@@ -111,6 +124,8 @@ Expected output
 
 The first two lines store the box counts. The third adds their values. The first print inspects one input, while the second checks the total. If the total looks wrong, inspect both box values before changing the addition. Try changing second_box to 4. The total becomes 6 parcels. Printed values acquire their meaning from the names and units in the task.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -120,9 +135,11 @@ The first two lines store the box counts. The third adds their values. The first
 | Line 3 · <code>total</code> | <code>5</code> |
 | Terminal · final line | <code>5</code> |
 
+</details>
+
 <a id="lesson-33-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 33.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 33.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-3-step-6"></a>
 
@@ -150,6 +167,8 @@ A new request has features but its y is still unknown. Score 1/email and observe
 
 <a id="quiz-33-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -168,7 +187,9 @@ Check each input before the total.
 
 [Research record](../../docs/math-language-sources.md)
 
-Continue to [33.3.1 · Read symbols and expand compact expressions](01-expand-symbols.md#read-symbols-and-expand-compact-expressions).
+**You’re ready to continue when you can expand a compact sum into the individual outcomes it counts** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.3.1 · Read Symbols and Expand Compact Expressions](01-expand-symbols.md#read-symbols-and-expand-compact-expressions). There you will compute a mean by identifying the numerator and denominator separately.
 
 <!-- learning-navigation: start 33.3 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 12.3.1; role: section -->
 # Use a covariance-aware distance with its assumptions
+
+**By the end of this unit, you can explain why a joint anomaly score can depend on correlated measurements.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.3 Anomaly and Outlier Detection](README.md#investigate-an-unusual-observation-before-acting) → 12.3.1 Statistical Methods
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.3 · Anomaly and Outlier Detection](README.md#investigate-an-unusual-observation-before-acting) introduces how to interpret an anomaly alert as an invitation to inspect a record.
+
+**Before you start.** Unsupervised methods use patterns in input fields without a reference answer for every row. Distance depends on how those fields are represented. [Revisit 6.4 · Bivariate and Multivariate Analysis](../../06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Use a covariance-aware distance with its assumptions](#lesson-12-3-1-part-1) · [2. Use a covariance-aware distance with its assumptions](#lesson-12-3-1-part-2) · [3. What makes a covariance-adjusted direction redundant here?](#lesson-12-3-1-part-3) · [Practice and answers](#lesson-12-3-1-practice)
+[1. Use a covariance-aware distance with its assumptions](#lesson-12-3-1-part-1) · [2. Work it out · Explain why a joint anomaly score can depend on correlated measurements](#lesson-12-3-1-part-2) · [3. Model and app · What makes a covariance-adjusted direction redundant here?](#lesson-12-3-1-part-3) · [Practice and answers](#lesson-12-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.3.1 / Steps 1–3 · Use a covariance-aware distance with its assumptions</strong></p>
 
 <a id="lesson-12-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How far is a point when measurements move together?
+Two readings normally rise together. How far is a point when measurements move together?
 
-A covariance-adjusted distance needs estimable variation in each retained direction. In the worked program, start with <code>query</code> at <code>[4, 4]</code>. Follow that value to the result in step 5.
+A covariance-adjusted distance needs estimable variation in each retained direction.
 
 <a id="lesson-12-3-1-step-2"></a>
 
@@ -61,11 +68,13 @@ Mahalanobis distance measures displacement using the inverse covariance, account
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use such methods to describe or flag patterns. If your claim is about subscribers, evaluate it separately against recorded subscription outcomes.
+
 Use covariance-aware distance where correlations matter and the training covariance can be reliably estimated.
 
 <a id="lesson-12-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.3.1 / Steps 4–5 · Use a covariance-aware distance with its assumptions</strong></p>
+<p class="lesson-band"><strong>Section 12.3.1 / Steps 4–5 · Work it out · Explain why a joint anomaly score can depend on correlated measurements</strong></p>
 
 <a id="lesson-12-3-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two readings normally rise together. Use this case to explain why a joint anomaly score can depend on correlated measurements.
+
+**Worked reasoning.** An unusually high first reading beside a low second reading may be more surprising than two jointly high readings.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 2 · <code>query</code> | <code>[4, 4]</code> |
 | Line 3 · <code>training</code> | <code>[[0, 0], [0, 1], [1, 0], [1, 1], [0.5, 0.4]]</code> |
 | Terminal · final line | <code>[0.5, 0.48]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -149,7 +166,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.3.1 / Steps 6–7 · What makes a covariance-adjusted direction redundant here?</strong></p>
+<p class="lesson-band"><strong>Section 12.3.1 / Steps 6–7 · Model and app · What makes a covariance-adjusted direction redundant here?</strong></p>
 
 <a id="lesson-12-3-1-step-6"></a>
 
@@ -192,6 +209,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-12-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-3-1)
 
-**Continue.** [12.3.2 · Compare anomaly models under a novelty contract](02-compare-anomaly-models-under-a-novelty-contract.md#compare-anomaly-models-under-a-novelty-contract). A previously unobserved category is a novelty for the encoder. Whether it warrants an alert requires a separate criterion.
+**You’re ready to continue when you can explain why a joint anomaly score can depend on correlated measurements** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.3.2 · Machine Learning Methods](02-compare-anomaly-models-under-a-novelty-contract.md#compare-anomaly-models-under-a-novelty-contract). There you will score a candidate against a boundary learned before that candidate arrived.
 
 <!-- learning-navigation: start 12.3.1 bottom -->
 

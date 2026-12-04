@@ -1,5 +1,8 @@
 <!-- node-id: 21.4; role: topic -->
 # Sample video with a temporal question
+
+**By the end of this unit, you can check whether frame sampling can miss a short event.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → 21.4 Video Understanding
@@ -12,11 +15,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [21 · Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) introduces how to identify what an image model needs beyond the call form’s two inputs.
+
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Sample video with a temporal question](#lesson-21-4-part-1) · [2. Sample video with a temporal question](#lesson-21-4-part-2) · [3. Why are two customer calls not automatically video frames?](#lesson-21-4-part-3) · [Practice and answers](#lesson-21-4-practice)
+[1. Sample video with a temporal question](#lesson-21-4-part-1) · [2. Work it out · Check whether frame sampling can miss a short event](#lesson-21-4-part-2) · [3. Model and app · Why are two customer calls not automatically video frames?](#lesson-21-4-part-3) · [Practice and answers](#lesson-21-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-21-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 21.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 21.4 / Steps 1–3 · Sample video with a temporal question</strong></p>
 
 <a id="lesson-21-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Could frame sampling miss a short event?
+Mark an event at frame five. Could frame sampling miss a short event?
 
-Frames need a sampling interval and event identity. In the worked program, start with <code>frames</code> at <code>[0, 1, 2, 3, 4, 5, 6, 7]</code>. Follow that value to the result in step 5.
+Frames need a sampling interval and event identity.
 
 <a id="lesson-21-4-step-2"></a>
 
@@ -65,11 +72,13 @@ A clip has frames at0,1,2,3 seconds. Sampling every two seconds sees0 and2. An e
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Sample frames according to the duration of the events you need to detect.
 
 <a id="lesson-21-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 21.4 / Steps 4–5 · Sample video with a temporal question</strong></p>
+<p class="lesson-band"><strong>Topic 21.4 / Steps 4–5 · Work it out · Check whether frame sampling can miss a short event</strong></p>
 
 <a id="lesson-21-4-step-4"></a>
 
@@ -95,6 +104,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Mark an event at frame five. Use this case to check whether frame sampling can miss a short event.
+
+**Worked reasoning.** A sampler that keeps only even-numbered frames misses it entirely. Decide what time resolution the task requires.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 21.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 1 · <code>frames</code> | <code>[0, 1, 2, 3, 4, 5, 6, 7]</code> |
 | Line 2 · <code>sampled</code> | <code>[0, 2, 4, 6]</code> |
 | Terminal · final line | <code>event observed False</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 21.4 / Steps 6–7 · Why are two customer calls not automatically video frames?</strong></p>
+<p class="lesson-band"><strong>Topic 21.4 / Steps 6–7 · Model and app · Why are two customer calls not automatically video frames?</strong></p>
 
 <a id="lesson-21-4-step-6"></a>
 
@@ -193,6 +210,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-21-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -226,7 +245,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-4)
 
-**Continue.** [21.4.1 · Distinguish object motion from camera motion](01-distinguish-object-motion-from-camera-motion.md#distinguish-object-motion-from-camera-motion). Motion estimates need positions observed over time plus a frame of reference. A timestamp and channel alone supply no motion evidence.
+**You’re ready to continue when you can check whether frame sampling can miss a short event** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21.4.1 · Analyze Motion in Video](01-distinguish-object-motion-from-camera-motion.md#distinguish-object-motion-from-camera-motion). There you will estimate relative motion after accounting for camera movement.
 
 <!-- learning-navigation: start 21.4 bottom -->
 

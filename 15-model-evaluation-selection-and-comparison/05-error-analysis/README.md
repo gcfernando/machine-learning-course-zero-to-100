@@ -1,14 +1,21 @@
 <!-- node-id: 15.5; role: topic -->
 # Error Analysis
+
+**By the end of this unit, you can compare errors across a meaningful slice of evaluation calls.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → 15.5 Error Analysis
+
+**Build on the parent lesson.** [15 · Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) introduces how to choose a measure that evaluates the part of a prediction system you care about.
+
+**Before you start.** A score is a numerical prediction. A threshold turns it into an action. A metric summarizes a specified kind of success or error. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Error Analysis](#lesson-15-5-part-1) · [2. Error Analysis](#lesson-15-5-part-2) · [3. Can you infer why a customer subscribed from a pair with equal inputs?](#lesson-15-5-part-3) · [Practice and answers](#lesson-15-5-practice)
+[1. Error Analysis](#lesson-15-5-part-1) · [2. Work it out · Compare errors across a meaningful slice of evaluation calls](#lesson-15-5-part-2) · [3. Model and app · Can you infer why a customer subscribed from a pair with equal inputs?](#lesson-15-5-part-3) · [Practice and answers](#lesson-15-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 15.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 15.5 / Steps 1–3 · Error Analysis</strong></p>
 
 <a id="lesson-15-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which slice deserves investigation?
+Mark calls with originally blank counts before any filling. Which slice deserves investigation?
 
-Trace two identical requests with opposite outcomes. In the worked program, start with <code>n</code> at <code>4</code>. Follow that value to the result in step 5.
+Trace two identical requests with opposite outcomes.
 
 <a id="lesson-15-5-step-2"></a>
 
@@ -55,11 +62,13 @@ Two depots have equal counts of two errors, but only four orders come from the f
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a metric for the specific probability, decision or user outcome being assessed. A single number rarely measures all three.
+
 Slice errors by conditions available for the intended review and report small group sizes.
 
 <a id="lesson-15-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 15.5 / Steps 4–5 · Error Analysis</strong></p>
+<p class="lesson-band"><strong>Topic 15.5 / Steps 4–5 · Work it out · Compare errors across a meaningful slice of evaluation calls</strong></p>
 
 <a id="lesson-15-5-step-4"></a>
 
@@ -88,12 +97,20 @@ Follow the input into the calculation. Review raw cases and data collection befo
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Mark calls with originally blank counts before any filling. Use this case to compare errors across a meaningful slice of evaluation calls.
+
+**Worked reasoning.** Compute error separately for marked and unmarked calls, then compare their sizes and uncertainty.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>n</code> | <code>4</code> |
 | Terminal · final line | <code>0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 15.5 / Steps 6–7 · Can you infer why a customer subscribed from a pair with equal inputs?</strong></p>
+<p class="lesson-band"><strong>Topic 15.5 / Steps 6–7 · Model and app · Can you infer why a customer subscribed from a pair with equal inputs?</strong></p>
 
 <a id="lesson-15-5-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-5)
 
-**Continue.** [15.6 · Model Selection and Comparison](../06-model-selection-and-comparison/README.md#model-selection-and-comparison). Inspect the baseline before accepting any trained predictor. The fixed final comparison favors the baseline on probability error.
+**You’re ready to continue when you can compare errors across a meaningful slice of evaluation calls** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.6 · Model Selection and Comparison](../06-model-selection-and-comparison/README.md#model-selection-and-comparison). There you will declare an evaluation rule for choosing between competing models.
 
 <!-- learning-navigation: start 15.5 bottom -->
 

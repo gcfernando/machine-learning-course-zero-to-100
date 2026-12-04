@@ -1,16 +1,23 @@
 <!-- node-id: 6.2.1; role: section -->
 # Choose a plot that matches the kind of value
+
+**By the end of this unit, you can distinguish a category, an ordered value and a measured quantity.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → [6.2 Understanding Data Types](README.md#give-each-field-a-meaning-before-converting-it) → 6.2.1 Statistical Data Types
 
 **Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
 
+**Build on the parent lesson.** [6.2 · Understanding Data Types](README.md#give-each-field-a-meaning-before-converting-it) introduces how to choose an operation that respects what a column means.
+
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a plot that matches the kind of value](#lesson-6-2-1-part-1) · [2. Choose a plot that matches the kind of value](#lesson-6-2-1-part-2) · [3. What belongs on the vertical axis of a chart of subscriptions by channel?](#lesson-6-2-1-part-3) · [Practice and answers](#lesson-6-2-1-practice)
+[1. Choose a plot that matches the kind of value](#lesson-6-2-1-part-1) · [2. Work it out · Distinguish a category, an ordered value and a measured quantity](#lesson-6-2-1-part-2) · [3. Model and app · What belongs on the vertical axis of a chart of subscriptions by channel?](#lesson-6-2-1-part-3) · [Practice and answers](#lesson-6-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-6-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 6.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 6.2.1 / Steps 1–3 · Choose a plot that matches the kind of value</strong></p>
 
 <a id="lesson-6-2-1-step-1"></a>
 
@@ -59,11 +66,13 @@ Count the six web and six phone records. Their two names identify categories. Fo
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Choose a bar chart for unordered labels and a count distribution for ordered numerical measurements.
 
 <a id="lesson-6-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 6.2.1 / Steps 4–5 · Choose a plot that matches the kind of value</strong></p>
+<p class="lesson-band"><strong>Section 6.2.1 / Steps 4–5 · Work it out · Distinguish a category, an ordered value and a measured quantity</strong></p>
 
 <a id="lesson-6-2-1-step-4"></a>
 
@@ -90,12 +99,20 @@ Text consists of symbol sequences, images of spatial pixel arrays, audio of samp
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Does email come before phone in a meaningful numerical order?
+
+**Worked reasoning.** These are names. Count category frequencies without inventing a distance between the names.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 6.2.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>channel frequencies {&#x27;phone&#x27;: 6, &#x27;web&#x27;: 6}</code> |
 | Terminal · final line | <code>item range 1 20</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -151,7 +168,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 6.2.1 / Steps 6–7 · What belongs on the vertical axis of a chart of subscriptions by channel?</strong></p>
+<p class="lesson-band"><strong>Section 6.2.1 / Steps 6–7 · Model and app · What belongs on the vertical axis of a chart of subscriptions by channel?</strong></p>
 
 <a id="lesson-6-2-1-step-6"></a>
 
@@ -194,6 +211,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-6-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -222,7 +241,9 @@ You are ready when your output matches your hand calculation and your explanatio
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-2-1)
 
-**Continue.** [6.2.2 · Match a data issue to a checked action](02-issues-and-preprocessing.md#match-a-data-issue-to-a-checked-action). Separate invalid, repeated, unusual and unmeasured records so that each gets a justified treatment.
+**You’re ready to continue when you can distinguish a category, an ordered value and a measured quantity** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6.2.2 · Data Types, Common Issues, and Preprocessing Techniques](02-issues-and-preprocessing.md#match-a-data-issue-to-a-checked-action). There you will choose a type-specific action for a missing or inconsistent value.
 
 <!-- learning-navigation: start 6.2.1 bottom -->
 

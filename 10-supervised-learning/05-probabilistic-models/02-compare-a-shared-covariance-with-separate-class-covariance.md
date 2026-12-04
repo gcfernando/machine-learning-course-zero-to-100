@@ -1,16 +1,23 @@
 <!-- node-id: 10.5.2; role: section -->
 # Compare a shared covariance with separate class covariance
+
+**By the end of this unit, you can distinguish shared from class-specific assumptions about feature spread.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → [10.5 Probabilistic Models](README.md#use-a-probability-model-for-the-observed-features) → 10.5.2 Discriminant Analysis
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10.5 · Probabilistic Models](README.md#use-a-probability-model-for-the-observed-features) introduces how to combine class frequency and feature evidence in a probabilistic classifier.
+
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare a shared covariance with separate class covariance](#lesson-10-5-2-part-1) · [2. Compare a shared covariance with separate class covariance](#lesson-10-5-2-part-2) · [3. Why might directly inverting a covariance matrix of the two flags fail?](#lesson-10-5-2-part-3) · [Practice and answers](#lesson-10-5-2-practice)
+[1. Compare a shared covariance with separate class covariance](#lesson-10-5-2-part-1) · [2. Work it out · Distinguish shared from class-specific assumptions about feature spread](#lesson-10-5-2-part-2) · [3. Model and app · Why might directly inverting a covariance matrix of the two flags fail?](#lesson-10-5-2-part-3) · [Practice and answers](#lesson-10-5-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-10-5-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 10.5.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 10.5.2 / Steps 1–3 · Compare a shared covariance with separate class covariance</strong></p>
 
 <a id="lesson-10-5-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why might directly inverting a covariance matrix of the two flags fail?
+Imagine one class with tightly clustered counts and another with widely scattered counts. Why might directly inverting a covariance matrix of the two flags fail?
 
-The email and phone indicators always add to one on familiar channels. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+The email and phone indicators always add to one on familiar channels.
 
 <a id="lesson-10-5-2-step-2"></a>
 
@@ -59,11 +66,13 @@ LDA models class-conditional Gaussian data with a shared covariance matrix and g
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Compare pooled and class-specific covariance when sample sizes support the extra estimates.
 
 <a id="lesson-10-5-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 10.5.2 / Steps 4–5 · Compare a shared covariance with separate class covariance</strong></p>
+<p class="lesson-band"><strong>Section 10.5.2 / Steps 4–5 · Work it out · Distinguish shared from class-specific assumptions about feature spread</strong></p>
 
 <a id="lesson-10-5-2-step-4"></a>
 
@@ -94,6 +103,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Imagine one class with tightly clustered counts and another with widely scattered counts. Use this case to distinguish shared from class-specific assumptions about feature spread.
+
+**Worked reasoning.** A shared spread forces both groups to use the same description of this variation.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.5.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 9 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
 | Line 17 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -166,7 +183,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-5-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 10.5.2 / Steps 6–7 · Why might directly inverting a covariance matrix of the two flags fail?</strong></p>
+<p class="lesson-band"><strong>Section 10.5.2 / Steps 6–7 · Model and app · Why might directly inverting a covariance matrix of the two flags fail?</strong></p>
 
 <a id="lesson-10-5-2-step-6"></a>
 
@@ -209,6 +226,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-5-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -239,7 +258,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-5-2)
 
-**Continue.** [10.6 · Fit a margin on a scaled feature](../06-support-vector-machines-svm/README.md#fit-a-margin-on-a-scaled-feature). Distance to a separating boundary depends on feature units. Preserve the training scale before interpreting any margin.
+**You’re ready to continue when you can distinguish shared from class-specific assumptions about feature spread** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.6 · Support Vector Machines (SVM)](../06-support-vector-machines-svm/README.md#fit-a-margin-on-a-scaled-feature). There you will explain why the units of an input can affect a margin-based model.
 
 <!-- learning-navigation: start 10.5.2 bottom -->
 

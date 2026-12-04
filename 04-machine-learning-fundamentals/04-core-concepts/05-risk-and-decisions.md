@@ -1,16 +1,23 @@
 <!-- node-id: 4.4.5; role: section -->
 # Choose an action using expected loss
+
+**By the end of this unit, you can compare actions by combining outcome probabilities with their costs.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [4 Machine Learning Fundamentals](../README.md#machine-learning-fundamentals) → [4.4 Core Concepts of Learning](README.md#separate-choosing-a-model-from-checking-it) → 4.4.5 Expected Risk, Decisions and Learning Theory
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule) · [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals)
 
+**Build on the parent lesson.** [4.4 · Core Concepts of Learning](README.md#separate-choosing-a-model-from-checking-it) introduces how to assign distinct roles to the data used to choose and to judge a model.
+
+**Before you start.** A feature is information available when predicting. A target is the answer the learner will later compare with the prediction. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose an action using expected loss](#lesson-4-4-5-part-1) · [2. Choose an action using expected loss](#lesson-4-4-5-part-2) · [3. With 29 true contacts and 67 false contacts, how many utility points did the frozen policy earn?](#lesson-4-4-5-part-3) · [Practice and answers](#lesson-4-4-5-practice)
+[1. Choose an action using expected loss](#lesson-4-4-5-part-1) · [2. Work it out · Compare actions by combining outcome probabilities with their costs](#lesson-4-4-5-part-2) · [3. Model and app · With 29 true contacts and 67 false contacts, how many utility points did the frozen policy earn?](#lesson-4-4-5-part-3) · [Practice and answers](#lesson-4-4-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-4-4-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 4.4.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 4.4.5 / Steps 1–3 · Choose an action using expected loss</strong></p>
 
 <a id="lesson-4-4-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Should a predicted event probability directly determine an action?
+In an illustrative decision, a one-in-four chance of a loss of eight gives an expected loss of two. Should a predicted event probability directly determine an action?
 
-Translate probabilities into actions with declared consequences for true and false decisions. In the worked program, start with <code>p</code> at <code>0.3</code>. Follow that value to the result in step 5.
+Translate probabilities into actions with declared consequences for true and false decisions.
 
 <a id="lesson-4-4-5-step-2"></a>
 
@@ -65,11 +72,13 @@ Three distinctions guide advanced study. Generalization concerns new-case perfor
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use learned rules when past examples can inform future cases. Use a written rule directly for a fixed requirement such as rejecting negative counts.
+
 Use expected loss when different mistakes have different consequences. A default probability cutoff need not reflect those consequences.
 
 <a id="lesson-4-4-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 4.4.5 / Steps 4–5 · Choose an action using expected loss</strong></p>
+<p class="lesson-band"><strong>Section 4.4.5 / Steps 4–5 · Work it out · Compare actions by combining outcome probabilities with their costs</strong></p>
 
 <a id="lesson-4-4-5-step-4"></a>
 
@@ -95,12 +104,20 @@ These are later evaluation opportunities. A contact recommendation can be follow
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** In an illustrative decision, a one-in-four chance of a loss of eight gives an expected loss of two. Use this case to compare actions by combining outcome probabilities with their costs.
+
+**Worked reasoning.** Compare actions in the same cost units before choosing.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 4.4.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>p</code> | <code>0.3</code> |
 | Terminal · final line | <code>2 1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -154,7 +171,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-4-4-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 4.4.5 / Steps 6–7 · With 29 true contacts and 67 false contacts, how many utility points did the frozen policy earn?</strong></p>
+<p class="lesson-band"><strong>Section 4.4.5 / Steps 6–7 · Model and app · With 29 true contacts and 67 false contacts, how many utility points did the frozen policy earn?</strong></p>
 
 <a id="lesson-4-4-5-step-6"></a>
 
@@ -197,6 +214,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-4-4-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -226,7 +245,9 @@ Write one row of the calculation on paper first. Identify its unit, output contr
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-4-4-5)
 
-**Continue.** [4.5 · Put the evaluation boundary into the workflow](../05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow). Write a timeline that allows only observations available at the moment of prediction.
+**You’re ready to continue when you can compare actions by combining outcome probabilities with their costs** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [4.5 · The Machine Learning Lifecycle](../05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow). There you will keep model selection separate from final evaluation throughout a project.
 
 <!-- learning-navigation: start 4.4.5 bottom -->
 

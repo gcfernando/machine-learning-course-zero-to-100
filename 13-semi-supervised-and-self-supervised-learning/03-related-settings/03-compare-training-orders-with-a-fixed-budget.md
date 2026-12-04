@@ -1,16 +1,23 @@
 <!-- node-id: 13.3.3; role: section -->
 # Compare training orders with a fixed budget
+
+**By the end of this unit, you can test a curriculum order without changing the amount of training.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [13 Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) → [13.3 Related Learning Settings](README.md#decide-which-scarce-labels-to-acquire) → 13.3.3 Teach a Model in Order of Difficulty
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [13.3 · Related Learning Settings](README.md#decide-which-scarce-labels-to-acquire) introduces how to distinguish requesting a label from receiving one.
+
+**Before you start.** A verified label is an observed answer. A pseudo-label is a guess offered as training information. [Revisit 10 · Supervised Learning](../../10-supervised-learning/README.md#supervised-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare training orders with a fixed budget](#lesson-13-3-3-part-1) · [2. Compare training orders with a fixed budget](#lesson-13-3-3-part-2) · [3. What should remain fixed when comparing two training orders?](#lesson-13-3-3-part-3) · [Practice and answers](#lesson-13-3-3-practice)
+[1. Compare training orders with a fixed budget](#lesson-13-3-3-part-1) · [2. Work it out · Test a curriculum order without changing the amount of training](#lesson-13-3-3-part-2) · [3. Model and app · What should remain fixed when comparing two training orders?](#lesson-13-3-3-part-3) · [Practice and answers](#lesson-13-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-13-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 13.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 13.3.3 / Steps 1–3 · Compare training orders with a fixed budget</strong></p>
 
 <a id="lesson-13-3-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can ordering examples change a finite-budget result?
+Show the same calls the same number of times in two runs. Can ordering examples change a finite-budget result?
 
-Compare two training orders using the same customers, starting values and update budget. In the worked program, start with <code>training</code> at <code>[[1, 1], [2, 2]]</code>. Follow that value to the result in step 5.
+Compare two training orders using the same customers, starting values and update budget.
 
 <a id="lesson-13-3-3-step-2"></a>
 
@@ -59,11 +66,13 @@ Curriculum learning presents easier examples first; random order is a comparison
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use extra input-only examples when their relationship to the labeled task is defensible. Keep genuine held-out answers for judging the result.
+
 Compare curricula or shuffles with the same examples, budget and evaluation conditions.
 
 <a id="lesson-13-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 13.3.3 / Steps 4–5 · Compare training orders with a fixed budget</strong></p>
+<p class="lesson-band"><strong>Section 13.3.3 / Steps 4–5 · Work it out · Test a curriculum order without changing the amount of training</strong></p>
 
 <a id="lesson-13-3-3-step-4"></a>
 
@@ -89,6 +98,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Show the same calls the same number of times in two runs. Use this case to test a curriculum order without changing the amount of training.
+
+**Worked reasoning.** Change only the order from shuffled to easy-first, then compare on the same held-out calls.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 13.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 8 · <code>easy_first</code> | <code>[[1, 1], [2, 2]]</code> |
 | Line 9 · <code>random_order</code> | <code>[[1, 1], [2, 2]]</code> |
 | Terminal · final line | <code>[(2.0, 2.0), (1.0, 1.0)] 0.84 0.48</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-13-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 13.3.3 / Steps 6–7 · What should remain fixed when comparing two training orders?</strong></p>
+<p class="lesson-band"><strong>Section 13.3.3 / Steps 6–7 · Model and app · What should remain fixed when comparing two training orders?</strong></p>
 
 <a id="lesson-13-3-3-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-13-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-13-3-3)
 
-**Continue.** [14 · Model training and optimization](../../14-model-training-and-optimization/README.md#model-training-and-optimization). Training begins with deciding what counts as an error. Squared probability error lets you check a small update with pencil and paper.
+**You’re ready to continue when you can test a curriculum order without changing the amount of training** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14 · Model Training and Optimization](../../14-model-training-and-optimization/README.md#model-training-and-optimization). There you will predict how moving a probability toward its observed answer changes training loss.
 
 <!-- learning-navigation: start 13.3.3 bottom -->
 

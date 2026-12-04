@@ -1,5 +1,8 @@
 <!-- node-id: 1.2; role: topic -->
 # Choose a tool for a small table
+
+**By the end of this unit, you can choose a Python library for reading a table, calculating a number or drawing a figure.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → 1.2 Core Scientific Libraries
@@ -14,11 +17,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1 · Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) introduces how to separate the work Python does during training from the work it repeats for one incoming call.
+
+**Before you start.** A table organizes observations in rows and fields in columns. An array holds values in numbered positions. [Revisit 1.1 · Python for Machine Learning](../01-python-for-machine-learning/README.md#python-for-machine-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a tool for a small table](#lesson-1-2-part-1) · [2. Work through the example](#lesson-1-2-part-2) · [3. Follow the prediction to the client](#lesson-1-2-part-3) · [Practice and answers](#lesson-1-2-practice)
+[1. Choose a tool for a small table](#lesson-1-2-part-1) · [2. Work it out · Choose a Python library for reading a table, calculating a number or drawing a figure](#lesson-1-2-part-2) · [3. From the saved model to the browser](#lesson-1-2-part-3) · [Practice and answers](#lesson-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,7 +50,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 1.2 / Steps 1–3 · Choose a tool for a small table</strong></p>
 
 <a id="lesson-1-2-step-1"></a>
 
@@ -61,11 +68,13 @@ A library is reusable code. NumPy handles arrays of numbers, pandas and Polars h
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use labels to select named fields and positions for numerical operations. Check the names and order when moving from one representation to the other.
+
 Keep names attached while reading and filtering records. Extract an array for a numerical operation once you know what each position means. Plot the result when a pattern is easier to see than to read. A table lookup needs no model training.
 
 <a id="lesson-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 1.2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 1.2 / Steps 4–5 · Work it out · Choose a Python library for reading a table, calculating a number or drawing a figure</strong></p>
 
 <a id="lesson-1-2-step-4"></a>
 
@@ -83,6 +92,10 @@ The four calls have different IDs, two channels and four known outcomes. Averagi
 <a id="lesson-1-2-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** What should happen before drawing the email outcomes?
+
+**Worked reasoning.** Select the email rows from the table, extract the numerical outcomes, then plot them with labels.
 
 Select the target by name. Convert the four 0/1 strings into numbers, sum to 2 and divide by 4, giving 0.5. The script’s `values.mean()` reproduces this calculation. Keep the four call IDs nearby so that a later filter can be checked.
 
@@ -121,6 +134,8 @@ The expected terminal output is
 
 len counts the entries and prints 2 vans. sum adds their values and prints 7 parcels. Change the second count from 5 to 6. The number of vans stays 2 and the total becomes 8. If you type Sum with a capital S, Python reports an unknown name. Built-in names use the spelling shown here.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -128,9 +143,11 @@ len counts the entries and prints 2 vans. sum adds their values and prints 7 par
 | Line 1 · <code>counts</code> | <code>[2, 5]</code> |
 | Terminal · final line | <code>7</code> |
 
+</details>
+
 <a id="lesson-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 1.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 1.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-2-step-6"></a>
 
@@ -157,6 +174,8 @@ The server can read saved numbers without importing the entire training toolkit.
 [Check the shared-project answers](../shared-project-answers.md#answer-1-2)
 
 <a id="quiz-1-2"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -193,7 +212,9 @@ Run each section before continuing. This batch teaches array basics, table filte
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [put named values into a fixed numerical grid](01-numpy.md#read-an-array-by-row-and-column).
+**You’re ready to continue when you can choose a Python library for reading a table, calculating a number or drawing a figure** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.2.1 · NumPy](01-numpy.md#read-an-array-by-row-and-column). There you will write a channel as an ordered row of numerical indicators.
 
 <!-- learning-navigation: start 1.2 bottom -->
 

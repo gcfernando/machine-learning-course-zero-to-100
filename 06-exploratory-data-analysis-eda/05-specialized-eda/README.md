@@ -1,16 +1,23 @@
 <!-- node-id: 6.5; role: topic -->
 # Respect order, space and representation
+
+**By the end of this unit, you can choose an exploratory view that respects time or another structure in the data.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → 6.5 Specialized EDA
 
 **Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
 
+**Build on the parent lesson.** [6 · Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) introduces how to use a small exploratory summary to ask a specific question about the calls.
+
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Respect order, space and representation](#lesson-6-5-part-1) · [2. Respect order, space and representation](#lesson-6-5-part-2) · [3. Why can source row position be a poor substitute for calendar order?](#lesson-6-5-part-3) · [Practice and answers](#lesson-6-5-practice)
+[1. Respect order, space and representation](#lesson-6-5-part-1) · [2. Work it out · Choose an exploratory view that respects time or another structure in the data](#lesson-6-5-part-2) · [3. Model and app · Why can source row position be a poor substitute for calendar order?](#lesson-6-5-part-3) · [Practice and answers](#lesson-6-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-6-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 6.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 6.5 / Steps 1–3 · Respect order, space and representation</strong></p>
 
 <a id="lesson-6-5-step-1"></a>
 
@@ -59,11 +66,13 @@ Plot the twelve training item counts by submission date. The last large value is
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Order by event time for temporal questions. CSV order is useful for tracing ingestion but can group unrelated dates together.
 
 <a id="lesson-6-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 6.5 / Steps 4–5 · Respect order, space and representation</strong></p>
+<p class="lesson-band"><strong>Topic 6.5 / Steps 4–5 · Work it out · Choose an exploratory view that respects time or another structure in the data</strong></p>
 
 <a id="lesson-6-5-step-4"></a>
 
@@ -89,12 +98,20 @@ For time series, inspect missing timestamps, trend and seasonal cycles. Decompos
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two months have the same overall average. Use this case to choose an exploratory view that respects time or another structure in the data.
+
+**Worked reasoning.** Plot the observations in time order. Reversing a rising series preserves its average but changes the pattern.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 6.5.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>word frequencies {&#x27;fragile&#x27;: 4, &#x27;ordinary&#x27;: 8, &#x27;parcel&#x27;: 12}</code> |
 | Terminal · final line | <code>PCA shape (11, 1)</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -164,7 +181,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 6.5 / Steps 6–7 · Why can source row position be a poor substitute for calendar order?</strong></p>
+<p class="lesson-band"><strong>Topic 6.5 / Steps 6–7 · Model and app · Why can source row position be a poor substitute for calendar order?</strong></p>
 
 <a id="lesson-6-5-step-6"></a>
 
@@ -207,6 +224,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-6-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -235,7 +254,9 @@ You are ready when your output matches your hand calculation and your explanatio
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-5)
 
-**Continue.** [6.6 · Turn a profile into a reproducible question log](../06-eda-tooling/README.md#turn-a-profile-into-a-reproducible-question-log). Record an exploratory question, input version, operation and result so another learner can check the answer.
+**You’re ready to continue when you can choose an exploratory view that respects time or another structure in the data** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6.6 · EDA Tooling](../06-eda-tooling/README.md#turn-a-profile-into-a-reproducible-question-log). There you will choose a reproducible way to summarize and visualize a table.
 
 <!-- learning-navigation: start 6.5 bottom -->
 

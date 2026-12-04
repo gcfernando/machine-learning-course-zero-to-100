@@ -1,14 +1,21 @@
 <!-- node-id: 19.5; role: topic -->
 # Evaluation for Time Series
+
+**By the end of this unit, you can compare forecast errors at a common horizon and set of origins.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [19 Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) → 19.5 Evaluation for Time Series
+
+**Build on the parent lesson.** [19 · Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) introduces how to choose a time axis that matches what a forecast is meant to predict.
+
+**Before you start.** A forecast origin is the time when a prediction is made. Its horizon is how far ahead the answer lies. [Revisit 9.3.2 · Structure-Aware Methods](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Evaluation for Time Series](#lesson-19-5-part-1) · [2. Evaluation for Time Series](#lesson-19-5-part-2) · [3. Why compare forecasts at equal horizons?](#lesson-19-5-part-3) · [Practice and answers](#lesson-19-5-practice)
+[1. Evaluation for Time Series](#lesson-19-5-part-1) · [2. Work it out · Compare forecast errors at a common horizon and set of origins](#lesson-19-5-part-2) · [3. Model and app · Why compare forecasts at equal horizons?](#lesson-19-5-part-3) · [Practice and answers](#lesson-19-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-19-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 19.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 19.5 / Steps 1–3 · Evaluation for Time Series</strong></p>
 
 <a id="lesson-19-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Does the average error hide the forecast horizon?
+An error made one day ahead and one made a month ahead answer different questions. Does the average error hide the forecast horizon?
 
-Compare forecasts at equal horizons. In the worked program, start with <code>actual</code> at <code>[5, 8, 8]</code>. Follow that value to the result in step 5.
+Compare forecasts at equal horizons.
 
 <a id="lesson-19-5-step-2"></a>
 
@@ -55,11 +62,13 @@ Fixed-origin forecasts for the next three days are 5,6,7. Compare with actuals a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use time order to test a forecast. A later report may be useful for evaluation while still being unavailable at the original forecast time.
+
 Compare forecasts for the same origins, horizons and target units.
 
 <a id="lesson-19-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 19.5 / Steps 4–5 · Evaluation for Time Series</strong></p>
+<p class="lesson-band"><strong>Topic 19.5 / Steps 4–5 · Work it out · Compare forecast errors at a common horizon and set of origins</strong></p>
 
 <a id="lesson-19-5-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. When scaling errors, compute the naive er
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An error made one day ahead and one made a month ahead answer different questions. Use this case to compare forecast errors at a common horizon and set of origins.
+
+**Worked reasoning.** Pair forecasts made at the same origin for the same future time.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 19.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -92,6 +107,8 @@ Follow the input into the calculation. When scaling errors, compute the naive er
 | Line 1 · <code>actual</code> | <code>[5, 8, 8]</code> |
 | Line 2 · <code>errors</code> | <code>[0, 2, 1]</code> |
 | Terminal · final line | <code>1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -128,7 +145,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-19-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 19.5 / Steps 6–7 · Why compare forecasts at equal horizons?</strong></p>
+<p class="lesson-band"><strong>Topic 19.5 / Steps 6–7 · Model and app · Why compare forecasts at equal horizons?</strong></p>
 
 <a id="lesson-19-5-step-6"></a>
 
@@ -171,6 +188,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-19-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -197,7 +216,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-19-5)
 
-**Continue.** [19.6 · Time Series Anomaly Detection and Other Tasks](../06-time-series-anomaly-detection-and-other-tasks/README.md#time-series-anomaly-detection-and-other-tasks). An unusual daily count can mean a change in contact volume. Check operational causes before interpreting it as changing subscription behavior.
+**You’re ready to continue when you can compare forecast errors at a common horizon and set of origins** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19.6 · Time Series Anomaly Detection and Other Tasks](../06-time-series-anomaly-detection-and-other-tasks/README.md#time-series-anomaly-detection-and-other-tasks). There you will investigate a spike in a time series using the event and reporting dates.
 
 <!-- learning-navigation: start 19.5 bottom -->
 

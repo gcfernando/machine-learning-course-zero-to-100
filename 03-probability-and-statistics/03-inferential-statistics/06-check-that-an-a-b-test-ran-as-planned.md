@@ -1,14 +1,21 @@
 <!-- node-id: 3.3.6; role: section -->
 # Find where experiment records disappear
+
+**By the end of this unit, you can trace an experiment from assignment through logging to observed outcomes.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.3 Inferential Statistics](README.md#infer-from-a-sample) → 3.3.6 Check That an A/B Test Ran as Planned
+
+**Build on the parent lesson.** [3.3 · Inferential Statistics](README.md#infer-from-a-sample) introduces how to explain what uncertainty remains when a population rate is estimated from a sample.
+
+**Before you start.** An estimate uses a sample to describe an unknown quantity. It would often change if you drew a new sample. [Revisit 3.1 · Probability Theory](../01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Find where experiment records disappear](#lesson-3-3-6-part-1) · [2. Find where experiment records disappear](#lesson-3-3-6-part-2) · [3. Can 384 accepted rows establish that every eligible customer entered an experiment?](#lesson-3-3-6-part-3) · [Practice and answers](#lesson-3-3-6-practice)
+[1. Find where experiment records disappear](#lesson-3-3-6-part-1) · [2. Work it out · Trace an experiment from assignment through logging to observed outcomes](#lesson-3-3-6-part-2) · [3. Model and app · Can 384 accepted rows establish that every eligible customer entered an experiment?](#lesson-3-3-6-part-3) · [Practice and answers](#lesson-3-3-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,7 +40,7 @@
 
 <a id="lesson-3-3-6-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.3.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.3.6 / Steps 1–3 · Find where experiment records disappear</strong></p>
 
 <a id="lesson-3-3-6-step-1"></a>
 
@@ -55,11 +62,13 @@ A planned equal split of 1,000 assignments gives an expectation of 500 in each a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sampling argument for uncertainty. If a group had no chance to enter the data, collecting representative records may matter more than a narrower interval.
+
 Audit assignment, exposure and observation separately whenever records can disappear between stages of an experiment.
 
 <a id="lesson-3-3-6-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.3.6 / Steps 4–5 · Find where experiment records disappear</strong></p>
+<p class="lesson-band"><strong>Section 3.3.6 / Steps 4–5 · Work it out · Trace an experiment from assignment through logging to observed outcomes</strong></p>
 
 <a id="lesson-3-3-6-step-4"></a>
 
@@ -84,12 +93,20 @@ The first event appears twice with the same ID. The last two records violate dif
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose ten people are assigned and nine requests appear. Use this case to trace an experiment from assignment through logging to observed outcomes.
+
+**Worked reasoning.** Check the missing request before computing any outcome rate. Assignment and an observed response count different events.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.3.6.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>0.0 0 0</code> |
 | Terminal · final line | <code>0.0 0 100</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-3-6-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.3.6 / Steps 6–7 · Can 384 accepted rows establish that every eligible customer entered an experiment?</strong></p>
+<p class="lesson-band"><strong>Section 3.3.6 / Steps 6–7 · Model and app · Can 384 accepted rows establish that every eligible customer entered an experiment?</strong></p>
 
 <a id="lesson-3-3-6-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-3-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -208,7 +227,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-3-6)
 
-**Continue.** [3.4 · Update an uncertain success rate](../04-bayesian-statistics/README.md#update-an-uncertain-success-rate). A prior expresses uncertainty before labels arrive. Updating a beta prior gives a transparent miniature for a binary rate.
+**You’re ready to continue when you can trace an experiment from assignment through logging to observed outcomes** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.4 · Bayesian Statistics](../04-bayesian-statistics/README.md#update-an-uncertain-success-rate). There you will update a simple prior distribution with binary observations.
 
 <!-- learning-navigation: start 3.3.6 bottom -->
 

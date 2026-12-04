@@ -1,14 +1,21 @@
 <!-- node-id: 7.3.2; role: section -->
 # Constrain a spelling repair
+
+**By the end of this unit, you can correct a known spelling variant while preserving evidence for unfamiliar values.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.3 Fixing Inconsistent Data](README.md#normalize-units-before-comparing-values) → 7.3.2 Fixing Typos and Spelling Variations
+
+**Build on the parent lesson.** [7.3 · Fixing Inconsistent Data](README.md#normalize-units-before-comparing-values) introduces how to standardize representations without changing what the original values mean.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Constrain a spelling repair](#lesson-7-3-2-part-1) · [2. Constrain a spelling repair](#lesson-7-3-2-part-2) · [3. Should a new channel named post be silently rewritten as phone?](#lesson-7-3-2-part-3) · [Practice and answers](#lesson-7-3-2-practice)
+[1. Constrain a spelling repair](#lesson-7-3-2-part-1) · [2. Work it out · Correct a known spelling variant while preserving evidence for unfamiliar values](#lesson-7-3-2-part-2) · [3. Model and app · Should a new channel named post be silently rewritten as phone?](#lesson-7-3-2-part-3) · [Practice and answers](#lesson-7-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-7-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.3.2 / Steps 1–3 · Constrain a spelling repair</strong></p>
 
 <a id="lesson-7-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Should a new channel named post be silently rewritten as phone?
+A documented alias can be mapped to its standard channel. Should a new channel named post be silently rewritten as phone?
 
-Normalize spelling only under an explicit dictionary. In the worked program, start with <code>aliases</code> at <code>{&#x27;std&#x27;: &#x27;standard&#x27;, &#x27;standard&#x27;: &#x27;standard&#x27;}</code>. Follow that value to the result in step 5.
+Normalize spelling only under an explicit dictionary.
 
 <a id="lesson-7-3-2-step-2"></a>
 
@@ -55,11 +62,13 @@ An approved mapping connects STD and standard to the same service. An unfamiliar
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Correct a spelling only with a documented mapping. Record an unfamiliar value when several interpretations are plausible.
 
 <a id="lesson-7-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.3.2 / Steps 4–5 · Constrain a spelling repair</strong></p>
+<p class="lesson-band"><strong>Section 7.3.2 / Steps 4–5 · Work it out · Correct a known spelling variant while preserving evidence for unfamiliar values</strong></p>
 
 <a id="lesson-7-3-2-step-4"></a>
 
@@ -78,12 +87,20 @@ The two recorded names identify categories. The letters in their names imply nei
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A documented alias can be mapped to its standard channel. Use this case to correct a known spelling variant while preserving evidence for unfamiliar values.
+
+**Worked reasoning.** An unfamiliar word needs a separate rule or review. A guess could silently combine two real categories.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>aliases</code> | <code>{&#x27;std&#x27;: &#x27;standard&#x27;, &#x27;standard&#x27;: &#x27;standard&#x27;}</code> |
 | Terminal · final line | <code>standrd review</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -124,7 +141,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.3.2 / Steps 6–7 · Should a new channel named post be silently rewritten as phone?</strong></p>
+<p class="lesson-band"><strong>Section 7.3.2 / Steps 6–7 · Model and app · Should a new channel named post be silently rewritten as phone?</strong></p>
 
 <a id="lesson-7-3-2-step-6"></a>
 
@@ -167,6 +184,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-7-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-3-2)
 
-**Continue.** [7.3.3 · Check values together](03-validating-data.md#check-values-together). Check relationships between fields as well as each field’s type.
+**You’re ready to continue when you can correct a known spelling variant while preserving evidence for unfamiliar values** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.3.3 · Validating Data](03-validating-data.md#check-values-together). There you will use field validation to distinguish permitted unknowns from impossible inputs.
 
 <!-- learning-navigation: start 7.3.2 bottom -->
 

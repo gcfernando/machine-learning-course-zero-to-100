@@ -1,16 +1,23 @@
 <!-- node-id: 29.2.4; role: section -->
 # Recover a complete simulated worker checkpoint
+
+**By the end of this unit, you can identify the state needed to resume distributed training consistently.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [29 Distributed and Scalable Machine Learning](../README.md#distributed-and-scalable-machine-learning) → [29.2 Distributed Training](README.md#synchronize-one-declared-training-objective) → 29.2.4 Measure Scaling and Recover a Checkpoint
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [29.2 · Distributed Training](README.md#synchronize-one-declared-training-objective) introduces how to calculate a global average update from unequal worker batches.
+
+**Before you start.** A worker handles part of a computation. A batch groups several records. A mean is a total divided by a count. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Recover a complete simulated worker checkpoint](#lesson-29-2-4-part-1) · [2. Recover a complete simulated worker checkpoint](#lesson-29-2-4-part-2) · [3. Why is an inference artifact insufficient for exact training recovery?](#lesson-29-2-4-part-3) · [Practice and answers](#lesson-29-2-4-practice)
+[1. Recover a complete simulated worker checkpoint](#lesson-29-2-4-part-1) · [2. Work it out · Identify the state needed to resume distributed training consistently](#lesson-29-2-4-part-2) · [3. Model and app · Why is an inference artifact insufficient for exact training recovery?](#lesson-29-2-4-part-3) · [Practice and answers](#lesson-29-2-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-29-2-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 29.2.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 29.2.4 / Steps 1–3 · Recover a complete simulated worker checkpoint</strong></p>
 
 <a id="lesson-29-2-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What state is needed to continue exactly?
+At an interruption record parameters, optimizer state, progress through the data and relevant random state. What state is needed to continue exactly?
 
-Recover parameters together with progress and optimizer state when resuming training. In the worked program, start with <code>weight</code> at <code>1</code>. Follow that value to the result in step 5.
+Recover parameters together with progress and optimizer state when resuming training.
 
 <a id="lesson-29-2-4-step-2"></a>
 
@@ -59,11 +66,13 @@ The tiny local simulation uses two known gradients and a JSON-compatible complet
 
 ## 3. When and where to use it
 
+**Choose the situation.** Distribute work when one process is insufficient. Verify against a small single-process calculation before interpreting speed or cost gains.
+
 Save enough optimizer, worker and data-position state to reproduce the next update after a restart.
 
 <a id="lesson-29-2-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 29.2.4 / Steps 4–5 · Recover a complete simulated worker checkpoint</strong></p>
+<p class="lesson-band"><strong>Section 29.2.4 / Steps 4–5 · Work it out · Identify the state needed to resume distributed training consistently</strong></p>
 
 <a id="lesson-29-2-4-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** At an interruption record parameters, optimizer state, progress through the data and relevant random state. Use this case to identify the state needed to resume distributed training consistently.
+
+**Worked reasoning.** Restoring only the weights can produce a different next update.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 29.2.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 4 · <code>rate</code> | <code>0.1</code> |
 | Line 12 · <code>continuous</code> | <code>0.5</code> |
 | Terminal · final line | <code>0.5 0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-29-2-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 29.2.4 / Steps 6–7 · Why is an inference artifact insufficient for exact training recovery?</strong></p>
+<p class="lesson-band"><strong>Section 29.2.4 / Steps 6–7 · Model and app · Why is an inference artifact insufficient for exact training recovery?</strong></p>
 
 <a id="lesson-29-2-4-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-29-2-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-29-2-4)
 
-**Continue.** [29.3 · Scale inference under a measured latency contract](../03-inference/README.md#scale-inference-under-a-measured-latency-contract). Preserve event order under concurrent serving and measure latency for individual requests as well as total work.
+**You’re ready to continue when you can identify the state needed to resume distributed training consistently** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [29.3 · Scaling Inference](../03-inference/README.md#scale-inference-under-a-measured-latency-contract). There you will distinguish batch throughput from a caller’s waiting time.
 
 <!-- learning-navigation: start 29.2.4 bottom -->
 

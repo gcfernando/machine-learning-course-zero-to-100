@@ -1,16 +1,23 @@
 <!-- node-id: 13.1.2; role: section -->
 # Compare classical label-sharing methods
+
+**By the end of this unit, you can recognize uncertainty when nearby labeled observations disagree.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [13 Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) → [13.1 Semi-Supervised Learning](README.md#learn-with-a-small-labeled-subset) → 13.1.2 Classical Methods
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [13.1 · Semi-Supervised Learning](README.md#learn-with-a-small-labeled-subset) introduces how to distinguish a guessed training label from a verified outcome.
+
+**Before you start.** A verified label is an observed answer. A pseudo-label is a guess offered as training information. [Revisit 10 · Supervised Learning](../../10-supervised-learning/README.md#supervised-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare classical label-sharing methods](#lesson-13-1-2-part-1) · [2. Compare classical label-sharing methods](#lesson-13-1-2-part-2) · [3. How should you distinguish a propagated label from an observed one?](#lesson-13-1-2-part-3) · [Practice and answers](#lesson-13-1-2-practice)
+[1. Compare classical label-sharing methods](#lesson-13-1-2-part-1) · [2. Work it out · Recognize uncertainty when nearby labeled observations disagree](#lesson-13-1-2-part-2) · [3. Model and app · How should you distinguish a propagated label from an observed one?](#lesson-13-1-2-part-3) · [Practice and answers](#lesson-13-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-13-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 13.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 13.1.2 / Steps 1–3 · Compare classical label-sharing methods</strong></p>
 
 <a id="lesson-13-1-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which predictions should become training labels?
+One equally close neighbor says yes and another says no. Which predictions should become training labels?
 
-A neighbor's confidence may propose a provisional label. In the worked program, start with <code>probabilities</code> at <code>[[0.95, 0.05], [0.6, 0.4], [0.1, 0.9]]</code>. Follow that value to the result in step 5.
+A neighbor's confidence may propose a provisional label.
 
 <a id="lesson-13-1-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Label propagation diffuses labels through a similarity graph. Label spreading ad
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use extra input-only examples when their relationship to the labeled task is defensible. Keep genuine held-out answers for judging the result.
+
 Use propagation or related methods when the similarity structure is defensible and uncertainty can be audited.
 
 <a id="lesson-13-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 13.1.2 / Steps 4–5 · Compare classical label-sharing methods</strong></p>
+<p class="lesson-band"><strong>Section 13.1.2 / Steps 4–5 · Work it out · Recognize uncertainty when nearby labeled observations disagree</strong></p>
 
 <a id="lesson-13-1-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** One equally close neighbor says yes and another says no. Use this case to recognize uncertainty when nearby labeled observations disagree.
+
+**Worked reasoning.** The neighborhood provides conflicting evidence. Preserve that uncertainty instead of treating either as verified.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 13.1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>threshold</code> | <code>0.9</code> |
 | Line 3 · <code>selected</code> | <code>[[0, 0], [2, 1]]</code> |
 | Terminal · final line | <code>[(0, 0), (2, 1)]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -144,7 +161,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-13-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 13.1.2 / Steps 6–7 · How should you distinguish a propagated label from an observed one?</strong></p>
+<p class="lesson-band"><strong>Section 13.1.2 / Steps 6–7 · Model and app · How should you distinguish a propagated label from an observed one?</strong></p>
 
 <a id="lesson-13-1-2-step-6"></a>
 
@@ -187,6 +204,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-13-1-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -216,7 +235,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-13-1-2)
 
-**Continue.** [13.1.3 · Use consistency without inventing target evidence](03-use-consistency-without-inventing-target-evidence.md#use-consistency-without-inventing-target-evidence). A transformation that swaps email for phone may change meaning. Consistency training needs a transformation that preserves the target.
+**You’re ready to continue when you can recognize uncertainty when nearby labeled observations disagree** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [13.1.3 · Modern Deep Semi-Supervised Methods](03-use-consistency-without-inventing-target-evidence.md#use-consistency-without-inventing-target-evidence). There you will judge whether an input change should preserve a guessed label.
 
 <!-- learning-navigation: start 13.1.2 bottom -->
 

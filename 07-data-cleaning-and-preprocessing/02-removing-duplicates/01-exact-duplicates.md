@@ -1,14 +1,21 @@
 <!-- node-id: 7.2.1; role: section -->
 # Prove replay safety
+
+**By the end of this unit, you can remove one replay of an event while retaining distinct opportunities.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.2 Removing Duplicates](README.md#define-one-observation-before-deduplicating) → 7.2.1 Exact Duplicates
+
+**Build on the parent lesson.** [7.2 · Removing Duplicates](README.md#define-one-observation-before-deduplicating) introduces how to decide whether two similar records represent one event or two.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Prove replay safety](#lesson-7-2-1-part-1) · [2. Prove replay safety](#lesson-7-2-1-part-2) · [3. What would happen if an exact replay entered training twice?](#lesson-7-2-1-part-3) · [Practice and answers](#lesson-7-2-1-practice)
+[1. Prove replay safety](#lesson-7-2-1-part-1) · [2. Work it out · Remove one replay of an event while retaining distinct opportunities](#lesson-7-2-1-part-2) · [3. Model and app · What would happen if an exact replay entered training twice?](#lesson-7-2-1-part-3) · [Practice and answers](#lesson-7-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,7 +40,7 @@
 
 <a id="lesson-7-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.2.1 / Steps 1–3 · Prove replay safety</strong></p>
 
 <a id="lesson-7-2-1-step-1"></a>
 
@@ -55,11 +62,13 @@ An importer tracks event ID and payload. The same record can arrive twice after 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Test replay safety when a source can resend a file or retry a delivery.
 
 <a id="lesson-7-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.2.1 / Steps 4–5 · Prove replay safety</strong></p>
+<p class="lesson-band"><strong>Section 7.2.1 / Steps 4–5 · Work it out · Remove one replay of an event while retaining distinct opportunities</strong></p>
 
 <a id="lesson-7-2-1-step-4"></a>
 
@@ -84,12 +93,20 @@ The first event appears twice with the same ID. The last two records violate dif
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Copy a call row without changing its event ID or contents. Use this case to remove one replay of an event while retaining distinct opportunities.
+
+**Worked reasoning.** Counting both deliveries would count one opportunity twice. Keep one accepted event and record the replay.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.2.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>[(&#x27;P1&#x27;, 2), (&#x27;P2&#x27;, 2)]</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.2.1 / Steps 6–7 · What would happen if an exact replay entered training twice?</strong></p>
+<p class="lesson-band"><strong>Section 7.2.1 / Steps 6–7 · Model and app · What would happen if an exact replay entered training twice?</strong></p>
 
 <a id="lesson-7-2-1-step-6"></a>
 
@@ -174,6 +191,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-2-1)
 
-**Continue.** [7.2.2 · Use a similarity match as a review candidate](02-near-duplicates.md#use-a-similarity-match-as-a-review-candidate). Use near matches as candidates for human review when identities are uncertain.
+**You’re ready to continue when you can remove one replay of an event while retaining distinct opportunities** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.2.2 · Near-Duplicates](02-near-duplicates.md#use-a-similarity-match-as-a-review-candidate). There you will investigate a possible near-duplicate before combining records.
 
 <!-- learning-navigation: start 7.2.1 bottom -->
 

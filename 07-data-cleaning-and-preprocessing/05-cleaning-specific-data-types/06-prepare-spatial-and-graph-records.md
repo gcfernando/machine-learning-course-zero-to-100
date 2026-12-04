@@ -1,14 +1,21 @@
 <!-- node-id: 7.5.6; role: section -->
 # Validate coordinates and links
+
+**By the end of this unit, you can verify that a linked observation belongs to the intended event and is valid for its type.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.5 Cleaning Specific Data Types](README.md#give-each-field-a-contract) → 7.5.6 Prepare Spatial and Graph Records
+
+**Build on the parent lesson.** [7.5 · Cleaning Specific Data Types](README.md#give-each-field-a-contract) introduces how to write a validation rule appropriate to a field’s data type.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Validate coordinates and links](#lesson-7-5-6-part-1) · [2. Validate coordinates and links](#lesson-7-5-6-part-2) · [3. Can a customer index be interpreted as a map coordinate?](#lesson-7-5-6-part-3) · [Practice and answers](#lesson-7-5-6-practice)
+[1. Validate coordinates and links](#lesson-7-5-6-part-1) · [2. Work it out · Verify that a linked observation belongs to the intended event and is valid for its type](#lesson-7-5-6-part-2) · [3. Model and app · Can a customer index be interpreted as a map coordinate?](#lesson-7-5-6-part-3) · [Practice and answers](#lesson-7-5-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-7-5-6-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.5.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.5.6 / Steps 1–3 · Validate coordinates and links</strong></p>
 
 <a id="lesson-7-5-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a customer index be interpreted as a map coordinate?
+A file opens successfully but names another call. Can a customer index be interpreted as a map coordinate?
 
-Require coordinate conventions and link endpoints before treating a record as spatial or relational data. In the worked program, start with <code>places</code> at <code>{&#x27;A&#x27;: [51, 10], &#x27;B&#x27;: [92, 11]}</code>. Follow that value to the result in step 5.
+Require coordinate conventions and link endpoints before treating a record as spatial or relational data.
 
 <a id="lesson-7-5-6-step-2"></a>
 
@@ -55,11 +62,13 @@ A latitude in degrees is between −90 and 90. A longitude is between −180 and
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Verify source, coordinates and referential identity wherever a row points to another record or asset.
 
 <a id="lesson-7-5-6-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.5.6 / Steps 4–5 · Validate coordinates and links</strong></p>
+<p class="lesson-band"><strong>Section 7.5.6 / Steps 4–5 · Work it out · Verify that a linked observation belongs to the intended event and is valid for its type</strong></p>
 
 <a id="lesson-7-5-6-step-4"></a>
 
@@ -78,12 +87,20 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A file opens successfully but names another call. Use this case to verify that a linked observation belongs to the intended event and is valid for its type.
+
+**Worked reasoning.** The link works technically, yet the record cannot be attached to this event. Check identity as well as file format.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.5.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>places</code> | <code>{&#x27;A&#x27;: [51, 10], &#x27;B&#x27;: [92, 11]}</code> |
 | Terminal · final line | <code>False</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-5-6-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.5.6 / Steps 6–7 · Can a customer index be interpreted as a map coordinate?</strong></p>
+<p class="lesson-band"><strong>Section 7.5.6 / Steps 6–7 · Model and app · Can a customer index be interpreted as a map coordinate?</strong></p>
 
 <a id="lesson-7-5-6-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-5-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-5-6)
 
-**Continue.** [7.6 · Count the rare class before resampling](../06-handling-imbalanced-data/README.md#count-the-rare-class-before-resampling). Count positives in the training cohort before altering class proportions.
+**You’re ready to continue when you can verify that a linked observation belongs to the intended event and is valid for its type** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.6 · Handling Imbalanced Data](../06-handling-imbalanced-data/README.md#count-the-rare-class-before-resampling). There you will change the class balance of training data without altering the final evaluation group.
 
 <!-- learning-navigation: start 7.5.6 bottom -->
 

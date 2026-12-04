@@ -1,5 +1,8 @@
 <!-- node-id: 15; role: chapter -->
 # Model Evaluation, Selection, and Comparison
+
+**By the end of this unit, you can choose a measure that evaluates the part of a prediction system you care about.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -19,11 +22,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A score is a numerical prediction. A threshold turns it into an action. A metric summarizes a specified kind of success or error. [Revisit 10.1 · Baselines](../10-supervised-learning/01-baselines/README.md#regression-baseline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Model Evaluation, Selection, and Comparison](#lesson-15-part-1) · [2. Model Evaluation, Selection, and Comparison](#lesson-15-part-2) · [3. Can two policies agree on every action and have different probability accuracy?](#lesson-15-part-3) · [Practice and answers](#lesson-15-practice)
+[1. Model Evaluation, Selection, and Comparison](#lesson-15-part-1) · [2. Work it out · Choose a measure that evaluates the part of a prediction system you care about](#lesson-15-part-2) · [3. Model and app · Can two policies agree on every action and have different probability accuracy?](#lesson-15-part-3) · [Practice and answers](#lesson-15-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -47,7 +52,7 @@
 
 <a id="lesson-15-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 15 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 15 / Steps 1–3 · Model Evaluation, Selection, and Comparison</strong></p>
 
 <a id="lesson-15-step-1"></a>
 
@@ -105,6 +110,8 @@ scikit-learn 1.6.1, [model evaluation](https://scikit-learn.org/1.6/modules/mode
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a metric for the specific probability, decision or user outcome being assessed. A single number rarely measures all three.
+
 Evaluate probability quality and downstream actions separately when both appear in the client.
 
 Compare probability accuracy and contact decisions separately.
@@ -113,7 +120,7 @@ Fit the constant and the logistic model using the same allowed training informat
 
 <a id="lesson-15-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 15 / Steps 4–5 · Model Evaluation, Selection, and Comparison</strong></p>
+<p class="lesson-band"><strong>Chapter 15 / Steps 4–5 · Work it out · Choose a measure that evaluates the part of a prediction system you care about</strong></p>
 
 <a id="lesson-15-step-4"></a>
 
@@ -133,6 +140,10 @@ The outcome can vary at the same inputs. A simple benchmark makes measurable wha
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two models can recommend contact for everyone while assigning different chances. Use this case to choose a measure that evaluates the part of a prediction system you care about.
+
+**Worked reasoning.** Identical actions then give identical action counts, even when the probabilities differ in quality.
+
 **Work it through on paper.** For an illustrative observed subscription, their squared probability errors are 0.64 and 0.04. A decision count can hide this difference. Keep the probability measure and the action measure separate.
 
 **Manual calculation or check.** Estimate the constant from training alone: 28/96 ≈ 0.291667. For each later call square the difference between the estimate and its zero-or-one outcome, then average the 96 errors. The model scores 0.215159 and the constant 0.210938.
@@ -149,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 15 / Steps 6–7 · Can two policies agree on every action and have different probability accuracy?</strong></p>
+<p class="lesson-band"><strong>Chapter 15 / Steps 6–7 · Model and app · Can two policies agree on every action and have different probability accuracy?</strong></p>
 
 <a id="lesson-15-step-6"></a>
 
@@ -202,7 +213,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-15)
 
-**Continue.** [15.1 · Classification Metrics](01-classification-metrics/README.md#classification-metrics). Count true and false outcomes for the chosen contact action. Record the 0.1 threshold next to every action-based metric.
+**You’re ready to continue when you can choose a measure that evaluates the part of a prediction system you care about** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.1 · Classification Metrics](01-classification-metrics/README.md#classification-metrics). There you will derive true and false decisions by crossing actions with observed outcomes.
 
 <!-- learning-navigation: start 15 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 24.4.3; role: section -->
 # Actor–Critic Methods
+
+**By the end of this unit, you can distinguish the actor’s choice from the critic’s assessment.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → [24.4 Model-Free Methods](README.md#model-free-methods) → 24.4.3 Actor–Critic Methods
+
+**Build on the parent lesson.** [24.4 · Model-Free Methods](README.md#model-free-methods) introduces how to update an action estimate from an observed transition.
+
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Actor–Critic Methods](#lesson-24-4-3-part-1) · [2. Actor–Critic Methods](#lesson-24-4-3-part-2) · [3. Which two roles need distinct training evidence in an actor–critic model?](#lesson-24-4-3-part-3) · [Practice and answers](#lesson-24-4-3-practice)
+[1. Actor–Critic Methods](#lesson-24-4-3-part-1) · [2. Work it out · Distinguish the actor’s choice from the critic’s assessment](#lesson-24-4-3-part-2) · [3. Model and app · Which two roles need distinct training evidence in an actor–critic model?](#lesson-24-4-3-part-3) · [Practice and answers](#lesson-24-4-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-24-4-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 24.4.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 24.4.3 / Steps 1–3 · Actor–Critic Methods</strong></p>
 
 <a id="lesson-24-4-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does the critic tell the actor?
+In a toy contact decision the actor selects an action. What does the critic tell the actor?
 
-An actor proposes an action while a critic estimates its return. In the worked program, start with <code>reward</code> at <code>2</code>. Follow that value to the result in step 5.
+An actor proposes an action while a critic estimates its return.
 
 <a id="lesson-24-4-3-step-2"></a>
 
@@ -55,11 +62,13 @@ A critic estimates state value. A one-step temporal-difference residual compares
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Use a critic to estimate value when a policy update needs a less variable advantage signal.
 
 <a id="lesson-24-4-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 24.4.3 / Steps 4–5 · Actor–Critic Methods</strong></p>
+<p class="lesson-band"><strong>Section 24.4.3 / Steps 4–5 · Work it out · Distinguish the actor’s choice from the critic’s assessment</strong></p>
 
 <a id="lesson-24-4-3-step-4"></a>
 
@@ -90,6 +99,12 @@ Follow the input into the calculation. A zero residual on this transition says t
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** In a toy contact decision the actor selects an action. Use this case to distinguish the actor’s choice from the critic’s assessment.
+
+**Worked reasoning.** The critic estimates how promising the state or action is. Its assessment provides a learning signal to the actor.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 24.4.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Follow the input into the calculation. A zero residual on this transition says t
 | Line 2 · <code>current</code> | <code>2</code> |
 | Line 3 · <code>next_value</code> | <code>2</code> |
 | Terminal · final line | <code>1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -141,7 +158,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-4-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 24.4.3 / Steps 6–7 · Which two roles need distinct training evidence in an actor–critic model?</strong></p>
+<p class="lesson-band"><strong>Section 24.4.3 / Steps 6–7 · Model and app · Which two roles need distinct training evidence in an actor–critic model?</strong></p>
 
 <a id="lesson-24-4-3-step-6"></a>
 
@@ -184,6 +201,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-24-4-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -210,7 +229,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-4-3)
 
-**Continue.** [24.4.4 · Verify a Tabular RL Experiment](04-verify-a-tabular-rl-experiment.md#verify-a-tabular-rl-experiment). Separate random seeds, training episodes and evaluation episodes in the miniature. Repeated customer calls illustrate why held-out identity also matters.
+**You’re ready to continue when you can distinguish the actor’s choice from the critic’s assessment** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [24.4.4 · Verify a Tabular RL Experiment](04-verify-a-tabular-rl-experiment.md#verify-a-tabular-rl-experiment). There you will separate checking an update rule from assessing a learned policy.
 
 <!-- learning-navigation: start 24.4.3 bottom -->
 

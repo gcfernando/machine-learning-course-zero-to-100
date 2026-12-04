@@ -1,16 +1,23 @@
 <!-- node-id: 20.1; role: topic -->
 # Preserve text meaning before normalizing it
+
+**By the end of this unit, you can check whether a text-cleaning choice preserves meaning.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.1 Text Preprocessing
 
 **Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
 
+**Build on the parent lesson.** [20 · Natural Language Processing (NLP)](../README.md#natural-language-processing) introduces how to identify the text and target needed for a genuine language task.
+
+**Before you start.** A document is one text example. A token is one piece a language program reads. In the shared call table, email is a category name rather than a message. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Preserve text meaning before normalizing it](#lesson-20-1-part-1) · [2. Preserve text meaning before normalizing it](#lesson-20-1-part-2) · [3. When can text normalization discard useful information?](#lesson-20-1-part-3) · [Practice and answers](#lesson-20-1-practice)
+[1. Preserve text meaning before normalizing it](#lesson-20-1-part-1) · [2. Work it out · Check whether a text-cleaning choice preserves meaning](#lesson-20-1-part-2) · [3. Model and app · When can text normalization discard useful information?](#lesson-20-1-part-3) · [Practice and answers](#lesson-20-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-20-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 20.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 20.1 / Steps 1–3 · Preserve text meaning before normalizing it</strong></p>
 
 <a id="lesson-20-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What counts as the same visible word?
+Read “will subscribe” and “will not subscribe” aloud. What counts as the same visible word?
 
-Lowercasing can be sensible for declared channel names. In the worked program, start with <code>query</code> at <code>&#x27;Café parcel 12!&#x27;</code>. Follow that value to the result in step 5.
+Lowercasing can be sensible for declared channel names.
 
 <a id="lesson-20-1-step-2"></a>
 
@@ -61,11 +68,13 @@ Word, character and subword tokenizers define different units. BPE merges freque
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a text method on actual language observations. When only channel and count are available, the tabular model is the appropriate comparison.
+
 Normalize only distinctions that can be discarded for the task. Test negation and case-sensitive terms.
 
 <a id="lesson-20-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 20.1 / Steps 4–5 · Preserve text meaning before normalizing it</strong></p>
+<p class="lesson-band"><strong>Topic 20.1 / Steps 4–5 · Work it out · Check whether a text-cleaning choice preserves meaning</strong></p>
 
 <a id="lesson-20-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Read “will subscribe” and “will not subscribe” aloud. Use this case to check whether a text-cleaning choice preserves meaning.
+
+**Worked reasoning.** Dropping “not” would make their remaining words identical and erase a critical difference.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 20.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>normalized</code> | <code>&#x27;café parcel 12!&#x27;</code> |
 | Line 4 · <code>tokens</code> | <code>[&#x27;café&#x27;, &#x27;parcel&#x27;, &#x27;12&#x27;]</code> |
 | Terminal · final line | <code>16 15</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -153,7 +170,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-20-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 20.1 / Steps 6–7 · When can text normalization discard useful information?</strong></p>
+<p class="lesson-band"><strong>Topic 20.1 / Steps 6–7 · Model and app · When can text normalization discard useful information?</strong></p>
 
 <a id="lesson-20-1-step-6"></a>
 
@@ -196,6 +213,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-20-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -225,7 +244,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-1)
 
-**Continue.** [20.2 · Fit a vocabulary on training documents](../02-text-representation/README.md#fit-a-vocabulary-on-training-documents). A vocabulary learned from all dates can include future words. Fit it on training text, just as this project freezes its training channel list.
+**You’re ready to continue when you can check whether a text-cleaning choice preserves meaning** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [20.2 · Text Representation](../02-text-representation/README.md#fit-a-vocabulary-on-training-documents). There you will build a text vocabulary without learning from held-out messages.
 
 <!-- learning-navigation: start 20.1 bottom -->
 

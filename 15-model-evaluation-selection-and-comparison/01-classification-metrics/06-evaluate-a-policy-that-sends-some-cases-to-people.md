@@ -1,14 +1,21 @@
 <!-- node-id: 15.1.6; role: section -->
 # Evaluate a Policy That Sends Some Cases to People
+
+**By the end of this unit, you can calculate the share of cases automated and the share sent to a person.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.1 Classification Metrics](README.md#classification-metrics) → 15.1.6 Evaluate a Policy That Sends Some Cases to People
+
+**Build on the parent lesson.** [15.1 · Classification Metrics](README.md#classification-metrics) introduces how to derive true and false decisions by crossing actions with observed outcomes.
+
+**Before you start.** A positive case has the target event. A positive prediction is the model or policy saying yes. These two groups can contain different calls. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Evaluate a Policy That Sends Some Cases to People](#lesson-15-1-6-part-1) · [2. Evaluate a Policy That Sends Some Cases to People](#lesson-15-1-6-part-2) · [3. What would the app need to represent a human-review action?](#lesson-15-1-6-part-3) · [Practice and answers](#lesson-15-1-6-practice)
+[1. Evaluate a Policy That Sends Some Cases to People](#lesson-15-1-6-part-1) · [2. Work it out · Calculate the share of cases automated and the share sent to a person](#lesson-15-1-6-part-2) · [3. Model and app · What would the app need to represent a human-review action?](#lesson-15-1-6-part-3) · [Practice and answers](#lesson-15-1-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-1-6-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.1.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.1.6 / Steps 1–3 · Evaluate a Policy That Sends Some Cases to People</strong></p>
 
 <a id="lesson-15-1-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How should an unresolved review enter the report?
+If two of ten cases go to review, review rate is two tenths. How should an unresolved review enter the report?
 
-A human-review policy would need a review action, capacity and cost. In the worked program, start with <code>resolved_reviews</code> at <code>3</code>. Follow that value to the result in step 5.
+A human-review policy would need a review action, capacity and cost.
 
 <a id="lesson-15-1-6-step-2"></a>
 
@@ -55,11 +62,13 @@ Twelve decisions include eight automated and four queued. One automated decision
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with the cases your denominator describes. Change the metric when the decision question changes.
+
 Evaluate escalation policies with coverage and reviewer cost as well as accuracy on automated cases.
 
 <a id="lesson-15-1-6-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.1.6 / Steps 4–5 · Evaluate a Policy That Sends Some Cases to People</strong></p>
+<p class="lesson-band"><strong>Section 15.1.6 / Steps 4–5 · Work it out · Calculate the share of cases automated and the share sent to a person</strong></p>
 
 <a id="lesson-15-1-6-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. These cases fix known errors at two while
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If two of ten cases go to review, review rate is two tenths. Use this case to calculate the share of cases automated and the share sent to a person.
+
+**Worked reasoning.** The other eight tenths are automated. State which cases contribute to any reported error.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.1.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. These cases fix known errors at two while
 | Line 2 · <code>automated</code> | <code>8</code> |
 | Line 3 · <code>resolved</code> | <code>11</code> |
 | Terminal · final line | <code>11 1 0.182</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -129,7 +146,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-1-6-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.1.6 / Steps 6–7 · What would the app need to represent a human-review action?</strong></p>
+<p class="lesson-band"><strong>Section 15.1.6 / Steps 6–7 · Model and app · What would the app need to represent a human-review action?</strong></p>
 
 <a id="lesson-15-1-6-step-6"></a>
 
@@ -172,6 +189,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-1-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -198,7 +217,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-1-6)
 
-**Continue.** [15.2 · Regression Metrics](../02-regression-metrics/README.md#regression-metrics). Work one numerical residual by hand. For binary events the squared residual measures probability error even though the outcome is zero or one.
+**You’re ready to continue when you can calculate the share of cases automated and the share sent to a person** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.2 · Regression Metrics](../02-regression-metrics/README.md#regression-metrics). There you will calculate absolute and squared errors with their units.
 
 <!-- learning-navigation: start 15.1.6 bottom -->
 

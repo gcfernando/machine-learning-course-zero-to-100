@@ -1,16 +1,23 @@
 <!-- node-id: 29.2.1; role: section -->
 # Partition data,parameters or pipeline stages
+
+**By the end of this unit, you can estimate per-worker storage for evenly partitioned parameters.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [29 Distributed and Scalable Machine Learning](../README.md#distributed-and-scalable-machine-learning) → [29.2 Distributed Training](README.md#synchronize-one-declared-training-objective) → 29.2.1 Parallelism Strategies
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [29.2 · Distributed Training](README.md#synchronize-one-declared-training-objective) introduces how to calculate a global average update from unequal worker batches.
+
+**Before you start.** A worker handles part of a computation. A batch groups several records. A mean is a total divided by a count. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Partition data,parameters or pipeline stages](#lesson-29-2-1-part-1) · [2. Partition data,parameters or pipeline stages](#lesson-29-2-1-part-2) · [3. How does a row partition differ from partitioning model stages?](#lesson-29-2-1-part-3) · [Practice and answers](#lesson-29-2-1-practice)
+[1. Partition data,parameters or pipeline stages](#lesson-29-2-1-part-1) · [2. Work it out · Estimate per-worker storage for evenly partitioned parameters](#lesson-29-2-1-part-2) · [3. Model and app · How does a row partition differ from partitioning model stages?](#lesson-29-2-1-part-3) · [Practice and answers](#lesson-29-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-29-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 29.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 29.2.1 / Steps 1–3 · Partition data,parameters or pipeline stages</strong></p>
 
 <a id="lesson-29-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What runs out first:memory or compute?
+Six thousand bytes divided equally among three workers gives two thousand parameter bytes each. What runs out first:memory or compute?
 
-Splitting rows among workers preserves the feature contract. In the worked program, start with <code>parameters</code> at <code>1000</code>. Follow that value to the result in step 5.
+Splitting rows among workers preserves the feature contract.
 
 <a id="lesson-29-2-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Expert parallelism places mixture-of-expert components on different workers and 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Distribute work when one process is insufficient. Verify against a small single-process calculation before interpreting speed or cost gains.
+
 Choose data, parameter or pipeline partitioning according to which resource limits the workload.
 
 <a id="lesson-29-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 29.2.1 / Steps 4–5 · Partition data,parameters or pipeline stages</strong></p>
+<p class="lesson-band"><strong>Section 29.2.1 / Steps 4–5 · Work it out · Estimate per-worker storage for evenly partitioned parameters</strong></p>
 
 <a id="lesson-29-2-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Six thousand bytes divided equally among three workers gives two thousand parameter bytes each. Use this case to estimate per-worker storage for evenly partitioned parameters.
+
+**Worked reasoning.** Replicas, gradients and optimizer state add separate costs.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 29.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>bytes_per_parameter</code> | <code>4</code> |
 | Line 5 · <code>sharded</code> | <code>1000</code> |
 | Terminal · final line | <code>ideal shard bytes 1000.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-29-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 29.2.1 / Steps 6–7 · How does a row partition differ from partitioning model stages?</strong></p>
+<p class="lesson-band"><strong>Section 29.2.1 / Steps 6–7 · Model and app · How does a row partition differ from partitioning model stages?</strong></p>
 
 <a id="lesson-29-2-1-step-6"></a>
 
@@ -186,6 +203,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-29-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -215,7 +234,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-29-2-1)
 
-**Continue.** [29.2.2 · Measure communication and plan failure recovery](02-measure-communication-and-plan-failure-recovery.md#measure-communication-and-plan-failure-recovery). A replacement worker needs the exact same model artifact. Account for communication and recovery as well as local computation time.
+**You’re ready to continue when you can estimate per-worker storage for evenly partitioned parameters** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [29.2.2 · Infrastructure and Communication](02-measure-communication-and-plan-failure-recovery.md#measure-communication-and-plan-failure-recovery). There you will prevent a retried worker contribution from being applied twice.
 
 <!-- learning-navigation: start 29.2.1 bottom -->
 

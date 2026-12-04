@@ -1,14 +1,21 @@
 <!-- node-id: 32.4.1; role: section -->
 # Choose a starting lesson
+
+**By the end of this unit, you can choose the next prerequisite from an observable difficulty.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [32 Getting Started From Zero](../README.md#getting-started-from-zero) → [32.4 Entry Diagnostics and Study Planning](README.md#plan-a-useful-second-attempt) → 32.4.1 Choose a Starting Lesson
+
+**Build on the parent lesson.** [32.4 · Entry Diagnostics and Study Planning](README.md#plan-a-useful-second-attempt) introduces how to identify the first step of a prediction you cannot yet explain.
+
+**Before you start.** A file holds saved information. Its path identifies its folder and name. An editor changes text, and a terminal is a window for typing commands.
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a starting lesson](#lesson-32-4-1-part-1) · [2. Choose a starting lesson](#lesson-32-4-1-part-2) · [3. How would you choose which starter lesson to revisit after an error?](#lesson-32-4-1-part-3) · [Practice and answers](#lesson-32-4-1-practice)
+[1. Choose a starting lesson](#lesson-32-4-1-part-1) · [2. Work it out · Choose the next prerequisite from an observable difficulty](#lesson-32-4-1-part-2) · [3. Model and app · How would you choose which starter lesson to revisit after an error?](#lesson-32-4-1-part-3) · [Practice and answers](#lesson-32-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-32-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 32.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 32.4.1 / Steps 1–3 · Choose a starting lesson</strong></p>
 
 <a id="lesson-32-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can you use a file, read a picture and explain a number?
+A learner can run the program but reads 0.5 as half a percent. Can you use a file, read a picture and explain a number?
 
-Use the first failed step to choose where to restart: a file path, an input type, a prediction or its interpretation. In the worked program, start with <code>total</code> at <code>8</code>. Follow that value to the result in step 5.
+Use the first failed step to choose where to restart: a file path, an input type, a prediction or its interpretation.
 
 <a id="lesson-32-4-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Take five minutes for reading, five for typing and ten for the exercise. The cal
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a visible result that you can reproduce. Study the application internals later when you need to explain where its score comes from.
+
 Choose the starter lesson corresponding to the actual failure: locating, running or interpreting a program.
 
 <a id="lesson-32-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 32.4.1 / Steps 4–5 · Choose a starting lesson</strong></p>
+<p class="lesson-band"><strong>Section 32.4.1 / Steps 4–5 · Work it out · Choose the next prerequisite from an observable difficulty</strong></p>
 
 <a id="lesson-32-4-1-step-4"></a>
 
@@ -84,12 +93,20 @@ Start with Box A. Count its three squares. Count five for B. To share the eight 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A learner can run the program but reads 0.5 as half a percent. Use this case to choose the next prerequisite from an observable difficulty.
+
+**Worked reasoning.** Practice turning one half into 50% before changing the model or the Python installation.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 32.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>total</code> | <code>8</code> |
 | Terminal · final line | <code>4.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -127,11 +144,15 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-32-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 32.4.1 / Steps 6–7 · How would you choose which starter lesson to revisit after an error?</strong></p>
+<p class="lesson-band"><strong>Section 32.4.1 / Steps 6–7 · Model and app · How would you choose which starter lesson to revisit after an error?</strong></p>
 
 <a id="lesson-32-4-1-step-6"></a>
 
 ## 6. Show how to apply the concept to a model
+
+Writing 0.33 as 33% changes only the display unit. The number produced by the model stays the same.
+
+<details markdown="1"><summary>How the saved training procedure works</summary>
 
 Use the first failed step to choose where to restart: a file path, an input type, a prediction or its interpretation.
 
@@ -139,9 +160,15 @@ On reload the artifact must reproduce the score for one earlier contact and emai
 
 The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
 
+</details>
+
 <a id="lesson-32-4-1-step-7"></a>
 
 ## 7. Show the complete client-application-to-model flow
+
+On the form, choose email and one earlier contact. The browser sends those fields. The server checks them, applies the saved preparation, scores the call and returns a probability. The browser displays 33.0%.
+
+<details markdown="1"><summary>Inspect the request, response and backend files</summary>
 
 Use the first failed step to choose where to restart: a file path, an input type, a prediction or its interpretation.
 
@@ -168,7 +195,11 @@ The backend validates field names, types and units, fills and scales the count, 
 
 The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
+</details>
+
 <a id="quiz-32-4-1"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -208,7 +239,9 @@ The rows contain one and seven squares. The program prints 8 and 4.0. Transfer t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-32-4-1)
 
-**Continue.** [33 · A bridge into mathematics](../../33-math-bridge/README.md#a-bridge-into-mathematics). Use the next lesson to carry the project into a new setting.
+**You’re ready to continue when you can choose the next prerequisite from an observable difficulty** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33 · Elementary Mathematics for ML](../../33-math-bridge/README.md#a-bridge-into-mathematics). There you will describe the same calls using a count and a fraction with named units.
 
 <!-- learning-navigation: start 32.4.1 bottom -->
 

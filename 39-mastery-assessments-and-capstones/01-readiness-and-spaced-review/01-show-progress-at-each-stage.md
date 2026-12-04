@@ -1,14 +1,21 @@
 <!-- node-id: 39.1.1; role: section -->
 # Show Progress at Each Stage
+
+**By the end of this unit, you can show progress with a small independently checkable task.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [39 Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) → [39.1 Readiness and Spaced Review](README.md#readiness-and-spaced-review) → 39.1.1 Show Progress at Each Stage
+
+**Build on the parent lesson.** [39.1 · Readiness and Spaced Review](README.md#readiness-and-spaced-review) introduces how to check whether you can apply a learned distinction after a delay.
+
+**Before you start.** A capstone brings earlier skills together. A reviewer needs a record that links a claim to the exact input, procedure and observable result. [Revisit 31.5.1 · Document Portfolio Evidence](../../31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md#document-portfolio-evidence).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Show Progress at Each Stage](#lesson-39-1-1-part-1) · [2. Show Progress at Each Stage](#lesson-39-1-1-part-2) · [3. Which observable result shows more learning than a count of pages visited?](#lesson-39-1-1-part-3) · [Practice and answers](#lesson-39-1-1-practice)
+[1. Show Progress at Each Stage](#lesson-39-1-1-part-1) · [2. Work it out · Show progress with a small independently checkable task](#lesson-39-1-1-part-2) · [3. Model and app · Which observable result shows more learning than a count of pages visited?](#lesson-39-1-1-part-3) · [Practice and answers](#lesson-39-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-39-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 39.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 39.1.1 / Steps 1–3 · Show Progress at Each Stage</strong></p>
 
 <a id="lesson-39-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What evidence demonstrates stage readiness?
+If the server returns 0.33, multiply by 100 to get 33%. What evidence demonstrates stage readiness?
 
-Track progress using a reproducible result and a fresh probe rather than counting pages opened. In the worked program, start with <code>evidence</code> at <code>[&#x27;prediction&#x27;, &#x27;run&#x27;]</code>. Follow that value to the result in step 5.
+Track progress using a reproducible result and a fresh probe rather than counting pages opened.
 
 <a id="lesson-39-1-1-step-2"></a>
 
@@ -55,11 +62,13 @@ For the split exercise keep a hand prediction, an executed result and an explana
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the capstone to demonstrate transfer to a fresh case. If the check fails, revisit the specific skill it exposed before increasing the project scope.
+
 Use separate checkpoints for setup, manual reasoning, execution and explanation.
 
 <a id="lesson-39-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 39.1.1 / Steps 4–5 · Show Progress at Each Stage</strong></p>
+<p class="lesson-band"><strong>Section 39.1.1 / Steps 4–5 · Work it out · Show progress with a small independently checkable task</strong></p>
 
 <a id="lesson-39-1-1-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. A complete evidence record permits review
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If the server returns 0.33, multiply by 100 to get 33%. Use this case to show progress with a small independently checkable task.
+
+**Worked reasoning.** Explain that one arithmetic step while pointing to the response and display.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 39.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>evidence</code> | <code>[&#x27;prediction&#x27;, &#x27;run&#x27;]</code> |
 | Terminal · final line | <code>[&#x27;transfer&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -124,7 +141,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-39-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 39.1.1 / Steps 6–7 · Which observable result shows more learning than a count of pages visited?</strong></p>
+<p class="lesson-band"><strong>Section 39.1.1 / Steps 6–7 · Model and app · Which observable result shows more learning than a count of pages visited?</strong></p>
 
 <a id="lesson-39-1-1-step-6"></a>
 
@@ -167,6 +184,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-39-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -193,7 +212,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-39-1-1)
 
-**Continue.** [39.2 · Reference Lessons](../02-reference-lessons/README.md#reference-lessons). Show a concrete request, convert its probability to a percentage and explain the role of the threshold.
+**You’re ready to continue when you can show progress with a small independently checkable task** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [39.2 · Reference Lessons](../02-reference-lessons/README.md#reference-lessons). There you will check that a reference lesson’s worked example prepares you for its practice task.
 
 <!-- learning-navigation: start 39.1.1 bottom -->
 

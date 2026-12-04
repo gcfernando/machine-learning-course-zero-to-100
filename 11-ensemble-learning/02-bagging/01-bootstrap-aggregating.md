@@ -1,14 +1,21 @@
 <!-- node-id: 11.2.1; role: section -->
 # Bootstrap Aggregating
+
+**By the end of this unit, you can identify training customers absent from a bootstrap draw.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [11 Ensemble Learning](../README.md#ensemble-learning) → [11.2 Bagging](README.md#bagging) → 11.2.1 Bootstrap Aggregating
+
+**Build on the parent lesson.** [11.2 · Bagging](README.md#bagging) introduces how to sample related observations together when building a bagged ensemble.
+
+**Before you start.** An ensemble combines several fitted rules. A base learner is one contributing rule. [Revisit 10.7 · Decision Trees](../../10-supervised-learning/07-decision-trees/README.md#read-a-root-split-and-its-leaves).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Bootstrap Aggregating](#lesson-11-2-1-part-1) · [2. Bootstrap Aggregating](#lesson-11-2-1-part-2) · [3. Why take both calls when a customer is picked in the group bootstrap?](#lesson-11-2-1-part-3) · [Practice and answers](#lesson-11-2-1-practice)
+[1. Bootstrap Aggregating](#lesson-11-2-1-part-1) · [2. Work it out · Identify training customers absent from a bootstrap draw](#lesson-11-2-1-part-2) · [3. Model and app · Why take both calls when a customer is picked in the group bootstrap?](#lesson-11-2-1-part-3) · [Practice and answers](#lesson-11-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-11-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 11.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 11.2.1 / Steps 1–3 · Bootstrap Aggregating</strong></p>
 
 <a id="lesson-11-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which training records did a bootstrap draw omit?
+Start with A, B and C. Which training records did a bootstrap draw omit?
 
-Sampling with replacement can repeat one customer. In the worked program, start with <code>draw</code> at <code>&#x27;AACD&#x27;</code>. Follow that value to the result in step 5.
+Sampling with replacement can repeat one customer.
 
 <a id="lesson-11-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Draw four IDs with replacement from A, B, C and D. Repeats are allowed. A fit us
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use an ensemble when its members provide useful differences. Evaluate whether the improvement pays for the added computation.
+
 Bootstrap the appropriate observational unit. Repeated opportunities can make customer-level resampling preferable.
 
 <a id="lesson-11-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 11.2.1 / Steps 4–5 · Bootstrap Aggregating</strong></p>
+<p class="lesson-band"><strong>Section 11.2.1 / Steps 4–5 · Work it out · Identify training customers absent from a bootstrap draw</strong></p>
 
 <a id="lesson-11-2-1-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. Each omitted ID is available for that fit
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Start with A, B and C. Use this case to identify training customers absent from a bootstrap draw.
+
+**Worked reasoning.** Draw A, C and A with replacement. Mark each name drawn at least once. B remains available for an out-of-bag check.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 11.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>draw</code> | <code>&#x27;AACD&#x27;</code> |
 | Terminal · final line | <code>[&#x27;B&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -126,7 +143,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-11-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 11.2.1 / Steps 6–7 · Why take both calls when a customer is picked in the group bootstrap?</strong></p>
+<p class="lesson-band"><strong>Section 11.2.1 / Steps 6–7 · Model and app · Why take both calls when a customer is picked in the group bootstrap?</strong></p>
 
 <a id="lesson-11-2-1-step-6"></a>
 
@@ -169,6 +186,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-11-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-11-2-1)
 
-**Continue.** [11.2.2 · Random Forest](02-random-forest.md#random-forest). Forests combine randomized trees. The small forest's within-training result is a candidate comparison, not a deployment decision.
+**You’re ready to continue when you can identify training customers absent from a bootstrap draw** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [11.2.2 · Random Forest](02-random-forest.md#random-forest). There you will explain how random feature choices can diversify a forest.
 
 <!-- learning-navigation: start 11.2.1 bottom -->
 

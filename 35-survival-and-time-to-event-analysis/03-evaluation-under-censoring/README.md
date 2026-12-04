@@ -1,5 +1,8 @@
 <!-- node-id: 35.3; role: topic -->
 # Evaluation Under Censoring
+
+**By the end of this unit, you can distinguish confirmed survival to a horizon from ending observation early.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [35 Survival and Time-to-Event Analysis](../README.md#survival-and-time-to-event-analysis) → 35.3 Evaluation Under Censoring
@@ -10,11 +13,15 @@
 |---|---|---|
 | 35.3.1 | Section | [Compare Models at a Declared Horizon](01-compare-models-at-a-declared-horizon.md#compare-models-at-a-declared-horizon) |
 
+**Build on the parent lesson.** [35 · Survival and Time-to-Event Analysis](../README.md#survival-and-time-to-event-analysis) introduces how to identify what a seven-day subscription flag leaves unknown about time to an event.
+
+**Before you start.** Follow-up is the time a subject is observed. Censoring means observation ended before the event was seen. A risk set contains subjects still observed and event-free at a stated time. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Evaluation Under Censoring](#lesson-35-3-part-1) · [2. Evaluation Under Censoring](#lesson-35-3-part-2) · [3. What information besides held-out identity does evaluation under censoring need?](#lesson-35-3-part-3) · [Practice and answers](#lesson-35-3-practice)
+[1. Evaluation Under Censoring](#lesson-35-3-part-1) · [2. Work it out · Distinguish confirmed survival to a horizon from ending observation early](#lesson-35-3-part-2) · [3. Model and app · What information besides held-out identity does evaluation under censoring need?](#lesson-35-3-part-3) · [Practice and answers](#lesson-35-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-35-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 35.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 35.3 / Steps 1–3 · Evaluation Under Censoring</strong></p>
 
 <a id="lesson-35-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which pairs can rank a time-to-event prediction?
+A machine observed working through day seven supports a seven-day survival observation. Which pairs can rank a time-to-event prediction?
 
-Evaluate at a fixed horizon on customers excluded from fitting. In the worked program, start with <code>early_event</code> at <code>1</code>. Follow that value to the result in step 5.
+Evaluate at a fixed horizon on customers excluded from fitting.
 
 <a id="lesson-35-3-step-2"></a>
 
@@ -61,11 +68,13 @@ If the earlier observed time is a failure, we know that asset failed before the 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use event-time methods when timing and follow-up are recorded. A seven-day yes-or-no flag alone cannot specify every event time.
+
 Evaluate survival outcomes with methods that respect uncertain status after censoring.
 
 <a id="lesson-35-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 35.3 / Steps 4–5 · Evaluation Under Censoring</strong></p>
+<p class="lesson-band"><strong>Topic 35.3 / Steps 4–5 · Work it out · Distinguish confirmed survival to a horizon from ending observation early</strong></p>
 
 <a id="lesson-35-3-step-4"></a>
 
@@ -91,6 +100,12 @@ Follow the input into the calculation. Higher score means greater risk in this e
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A machine observed working through day seven supports a seven-day survival observation. Use this case to distinguish confirmed survival to a horizon from ending observation early.
+
+**Worked reasoning.** One last seen working on day two supplies no confirmed day-seven status.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 35.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -99,6 +114,8 @@ Follow the input into the calculation. Higher score means greater risk in this e
 | Line 2 · <code>earlier_score</code> | <code>0.8</code> |
 | Line 2 · <code>later_score</code> | <code>0.2</code> |
 | Terminal · final line | <code>concordant</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-35-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 35.3 / Steps 6–7 · What information besides held-out identity does evaluation under censoring need?</strong></p>
+<p class="lesson-band"><strong>Topic 35.3 / Steps 6–7 · Model and app · What information besides held-out identity does evaluation under censoring need?</strong></p>
 
 <a id="lesson-35-3-step-6"></a>
 
@@ -186,6 +203,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-35-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-35-3)
 
-**Continue.** [35.3.1 · Compare Models at a Declared Horizon](01-compare-models-at-a-declared-horizon.md#compare-models-at-a-declared-horizon). The demo predicts one seven-day event. Comparing that result with a different horizon would change the target behind the probability.
+**You’re ready to continue when you can distinguish confirmed survival to a horizon from ending observation early** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [35.3.1 · Compare Models at a Declared Horizon](01-compare-models-at-a-declared-horizon.md#compare-models-at-a-declared-horizon). There you will compare survival predictions at the same horizon while accounting for incomplete follow-up.
 
 <!-- learning-navigation: start 35.3 bottom -->
 

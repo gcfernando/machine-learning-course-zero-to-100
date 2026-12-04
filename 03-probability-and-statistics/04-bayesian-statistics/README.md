@@ -1,14 +1,21 @@
 <!-- node-id: 3.4; role: topic -->
 # Update an uncertain success rate
+
+**By the end of this unit, you can update a simple prior distribution with binary observations.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → 3.4 Bayesian Statistics
+
+**Build on the parent lesson.** [3 · Probability and Statistics](../README.md#probability-and-statistics) introduces how to distinguish a fraction observed in a few calls from a prediction for future calls.
+
+**Before you start.** A prior describes uncertainty before seeing these records. A posterior describes uncertainty after updating with the observed evidence. [Revisit 3.1 · Probability Theory](../01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Update an uncertain success rate](#lesson-3-4-part-1) · [2. Update an uncertain success rate](#lesson-3-4-part-2) · [3. Starting from Beta(1,1), what follows two yes and two no outcomes under a common Bernoulli rate?](#lesson-3-4-part-3) · [Practice and answers](#lesson-3-4-practice)
+[1. Update an uncertain success rate](#lesson-3-4-part-1) · [2. Work it out · Update a simple prior distribution with binary observations](#lesson-3-4-part-2) · [3. Model and app · Starting from Beta(1,1), what follows two yes and two no outcomes under a common Bernoulli rate?](#lesson-3-4-part-3) · [Practice and answers](#lesson-3-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-3-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 3.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 3.4 / Steps 1–3 · Update an uncertain success rate</strong></p>
 
 <a id="lesson-3-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Starting from Beta(1,1), what follows two yes and two no outcomes under a common Bernoulli rate?
+A Beta distribution keeps two parameters for the two outcomes. Starting from Beta(1,1), what follows two yes and two no outcomes under a common Bernoulli rate?
 
-A prior expresses uncertainty before labels arrive. In the worked program, start with <code>successes</code> at <code>3</code>. Follow that value to the result in step 5.
+A prior expresses uncertainty before labels arrive.
 
 <a id="lesson-3-4-step-2"></a>
 
@@ -55,11 +62,13 @@ Before observing outcomes choose a beta prior with shape values 1 and 1. It puts
 
 ## 3. When and where to use it
 
+**Choose the situation.** Update a stated prior when new evidence arrives. Check the assumptions if the new observations come from a different population.
+
 Use a prior and observed counts when expressing uncertainty about a rate. Examine how strongly the prior drives a small sample.
 
 <a id="lesson-3-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 3.4 / Steps 4–5 · Update an uncertain success rate</strong></p>
+<p class="lesson-band"><strong>Topic 3.4 / Steps 4–5 · Work it out · Update a simple prior distribution with binary observations</strong></p>
 
 <a id="lesson-3-4-step-4"></a>
 
@@ -80,6 +89,12 @@ Two subscriptions appear among four opportunities, and the same customer contrib
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A Beta distribution keeps two parameters for the two outcomes. Use this case to update a simple prior distribution with binary observations.
+
+**Worked reasoning.** Starting at (1,1), one yes increments the first parameter and one no increments the second, giving (2,2).
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -88,6 +103,8 @@ Two subscriptions appear among four opportunities, and the same customer contrib
 | Line 1 · <code>failures</code> | <code>1</code> |
 | Line 2 · <code>b</code> | <code>2</code> |
 | Terminal · final line | <code>0.667</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 3.4 / Steps 6–7 · Starting from Beta(1,1), what follows two yes and two no outcomes under a common Bernoulli rate?</strong></p>
+<p class="lesson-band"><strong>Topic 3.4 / Steps 6–7 · Model and app · Starting from Beta(1,1), what follows two yes and two no outcomes under a common Bernoulli rate?</strong></p>
 
 <a id="lesson-3-4-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -208,7 +227,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-4)
 
-**Continue.** [3.5 · Compare like with like](../05-causal-inference-optional-advanced/README.md#compare-like-with-like). Check overlap before comparing customers with apparently similar histories across channels.
+**You’re ready to continue when you can update a simple prior distribution with binary observations** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.5 · Causal Inference (Optional / Advanced)](../05-causal-inference-optional-advanced/README.md#compare-like-with-like). There you will identify a pre-existing difference that can distort a channel comparison.
 
 <!-- learning-navigation: start 3.4 bottom -->
 

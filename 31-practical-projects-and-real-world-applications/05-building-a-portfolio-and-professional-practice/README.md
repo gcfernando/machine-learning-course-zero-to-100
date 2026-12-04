@@ -1,5 +1,8 @@
 <!-- node-id: 31.5; role: topic -->
 # Building a Portfolio and Professional Practice
+
+**By the end of this unit, you can present a result alongside the information needed to judge it.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [31 Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) → 31.5 Building a Portfolio and Professional Practice
@@ -10,11 +13,15 @@
 |---|---|---|
 | 31.5.1 | Section | [Document Portfolio Evidence](01-document-portfolio-evidence.md#document-portfolio-evidence) |
 
+**Build on the parent lesson.** [31 · Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) introduces how to assemble evidence that lets another learner repeat one complete project.
+
+**Before you start.** A baseline is a simple reference method. A repeatable project includes the inputs, runnable steps, outputs and a defined comparison. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Building a Portfolio and Professional Practice](#lesson-31-5-part-1) · [2. Building a Portfolio and Professional Practice](#lesson-31-5-part-2) · [3. What should a portfolio report if the constant baseline beats the trained model?](#lesson-31-5-part-3) · [Practice and answers](#lesson-31-5-practice)
+[1. Building a Portfolio and Professional Practice](#lesson-31-5-part-1) · [2. Work it out · Present a result alongside the information needed to judge it](#lesson-31-5-part-2) · [3. Model and app · What should a portfolio report if the constant baseline beats the trained model?](#lesson-31-5-part-3) · [Practice and answers](#lesson-31-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-31-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 31.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 31.5 / Steps 1–3 · Building a Portfolio and Professional Practice</strong></p>
 
 <a id="lesson-31-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a reader reproduce your claim?
+A favorable number is hard to interpret alone. Can a reader reproduce your claim?
 
-Report the negative result alongside the working interface. In the worked program, start with <code>fields</code> at <code>[&#x27;question&#x27;, &#x27;run&#x27;]</code>. Follow that value to the result in step 5.
+Report the negative result alongside the working interface.
 
 <a id="lesson-31-5-step-2"></a>
 
@@ -61,11 +68,13 @@ A portfolio entry should include the question, fixture version, evaluation bound
 
 ## 3. When and where to use it
 
+**Choose the situation.** Build the smallest project that tests your claim. Add deployment or monitoring work when the claim requires evidence about operational behavior.
+
 Choose portfolio material that lets another person reproduce both a result and its limitations.
 
 <a id="lesson-31-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 31.5 / Steps 4–5 · Building a Portfolio and Professional Practice</strong></p>
+<p class="lesson-band"><strong>Topic 31.5 / Steps 4–5 · Work it out · Present a result alongside the information needed to judge it</strong></p>
 
 <a id="lesson-31-5-step-4"></a>
 
@@ -91,12 +100,20 @@ Follow the input into the calculation. This is a minimal contract. The reader al
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A favorable number is hard to interpret alone. Use this case to present a result alongside the information needed to judge it.
+
+**Worked reasoning.** Name the metric, comparison baseline, evaluation population and a case where the model struggled.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 31.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>fields</code> | <code>[&#x27;question&#x27;, &#x27;run&#x27;]</code> |
 | Terminal · final line | <code>[&#x27;split&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-31-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 31.5 / Steps 6–7 · What should a portfolio report if the constant baseline beats the trained model?</strong></p>
+<p class="lesson-band"><strong>Topic 31.5 / Steps 6–7 · Model and app · What should a portfolio report if the constant baseline beats the trained model?</strong></p>
 
 <a id="lesson-31-5-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-31-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-31-5)
 
-**Continue.** [31.5.1 · Document Portfolio Evidence](01-document-portfolio-evidence.md#document-portfolio-evidence). A portfolio reader should be able to reproduce the specific version behind a screenshot and check it with a named input.
+**You’re ready to continue when you can present a result alongside the information needed to judge it** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [31.5.1 · Document Portfolio Evidence](01-document-portfolio-evidence.md#document-portfolio-evidence). There you will link portfolio evidence to the exact data and program that produced it.
 
 <!-- learning-navigation: start 31.5 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 10.8; role: topic -->
 # Choose whether labels can occur together
+
+**By the end of this unit, you can choose an output representation when more than one label may apply.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → 10.8 Multi-Class and Multi-Label Strategies
@@ -12,11 +15,15 @@
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10 · Supervised Learning](../README.md#supervised-learning) introduces how to explain what a supervised model can predict when equal inputs have different observed answers.
+
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose whether labels can occur together](#lesson-10-8-part-1) · [2. Choose whether labels can occur together](#lesson-10-8-part-2) · [3. Do two events per customer make this a multilabel task?](#lesson-10-8-part-3) · [Practice and answers](#lesson-10-8-practice)
+[1. Choose whether labels can occur together](#lesson-10-8-part-1) · [2. Work it out · Choose an output representation when more than one label may apply](#lesson-10-8-part-2) · [3. Model and app · Do two events per customer make this a multilabel task?](#lesson-10-8-part-3) · [Practice and answers](#lesson-10-8-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-10-8-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 10.8 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 10.8 / Steps 1–3 · Choose whether labels can occur together</strong></p>
 
 <a id="lesson-10-8-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Do two events per customer make this a multilabel task?
+A person can subscribe and complain about contact. Do two events per customer make this a multilabel task?
 
-One subscription flag per event needs a single binary prediction. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+One subscription flag per event needs a single binary prediction.
 
 <a id="lesson-10-8-step-2"></a>
 
@@ -65,11 +72,13 @@ One-vs-rest fits one contrast per class; one-vs-one fits pairwise contrasts. Sof
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Choose multilabel targets for outcomes that can co-occur and multiclass targets for mutually exclusive categories.
 
 <a id="lesson-10-8-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 10.8 / Steps 4–5 · Choose whether labels can occur together</strong></p>
+<p class="lesson-band"><strong>Topic 10.8 / Steps 4–5 · Work it out · Choose an output representation when more than one label may apply</strong></p>
 
 <a id="lesson-10-8-step-4"></a>
 
@@ -96,6 +105,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A person can subscribe and complain about contact. Use this case to choose an output representation when more than one label may apply.
+
+**Worked reasoning.** If both events matter, two yes-or-no labels preserve their coexistence. One exclusive category could hide it.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.8.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -104,6 +119,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 11 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
 | Line 19 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -170,7 +187,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-8-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 10.8 / Steps 6–7 · Do two events per customer make this a multilabel task?</strong></p>
+<p class="lesson-band"><strong>Topic 10.8 / Steps 6–7 · Model and app · Do two events per customer make this a multilabel task?</strong></p>
 
 <a id="lesson-10-8-step-6"></a>
 
@@ -213,6 +230,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-8"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -245,7 +264,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-8)
 
-**Continue.** [10.8.1 · Declare the shape and cost of structured answers](01-declare-the-shape-and-cost-of-structured-answers.md#declare-the-shape-and-cost-of-structured-answers). Adding a vector of responses would require a definition for each entry and changes to both the response and its display.
+**You’re ready to continue when you can choose an output representation when more than one label may apply** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.8.1 · Choose a Structured Prediction Formulation](01-declare-the-shape-and-cost-of-structured-answers.md#declare-the-shape-and-cost-of-structured-answers). There you will specify and evaluate each part of a structured prediction.
 
 <!-- learning-navigation: start 10.8 bottom -->
 

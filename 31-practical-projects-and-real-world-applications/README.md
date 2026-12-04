@@ -1,5 +1,8 @@
 <!-- node-id: 31; role: chapter -->
 # Practical Projects and Real-World Applications
+
+**By the end of this unit, you can assemble evidence that lets another learner repeat one complete project.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -16,11 +19,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A baseline is a simple reference method. A repeatable project includes the inputs, runnable steps, outputs and a defined comparison. [Revisit 10.1 · Baselines](../10-supervised-learning/01-baselines/README.md#regression-baseline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Practical Projects and Real-World Applications](#lesson-31-part-1) · [2. Practical Projects and Real-World Applications](#lesson-31-part-2) · [3. What evidence would let another learner challenge your project result?](#lesson-31-part-3) · [Practice and answers](#lesson-31-practice)
+[1. Practical Projects and Real-World Applications](#lesson-31-part-1) · [2. Work it out · Assemble evidence that lets another learner repeat one complete project](#lesson-31-part-2) · [3. Model and app · What evidence would let another learner challenge your project result?](#lesson-31-part-3) · [Practice and answers](#lesson-31-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,7 +49,7 @@
 
 <a id="lesson-31-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 31 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 31 / Steps 1–3 · Practical Projects and Real-World Applications</strong></p>
 
 <a id="lesson-31-step-1"></a>
 
@@ -84,6 +89,8 @@ Original supplied curriculum Chapter 31; the linked project's versioned fixtures
 
 ## 3. When and where to use it
 
+**Choose the situation.** Build the smallest project that tests your claim. Add deployment or monitoring work when the claim requires evidence about operational behavior.
+
 Choose a project small enough for a learner to reproduce the complete evidence chain from records to displayed result.
 
 A portfolio project needs a question another person can test.
@@ -92,7 +99,7 @@ Fit the constant and the logistic model using the same allowed training informat
 
 <a id="lesson-31-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 31 / Steps 4–5 · Practical Projects and Real-World Applications</strong></p>
+<p class="lesson-band"><strong>Chapter 31 / Steps 4–5 · Work it out · Assemble evidence that lets another learner repeat one complete project</strong></p>
 
 <a id="lesson-31-step-4"></a>
 
@@ -112,6 +119,10 @@ The outcome can vary at the same inputs. A simple benchmark makes measurable wha
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Take one saved request and identify its data version, training command, model version and returned result. Use this case to assemble evidence that lets another learner repeat one complete project.
+
+**Worked reasoning.** Another learner can now locate the steps that produced the example.
+
 **Work it through on paper.** Use the same held-out calls for the candidate and the training-only constant rule. Keep the split, inputs, metric and model version with the result so the difference can be checked.
 
 **Manual calculation or check.** Estimate the constant from training alone: 28/96 ≈ 0.291667. For each later call square the difference between the estimate and its zero-or-one outcome, then average the 96 errors. The model scores 0.215159 and the constant 0.210938.
@@ -128,7 +139,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-31-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 31 / Steps 6–7 · What evidence would let another learner challenge your project result?</strong></p>
+<p class="lesson-band"><strong>Chapter 31 / Steps 6–7 · Model and app · What evidence would let another learner challenge your project result?</strong></p>
 
 <a id="lesson-31-step-6"></a>
 
@@ -181,7 +192,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-31)
 
-**Continue.** [31.1 · Beginner Projects](01-beginner-projects/README.md#beginner-projects). Start with counts, a constant baseline and one repeatable prediction. Four real rows from a synthetic file are enough for a first manual check.
+**You’re ready to continue when you can assemble evidence that lets another learner repeat one complete project** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [31.1 · Beginner Projects](01-beginner-projects/README.md#beginner-projects). There you will build the smallest repeatable path from one call row to one displayed estimate.
 
 <!-- learning-navigation: start 31 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 23.1; role: topic -->
 # Generative Modeling Foundations
+
+**By the end of this unit, you can distinguish plausible generated examples from independent evidence of performance.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → 23.1 Generative Modeling Foundations
+
+**Build on the parent lesson.** [23 · Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) introduces how to verify a generated explanation against the actual prediction response.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Generative Modeling Foundations](#lesson-23-1-part-1) · [2. Generative Modeling Foundations](#lesson-23-1-part-2) · [3. How does generating tokens differ from returning the seven-day subscription probability?](#lesson-23-1-part-3) · [Practice and answers](#lesson-23-1-practice)
+[1. Generative Modeling Foundations](#lesson-23-1-part-1) · [2. Work it out · Distinguish plausible generated examples from independent evidence of performance](#lesson-23-1-part-2) · [3. Model and app · How does generating tokens differ from returning the seven-day subscription probability?](#lesson-23-1-part-3) · [Practice and answers](#lesson-23-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-23-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 23.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 23.1 / Steps 1–3 · Generative Modeling Foundations</strong></p>
 
 <a id="lesson-23-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How likely is an entire generated sequence?
+A generator can produce convincing fictional records. How likely is an entire generated sequence?
 
-Generating a sequence samples successive choices. In the worked program, start with <code>steps</code> at <code>[0.5, 0.25]</code>. Follow that value to the result in step 5.
+Generating a sequence samples successive choices.
 
 <a id="lesson-23-1-step-2"></a>
 
@@ -55,11 +62,13 @@ An autoregressive model assigns successive conditional probabilities. If the fir
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Evaluate a generator’s fidelity and coverage before reusing its samples for a prediction problem.
 
 <a id="lesson-23-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 23.1 / Steps 4–5 · Generative Modeling Foundations</strong></p>
+<p class="lesson-band"><strong>Topic 23.1 / Steps 4–5 · Work it out · Distinguish plausible generated examples from independent evidence of performance</strong></p>
 
 <a id="lesson-23-1-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. Multiply conditional probabilities in ord
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A generator can produce convincing fictional records. Use this case to distinguish plausible generated examples from independent evidence of performance.
+
+**Worked reasoning.** To test real predictions, compare them with outcomes from the relevant users and time period.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>steps</code> | <code>[0.5, 0.25]</code> |
 | Terminal · final line | <code>0.125</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -125,7 +142,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 23.1 / Steps 6–7 · How does generating tokens differ from returning the seven-day subscription probability?</strong></p>
+<p class="lesson-band"><strong>Topic 23.1 / Steps 6–7 · Model and app · How does generating tokens differ from returning the seven-day subscription probability?</strong></p>
 
 <a id="lesson-23-1-step-6"></a>
 
@@ -168,6 +185,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -194,7 +213,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-1)
 
-**Continue.** [23.2 · Large Language Models (LLMs)](../02-large-language-models-llms/README.md#large-language-models-llms). A language model needs tokens and a vocabulary. The call file supplies typed fields and offers no corpus of customer speech.
+**You’re ready to continue when you can distinguish plausible generated examples from independent evidence of performance** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.2 · Large Language Models (LLMs)](../02-large-language-models-llms/README.md#large-language-models-llms). There you will identify when a generated answer requires current application data.
 
 <!-- learning-navigation: start 23.1 bottom -->
 

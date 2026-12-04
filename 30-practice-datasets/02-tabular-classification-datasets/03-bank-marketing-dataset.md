@@ -1,14 +1,21 @@
 <!-- node-id: 30.2.3; role: section -->
 # Bank Marketing Dataset
+
+**By the end of this unit, you can decide which marketing fields are available before the operator places a call.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.2 Tabular Classification Datasets](README.md#tabular-classification-datasets) → 30.2.3 Bank Marketing Dataset
+
+**Build on the parent lesson.** [30.2 · Tabular Classification Datasets](README.md#tabular-classification-datasets) introduces how to compare accuracy with positive-class recall on an imbalanced task.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Bank Marketing Dataset](#lesson-30-2-3-part-1) · [2. Bank Marketing Dataset](#lesson-30-2-3-part-2) · [3. Why exclude call duration from the synthetic bank-marketing exercise?](#lesson-30-2-3-part-3) · [Practice and answers](#lesson-30-2-3-practice)
+[1. Bank Marketing Dataset](#lesson-30-2-3-part-1) · [2. Work it out · Decide which marketing fields are available before the operator places a call](#lesson-30-2-3-part-2) · [3. Model and app · Why exclude call duration from the synthetic bank-marketing exercise?](#lesson-30-2-3-part-3) · [Practice and answers](#lesson-30-2-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-2-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.2.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.2.3 / Steps 1–3 · Bank Marketing Dataset</strong></p>
 
 <a id="lesson-30-2-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which field leaks the outcome of a call?
+Call duration becomes known only after the call. Which field leaks the outcome of a call?
 
-The shared calls are generated locally. In the worked program, start with <code>fields</code> at <code>[&#x27;prior_contacts&#x27;, &#x27;duration&#x27;]</code>. Follow that value to the result in step 5.
+The shared calls are generated locally.
 
 <a id="lesson-30-2-3-step-2"></a>
 
@@ -55,11 +62,13 @@ The UCI Bank Marketing duration field describes the call that has already occurr
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use the marketing exercise to audit whether a variable exists before an operator decides to call.
 
 <a id="lesson-30-2-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.2.3 / Steps 4–5 · Bank Marketing Dataset</strong></p>
+<p class="lesson-band"><strong>Section 30.2.3 / Steps 4–5 · Work it out · Decide which marketing fields are available before the operator places a call</strong></p>
 
 <a id="lesson-30-2-3-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. Column names in the synthetic teaching co
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Call duration becomes known only after the call. Use this case to decide which marketing fields are available before the operator places a call.
+
+**Worked reasoning.** A model trained to use it may look accurate on a historical file while lacking that input when the operator needs a score.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>fields</code> | <code>[&#x27;prior_contacts&#x27;, &#x27;duration&#x27;]</code> |
 | Terminal · final line | <code>[&#x27;prior_contacts&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-2-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.2.3 / Steps 6–7 · Why exclude call duration from the synthetic bank-marketing exercise?</strong></p>
+<p class="lesson-band"><strong>Section 30.2.3 / Steps 6–7 · Model and app · Why exclude call duration from the synthetic bank-marketing exercise?</strong></p>
 
 <a id="lesson-30-2-3-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-2-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -201,7 +220,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-2-3)
 
-**Continue.** [30.2.4 · Heart Disease Dataset](04-heart-disease-dataset.md#heart-disease-dataset). A diagnostic label and a seven-day subscription label lead to different error costs. The classroom probability cannot support a clinical conclusion.
+**You’re ready to continue when you can decide which marketing fields are available before the operator places a call** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.2.4 · Heart Disease Dataset](04-heart-disease-dataset.md#heart-disease-dataset). There you will state the limits of a classroom classification result.
 
 <!-- learning-navigation: start 30.2.3 bottom -->
 

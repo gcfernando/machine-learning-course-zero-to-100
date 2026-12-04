@@ -1,14 +1,21 @@
 <!-- node-id: 3.3.5; role: section -->
 # Choose the randomization unit
+
+**By the end of this unit, you can choose a randomization unit that keeps linked calls under one policy.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.3 Inferential Statistics](README.md#infer-from-a-sample) → 3.3.5 Design a Randomized Experiment
+
+**Build on the parent lesson.** [3.3 · Inferential Statistics](README.md#infer-from-a-sample) introduces how to explain what uncertainty remains when a population rate is estimated from a sample.
+
+**Before you start.** An estimate uses a sample to describe an unknown quantity. It would often change if you drew a new sample. [Revisit 3.1 · Probability Theory](../01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose the randomization unit](#lesson-3-3-5-part-1) · [2. Choose the randomization unit](#lesson-3-3-5-part-2) · [3. Why should these two email events be assigned together in a customer-level experiment?](#lesson-3-3-5-part-3) · [Practice and answers](#lesson-3-3-5-practice)
+[1. Choose the randomization unit](#lesson-3-3-5-part-1) · [2. Work it out · Choose a randomization unit that keeps linked calls under one policy](#lesson-3-3-5-part-2) · [3. Model and app · Why should these two email events be assigned together in a customer-level experiment?](#lesson-3-3-5-part-3) · [Practice and answers](#lesson-3-3-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-3-3-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.3.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.3.5 / Steps 1–3 · Choose the randomization unit</strong></p>
 
 <a id="lesson-3-3-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why should these two email events be assigned together in a customer-level experiment?
+What if a person’s first call changes their response to a second call?
 
-Randomize by customer when an earlier contact could affect a later opportunity for that customer. In the worked program, start with <code>loads</code> at <code>[[5, 15], [5, 15]]</code>. Follow that value to the result in step 5.
+Randomize by customer when an earlier contact could affect a later opportunity for that customer.
 
 <a id="lesson-3-3-5-step-2"></a>
 
@@ -55,11 +62,13 @@ A new routing rule affects the entire van. Randomizing parcels within a van woul
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sampling argument for uncertainty. If a group had no chance to enter the data, collecting representative records may matter more than a narrower interval.
+
 Randomize the customer when one contact can affect the next. Randomizing opportunities separately assumes that such carryover is negligible.
 
 <a id="lesson-3-3-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.3.5 / Steps 4–5 · Choose the randomization unit</strong></p>
+<p class="lesson-band"><strong>Section 3.3.5 / Steps 4–5 · Work it out · Choose a randomization unit that keeps linked calls under one policy</strong></p>
 
 <a id="lesson-3-3-5-step-4"></a>
 
@@ -82,12 +91,20 @@ The same customer appears twice with equal inputs and different outcomes. The ev
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** What if a person’s first call changes their response to a second call?
+
+**Worked reasoning.** Assign that person to a policy once so their calls do not mix the two treatments.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.3.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>loads</code> | <code>[[5, 15], [5, 15]]</code> |
 | Terminal · final line | <code>40 parcels</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-3-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.3.5 / Steps 6–7 · Why should these two email events be assigned together in a customer-level experiment?</strong></p>
+<p class="lesson-band"><strong>Section 3.3.5 / Steps 6–7 · Model and app · Why should these two email events be assigned together in a customer-level experiment?</strong></p>
 
 <a id="lesson-3-3-5-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-3-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -206,7 +225,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-3-5)
 
-**Continue.** [3.3.6 · Find where experiment records disappear](06-check-that-an-a-b-test-ran-as-planned.md#find-where-experiment-records-disappear). Trace eligibility, assignment and observation with separate counts before interpreting experiment results.
+**You’re ready to continue when you can choose a randomization unit that keeps linked calls under one policy** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.3.6 · Check That an A/B Test Ran as Planned](06-check-that-an-a-b-test-ran-as-planned.md#find-where-experiment-records-disappear). There you will trace an experiment from assignment through logging to observed outcomes.
 
 <!-- learning-navigation: start 3.3.5 bottom -->
 

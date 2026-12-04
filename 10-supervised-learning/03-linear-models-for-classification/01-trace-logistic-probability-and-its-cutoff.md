@@ -1,16 +1,23 @@
 <!-- node-id: 10.3.1; role: section -->
 # Trace logistic probability and its cutoff
+
+**By the end of this unit, you can convert a zero logistic score to a probability and compare it with a cutoff.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → [10.3 Linear Models for Classification](README.md#predict-an-event-before-choosing-an-action) → 10.3.1 Logistic Regression
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10.3 · Linear Models for Classification](README.md#predict-an-event-before-choosing-an-action) introduces how to separate a classifier’s numerical score from its chosen action.
+
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Trace logistic probability and its cutoff](#lesson-10-3-1-part-1) · [2. Trace logistic probability and its cutoff](#lesson-10-3-1-part-2) · [3. Which returned field can change when only the cutoff moves?](#lesson-10-3-1-part-3) · [Practice and answers](#lesson-10-3-1-practice)
+[1. Trace logistic probability and its cutoff](#lesson-10-3-1-part-1) · [2. Work it out · Convert a zero logistic score to a probability and compare it with a cutoff](#lesson-10-3-1-part-2) · [3. Model and app · Which returned field can change when only the cutoff moves?](#lesson-10-3-1-part-3) · [Practice and answers](#lesson-10-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-10-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 10.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 10.3.1 / Steps 1–3 · Trace logistic probability and its cutoff</strong></p>
 
 <a id="lesson-10-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which returned field can change when only the cutoff moves?
+In the logistic formula, the exponential of zero is one. Which returned field can change when only the cutoff moves?
 
-Move a cutoff while keeping the fitted probability fixed. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+Move a cutoff while keeping the fitted probability fixed.
 
 <a id="lesson-10-3-1-step-2"></a>
 
@@ -59,11 +66,13 @@ The sigmoid maps a real score z to one divided by one plus exp of minus z. At z=
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Use logistic probabilities with a declared calibration and cutoff policy. Raw scores and final decisions have different interpretations.
 
 <a id="lesson-10-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 10.3.1 / Steps 4–5 · Trace logistic probability and its cutoff</strong></p>
+<p class="lesson-band"><strong>Section 10.3.1 / Steps 4–5 · Work it out · Convert a zero logistic score to a probability and compare it with a cutoff</strong></p>
 
 <a id="lesson-10-3-1-step-4"></a>
 
@@ -89,6 +98,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** In the logistic formula, the exponential of zero is one. Use this case to convert a zero logistic score to a probability and compare it with a cutoff.
+
+**Worked reasoning.** At score zero the probability is one divided by two. Compare that probability with the declared policy cutoff.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 11 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
 | Line 19 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -157,7 +174,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 10.3.1 / Steps 6–7 · Which returned field can change when only the cutoff moves?</strong></p>
+<p class="lesson-band"><strong>Section 10.3.1 / Steps 6–7 · Model and app · Which returned field can change when only the cutoff moves?</strong></p>
 
 <a id="lesson-10-3-1-step-6"></a>
 
@@ -200,6 +217,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -228,7 +247,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-3-1)
 
-**Continue.** [10.3.2 · Compare a margin score with a probability](02-compare-a-margin-score-with-a-probability.md#compare-a-margin-score-with-a-probability). A large signed margin means a point is farther from a decision boundary. Displaying a percentage requires a separately checked probability conversion.
+**You’re ready to continue when you can convert a zero logistic score to a probability and compare it with a cutoff** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.3.2 · Other Linear Classifiers](02-compare-a-margin-score-with-a-probability.md#compare-a-margin-score-with-a-probability). There you will tell whether a linear classifier returns a margin or a probability.
 
 <!-- learning-navigation: start 10.3.1 bottom -->
 

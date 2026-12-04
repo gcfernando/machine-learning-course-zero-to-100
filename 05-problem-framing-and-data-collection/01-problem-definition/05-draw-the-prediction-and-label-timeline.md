@@ -1,16 +1,23 @@
 <!-- node-id: 5.1.5; role: section -->
 # Draw the prediction and label timeline
+
+**By the end of this unit, you can draw a timeline separating decision time, outcome window and label availability.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.1 Problem Definition](README.md#define-the-decision-before-fitting-a-model) → 5.1.5 Draw the Prediction and Label Timeline
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.1 · Problem Definition](README.md#define-the-decision-before-fitting-a-model) introduces how to describe the user, action and deadline for a proposed prediction.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Draw the prediction and label timeline](#lesson-5-1-5-part-1) · [2. Draw the prediction and label timeline](#lesson-5-1-5-part-2) · [3. On which day can the evaluator use the January 1 event’s label?](#lesson-5-1-5-part-3) · [Practice and answers](#lesson-5-1-5-practice)
+[1. Draw the prediction and label timeline](#lesson-5-1-5-part-1) · [2. Work it out · Draw a timeline separating decision time, outcome window and label availability](#lesson-5-1-5-part-2) · [3. Model and app · On which day can the evaluator use the January 1 event’s label?](#lesson-5-1-5-part-3) · [Practice and answers](#lesson-5-1-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-5-1-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.1.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.1.5 / Steps 1–3 · Draw the prediction and label timeline</strong></p>
 
 <a id="lesson-5-1-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What could the caller know before the call?
+An outcome may already have occurred before the database reports it. What could the caller know before the call?
 
-Give prediction, end of the observation window and label availability their own timestamps. In the worked program, start with <code>cutoff</code> at <code>10</code>. Follow that value to the result in step 5.
+Give prediction, end of the observation window and label availability their own timestamps.
 
 <a id="lesson-5-1-5-step-2"></a>
 
@@ -59,11 +66,13 @@ A policy chooses whom to call. If subscription outcomes are observed only for ca
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Draw a timeline when an observation, decision and label become available on different dates.
 
 <a id="lesson-5-1-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.1.5 / Steps 4–5 · Draw the prediction and label timeline</strong></p>
+<p class="lesson-band"><strong>Section 5.1.5 / Steps 4–5 · Work it out · Draw a timeline separating decision time, outcome window and label availability</strong></p>
 
 <a id="lesson-5-1-5-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An outcome may already have occurred before the database reports it. Use this case to draw a timeline separating decision time, outcome window and label availability.
+
+**Worked reasoning.** Mark the event and its reporting date separately before deciding which rows can train a model.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.1.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>features</code> | <code>{&#x27;prior_contacts&#x27;: [8, 9], &#x27;call_duration&#x27;: [11, 11], &#x27;late_upload&#x27;: [8, 12]}</code> |
 | Line 3 · <code>allowed</code> | <code>[&#x27;prior_contacts&#x27;]</code> |
 | Terminal · final line | <code>outcome ends 17 label arrives 20</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-1-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.1.5 / Steps 6–7 · On which day can the evaluator use the January 1 event’s label?</strong></p>
+<p class="lesson-band"><strong>Section 5.1.5 / Steps 6–7 · Model and app · On which day can the evaluator use the January 1 event’s label?</strong></p>
 
 <a id="lesson-5-1-5-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-1-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-1-5)
 
-**Continue.** [5.2 · Collect data for a declared observation](../02-data-collection/README.md#collect-data-for-a-declared-observation). Reconcile collected source rows with accepted events before discussing the size of the dataset.
+**You’re ready to continue when you can draw a timeline separating decision time, outcome window and label availability** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.2 · Data Collection](../02-data-collection/README.md#collect-data-for-a-declared-observation). There you will collect one row per opportunity with enough information to trace its source.
 
 <!-- learning-navigation: start 5.1.5 bottom -->
 

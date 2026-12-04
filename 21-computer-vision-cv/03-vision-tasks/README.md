@@ -1,5 +1,8 @@
 <!-- node-id: 21.3; role: topic -->
 # Choose outputs for the vision question
+
+**By the end of this unit, you can match a vision question to a class, a box or a pixel mask.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → 21.3 Core Vision Tasks
@@ -16,11 +19,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [21 · Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) introduces how to identify what an image model needs beyond the call form’s two inputs.
+
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose outputs for the vision question](#lesson-21-3-part-1) · [2. Choose outputs for the vision question](#lesson-21-3-part-2) · [3. What output would distinguish object detection from subscription classification?](#lesson-21-3-part-3) · [Practice and answers](#lesson-21-3-practice)
+[1. Choose outputs for the vision question](#lesson-21-3-part-1) · [2. Work it out · Match a vision question to a class, a box or a pixel mask](#lesson-21-3-part-2) · [3. Model and app · What output would distinguish object detection from subscription classification?](#lesson-21-3-part-3) · [Practice and answers](#lesson-21-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,15 +52,15 @@
 
 <a id="lesson-21-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 21.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 21.3 / Steps 1–3 · Choose outputs for the vision question</strong></p>
 
 <a id="lesson-21-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Does the application need a category,a region or a mask?
+Asking “what is in this picture?” may need one label. Does the application need a category,a region or a mask?
 
-A box, a mask and a class probability answer different questions. In the worked program, start with <code>image</code> at <code>[[0, 0, 0], [0, 255, 255], [0, 255, 255]]</code>. Follow that value to the result in step 5.
+A box, a mask and a class probability answer different questions.
 
 <a id="lesson-21-3-step-2"></a>
 
@@ -69,11 +76,13 @@ Start with a tiny geometric fixture and a transparent baseline. A thresholded br
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Choose classification, detection or segmentation by the spatial answer the user needs.
 
 <a id="lesson-21-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 21.3 / Steps 4–5 · Choose outputs for the vision question</strong></p>
+<p class="lesson-band"><strong>Topic 21.3 / Steps 4–5 · Work it out · Match a vision question to a class, a box or a pixel mask</strong></p>
 
 <a id="lesson-21-3-step-4"></a>
 
@@ -98,6 +107,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Asking “what is in this picture?” may need one label. Use this case to match a vision question to a class, a box or a pixel mask.
+
+**Worked reasoning.** Asking “where?” needs a location. Asking “which pixels?” needs a mask covering the corresponding positions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 21.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -106,6 +121,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 3 · <code>mask</code> | <code>[[False, False, False], [False, True, True], [False, True, True]]</code> |
 | Line 5 · <code>box</code> | <code>[1, 1, 3, 3]</code> |
 | Terminal · final line | <code>[1, 1, 3, 3]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -151,7 +168,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 21.3 / Steps 6–7 · What output would distinguish object detection from subscription classification?</strong></p>
+<p class="lesson-band"><strong>Topic 21.3 / Steps 6–7 · Model and app · What output would distinguish object detection from subscription classification?</strong></p>
 
 <a id="lesson-21-3-step-6"></a>
 
@@ -194,6 +211,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-21-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -231,7 +250,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-3)
 
-**Continue.** [21.3.1 · Classify a small image before scaling architectures](01-classify-a-small-image-before-scaling-architectures.md#classify-a-small-image-before-scaling-architectures). Before training an image classifier, define its image source and label. Use the tabular baseline to explain what extra evidence an image should add.
+**You’re ready to continue when you can match a vision question to a class, a box or a pixel mask** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21.3.1 · Image Classification](01-classify-a-small-image-before-scaling-architectures.md#classify-a-small-image-before-scaling-architectures). There you will design a held-out check that goes beyond memorizing extreme examples.
 
 <!-- learning-navigation: start 21.3 bottom -->
 

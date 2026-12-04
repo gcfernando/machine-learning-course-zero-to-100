@@ -1,14 +1,21 @@
 <!-- node-id: 15.1.4; role: section -->
 # Decision Thresholds
+
+**By the end of this unit, you can apply a declared cutoff including its boundary value.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.1 Classification Metrics](README.md#classification-metrics) → 15.1.4 Decision Thresholds
+
+**Build on the parent lesson.** [15.1 · Classification Metrics](README.md#classification-metrics) introduces how to derive true and false decisions by crossing actions with observed outcomes.
+
+**Before you start.** A positive case has the target event. A positive prediction is the model or policy saying yes. These two groups can contain different calls. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Decision Thresholds](#lesson-15-1-4-part-1) · [2. Decision Thresholds](#lesson-15-1-4-part-2) · [3. When can the decision change while the number on screen stays fixed?](#lesson-15-1-4-part-3) · [Practice and answers](#lesson-15-1-4-practice)
+[1. Decision Thresholds](#lesson-15-1-4-part-1) · [2. Work it out · Apply a declared cutoff including its boundary value](#lesson-15-1-4-part-2) · [3. Model and app · When can the decision change while the number on screen stays fixed?](#lesson-15-1-4-part-3) · [Practice and answers](#lesson-15-1-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-1-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.1.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.1.4 / Steps 1–3 · Decision Thresholds</strong></p>
 
 <a id="lesson-15-1-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What happens at the decision boundary?
+At a cutoff of 0.3 with a greater-than-or-equal rule, exactly 0.3 triggers contact. What happens at the decision boundary?
 
-If the cutoff crosses a probability, the action can flip while the probability remains fixed. In the worked program, start with <code>threshold</code> at <code>0.5</code>. Follow that value to the result in step 5.
+If the cutoff crosses a probability, the action can flip while the probability remains fixed.
 
 <a id="lesson-15-1-4-step-2"></a>
 
@@ -55,11 +62,13 @@ Three risk scores are 0.2, 0.5 and 0.8. The policy sends an alert for a score at
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with the cases your denominator describes. Change the metric when the decision question changes.
+
 Choose an action threshold when an estimate must trigger a decision under stated costs or capacity.
 
 <a id="lesson-15-1-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.1.4 / Steps 4–5 · Decision Thresholds</strong></p>
+<p class="lesson-band"><strong>Section 15.1.4 / Steps 4–5 · Work it out · Apply a declared cutoff including its boundary value</strong></p>
 
 <a id="lesson-15-1-4-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. Positions start at zero. Inspect borderli
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** At a cutoff of 0.3 with a greater-than-or-equal rule, exactly 0.3 triggers contact. Use this case to apply a declared cutoff including its boundary value.
+
+**Worked reasoning.** A score just below 0.3 does not.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.1.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -92,6 +107,8 @@ Follow the input into the calculation. Positions start at zero. Inspect borderli
 | Line 1 · <code>threshold</code> | <code>0.5</code> |
 | Line 2 · <code>scores</code> | <code>[0.2, 0.5, 0.8]</code> |
 | Terminal · final line | <code>[1, 2]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -127,7 +144,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-1-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.1.4 / Steps 6–7 · When can the decision change while the number on screen stays fixed?</strong></p>
+<p class="lesson-band"><strong>Section 15.1.4 / Steps 6–7 · Model and app · When can the decision change while the number on screen stays fixed?</strong></p>
 
 <a id="lesson-15-1-4-step-6"></a>
 
@@ -170,6 +187,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-1-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -196,7 +215,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-1-4)
 
-**Continue.** [15.1.5 · Measure Calibration and Choose a Decision](05-measure-calibration-and-choose-a-decision.md#measure-calibration-and-choose-a-decision). Use the second cohort to calibrate probabilities and the third to choose the action threshold. Save both decisions before the final test.
+**You’re ready to continue when you can apply a declared cutoff including its boundary value** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.1.5 · Measure Calibration and Choose a Decision](05-measure-calibration-and-choose-a-decision.md#measure-calibration-and-choose-a-decision). There you will separate checking probability calibration from choosing a contact decision.
 
 <!-- learning-navigation: start 15.1.4 bottom -->
 

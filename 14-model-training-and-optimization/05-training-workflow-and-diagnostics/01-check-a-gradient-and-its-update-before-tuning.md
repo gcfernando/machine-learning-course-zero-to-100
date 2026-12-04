@@ -1,16 +1,23 @@
 <!-- node-id: 14.5.1; role: section -->
 # Check a gradient and its update before tuning
+
+**By the end of this unit, you can check an analytic gradient against a small numerical change in loss.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → [14.5 Training Workflow and Diagnostics](README.md#compare-training-progress-with-development-behavior) → 14.5.1 Instrument Optimization and Tuning
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14.5 · Training Workflow and Diagnostics](README.md#compare-training-progress-with-development-behavior) introduces how to use development results to decide when to stop training.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check a gradient and its update before tuning](#lesson-14-5-1-part-1) · [2. Check a gradient and its update before tuning](#lesson-14-5-1-part-2) · [3. How do the sign of a slope and a checked numerical update help debug training?](#lesson-14-5-1-part-3) · [Practice and answers](#lesson-14-5-1-practice)
+[1. Check a gradient and its update before tuning](#lesson-14-5-1-part-1) · [2. Work it out · Check an analytic gradient against a small numerical change in loss](#lesson-14-5-1-part-2) · [3. Model and app · How do the sign of a slope and a checked numerical update help debug training?](#lesson-14-5-1-part-3) · [Practice and answers](#lesson-14-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-14-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 14.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 14.5.1 / Steps 1–3 · Check a gradient and its update before tuning</strong></p>
 
 <a id="lesson-14-5-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How do the sign of a slope and a checked numerical update help debug training?
+For a squared weight near one, compare the losses at 0.99 and 1.01. How do the sign of a slope and a checked numerical update help debug training?
 
-A negative slope at the initial guess calls for an upward step. In the worked program, start with <code>weight</code> at <code>1</code>. Follow that value to the result in step 5.
+A negative slope at the initial guess calls for an upward step.
 
 <a id="lesson-14-5-1-step-2"></a>
 
@@ -59,11 +66,13 @@ A finite-difference gradient compares nearby objective values with a declared st
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Check gradients numerically on a tiny case before attributing unstable updates to hyperparameters.
 
 <a id="lesson-14-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 14.5.1 / Steps 4–5 · Check a gradient and its update before tuning</strong></p>
+<p class="lesson-band"><strong>Section 14.5.1 / Steps 4–5 · Work it out · Check an analytic gradient against a small numerical change in loss</strong></p>
 
 <a id="lesson-14-5-1-step-4"></a>
 
@@ -94,6 +103,12 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For a squared weight near one, compare the losses at 0.99 and 1.01. Use this case to check an analytic gradient against a small numerical change in loss.
+
+**Worked reasoning.** Their difference divided by 0.02 gives two, matching the slope at one.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read each bar together with its category label and printed number. This picture 
 | Line 1 · <code>epsilon</code> | <code>1e-05</code> |
 | Line 6 · <code>values</code> | <code>[4, 4]</code> |
 | Terminal · final line | <code>[4.0, 4.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -152,7 +169,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 14.5.1 / Steps 6–7 · How do the sign of a slope and a checked numerical update help debug training?</strong></p>
+<p class="lesson-band"><strong>Section 14.5.1 / Steps 6–7 · Model and app · How do the sign of a slope and a checked numerical update help debug training?</strong></p>
 
 <a id="lesson-14-5-1-step-6"></a>
 
@@ -195,6 +212,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -223,7 +242,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-5-1)
 
-**Continue.** [15 · Model Evaluation, Selection, and Comparison](../../15-model-evaluation-selection-and-comparison/README.md#model-evaluation-selection-and-comparison). Compare probability accuracy and contact decisions separately. They answer different questions even on exactly the same 96 calls.
+**You’re ready to continue when you can check an analytic gradient against a small numerical change in loss** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15 · Model Evaluation, Selection, and Comparison](../../15-model-evaluation-selection-and-comparison/README.md#model-evaluation-selection-and-comparison). There you will choose a measure that evaluates the part of a prediction system you care about.
 
 <!-- learning-navigation: start 14.5.1 bottom -->
 

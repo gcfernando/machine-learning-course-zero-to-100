@@ -1,5 +1,8 @@
 <!-- node-id: 7.3; role: topic -->
 # Normalize units before comparing values
+
+**By the end of this unit, you can standardize representations without changing what the original values mean.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → 7.3 Fixing Inconsistent Data
@@ -12,11 +15,15 @@
 | 7.3.2 | Section | [Constrain a spelling repair](02-fixing-typos-and-spelling-variations.md#constrain-a-spelling-repair) |
 | 7.3.3 | Section | [Check values together](03-validating-data.md#check-values-together) |
 
+**Build on the parent lesson.** [7 · Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) introduces how to choose how to handle a replay, a missing count and an invalid count.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Normalize units before comparing values](#lesson-7-3-part-1) · [2. Normalize units before comparing values](#lesson-7-3-part-2) · [3. What is the unit of the gap between January 1 and January 11 in the lab?](#lesson-7-3-part-3) · [Practice and answers](#lesson-7-3-practice)
+[1. Normalize units before comparing values](#lesson-7-3-part-1) · [2. Work it out · Standardize representations without changing what the original values mean](#lesson-7-3-part-2) · [3. Model and app · What is the unit of the gap between January 1 and January 11 in the lab?](#lesson-7-3-part-3) · [Practice and answers](#lesson-7-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-7-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 7.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 7.3 / Steps 1–3 · Normalize units before comparing values</strong></p>
 
 <a id="lesson-7-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What is the unit of the gap between January 1 and January 11 in the lab?
+Two channel labels differ only by a documented spelling variation. What is the unit of the gap between January 1 and January 11 in the lab?
 
-Bring time fields into one declared unit and timezone before subtracting them. In the worked program, start with <code>original</code> at <code>[[2, &#x27;kg&#x27;], [750, &#x27;g&#x27;]]</code>. Follow that value to the result in step 5.
+Bring time fields into one declared unit and timezone before subtracting them.
 
 <a id="lesson-7-3-step-2"></a>
 
@@ -63,11 +70,13 @@ A crate reported as 2 kg and another as 750 g cannot be averaged as 2 and 750. C
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Normalize measurement units before comparing ranges or building numerical features.
 
 <a id="lesson-7-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 7.3 / Steps 4–5 · Normalize units before comparing values</strong></p>
+<p class="lesson-band"><strong>Topic 7.3 / Steps 4–5 · Work it out · Standardize representations without changing what the original values mean</strong></p>
 
 <a id="lesson-7-3-step-4"></a>
 
@@ -86,6 +95,12 @@ The label is released ten days after each call. Duration is recorded after conta
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two channel labels differ only by a documented spelling variation. Use this case to standardize representations without changing what the original values mean.
+
+**Worked reasoning.** Preserve the originals and apply a declared normalization so later readers can trace the change.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ The label is released ten days after each call. Duration is recorded after conta
 | Line 1 · <code>original</code> | <code>[[2, &#x27;kg&#x27;], [750, &#x27;g&#x27;]]</code> |
 | Line 2 · <code>factors</code> | <code>{&#x27;kg&#x27;: 1, &#x27;g&#x27;: 0.001}</code> |
 | Terminal · final line | <code>[2, 0.75]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -142,7 +159,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 7.3 / Steps 6–7 · What is the unit of the gap between January 1 and January 11 in the lab?</strong></p>
+<p class="lesson-band"><strong>Topic 7.3 / Steps 6–7 · Model and app · What is the unit of the gap between January 1 and January 11 in the lab?</strong></p>
 
 <a id="lesson-7-3-step-6"></a>
 
@@ -185,6 +202,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -217,7 +236,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-3)
 
-**Continue.** [7.3.1 · Decode a date from the supplier's contract](01-standardizing-formats.md#decode-a-date-from-the-suppliers-contract). Use the source’s documented date representation before deriving elapsed time.
+**You’re ready to continue when you can standardize representations without changing what the original values mean** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.3.1 · Standardizing Formats](01-standardizing-formats.md#decode-a-date-from-the-suppliers-contract). There you will apply an explicit format rule to equivalent input values.
 
 <!-- learning-navigation: start 7.3 bottom -->
 

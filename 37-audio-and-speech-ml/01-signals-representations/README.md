@@ -1,5 +1,8 @@
 <!-- node-id: 37.1; role: topic -->
 # Sample a waveform with units and an identity
+
+**By the end of this unit, you can convert between sample count, sample rate and recording duration.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [37 Audio and Speech ML](../README.md#audio-and-speech-machine-learning) → 37.1 Audio Signals and Representations
@@ -12,11 +15,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [37 · Audio and Speech ML](../README.md#audio-and-speech-machine-learning) introduces how to distinguish call metadata from an audio signal.
+
+**Before you start.** A waveform is a sequence of measured amplitudes. Sample rate counts those measurements per second. Frequency counts cycles per second, measured in hertz. [Revisit 33.4.1 · Read a Periodic Signal](../../33-math-bridge/04-trigonometry-complex/01-read-amplitude-frequency-and-phase.md#read-amplitudefrequency-and-phase).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Sample a waveform with units and an identity](#lesson-37-1-part-1) · [2. Sample a waveform with units and an identity](#lesson-37-1-part-2) · [3. Does the call duration let you reconstruct the sound pressure samples?](#lesson-37-1-part-3) · [Practice and answers](#lesson-37-1-practice)
+[1. Sample a waveform with units and an identity](#lesson-37-1-part-1) · [2. Work it out · Convert between sample count, sample rate and recording duration](#lesson-37-1-part-2) · [3. Model and app · Does the call duration let you reconstruct the sound pressure samples?](#lesson-37-1-part-3) · [Practice and answers](#lesson-37-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-37-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 37.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 37.1 / Steps 1–3 · Sample a waveform with units and an identity</strong></p>
 
 <a id="lesson-37-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What numbers enter an audio model?
+A signal sampled 1,000 times per second has one millisecond between samples. What numbers enter an audio model?
 
-A waveform is an ordered series of pressure-related samples. In the worked program, start with <code>sample_rate</code> at <code>8</code>. Follow that value to the result in step 5.
+A waveform is an ordered series of pressure-related samples.
 
 <a id="lesson-37-1-step-2"></a>
 
@@ -65,11 +72,13 @@ Sampling below the needed rate can alias distinct signals into identical samples
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use signal calculations on actual samples with a known rate. A channel name or total duration cannot recover the sound.
+
 Preserve sample rate, amplitude convention and source identity before comparing recordings.
 
 <a id="lesson-37-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 37.1 / Steps 4–5 · Sample a waveform with units and an identity</strong></p>
+<p class="lesson-band"><strong>Topic 37.1 / Steps 4–5 · Work it out · Convert between sample count, sample rate and recording duration</strong></p>
 
 <a id="lesson-37-1-step-4"></a>
 
@@ -94,6 +103,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A signal sampled 1,000 times per second has one millisecond between samples. Use this case to convert between sample count, sample rate and recording duration.
+
+**Worked reasoning.** A thousand such samples represent one second of audio under the usual sample-count convention.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 37.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 3 · <code>seconds</code> | <code>[0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875]</code> |
 | Line 5 · <code>alias</code> | <code>[0, -0.707107, -1, -0.707107, 8.57253e-16, 0.707107, 1, 0.707107]</code> |
 | Terminal · final line | <code>duration 1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -157,7 +174,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-37-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 37.1 / Steps 6–7 · Does the call duration let you reconstruct the sound pressure samples?</strong></p>
+<p class="lesson-band"><strong>Topic 37.1 / Steps 6–7 · Model and app · Does the call duration let you reconstruct the sound pressure samples?</strong></p>
 
 <a id="lesson-37-1-step-6"></a>
 
@@ -202,6 +219,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-37-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -237,7 +256,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-37-1)
 
-**Continue.** [37.1.1 · Read time and frequency representations](01-read-time-and-frequency-representations.md#read-time-and-frequency-representations). Time and frequency representations need a sampling interval. A UTC timestamp identifies when an event occurred and cannot provide that interval.
+**You’re ready to continue when you can convert between sample count, sample rate and recording duration** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [37.1.1 · From Waveform to Spectrogram](01-read-time-and-frequency-representations.md#read-time-and-frequency-representations). There you will locate a tone on a spectrogram using the sample rate and frame length.
 
 <!-- learning-navigation: start 37.1 bottom -->
 

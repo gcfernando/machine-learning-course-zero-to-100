@@ -1,5 +1,8 @@
 <!-- node-id: 7.1.3; role: section -->
 # Choose a rule you can reuse tomorrow
+
+**By the end of this unit, you can choose between retaining, removing and filling a missing observation.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.1 Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) → 7.1.3 Handling Strategies
@@ -13,11 +16,15 @@
 | 7.1.3.3 | Subsection | [Borrow information from a similar observation](03-handling-strategies.md#borrow-information-from-a-similar-observation) |
 | 7.1.3.4 | Subsection | [Distinguish observed and filled values](03-handling-strategies.md#distinguish-observed-and-filled-values) |
 
+**Build on the parent lesson.** [7.1 · Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) introduces how to preserve the distinction between an unknown count and a measured zero.
+
+**Before you start.** A missing observation has no recorded value. Filling it supplies a substitute, and the original missing status can still matter. [Revisit 6.2.2 · Data Types, Common Issues, and Preprocessing Techniques](../../06-exploratory-data-analysis-eda/02-understanding-data-types/02-issues-and-preprocessing.md#match-a-data-issue-to-a-checked-action).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a rule you can reuse tomorrow](#lesson-7-1-3-part-1) · [2. Choose a rule you can reuse tomorrow](#lesson-7-1-3-part-2) · [3. Which number should the backend substitute for a blank count?](#lesson-7-1-3-part-3) · [Practice and answers](#lesson-7-1-3-practice)
+[1. Choose a rule you can reuse tomorrow](#lesson-7-1-3-part-1) · [2. Work it out · Choose between retaining, removing and filling a missing observation](#lesson-7-1-3-part-2) · [3. Model and app · Which number should the backend substitute for a blank count?](#lesson-7-1-3-part-3) · [Practice and answers](#lesson-7-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,15 +49,15 @@
 
 <a id="lesson-7-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.1.3 / Steps 1–3 · Choose a rule you can reuse tomorrow</strong></p>
 
 <a id="lesson-7-1-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which number should the backend substitute for a blank count?
+A row has a known channel and outcome but no count. Which number should the backend substitute for a blank count?
 
-Fit one replacement on the training partition and reuse it during evaluation and serving. In the worked program, start with <code>replacement</code> at <code>4</code>. Follow that value to the result in step 5.
+Fit one replacement on the training partition and reuse it during evaluation and serving.
 
 <a id="lesson-7-1-3-step-2"></a>
 
@@ -64,11 +71,13 @@ Freeze the partition before choosing replacements. Training counts 2, 4 and 9 ha
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a missing-value rule when information is absent. If the recorded value is impossible or the event is duplicated, investigate that different problem.
+
 Choose a reusable missing-value policy while fitting. Test the same policy on an entirely missing later batch.
 
 <a id="lesson-7-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.1.3 / Steps 4–5 · Choose a rule you can reuse tomorrow</strong></p>
+<p class="lesson-band"><strong>Section 7.1.3 / Steps 4–5 · Work it out · Choose between retaining, removing and filling a missing observation</strong></p>
 
 <a id="lesson-7-1-3-step-4"></a>
 
@@ -92,6 +101,12 @@ The first two count cells are empty. A recorded count of one appears on the thir
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A row has a known channel and outcome but no count. Use this case to choose between retaining, removing and filling a missing observation.
+
+**Worked reasoning.** Removing it also removes the known information. Compare that loss with a documented training-fitted replacement.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -99,6 +114,8 @@ The first two count cells are empty. A recorded count of one appears on the thir
 | Line 2 · <code>replacement</code> | <code>4</code> |
 | Line 3 · <code>later</code> | <code>[None, 100]</code> |
 | Terminal · final line | <code>[4, 100]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.1.3 / Steps 6–7 · Which number should the backend substitute for a blank count?</strong></p>
+<p class="lesson-band"><strong>Section 7.1.3 / Steps 6–7 · Model and app · Which number should the backend substitute for a blank count?</strong></p>
 
 <a id="lesson-7-1-3-step-6"></a>
 
@@ -186,6 +203,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-1-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-1-3)
 
-**Continue.** [7.1.3.1 · Count what complete-case deletion removes](03-handling-strategies.md#count-what-complete-case-deletion-removes). Count complete and incomplete records and compare who would disappear under deletion.
+**You’re ready to continue when you can choose between retaining, removing and filling a missing observation** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.1.3.1 · Removal](03-handling-strategies.md#count-what-complete-case-deletion-removes). There you will count who would be excluded by a complete-record rule.
 
 <!-- learning-navigation: start 7.1.3 bottom -->
 
@@ -233,13 +254,20 @@ Continue when you can give both the result and the reason for the action.
 <!-- learning-navigation: end 7.1.3 bottom -->
 <!-- node-id: 7.1.3.1; role: subsection -->
 ## Count what complete-case deletion removes
+
+**By the end of this unit, you can count who would be excluded by a complete-record rule.**
+
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.1 Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) → [7.1.3 Handling Strategies](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow) → 7.1.3.1 Removal
+
+**Build on the parent lesson.** [7.1.3 · Handling Strategies](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow) introduces how to choose between retaining, removing and filling a missing observation.
+
+**Before you start.** A missing observation has no recorded value. Filling it supplies a substitute, and the original missing status can still matter. [Revisit 6.2.2 · Data Types, Common Issues, and Preprocessing Techniques](../../06-exploratory-data-analysis-eda/02-understanding-data-types/02-issues-and-preprocessing.md#match-a-data-issue-to-a-checked-action).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Count what complete-case deletion removes](#lesson-7-1-3-1-part-1) · [2. Count what complete-case deletion removes](#lesson-7-1-3-1-part-2) · [3. How many training calls would a complete-count filter retain?](#lesson-7-1-3-1-part-3) · [Practice and answers](#lesson-7-1-3-1-practice)
+[1. Count what complete-case deletion removes](#lesson-7-1-3-1-part-1) · [2. Work it out · Count who would be excluded by a complete-record rule](#lesson-7-1-3-1-part-2) · [3. Model and app · How many training calls would a complete-count filter retain?](#lesson-7-1-3-1-part-3) · [Practice and answers](#lesson-7-1-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -264,15 +292,15 @@ Continue when you can give both the result and the reason for the action.
 
 <a id="lesson-7-1-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.1 / Steps 1–3 · Count what complete-case deletion removes</strong></p>
 
 <a id="lesson-7-1-3-1-step-1"></a>
 
 ### 1. Introduction: build intuition
 
-How many training calls would a complete-count filter retain?
+Suppose four calls contain one blank count. How many training calls would a complete-count filter retain?
 
-Count complete and incomplete records and compare who would disappear under deletion. In the worked program, start with <code>pairs</code> at <code>[[4, 2], [5, None], [None, 3]]</code>. Follow that value to the result in step 5.
+Count complete and incomplete records and compare who would disappear under deletion.
 
 <a id="lesson-7-1-3-1-step-2"></a>
 
@@ -286,11 +314,13 @@ An order record has two fields, price and distance. Dropping every row with eith
 
 ### 3. When and where to use it
 
+**Choose the situation.** Choose a missing-value rule when information is absent. If the recorded value is impossible or the event is duplicated, investigate that different problem.
+
 Consider complete-case deletion only after measuring the number and kinds of observations it removes.
 
 <a id="lesson-7-1-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.1 / Steps 4–5 · Count what complete-case deletion removes</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.1 / Steps 4–5 · Work it out · Count who would be excluded by a complete-record rule</strong></p>
 
 <a id="lesson-7-1-3-1-step-4"></a>
 
@@ -314,6 +344,12 @@ The first two count cells are empty. A recorded count of one appears on the thir
 
 ### 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose four calls contain one blank count. Use this case to count who would be excluded by a complete-record rule.
+
+**Worked reasoning.** Crossing out that entire row leaves three calls. Check its channel and outcome before assuming the smaller sample represents the original group.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.1.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -321,6 +357,8 @@ The first two count cells are empty. A recorded count of one appears on the thir
 | Line 1 · <code>pairs</code> | <code>[[4, 2], [5, None], [None, 3]]</code> |
 | Line 2 · <code>complete</code> | <code>[[4, 2]]</code> |
 | Terminal · final line | <code>[(4, 2)] 1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -364,7 +402,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-1-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.1 / Steps 6–7 · How many training calls would a complete-count filter retain?</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.1 / Steps 6–7 · Model and app · How many training calls would a complete-count filter retain?</strong></p>
 
 <a id="lesson-7-1-3-1-step-6"></a>
 
@@ -407,6 +445,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-1-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ### Practical quiz
 
 > [!TIP]
@@ -433,7 +473,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-1-3-1)
 
-**Continue.** [7.1.3.2 · Fill a gap without looking into the future](03-handling-strategies.md#fill-a-gap-without-looking-into-the-future). Forward filling needs an earlier, known value from the same entity and a justified persistence assumption.
+**You’re ready to continue when you can count who would be excluded by a complete-record rule** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.1.3.2 · Simple Imputation](03-handling-strategies.md#fill-a-gap-without-looking-into-the-future). There you will reuse a learned replacement when a later record has no observed count.
 
 <!-- learning-navigation: start 7.1.3.1 bottom -->
 
@@ -452,13 +494,20 @@ Continue when you can give both the result and the reason for the action.
 <!-- learning-navigation: end 7.1.3.1 bottom -->
 <!-- node-id: 7.1.3.2; role: subsection -->
 ## Fill a gap without looking into the future
+
+**By the end of this unit, you can reuse a learned replacement when a later record has no observed count.**
+
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.1 Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) → [7.1.3 Handling Strategies](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow) → 7.1.3.2 Simple Imputation
+
+**Build on the parent lesson.** [7.1.3 · Handling Strategies](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow) introduces how to choose between retaining, removing and filling a missing observation.
+
+**Before you start.** A missing observation has no recorded value. Filling it supplies a substitute, and the original missing status can still matter. [Revisit 6.2.2 · Data Types, Common Issues, and Preprocessing Techniques](../../06-exploratory-data-analysis-eda/02-understanding-data-types/02-issues-and-preprocessing.md#match-a-data-issue-to-a-checked-action).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Fill a gap without looking into the future](#lesson-7-1-3-2-part-1) · [2. Fill a gap without looking into the future](#lesson-7-1-3-2-part-2) · [3. May the first phone call borrow the second call’s history?](#lesson-7-1-3-2-part-3) · [Practice and answers](#lesson-7-1-3-2-practice)
+[1. Fill a gap without looking into the future](#lesson-7-1-3-2-part-1) · [2. Work it out · Reuse a learned replacement when a later record has no observed count](#lesson-7-1-3-2-part-2) · [3. Model and app · May the first phone call borrow the second call’s history?](#lesson-7-1-3-2-part-3) · [Practice and answers](#lesson-7-1-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -483,15 +532,15 @@ Continue when you can give both the result and the reason for the action.
 
 <a id="lesson-7-1-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.2 / Steps 1–3 · Fill a gap without looking into the future</strong></p>
 
 <a id="lesson-7-1-3-2-step-1"></a>
 
 ### 1. Introduction: build intuition
 
-May the first phone call borrow the second call’s history?
+For illustrative training counts 1, 2 and 6, the median is 2. May the first phone call borrow the second call’s history?
 
-Forward filling needs an earlier, known value from the same entity and a justified persistence assumption. In the worked program, start with <code>earlier</code> at <code>10</code>. Follow that value to the result in step 5.
+Forward filling needs an earlier, known value from the same entity and a justified persistence assumption.
 
 <a id="lesson-7-1-3-2-step-2"></a>
 
@@ -505,11 +554,13 @@ Minute zero has reading 10, minute one is blank, minute two has 16. At minute on
 
 ### 3. When and where to use it
 
+**Choose the situation.** Choose a missing-value rule when information is absent. If the recorded value is impossible or the event is duplicated, investigate that different problem.
+
 Use a training-fitted replacement when future requests may be blank. A later batch must not choose its own replacement.
 
 <a id="lesson-7-1-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.2 / Steps 4–5 · Fill a gap without looking into the future</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.2 / Steps 4–5 · Work it out · Reuse a learned replacement when a later record has no observed count</strong></p>
 
 <a id="lesson-7-1-3-2-step-4"></a>
 
@@ -528,6 +579,12 @@ The label is released ten days after each call. Duration is recorded after conta
 
 ### 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For illustrative training counts 1, 2 and 6, the median is 2. Use this case to reuse a learned replacement when a later record has no observed count.
+
+**Worked reasoning.** A later blank receives 2 even if every later value is blank. The real call model learned its replacement of 3 from its own training rows.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.1.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -535,6 +592,8 @@ The label is released ten days after each call. Duration is recorded after conta
 | Line 1 · <code>earlier</code> | <code>10</code> |
 | Line 1 · <code>later</code> | <code>16</code> |
 | Terminal · final line | <code>retrospective 13.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -581,7 +640,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-1-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.2 / Steps 6–7 · May the first phone call borrow the second call’s history?</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.2 / Steps 6–7 · Model and app · May the first phone call borrow the second call’s history?</strong></p>
 
 <a id="lesson-7-1-3-2-step-6"></a>
 
@@ -624,6 +683,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-1-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ### Practical quiz
 
 > [!TIP]
@@ -650,7 +711,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-1-3-2)
 
-**Continue.** [7.1.3.3 · Borrow information from a similar observation](03-handling-strategies.md#borrow-information-from-a-similar-observation). A neighbor-based fill requires observable comparable features and a training-only reference set.
+**You’re ready to continue when you can reuse a learned replacement when a later record has no observed count** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.1.3.3 · Advanced Imputation](03-handling-strategies.md#borrow-information-from-a-similar-observation). There you will choose admissible information for filling a value from similar training examples.
 
 <!-- learning-navigation: start 7.1.3.2 bottom -->
 
@@ -669,13 +732,20 @@ Continue when you can give both the result and the reason for the action.
 <!-- learning-navigation: end 7.1.3.2 bottom -->
 <!-- node-id: 7.1.3.3; role: subsection -->
 ## Borrow information from a similar observation
+
+**By the end of this unit, you can choose admissible information for filling a value from similar training examples.**
+
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.1 Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) → [7.1.3 Handling Strategies](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow) → 7.1.3.3 Advanced Imputation
+
+**Build on the parent lesson.** [7.1.3 · Handling Strategies](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow) introduces how to choose between retaining, removing and filling a missing observation.
+
+**Before you start.** A missing observation has no recorded value. Filling it supplies a substitute, and the original missing status can still matter. [Revisit 6.2.2 · Data Types, Common Issues, and Preprocessing Techniques](../../06-exploratory-data-analysis-eda/02-understanding-data-types/02-issues-and-preprocessing.md#match-a-data-issue-to-a-checked-action).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Borrow information from a similar observation](#lesson-7-1-3-3-part-1) · [2. Borrow information from a similar observation](#lesson-7-1-3-3-part-2) · [3. Would knowing only that both events used phone identify the correct missing count?](#lesson-7-1-3-3-part-3) · [Practice and answers](#lesson-7-1-3-3-practice)
+[1. Borrow information from a similar observation](#lesson-7-1-3-3-part-1) · [2. Work it out · Choose admissible information for filling a value from similar training examples](#lesson-7-1-3-3-part-2) · [3. Model and app · Would knowing only that both events used phone identify the correct missing count?](#lesson-7-1-3-3-part-3) · [Practice and answers](#lesson-7-1-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -700,15 +770,15 @@ Continue when you can give both the result and the reason for the action.
 
 <a id="lesson-7-1-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.3 / Steps 1–3 · Borrow information from a similar observation</strong></p>
 
 <a id="lesson-7-1-3-3-step-1"></a>
 
 ### 1. Introduction: build intuition
 
-Would knowing only that both events used phone identify the correct missing count?
+A call is still in progress. Would knowing only that both events used phone identify the correct missing count?
 
-A neighbor-based fill requires observable comparable features and a training-only reference set. In the worked program, start with <code>training</code> at <code>[[1, 3], [4, 9]]</code>. Follow that value to the result in step 5.
+A neighbor-based fill requires observable comparable features and a training-only reference set.
 
 <a id="lesson-7-1-3-3-step-2"></a>
 
@@ -722,11 +792,13 @@ Training parcels with weights 1 and 4 kg have known costs of 3 and 9 units. A pa
 
 ### 3. When and where to use it
 
+**Choose the situation.** Choose a missing-value rule when information is absent. If the recorded value is impossible or the event is duplicated, investigate that different problem.
+
 Borrow information from neighbors only when similarity uses available inputs and there are suitable observed training values.
 
 <a id="lesson-7-1-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.3 / Steps 4–5 · Borrow information from a similar observation</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.3 / Steps 4–5 · Work it out · Choose admissible information for filling a value from similar training examples</strong></p>
 
 <a id="lesson-7-1-3-3-step-4"></a>
 
@@ -750,6 +822,12 @@ The first two count cells are empty. A recorded count of one appears on the thir
 
 ### 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A call is still in progress. Use this case to choose admissible information for filling a value from similar training examples.
+
+**Worked reasoning.** Could its eventual subscription identify a similar call? That answer comes later. Choose neighbors using only permitted information available at the time.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.1.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -758,6 +836,8 @@ The first two count cells are empty. A recorded count of one appears on the thir
 | Line 2 · <code>weight</code> | <code>3.5</code> |
 | Line 3 · <code>near</code> | <code>[4, 9]</code> |
 | Terminal · final line | <code>(4, 9) 9</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -802,7 +882,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-1-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.3 / Steps 6–7 · Would knowing only that both events used phone identify the correct missing count?</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.3 / Steps 6–7 · Model and app · Would knowing only that both events used phone identify the correct missing count?</strong></p>
 
 <a id="lesson-7-1-3-3-step-6"></a>
 
@@ -845,6 +925,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-1-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ### Practical quiz
 
 > [!TIP]
@@ -871,7 +953,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-1-3-3)
 
-**Continue.** [7.1.3.4 · Distinguish observed and filled values](03-handling-strategies.md#distinguish-observed-and-filled-values). A missingness flag can record the difference between observed and substituted counts if it is included during fitting.
+**You’re ready to continue when you can choose admissible information for filling a value from similar training examples** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.1.3.4 · Missing-Indicator Features](03-handling-strategies.md#distinguish-observed-and-filled-values). There you will show what a missing-value indicator preserves after filling a blank.
 
 <!-- learning-navigation: start 7.1.3.3 bottom -->
 
@@ -890,13 +974,20 @@ Continue when you can give both the result and the reason for the action.
 <!-- learning-navigation: end 7.1.3.3 bottom -->
 <!-- node-id: 7.1.3.4; role: subsection -->
 ## Distinguish observed and filled values
+
+**By the end of this unit, you can show what a missing-value indicator preserves after filling a blank.**
+
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.1 Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) → [7.1.3 Handling Strategies](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow) → 7.1.3.4 Missing-Indicator Features
+
+**Build on the parent lesson.** [7.1.3 · Handling Strategies](03-handling-strategies.md#choose-a-rule-you-can-reuse-tomorrow) introduces how to choose between retaining, removing and filling a missing observation.
+
+**Before you start.** A missing observation has no recorded value. Filling it supplies a substitute, and the original missing status can still matter. [Revisit 6.2.2 · Data Types, Common Issues, and Preprocessing Techniques](../../06-exploratory-data-analysis-eda/02-understanding-data-types/02-issues-and-preprocessing.md#match-a-data-issue-to-a-checked-action).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Distinguish observed and filled values](#lesson-7-1-3-4-part-1) · [2. Distinguish observed and filled values](#lesson-7-1-3-4-part-2) · [3. Can the saved predictor distinguish blank/phone from three/phone?](#lesson-7-1-3-4-part-3) · [Practice and answers](#lesson-7-1-3-4-practice)
+[1. Distinguish observed and filled values](#lesson-7-1-3-4-part-1) · [2. Work it out · Show what a missing-value indicator preserves after filling a blank](#lesson-7-1-3-4-part-2) · [3. Model and app · Can the saved predictor distinguish blank/phone from three/phone?](#lesson-7-1-3-4-part-3) · [Practice and answers](#lesson-7-1-3-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -921,7 +1012,7 @@ Continue when you can give both the result and the reason for the action.
 
 <a id="lesson-7-1-3-4-part-1"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.4 / Steps 1–3 · Distinguish observed and filled values</strong></p>
 
 <a id="lesson-7-1-3-4-step-1"></a>
 
@@ -943,11 +1034,13 @@ A trained replacement of four makes a blank count and a recorded four look ident
 
 ### 3. When and where to use it
 
+**Choose the situation.** Choose a missing-value rule when information is absent. If the recorded value is impossible or the event is duplicated, investigate that different problem.
+
 Keep a missingness indicator when knowing which values were filled matters for auditing or prediction.
 
 <a id="lesson-7-1-3-4-part-2"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.4 / Steps 4–5 · Distinguish observed and filled values</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.4 / Steps 4–5 · Work it out · Show what a missing-value indicator preserves after filling a blank</strong></p>
 
 <a id="lesson-7-1-3-4-step-4"></a>
 
@@ -971,12 +1064,20 @@ The first two count cells are empty. A recorded count of one appears on the thir
 
 ### 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A genuine 3 and a blank filled with 3 now have equal counts. Use this case to show what a missing-value indicator preserves after filling a blank.
+
+**Worked reasoning.** Add a second field indicating whether the count was originally missing. The two rows become distinguishable.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.1.3.4.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>4 0</code> |
 | Terminal · final line | <code>0 0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -1022,7 +1123,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-1-3-4-part-3"></a>
 
-<p class="lesson-band"><strong>Subsection 7.1.3.4 / Steps 6–7 · Can the saved predictor distinguish blank/phone from three/phone?</strong></p>
+<p class="lesson-band"><strong>Subsection 7.1.3.4 / Steps 6–7 · Model and app · Can the saved predictor distinguish blank/phone from three/phone?</strong></p>
 
 <a id="lesson-7-1-3-4-step-6"></a>
 
@@ -1065,6 +1166,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-1-3-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ### Practical quiz
 
 > [!TIP]
@@ -1091,7 +1194,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-1-3-4)
 
-**Continue.** [7.2 · Define one observation before deduplicating](../02-removing-duplicates/README.md#define-one-observation-before-deduplicating). Deduplicate by the event identifier and payload together. A customer is allowed to return.
+**You’re ready to continue when you can show what a missing-value indicator preserves after filling a blank** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.2 · Removing Duplicates](../02-removing-duplicates/README.md#define-one-observation-before-deduplicating). There you will decide whether two similar records represent one event or two.
 
 <!-- learning-navigation: start 7.1.3.4 bottom -->
 

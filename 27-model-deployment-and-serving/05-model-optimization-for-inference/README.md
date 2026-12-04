@@ -1,14 +1,21 @@
 <!-- node-id: 27.5; role: topic -->
 # Model Optimization for Inference
+
+**By the end of this unit, you can evaluate the practical trade-offs of a compressed model.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [27 Model Deployment and Serving](../README.md#model-deployment-and-serving) → 27.5 Model Optimization for Inference
+
+**Build on the parent lesson.** [27 · Model Deployment and Serving](../README.md#model-deployment-and-serving) introduces how to show a useful result or error for the current browser request.
+
+**Before you start.** A client sends a request to a service. The service validates it, prepares the inputs, scores a saved model and returns a response. [Revisit 25.1 · System Design Process](../../25-machine-learning-system-design/01-design-process/README.md#design-the-decision-and-its-interfaces).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Model Optimization for Inference](#lesson-27-5-part-1) · [2. Model Optimization for Inference](#lesson-27-5-part-2) · [3. How can you check that batching preserved inference behavior?](#lesson-27-5-part-3) · [Practice and answers](#lesson-27-5-practice)
+[1. Model Optimization for Inference](#lesson-27-5-part-1) · [2. Work it out · Evaluate the practical trade-offs of a compressed model](#lesson-27-5-part-2) · [3. Model and app · How can you check that batching preserved inference behavior?](#lesson-27-5-part-3) · [Practice and answers](#lesson-27-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-27-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 27.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 27.5 / Steps 1–3 · Model Optimization for Inference</strong></p>
 
 <a id="lesson-27-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How much parameter memory does quantization change?
+A smaller file can still be slower or change predictions. How much parameter memory does quantization change?
 
-Combine requests only if their scores and order survive the optimization. In the worked program, start with <code>bytes_each</code> at <code>4</code>. Follow that value to the result in step 5.
+Combine requests only if their scores and order survive the optimization.
 
 <a id="lesson-27-5-step-2"></a>
 
@@ -55,11 +62,13 @@ A model has eight scalar weights. Float32 uses four bytes per weight; int8 uses 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use request-time scoring when fresh input matters. Scheduled results may suffice when inputs are stable and the decision need not be immediate.
+
 Optimize a deployed representation only after measuring latency or resource constraints and checking prediction parity.
 
 <a id="lesson-27-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 27.5 / Steps 4–5 · Model Optimization for Inference</strong></p>
+<p class="lesson-band"><strong>Topic 27.5 / Steps 4–5 · Work it out · Evaluate the practical trade-offs of a compressed model</strong></p>
 
 <a id="lesson-27-5-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. Raw weight size excludes activations, sca
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A smaller file can still be slower or change predictions. Use this case to evaluate the practical trade-offs of a compressed model.
+
+**Worked reasoning.** Compare size, measured latency and outputs on the same inputs using the intended hardware.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 27.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>bytes_each</code> | <code>4</code> |
 | Terminal · final line | <code>32 bytes</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -127,7 +144,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-27-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 27.5 / Steps 6–7 · How can you check that batching preserved inference behavior?</strong></p>
+<p class="lesson-band"><strong>Topic 27.5 / Steps 6–7 · Model and app · How can you check that batching preserved inference behavior?</strong></p>
 
 <a id="lesson-27-5-step-6"></a>
 
@@ -170,6 +187,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-27-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -196,7 +215,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-27-5)
 
-**Continue.** [27.6 · Safe Rollout Strategies](../06-safe-rollout-strategies/README.md#safe-rollout-strategies). Compare a candidate with the approved version on identical requests and outcomes before increasing live exposure.
+**You’re ready to continue when you can evaluate the practical trade-offs of a compressed model** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [27.6 · Safe Rollout Strategies](../06-safe-rollout-strategies/README.md#safe-rollout-strategies). There you will explain which version controls the response during a shadow rollout.
 
 <!-- learning-navigation: start 27.5 bottom -->
 

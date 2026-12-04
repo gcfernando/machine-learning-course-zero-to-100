@@ -1,14 +1,21 @@
 <!-- node-id: 19.1; role: topic -->
 # Time Series Fundamentals
+
+**By the end of this unit, you can distinguish a recorded zero from a missing day in a time series.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [19 Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) → 19.1 Time Series Fundamentals
+
+**Build on the parent lesson.** [19 · Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) introduces how to choose a time axis that matches what a forecast is meant to predict.
+
+**Before you start.** A forecast origin is the time when a prediction is made. Its horizon is how far ahead the answer lies. [Revisit 9.3.2 · Structure-Aware Methods](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Time Series Fundamentals](#lesson-19-1-part-1) · [2. Time Series Fundamentals](#lesson-19-1-part-2) · [3. Why might a series indexed by event date differ from one indexed by label release date?](#lesson-19-1-part-3) · [Practice and answers](#lesson-19-1-practice)
+[1. Time Series Fundamentals](#lesson-19-1-part-1) · [2. Work it out · Distinguish a recorded zero from a missing day in a time series](#lesson-19-1-part-2) · [3. Model and app · Why might a series indexed by event date differ from one indexed by label release date?](#lesson-19-1-part-3) · [Practice and answers](#lesson-19-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-19-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 19.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 19.1 / Steps 1–3 · Time Series Fundamentals</strong></p>
 
 <a id="lesson-19-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What repeats at the same time each week?
+A complete daily log says zero calls on Tuesday. What repeats at the same time each week?
 
-A call date and a label release date describe different series. In the worked program, start with <code>cycles</code> at <code>[10, 16, 13, 19]</code>. Follow that value to the result in step 5.
+A call date and a label release date describe different series.
 
 <a id="lesson-19-1-step-2"></a>
 
@@ -55,11 +62,13 @@ For a shop alternating weekday and weekend observations, compare like slots acro
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use time order to test a forecast. A later report may be useful for evaluation while still being unavailable at the original forecast time.
+
 Distinguish observed zero counts from time intervals with no observation.
 
 <a id="lesson-19-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 19.1 / Steps 4–5 · Time Series Fundamentals</strong></p>
+<p class="lesson-band"><strong>Topic 19.1 / Steps 4–5 · Work it out · Distinguish a recorded zero from a missing day in a time series</strong></p>
 
 <a id="lesson-19-1-step-4"></a>
 
@@ -85,12 +94,20 @@ Follow the input into the calculation. Differencing at the seasonal lag cancels 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A complete daily log says zero calls on Tuesday. Use this case to distinguish a recorded zero from a missing day in a time series.
+
+**Worked reasoning.** Wednesday’s file is missing. Plot the first as zero and flag the second as unknown until its coverage is established.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 19.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>cycles</code> | <code>[10, 16, 13, 19]</code> |
 | Terminal · final line | <code>3 3</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-19-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 19.1 / Steps 6–7 · Why might a series indexed by event date differ from one indexed by label release date?</strong></p>
+<p class="lesson-band"><strong>Topic 19.1 / Steps 6–7 · Model and app · Why might a series indexed by event date differ from one indexed by label release date?</strong></p>
 
 <a id="lesson-19-1-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-19-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-19-1)
 
-**Continue.** [19.2 · Statistical Forecasting Methods](../02-statistical-forecasting-methods/README.md#statistical-forecasting-methods). Count calls per calendar day before constructing lagged values. A lag describes earlier measurements using units of time.
+**You’re ready to continue when you can distinguish a recorded zero from a missing day in a time series** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19.2 · Statistical Forecasting Methods](../02-statistical-forecasting-methods/README.md#statistical-forecasting-methods). There you will compare a last-observation forecast with a moving average.
 
 <!-- learning-navigation: start 19.1 bottom -->
 

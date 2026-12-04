@@ -1,16 +1,23 @@
 <!-- node-id: 17.4; role: topic -->
 # Enforce security at the tool and artifact boundary
+
+**By the end of this unit, you can decide how a service should handle a model that fails its integrity check.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [17 Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) → 17.4 Security of ML Systems
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [17 · Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) introduces how to identify who can review, correct and communicate a disputed contact decision.
+
+**Before you start.** A policy specifies an action. Accountability means that someone is assigned to examine that action and can respond when it is disputed. [Revisit 5.1 · Problem Definition](../../05-problem-framing-and-data-collection/01-problem-definition/README.md#define-the-decision-before-fitting-a-model).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Enforce security at the tool and artifact boundary](#lesson-17-4-part-1) · [2. Enforce security at the tool and artifact boundary](#lesson-17-4-part-2) · [3. What should the service do when model integrity verification fails?](#lesson-17-4-part-3) · [Practice and answers](#lesson-17-4-practice)
+[1. Enforce security at the tool and artifact boundary](#lesson-17-4-part-1) · [2. Work it out · Decide how a service should handle a model that fails its integrity check](#lesson-17-4-part-2) · [3. Model and app · What should the service do when model integrity verification fails?](#lesson-17-4-part-3) · [Practice and answers](#lesson-17-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-17-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 17.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 17.4 / Steps 1–3 · Enforce security at the tool and artifact boundary</strong></p>
 
 <a id="lesson-17-4-step-1"></a>
 
@@ -59,11 +66,13 @@ Classical threats include test-time adversarial perturbations,data poisoning,bac
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use operational records to review actual decisions. A numerical score alone cannot resolve a complaint or establish fairness.
+
 Validate permitted operations and approved artifacts at their boundaries before scoring or taking an external action.
 
 <a id="lesson-17-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 17.4 / Steps 4–5 · Enforce security at the tool and artifact boundary</strong></p>
+<p class="lesson-band"><strong>Topic 17.4 / Steps 4–5 · Work it out · Decide how a service should handle a model that fails its integrity check</strong></p>
 
 <a id="lesson-17-4-step-4"></a>
 
@@ -88,12 +97,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Compare the artifact fingerprint with the approved record before loading it. Use this case to decide how a service should handle a model that fails its integrity check.
+
+**Worked reasoning.** If the bytes differ, stop that load and retain the documented failure for review.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 17.4.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>read_public_record True</code> |
 | Terminal · final line | <code>send_private_record False</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -136,7 +153,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-17-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 17.4 / Steps 6–7 · What should the service do when model integrity verification fails?</strong></p>
+<p class="lesson-band"><strong>Topic 17.4 / Steps 6–7 · Model and app · What should the service do when model integrity verification fails?</strong></p>
 
 <a id="lesson-17-4-step-6"></a>
 
@@ -179,6 +196,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-17-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -210,7 +229,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-17-4)
 
-**Continue.** [17.5 · Plan abstention, robustness and resource evidence](../05-safety/README.md#plan-abstention-robustness-and-resource-evidence). An unseen channel is flagged while the demo still returns a probability. A real abstention policy also needs a review path and capacity.
+**You’re ready to continue when you can decide how a service should handle a model that fails its integrity check** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [17.5 · Safety and Robustness](../05-safety/README.md#plan-abstention-robustness-and-resource-evidence). There you will report coverage when a system can defer difficult cases.
 
 <!-- learning-navigation: start 17.4 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 18.9; role: topic -->
 # Represent a category without inventing order
+
+**By the end of this unit, you can distinguish a learned category representation from a fabricated numerical order.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → 18.9 Deep Learning for Tabular Data (Specialized)
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18 · Deep Learning](../README.md#deep-learning) introduces how to explain what a neural network can and cannot learn from the available call inputs.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Represent a category without inventing order](#lesson-18-9-part-1) · [2. Represent a category without inventing order](#lesson-18-9-part-2) · [3. Why use two indicators instead of assigning a numerical rank to phone and email?](#lesson-18-9-part-3) · [Practice and answers](#lesson-18-9-practice)
+[1. Represent a category without inventing order](#lesson-18-9-part-1) · [2. Work it out · Distinguish a learned category representation from a fabricated numerical order](#lesson-18-9-part-2) · [3. Model and app · Why use two indicators instead of assigning a numerical rank to phone and email?](#lesson-18-9-part-3) · [Practice and answers](#lesson-18-9-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-9-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 18.9 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 18.9 / Steps 1–3 · Represent a category without inventing order</strong></p>
 
 <a id="lesson-18-9-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why use two indicators instead of assigning a numerical rank to phone and email?
+Calling phone 2 and email 1 invents a one-dimensional spacing. Why use two indicators instead of assigning a numerical rank to phone and email?
 
-Email and phone have names without a natural numerical order. In the worked program, start with <code>category</code> at <code>[1]</code>. Follow that value to the result in step 5.
+Email and phone have names without a natural numerical order.
 
 <a id="lesson-18-9-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 An embedding maps a category ID to a learned vector. Its ID is a lookup key, not a magnitude. MLPs can combine embeddings with numerical features. TabNet, FT-Transformer and tabular foundation models impose additional architectures or pretraining assumptions. Compare them with a strong boosted-tree baseline on identical permissible splits and resource budgets. Medium-sized table results do not establish that one family is always best.
 
@@ -59,11 +66,13 @@ An embedding maps a category ID to a learned vector. Its ID is a lookup key, not
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Use embeddings for nominal categories when there is enough training evidence to learn useful coordinates.
 
 <a id="lesson-18-9-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 18.9 / Steps 4–5 · Represent a category without inventing order</strong></p>
+<p class="lesson-band"><strong>Topic 18.9 / Steps 4–5 · Work it out · Distinguish a learned category representation from a fabricated numerical order</strong></p>
 
 <a id="lesson-18-9-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Calling phone 2 and email 1 invents a one-dimensional spacing. Use this case to distinguish a learned category representation from a fabricated numerical order.
+
+**Worked reasoning.** A learned embedding gives categories adjustable coordinates whose meaning comes from training evidence.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.9.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 6 · <code>numeric</code> | <code>[[3]]</code> |
 | Line 9 · <code>values</code> | <code>[3, 0, 1]</code> |
 | Terminal · final line | <code>[3.0, 0.0, 1.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-9-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 18.9 / Steps 6–7 · Why use two indicators instead of assigning a numerical rank to phone and email?</strong></p>
+<p class="lesson-band"><strong>Topic 18.9 / Steps 6–7 · Model and app · Why use two indicators instead of assigning a numerical rank to phone and email?</strong></p>
 
 <a id="lesson-18-9-step-6"></a>
 
@@ -186,6 +203,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-18-9"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-9)
 
-**Continue.** [19 · Time Series Analysis and Forecasting](../../19-time-series-analysis-and-forecasting/README.md#time-series-analysis-and-forecasting). Before forecasting subscriptions for next week, ask which past outcomes have actually arrived.
+**You’re ready to continue when you can distinguish a learned category representation from a fabricated numerical order** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19 · Time Series Analysis and Forecasting](../../19-time-series-analysis-and-forecasting/README.md#time-series-analysis-and-forecasting). There you will choose a time axis that matches what a forecast is meant to predict.
 
 <!-- learning-navigation: start 18.9 bottom -->
 

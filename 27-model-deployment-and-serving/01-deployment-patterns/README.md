@@ -1,5 +1,8 @@
 <!-- node-id: 27.1; role: topic -->
 # Deployment Patterns
+
+**By the end of this unit, you can choose between scheduled batch scores and a request-time prediction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [27 Model Deployment and Serving](../README.md#model-deployment-and-serving) → 27.1 Deployment Patterns
@@ -10,11 +13,15 @@
 |---|---|---|
 | 27.1.1 | Section | [Reconcile a Batch Run and a Safe Retry](01-reconcile-a-batch-run-and-a-safe-retry.md#reconcile-a-batch-run-and-a-safe-retry) |
 
+**Build on the parent lesson.** [27 · Model Deployment and Serving](../README.md#model-deployment-and-serving) introduces how to show a useful result or error for the current browser request.
+
+**Before you start.** A client sends a request to a service. The service validates it, prepares the inputs, scores a saved model and returns a response. [Revisit 25.1 · System Design Process](../../25-machine-learning-system-design/01-design-process/README.md#design-the-decision-and-its-interfaces).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Deployment Patterns](#lesson-27-1-part-1) · [2. Deployment Patterns](#lesson-27-1-part-2) · [3. How does the deadline determine whether to score a single request or a batch?](#lesson-27-1-part-3) · [Practice and answers](#lesson-27-1-practice)
+[1. Deployment Patterns](#lesson-27-1-part-1) · [2. Work it out · Choose between scheduled batch scores and a request-time prediction](#lesson-27-1-part-2) · [3. Model and app · How does the deadline determine whether to score a single request or a batch?](#lesson-27-1-part-3) · [Practice and answers](#lesson-27-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-27-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 27.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 27.1 / Steps 1–3 · Deployment Patterns</strong></p>
 
 <a id="lesson-27-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Should this prediction wait for a batch?
+An input changes five minutes before a call. Should this prediction wait for a batch?
 
-Choose a batch for a scheduled report and an individual request for the interactive form. In the worked program, start with <code>minute</code> at <code>8</code>. Follow that value to the result in step 5.
+Choose a batch for a scheduled report and an individual request for the interactive form.
 
 <a id="lesson-27-1-step-2"></a>
 
@@ -61,11 +68,13 @@ A report refresh runs every 15 minutes. A request at minute eight waits seven mi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use request-time scoring when fresh input matters. Scheduled results may suffice when inputs are stable and the decision need not be immediate.
+
 Batch scores when existing inputs and deadlines permit it. Use on-demand prediction for fresh request values.
 
 <a id="lesson-27-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 27.1 / Steps 4–5 · Deployment Patterns</strong></p>
+<p class="lesson-band"><strong>Topic 27.1 / Steps 4–5 · Work it out · Choose between scheduled batch scores and a request-time prediction</strong></p>
 
 <a id="lesson-27-1-step-4"></a>
 
@@ -92,12 +101,20 @@ Follow the input into the calculation. A job arriving exactly on a boundary is e
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An input changes five minutes before a call. Use this case to choose between scheduled batch scores and a request-time prediction.
+
+**Worked reasoning.** A file scored last night cannot reflect that change. Match the method to when the final input becomes available.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 27.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>minute</code> | <code>8</code> |
 | Terminal · final line | <code>7</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-27-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 27.1 / Steps 6–7 · How does the deadline determine whether to score a single request or a batch?</strong></p>
+<p class="lesson-band"><strong>Topic 27.1 / Steps 6–7 · Model and app · How does the deadline determine whether to score a single request or a batch?</strong></p>
 
 <a id="lesson-27-1-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-27-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-27-1)
 
-**Continue.** [27.1.1 · Reconcile a Batch Run and a Safe Retry](01-reconcile-a-batch-run-and-a-safe-retry.md#reconcile-a-batch-run-and-a-safe-retry). Repeated delivery of a call must not create another observed opportunity. Reconcile source IDs after a retry.
+**You’re ready to continue when you can choose between scheduled batch scores and a request-time prediction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [27.1.1 · Reconcile a Batch Run and a Safe Retry](01-reconcile-a-batch-run-and-a-safe-retry.md#reconcile-a-batch-run-and-a-safe-retry). There you will reconcile batch outputs after retrying a previously processed input.
 
 <!-- learning-navigation: start 27.1 bottom -->
 

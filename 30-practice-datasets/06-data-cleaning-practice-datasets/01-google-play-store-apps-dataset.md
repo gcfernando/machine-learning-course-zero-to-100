@@ -1,14 +1,21 @@
 <!-- node-id: 30.6.1; role: section -->
 # Google Play Store Apps Dataset
+
+**By the end of this unit, you can parse a formatted count while retaining what the source actually promises.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.6 Data Cleaning Practice Datasets](README.md#data-cleaning-practice-datasets) → 30.6.1 Google Play Store Apps Dataset
+
+**Build on the parent lesson.** [30.6 · Data Cleaning Practice Datasets](README.md#data-cleaning-practice-datasets) introduces how to reconcile a cleaning exercise against the starting records and logged decisions.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Google Play Store Apps Dataset](#lesson-30-6-1-part-1) · [2. Google Play Store Apps Dataset](#lesson-30-6-1-part-2) · [3. Why check for missing values before turning strings into numbers?](#lesson-30-6-1-part-3) · [Practice and answers](#lesson-30-6-1-practice)
+[1. Google Play Store Apps Dataset](#lesson-30-6-1-part-1) · [2. Work it out · Parse a formatted count while retaining what the source actually promises](#lesson-30-6-1-part-2) · [3. Model and app · Why check for missing values before turning strings into numbers?](#lesson-30-6-1-part-3) · [Practice and answers](#lesson-30-6-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-6-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.6.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.6.1 / Steps 1–3 · Google Play Store Apps Dataset</strong></p>
 
 <a id="lesson-30-6-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does a store's install count actually denote?
+An illustrative value “500+” is a lower bound. What does a store's install count actually denote?
 
-Distinguish an absent value from a recorded zero before converting either app-store fields or contact counts to numbers. In the worked program, start with <code>installs</code> at <code>&#x27;1,000+&#x27;</code>. Follow that value to the result in step 5.
+Distinguish an absent value from a recorded zero before converting either app-store fields or contact counts to numbers.
 
 <a id="lesson-30-6-1-step-2"></a>
 
@@ -55,11 +62,13 @@ A Play Store-style install string such as 1,000+ specifies a lower bound. Keep t
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Inspect units and qualifiers in store metadata before converting display strings into exact measurements.
 
 <a id="lesson-30-6-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.6.1 / Steps 4–5 · Google Play Store Apps Dataset</strong></p>
+<p class="lesson-band"><strong>Section 30.6.1 / Steps 4–5 · Work it out · Parse a formatted count while retaining what the source actually promises</strong></p>
 
 <a id="lesson-30-6-1-step-4"></a>
 
@@ -89,12 +98,20 @@ Follow the input into the calculation. The plus flag distinguishes a bucketed lo
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An illustrative value “500+” is a lower bound. Use this case to parse a formatted count while retaining what the source actually promises.
+
+**Worked reasoning.** Keep that meaning when storing a numerical representation instead of silently turning it into an exact observation.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.6.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>installs</code> | <code>&#x27;1,000+&#x27;</code> |
 | Terminal · final line | <code>1000 True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-6-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.6.1 / Steps 6–7 · Why check for missing values before turning strings into numbers?</strong></p>
+<p class="lesson-band"><strong>Section 30.6.1 / Steps 6–7 · Model and app · Why check for missing values before turning strings into numbers?</strong></p>
 
 <a id="lesson-30-6-1-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-6-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-6-1)
 
-**Continue.** [30.7 · Additional Datasets by Domain](../07-additional-datasets-by-domain/README.md#additional-datasets-by-domain). For each new domain check row identity, units, collection time, target and permission to use the data. A familiar column name alone establishes none of them.
+**You’re ready to continue when you can parse a formatted count while retaining what the source actually promises** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.7 · Additional Datasets by Domain](../07-additional-datasets-by-domain/README.md#additional-datasets-by-domain). There you will specify new inputs and outputs before transferring the project to another domain.
 
 <!-- learning-navigation: start 30.6.1 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 34.4.1; role: section -->
 # Split Conformal Prediction
+
+**By the end of this unit, you can reserve a separate calibration set for a split-conformal interval.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [34 Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) → [34.4 Predictive Uncertainty Methods](README.md#predictive-uncertainty-methods) → 34.4.1 Split Conformal Prediction
+
+**Build on the parent lesson.** [34.4 · Predictive Uncertainty Methods](README.md#predictive-uncertainty-methods) introduces how to check what evidence supports an uncertainty estimate on an unfamiliar input.
+
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Split Conformal Prediction](#lesson-34-4-1-part-1) · [2. Split Conformal Prediction](#lesson-34-4-1-part-2) · [3. What assumption needs scrutiny before using split conformal coverage on future calls?](#lesson-34-4-1-part-3) · [Practice and answers](#lesson-34-4-1-practice)
+[1. Split Conformal Prediction](#lesson-34-4-1-part-1) · [2. Work it out · Reserve a separate calibration set for a split-conformal interval](#lesson-34-4-1-part-2) · [3. Model and app · What assumption needs scrutiny before using split conformal coverage on future calls?](#lesson-34-4-1-part-3) · [Practice and answers](#lesson-34-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-34-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 34.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 34.4.1 / Steps 1–3 · Split Conformal Prediction</strong></p>
 
 <a id="lesson-34-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which calibration residual supplies the finite-sample cutoff?
+Fit the predictor on the fit set, freeze it, then measure its errors on separate calibration examples. Which calibration residual supplies the finite-sample cutoff?
 
-Split conformal prediction needs a held-out calibration set and an exchangeability assumption. In the worked program, start with <code>alpha</code> at <code>0.4</code>. Follow that value to the result in step 5.
+Split conformal prediction needs a held-out calibration set and an exchangeability assumption.
 
 <a id="lesson-34-4-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Four held-out absolute residuals are 1,2,2,4. Sort them and use the one-based ra
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Use split conformal calibration with an untouched calibration set and a credible exchangeability assumption.
 
 <a id="lesson-34-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 34.4.1 / Steps 4–5 · Split Conformal Prediction</strong></p>
+<p class="lesson-band"><strong>Section 34.4.1 / Steps 4–5 · Work it out · Reserve a separate calibration set for a split-conformal interval</strong></p>
 
 <a id="lesson-34-4-1-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. Under exchangeability the guarantee is ma
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Fit the predictor on the fit set, freeze it, then measure its errors on separate calibration examples. Use this case to reserve a separate calibration set for a split-conformal interval.
+
+**Worked reasoning.** Those errors supply the interval width under the method’s sampling assumptions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 34.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. Under exchangeability the guarantee is ma
 | Line 3 · <code>scores</code> | <code>[1, 2, 2, 4]</code> |
 | Line 4 · <code>rank</code> | <code>3</code> |
 | Terminal · final line | <code>2</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 34.4.1 / Steps 6–7 · What assumption needs scrutiny before using split conformal coverage on future calls?</strong></p>
+<p class="lesson-band"><strong>Section 34.4.1 / Steps 6–7 · Model and app · What assumption needs scrutiny before using split conformal coverage on future calls?</strong></p>
 
 <a id="lesson-34-4-1-step-6"></a>
 
@@ -174,6 +191,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-34-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -200,7 +219,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-34-4-1)
 
-**Continue.** [34.4.2 · Model-Based Approaches](02-model-based-approaches.md#model-based-approaches). Differences between fitted models can reveal sensitivity. The spread between nine candidate errors is not automatically a calibrated prediction interval.
+**You’re ready to continue when you can reserve a separate calibration set for a split-conformal interval** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34.4.2 · Model-Based Approaches](02-model-based-approaches.md#model-based-approaches). There you will check a model-based interval against how errors vary with the inputs.
 
 <!-- learning-navigation: start 34.4.1 bottom -->
 

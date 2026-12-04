@@ -1,16 +1,23 @@
 <!-- node-id: 12.3.3; role: section -->
 # Report alert precision with its denominator
+
+**By the end of this unit, you can compute alert precision and identify an unanswered evaluation question.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.3 Anomaly and Outlier Detection](README.md#investigate-an-unusual-observation-before-acting) → 12.3.3 Evaluating Anomaly Detectors
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.3 · Anomaly and Outlier Detection](README.md#investigate-an-unusual-observation-before-acting) introduces how to interpret an anomaly alert as an invitation to inspect a record.
+
+**Before you start.** Unsupervised methods use patterns in input fields without a reference answer for every row. Distance depends on how those fields are represented. [Revisit 6.4 · Bivariate and Multivariate Analysis](../../06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Report alert precision with its denominator](#lesson-12-3-3-part-1) · [2. Report alert precision with its denominator](#lesson-12-3-3-part-2) · [3. What denominator do you need to measure alert precision?](#lesson-12-3-3-part-3) · [Practice and answers](#lesson-12-3-3-practice)
+[1. Report alert precision with its denominator](#lesson-12-3-3-part-1) · [2. Work it out · Compute alert precision and identify an unanswered evaluation question](#lesson-12-3-3-part-2) · [3. Model and app · What denominator do you need to measure alert precision?](#lesson-12-3-3-part-3) · [Practice and answers](#lesson-12-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.3.3 / Steps 1–3 · Report alert precision with its denominator</strong></p>
 
 <a id="lesson-12-3-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How many reviewed alerts were confirmed?
+Two confirmed anomalies among eight reviewed alerts give precision of one quarter. How many reviewed alerts were confirmed?
 
-A queue of flagged records needs confirmed outcomes and an explicit denominator. In the worked program, start with <code>query</code> at <code>2</code>. Follow that value to the result in step 5.
+A queue of flagged records needs confirmed outcomes and an explicit denominator.
 
 <a id="lesson-12-3-3-step-2"></a>
 
@@ -61,11 +68,13 @@ Average precision weights precision at score thresholds by recall increments. Tr
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use such methods to describe or flag patterns. If your claim is about subscribers, evaluate it separately against recorded subscription outcomes.
+
 Measure confirmed findings per reviewed alert when the decision is whether to staff an alert queue.
 
 <a id="lesson-12-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.3.3 / Steps 4–5 · Report alert precision with its denominator</strong></p>
+<p class="lesson-band"><strong>Section 12.3.3 / Steps 4–5 · Work it out · Compute alert precision and identify an unanswered evaluation question</strong></p>
 
 <a id="lesson-12-3-3-step-4"></a>
 
@@ -91,6 +100,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two confirmed anomalies among eight reviewed alerts give precision of one quarter. Use this case to compute alert precision and identify an unanswered evaluation question.
+
+**Worked reasoning.** You still need evidence about unflagged records to say how many anomalies were missed.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -99,6 +114,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 4 · <code>scores</code> | <code>[0.9, 0.8, 0.6, 0.1]</code> |
 | Line 7 · <code>recall</code> | <code>[1, 1, 0.5, 0, 0]</code> |
 | Terminal · final line | <code>0.4167</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -154,7 +171,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.3.3 / Steps 6–7 · What denominator do you need to measure alert precision?</strong></p>
+<p class="lesson-band"><strong>Section 12.3.3 / Steps 6–7 · Model and app · What denominator do you need to measure alert precision?</strong></p>
 
 <a id="lesson-12-3-3-step-6"></a>
 
@@ -197,6 +214,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-12-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -226,7 +245,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-3-3)
 
-**Continue.** [12.3.4 · Compare novelty alerts under a fixed queue budget](04-compare-novelty-alerts-under-a-fixed-queue-budget.md#compare-novelty-alerts-under-a-fixed-queue-budget). At a fixed queue capacity, order candidates and document ties. The demo threshold marks all 96 final calls and supplies no queue limit.
+**You’re ready to continue when you can compute alert precision and identify an unanswered evaluation question** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.3.4 · Evaluate Novelty Detection Under an Alert Budget](04-compare-novelty-alerts-under-a-fixed-queue-budget.md#compare-novelty-alerts-under-a-fixed-queue-budget). There you will compare anomaly detectors under a fixed review budget.
 
 <!-- learning-navigation: start 12.3.3 bottom -->
 

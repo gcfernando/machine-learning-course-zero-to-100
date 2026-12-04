@@ -1,5 +1,8 @@
 <!-- node-id: 25.4; role: topic -->
 # Specify reliability,cost and ownership
+
+**By the end of this unit, you can turn a reliability goal into a measurable service condition.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [25 Machine Learning System Design](../README.md#machine-learning-system-design) → 25.4 Non-Functional Requirements
@@ -12,11 +15,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [25 · Machine Learning System Design](../README.md#machine-learning-system-design) introduces how to trace a decision deadline through the pieces of a prediction service.
+
+**Before you start.** A system consists of components that exchange data. An interface states what each component accepts and returns. [Revisit 5.1.4 · Constraints and Assumptions](../../05-problem-framing-and-data-collection/01-problem-definition/04-make-constraints-measurable.md#make-constraints-measurable).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Specify reliability,cost and ownership](#lesson-25-4-part-1) · [2. Specify reliability,cost and ownership](#lesson-25-4-part-2) · [3. How can the client keep a previous prediction from looking like a fresh success?](#lesson-25-4-part-3) · [Practice and answers](#lesson-25-4-practice)
+[1. Specify reliability,cost and ownership](#lesson-25-4-part-1) · [2. Work it out · Turn a reliability goal into a measurable service condition](#lesson-25-4-part-2) · [3. Model and app · How can the client keep a previous prediction from looking like a fresh success?](#lesson-25-4-part-3) · [Practice and answers](#lesson-25-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-25-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 25.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 25.4 / Steps 1–3 · Specify reliability,cost and ownership</strong></p>
 
 <a id="lesson-25-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does healthy mean to a caller?
+For a target fraction of successful requests, define success, eligible requests and the measurement window. What does healthy mean to a caller?
 
-Specify how a caller recognizes failure as well as success. In the worked program, start with <code>latencies_ms</code> at <code>[30, 40, 50, 150]</code>. Follow that value to the result in step 5.
+Specify how a caller recognizes failure as well as success.
 
 <a id="lesson-25-4-step-2"></a>
 
@@ -65,11 +72,13 @@ Hidden feedback loops can change which labels exist. Entangled pipelines can let
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start design with the decision deadline and contract. More components can increase cost or delay without improving the user’s decision.
+
 Define reliability and cost over explicit workloads and give each failure path an owner.
 
 <a id="lesson-25-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 25.4 / Steps 4–5 · Specify reliability,cost and ownership</strong></p>
+<p class="lesson-band"><strong>Topic 25.4 / Steps 4–5 · Work it out · Turn a reliability goal into a measurable service condition</strong></p>
 
 <a id="lesson-25-4-step-4"></a>
 
@@ -94,6 +103,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For a target fraction of successful requests, define success, eligible requests and the measurement window. Use this case to turn a reliability goal into a measurable service condition.
+
+**Worked reasoning.** Then a team can count the numerator and denominator consistently.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 25.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>deadline</code> | <code>100</code> |
 | Line 3 · <code>good</code> | <code>3</code> |
 | Terminal · final line | <code>budget for99percent 0.04</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -147,7 +164,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-25-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 25.4 / Steps 6–7 · How can the client keep a previous prediction from looking like a fresh success?</strong></p>
+<p class="lesson-band"><strong>Topic 25.4 / Steps 6–7 · Model and app · How can the client keep a previous prediction from looking like a fresh success?</strong></p>
 
 <a id="lesson-25-4-step-6"></a>
 
@@ -190,6 +207,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-25-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -223,7 +242,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-25-4)
 
-**Continue.** [25.4.1 · Calculate capacity and bound the queue](01-calculate-capacity-and-bound-the-queue.md#calculate-capacity-and-bound-the-queue). A batch of four establishes ordering, not service capacity. Estimating queue size requires arrival rate, processing time and a deadline.
+**You’re ready to continue when you can turn a reliability goal into a measurable service condition** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [25.4.1 · Calculate Capacity, Backpressure and Service Objectives](01-calculate-capacity-and-bound-the-queue.md#calculate-capacity-and-bound-the-queue). There you will estimate ideal worker capacity and distinguish it from actual throughput.
 
 <!-- learning-navigation: start 25.4 bottom -->
 

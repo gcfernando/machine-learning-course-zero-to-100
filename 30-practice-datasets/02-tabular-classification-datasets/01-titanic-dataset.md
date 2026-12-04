@@ -1,14 +1,21 @@
 <!-- node-id: 30.2.1; role: section -->
 # Titanic Dataset
+
+**By the end of this unit, you can check a passenger feature against the time at which a prediction would be made.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.2 Tabular Classification Datasets](README.md#tabular-classification-datasets) → 30.2.1 Titanic Dataset
+
+**Build on the parent lesson.** [30.2 · Tabular Classification Datasets](README.md#tabular-classification-datasets) introduces how to compare accuracy with positive-class recall on an imbalanced task.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Titanic Dataset](#lesson-30-2-1-part-1) · [2. Titanic Dataset](#lesson-30-2-1-part-2) · [3. Why might two distinct rows need to be kept together in a passenger or call split?](#lesson-30-2-1-part-3) · [Practice and answers](#lesson-30-2-1-practice)
+[1. Titanic Dataset](#lesson-30-2-1-part-1) · [2. Work it out · Check a passenger feature against the time at which a prediction would be made](#lesson-30-2-1-part-2) · [3. Model and app · Why might two distinct rows need to be kept together in a passenger or call split?](#lesson-30-2-1-part-3) · [Practice and answers](#lesson-30-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.2.1 / Steps 1–3 · Titanic Dataset</strong></p>
 
 <a id="lesson-30-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Could passengers from one booking appear on both sides?
+A field completed only after the outcome may describe history accurately. Could passengers from one booking appear on both sides?
 
-Passenger records and call events have different observational units. In the worked program, start with <code>tickets</code> at <code>[&#x27;T1&#x27;, &#x27;T3&#x27;]</code>. Follow that value to the result in step 5.
+Passenger records and call events have different observational units.
 
 <a id="lesson-30-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ In a Titanic-style exercise several passengers share a ticket. If the goal is pr
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use the passenger exercise to test prediction-time availability before fitting on historical fields.
 
 <a id="lesson-30-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.2.1 / Steps 4–5 · Titanic Dataset</strong></p>
+<p class="lesson-band"><strong>Section 30.2.1 / Steps 4–5 · Work it out · Check a passenger feature against the time at which a prediction would be made</strong></p>
 
 <a id="lesson-30-2-1-step-4"></a>
 
@@ -88,12 +97,20 @@ Follow the input into the calculation. The fabricated ticket IDs demonstrate a s
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A field completed only after the outcome may describe history accurately. Use this case to check a passenger feature against the time at which a prediction would be made.
+
+**Worked reasoning.** Hide it when recreating the earlier passenger decision, just as you hide the eventual call duration.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>tickets</code> | <code>[&#x27;T1&#x27;, &#x27;T3&#x27;]</code> |
 | Terminal · final line | <code>[&#x27;T1&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.2.1 / Steps 6–7 · Why might two distinct rows need to be kept together in a passenger or call split?</strong></p>
+<p class="lesson-band"><strong>Section 30.2.1 / Steps 6–7 · Model and app · Why might two distinct rows need to be kept together in a passenger or call split?</strong></p>
 
 <a id="lesson-30-2-1-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-2-1)
 
-**Continue.** [30.2.2 · UCI Adult Income Dataset](02-uci-adult-income-dataset.md#uci-adult-income-dataset). An income category describes a particular dataset and population. Examine group denominators before comparing a classifier across people.
+**You’re ready to continue when you can check a passenger feature against the time at which a prediction would be made** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.2.2 · UCI Adult Income Dataset](02-uci-adult-income-dataset.md#uci-adult-income-dataset). There you will check that a threshold belongs to the target and population where it will be used.
 
 <!-- learning-navigation: start 30.2.1 bottom -->
 

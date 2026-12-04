@@ -1,16 +1,23 @@
 <!-- node-id: 20.3; role: topic -->
 # Build a classical text baseline before adding scale
+
+**By the end of this unit, you can test a simple text baseline on an example that challenges its representation.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.3 Classical NLP Methods
 
 **Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
 
+**Build on the parent lesson.** [20 · Natural Language Processing (NLP)](../README.md#natural-language-processing) introduces how to identify the text and target needed for a genuine language task.
+
+**Before you start.** A document is one text example. A token is one piece a language program reads. In the shared call table, email is a category name rather than a message. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Build a classical text baseline before adding scale](#lesson-20-3-part-1) · [2. Build a classical text baseline before adding scale](#lesson-20-3-part-2) · [3. What would you need before comparing a text classifier with the two-feature model?](#lesson-20-3-part-3) · [Practice and answers](#lesson-20-3-practice)
+[1. Build a classical text baseline before adding scale](#lesson-20-3-part-1) · [2. Work it out · Test a simple text baseline on an example that challenges its representation](#lesson-20-3-part-2) · [3. Model and app · What would you need before comparing a text classifier with the two-feature model?](#lesson-20-3-part-3) · [Practice and answers](#lesson-20-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-20-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 20.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 20.3 / Steps 1–3 · Build a classical text baseline before adding scale</strong></p>
 
 <a id="lesson-20-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a small bag-of-words baseline answer the question?
+Compare two messages with similar words but opposite meanings. Can a small bag-of-words baseline answer the question?
 
-A text model needs documents attached to opportunities and available before prediction. In the worked program, start with <code>query</code> at <code>&#x27;late parcel&#x27;</code>. Follow that value to the result in step 5.
+A text model needs documents attached to opportunities and available before prediction.
 
 <a id="lesson-20-3-step-2"></a>
 
@@ -61,11 +68,13 @@ For sequence labeling, Hidden Markov Models represent latent state transitions a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a text method on actual language observations. When only channel and count are available, the tabular model is the appropriate comparison.
+
 Start with a simple text baseline to learn which changes a more complex model must justify.
 
 <a id="lesson-20-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 20.3 / Steps 4–5 · Build a classical text baseline before adding scale</strong></p>
+<p class="lesson-band"><strong>Topic 20.3 / Steps 4–5 · Work it out · Test a simple text baseline on an example that challenges its representation</strong></p>
 
 <a id="lesson-20-3-step-4"></a>
 
@@ -91,6 +100,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Compare two messages with similar words but opposite meanings. Use this case to test a simple text baseline on an example that challenges its representation.
+
+**Worked reasoning.** Check the baseline predictions on this pair before attributing an improvement to a more complex model.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 20.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 6 · <code>query</code> | <code>&#x27;late parcel&#x27;</code> |
 | Line 7 · <code>training</code> | <code>[&#x27;late parcel delay&#x27;, &#x27;delivery very late&#x27;, &#x27;on time parcel&#x27;, &#x27;arrived early today&#x27;]</code> |
 | Terminal · final line | <code>LinearSVC 1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -155,7 +172,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-20-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 20.3 / Steps 6–7 · What would you need before comparing a text classifier with the two-feature model?</strong></p>
+<p class="lesson-band"><strong>Topic 20.3 / Steps 6–7 · Model and app · What would you need before comparing a text classifier with the two-feature model?</strong></p>
 
 <a id="lesson-20-3-step-6"></a>
 
@@ -198,6 +215,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-20-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -230,7 +249,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-3)
 
-**Continue.** [20.4 · Trace attention with and without a future mask](../04-neural-and-transformer-nlp/README.md#trace-attention-with-and-without-a-future-mask). A language representation of the current event cannot include a transcript created after the call. A future mask cannot fix late source data.
+**You’re ready to continue when you can test a simple text baseline on an example that challenges its representation** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [20.4 · Neural and Transformer-Based NLP](../04-neural-and-transformer-nlp/README.md#trace-attention-with-and-without-a-future-mask). There you will show which words a causal language model may use at one position.
 
 <!-- learning-navigation: start 20.3 bottom -->
 

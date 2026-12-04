@@ -1,5 +1,8 @@
 <!-- node-id: 1.1.1; role: section -->
 # Language fundamentals
+
+**By the end of this unit, you can represent an unknown count and a measured zero in Python and in a request.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.1 Python for Machine Learning](README.md#python-for-machine-learning) → 1.1.1 Language Fundamentals
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.1 · Python for Machine Learning](README.md#python-for-machine-learning) introduces how to trace a running total through a list of call outcomes.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Language fundamentals](#lesson-1-1-1-part-1) · [2. Work through the example](#lesson-1-1-1-part-2) · [3. Follow the prediction to the client](#lesson-1-1-1-part-3) · [Practice and answers](#lesson-1-1-1-practice)
+[1. Language fundamentals](#lesson-1-1-1-part-1) · [2. Work it out · Represent an unknown count and a measured zero in Python and in a request](#lesson-1-1-1-part-2) · [3. From the saved model to the browser](#lesson-1-1-1-part-3) · [Practice and answers](#lesson-1-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.1.1 / Steps 1–3 · Language fundamentals</strong></p>
 
 <a id="lesson-1-1-1-step-1"></a>
 
@@ -55,11 +62,13 @@ Python gives each value a type. A string holds text, an integer holds a whole nu
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 Convert a value when the field contract makes the conversion meaningful. Keep identifiers as text because their characters, including leading zeros, distinguish events. Use named fields for records and an ordered list when iterating over calls.
 
 <a id="lesson-1-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.1.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.1.1 / Steps 4–5 · Work it out · Represent an unknown count and a measured zero in Python and in a request</strong></p>
 
 <a id="lesson-1-1-1-step-4"></a>
 
@@ -77,6 +86,10 @@ The first count is empty text. The third is the text digit 1. Both are strings w
 <a id="lesson-1-1-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** A count was never recorded. Use this case to represent an unknown count and a measured zero in Python and in a request.
+
+**Worked reasoning.** Should its value be the number 0? Use Python’s None for missing information. The corresponding request value is null. A measured zero stays 0.
 
 Read the raw text and branch on whether it is empty. Empty becomes `None`; otherwise apply `int` to a validated whole-number token. `inputs` packages the result under the same field name. The third row changes representation from '1' to 1 without changing its count.
 
@@ -199,6 +212,8 @@ Conda can manage environments containing Python and packages including non-Pytho
 
 **Scope.** A name assigned inside a function normally belongs to that call. If `clean(x)` computes a local variable called `total`, return it explicitly for the caller to use. This avoids dependence on a global variable left over from an earlier notebook cell.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -207,9 +222,11 @@ Conda can manage environments containing Python and packages including non-Pytho
 | Line 8 · <code>record</code> | <code>{&#x27;order_id&#x27;: &#x27;P1&#x27;, &#x27;items&#x27;: 2}</code> |
 | Terminal · final line | <code>[4, 6]</code> |
 
+</details>
+
 <a id="lesson-1-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.1.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.1.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-1-1-step-6"></a>
 
@@ -237,6 +254,8 @@ The form sends JSON number 1 for the third call. A direct request with the text 
 
 <a id="quiz-1-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -256,7 +275,9 @@ The dictionary holds a key for the count. The first list entry is at position ze
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [measure the cost of repeating an operation](02-efficient-numerical-code.md#make-repeated-numerical-work-measurable).
+**You’re ready to continue when you can represent an unknown count and a measured zero in Python and in a request** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.1.2 · Writing Efficient Numerical Code](02-efficient-numerical-code.md#make-repeated-numerical-work-measurable). There you will predict the result of a numerical operation and name the work a timing comparison should include.
 
 <!-- learning-navigation: start 1.1.1 bottom -->
 

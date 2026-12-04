@@ -1,5 +1,8 @@
 <!-- node-id: 25; role: chapter -->
 # Machine learning system design
+
+**By the end of this unit, you can trace a decision deadline through the pieces of a prediction service.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -16,11 +19,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A system consists of components that exchange data. An interface states what each component accepts and returns. [Revisit 5.1.4 · Constraints and Assumptions](../05-problem-framing-and-data-collection/01-problem-definition/04-make-constraints-measurable.md#make-constraints-measurable).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Machine learning system design](#lesson-25-part-1) · [2. Machine learning system design](#lesson-25-part-2) · [3. What deadline makes the pre-call service useful?](#lesson-25-part-3) · [Practice and answers](#lesson-25-practice)
+[1. Machine learning system design](#lesson-25-part-1) · [2. Work it out · Trace a decision deadline through the pieces of a prediction service](#lesson-25-part-2) · [3. Model and app · What deadline makes the pre-call service useful?](#lesson-25-part-3) · [Practice and answers](#lesson-25-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,7 +49,7 @@
 
 <a id="lesson-25-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 25 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 25 / Steps 1–3 · Machine learning system design</strong></p>
 
 <a id="lesson-25-step-1"></a>
 
@@ -79,6 +84,8 @@ Six instructional units cover interfaces,cache freshness,point-in-time features,
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start design with the decision deadline and contract. More components can increase cost or delay without improving the user’s decision.
+
 Design outward from the decision, deadline and failure behavior before selecting a platform.
 
 Start with what the user must decide before designing the service: enter two known facts and receive a probability before contact.
@@ -87,7 +94,7 @@ Run input checks ahead of the stored imputer and encoder. Reject impossible valu
 
 <a id="lesson-25-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 25 / Steps 4–5 · Machine learning system design</strong></p>
+<p class="lesson-band"><strong>Chapter 25 / Steps 4–5 · Work it out · Trace a decision deadline through the pieces of a prediction service</strong></p>
 
 <a id="lesson-25-step-4"></a>
 
@@ -106,6 +113,10 @@ A negative count in the file breaches a physical constraint. A valid row can sti
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Start at the moment the operator needs an answer. Use this case to trace a decision deadline through the pieces of a prediction service.
+
+**Worked reasoning.** Allow time for input validation, scoring and returning the response. A correct answer arriving after the call cannot guide that call.
+
 **Work it through on paper.** Both requests describe the same inputs to the frozen scorer. Compare their probability, decision and version. If one request fails, clear the old display so an earlier answer cannot look current.
 
 **Manual calculation or check.** Use the integer 1 and the string email with schema pre-call-v1. As constructed probes, replace 1 with −3 or add a fourth field. Both are rejected before scoring.
@@ -123,7 +134,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-25-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 25 / Steps 6–7 · What deadline makes the pre-call service useful?</strong></p>
+<p class="lesson-band"><strong>Chapter 25 / Steps 6–7 · Model and app · What deadline makes the pre-call service useful?</strong></p>
 
 <a id="lesson-25-step-6"></a>
 
@@ -176,7 +187,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-25)
 
-**Continue.** [25.1 · Design the decision and its interfaces](01-design-process/README.md#design-the-decision-and-its-interfaces). Freeze names, types and units on both sides. A mismatch can prevent even a well-trained model from producing a useful estimate.
+**You’re ready to continue when you can trace a decision deadline through the pieces of a prediction service** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [25.1 · System Design Process](01-design-process/README.md#design-the-decision-and-its-interfaces). There you will specify who owns the score, action and response fields in a design.
 
 <!-- learning-navigation: start 25 bottom -->
 

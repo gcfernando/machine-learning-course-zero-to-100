@@ -1,5 +1,8 @@
 <!-- node-id: 2.4; role: topic -->
 # Information as surprise and uncertainty
+
+**By the end of this unit, you can compare the information carried by likely and unlikely events.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → 2.4 Information Theory
@@ -8,11 +11,15 @@
 
 1. **2.4.1** [Read information from a joint table](01-read-information-from-a-joint-table.md#read-information-from-a-joint-table)
 
+**Build on the parent lesson.** [2 · Mathematical Foundations](../README.md#mathematical-foundations) introduces how to use a small table of outcomes to calculate the squared error of a probability guess.
+
+**Before you start.** Probability measures a share of possible outcomes. One bit of information distinguishes two equally likely possibilities. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Information as surprise and uncertainty](#lesson-2-4-part-1) · [2. Work through the example](#lesson-2-4-part-2) · [3. Follow the prediction to the client](#lesson-2-4-part-3) · [Practice and answers](#lesson-2-4-practice)
+[1. Information as surprise and uncertainty](#lesson-2-4-part-1) · [2. Work it out · Compare the information carried by likely and unlikely events](#lesson-2-4-part-2) · [3. From the saved model to the browser](#lesson-2-4-part-3) · [Practice and answers](#lesson-2-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@
 
 <a id="lesson-2-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 2.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 2.4 / Steps 1–3 · Information as surprise and uncertainty</strong></p>
 
 <a id="lesson-2-4-step-1"></a>
 
@@ -55,11 +62,13 @@ For an event with positive probability p, surprise in bits is −log₂(p). A ba
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use information calculations when uncertainty itself is the question. Use an action-cost measure when deciding whom to contact.
+
 Use entropy to describe uncertainty in a distribution of outcomes. Use a probability-error metric to evaluate a particular predictor. A balanced tiny sample has high empirical binary entropy but gives limited evidence about a population.
 
 <a id="lesson-2-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 2.4 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 2.4 / Steps 4–5 · Work it out · Compare the information carried by likely and unlikely events</strong></p>
 
 <a id="lesson-2-4-step-4"></a>
 
@@ -77,6 +86,10 @@ The first four outcomes split evenly into two yes and two no. Their empirical pr
 <a id="lesson-2-4-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** One fair coin toss selects one of two equally likely outcomes. Use this case to compare the information carried by likely and unlikely events.
+
+**Worked reasoning.** Two fair tosses select one of four. Naming one particular two-toss outcome takes two yes-or-no choices.
 
 Each observed outcome has surprise 1 bit, so the weighted average is 0.5×1 + 0.5×1 = 1 bit. For a certain event p=1, surprise is zero. When computing entropy, a zero-probability category contributes zero by a limit; do not evaluate log₂(0) directly.
 
@@ -123,6 +136,8 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 
 **Applications in generative modeling.** For one observed token, assigning probability 1/2 costs one bit of negative log probability. Assigning 1/4 costs two bits. Averaging this loss over held-out tokens rewards models that assign higher probability to the actual observations.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -132,9 +147,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 5 · <code>cross</code> | <code>1.20752</code> |
 | Terminal · final line | <code>1.0 1.207519 0.207519</code> |
 
+</details>
+
 <a id="lesson-2-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 2.4 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 2.4 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-4-step-6"></a>
 
@@ -162,6 +179,8 @@ The browser returns an estimated probability, not bits. To discuss the surprise 
 
 <a id="quiz-2-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -183,7 +202,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 - [2.4.1 Read information from a joint table](01-read-information-from-a-joint-table.md)
 
-Continue to [2.4.1 · Read information from a joint table](01-read-information-from-a-joint-table.md#read-information-from-a-joint-table).
+**You’re ready to continue when you can compare the information carried by likely and unlikely events** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.4.1 · Compute Information From a Small Joint Table](01-read-information-from-a-joint-table.md#read-information-from-a-joint-table). There you will compute a conditional probability by restricting a joint table to the relevant rows.
 
 <!-- learning-navigation: start 2.4 bottom -->
 

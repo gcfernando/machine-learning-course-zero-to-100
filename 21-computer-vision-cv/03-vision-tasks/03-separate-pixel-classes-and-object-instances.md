@@ -1,16 +1,23 @@
 <!-- node-id: 21.3.3; role: section -->
 # Separate pixel classes and object instances
+
+**By the end of this unit, you can distinguish labeling foreground pixels from separating individual objects.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → [21.3 Core Vision Tasks](README.md#choose-outputs-for-the-vision-question) → 21.3.3 Segmentation
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [21.3 · Core Vision Tasks](README.md#choose-outputs-for-the-vision-question) introduces how to match a vision question to a class, a box or a pixel mask.
+
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Separate pixel classes and object instances](#lesson-21-3-3-part-1) · [2. Separate pixel classes and object instances](#lesson-21-3-3-part-2) · [3. Which annotations would distinguish a semantic mask from individual instances?](#lesson-21-3-3-part-3) · [Practice and answers](#lesson-21-3-3-practice)
+[1. Separate pixel classes and object instances](#lesson-21-3-3-part-1) · [2. Work it out · Distinguish labeling foreground pixels from separating individual objects](#lesson-21-3-3-part-2) · [3. Model and app · Which annotations would distinguish a semantic mask from individual instances?](#lesson-21-3-3-part-3) · [Practice and answers](#lesson-21-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-21-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 21.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 21.3.3 / Steps 1–3 · Separate pixel classes and object instances</strong></p>
 
 <a id="lesson-21-3-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How many pixels agree?
+Two touching people can share the same foreground class. How many pixels agree?
 
-Pixel classes and distinct instances require spatial annotations. In the worked program, start with <code>truth</code> at <code>[[True, True], [True, False]]</code>. Follow that value to the result in step 5.
+Pixel classes and distinct instances require spatial annotations.
 
 <a id="lesson-21-3-3-step-2"></a>
 
@@ -59,11 +66,13 @@ Semantic segmentation labels a class per pixel. Instance segmentation separates 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Use instance labels when separate objects matter and pixel classes when shared semantic regions suffice.
 
 <a id="lesson-21-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 21.3.3 / Steps 4–5 · Separate pixel classes and object instances</strong></p>
+<p class="lesson-band"><strong>Section 21.3.3 / Steps 4–5 · Work it out · Distinguish labeling foreground pixels from separating individual objects</strong></p>
 
 <a id="lesson-21-3-3-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two touching people can share the same foreground class. Use this case to distinguish labeling foreground pixels from separating individual objects.
+
+**Worked reasoning.** Give their pixels different instance identifiers when the task requires counting or separating them.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 21.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 3 · <code>pred</code> | <code>[[True, False], [True, False]]</code> |
 | Line 5 · <code>union</code> | <code>3</code> |
 | Terminal · final line | <code>0.8</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 21.3.3 / Steps 6–7 · Which annotations would distinguish a semantic mask from individual instances?</strong></p>
+<p class="lesson-band"><strong>Section 21.3.3 / Steps 6–7 · Model and app · Which annotations would distinguish a semantic mask from individual instances?</strong></p>
 
 <a id="lesson-21-3-3-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-21-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-3-3)
 
-**Continue.** [21.3.4 · Match other vision outputs to their error units](04-match-other-vision-outputs-to-their-error-units.md#match-other-vision-outputs-to-their-error-units). A probability error has no pixel or distance unit. A pose or depth estimate needs its own reference measurement and error scale.
+**You’re ready to continue when you can distinguish labeling foreground pixels from separating individual objects** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21.3.4 · Other Vision Tasks](04-match-other-vision-outputs-to-their-error-units.md#match-other-vision-outputs-to-their-error-units). There you will calculate a landmark’s localization error from two coordinate offsets.
 
 <!-- learning-navigation: start 21.3.3 bottom -->
 

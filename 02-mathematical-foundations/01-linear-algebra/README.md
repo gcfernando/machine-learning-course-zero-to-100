@@ -1,5 +1,8 @@
 <!-- node-id: 2.1; role: topic -->
 # Linear algebra: calculate with ordered measurements
+
+**By the end of this unit, you can assemble an ordered input vector and trace how it contributes to a score.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → 2.1 Linear Algebra
@@ -11,11 +14,15 @@
 3. **2.1.3** [Decompose a matrix into simpler maps](03-decompose-a-matrix-into-simpler-maps.md#decompose-a-matrix-into-simpler-maps)
 4. **2.1.4** [Solve a small prediction system](04-solve-a-small-prediction-system.md#solve-a-small-prediction-system)
 
+**Build on the parent lesson.** [2 · Mathematical Foundations](../README.md#mathematical-foundations) introduces how to use a small table of outcomes to calculate the squared error of a probability guess.
+
+**Before you start.** A row of numbers keeps its entries in an agreed order. A formula names the operations to perform on those entries. [Revisit 1.2.1 · NumPy](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Linear algebra: calculate with ordered measurements](#lesson-2-1-part-1) · [2. Work through the example](#lesson-2-1-part-2) · [3. Follow the prediction to the client](#lesson-2-1-part-3) · [Practice and answers](#lesson-2-1-practice)
+[1. Linear algebra: calculate with ordered measurements](#lesson-2-1-part-1) · [2. Work it out · Assemble an ordered input vector and trace how it contributes to a score](#lesson-2-1-part-2) · [3. From the saved model to the browser](#lesson-2-1-part-3) · [Practice and answers](#lesson-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -40,7 +47,7 @@
 
 <a id="lesson-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 2.1 / Steps 1–3 · Linear algebra: calculate with ordered measurements</strong></p>
 
 <a id="lesson-2-1-step-1"></a>
 
@@ -58,11 +65,13 @@ A vector is an ordered list of numbers. A dot product multiplies matching entrie
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a small numerical case to check signs and units. A correct calculation on one case does not establish accuracy on new calls.
+
 Use a dot product for a linear score on already prepared features. Multiplying raw channel strings is meaningless. Feature order and units must agree with the saved model before the multiplication.
 
 <a id="lesson-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 2.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 2.1 / Steps 4–5 · Work it out · Assemble an ordered input vector and trace how it contributes to a score</strong></p>
 
 <a id="lesson-2-1-step-4"></a>
 
@@ -80,6 +89,10 @@ The first email row has count 1. Written as text in the CSV it still needs numer
 <a id="lesson-2-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Write headings for the prepared count, email and phone. Use this case to assemble an ordered input vector and trace how it contributes to a score.
+
+**Worked reasoning.** For one earlier contact by email the last two entries are 1 and 0. Calculate the count coordinate before multiplying entries by their matching weights.
 
 Compute the prepared count as (1 − 2.625)/1.6536 ≈ −0.983. Append the email and phone indicators 1 and 0. Multiply the resulting vector entry by entry with the saved coefficients, then add the intercept. The executed score is −1.284351.
 
@@ -132,6 +145,8 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 
 **Traces.** The trace sums diagonal entries. For a 2-by-2 covariance matrix with diagonal variances four and nine, the trace is 13, the total coordinate variance. Off-diagonal covariance does not enter that sum.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -141,9 +156,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 3 · <code>combined</code> | <code>[3, 7]</code> |
 | Terminal · final line | <code>[6, 14]</code> |
 
+</details>
+
 <a id="lesson-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 2.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 2.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-1-step-6"></a>
 
@@ -171,6 +188,8 @@ The client sends named fields for 1/email. The backend constructs the ordered ve
 
 <a id="quiz-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 - [2.1.3 Decompose a matrix into simpler maps](03-decompose-a-matrix-into-simpler-maps.md)
 - [2.1.4 Solve a small prediction system](04-solve-a-small-prediction-system.md)
 
-Continue to [2.1.1 · Vectors and matrices](01-vectors-and-matrices.md#vectors-and-matrices).
+**You’re ready to continue when you can assemble an ordered input vector and trace how it contributes to a score** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.1.1 · Vectors and Matrices](01-vectors-and-matrices.md#vectors-and-matrices). There you will write one call as a matrix row and identify information omitted by the chosen columns.
 
 <!-- learning-navigation: start 2.1 bottom -->
 

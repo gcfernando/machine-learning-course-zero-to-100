@@ -1,5 +1,8 @@
 <!-- node-id: 1.1.3; role: section -->
 # Trace, debug and test a Python program
+
+**By the end of this unit, you can design one passing and one failing test for a call input.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.1 Python for Machine Learning](README.md#python-for-machine-learning) → 1.1.3 Trace, Debug and Test a Python Program
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.1 · Python for Machine Learning](README.md#python-for-machine-learning) introduces how to trace a running total through a list of call outcomes.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Trace, debug and test a Python program](#lesson-1-1-3-part-1) · [2. Work through the example](#lesson-1-1-3-part-2) · [3. Follow the prediction to the client](#lesson-1-1-3-part-3) · [Practice and answers](#lesson-1-1-3-practice)
+[1. Trace, debug and test a Python program](#lesson-1-1-3-part-1) · [2. Work it out · Design one passing and one failing test for a call input](#lesson-1-1-3-part-2) · [3. From the saved model to the browser](#lesson-1-1-3-part-3) · [Practice and answers](#lesson-1-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.1.3 / Steps 1–3 · Trace, debug and test a Python program</strong></p>
 
 <a id="lesson-1-1-3-step-1"></a>
 
@@ -55,11 +62,13 @@ Debugging means finding why observed behavior differs from expected behavior. A 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 Use a tiny input that still triggers the error. A blank is useful for testing the missing-count path. A negative count tests an entirely different rule. Hiding every exception would make both cases look like ordinary missing data.
 
 <a id="lesson-1-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.1.3 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.1.3 / Steps 4–5 · Work it out · Design one passing and one failing test for a call input</strong></p>
 
 <a id="lesson-1-1-3-step-4"></a>
 
@@ -77,6 +86,10 @@ On the first row the blank is valid under the data contract. The third row conta
 <a id="lesson-1-1-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Which of 2 and −2 is a possible count of earlier contacts?
+
+**Worked reasoning.** Two passes the count rule. A negative count should give a clear input error before scoring.
 
 Predict the failing call: converting empty text with `int` raises `ValueError`. In programming.py the deliberate test catches that specific exception and checks the named `inputs` conversion instead. The expected before/after pair is empty text → `None`. The known text '1' becomes 1.
 
@@ -198,6 +211,8 @@ For a rough resource estimate, let n mean the number of input rows. The reader v
 
 **Testing.** A regression test encodes the behavior you want to keep. After fixing a missing count that lost a valid zero, test both a blank value and zero so the original fault cannot silently return.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -205,9 +220,11 @@ For a rough resource estimate, let n mean the number of input rows. The reader v
 | Line 1 · <code>text</code> | <code>&#x27;4&#x27;</code> |
 | Error and recovery | <code>TypeError before repair. After repair: total parcels 12</code> |
 
+</details>
+
 <a id="lesson-1-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.1.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.1.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-1-3-step-6"></a>
 
@@ -235,6 +252,8 @@ Blank/phone succeeds with a 29.5% display. A direct −3/phone probe returns HTT
 
 <a id="quiz-1-1-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -254,7 +273,9 @@ The input path follows the script path. Read the last traceback line, then the p
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [choose a library for each calculation](../02-core-scientific-libraries/README.md#choose-a-tool-for-a-small-table).
+**You’re ready to continue when you can design one passing and one failing test for a call input** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.2 · Core Scientific Libraries](../02-core-scientific-libraries/README.md#choose-a-tool-for-a-small-table). There you will choose a Python library for reading a table, calculating a number or drawing a figure.
 
 <!-- learning-navigation: start 1.1.3 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 22; role: chapter -->
 # Recommender systems
+
+**By the end of this unit, you can distinguish no recorded interaction from a recorded rejection.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -18,11 +21,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** Exposure means the user had an opportunity to see an item. A recommendation ranks or selects items for such opportunities. [Revisit 15.1 · Classification Metrics](../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Recommender systems](#lesson-22-part-1) · [2. Recommender systems](#lesson-22-part-2) · [3. Why can't the two observed channels reveal what would have happened under every alternative?](#lesson-22-part-3) · [Practice and answers](#lesson-22-practice)
+[1. Recommender systems](#lesson-22-part-1) · [2. Work it out · Distinguish no recorded interaction from a recorded rejection](#lesson-22-part-2) · [3. Model and app · Why can't the two observed channels reveal what would have happened under every alternative?](#lesson-22-part-3) · [Practice and answers](#lesson-22-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,7 +51,7 @@
 
 <a id="lesson-22-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 22 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 22 / Steps 1–3 · Recommender systems</strong></p>
 
 <a id="lesson-22-step-1"></a>
 
@@ -104,6 +109,8 @@ Declare the prediction cutoff, eligible catalog, seen-item policy, observed-feed
 
 ## 3. When and where to use it
 
+**Choose the situation.** Evaluate recommendations against what was available and shown. A missing interaction alone cannot establish dislike.
+
 Use recommendation methods when a decision selects from a candidate set and exposure affects what feedback is observable.
 
 Imagine choosing a channel for a customer.
@@ -112,7 +119,7 @@ Inspect whether relevant combinations occur before judging behavior on them. A f
 
 <a id="lesson-22-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 22 / Steps 4–5 · Recommender systems</strong></p>
+<p class="lesson-band"><strong>Chapter 22 / Steps 4–5 · Work it out · Distinguish no recorded interaction from a recorded rejection</strong></p>
 
 <a id="lesson-22-step-4"></a>
 
@@ -136,6 +143,10 @@ The recorded channel describes what happened. It supplies no probability for how
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A customer can decline a displayed item. Use this case to distinguish no recorded interaction from a recorded rejection.
+
+**Worked reasoning.** An item never displayed gave them no opportunity to decline. Keep exposure information with any response.
+
 **Work it through on paper.** A ranking needs a candidate set and comparable scores for those candidates. One subscription probability for one opportunity supplies neither the products nor their relative order.
 
 **Manual calculation or check.** Count training calls with one prior contact and email: 14. With one prior contact and phone: zero. A comparison of outcomes between these two observed groups has an empty denominator on the phone side.
@@ -158,7 +169,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-22-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 22 / Steps 6–7 · Why can't the two observed channels reveal what would have happened under every alternative?</strong></p>
+<p class="lesson-band"><strong>Chapter 22 / Steps 6–7 · Model and app · Why can&#x27;t the two observed channels reveal what would have happened under every alternative?</strong></p>
 
 <a id="lesson-22-step-6"></a>
 
@@ -211,7 +222,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-22)
 
-**Continue.** [22.1 · Distinguish a missing interaction from a rejection](01-fundamentals/README.md#distinguish-a-missing-interaction-from-a-rejection). Zero recorded phone events at count one means missing evidence. Treating every unshown option as a rejection changes the learning problem.
+**You’re ready to continue when you can distinguish no recorded interaction from a recorded rejection** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [22.1 · Fundamentals](01-fundamentals/README.md#distinguish-a-missing-interaction-from-a-rejection). There you will interpret a recommendation outcome in the context of what the user saw.
 
 <!-- learning-navigation: start 22 bottom -->
 

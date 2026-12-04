@@ -1,16 +1,23 @@
 <!-- node-id: 17.5; role: topic -->
 # Plan abstention, robustness and resource evidence
+
+**By the end of this unit, you can report coverage when a system can defer difficult cases.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [17 Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) → 17.5 Safety and Robustness
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [17 · Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) introduces how to identify who can review, correct and communicate a disputed contact decision.
+
+**Before you start.** A policy specifies an action. Accountability means that someone is assigned to examine that action and can respond when it is disputed. [Revisit 5.1 · Problem Definition](../../05-problem-framing-and-data-collection/01-problem-definition/README.md#define-the-decision-before-fitting-a-model).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Plan abstention, robustness and resource evidence](#lesson-17-5-part-1) · [2. Plan abstention, robustness and resource evidence](#lesson-17-5-part-2) · [3. What would be required to turn an unknown-channel warning into abstention?](#lesson-17-5-part-3) · [Practice and answers](#lesson-17-5-practice)
+[1. Plan abstention, robustness and resource evidence](#lesson-17-5-part-1) · [2. Work it out · Report coverage when a system can defer difficult cases](#lesson-17-5-part-2) · [3. Model and app · What would be required to turn an unknown-channel warning into abstention?](#lesson-17-5-part-3) · [Practice and answers](#lesson-17-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-17-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 17.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 17.5 / Steps 1–3 · Plan abstention, robustness and resource evidence</strong></p>
 
 <a id="lesson-17-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-When should a system defer?
+If only three of five calls receive automated decisions, report three-fifths coverage alongside their errors. When should a system defer?
 
-An unseen channel is flagged while the demo still returns a probability. In the worked program, start with <code>scores</code> at <code>[0.1, 0.45, 0.55, 0.9]</code>. Follow that value to the result in step 5.
+An unseen channel is flagged while the demo still returns a probability.
 
 <a id="lesson-17-5-step-2"></a>
 
@@ -59,11 +66,13 @@ Use safety evaluations and red-team scenarios matched to concrete intended uses 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use operational records to review actual decisions. A numerical score alone cannot resolve a complaint or establish fairness.
+
 Use abstention for cases lacking reliable support when a viable review path exists. Include resource and coverage costs.
 
 <a id="lesson-17-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 17.5 / Steps 4–5 · Plan abstention, robustness and resource evidence</strong></p>
+<p class="lesson-band"><strong>Topic 17.5 / Steps 4–5 · Work it out · Report coverage when a system can defer difficult cases</strong></p>
 
 <a id="lesson-17-5-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If only three of five calls receive automated decisions, report three-fifths coverage alongside their errors. Use this case to report coverage when a system can defer difficult cases.
+
+**Worked reasoning.** The other two cases still require a defined response.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 17.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>automated</code> | <code>[0.1, 0.9]</code> |
 | Line 5 · <code>energy_kwh</code> | <code>0.2</code> |
 | Terminal · final line | <code>0.2 0.08000000000000002</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -140,7 +157,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-17-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 17.5 / Steps 6–7 · What would be required to turn an unknown-channel warning into abstention?</strong></p>
+<p class="lesson-band"><strong>Topic 17.5 / Steps 6–7 · Model and app · What would be required to turn an unknown-channel warning into abstention?</strong></p>
 
 <a id="lesson-17-5-step-6"></a>
 
@@ -183,6 +200,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-17-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-17-5)
 
-**Continue.** [18 · Deep learning](../../18-deep-learning/README.md#deep-learning). A small neural network is one candidate for the two inputs. Check its held-out predictions before adding its complexity to serving.
+**You’re ready to continue when you can report coverage when a system can defer difficult cases** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18 · Deep Learning](../../18-deep-learning/README.md#deep-learning). There you will explain what a neural network can and cannot learn from the available call inputs.
 
 <!-- learning-navigation: start 17.5 bottom -->
 

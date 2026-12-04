@@ -1,16 +1,23 @@
 <!-- node-id: 20.4; role: topic -->
 # Trace attention with and without a future mask
+
+**By the end of this unit, you can show which words a causal language model may use at one position.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.4 Neural and Transformer-Based NLP
 
 **Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
 
+**Build on the parent lesson.** [20 · Natural Language Processing (NLP)](../README.md#natural-language-processing) introduces how to identify the text and target needed for a genuine language task.
+
+**Before you start.** A document is one text example. A token is one piece a language program reads. In the shared call table, email is a category name rather than a message. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Trace attention with and without a future mask](#lesson-20-4-part-1) · [2. Trace attention with and without a future mask](#lesson-20-4-part-2) · [3. Can a future mask rescue a transcript recorded after prediction time?](#lesson-20-4-part-3) · [Practice and answers](#lesson-20-4-practice)
+[1. Trace attention with and without a future mask](#lesson-20-4-part-1) · [2. Work it out · Show which words a causal language model may use at one position](#lesson-20-4-part-2) · [3. Model and app · Can a future mask rescue a transcript recorded after prediction time?](#lesson-20-4-part-3) · [Practice and answers](#lesson-20-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-20-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 20.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 20.4 / Steps 1–3 · Trace attention with and without a future mask</strong></p>
 
 <a id="lesson-20-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which tokens may influence the current position?
+Cover everything after “will” in “will call tomorrow.” A model predicting the next word at that point can use the prefix, but cannot peek at the hidden suffix. Which tokens may influence the current position?
 
-A language representation of the current event cannot include a transcript created after the call. In the worked program, start with <code>query</code> at <code>1</code>. Follow that value to the result in step 5.
+A language representation of the current event cannot include a transcript created after the call.
 
 <a id="lesson-20-4-step-2"></a>
 
@@ -61,11 +68,13 @@ BERT/RoBERTa/DeBERTa are encoder families, GPT-style models are decoders and T5/
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a text method on actual language observations. When only channel and count are available, the tabular model is the appropriate comparison.
+
 Choose masked attention for causal prediction or bidirectional context when the whole input is available.
 
 <a id="lesson-20-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 20.4 / Steps 4–5 · Trace attention with and without a future mask</strong></p>
+<p class="lesson-band"><strong>Topic 20.4 / Steps 4–5 · Work it out · Show which words a causal language model may use at one position</strong></p>
 
 <a id="lesson-20-4-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** How would you show which words a causal language model may use at one position?
+
+**Worked reasoning.** Cover everything after “will” in “will call tomorrow.” A model predicting the next word at that point can use the prefix, but cannot peek at the hidden suffix.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 20.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>vectors</code> | <code>[[1, 0], [0, 1], [1, 1]]</code> |
 | Line 7 · <code>causal</code> | <code>[0.330238, 0.669762, 0]</code> |
 | Terminal · final line | <code>[0.3302, 0.6698]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -163,7 +180,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-20-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 20.4 / Steps 6–7 · Can a future mask rescue a transcript recorded after prediction time?</strong></p>
+<p class="lesson-band"><strong>Topic 20.4 / Steps 6–7 · Model and app · Can a future mask rescue a transcript recorded after prediction time?</strong></p>
 
 <a id="lesson-20-4-step-6"></a>
 
@@ -206,6 +223,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-20-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -235,7 +254,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-4)
 
-**Continue.** [20.5 · Specify the output contract of a language task](../05-core-tasks/README.md#specify-the-output-contract-of-a-language-task). Subscription is a scalar probability. Translation, text generation and span extraction each need a different definition of a successful response.
+**You’re ready to continue when you can show which words a causal language model may use at one position** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [20.5 · Core NLP Tasks](../05-core-tasks/README.md#specify-the-output-contract-of-a-language-task). There you will choose an output that matches a language task.
 
 <!-- learning-navigation: start 20.4 bottom -->
 

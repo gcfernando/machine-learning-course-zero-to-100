@@ -1,14 +1,21 @@
 <!-- node-id: 30.2.2; role: section -->
 # UCI Adult Income Dataset
+
+**By the end of this unit, you can check that a threshold belongs to the target and population where it will be used.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.2 Tabular Classification Datasets](README.md#tabular-classification-datasets) → 30.2.2 UCI Adult Income Dataset
+
+**Build on the parent lesson.** [30.2 · Tabular Classification Datasets](README.md#tabular-classification-datasets) introduces how to compare accuracy with positive-class recall on an imbalanced task.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. UCI Adult Income Dataset](#lesson-30-2-2-part-1) · [2. UCI Adult Income Dataset](#lesson-30-2-2-part-2) · [3. Why include denominators when comparing income-classification outcomes across groups?](#lesson-30-2-2-part-3) · [Practice and answers](#lesson-30-2-2-practice)
+[1. UCI Adult Income Dataset](#lesson-30-2-2-part-1) · [2. Work it out · Check that a threshold belongs to the target and population where it will be used](#lesson-30-2-2-part-2) · [3. Model and app · Why include denominators when comparing income-classification outcomes across groups?](#lesson-30-2-2-part-3) · [Practice and answers](#lesson-30-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.2.2 / Steps 1–3 · UCI Adult Income Dataset</strong></p>
 
 <a id="lesson-30-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Does each demographic group have enough evaluated cases?
+An income-category cutoff defines a different event from seven-day subscription. Does each demographic group have enough evaluated cases?
 
-An income category describes a particular dataset and population. In the worked program, start with <code>counts</code> at <code>[3, 1]</code>. Follow that value to the result in step 5.
+An income category describes a particular dataset and population.
 
 <a id="lesson-30-2-2-step-2"></a>
 
@@ -55,11 +62,13 @@ In an Adult Income-style binary task, demographic slices may have distinct selec
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use the income exercise to define labels and populations carefully before comparing thresholds or group results.
 
 <a id="lesson-30-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.2.2 / Steps 4–5 · UCI Adult Income Dataset</strong></p>
+<p class="lesson-band"><strong>Section 30.2.2 / Steps 4–5 · Work it out · Check that a threshold belongs to the target and population where it will be used</strong></p>
 
 <a id="lesson-30-2-2-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. These are fictional confusion counts. Est
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An income-category cutoff defines a different event from seven-day subscription. Use this case to check that a threshold belongs to the target and population where it will be used.
+
+**Worked reasoning.** Reestablish the target, costs and evaluation population before choosing a cutoff for the calls.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -94,6 +109,8 @@ Follow the input into the calculation. These are fictional confusion counts. Est
 | Line 2 · <code>tp</code> | <code>3</code> |
 | Line 2 · <code>fn</code> | <code>1</code> |
 | Terminal · final line | <code>0.75</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -136,7 +153,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.2.2 / Steps 6–7 · Why include denominators when comparing income-classification outcomes across groups?</strong></p>
+<p class="lesson-band"><strong>Section 30.2.2 / Steps 6–7 · Model and app · Why include denominators when comparing income-classification outcomes across groups?</strong></p>
 
 <a id="lesson-30-2-2-step-6"></a>
 
@@ -179,6 +196,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -205,7 +224,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-2-2)
 
-**Continue.** [30.2.3 · Bank Marketing Dataset](03-bank-marketing-dataset.md#bank-marketing-dataset). The shared calls are generated locally. Like the bank-marketing teaching example, duration illustrates why a post-contact field cannot support a pre-contact prediction.
+**You’re ready to continue when you can check that a threshold belongs to the target and population where it will be used** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.2.3 · Bank Marketing Dataset](03-bank-marketing-dataset.md#bank-marketing-dataset). There you will decide which marketing fields are available before the operator places a call.
 
 <!-- learning-navigation: start 30.2.2 bottom -->
 

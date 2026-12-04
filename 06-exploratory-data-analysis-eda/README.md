@@ -1,5 +1,8 @@
 <!-- node-id: 6; role: chapter -->
 # Exploratory data analysis
+
+**By the end of this unit, you can use a small exploratory summary to ask a specific question about the calls.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -17,11 +20,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Exploratory data analysis](#lesson-6-part-1) · [2. Exploratory data analysis](#lesson-6-part-2) · [3. Which count should accompany any description of training contact history?](#lesson-6-part-3) · [Practice and answers](#lesson-6-practice)
+[1. Exploratory data analysis](#lesson-6-part-1) · [2. Work it out · Use a small exploratory summary to ask a specific question about the calls](#lesson-6-part-2) · [3. Model and app · Which count should accompany any description of training contact history?](#lesson-6-part-3) · [Practice and answers](#lesson-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,7 +50,7 @@
 
 <a id="lesson-6-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 6 / Steps 1–3 · Exploratory data analysis</strong></p>
 
 <a id="lesson-6-step-1"></a>
 
@@ -100,6 +105,8 @@ Choose a fresh permitted training table. Record the row unit, prediction cutoff,
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Explore only the permitted fitting data while choosing a modeling approach. Keep the final cohort sealed for evaluation.
 
 Explore the fitting cohort first, report units, and keep missing values distinguishable from measured zeros.
@@ -108,7 +115,7 @@ Fit the replacement on known counts in the training cohort. Persist it alongside
 
 <a id="lesson-6-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 6 / Steps 4–5 · Exploratory data analysis</strong></p>
+<p class="lesson-band"><strong>Chapter 6 / Steps 4–5 · Work it out · Use a small exploratory summary to ask a specific question about the calls</strong></p>
 
 <a id="lesson-6-step-4"></a>
 
@@ -132,6 +139,10 @@ The first two count cells are empty. A recorded count of one appears on the thir
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Group two email outcomes, 0 and 1. Use this case to use a small exploratory summary to ask a specific question about the calls.
+
+**Worked reasoning.** Their inputs agree and their answers differ. That gives you a question about uncertainty before fitting any model.
+
 **Work it through on paper.** There are 96 − 8 = 88 measured counts. A frequency among those 88 and a missing fraction of 8/96 answer different questions. Write the denominator beside each result.
 
 **Manual calculation or check.** Count the known training inputs: 96 − 8 = 88. Sort those 88 and average the two middle entries, both 3. Replace an unknown count with that saved 3. Preserve a recorded zero as zero.
@@ -154,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 6 / Steps 6–7 · Which count should accompany any description of training contact history?</strong></p>
+<p class="lesson-band"><strong>Chapter 6 / Steps 6–7 · Model and app · Which count should accompany any description of training contact history?</strong></p>
 
 <a id="lesson-6-step-6"></a>
 
@@ -207,7 +218,9 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-6)
 
-**Continue.** [6.1 · Ask questions of the training records](01-goals-of-eda/README.md#ask-questions-of-the-training-records). Write a question whose population and denominator are available in the training rows.
+**You’re ready to continue when you can use a small exploratory summary to ask a specific question about the calls** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6.1 · Goals of EDA](01-goals-of-eda/README.md#ask-questions-of-the-training-records). There you will use an observation from a development table to plan a follow-up check.
 
 <!-- learning-navigation: start 6 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 5.1; role: topic -->
 # Define the decision before fitting a model
+
+**By the end of this unit, you can describe the user, action and deadline for a proposed prediction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → 5.1 Problem Definition
@@ -16,11 +19,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5 · Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) introduces how to recognize fields that would give a pre-call prediction information from the future.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Define the decision before fitting a model](#lesson-5-1-part-1) · [2. Define the decision before fitting a model](#lesson-5-1-part-2) · [3. Does “contact” mean that a subscription was observed?](#lesson-5-1-part-3) · [Practice and answers](#lesson-5-1-practice)
+[1. Define the decision before fitting a model](#lesson-5-1-part-1) · [2. Work it out · Describe the user, action and deadline for a proposed prediction](#lesson-5-1-part-2) · [3. Model and app · Does “contact” mean that a subscription was observed?](#lesson-5-1-part-3) · [Practice and answers](#lesson-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,15 +52,15 @@
 
 <a id="lesson-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 5.1 / Steps 1–3 · Define the decision before fitting a model</strong></p>
 
 <a id="lesson-5-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Who will act on a delay prediction?
+If the operator has already finished the call, can a score guide whether to start it?
 
-Separate the decision to make contact from the uncertainty about a future subscription. In the worked program, start with <code>scores</code> at <code>[[&#x27;A&#x27;, 0.2], [&#x27;B&#x27;, 0.8], [&#x27;C&#x27;, 0.5]]</code>. Follow that value to the result in step 5.
+Separate the decision to make contact from the uncertainty about a future subscription.
 
 <a id="lesson-5-1-step-2"></a>
 
@@ -69,11 +76,13 @@ Our fictional project predicts whether an order arrives more than one day after 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Specify who acts, when and under what capacity before optimizing any score.
 
 <a id="lesson-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 5.1 / Steps 4–5 · Define the decision before fitting a model</strong></p>
+<p class="lesson-band"><strong>Topic 5.1 / Steps 4–5 · Work it out · Describe the user, action and deadline for a proposed prediction</strong></p>
 
 <a id="lesson-5-1-step-4"></a>
 
@@ -98,6 +107,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If the operator has already finished the call, can a score guide whether to start it?
+
+**Worked reasoning.** State the decision time before selecting inputs.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -106,6 +121,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>capacity</code> | <code>2</code> |
 | Line 3 · <code>queue</code> | <code>[[&#x27;B&#x27;, 0.8], [&#x27;C&#x27;, 0.5]]</code> |
 | Terminal · final line | <code>[&#x27;B&#x27;, &#x27;C&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 5.1 / Steps 6–7 · Does “contact” mean that a subscription was observed?</strong></p>
+<p class="lesson-band"><strong>Topic 5.1 / Steps 6–7 · Model and app · Does “contact” mean that a subscription was observed?</strong></p>
 
 <a id="lesson-5-1-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -228,7 +247,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-1)
 
-**Continue.** [5.1.1 · Understand the use case and its baseline](01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline). Ask whether a constant rate or existing rule already meets the stated need before adding an estimator.
+**You’re ready to continue when you can describe the user, action and deadline for a proposed prediction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.1.1 · Understanding the Problem](01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline). There you will construct a simple baseline for comparison with a learned model.
 
 <!-- learning-navigation: start 5.1 bottom -->
 

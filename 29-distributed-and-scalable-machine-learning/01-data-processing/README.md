@@ -1,16 +1,23 @@
 <!-- node-id: 29.1; role: topic -->
 # Process data in bounded chunks
+
+**By the end of this unit, you can combine partition statistics using their record counts.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [29 Distributed and Scalable Machine Learning](../README.md#distributed-and-scalable-machine-learning) → 29.1 Scaling Data Processing
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [29 · Distributed and Scalable Machine Learning](../README.md#distributed-and-scalable-machine-learning) introduces how to preserve event identity when recombining distributed predictions.
+
+**Before you start.** A worker handles part of a computation. A batch groups several records. A mean is a total divided by a count. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Process data in bounded chunks](#lesson-29-1-part-1) · [2. Process data in bounded chunks](#lesson-29-1-part-2) · [3. How can you verify that splitting four records into two chunks worked?](#lesson-29-1-part-3) · [Practice and answers](#lesson-29-1-practice)
+[1. Process data in bounded chunks](#lesson-29-1-part-1) · [2. Work it out · Combine partition statistics using their record counts](#lesson-29-1-part-2) · [3. Model and app · How can you verify that splitting four records into two chunks worked?](#lesson-29-1-part-3) · [Practice and answers](#lesson-29-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-29-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 29.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 29.1 / Steps 1–3 · Process data in bounded chunks</strong></p>
 
 <a id="lesson-29-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can the statistic be computed without loading every row?
+Two records average one and four records average four. Can the statistic be computed without loading every row?
 
-Partition four inputs into two chunks of two. In the worked program, start with <code>chunks</code> at <code>[[1, 2], [3, 4, 5]]</code>. Follow that value to the result in step 5.
+Partition four inputs into two chunks of two.
 
 <a id="lesson-29-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Parquet stores columns efficiently and Arrow supports columnar interchange. Part
 
 ## 3. When and where to use it
 
+**Choose the situation.** Distribute work when one process is insufficient. Verify against a small single-process calculation before interpreting speed or cost gains.
+
 Use chunks for bounded memory, combining sufficient counts and sums rather than averaging unequal chunk means.
 
 <a id="lesson-29-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 29.1 / Steps 4–5 · Process data in bounded chunks</strong></p>
+<p class="lesson-band"><strong>Topic 29.1 / Steps 4–5 · Work it out · Combine partition statistics using their record counts</strong></p>
 
 <a id="lesson-29-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two records average one and four records average four. Use this case to combine partition statistics using their record counts.
+
+**Worked reasoning.** Their totals are two and sixteen. Divide eighteen by six to get a pooled mean of three.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 29.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>total</code> | <code>15</code> |
 | Line 3 · <code>count</code> | <code>5</code> |
 | Terminal · final line | <code>incorrect equal chunk mean 2.75</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -141,7 +158,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-29-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 29.1 / Steps 6–7 · How can you verify that splitting four records into two chunks worked?</strong></p>
+<p class="lesson-band"><strong>Topic 29.1 / Steps 6–7 · Model and app · How can you verify that splitting four records into two chunks worked?</strong></p>
 
 <a id="lesson-29-1-step-6"></a>
 
@@ -184,6 +201,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-29-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -215,7 +234,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-29-1)
 
-**Continue.** [29.2 · Synchronize one declared training objective](../02-distributed-training/README.md#synchronize-one-declared-training-objective). Combine gradients using the number of examples each worker saw. Giving a partial final batch equal weight changes the global objective.
+**You’re ready to continue when you can combine partition statistics using their record counts** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [29.2 · Distributed Training](../02-distributed-training/README.md#synchronize-one-declared-training-objective). There you will calculate a global average update from unequal worker batches.
 
 <!-- learning-navigation: start 29.1 bottom -->
 

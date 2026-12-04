@@ -1,16 +1,23 @@
 <!-- node-id: 10.2.4; role: section -->
 # Reduce sensitivity to one large residual
+
+**By the end of this unit, you can compare how different losses emphasize a large numerical error.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → [10.2 Linear Models for Regression](README.md#a-fitted-line-on-measured-inputs) → 10.2.4 Robust and Generalized Linear Models
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10.2 · Linear Models for Regression](README.md#a-fitted-line-on-measured-inputs) introduces how to read a prediction and its units from a fitted straight line.
+
+**Before you start.** A coefficient is a multiplier for one input. An intercept is the starting value added even when inputs are zero. [Revisit 2.1 · Linear Algebra](../../02-mathematical-foundations/01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Reduce sensitivity to one large residual](#lesson-10-2-4-part-1) · [2. Reduce sensitivity to one large residual](#lesson-10-2-4-part-2) · [3. What limits the size of a probability residual on these calls?](#lesson-10-2-4-part-3) · [Practice and answers](#lesson-10-2-4-practice)
+[1. Reduce sensitivity to one large residual](#lesson-10-2-4-part-1) · [2. Work it out · Compare how different losses emphasize a large numerical error](#lesson-10-2-4-part-2) · [3. Model and app · What limits the size of a probability residual on these calls?](#lesson-10-2-4-part-3) · [Practice and answers](#lesson-10-2-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-10-2-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 10.2.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 10.2.4 / Steps 1–3 · Reduce sensitivity to one large residual</strong></p>
 
 <a id="lesson-10-2-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What limits the size of a probability residual on these calls?
+For misses of two and four minutes, absolute errors double from two to four. What limits the size of a probability residual on these calls?
 
-One very large numerical residual can move a fitted line. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+One very large numerical residual can move a fitted line.
 
 <a id="lesson-10-2-4-step-2"></a>
 
@@ -59,11 +66,13 @@ Huber loss is quadratic near zero and linear for sufficiently large residuals, r
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a fitted relationship to predict the specified numerical target. Change the evaluation and response if the user instead needs categories or several outputs.
+
 Use an absolute or robust loss when a few large residuals dominate squared error. Confirm those values are valid.
 
 <a id="lesson-10-2-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 10.2.4 / Steps 4–5 · Reduce sensitivity to one large residual</strong></p>
+<p class="lesson-band"><strong>Section 10.2.4 / Steps 4–5 · Work it out · Compare how different losses emphasize a large numerical error</strong></p>
 
 <a id="lesson-10-2-4-step-4"></a>
 
@@ -94,6 +103,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For misses of two and four minutes, absolute errors double from two to four. Use this case to compare how different losses emphasize a large numerical error.
+
+**Worked reasoning.** Squared errors rise from four to sixteen. The choice changes the influence of the larger miss.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.2.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 11 · <code>y</code> | <code>[3, 5, 7, 9, 11, 13, 15, 17]</code> |
 | Line 19 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [10.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -169,7 +186,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-2-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 10.2.4 / Steps 6–7 · What limits the size of a probability residual on these calls?</strong></p>
+<p class="lesson-band"><strong>Section 10.2.4 / Steps 6–7 · Model and app · What limits the size of a probability residual on these calls?</strong></p>
 
 <a id="lesson-10-2-4-step-6"></a>
 
@@ -212,6 +229,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-2-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -242,7 +261,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-2-4)
 
-**Continue.** [10.2.5 · Distinguish count responses from multiple outputs](05-distinguish-count-responses-from-multiple-outputs.md#distinguish-count-responses-from-multiple-outputs). Prior contacts is a count supplied as input. The output is one yes-or-no event, so it calls for a different loss than predicting several future counts.
+**You’re ready to continue when you can compare how different losses emphasize a large numerical error** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.2.5 · Count, Multi-Output and Uncertainty-Aware Regression](05-distinguish-count-responses-from-multiple-outputs.md#distinguish-count-responses-from-multiple-outputs). There you will specify whether a prediction concerns one count, several outputs or uncertainty.
 
 <!-- learning-navigation: start 10.2.4 bottom -->
 

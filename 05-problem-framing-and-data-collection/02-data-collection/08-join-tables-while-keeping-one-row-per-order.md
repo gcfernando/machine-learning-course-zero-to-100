@@ -1,16 +1,23 @@
 <!-- node-id: 5.2.8; role: section -->
 # Join tables while keeping one row per order
+
+**By the end of this unit, you can join two tables without accidentally multiplying the number of prediction rows.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.2 Data Collection](README.md#collect-data-for-a-declared-observation) → 5.2.8 Join Tables Without Changing What a Row Means
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.2 · Data Collection](README.md#collect-data-for-a-declared-observation) introduces how to collect one row per opportunity with enough information to trace its source.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Join tables while keeping one row per order](#lesson-5-2-8-part-1) · [2. Join tables while keeping one row per order](#lesson-5-2-8-part-2) · [3. What could go wrong if two calls were joined to two outcomes by customer alone?](#lesson-5-2-8-part-3) · [Practice and answers](#lesson-5-2-8-practice)
+[1. Join tables while keeping one row per order](#lesson-5-2-8-part-1) · [2. Work it out · Join two tables without accidentally multiplying the number of prediction rows](#lesson-5-2-8-part-2) · [3. Model and app · What could go wrong if two calls were joined to two outcomes by customer alone?](#lesson-5-2-8-part-3) · [Practice and answers](#lesson-5-2-8-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-5-2-8-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.2.8 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.2.8 / Steps 1–3 · Join tables while keeping one row per order</strong></p>
 
 <a id="lesson-5-2-8-step-1"></a>
 
@@ -59,11 +66,13 @@ Before joining, check unique order identities, lookup key uniqueness and missing
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Check key cardinality and effective dates before joining histories to opportunities. A one-to-many join can change every downstream denominator.
 
 <a id="lesson-5-2-8-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.2.8 / Steps 4–5 · Join tables while keeping one row per order</strong></p>
+<p class="lesson-band"><strong>Section 5.2.8 / Steps 4–5 · Work it out · Join two tables without accidentally multiplying the number of prediction rows</strong></p>
 
 <a id="lesson-5-2-8-step-4"></a>
 
@@ -92,12 +101,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If one call matches two rows on the right, how many rows come out?
+
+**Worked reasoning.** Two. Check the right-side key and reconcile repeated matches before counting calls.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.2.8.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>3 1</code> |
 | Terminal · final line | <code>Rejected ambiguous lookup</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -155,7 +172,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-2-8-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.2.8 / Steps 6–7 · What could go wrong if two calls were joined to two outcomes by customer alone?</strong></p>
+<p class="lesson-band"><strong>Section 5.2.8 / Steps 6–7 · Model and app · What could go wrong if two calls were joined to two outcomes by customer alone?</strong></p>
 
 <a id="lesson-5-2-8-step-6"></a>
 
@@ -198,6 +215,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-2-8"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -227,7 +246,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-2-8)
 
-**Continue.** [6 · Exploratory data analysis](../../06-exploratory-data-analysis-eda/README.md#exploratory-data-analysis). Explore the fitting cohort first, report units, and keep missing values distinguishable from measured zeros.
+**You’re ready to continue when you can join two tables without accidentally multiplying the number of prediction rows** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6 · Exploratory Data Analysis (EDA)](../../06-exploratory-data-analysis-eda/README.md#exploratory-data-analysis). There you will use a small exploratory summary to ask a specific question about the calls.
 
 <!-- learning-navigation: start 5.2.8 bottom -->
 

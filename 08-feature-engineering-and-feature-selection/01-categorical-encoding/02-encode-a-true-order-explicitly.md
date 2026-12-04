@@ -1,16 +1,23 @@
 <!-- node-id: 8.1.2; role: section -->
 # Encode a true order explicitly
+
+**By the end of this unit, you can decide whether a category has an order worth encoding.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.1 Encoding Categorical Data](README.md#turn-category-names-into-model-inputs) → 8.1.2 Ordinal Encoding (Ordered Categories)
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.1 · Encoding Categorical Data](README.md#turn-category-names-into-model-inputs) introduces how to explain how to represent a category without inventing numerical distance.
+
+**Before you start.** A category names a group. Encoding turns that name into one or more numerical entries with a declared meaning. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Encode a true order explicitly](#lesson-8-1-2-part-1) · [2. Encode a true order explicitly](#lesson-8-1-2-part-2) · [3. Does the order of channel names in the saved artifact imply priority?](#lesson-8-1-2-part-3) · [Practice and answers](#lesson-8-1-2-practice)
+[1. Encode a true order explicitly](#lesson-8-1-2-part-1) · [2. Work it out · Decide whether a category has an order worth encoding](#lesson-8-1-2-part-2) · [3. Model and app · Does the order of channel names in the saved artifact imply priority?](#lesson-8-1-2-part-3) · [Practice and answers](#lesson-8-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.1.2 / Steps 1–3 · Encode a true order explicitly</strong></p>
 
 <a id="lesson-8-1-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What order do Low,Medium,High represent?
+Low, medium and high have an agreed order. What order do Low,Medium,High represent?
 
-Ordinal codes need a meaningful ordering documented before training. In the worked program, start with <code>query</code> at <code>&#x27;Medium&#x27;</code>. Follow that value to the result in step 5.
+Ordinal codes need a meaningful ordering documented before training.
 
 <a id="lesson-8-1-2-step-2"></a>
 
@@ -59,11 +66,13 @@ OrdinalEncoder with explicit categories encodes input features. LabelEncoder is 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Encode a category when a numerical model needs it. A genuine count already has a meaningful numerical distance.
+
 Use ordinal codes only when their order is justified for the task. Numeric spacing may require its own justification.
 
 <a id="lesson-8-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 8.1.2 / Steps 4–5 · Encode a true order explicitly</strong></p>
+<p class="lesson-band"><strong>Section 8.1.2 / Steps 4–5 · Work it out · Decide whether a category has an order worth encoding</strong></p>
 
 <a id="lesson-8-1-2-step-4"></a>
 
@@ -88,12 +97,20 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Low, medium and high have an agreed order. Use this case to decide whether a category has an order worth encoding.
+
+**Worked reasoning.** Email and phone do not. Assign ordered numbers only when the field supplies a meaningful ranking.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>query</code> | <code>&#x27;Medium&#x27;</code> |
 | Terminal · final line | <code>1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -144,7 +161,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.1.2 / Steps 6–7 · Does the order of channel names in the saved artifact imply priority?</strong></p>
+<p class="lesson-band"><strong>Section 8.1.2 / Steps 6–7 · Model and app · Does the order of channel names in the saved artifact imply priority?</strong></p>
 
 <a id="lesson-8-1-2-step-6"></a>
 
@@ -187,6 +204,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-8-1-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -216,7 +235,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-1-2)
 
-**Continue.** [8.1.3 · Keep target information out of a row’s encoding](03-keep-target-information-out-of-a-row-s-encoding.md#keep-target-information-out-of-a-rows-encoding). Fit any target-based encoding from other training examples using folds that exclude the query customer.
+**You’re ready to continue when you can decide whether a category has an order worth encoding** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.1.3 · Target Encoding (High-Cardinality Categories)](03-keep-target-information-out-of-a-row-s-encoding.md#keep-target-information-out-of-a-rows-encoding). There you will encode a category with outcome statistics without revealing a row’s own answer.
 
 <!-- learning-navigation: start 8.1.2 bottom -->
 

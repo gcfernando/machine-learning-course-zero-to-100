@@ -1,5 +1,8 @@
 <!-- node-id: 8; role: chapter -->
 # Feature engineering and feature selection
+
+**By the end of this unit, you can turn the available call fields into an ordered row a model can use.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -18,11 +21,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A feature is an input to a model. A transformation expresses that input in a form the model can use. [Revisit 7 · Data Cleaning and Preprocessing](../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Feature engineering and feature selection](#lesson-8-part-1) · [2. Feature engineering and feature selection](#lesson-8-part-2) · [3. Why does the model use three numbers when the form supplies two features?](#lesson-8-part-3) · [Practice and answers](#lesson-8-practice)
+[1. Feature engineering and feature selection](#lesson-8-part-1) · [2. Work it out · Turn the available call fields into an ordered row a model can use](#lesson-8-part-2) · [3. Model and app · Why does the model use three numbers when the form supplies two features?](#lesson-8-part-3) · [Practice and answers](#lesson-8-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,7 +51,7 @@
 
 <a id="lesson-8-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 8 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 8 / Steps 1–3 · Feature engineering and feature selection</strong></p>
 
 <a id="lesson-8-step-1"></a>
 
@@ -89,6 +94,8 @@ You are ready when your output, schema and explanation agree with the separate a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Transform information that exists at prediction time. If the raw observation is unavailable or invalid, address that before choosing a numerical representation.
+
 Engineer features before fitting a candidate and reproduce the exact representation at serving time.
 
 Build representations using facts available before contact and preserve their column order for deployment.
@@ -97,7 +104,7 @@ The classifier concatenates the standardized count and ordered indicators. A dif
 
 <a id="lesson-8-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 8 / Steps 4–5 · Feature engineering and feature selection</strong></p>
+<p class="lesson-band"><strong>Chapter 8 / Steps 4–5 · Work it out · Turn the available call fields into an ordered row a model can use</strong></p>
 
 <a id="lesson-8-step-4"></a>
 
@@ -122,6 +129,10 @@ Four channel names occupy just two distinct positions when written as indicators
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Label three slots prepared count, email and phone. Use this case to turn the available call fields into an ordered row a model can use.
+
+**Worked reasoning.** For an email call mark the last two 1 and 0. Put the prepared count in the first slot.
+
 **Work it through on paper.** With the fixed order email first and phone second, email becomes (1, 0) and phone becomes (0, 1). The channel keeps its meaning only if training and serving use the same order.
 
 **Manual calculation or check.** Write a row per call in email, phone order: (0,1), (0,1), (1,0), (1,0). Count four rows, two columns and two distinct row values. Each column has squared length two.
@@ -144,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 8 / Steps 6–7 · Why does the model use three numbers when the form supplies two features?</strong></p>
+<p class="lesson-band"><strong>Chapter 8 / Steps 6–7 · Model and app · Why does the model use three numbers when the form supplies two features?</strong></p>
 
 <a id="lesson-8-step-6"></a>
 
@@ -197,7 +208,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-8)
 
-**Continue.** [8.1 · Turn category names into model inputs](01-categorical-encoding/README.md#turn-category-names-into-model-inputs). Choose an encoding that matches the meaning of the category.
+**You’re ready to continue when you can turn the available call fields into an ordered row a model can use** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.1 · Encoding Categorical Data](01-categorical-encoding/README.md#turn-category-names-into-model-inputs). There you will explain how to represent a category without inventing numerical distance.
 
 <!-- learning-navigation: start 8 bottom -->
 

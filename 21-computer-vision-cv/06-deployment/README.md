@@ -1,16 +1,23 @@
 <!-- node-id: 21.6; role: topic -->
 # Preserve preprocessing through deployment
+
+**By the end of this unit, you can preserve training-time pixel preprocessing when serving an exported model.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → 21.6 Deploying Vision Models
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [21 · Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) introduces how to identify what an image model needs beyond the call form’s two inputs.
+
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Preserve preprocessing through deployment](#lesson-21-6-part-1) · [2. Preserve preprocessing through deployment](#lesson-21-6-part-2) · [3. Which vision preprocessing details must survive a model reload?](#lesson-21-6-part-3) · [Practice and answers](#lesson-21-6-practice)
+[1. Preserve preprocessing through deployment](#lesson-21-6-part-1) · [2. Work it out · Preserve training-time pixel preprocessing when serving an exported model](#lesson-21-6-part-2) · [3. Model and app · Which vision preprocessing details must survive a model reload?](#lesson-21-6-part-3) · [Practice and answers](#lesson-21-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-21-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 21.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 21.6 / Steps 1–3 · Preserve preprocessing through deployment</strong></p>
 
 <a id="lesson-21-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Will the edge model see the same tensor?
+If training used raw bytes divided by 255, a white pixel reached the model as one. Will the edge model see the same tensor?
 
-A vision model would need its resize, normalization and channel conventions frozen. In the worked program, start with <code>pixel</code> at <code>[128]</code>. Follow that value to the result in step 5.
+A vision model would need its resize, normalization and channel conventions frozen.
 
 <a id="lesson-21-6-step-2"></a>
 
@@ -59,11 +66,13 @@ ONNX Runtime,TensorRT,LiteRT and Core ML provide different deployment environmen
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Persist decoding, resizing, pixel order and scaling with the deployed vision model.
 
 <a id="lesson-21-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 21.6 / Steps 4–5 · Preserve preprocessing through deployment</strong></p>
+<p class="lesson-band"><strong>Topic 21.6 / Steps 4–5 · Work it out · Preserve training-time pixel preprocessing when serving an exported model</strong></p>
 
 <a id="lesson-21-6-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If training used raw bytes divided by 255, a white pixel reached the model as one. Use this case to preserve training-time pixel preprocessing when serving an exported model.
+
+**Worked reasoning.** Apply the same division to a new white pixel before comparing outputs.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 21.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 3 · <code>normalized</code> | <code>[0.501961]</code> |
 | Line 6 · <code>restored</code> | <code>[0.501961]</code> |
 | Terminal · final line | <code>[128] [0.501961]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -140,7 +157,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 21.6 / Steps 6–7 · Which vision preprocessing details must survive a model reload?</strong></p>
+<p class="lesson-band"><strong>Topic 21.6 / Steps 6–7 · Model and app · Which vision preprocessing details must survive a model reload?</strong></p>
 
 <a id="lesson-21-6-step-6"></a>
 
@@ -183,6 +200,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-21-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-6)
 
-**Continue.** [22 · Recommender systems](../../22-recommender-systems/README.md#recommender-systems). Imagine choosing a channel for a customer. The table shows channels that were recorded, without outcomes for channels never tried.
+**You’re ready to continue when you can preserve training-time pixel preprocessing when serving an exported model** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [22 · Recommender Systems](../../22-recommender-systems/README.md#recommender-systems). There you will distinguish no recorded interaction from a recorded rejection.
 
 <!-- learning-navigation: start 21.6 bottom -->
 

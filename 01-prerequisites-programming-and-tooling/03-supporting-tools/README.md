@@ -1,5 +1,8 @@
 <!-- node-id: 1.3; role: topic -->
 # Move a record between representations
+
+**By the end of this unit, you can turn a raw row into a request that can be exchanged between programs.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → 1.3 Supporting Tools
@@ -14,11 +17,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1 · Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) introduces how to separate the work Python does during training from the work it repeats for one incoming call.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Move a record between representations](#lesson-1-3-part-1) · [2. Work through the example](#lesson-1-3-part-2) · [3. Follow the prediction to the client](#lesson-1-3-part-3) · [Practice and answers](#lesson-1-3-practice)
+[1. Move a record between representations](#lesson-1-3-part-1) · [2. Work it out · Turn a raw row into a request that can be exchanged between programs](#lesson-1-3-part-2) · [3. From the saved model to the browser](#lesson-1-3-part-3) · [Practice and answers](#lesson-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,7 +50,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 1.3 / Steps 1–3 · Move a record between representations</strong></p>
 
 <a id="lesson-1-3-step-1"></a>
 
@@ -61,11 +68,13 @@ A data boundary is a handoff between representations or programs. Serialization 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 Use JSON to exchange small named records between the browser and the server. Use CSV for a flat table when everyone agrees how blanks and column types are interpreted. A text file by itself cannot enforce that agreement.
 
 <a id="lesson-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 1.3 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 1.3 / Steps 4–5 · Work it out · Turn a raw row into a request that can be exchanged between programs</strong></p>
 
 <a id="lesson-1-3-step-4"></a>
 
@@ -83,6 +92,10 @@ A CSV blank, the JSON literal null and Python’s None are different spellings o
 <a id="lesson-1-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** How should a blank travel between programs?
+
+**Worked reasoning.** The request carries null. The text “null” would be a word rather than a missing value.
 
 Take the first row and build the three-field request. `json.dumps` writes the message as JSON and `json.loads` reads it into Python again. Compare every field before and after the round trip. The count must come back as None, not as the text “None”.
 
@@ -127,6 +140,8 @@ The expected terminal output is
 
 dumps produces JSON text and loads reads JSON text. sort_keys gives a stable field order for display. Square brackets select the named field. Inspect text to see quotation marks around names and text values. The count remains a number. Change the van to B and count to 3, then check both fields. JSONDecodeError means the text violates JSON syntax. Restore the exact quoted keys and braces. Later sections check file schemas and compare the loaded records.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -136,9 +151,11 @@ dumps produces JSON text and loads reads JSON text. sort_keys gives a stable fie
 | Line 4 · <code>loaded</code> | <code>{&#x27;parcels&#x27;: 2, &#x27;van&#x27;: &#x27;A&#x27;}</code> |
 | Terminal · final line | <code>2</code> |
 
+</details>
+
 <a id="lesson-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 1.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 1.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-3-step-6"></a>
 
@@ -165,6 +182,8 @@ The client calls `JSON.stringify` on the form values. FastAPI reads the JSON obj
 [Check the shared-project answers](../shared-project-answers.md#answer-1-3)
 
 <a id="quiz-1-3"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -193,7 +212,9 @@ The JSON, SQL and data-exchange examples use Python's standard library. The revi
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [record the environment running the code](01-development-environment.md#record-the-environment-that-runs-your-code).
+**You’re ready to continue when you can turn a raw row into a request that can be exchanged between programs** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.3.1 · Development Environment](01-development-environment.md#record-the-environment-that-runs-your-code). There you will record the interpreter, folder and command needed to reproduce a Python run.
 
 <!-- learning-navigation: start 1.3 bottom -->
 

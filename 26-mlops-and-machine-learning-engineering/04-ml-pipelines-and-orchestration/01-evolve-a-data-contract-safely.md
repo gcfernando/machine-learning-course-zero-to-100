@@ -1,14 +1,21 @@
 <!-- node-id: 26.4.1; role: section -->
 # Evolve a Data Contract Safely
+
+**By the end of this unit, you can introduce a schema change without silently reinterpreting incoming fields.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [26 MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) → [26.4 ML Pipelines and Orchestration](README.md#ml-pipelines-and-orchestration) → 26.4.1 Evolve a Data Contract Safely
+
+**Build on the parent lesson.** [26.4 · ML Pipelines and Orchestration](README.md#ml-pipelines-and-orchestration) introduces how to trace a candidate through fitting, checking and promotion.
+
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Evolve a Data Contract Safely](#lesson-26-4-1-part-1) · [2. Evolve a Data Contract Safely](#lesson-26-4-1-part-2) · [3. Would adding a fourth feature be a transparent API change?](#lesson-26-4-1-part-3) · [Practice and answers](#lesson-26-4-1-practice)
+[1. Evolve a Data Contract Safely](#lesson-26-4-1-part-1) · [2. Work it out · Introduce a schema change without silently reinterpreting incoming fields](#lesson-26-4-1-part-2) · [3. Model and app · Would adding a fourth feature be a transparent API change?](#lesson-26-4-1-part-3) · [Practice and answers](#lesson-26-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-26-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 26.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 26.4.1 / Steps 1–3 · Evolve a Data Contract Safely</strong></p>
 
 <a id="lesson-26-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Does the new unit preserve the old prediction?
+An old client keeps sending the old field name. Does the new unit preserve the old prediction?
 
-A fourth request field currently fails validation. In the worked program, start with <code>request</code> at <code>[&#x27;centimetres-v2&#x27;, 100]</code>. Follow that value to the result in step 5.
+A fourth request field currently fails validation.
 
 <a id="lesson-26-4-1-step-2"></a>
 
@@ -55,11 +62,13 @@ A request with 100 centimetres represents the same physical length as one metre.
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Version incompatible schema changes and test the transition against existing clients.
 
 <a id="lesson-26-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 26.4.1 / Steps 4–5 · Evolve a Data Contract Safely</strong></p>
+<p class="lesson-band"><strong>Section 26.4.1 / Steps 4–5 · Work it out · Introduce a schema change without silently reinterpreting incoming fields</strong></p>
 
 <a id="lesson-26-4-1-step-4"></a>
 
@@ -84,6 +93,12 @@ Follow the input into the calculation. If the numeric values were compared witho
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An old client keeps sending the old field name. Use this case to introduce a schema change without silently reinterpreting incoming fields.
+
+**Worked reasoning.** Use an explicit compatible translation or reject the incompatible version clearly before scoring.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 26.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -92,6 +107,8 @@ Follow the input into the calculation. If the numeric values were compared witho
 | Line 2 · <code>unit</code> | <code>&#x27;centimetres-v2&#x27;</code> |
 | Line 3 · <code>scale</code> | <code>{&#x27;metres-v1&#x27;: 1, &#x27;centimetres-v2&#x27;: 100}</code> |
 | Terminal · final line | <code>1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -129,7 +146,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 26.4.1 / Steps 6–7 · Would adding a fourth feature be a transparent API change?</strong></p>
+<p class="lesson-band"><strong>Section 26.4.1 / Steps 6–7 · Model and app · Would adding a fourth feature be a transparent API change?</strong></p>
 
 <a id="lesson-26-4-1-step-6"></a>
 
@@ -172,6 +189,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-26-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -198,7 +217,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-26-4-1)
 
-**Continue.** [26.5 · CI/CD for Machine Learning](../05-ci-cd-for-machine-learning/README.md#cicd-for-machine-learning). A release gate can check whether a candidate improves a declared metric. Passing API tests alone cannot establish predictive benefit.
+**You’re ready to continue when you can introduce a schema change without silently reinterpreting incoming fields** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26.5 · CI/CD for Machine Learning](../05-ci-cd-for-machine-learning/README.md#cicd-for-machine-learning). There you will place validation checks between building a candidate and exposing it to callers.
 
 <!-- learning-navigation: start 26.4.1 bottom -->
 

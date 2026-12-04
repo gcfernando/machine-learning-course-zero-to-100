@@ -1,5 +1,8 @@
 <!-- node-id: 30.6; role: topic -->
 # Data Cleaning Practice Datasets
+
+**By the end of this unit, you can reconcile a cleaning exercise against the starting records and logged decisions.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → 30.6 Data Cleaning Practice Datasets
@@ -10,11 +13,15 @@
 |---|---|---|
 | 30.6.1 | Section | [Google Play Store Apps Dataset](01-google-play-store-apps-dataset.md#google-play-store-apps-dataset) |
 
+**Build on the parent lesson.** [30 · Practice Datasets](../README.md#practice-datasets) introduces how to check whether a second dataset supports the same prediction question.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Data Cleaning Practice Datasets](#lesson-30-6-part-1) · [2. Data Cleaning Practice Datasets](#lesson-30-6-part-2) · [3. How can you account for deliberate damage in a cleaning dataset?](#lesson-30-6-part-3) · [Practice and answers](#lesson-30-6-practice)
+[1. Data Cleaning Practice Datasets](#lesson-30-6-part-1) · [2. Work it out · Reconcile a cleaning exercise against the starting records and logged decisions](#lesson-30-6-part-2) · [3. Model and app · How can you account for deliberate damage in a cleaning dataset?](#lesson-30-6-part-3) · [Practice and answers](#lesson-30-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-30-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 30.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 30.6 / Steps 1–3 · Data Cleaning Practice Datasets</strong></p>
 
 <a id="lesson-30-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How should an importer account for invalid rows?
+With ten raw rows, count accepted rows, replays and quarantined rows. How should an importer account for invalid rows?
 
-Start with a raw file and reconcile each cleaning decision. In the worked program, start with <code>counts</code> at <code>[7, 5, 1, 1]</code>. Follow that value to the result in step 5.
+Start with a raw file and reconcile each cleaning decision.
 
 <a id="lesson-30-6-step-2"></a>
 
@@ -61,11 +68,13 @@ Separate accepted, duplicate and quarantined inputs by their stable IDs and orig
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use dirty fixtures to test how a cleaning policy handles replay, unknown and invalid fields.
 
 <a id="lesson-30-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 30.6 / Steps 4–5 · Data Cleaning Practice Datasets</strong></p>
+<p class="lesson-band"><strong>Topic 30.6 / Steps 4–5 · Work it out · Reconcile a cleaning exercise against the starting records and logged decisions</strong></p>
 
 <a id="lesson-30-6-step-4"></a>
 
@@ -96,6 +105,12 @@ Follow the input into the calculation. A balanced count is necessary. Also trace
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** With ten raw rows, count accepted rows, replays and quarantined rows. Use this case to reconcile a cleaning exercise against the starting records and logged decisions.
+
+**Worked reasoning.** The categories should account for all ten if each input receives exactly one disposition.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -104,6 +119,8 @@ Follow the input into the calculation. A balanced count is necessary. Also trace
 | Line 2 · <code>raw</code> | <code>7</code> |
 | Line 2 · <code>rejected</code> | <code>1</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -141,7 +158,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 30.6 / Steps 6–7 · How can you account for deliberate damage in a cleaning dataset?</strong></p>
+<p class="lesson-band"><strong>Topic 30.6 / Steps 6–7 · Model and app · How can you account for deliberate damage in a cleaning dataset?</strong></p>
 
 <a id="lesson-30-6-step-6"></a>
 
@@ -184,6 +201,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -212,7 +231,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-6)
 
-**Continue.** [30.6.1 · Google Play Store Apps Dataset](01-google-play-store-apps-dataset.md#google-play-store-apps-dataset). Distinguish an absent value from a recorded zero before converting either app-store fields or contact counts to numbers.
+**You’re ready to continue when you can reconcile a cleaning exercise against the starting records and logged decisions** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.6.1 · Google Play Store Apps Dataset](01-google-play-store-apps-dataset.md#google-play-store-apps-dataset). There you will parse a formatted count while retaining what the source actually promises.
 
 <!-- learning-navigation: start 30.6 bottom -->
 

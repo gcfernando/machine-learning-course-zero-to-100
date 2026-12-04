@@ -1,5 +1,8 @@
 <!-- node-id: 7.3.1; role: section -->
 # Decode a date from the supplier's contract
+
+**By the end of this unit, you can apply an explicit format rule to equivalent input values.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.3 Fixing Inconsistent Data](README.md#normalize-units-before-comparing-values) → 7.3.1 Standardizing Formats
@@ -10,11 +13,15 @@
 |---|---|---|
 | 7.3.1.1 | Subsection | [Protect identifiers and literal codes](01-standardizing-formats.md#protect-identifiers-and-literal-codes) |
 
+**Build on the parent lesson.** [7.3 · Fixing Inconsistent Data](README.md#normalize-units-before-comparing-values) introduces how to standardize representations without changing what the original values mean.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Decode a date from the supplier's contract](#lesson-7-3-1-part-1) · [2. Decode a date from the supplier's contract](#lesson-7-3-1-part-2) · [3. Why does the raw value “yesterday” fail this fixture’s rule?](#lesson-7-3-1-part-3) · [Practice and answers](#lesson-7-3-1-practice)
+[1. Decode a date from the supplier's contract](#lesson-7-3-1-part-1) · [2. Work it out · Apply an explicit format rule to equivalent input values](#lesson-7-3-1-part-2) · [3. Model and app · Why does the raw value “yesterday” fail this fixture’s rule?](#lesson-7-3-1-part-3) · [Practice and answers](#lesson-7-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,7 +46,7 @@
 
 <a id="lesson-7-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.3.1 / Steps 1–3 · Decode a date from the supplier&#x27;s contract</strong></p>
 
 <a id="lesson-7-3-1-step-1"></a>
 
@@ -61,11 +68,13 @@ A day-first manifest writes 03/04/2025 for April 3. A month-first manifest can u
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Use the supplier’s declared date convention. An ambiguous date cannot support a reliable chronological split.
 
 <a id="lesson-7-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.3.1 / Steps 4–5 · Decode a date from the supplier's contract</strong></p>
+<p class="lesson-band"><strong>Section 7.3.1 / Steps 4–5 · Work it out · Apply an explicit format rule to equivalent input values</strong></p>
 
 <a id="lesson-7-3-1-step-4"></a>
 
@@ -84,12 +93,20 @@ The label is released ten days after each call. Duration is recorded after conta
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A date written 03/04 has two plausible meanings. Use this case to apply an explicit format rule to equivalent input values.
+
+**Worked reasoning.** Determine the source convention before converting it. A standardized wrong date still gives the wrong day.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.3.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>2025-04-03</code> |
 | Terminal · final line | <code>2025-03-04</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -137,7 +154,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.3.1 / Steps 6–7 · Why does the raw value “yesterday” fail this fixture’s rule?</strong></p>
+<p class="lesson-band"><strong>Section 7.3.1 / Steps 6–7 · Model and app · Why does the raw value “yesterday” fail this fixture’s rule?</strong></p>
 
 <a id="lesson-7-3-1-step-6"></a>
 
@@ -180,6 +197,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -208,7 +227,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-3-1)
 
-**Continue.** [7.3.1.1 · Protect identifiers and literal codes](01-standardizing-formats.md#protect-identifiers-and-literal-codes). Keep literal identifiers and category names as text while parsing numeric columns under their own rules.
+**You’re ready to continue when you can apply an explicit format rule to equivalent input values** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.3.1.1 · Import Values That Look Like Numbers or Dates](01-standardizing-formats.md#protect-identifiers-and-literal-codes). There you will protect identifiers and other text that resembles numbers during import.
 
 <!-- learning-navigation: start 7.3.1 bottom -->
 
@@ -227,13 +248,20 @@ Continue when you can give both the result and the reason for the action.
 <!-- learning-navigation: end 7.3.1 bottom -->
 <!-- node-id: 7.3.1.1; role: subsection -->
 ## Protect identifiers and literal codes
+
+**By the end of this unit, you can protect identifiers and other text that resembles numbers during import.**
+
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.3 Fixing Inconsistent Data](README.md#normalize-units-before-comparing-values) → [7.3.1 Standardizing Formats](01-standardizing-formats.md#decode-a-date-from-the-suppliers-contract) → 7.3.1.1 Import Values That Look Like Numbers or Dates
+
+**Build on the parent lesson.** [7.3.1 · Standardizing Formats](01-standardizing-formats.md#decode-a-date-from-the-suppliers-contract) introduces how to apply an explicit format rule to equivalent input values.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Protect identifiers and literal codes](#lesson-7-3-1-1-part-1) · [2. Protect identifiers and literal codes](#lesson-7-3-1-1-part-2) · [3. What would be lost by converting the customer or call ID into a number?](#lesson-7-3-1-1-part-3) · [Practice and answers](#lesson-7-3-1-1-practice)
+[1. Protect identifiers and literal codes](#lesson-7-3-1-1-part-1) · [2. Work it out · Protect identifiers and other text that resembles numbers during import](#lesson-7-3-1-1-part-2) · [3. Model and app · What would be lost by converting the customer or call ID into a number?](#lesson-7-3-1-1-part-3) · [Practice and answers](#lesson-7-3-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -258,15 +286,15 @@ Continue when you can give both the result and the reason for the action.
 
 <a id="lesson-7-3-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Subsection 7.3.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subsection 7.3.1.1 / Steps 1–3 · Protect identifiers and literal codes</strong></p>
 
 <a id="lesson-7-3-1-1-step-1"></a>
 
 ### 1. Introduction: build intuition
 
-What would be lost by converting the customer or call ID into a number?
+Would 0017 and 17 still be distinguishable after conversion to integers?
 
-Keep literal identifiers and category names as text while parsing numeric columns under their own rules. In the worked program, start with <code>raw</code> at <code>{&#x27;id&#x27;: &#x27;00123&#x27;, &#x27;region&#x27;: &#x27;NA&#x27;, &#x27;amount&#x27;: &#x27;1,25&#x27;}</code>. Follow that value to the result in step 5.
+Keep literal identifiers and category names as text while parsing numeric columns under their own rules.
 
 <a id="lesson-7-3-1-1-step-2"></a>
 
@@ -280,11 +308,13 @@ One supplier's ID 00123 includes significant leading zeros. Its region NA is a v
 
 ### 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Read IDs and reserved tokens as text where their spelling carries meaning.
 
 <a id="lesson-7-3-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Subsection 7.3.1.1 / Steps 4–5 · Protect identifiers and literal codes</strong></p>
+<p class="lesson-band"><strong>Subsection 7.3.1.1 / Steps 4–5 · Work it out · Protect identifiers and other text that resembles numbers during import</strong></p>
 
 <a id="lesson-7-3-1-1-step-4"></a>
 
@@ -303,12 +333,20 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 
 ### 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Would 0017 and 17 still be distinguishable after conversion to integers?
+
+**Worked reasoning.** No. Keep an identifier as text if its leading zeros carry meaning.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.3.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>raw</code> | <code>{&#x27;id&#x27;: &#x27;00123&#x27;, &#x27;region&#x27;: &#x27;NA&#x27;, &#x27;amount&#x27;: &#x27;1,25&#x27;}</code> |
 | Terminal · final line | <code>123</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -356,7 +394,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-3-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Subsection 7.3.1.1 / Steps 6–7 · What would be lost by converting the customer or call ID into a number?</strong></p>
+<p class="lesson-band"><strong>Subsection 7.3.1.1 / Steps 6–7 · Model and app · What would be lost by converting the customer or call ID into a number?</strong></p>
 
 <a id="lesson-7-3-1-1-step-6"></a>
 
@@ -401,6 +439,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-3-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ### Practical quiz
 
 > [!TIP]
@@ -427,7 +467,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-3-1-1)
 
-**Continue.** [7.3.2 · Constrain a spelling repair](02-fixing-typos-and-spelling-variations.md#constrain-a-spelling-repair). Normalize spelling only under an explicit dictionary. Record unmapped categories.
+**You’re ready to continue when you can protect identifiers and other text that resembles numbers during import** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.3.2 · Fixing Typos and Spelling Variations](02-fixing-typos-and-spelling-variations.md#constrain-a-spelling-repair). There you will correct a known spelling variant while preserving evidence for unfamiliar values.
 
 <!-- learning-navigation: start 7.3.1.1 bottom -->
 

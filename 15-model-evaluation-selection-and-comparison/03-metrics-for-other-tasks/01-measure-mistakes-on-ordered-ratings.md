@@ -1,14 +1,21 @@
 <!-- node-id: 15.3.1; role: section -->
 # Measure Mistakes on Ordered Ratings
+
+**By the end of this unit, you can measure how far a prediction misses on an ordered rating scale.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.3 Metrics for Other Tasks](README.md#metrics-for-other-tasks) → 15.3.1 Measure Mistakes on Ordered Ratings
+
+**Build on the parent lesson.** [15.3 · Metrics for Other Tasks](README.md#metrics-for-other-tasks) introduces how to define an error in the units of the actual prediction task.
+
+**Before you start.** A score is a numerical prediction. A threshold turns it into an action. A metric summarizes a specified kind of success or error. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Measure Mistakes on Ordered Ratings](#lesson-15-3-1-part-1) · [2. Measure Mistakes on Ordered Ratings](#lesson-15-3-1-part-2) · [3. Why is the distance between ordered rating levels an extra assumption?](#lesson-15-3-1-part-3) · [Practice and answers](#lesson-15-3-1-practice)
+[1. Measure Mistakes on Ordered Ratings](#lesson-15-3-1-part-1) · [2. Work it out · Measure how far a prediction misses on an ordered rating scale](#lesson-15-3-1-part-2) · [3. Model and app · Why is the distance between ordered rating levels an extra assumption?](#lesson-15-3-1-part-3) · [Practice and answers](#lesson-15-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.3.1 / Steps 1–3 · Measure Mistakes on Ordered Ratings</strong></p>
 
 <a id="lesson-15-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Are two wrong ratings equally serious?
+Against a reference rating of four, predicting three misses by one step. Are two wrong ratings equally serious?
 
-Ordered ratings need a definition of distance between levels. In the worked program, start with <code>pred</code> at <code>[4, 1]</code>. Follow that value to the result in step 5.
+Ordered ratings need a definition of distance between levels.
 
 <a id="lesson-15-3-1-step-2"></a>
 
@@ -55,11 +62,13 @@ The true rating is five twice. Predicting four misses by one ordered step; predi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a metric for the specific probability, decision or user outcome being assessed. A single number rarely measures all three.
+
 Use ordinal distances only when the ordering and relative penalty for larger misses are meaningful.
 
 <a id="lesson-15-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.3.1 / Steps 4–5 · Measure Mistakes on Ordered Ratings</strong></p>
+<p class="lesson-band"><strong>Section 15.3.1 / Steps 4–5 · Work it out · Measure how far a prediction misses on an ordered rating scale</strong></p>
 
 <a id="lesson-15-3-1-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. Mean step distance assumes adjacent steps
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Against a reference rating of four, predicting three misses by one step. Use this case to measure how far a prediction misses on an ordered rating scale.
+
+**Worked reasoning.** Predicting one misses by three steps, even though both are incorrect categories.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. Mean step distance assumes adjacent steps
 | Line 1 · <code>pred</code> | <code>[4, 1]</code> |
 | Line 2 · <code>distance</code> | <code>[1, 4]</code> |
 | Terminal · final line | <code>2.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.3.1 / Steps 6–7 · Why is the distance between ordered rating levels an extra assumption?</strong></p>
+<p class="lesson-band"><strong>Section 15.3.1 / Steps 6–7 · Model and app · Why is the distance between ordered rating levels an extra assumption?</strong></p>
 
 <a id="lesson-15-3-1-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-3-1)
 
-**Continue.** [15.4 · Visualization for Model Evaluation](../04-visualization-for-model-evaluation/README.md#visualization-for-model-evaluation). Put channel denominators beside rates on a plot. A small visual gap between fractions does not establish a stable population difference.
+**You’re ready to continue when you can measure how far a prediction misses on an ordered rating scale** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.4 · Visualization for Model Evaluation](../04-visualization-for-model-evaluation/README.md#visualization-for-model-evaluation). There you will read a reliability plot by checking its two axes and the number of cases behind each point.
 
 <!-- learning-navigation: start 15.3.1 bottom -->
 

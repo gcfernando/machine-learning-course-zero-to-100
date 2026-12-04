@@ -1,14 +1,21 @@
 <!-- node-id: 19.3.1; role: section -->
 # Backtest With a Fixed Forecast Origin
+
+**By the end of this unit, you can replay a forecast using only observations and labels released by its origin.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [19 Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) → [19.3 Machine Learning for Forecasting](README.md#machine-learning-for-forecasting) → 19.3.1 Backtest With a Fixed Forecast Origin
+
+**Build on the parent lesson.** [19.3 · Machine Learning for Forecasting](README.md#machine-learning-for-forecasting) introduces how to construct a forecast feature as it would have existed at the forecast origin.
+
+**Before you start.** A forecast origin is the time when a prediction is made. Its horizon is how far ahead the answer lies. [Revisit 9.3.2 · Structure-Aware Methods](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Backtest With a Fixed Forecast Origin](#lesson-19-3-1-part-1) · [2. Backtest With a Fixed Forecast Origin](#lesson-19-3-1-part-2) · [3. What information is allowed at a fixed forecast origin?](#lesson-19-3-1-part-3) · [Practice and answers](#lesson-19-3-1-practice)
+[1. Backtest With a Fixed Forecast Origin](#lesson-19-3-1-part-1) · [2. Work it out · Replay a forecast using only observations and labels released by its origin](#lesson-19-3-1-part-2) · [3. Model and app · What information is allowed at a fixed forecast origin?](#lesson-19-3-1-part-3) · [Practice and answers](#lesson-19-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-19-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 19.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 19.3.1 / Steps 1–3 · Backtest With a Fixed Forecast Origin</strong></p>
 
 <a id="lesson-19-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Where does the forecast stop seeing observations?
+A call occurred Tuesday but its label arrived Friday. Where does the forecast stop seeing observations?
 
-At every forecast origin refit only on available earlier information. In the worked program, start with <code>horizon</code> at <code>3</code>. Follow that value to the result in step 5.
+At every forecast origin refit only on available earlier information.
 
 <a id="lesson-19-3-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Freeze the origin after a known level of ten. A recursive rule adds two each ste
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use time order to test a forecast. A later report may be useful for evaluation while still being unavailable at the original forecast time.
+
 Replay forecasts at explicit historical origins with the data and released labels available then.
 
 <a id="lesson-19-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 19.3.1 / Steps 4–5 · Backtest With a Fixed Forecast Origin</strong></p>
+<p class="lesson-band"><strong>Section 19.3.1 / Steps 4–5 · Work it out · Replay a forecast using only observations and labels released by its origin</strong></p>
 
 <a id="lesson-19-3-1-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. Recursive forecast errors can propagate. 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A call occurred Tuesday but its label arrived Friday. Use this case to replay a forecast using only observations and labels released by its origin.
+
+**Worked reasoning.** A Thursday backtest must treat that label as unavailable, even though it appears in the finished CSV.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 19.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -92,6 +107,8 @@ Follow the input into the calculation. Recursive forecast errors can propagate. 
 | Line 1 · <code>horizon</code> | <code>3</code> |
 | Line 2 · <code>level</code> | <code>10</code> |
 | Terminal · final line | <code>16</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -130,7 +147,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-19-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 19.3.1 / Steps 6–7 · What information is allowed at a fixed forecast origin?</strong></p>
+<p class="lesson-band"><strong>Section 19.3.1 / Steps 6–7 · Model and app · What information is allowed at a fixed forecast origin?</strong></p>
 
 <a id="lesson-19-3-1-step-6"></a>
 
@@ -173,6 +190,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-19-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -199,7 +218,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-19-3-1)
 
-**Continue.** [19.4 · Deep Learning for Time Series](../04-deep-learning-for-time-series/README.md#deep-learning-for-time-series). A sequence network needs ordered, sufficiently long histories. Two calls per customer give little basis for an elaborate customer sequence.
+**You’re ready to continue when you can replay a forecast using only observations and labels released by its origin** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19.4 · Deep Learning for Time Series](../04-deep-learning-for-time-series/README.md#deep-learning-for-time-series). There you will create neural forecasting windows without sharing future observations across the split.
 
 <!-- learning-navigation: start 19.3.1 bottom -->
 

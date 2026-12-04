@@ -1,5 +1,8 @@
 <!-- node-id: 14.1; role: topic -->
 # Choose what an error costs
+
+**By the end of this unit, you can choose a training loss that reflects which mistakes matter.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → 14.1 Loss Functions
@@ -14,11 +17,15 @@
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14 · Model Training and Optimization](../README.md#model-training-and-optimization) introduces how to predict how moving a probability toward its observed answer changes training loss.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose what an error costs](#lesson-14-1-part-1) · [2. Choose what an error costs](#lesson-14-1-part-2) · [3. Which causes more squared error at a guess of 0.25, a zero or a one?](#lesson-14-1-part-3) · [Practice and answers](#lesson-14-1-practice)
+[1. Choose what an error costs](#lesson-14-1-part-1) · [2. Work it out · Choose a training loss that reflects which mistakes matter](#lesson-14-1-part-2) · [3. Model and app · Which causes more squared error at a guess of 0.25, a zero or a one?](#lesson-14-1-part-3) · [Practice and answers](#lesson-14-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,15 +50,15 @@
 
 <a id="lesson-14-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 14.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 14.1 / Steps 1–3 · Choose what an error costs</strong></p>
 
 <a id="lesson-14-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which causes more squared error at a guess of 0.25, a zero or a one?
+An unweighted error count treats two wrong actions equally. Which causes more squared error at a guess of 0.25, a zero or a one?
 
-Predicting one quarter on a subscribed call gives a much larger squared error than predicting it on a non-subscribed call. In the worked program, start with <code>errors</code> at <code>[1, 3]</code>. Follow that value to the result in step 5.
+Predicting one quarter on a subscribed call gives a much larger squared error than predicting it on a non-subscribed call.
 
 <a id="lesson-14-1-step-2"></a>
 
@@ -67,11 +74,13 @@ Squared loss penalizes a large miss more strongly than absolute loss. For errors
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Define the consequence of an error before choosing the loss used to train or evaluate a candidate.
 
 <a id="lesson-14-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 14.1 / Steps 4–5 · Choose what an error costs</strong></p>
+<p class="lesson-band"><strong>Topic 14.1 / Steps 4–5 · Work it out · Choose a training loss that reflects which mistakes matter</strong></p>
 
 <a id="lesson-14-1-step-4"></a>
 
@@ -102,6 +111,12 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An unweighted error count treats two wrong actions equally. Use this case to choose a training loss that reflects which mistakes matter.
+
+**Worked reasoning.** If missing a subscription costs more, give that type of error its declared cost before adding losses.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -109,6 +124,8 @@ Read each bar together with its category label and printed number. This picture 
 | Line 1 · <code>errors</code> | <code>[1, 3]</code> |
 | Line 2 · <code>values</code> | <code>[5, 2]</code> |
 | Terminal · final line | <code>[5.0, 2.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -156,7 +173,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 14.1 / Steps 6–7 · Which causes more squared error at a guess of 0.25, a zero or a one?</strong></p>
+<p class="lesson-band"><strong>Topic 14.1 / Steps 6–7 · Model and app · Which causes more squared error at a guess of 0.25, a zero or a one?</strong></p>
 
 <a id="lesson-14-1-step-6"></a>
 
@@ -199,6 +216,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -233,7 +252,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-1)
 
-**Continue.** [14.1.1 · Compare regression losses on the same residuals](01-compare-regression-losses-on-the-same-residuals.md#compare-regression-losses-on-the-same-residuals). Absolute and squared errors weigh a large mistake differently. Name the quantity and its unit before borrowing a regression loss.
+**You’re ready to continue when you can choose a training loss that reflects which mistakes matter** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.1.1 · Regression Losses](01-compare-regression-losses-on-the-same-residuals.md#compare-regression-losses-on-the-same-residuals). There you will calculate mean absolute error and mean squared error for numerical predictions.
 
 <!-- learning-navigation: start 14.1 bottom -->
 

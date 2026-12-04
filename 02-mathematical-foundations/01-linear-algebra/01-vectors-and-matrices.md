@@ -1,16 +1,23 @@
 <!-- node-id: 2.1.1; role: section -->
 # Vectors and matrices
+
+**By the end of this unit, you can write one call as a matrix row and identify information omitted by the chosen columns.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.1 Linear Algebra](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.1 Vectors and Matrices
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.1 · Linear algebra: calculate with ordered measurements](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.1 · Vectors and Matrices. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.1 · Linear Algebra](README.md#linear-algebra-calculate-with-ordered-measurements) introduces how to assemble an ordered input vector and trace how it contributes to a score.
+
+**Before you start.** A row of numbers keeps its entries in an agreed order. A formula names the operations to perform on those entries. [Revisit 1.2.1 · NumPy](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Vectors and matrices](#lesson-2-1-1-part-1) · [2. Work through the example](#lesson-2-1-1-part-2) · [3. Follow the prediction to the client](#lesson-2-1-1-part-3) · [Practice and answers](#lesson-2-1-1-practice)
+[1. Vectors and matrices](#lesson-2-1-1-part-1) · [2. Work it out · Write one call as a matrix row and identify information omitted by the chosen columns](#lesson-2-1-1-part-2) · [3. From the saved model to the browser](#lesson-2-1-1-part-3) · [Practice and answers](#lesson-2-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.1.1 / Steps 1–3 · Vectors and matrices</strong></p>
 
 <a id="lesson-2-1-1-step-1"></a>
 
@@ -53,11 +60,13 @@ A matrix is a rectangular table of numbers. Here rows are calls and columns are 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a small numerical case to check signs and units. A correct calculation on one case does not establish accuracy on new calls.
+
 Use a matrix to apply the same numerical operation to many records. Keep a separate key when you need to recover the call ID. A single row is enough for one request, but training stacks many such rows.
 
 <a id="lesson-2-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.1.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.1.1 / Steps 4–5 · Work it out · Write one call as a matrix row and identify information omitted by the chosen columns</strong></p>
 
 <a id="lesson-2-1-1-step-4"></a>
 
@@ -75,6 +84,10 @@ The first two channels are phone and the last two are email. If you stack the co
 <a id="lesson-2-1-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Could two rows with the same numerical inputs represent different calls?
+
+**Worked reasoning.** Yes. A matrix containing only model inputs leaves out the event ID and can contain repeated rows.
 
 Encode phone as [0, 1] and email as [1, 0]. Stack the four rows in source order. Adding down each column gives [2, 2]. The column totals recover the two email and two phone opportunities.
 
@@ -123,6 +136,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -131,9 +146,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 3 · <code>prices</code> | <code>[5, 2]</code> |
 | Terminal · final line | <code>-10 3.0</code> |
 
+</details>
+
 <a id="lesson-2-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.1.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.1.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-1-1-step-6"></a>
 
@@ -161,6 +178,8 @@ The form accepts a category name rather than making the user enter two indicator
 
 <a id="quiz-2-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -178,7 +197,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [2.1.2 · Vector spaces and projections](02-vector-spaces-and-projections.md#vector-spaces-and-projections).
+**You’re ready to continue when you can write one call as a matrix row and identify information omitted by the chosen columns** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.1.2 · Vector Spaces](02-vector-spaces-and-projections.md#vector-spaces-and-projections). There you will project outcomes onto one channel indicator and interpret the retained component.
 
 <!-- learning-navigation: start 2.1.1 bottom -->
 

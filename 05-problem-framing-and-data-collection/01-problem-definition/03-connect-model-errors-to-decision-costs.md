@@ -1,16 +1,23 @@
 <!-- node-id: 5.1.3; role: section -->
 # Connect model errors to decision costs
+
+**By the end of this unit, you can translate different kinds of decision mistakes into a common cost.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.1 Problem Definition](README.md#define-the-decision-before-fitting-a-model) → 5.1.3 Success Metrics
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.1 · Problem Definition](README.md#define-the-decision-before-fitting-a-model) introduces how to describe the user, action and deadline for a proposed prediction.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Connect model errors to decision costs](#lesson-5-1-3-part-1) · [2. Connect model errors to decision costs](#lesson-5-1-3-part-2) · [3. Why can two models with different probability errors earn identical utility?](#lesson-5-1-3-part-3) · [Practice and answers](#lesson-5-1-3-practice)
+[1. Connect model errors to decision costs](#lesson-5-1-3-part-1) · [2. Work it out · Translate different kinds of decision mistakes into a common cost](#lesson-5-1-3-part-2) · [3. Model and app · Why can two models with different probability errors earn identical utility?](#lesson-5-1-3-part-3) · [Practice and answers](#lesson-5-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-5-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.1.3 / Steps 1–3 · Connect model errors to decision costs</strong></p>
 
 <a id="lesson-5-1-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which mistakes consume the budget?
+If an unwanted contact costs two units and a missed opportunity costs five, one of each costs seven. Which mistakes consume the budget?
 
-Describe each action/outcome combination in units meaningful to the decision maker. In the worked program, start with <code>truth</code> at <code>[0, 1, 1, 0]</code>. Follow that value to the result in step 5.
+Describe each action/outcome combination in units meaningful to the decision maker.
 
 <a id="lesson-5-1-3-step-2"></a>
 
@@ -59,11 +66,13 @@ Accuracy counts correct labels; RMSE measures numeric error in the target's unit
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Use an error-cost table when misses and false alarms have different consequences. Use an unweighted count only if equal costs serve the decision.
 
 <a id="lesson-5-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.1.3 / Steps 4–5 · Connect model errors to decision costs</strong></p>
+<p class="lesson-band"><strong>Section 5.1.3 / Steps 4–5 · Work it out · Translate different kinds of decision mistakes into a common cost</strong></p>
 
 <a id="lesson-5-1-3-step-4"></a>
 
@@ -89,6 +98,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If an unwanted contact costs two units and a missed opportunity costs five, one of each costs seven. Use this case to translate different kinds of decision mistakes into a common cost.
+
+**Worked reasoning.** Count each mistake before multiplying by its own cost.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>predicted</code> | <code>[1, 0, 1, 0]</code> |
 | Line 4 · <code>false_negative</code> | <code>1</code> |
 | Terminal · final line | <code>cost units 10</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -140,7 +157,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.1.3 / Steps 6–7 · Why can two models with different probability errors earn identical utility?</strong></p>
+<p class="lesson-band"><strong>Section 5.1.3 / Steps 6–7 · Model and app · Why can two models with different probability errors earn identical utility?</strong></p>
 
 <a id="lesson-5-1-3-step-6"></a>
 
@@ -183,6 +200,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-1-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -212,7 +231,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-1-3)
 
-**Continue.** [5.1.4 · Make constraints measurable](04-make-constraints-measurable.md#make-constraints-measurable). Turn a constraint into a measurable boundary, such as a permitted integer range or maximum request delay.
+**You’re ready to continue when you can translate different kinds of decision mistakes into a common cost** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.1.4 · Constraints and Assumptions](04-make-constraints-measurable.md#make-constraints-measurable). There you will turn a vague expectation into a measurable acceptance condition.
 
 <!-- learning-navigation: start 5.1.3 bottom -->
 

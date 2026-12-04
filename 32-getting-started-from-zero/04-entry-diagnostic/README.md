@@ -1,5 +1,8 @@
 <!-- node-id: 32.4; role: topic -->
 # Plan a useful second attempt
+
+**By the end of this unit, you can identify the first step of a prediction you cannot yet explain.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [32 Getting Started From Zero](../README.md#getting-started-from-zero) → 32.4 Entry Diagnostics and Study Planning
@@ -10,11 +13,15 @@
 |---|---|---|
 | 32.4.1 | Section | [Choose a starting lesson](01-choose-a-starting-lesson.md#choose-a-starting-lesson) |
 
+**Build on the parent lesson.** [32 · Getting Started From Zero](../README.md#getting-started-from-zero) introduces how to run a supplied prediction and explain what the displayed number means.
+
+**Before you start.** A file holds saved information. Its path identifies its folder and name. An editor changes text, and a terminal is a window for typing commands.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Plan a useful second attempt](#lesson-32-4-part-1) · [2. Plan a useful second attempt](#lesson-32-4-part-2) · [3. Why change only one form input during a retry?](#lesson-32-4-part-3) · [Practice and answers](#lesson-32-4-practice)
+[1. Plan a useful second attempt](#lesson-32-4-part-1) · [2. Work it out · Identify the first step of a prediction you cannot yet explain](#lesson-32-4-part-2) · [3. Model and app · Why change only one form input during a retry?](#lesson-32-4-part-3) · [Practice and answers](#lesson-32-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-32-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 32.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 32.4 / Steps 1–3 · Plan a useful second attempt</strong></p>
 
 <a id="lesson-32-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What should you practice tomorrow?
+Can you read 0.3 as 30% but cannot explain why the action is contact?
 
-Change one input at a time on a retry. In the worked program, start with <code>finished</code> at <code>2</code>. Follow that value to the result in step 5.
+Change one input at a time on a retry.
 
 <a id="lesson-32-4-step-2"></a>
 
@@ -61,11 +68,13 @@ You can start here once you can read the words on a terminal screen. After runni
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a visible result that you can reproduce. Study the application internals later when you need to explain where its score comes from.
+
 Target the first step you cannot reproduce independently when planning a second attempt.
 
 <a id="lesson-32-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 32.4 / Steps 4–5 · Plan a useful second attempt</strong></p>
+<p class="lesson-band"><strong>Topic 32.4 / Steps 4–5 · Work it out · Identify the first step of a prediction you cannot yet explain</strong></p>
 
 <a id="lesson-32-4-step-4"></a>
 
@@ -95,6 +104,12 @@ Read the three rows from the top. Two tasks are complete. One still needs practi
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Can you read 0.3 as 30% but cannot explain why the action is contact?
+
+**Worked reasoning.** Trace the comparison with the cutoff before revisiting how files are saved.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 32.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the three rows from the top. Two tasks are complete. One still needs practi
 | Line 1 · <code>finished</code> | <code>2</code> |
 | Line 2 · <code>remaining</code> | <code>1</code> |
 | Terminal · final line | <code>1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,11 +160,15 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-32-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 32.4 / Steps 6–7 · Why change only one form input during a retry?</strong></p>
+<p class="lesson-band"><strong>Topic 32.4 / Steps 6–7 · Model and app · Why change only one form input during a retry?</strong></p>
 
 <a id="lesson-32-4-step-6"></a>
 
 ## 6. Show how to apply the concept to a model
+
+If you can follow the score but lose the decision, repeat the cutoff comparison first. The model can keep the same parameters during this check.
+
+<details markdown="1"><summary>How the saved training procedure works</summary>
 
 Change one input at a time on a retry. A blank phone count and zero contacts make a revealing first pair of probes.
 
@@ -155,9 +176,15 @@ On reload the artifact must reproduce the score for one earlier contact and emai
 
 The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
 
+</details>
+
 <a id="lesson-32-4-step-7"></a>
 
 ## 7. Show the complete client-application-to-model flow
+
+On the form, choose phone and a blank count. The browser sends those fields. The server checks them, applies the saved preparation, scores the call and returns a probability. The browser displays 29.5%.
+
+<details markdown="1"><summary>Inspect the request, response and backend files</summary>
 
 A blank phone count and zero contacts make a revealing first pair of probes.
 
@@ -184,7 +211,11 @@ The backend validates field names, types and units, fills and scales the count, 
 
 The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
+</details>
+
 <a id="quiz-32-4"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -224,7 +255,9 @@ Five minus two leaves three. List one of those three actions and choose a date t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-32-4)
 
-**Continue.** [32.4.1 · Choose a starting lesson](01-choose-a-starting-lesson.md#choose-a-starting-lesson). Use the first failed step to choose where to restart: a file path, an input type, a prediction or its interpretation.
+**You’re ready to continue when you can identify the first step of a prediction you cannot yet explain** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [32.4.1 · Choose a Starting Lesson](01-choose-a-starting-lesson.md#choose-a-starting-lesson). There you will choose the next prerequisite from an observable difficulty.
 
 <!-- learning-navigation: start 32.4 bottom -->
 

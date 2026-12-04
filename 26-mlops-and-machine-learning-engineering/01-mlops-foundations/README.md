@@ -1,14 +1,21 @@
 <!-- node-id: 26.1; role: topic -->
 # MLOps Foundations
+
+**By the end of this unit, you can link a served prediction to the exact release that produced it.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [26 MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) → 26.1 MLOps Foundations
+
+**Build on the parent lesson.** [26 · MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) introduces how to identify the artifacts needed to reproduce or roll back a model release.
+
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. MLOps Foundations](#lesson-26-1-part-1) · [2. MLOps Foundations](#lesson-26-1-part-2) · [3. What constitutes the deployable artifact here?](#lesson-26-1-part-3) · [Practice and answers](#lesson-26-1-practice)
+[1. MLOps Foundations](#lesson-26-1-part-1) · [2. Work it out · Link a served prediction to the exact release that produced it](#lesson-26-1-part-2) · [3. Model and app · What constitutes the deployable artifact here?](#lesson-26-1-part-3) · [Practice and answers](#lesson-26-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-26-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 26.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 26.1 / Steps 1–3 · MLOps Foundations</strong></p>
 
 <a id="lesson-26-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What would allow a colleague to reproduce yesterday's model?
+Take one response and find its model version. What would allow a colleague to reproduce yesterday's model?
 
-Record the approved artifact digest and verify the full response after reloading. In the worked program, start with <code>record</code> at <code>[&#x27;code&#x27;, &#x27;env&#x27;, &#x27;model&#x27;]</code>. Follow that value to the result in step 5.
+Record the approved artifact digest and verify the full response after reloading.
 
 <a id="lesson-26-1-step-2"></a>
 
@@ -55,11 +62,13 @@ An operational model depends on data, code and environment, in addition to its l
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Track the data, model and release lineage needed to replay an observed decision.
 
 <a id="lesson-26-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 26.1 / Steps 4–5 · MLOps Foundations</strong></p>
+<p class="lesson-band"><strong>Topic 26.1 / Steps 4–5 · Work it out · Link a served prediction to the exact release that produced it</strong></p>
 
 <a id="lesson-26-1-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. Reproducibility also depends on accessibl
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Take one response and find its model version. Use this case to link a served prediction to the exact release that produced it.
+
+**Worked reasoning.** Resolve that version to an approved artifact fingerprint before claiming you can reproduce the prediction.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 26.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>record</code> | <code>[&#x27;code&#x27;, &#x27;env&#x27;, &#x27;model&#x27;]</code> |
 | Terminal · final line | <code>[&#x27;data&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -124,7 +141,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 26.1 / Steps 6–7 · What constitutes the deployable artifact here?</strong></p>
+<p class="lesson-band"><strong>Topic 26.1 / Steps 6–7 · Model and app · What constitutes the deployable artifact here?</strong></p>
 
 <a id="lesson-26-1-step-6"></a>
 
@@ -167,6 +184,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-26-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -193,7 +212,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-26-1)
 
-**Continue.** [26.2 · Software Engineering for ML](../02-software-engineering-for-ml/README.md#software-engineering-for-ml). Keep input validation in one scorer used by both backends. Duplicated validation logic can drift between the notebook and application.
+**You’re ready to continue when you can link a served prediction to the exact release that produced it** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26.2 · Software Engineering for ML](../02-software-engineering-for-ml/README.md#software-engineering-for-ml). There you will write a regression check that detects request-time refitting.
 
 <!-- learning-navigation: start 26.1 bottom -->
 

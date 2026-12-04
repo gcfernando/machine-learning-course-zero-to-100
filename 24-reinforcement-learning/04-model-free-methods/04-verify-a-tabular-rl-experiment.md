@@ -1,14 +1,21 @@
 <!-- node-id: 24.4.4; role: section -->
 # Verify a Tabular RL Experiment
+
+**By the end of this unit, you can separate checking an update rule from assessing a learned policy.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → [24.4 Model-Free Methods](README.md#model-free-methods) → 24.4.4 Verify a Tabular RL Experiment
+
+**Build on the parent lesson.** [24.4 · Model-Free Methods](README.md#model-free-methods) introduces how to update an action estimate from an observed transition.
+
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Verify a Tabular RL Experiment](#lesson-24-4-4-part-1) · [2. Verify a Tabular RL Experiment](#lesson-24-4-4-part-2) · [3. Which histories would you reserve when evaluating a learned sequential policy?](#lesson-24-4-4-part-3) · [Practice and answers](#lesson-24-4-4-practice)
+[1. Verify a Tabular RL Experiment](#lesson-24-4-4-part-1) · [2. Work it out · Separate checking an update rule from assessing a learned policy](#lesson-24-4-4-part-2) · [3. Model and app · Which histories would you reserve when evaluating a learned sequential policy?](#lesson-24-4-4-part-3) · [Practice and answers](#lesson-24-4-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-24-4-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 24.4.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 24.4.4 / Steps 1–3 · Verify a Tabular RL Experiment</strong></p>
 
 <a id="lesson-24-4-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What belongs in a held-out policy evaluation?
+Work one state-action update by hand and compare with code. What belongs in a held-out policy evaluation?
 
-Separate random seeds, training episodes and evaluation episodes in the miniature. In the worked program, start with <code>updated</code> at <code>False</code>. Follow that value to the result in step 5.
+Separate random seeds, training episodes and evaluation episodes in the miniature.
 
 <a id="lesson-24-4-4-step-2"></a>
 
@@ -55,11 +62,13 @@ Train a Q table with exploration. Freeze it before evaluation. Use separate epis
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Check tabular implementations on small environments with a known answer before drawing empirical conclusions.
 
 <a id="lesson-24-4-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 24.4.4 / Steps 4–5 · Verify a Tabular RL Experiment</strong></p>
+<p class="lesson-band"><strong>Section 24.4.4 / Steps 4–5 · Work it out · Separate checking an update rule from assessing a learned policy</strong></p>
 
 <a id="lesson-24-4-4-step-4"></a>
 
@@ -85,12 +94,20 @@ Follow the input into the calculation. The tabular lab records actual greedy out
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Work one state-action update by hand and compare with code. Use this case to separate checking an update rule from assessing a learned policy.
+
+**Worked reasoning.** Then evaluate the fixed policy on fresh runs. Agreement on arithmetic and good policy performance answer different questions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 24.4.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>updated</code> | <code>False</code> |
 | Terminal · final line | <code>frozen evaluation</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -128,7 +145,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-4-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 24.4.4 / Steps 6–7 · Which histories would you reserve when evaluating a learned sequential policy?</strong></p>
+<p class="lesson-band"><strong>Section 24.4.4 / Steps 6–7 · Model and app · Which histories would you reserve when evaluating a learned sequential policy?</strong></p>
 
 <a id="lesson-24-4-4-step-6"></a>
 
@@ -171,6 +188,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-24-4-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -197,7 +216,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-4-4)
 
-**Continue.** [24.5 · Model-Based Methods](../05-model-based-methods/README.md#model-based-methods). A learned simulator needs evidence about transitions after actions. The subscription generator defines labels without modeling intervention effects.
+**You’re ready to continue when you can separate checking an update rule from assessing a learned policy** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [24.5 · Model-Based Methods](../05-model-based-methods/README.md#model-based-methods). There you will distinguish successful simulation from evidence about a real environment.
 
 <!-- learning-navigation: start 24.4.4 bottom -->
 

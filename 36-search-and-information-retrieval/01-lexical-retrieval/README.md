@@ -1,5 +1,8 @@
 <!-- node-id: 36.1; role: topic -->
 # Lexical Retrieval
+
+**By the end of this unit, you can use an exact term to retrieve matching records.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [36 Search and Information Retrieval](../README.md#search-and-information-retrieval) → 36.1 Lexical Retrieval
@@ -10,11 +13,15 @@
 |---|---|---|
 | 36.1.1 | Section | [Build an Inverted Index and a BM25 Baseline](01-build-an-inverted-index-and-a-bm25-baseline.md#build-an-inverted-index-and-a-bm25-baseline) |
 
+**Build on the parent lesson.** [36 · Search and Information Retrieval](../README.md#search-and-information-retrieval) introduces how to choose between retrieving a known fact and predicting an unknown outcome.
+
+**Before you start.** Retrieval finds existing records. Ranking orders the records found. A relevant document is one that helps answer the particular query. [Revisit 20.2 · Text Representation](../../20-natural-language-processing-nlp/02-text-representation/README.md#fit-a-vocabulary-on-training-documents).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Lexical Retrieval](#lesson-36-1-part-1) · [2. Lexical Retrieval](#lesson-36-1-part-2) · [3. When does exact ID lookup suffice, and when might a lexical index help?](#lesson-36-1-part-3) · [Practice and answers](#lesson-36-1-practice)
+[1. Lexical Retrieval](#lesson-36-1-part-1) · [2. Work it out · Use an exact term to retrieve matching records](#lesson-36-1-part-2) · [3. Model and app · When does exact ID lookup suffice, and when might a lexical index help?](#lesson-36-1-part-3) · [Practice and answers](#lesson-36-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-36-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 36.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 36.1 / Steps 1–3 · Lexical Retrieval</strong></p>
 
 <a id="lesson-36-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which documents mention a term?
+If the query contains an exact unique call ID, match that identifier first. Which documents mention a term?
 
-Searching by an exact event identifier works for this file. In the worked program, start with <code>query</code> at <code>&#x27;filter&#x27;</code>. Follow that value to the result in step 5.
+Searching by an exact event identifier works for this file.
 
 <a id="lesson-36-1-step-2"></a>
 
@@ -61,11 +68,13 @@ Split three maintenance notes into lowercase words. An inverted index maps each 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Look up recorded facts directly when an identifier is known. A prediction model serves a different purpose when the answer is still unknown.
+
 Prefer exact lookup for identifiers and lexical matching when the actual words determine relevance.
 
 <a id="lesson-36-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 36.1 / Steps 4–5 · Lexical Retrieval</strong></p>
+<p class="lesson-band"><strong>Topic 36.1 / Steps 4–5 · Work it out · Use an exact term to retrieve matching records</strong></p>
 
 <a id="lesson-36-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Follow the input into the calculation. Exact term matching misses synonyms such 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If the query contains an exact unique call ID, match that identifier first. Use this case to use an exact term to retrieve matching records.
+
+**Worked reasoning.** A textually similar identifier can describe a different call.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 36.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Follow the input into the calculation. Exact term matching misses synonyms such 
 | Line 1 · <code>query</code> | <code>&#x27;filter&#x27;</code> |
 | Line 2 · <code>docs</code> | <code>[&#x27;clean filter filter&#x27;, &#x27;valve filter&#x27;, &#x27;inspect hose&#x27;]</code> |
 | Terminal · final line | <code>[0, 1]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-36-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 36.1 / Steps 6–7 · When does exact ID lookup suffice, and when might a lexical index help?</strong></p>
+<p class="lesson-band"><strong>Topic 36.1 / Steps 6–7 · Model and app · When does exact ID lookup suffice, and when might a lexical index help?</strong></p>
 
 <a id="lesson-36-1-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-36-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -209,7 +228,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-36-1)
 
-**Continue.** [36.1.1 · Build an Inverted Index and a BM25 Baseline](01-build-an-inverted-index-and-a-bm25-baseline.md#build-an-inverted-index-and-a-bm25-baseline). An inverted index maps terms to matching documents. Map a customer to two call IDs by hand before inspecting the word-based index.
+**You’re ready to continue when you can use an exact term to retrieve matching records** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [36.1.1 · Build an Inverted Index and a BM25 Baseline](01-build-an-inverted-index-and-a-bm25-baseline.md#build-an-inverted-index-and-a-bm25-baseline). There you will build a small inverted index mapping a term to the documents containing it.
 
 <!-- learning-navigation: start 36.1 bottom -->
 

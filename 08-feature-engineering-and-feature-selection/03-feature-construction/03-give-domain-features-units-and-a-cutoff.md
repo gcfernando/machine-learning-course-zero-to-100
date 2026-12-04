@@ -1,16 +1,23 @@
 <!-- node-id: 8.3.3; role: section -->
 # Give domain features units and a cutoff
+
+**By the end of this unit, you can define a historical count with a precise unit and time window.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.3 Feature Construction](README.md#build-a-feature-that-exists-at-prediction-time) → 8.3.3 Domain-Driven Features
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.3 · Feature Construction](README.md#build-a-feature-that-exists-at-prediction-time) introduces how to construct a derived input using only information available before contact.
+
+**Before you start.** A feature is an input to a model. A transformation expresses that input in a form the model can use. [Revisit 7 · Data Cleaning and Preprocessing](../../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Give domain features units and a cutoff](#lesson-8-3-3-part-1) · [2. Give domain features units and a cutoff](#lesson-8-3-3-part-2) · [3. What would “previous contacts in seven days” require beyond the supplied count?](#lesson-8-3-3-part-3) · [Practice and answers](#lesson-8-3-3-practice)
+[1. Give domain features units and a cutoff](#lesson-8-3-3-part-1) · [2. Work it out · Define a historical count with a precise unit and time window](#lesson-8-3-3-part-2) · [3. Model and app · What would “previous contacts in seven days” require beyond the supplied count?](#lesson-8-3-3-part-3) · [Practice and answers](#lesson-8-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.3.3 / Steps 1–3 · Give domain features units and a cutoff</strong></p>
 
 <a id="lesson-8-3-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-When is an aggregate permitted?
+A call exactly after the decision cannot contribute to “earlier contacts.” Write the beginning and end of the lookback window and say whether each boundary is included. When is an aggregate permitted?
 
-Give a history-derived feature an explicit unit and cutoff. In the worked program, start with <code>query</code> at <code>5</code>. Follow that value to the result in step 5.
+Give a history-derived feature an explicit unit and cutoff.
 
 <a id="lesson-8-3-3-step-2"></a>
 
@@ -59,11 +66,13 @@ Other domain features include age at the prediction date, family size, price per
 
 ## 3. When and where to use it
 
+**Choose the situation.** Transform information that exists at prediction time. If the raw observation is unavailable or invalid, address that before choosing a numerical representation.
+
 Design domain features with measurable units, a defined event identity and an explicit historical cutoff.
 
 <a id="lesson-8-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 8.3.3 / Steps 4–5 · Give domain features units and a cutoff</strong></p>
+<p class="lesson-band"><strong>Section 8.3.3 / Steps 4–5 · Work it out · Define a historical count with a precise unit and time window</strong></p>
 
 <a id="lesson-8-3-3-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** How would you define a historical count with a precise unit and time window?
+
+**Worked reasoning.** A call exactly after the decision cannot contribute to “earlier contacts.” Write the beginning and end of the lookback window and say whether each boundary is included.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>records</code> | <code>[[1, 1, 10], [4, 6, 30], [7, 7, 50]]</code> |
 | Line 5 · <code>mean</code> | <code>10</code> |
 | Terminal · final line | <code>4</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -157,7 +174,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.3.3 / Steps 6–7 · What would “previous contacts in seven days” require beyond the supplied count?</strong></p>
+<p class="lesson-band"><strong>Section 8.3.3 / Steps 6–7 · Model and app · What would “previous contacts in seven days” require beyond the supplied count?</strong></p>
 
 <a id="lesson-8-3-3-step-6"></a>
 
@@ -200,6 +217,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -229,7 +248,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-3-3)
 
-**Continue.** [8.3.4 · Bound automated feature generation](04-bound-automated-feature-generation.md#bound-automated-feature-generation). Limit automated feature generation to permitted source tables and timestamps.
+**You’re ready to continue when you can define a historical count with a precise unit and time window** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.3.4 · Automated Feature Engineering](04-bound-automated-feature-generation.md#bound-automated-feature-generation). There you will screen an automatically proposed feature for future information.
 
 <!-- learning-navigation: start 8.3.3 bottom -->
 

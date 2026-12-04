@@ -1,16 +1,23 @@
 <!-- node-id: 25.4.1; role: section -->
 # Calculate capacity and bound the queue
+
+**By the end of this unit, you can estimate ideal worker capacity and distinguish it from actual throughput.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [25 Machine Learning System Design](../README.md#machine-learning-system-design) → [25.4 Non-Functional Requirements](README.md#specify-reliabilitycost-and-ownership) → 25.4.1 Calculate Capacity, Backpressure and Service Objectives
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [25.4 · Non-Functional Requirements](README.md#specify-reliabilitycost-and-ownership) introduces how to turn a reliability goal into a measurable service condition.
+
+**Before you start.** A system consists of components that exchange data. An interface states what each component accepts and returns. [Revisit 5.1.4 · Constraints and Assumptions](../../05-problem-framing-and-data-collection/01-problem-definition/04-make-constraints-measurable.md#make-constraints-measurable).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Calculate capacity and bound the queue](#lesson-25-4-1-part-1) · [2. Calculate capacity and bound the queue](#lesson-25-4-1-part-2) · [3. What additional measurements are necessary to estimate queue capacity?](#lesson-25-4-1-part-3) · [Practice and answers](#lesson-25-4-1-practice)
+[1. Calculate capacity and bound the queue](#lesson-25-4-1-part-1) · [2. Work it out · Estimate ideal worker capacity and distinguish it from actual throughput](#lesson-25-4-1-part-2) · [3. Model and app · What additional measurements are necessary to estimate queue capacity?](#lesson-25-4-1-part-3) · [Practice and answers](#lesson-25-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-25-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 25.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 25.4.1 / Steps 1–3 · Calculate capacity and bound the queue</strong></p>
 
 <a id="lesson-25-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can arrivals outrun service?
+A worker handling one request at a time takes 0.1 second per request. Can arrivals outrun service?
 
-A batch of four establishes ordering, not service capacity. In the worked program, start with <code>qps</code> at <code>40</code>. Follow that value to the result in step 5.
+A batch of four establishes ordering, not service capacity.
 
 <a id="lesson-25-4-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Backpressure can reject,defer or slow work according to the contract. A bounded 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start design with the decision deadline and contract. More components can increase cost or delay without improving the user’s decision.
+
 Bound queues when traffic can arrive faster than workers can finish and measure delays under load.
 
 <a id="lesson-25-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 25.4.1 / Steps 4–5 · Calculate capacity and bound the queue</strong></p>
+<p class="lesson-band"><strong>Section 25.4.1 / Steps 4–5 · Work it out · Estimate ideal worker capacity and distinguish it from actual throughput</strong></p>
 
 <a id="lesson-25-4-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A worker handling one request at a time takes 0.1 second per request. Use this case to estimate ideal worker capacity and distinguish it from actual throughput.
+
+**Worked reasoning.** Its ideal rate is ten per second before queueing, retries or other overhead.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 25.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>qps</code> | <code>40</code> |
 | Line 2 · <code>service_seconds</code> | <code>0.05</code> |
 | Terminal · final line | <code>worker ideal qps 20.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -149,7 +166,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-25-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 25.4.1 / Steps 6–7 · What additional measurements are necessary to estimate queue capacity?</strong></p>
+<p class="lesson-band"><strong>Section 25.4.1 / Steps 6–7 · Model and app · What additional measurements are necessary to estimate queue capacity?</strong></p>
 
 <a id="lesson-25-4-1-step-6"></a>
 
@@ -192,6 +209,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-25-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-25-4-1)
 
-**Continue.** [25.5 · Apply one design method to different use cases](../05-case-studies/README.md#apply-one-design-method-to-different-use-cases). Change the input or output contract only after specifying the new decision. An image or transcript has different collection and timing needs.
+**You’re ready to continue when you can estimate ideal worker capacity and distinguish it from actual throughput** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [25.5 · Classic System Design Case Studies](../05-case-studies/README.md#apply-one-design-method-to-different-use-cases). There you will adapt an application contract when the decision changes.
 
 <!-- learning-navigation: start 25.4.1 bottom -->
 

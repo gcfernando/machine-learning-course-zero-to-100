@@ -1,16 +1,23 @@
 <!-- node-id: 0.6; role: topic -->
 # Build a skill with a small example
+
+**By the end of this unit, you can count subscriptions in a small set of calls and express the result as a share.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.6 How to Teach Someone Who Has Never Studied Math
 
 **Learning map** · [0 · Orientation](../README.md) → 0.6 · How to Teach Someone Who Has Never Studied Math. [All planned units and step coverage](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [0 · Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) introduces how to build a pre-call request using only what the caller knows before contact.
+
+**Before you start.** A row is one recorded opportunity to contact a customer. A count of zero means someone knows there were no earlier contacts. A blank means the count is unknown.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Build a skill with a small example](#lesson-0-6-part-1) · [2. Work through the example](#lesson-0-6-part-2) · [3. Follow the prediction to the client](#lesson-0-6-part-3) · [Practice and answers](#lesson-0-6-practice)
+[1. Build a skill with a small example](#lesson-0-6-part-1) · [2. Work it out · Count subscriptions in a small set of calls and express the result as a share](#lesson-0-6-part-2) · [3. From the saved model to the browser](#lesson-0-6-part-3) · [Practice and answers](#lesson-0-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-0-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 0.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 0.6 / Steps 1–3 · Build a skill with a small example</strong></p>
 
 <a id="lesson-0-6-step-1"></a>
 
@@ -53,11 +60,13 @@ A **fraction** compares a part with a whole. Here the whole is two call opportun
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the call row to trace one example on paper. To decide whether a prediction rule works, you will need more rows with known outcomes.
+
 Use this calculation to describe a set of known outcomes. Name the set before quoting the percentage. Counting customers answers a different question because the same customer appears twice. If there are zero calls, there is no denominator and the percentage is undefined. If a call’s outcome is still pending, wait for the stated observation window.
 
 <a id="lesson-0-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 0.6 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 0.6 / Steps 4–5 · Work it out · Count subscriptions in a small set of calls and express the result as a share</strong></p>
 
 <a id="lesson-0-6-step-4"></a>
 
@@ -77,6 +86,10 @@ Both email opportunities had one prior contact. One led to a subscription and on
 <a id="lesson-0-6-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Draw one box for each of four calls and mark two boxes. Use this case to count subscriptions in a small set of calls and express the result as a share.
+
+**Worked reasoning.** What fraction is marked? There are two marks among four boxes, so the recorded share is one half.
 
 Lay out the slips again. Count both slips to get the denominator, then add their outcome values, 0 + 1 = 1. Divide 1 by 2, then multiply by 100. In the complete Python example, `sum` adds the outcomes and `len` counts the calls. It selects the same two identified records as the table.
 
@@ -106,15 +119,19 @@ Expected output
 
 **At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(100 * sum(r["subscribed_within_7d"] for r in pair) / len(pair))`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 0.6.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · final line | <code>5</code> |
 
+</details>
+
 <a id="lesson-0-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 0.6 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 0.6 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-0-6-step-6"></a>
 
@@ -129,6 +146,8 @@ The simple comparison model, called a **baseline**, uses this counting method on
 The browser performs one arithmetic operation you can now check. For 1 and email the server sends `probability_subscribed` about 0.33007. Multiplying by 100 gives about 33.007 and rounding gives 33.0%. The displayed 33.0% and your historical two-call 50% answer different questions. Repeatedly clicking Estimate cannot produce a new observed subscription. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-6"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -159,7 +178,9 @@ Start with three and count four more steps.
 
 [Check your answers](solutions/answer.md)
 
-Next, use a small hand calculation to review a claim about a browser result.
+**You’re ready to continue when you can count subscriptions in a small set of calls and express the result as a share** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [0.7 · Course Production and Review](../07-production-and-review/README.md#check-a-lesson-before-trusting-its-result). There you will design a comparison that isolates how the app handles a blank count.
 
 <!-- learning-navigation: start 0.6 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 28.5; role: topic -->
 # Draw a dashboard with honest denominators
+
+**By the end of this unit, you can explain changes in a dashboard as new outcomes become available.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [28 Monitoring and Maintenance](../README.md#monitoring-and-maintenance) → 28.5 Visualization for Monitoring
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [28 · Monitoring and Maintenance](../README.md#monitoring-and-maintenance) introduces how to separate immediately observable service signals from outcomes that arrive later.
+
+**Before you start.** Monitoring records what a running service does. A label is the observed outcome, which may arrive days after a prediction. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Draw a dashboard with honest denominators](#lesson-28-5-part-1) · [2. Draw a dashboard with honest denominators](#lesson-28-5-part-2) · [3. Which counts belong next to rates on a monitoring dashboard?](#lesson-28-5-part-3) · [Practice and answers](#lesson-28-5-practice)
+[1. Draw a dashboard with honest denominators](#lesson-28-5-part-1) · [2. Work it out · Explain changes in a dashboard as new outcomes become available](#lesson-28-5-part-2) · [3. Model and app · Which counts belong next to rates on a monitoring dashboard?](#lesson-28-5-part-3) · [Practice and answers](#lesson-28-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-28-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 28.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 28.5 / Steps 1–3 · Draw a dashboard with honest denominators</strong></p>
 
 <a id="lesson-28-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can the reader see which result is pending?
+Yesterday an average used two labels. Can the reader see which result is pending?
 
-Show calls and known outcomes beside each rate. In the worked program, start with <code>days</code> at <code>[0, 1, 2]</code>. Follow that value to the result in step 5.
+Show calls and known outcomes beside each rate.
 
 <a id="lesson-28-5-step-2"></a>
 
@@ -59,11 +66,13 @@ Grafana,Tableau,PowerBI andapplication frameworks support interactive dashboards
 
 ## 3. When and where to use it
 
+**Choose the situation.** Monitor request behavior immediately. Wait for sufficiently mature, correctly linked outcomes before interpreting prediction error.
+
 Show numerators, denominators, window and label maturity whenever coverage is incomplete.
 
 <a id="lesson-28-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 28.5 / Steps 4–5 · Draw a dashboard with honest denominators</strong></p>
+<p class="lesson-band"><strong>Topic 28.5 / Steps 4–5 · Work it out · Explain changes in a dashboard as new outcomes become available</strong></p>
 
 <a id="lesson-28-5-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Yesterday an average used two labels. Use this case to explain changes in a dashboard as new outcomes become available.
+
+**Worked reasoning.** Today a third arrives. Show the numerator, denominator and observation window so the reader can distinguish new evidence from a changed model.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 28.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>known</code> | <code>[0, 4, 5]</code> |
 | Line 3 · <code>total</code> | <code>6</code> |
 | Terminal · final line | <code>2 5 1 0.833333</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-28-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 28.5 / Steps 6–7 · Which counts belong next to rates on a monitoring dashboard?</strong></p>
+<p class="lesson-band"><strong>Topic 28.5 / Steps 6–7 · Model and app · Which counts belong next to rates on a monitoring dashboard?</strong></p>
 
 <a id="lesson-28-5-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-28-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -222,7 +241,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-28-5)
 
-**Continue.** [28.6 · Choose tools around evidence and ownership](../06-tools/README.md#choose-tools-around-evidence-and-ownership). Preserve event identity and serving version throughout the monitoring toolchain so a disputed result can be reproduced.
+**You’re ready to continue when you can explain changes in a dashboard as new outcomes become available** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [28.6 · Monitoring Tools](../06-tools/README.md#choose-tools-around-evidence-and-ownership). There you will choose useful aggregate monitoring labels with bounded numbers of values.
 
 <!-- learning-navigation: start 28.5 bottom -->
 

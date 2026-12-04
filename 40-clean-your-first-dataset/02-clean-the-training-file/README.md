@@ -1,5 +1,8 @@
 <!-- node-id: 40.2; role: topic -->
 # Clean the training file
+
+**By the end of this unit, you can separate fixed cleaning rules from quantities learned on training records.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [40 Clean Your First Dataset](../README.md#clean-your-first-dataset) → 40.2 Clean the Training File
@@ -13,11 +16,15 @@
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [40 · Clean Your First Dataset](../README.md#clean-your-first-dataset) introduces how to account for every input record when cleaning a messy dataset.
+
+**Before you start.** Raw records are the values as delivered. A cleaning contract records what to accept, transform or quarantine and any replacements learned from training. [Revisit 7.1.1 · Identifying Missing Values](../../07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md#which-tokens-carry-missing-information).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Clean the training file](#lesson-40-2-part-1) · [2. Clean the training file](#lesson-40-2-part-2) · [3. When should the missing-count replacement be learned?](#lesson-40-2-part-3) · [Practice and answers](#lesson-40-2-practice)
+[1. Clean the training file](#lesson-40-2-part-1) · [2. Work it out · Separate fixed cleaning rules from quantities learned on training records](#lesson-40-2-part-2) · [3. Model and app · When should the missing-count replacement be learned?](#lesson-40-2-part-3) · [Practice and answers](#lesson-40-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,7 +49,7 @@
 
 <a id="lesson-40-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 40.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 40.2 / Steps 1–3 · Clean the training file</strong></p>
 
 <a id="lesson-40-2-step-1"></a>
 
@@ -66,11 +73,13 @@ Account for every report. Keep five usable orders, record one exact duplicate an
 
 ## 3. When and where to use it
 
+**Choose the situation.** Preserve a raw copy and an audit trail. Reuse learned quantities on later records unless intentionally training a new version.
+
 Fit data-dependent cleaning values only after deterministic validation of the training file.
 
 <a id="lesson-40-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 40.2 / Steps 4–5 · Clean the training file</strong></p>
+<p class="lesson-band"><strong>Topic 40.2 / Steps 4–5 · Work it out · Separate fixed cleaning rules from quantities learned on training records</strong></p>
 
 <a id="lesson-40-2-step-4"></a>
 
@@ -100,11 +109,19 @@ Read each labeled card separately. The printed values describe the worked record
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A negative-count rejection follows a fixed rule. Use this case to separate fixed cleaning rules from quantities learned on training records.
+
+**Worked reasoning.** A median replacement depends on the accepted training data. Save that learned number for later records.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 40.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · final line | <code>7</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -152,7 +169,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-40-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 40.2 / Steps 6–7 · When should the missing-count replacement be learned?</strong></p>
+<p class="lesson-band"><strong>Topic 40.2 / Steps 6–7 · Model and app · When should the missing-count replacement be learned?</strong></p>
 
 <a id="lesson-40-2-step-6"></a>
 
@@ -194,6 +211,8 @@ The backend validates field names, types and units, fills and scales the count, 
 The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-40.2"></a>
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -230,7 +249,9 @@ Sources read for this lesson are Python csv, Python statistics and scikit-learn 
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-40-2)
 
-**Continue.** [40.2.1 · Agree on rules for text counts and duplicates](01-agree-on-rules-for-text-counts-and-duplicates.md#agree-on-rules-for-text-counts-and-duplicates). A replayed event ID and a negative count need different handling. Preserve enough evidence to explain both decisions.
+**You’re ready to continue when you can separate fixed cleaning rules from quantities learned on training records** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [40.2.1 · Agree on Rules for Text, Counts, and Duplicates](01-agree-on-rules-for-text-counts-and-duplicates.md#agree-on-rules-for-text-counts-and-duplicates). There you will assign a disposition to a malformed count, an empty count and a replay.
 
 <!-- learning-navigation: start 40.2 bottom -->
 

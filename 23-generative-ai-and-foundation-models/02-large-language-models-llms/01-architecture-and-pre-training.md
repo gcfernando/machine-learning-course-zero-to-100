@@ -1,14 +1,21 @@
 <!-- node-id: 23.2.1; role: section -->
 # Architecture and Pre-Training
+
+**By the end of this unit, you can construct the target for one next-token prediction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → [23.2 Large Language Models (LLMs)](README.md#large-language-models-llms) → 23.2.1 Architecture and Pre-Training
+
+**Build on the parent lesson.** [23.2 · Large Language Models (LLMs)](README.md#large-language-models-llms) introduces how to identify when a generated answer requires current application data.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Architecture and Pre-Training](#lesson-23-2-1-part-1) · [2. Architecture and Pre-Training](#lesson-23-2-1-part-2) · [3. Why is an attention mask relevant to a next-token pretraining target?](#lesson-23-2-1-part-3) · [Practice and answers](#lesson-23-2-1-practice)
+[1. Architecture and Pre-Training](#lesson-23-2-1-part-1) · [2. Work it out · Construct the target for one next-token prediction](#lesson-23-2-1-part-2) · [3. Model and app · Why is an attention mask relevant to a next-token pretraining target?](#lesson-23-2-1-part-3) · [Practice and answers](#lesson-23-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-23-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 23.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 23.2.1 / Steps 1–3 · Architecture and Pre-Training</strong></p>
 
 <a id="lesson-23-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which earlier positions may influence the next token?
+Write “will call today” on three cards. Which earlier positions may influence the next token?
 
-Pretraining a next-token model shifts the text target one position ahead and masks the future. In the worked program, start with <code>position</code> at <code>2</code>. Follow that value to the result in step 5.
+Pretraining a next-token model shifts the text target one position ahead and masks the future.
 
 <a id="lesson-23-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ In a causal decoder, position i has access to positions through i. When predicti
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Use next-token pretraining when the training signal comes from the sequence itself.
 
 <a id="lesson-23-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 23.2.1 / Steps 4–5 · Architecture and Pre-Training</strong></p>
+<p class="lesson-band"><strong>Section 23.2.1 / Steps 4–5 · Work it out · Construct the target for one next-token prediction</strong></p>
 
 <a id="lesson-23-2-1-step-4"></a>
 
@@ -85,12 +94,20 @@ Follow the input into the calculation. A future answer token exposed during pret
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Write “will call today” on three cards. Use this case to construct the target for one next-token prediction.
+
+**Worked reasoning.** After the prefix “will,” the next observed token is “call.” Slide the boundary one place to make the next training example.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>position</code> | <code>2</code> |
 | Terminal · final line | <code>[0, 1, 2]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 23.2.1 / Steps 6–7 · Why is an attention mask relevant to a next-token pretraining target?</strong></p>
+<p class="lesson-band"><strong>Section 23.2.1 / Steps 6–7 · Model and app · Why is an attention mask relevant to a next-token pretraining target?</strong></p>
 
 <a id="lesson-23-2-1-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-2-1)
 
-**Continue.** [23.2.2 · Post-Training and Alignment](02-post-training-and-alignment.md#post-training-and-alignment). Preference-based post-training needs comparisons or feedback. A yes-or-no subscription flag is not a preference ranking over responses.
+**You’re ready to continue when you can construct the target for one next-token prediction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.2.2 · Post-Training and Alignment](02-post-training-and-alignment.md#post-training-and-alignment). There you will evaluate factual accuracy separately from compliance with a requested format.
 
 <!-- learning-navigation: start 23.2.1 bottom -->
 

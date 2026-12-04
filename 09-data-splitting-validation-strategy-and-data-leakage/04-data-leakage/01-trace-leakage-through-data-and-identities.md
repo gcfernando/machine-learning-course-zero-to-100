@@ -1,16 +1,23 @@
 <!-- node-id: 9.4.1; role: section -->
 # Trace leakage through data and identities
+
+**By the end of this unit, you can distinguish leakage across related rows from leakage through a future field.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → [9.4 Data Leakage](README.md#recognize-an-unfair-look-at-the-answer) → 9.4.1 Types of Leakage
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9.4 · Data Leakage](README.md#recognize-an-unfair-look-at-the-answer) introduces how to trace a suspiciously accurate input back to when and how it was created.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Trace leakage through data and identities](#lesson-9-4-1-part-1) · [2. Trace leakage through data and identities](#lesson-9-4-1-part-2) · [3. Why remove a replay before assigning observations to groups?](#lesson-9-4-1-part-3) · [Practice and answers](#lesson-9-4-1-practice)
+[1. Trace leakage through data and identities](#lesson-9-4-1-part-1) · [2. Work it out · Distinguish leakage across related rows from leakage through a future field](#lesson-9-4-1-part-2) · [3. Model and app · Why remove a replay before assigning observations to groups?](#lesson-9-4-1-part-3) · [Practice and answers](#lesson-9-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-9-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 9.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 9.4.1 / Steps 1–3 · Trace leakage through data and identities</strong></p>
 
 <a id="lesson-9-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What can a duplicated customer reveal?
+Sharing a customer can contaminate a split even if all fields are timely. What can a duplicated customer reveal?
 
-Trace leakage through IDs, duplicate records and joins as well as through individual columns. In the worked program, start with <code>training</code> at <code>[[&#x27;A&#x27;, 0], [&#x27;B&#x27;, 1]]</code>. Follow that value to the result in step 5.
+Trace leakage through IDs, duplicate records and joins as well as through individual columns.
 
 <a id="lesson-9-4-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Other leakage paths include targets embedded in outcome-derived columns, future 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Trace information through identities, timestamps and transformations whenever training and evaluation may share evidence.
 
 <a id="lesson-9-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 9.4.1 / Steps 4–5 · Trace leakage through data and identities</strong></p>
+<p class="lesson-band"><strong>Section 9.4.1 / Steps 4–5 · Work it out · Distinguish leakage across related rows from leakage through a future field</strong></p>
 
 <a id="lesson-9-4-1-step-4"></a>
 
@@ -92,6 +101,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Sharing a customer can contaminate a split even if all fields are timely. Use this case to distinguish leakage across related rows from leakage through a future field.
+
+**Worked reasoning.** Call duration can leak the future even if customer groups are disjoint. Check both boundaries.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -100,6 +115,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>lookup</code> | <code>{&#x27;A&#x27;: 0, &#x27;B&#x27;: 1}</code> |
 | Line 4 · <code>new_validation</code> | <code>[[&#x27;C&#x27;, 1], [&#x27;D&#x27;, 0]]</code> |
 | Terminal · final line | <code>new identities 1 of 2</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -149,7 +166,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 9.4.1 / Steps 6–7 · Why remove a replay before assigning observations to groups?</strong></p>
+<p class="lesson-band"><strong>Section 9.4.1 / Steps 6–7 · Model and app · Why remove a replay before assigning observations to groups?</strong></p>
 
 <a id="lesson-9-4-1-step-6"></a>
 
@@ -192,6 +209,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-4-1)
 
-**Continue.** [9.4.2 · Fit every learned transformation on training only](02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only). Learn every statistical transformation using training data alone and apply it unchanged to held-out inputs.
+**You’re ready to continue when you can distinguish leakage across related rows from leakage through a future field** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.4.2 · Prevention](02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only). There you will verify that later records cannot change the preprocessing learned earlier.
 
 <!-- learning-navigation: start 9.4.1 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 34.2.3; role: section -->
 # Share Information Across Groups With Partial Pooling
+
+**By the end of this unit, you can explain why a small group’s estimate can borrow information from other groups.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [34 Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) → [34.2 Probabilistic Regression](README.md#probabilistic-regression) → 34.2.3 Share Information Across Groups With Partial Pooling
+
+**Build on the parent lesson.** [34.2 · Probabilistic Regression](README.md#probabilistic-regression) introduces how to describe what a predictive distribution adds to a mean prediction.
+
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Share Information Across Groups With Partial Pooling](#lesson-34-2-3-part-1) · [2. Share Information Across Groups With Partial Pooling](#lesson-34-2-3-part-2) · [3. What would partial pooling do to a small channel group's separate estimate?](#lesson-34-2-3-part-3) · [Practice and answers](#lesson-34-2-3-practice)
+[1. Share Information Across Groups With Partial Pooling](#lesson-34-2-3-part-1) · [2. Work it out · Explain why a small group’s estimate can borrow information from other groups](#lesson-34-2-3-part-2) · [3. Model and app · What would partial pooling do to a small channel group's separate estimate?](#lesson-34-2-3-part-3) · [Practice and answers](#lesson-34-2-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-34-2-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 34.2.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 34.2.3 / Steps 1–3 · Share Information Across Groups With Partial Pooling</strong></p>
 
 <a id="lesson-34-2-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How far should a two-observation store move toward the group mean?
+One positive in a group of one gives a raw fraction of 100%. How far should a two-observation store move toward the group mean?
 
-Partial pooling can move small-group estimates toward a shared mean. In the worked program, start with <code>count</code> at <code>2</code>. Follow that value to the result in step 5.
+Partial pooling can move small-group estimates toward a shared mean.
 
 <a id="lesson-34-2-3-step-2"></a>
 
@@ -55,11 +62,13 @@ For a normal model with observation variance four, shared mean ten and group-mea
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Use partial pooling when related groups have unequal amounts of evidence and a shared population model is defensible.
 
 <a id="lesson-34-2-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 34.2.3 / Steps 4–5 · Share Information Across Groups With Partial Pooling</strong></p>
+<p class="lesson-band"><strong>Section 34.2.3 / Steps 4–5 · Work it out · Explain why a small group’s estimate can borrow information from other groups</strong></p>
 
 <a id="lesson-34-2-3-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. An unseen store uses the group prior. Com
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** One positive in a group of one gives a raw fraction of 100%. Use this case to explain why a small group’s estimate can borrow information from other groups.
+
+**Worked reasoning.** A partially pooled estimate also uses evidence about other groups, reducing dependence on this single outcome.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 34.2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>count</code> | <code>2</code> |
 | Terminal · final line | <code>12.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-2-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 34.2.3 / Steps 6–7 · What would partial pooling do to a small channel group's separate estimate?</strong></p>
+<p class="lesson-band"><strong>Section 34.2.3 / Steps 6–7 · Model and app · What would partial pooling do to a small channel group&#x27;s separate estimate?</strong></p>
 
 <a id="lesson-34-2-3-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-34-2-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-34-2-3)
 
-**Continue.** [34.3 · Probabilistic Graphical Models](../03-probabilistic-graphical-models/README.md#probabilistic-graphical-models). A graphical model factors joint probabilities according to conditional assumptions. Count observable combinations before assuming independence.
+**You’re ready to continue when you can explain why a small group’s estimate can borrow information from other groups** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34.3 · Probabilistic Graphical Models](../03-probabilistic-graphical-models/README.md#probabilistic-graphical-models). There you will distinguish a graphical probability model from evidence of causation.
 
 <!-- learning-navigation: start 34.2.3 bottom -->
 

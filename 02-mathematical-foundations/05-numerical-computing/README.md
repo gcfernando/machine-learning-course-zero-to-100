@@ -1,5 +1,8 @@
 <!-- node-id: 2.5; role: topic -->
 # Numerical computing: recognize finite precision
+
+**By the end of this unit, you can test whether rounding a score changes a threshold decision.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → 2.5 Numerical Computing
@@ -8,11 +11,15 @@
 
 1. **2.5.1** [Check stability against a reference](01-check-stability-against-a-reference.md#check-stability-against-a-reference)
 
+**Build on the parent lesson.** [2 · Mathematical Foundations](../README.md#mathematical-foundations) introduces how to use a small table of outcomes to calculate the squared error of a probability guess.
+
+**Before you start.** A computer stores finite approximations to many numbers. A displayed decimal can hide a difference in the stored value. [Revisit 2.1 · Linear Algebra](../01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Numerical computing: recognize finite precision](#lesson-2-5-part-1) · [2. Work through the example](#lesson-2-5-part-2) · [3. Follow the prediction to the client](#lesson-2-5-part-3) · [Practice and answers](#lesson-2-5-practice)
+[1. Numerical computing: recognize finite precision](#lesson-2-5-part-1) · [2. Work it out · Test whether rounding a score changes a threshold decision](#lesson-2-5-part-2) · [3. From the saved model to the browser](#lesson-2-5-part-3) · [Practice and answers](#lesson-2-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@
 
 <a id="lesson-2-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 2.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 2.5 / Steps 1–3 · Numerical computing: recognize finite precision</strong></p>
 
 <a id="lesson-2-5-step-1"></a>
 
@@ -55,11 +62,13 @@ A floating-point number stores an approximation with finite precision. Rounding 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small reference calculation to check rounding. Inspect actual field units as well when the discrepancy is much larger.
+
 Round for display at the end. Use the actual numerical response for policy decisions and tolerance-based checks for independent numerical implementations. An exact identity check is appropriate for the same deterministic response in one runtime.
 
 <a id="lesson-2-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 2.5 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 2.5 / Steps 4–5 · Work it out · Test whether rounding a score changes a threshold decision</strong></p>
 
 <a id="lesson-2-5-step-4"></a>
 
@@ -77,6 +86,10 @@ The two email calls have the same valid inputs, yielding about 0.3300667102. The
 <a id="lesson-2-5-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Take two scores just below and above the same cutoff. Use this case to test whether rounding a score changes a threshold decision.
+
+**Worked reasoning.** They may print identically to one decimal place. Compare their original numerical values before rounding the display.
 
 Use the full probability to compare with the stored threshold of 0.1, then multiply by 100 and round to one decimal place for the display. As a constructed boundary probe, 0.09996 rounds to 10.0% yet falls below 0.1. The order of operations matters.
 
@@ -123,6 +136,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -132,9 +147,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 4 · <code>probability</code> | <code>[0.268941, 0.731059]</code> |
 | Terminal · final line | <code>False 0.0</code> |
 
+</details>
+
 <a id="lesson-2-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 2.5 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 2.5 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-5-step-6"></a>
 
@@ -162,6 +179,8 @@ The response contains both `probability_subscribed` and the Boolean `contact`. T
 
 <a id="quiz-2-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -183,7 +202,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 - [2.5.1 Check stability against a reference](01-check-stability-against-a-reference.md)
 
-Continue to [2.5.1 · Check stability against a reference](01-check-stability-against-a-reference.md#check-stability-against-a-reference).
+**You’re ready to continue when you can test whether rounding a score changes a threshold decision** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.5.1 · Check Stability With a Reference Calculation](01-check-stability-against-a-reference.md#check-stability-against-a-reference). There you will distinguish a tiny mathematical probability from the rounded or limiting value a computer reports.
 
 <!-- learning-navigation: start 2.5 bottom -->
 

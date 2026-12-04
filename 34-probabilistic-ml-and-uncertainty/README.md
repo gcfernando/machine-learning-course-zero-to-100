@@ -1,5 +1,8 @@
 <!-- node-id: 34; role: chapter -->
 # Probabilistic ML and Uncertainty
+
+**By the end of this unit, you can distinguish a probability for one outcome from a measure of uncertainty about a model.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -15,11 +18,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Probabilistic ML and Uncertainty](#lesson-34-part-1) · [2. Probabilistic ML and Uncertainty](#lesson-34-part-2) · [3. Which uncertainties do a displayed probability and a training-rate interval describe?](#lesson-34-part-3) · [Practice and answers](#lesson-34-practice)
+[1. Probabilistic ML and Uncertainty](#lesson-34-part-1) · [2. Work it out · Distinguish a probability for one outcome from a measure of uncertainty about a model](#lesson-34-part-2) · [3. Model and app · Which uncertainties do a displayed probability and a training-rate interval describe?](#lesson-34-part-3) · [Practice and answers](#lesson-34-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,7 +48,7 @@
 
 <a id="lesson-34-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 34 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 34 / Steps 1–3 · Probabilistic ML and Uncertainty</strong></p>
 
 <a id="lesson-34-step-1"></a>
 
@@ -89,6 +94,8 @@ A probability expresses uncertainty about an event. An interval can describe unc
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Use probabilistic methods when a point prediction alone cannot answer a question about uncertainty or decisions.
 
 A caller sees one percentage.
@@ -97,7 +104,7 @@ Resampling customer groups explores how the measured fraction varies with the se
 
 <a id="lesson-34-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 34 / Steps 4–5 · Probabilistic ML and Uncertainty</strong></p>
+<p class="lesson-band"><strong>Chapter 34 / Steps 4–5 · Work it out · Distinguish a probability for one outcome from a measure of uncertainty about a model</strong></p>
 
 <a id="lesson-34-step-4"></a>
 
@@ -118,6 +125,10 @@ Two calls by one person can be related. There are fewer independently sampled pe
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A chance of 0.33 describes a possible subscription. Use this case to distinguish a probability for one outcome from a measure of uncertainty about a model.
+
+**Worked reasoning.** It is one number, not a pair of endpoints describing the uncertainty of an estimated performance metric.
+
 **Work it through on paper.** It is a predicted chance for one input. An uncertainty interval needs a separate procedure. When resampling these records, keep a customer’s two opportunities together.
 
 **Manual calculation or check.** Draw 48 training customers with replacement, including both calls whenever a customer is picked. A draw still contains 96 events. Repeat 1,000 times with seed 42 and take the middle 95% of the resulting rates; the endpoints round to 0.2289 and 0.3646.
@@ -134,7 +145,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 34 / Steps 6–7 · Which uncertainties do a displayed probability and a training-rate interval describe?</strong></p>
+<p class="lesson-band"><strong>Chapter 34 / Steps 6–7 · Model and app · Which uncertainties do a displayed probability and a training-rate interval describe?</strong></p>
 
 <a id="lesson-34-step-6"></a>
 
@@ -187,7 +198,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-34)
 
-**Continue.** [34.1 · Uncertainty and Decisions](01-uncertainty-and-decisions/README.md#uncertainty-and-decisions). One calibrated probability can guide different actions under different costs. Specify the decision before judging the estimate.
+**You’re ready to continue when you can distinguish a probability for one outcome from a measure of uncertainty about a model** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34.1 · Uncertainty and Decisions](01-uncertainty-and-decisions/README.md#uncertainty-and-decisions). There you will compare two possible decisions by their expected costs.
 
 <!-- learning-navigation: start 34 bottom -->
 

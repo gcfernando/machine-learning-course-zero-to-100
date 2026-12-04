@@ -1,14 +1,21 @@
 <!-- node-id: 39.4.1; role: section -->
 # Demonstrate Transfer in a Chosen Domain
+
+**By the end of this unit, you can state what a small transfer experiment supports when a candidate ties its baseline.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [39 Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) → [39.4 Specialization Projects](README.md#specialization-projects) → 39.4.1 Demonstrate Transfer in a Chosen Domain
+
+**Build on the parent lesson.** [39.4 · Specialization Projects](README.md#specialization-projects) introduces how to identify what changes and what stays comparable in a domain capstone.
+
+**Before you start.** A capstone brings earlier skills together. A reviewer needs a record that links a claim to the exact input, procedure and observable result. [Revisit 31.5.1 · Document Portfolio Evidence](../../31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md#document-portfolio-evidence).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Demonstrate Transfer in a Chosen Domain](#lesson-39-4-1-part-1) · [2. Demonstrate Transfer in a Chosen Domain](#lesson-39-4-1-part-2) · [3. How could the idea of group-disjoint evaluation transfer to images, speech or text?](#lesson-39-4-1-part-3) · [Practice and answers](#lesson-39-4-1-practice)
+[1. Demonstrate Transfer in a Chosen Domain](#lesson-39-4-1-part-1) · [2. Work it out · State what a small transfer experiment supports when a candidate ties its baseline](#lesson-39-4-1-part-2) · [3. Model and app · How could the idea of group-disjoint evaluation transfer to images, speech or text?](#lesson-39-4-1-part-3) · [Practice and answers](#lesson-39-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-39-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 39.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 39.4.1 / Steps 1–3 · Demonstrate Transfer in a Chosen Domain</strong></p>
 
 <a id="lesson-39-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a claimed improvement survive a new domain?
+If three checked cases tie, report that tie on those cases. Can a claimed improvement survive a new domain?
 
-Show what transfers from grouped call evaluation and what must change when the new domain groups by speaker, document or scene. In the worked program, start with <code>errors</code> at <code>[2, 4, 3]</code>. Follow that value to the result in step 5.
+Show what transfers from grouped call evaluation and what must change when the new domain groups by speaker, document or scene.
 
 <a id="lesson-39-4-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Compare a transferred rule against a site-specific baseline at each origin. Keep
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the capstone to demonstrate transfer to a fresh case. If the check fails, revisit the specific skill it exposed before increasing the project scope.
+
 Demonstrate transfer against a domain baseline even when the comparison yields a tie or negative result.
 
 <a id="lesson-39-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 39.4.1 / Steps 4–5 · Demonstrate Transfer in a Chosen Domain</strong></p>
+<p class="lesson-band"><strong>Section 39.4.1 / Steps 4–5 · Work it out · State what a small transfer experiment supports when a candidate ties its baseline</strong></p>
 
 <a id="lesson-39-4-1-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. Report failures as well as improvements. 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If three checked cases tie, report that tie on those cases. Use this case to state what a small transfer experiment supports when a candidate ties its baseline.
+
+**Worked reasoning.** A claim of general superiority would require a broader independent comparison.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 39.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -92,6 +107,8 @@ Follow the input into the calculation. Report failures as well as improvements. 
 | Line 1 · <code>errors</code> | <code>[2, 4, 3]</code> |
 | Line 2 · <code>base</code> | <code>[3, 5, 4]</code> |
 | Terminal · final line | <code>[1, 1, 1]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -128,7 +145,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-39-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 39.4.1 / Steps 6–7 · How could the idea of group-disjoint evaluation transfer to images, speech or text?</strong></p>
+<p class="lesson-band"><strong>Section 39.4.1 / Steps 6–7 · Model and app · How could the idea of group-disjoint evaluation transfer to images, speech or text?</strong></p>
 
 <a id="lesson-39-4-1-step-6"></a>
 
@@ -171,6 +188,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-39-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -197,7 +216,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-39-4-1)
 
-**Continue.** [40 · Clean your first dataset](../../40-clean-your-first-dataset/README.md#clean-your-first-dataset). Treat cleaning as an accounting exercise. Each incoming record needs a destination that a learner can trace.
+**You’re ready to continue when you can state what a small transfer experiment supports when a candidate ties its baseline** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [40 · Clean Your First Dataset](../../40-clean-your-first-dataset/README.md#clean-your-first-dataset). There you will account for every input record when cleaning a messy dataset.
 
 <!-- learning-navigation: start 39.4.1 bottom -->
 

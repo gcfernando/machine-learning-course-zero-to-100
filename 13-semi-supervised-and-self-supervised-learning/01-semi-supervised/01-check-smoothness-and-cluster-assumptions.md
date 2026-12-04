@@ -1,16 +1,23 @@
 <!-- node-id: 13.1.1; role: section -->
 # Check smoothness and cluster assumptions
+
+**By the end of this unit, you can check an assumption behind transferring labels between nearby examples.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [13 Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) → [13.1 Semi-Supervised Learning](README.md#learn-with-a-small-labeled-subset) → 13.1.1 Underlying Assumptions
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [13.1 · Semi-Supervised Learning](README.md#learn-with-a-small-labeled-subset) introduces how to distinguish a guessed training label from a verified outcome.
+
+**Before you start.** A verified label is an observed answer. A pseudo-label is a guess offered as training information. [Revisit 10 · Supervised Learning](../../10-supervised-learning/README.md#supervised-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check smoothness and cluster assumptions](#lesson-13-1-1-part-1) · [2. Check smoothness and cluster assumptions](#lesson-13-1-1-part-2) · [3. Which two recorded rows challenge the smoothness assumption?](#lesson-13-1-1-part-3) · [Practice and answers](#lesson-13-1-1-practice)
+[1. Check smoothness and cluster assumptions](#lesson-13-1-1-part-1) · [2. Work it out · Check an assumption behind transferring labels between nearby examples](#lesson-13-1-1-part-2) · [3. Model and app · Which two recorded rows challenge the smoothness assumption?](#lesson-13-1-1-part-3) · [Practice and answers](#lesson-13-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-13-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 13.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 13.1.1 / Steps 1–3 · Check smoothness and cluster assumptions</strong></p>
 
 <a id="lesson-13-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Do nearby points share labels?
+Two identical input rows can lead to different observed answers. Do nearby points share labels?
 
-Identical features can accompany opposite outcomes. In the worked program, start with <code>points</code> at <code>[0, 0.1, 9.9, 10]</code>. Follow that value to the result in step 5.
+Identical features can accompany opposite outcomes.
 
 <a id="lesson-13-1-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Imagine two positions .1 and .2 that are close numerically but have opposite lab
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use extra input-only examples when their relationship to the labeled task is defensible. Keep genuine held-out answers for judging the result.
+
 Inspect contradictory neighbors before assuming nearby opportunities share a class.
 
 <a id="lesson-13-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 13.1.1 / Steps 4–5 · Check smoothness and cluster assumptions</strong></p>
+<p class="lesson-band"><strong>Section 13.1.1 / Steps 4–5 · Work it out · Check an assumption behind transferring labels between nearby examples</strong></p>
 
 <a id="lesson-13-1-1-step-4"></a>
 
@@ -92,6 +101,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two identical input rows can lead to different observed answers. Use this case to check an assumption behind transferring labels between nearby examples.
+
+**Worked reasoning.** Copying a neighbor’s label is therefore an assumption, even when the input distance is zero.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 13.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -99,6 +114,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 1 · <code>points</code> | <code>[0, 0.1, 9.9, 10]</code> |
 | Line 2 · <code>gaps</code> | <code>[0.1, 9.8, 0.1]</code> |
 | Terminal · final line | <code>largest gap index 1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-13-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 13.1.1 / Steps 6–7 · Which two recorded rows challenge the smoothness assumption?</strong></p>
+<p class="lesson-band"><strong>Section 13.1.1 / Steps 6–7 · Model and app · Which two recorded rows challenge the smoothness assumption?</strong></p>
 
 <a id="lesson-13-1-1-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-13-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-13-1-1)
 
-**Continue.** [13.1.2 · Compare classical label-sharing methods](02-compare-classical-label-sharing-methods.md#compare-classical-label-sharing-methods). A neighbor's confidence may propose a provisional label. Retain its origin and keep held-out true labels separate for scoring.
+**You’re ready to continue when you can check an assumption behind transferring labels between nearby examples** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [13.1.2 · Classical Methods](02-compare-classical-label-sharing-methods.md#compare-classical-label-sharing-methods). There you will recognize uncertainty when nearby labeled observations disagree.
 
 <!-- learning-navigation: start 13.1.1 bottom -->
 

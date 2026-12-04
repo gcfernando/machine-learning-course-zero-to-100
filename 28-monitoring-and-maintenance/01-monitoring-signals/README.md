@@ -1,5 +1,8 @@
 <!-- node-id: 28.1; role: topic -->
 # Monitor data,decisions,outcomes and service together
+
+**By the end of this unit, you can report how many predictions are actually covered by an outcome metric.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [28 Monitoring and Maintenance](../README.md#monitoring-and-maintenance) → 28.1 What to Monitor
@@ -15,11 +18,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [28 · Monitoring and Maintenance](../README.md#monitoring-and-maintenance) introduces how to separate immediately observable service signals from outcomes that arrive later.
+
+**Before you start.** Monitoring records what a running service does. A label is the observed outcome, which may arrive days after a prediction. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Monitor data,decisions,outcomes and service together](#lesson-28-1-part-1) · [2. Monitor data,decisions,outcomes and service together](#lesson-28-1-part-2) · [3. Why give inputs, predictions, actions and outcomes distinct records?](#lesson-28-1-part-3) · [Practice and answers](#lesson-28-1-practice)
+[1. Monitor data,decisions,outcomes and service together](#lesson-28-1-part-1) · [2. Work it out · Report how many predictions are actually covered by an outcome metric](#lesson-28-1-part-2) · [3. Model and app · Why give inputs, predictions, actions and outcomes distinct records?](#lesson-28-1-part-3) · [Practice and answers](#lesson-28-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,15 +51,15 @@
 
 <a id="lesson-28-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 28.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 28.1 / Steps 1–3 · Monitor data,decisions,outcomes and service together</strong></p>
 
 <a id="lesson-28-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which signal would reveal a stopped label pipeline?
+For five predictions with two observed outcomes, show two of five covered. Which signal would reveal a stopped label pipeline?
 
-Separate input, prediction, action and delayed outcome records before calculating a success rate. In the worked program, start with <code>counts</code> at <code>{&#x27;predictions&#x27;: 6, &#x27;labels&#x27;: 4, &#x27;invalid_inputs&#x27;: 2}</code>. Follow that value to the result in step 5.
+Separate input, prediction, action and delayed outcome records before calculating a success rate.
 
 <a id="lesson-28-1-step-2"></a>
 
@@ -68,11 +75,13 @@ A proxy such as score distribution can trigger investigation before labels matur
 
 ## 3. When and where to use it
 
+**Choose the situation.** Monitor request behavior immediately. Wait for sufficiently mature, correctly linked outcomes before interpreting prediction error.
+
 Track input, decision, service and outcome signals independently so one cannot masquerade as another.
 
 <a id="lesson-28-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 28.1 / Steps 4–5 · Monitor data,decisions,outcomes and service together</strong></p>
+<p class="lesson-band"><strong>Topic 28.1 / Steps 4–5 · Work it out · Report how many predictions are actually covered by an outcome metric</strong></p>
 
 <a id="lesson-28-1-step-4"></a>
 
@@ -97,12 +106,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For five predictions with two observed outcomes, show two of five covered. Use this case to report how many predictions are actually covered by an outcome metric.
+
+**Worked reasoning.** An error computed from those two is provisional for the larger group.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 28.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>counts</code> | <code>{&#x27;predictions&#x27;: 6, &#x27;labels&#x27;: 4, &#x27;invalid_inputs&#x27;: 2}</code> |
 | Terminal · final line | <code>pending 2</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -154,7 +171,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-28-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 28.1 / Steps 6–7 · Why give inputs, predictions, actions and outcomes distinct records?</strong></p>
+<p class="lesson-band"><strong>Topic 28.1 / Steps 6–7 · Model and app · Why give inputs, predictions, actions and outcomes distinct records?</strong></p>
 
 <a id="lesson-28-1-step-6"></a>
 
@@ -197,6 +214,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-28-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -235,7 +254,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-28-1)
 
-**Continue.** [28.1.1 · Score outcomes only when they are available](01-score-outcomes-only-when-they-are-available.md#score-outcomes-only-when-they-are-available). As of January 8 none of the first training calls has a released outcome. Treat the denominator of known outcomes explicitly.
+**You’re ready to continue when you can report how many predictions are actually covered by an outcome metric** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [28.1.1 · Model Performance Monitoring](01-score-outcomes-only-when-they-are-available.md#score-outcomes-only-when-they-are-available). There you will add a prediction to a performance metric after its outcome arrives.
 
 <!-- learning-navigation: start 28.1 bottom -->
 

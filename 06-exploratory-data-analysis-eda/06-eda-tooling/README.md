@@ -1,16 +1,23 @@
 <!-- node-id: 6.6; role: topic -->
 # Turn a profile into a reproducible question log
+
+**By the end of this unit, you can choose a reproducible way to summarize and visualize a table.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → 6.6 EDA Tooling
 
 **Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
 
+**Build on the parent lesson.** [6 · Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) introduces how to use a small exploratory summary to ask a specific question about the calls.
+
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Turn a profile into a reproducible question log](#lesson-6-6-part-1) · [2. Turn a profile into a reproducible question log](#lesson-6-6-part-2) · [3. What minimal evidence supports the claim that two rows are replays?](#lesson-6-6-part-3) · [Practice and answers](#lesson-6-6-practice)
+[1. Turn a profile into a reproducible question log](#lesson-6-6-part-1) · [2. Work it out · Choose a reproducible way to summarize and visualize a table](#lesson-6-6-part-2) · [3. Model and app · What minimal evidence supports the claim that two rows are replays?](#lesson-6-6-part-3) · [Practice and answers](#lesson-6-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-6-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 6.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 6.6 / Steps 1–3 · Turn a profile into a reproducible question log</strong></p>
 
 <a id="lesson-6-6-step-1"></a>
 
@@ -59,11 +66,13 @@ Save a repeatable profile from the training table. Check row count, unique ident
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Log a profile when it will justify a later cleaning or modeling choice. Preserve the exact data slice and denominator.
 
 <a id="lesson-6-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 6.6 / Steps 4–5 · Turn a profile into a reproducible question log</strong></p>
+<p class="lesson-band"><strong>Topic 6.6 / Steps 4–5 · Work it out · Choose a reproducible way to summarize and visualize a table</strong></p>
 
 <a id="lesson-6-6-step-4"></a>
 
@@ -94,12 +103,20 @@ pandas summarizes tables, Seaborn maps statistical plots and Plotly saves intera
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A chart counts six records while the summary counts five. Use this case to choose a reproducible way to summarize and visualize a table.
+
+**Worked reasoning.** Check that the two tools received the same filtered rows before interpreting the bars.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 6.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 9 · <code>profile</code> | <code>{&#x27;rows&#x27;: 12, &#x27;unique_orders&#x27;: 12, &#x27;missing_distance&#x27;: 1, &#x27;negative_items&#x27;: 0}</code> |
 | Terminal · final line | <code>{&#x27;rows&#x27;: 12, &#x27;unique_orders&#x27;: 12, &#x27;missing_distance&#x27;: 1, &#x27;negative_items&#x27;: 0}</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -153,7 +170,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 6.6 / Steps 6–7 · What minimal evidence supports the claim that two rows are replays?</strong></p>
+<p class="lesson-band"><strong>Topic 6.6 / Steps 6–7 · Model and app · What minimal evidence supports the claim that two rows are replays?</strong></p>
 
 <a id="lesson-6-6-step-6"></a>
 
@@ -196,6 +213,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-6-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -224,7 +243,9 @@ You are ready when your output matches your hand calculation and your explanatio
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-6)
 
-**Continue.** [7 · Data cleaning and preprocessing](../../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing). Handle each defect according to the field contract before learning any replacement from data.
+**You’re ready to continue when you can choose a reproducible way to summarize and visualize a table** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7 · Data Cleaning and Preprocessing](../../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing). There you will choose how to handle a replay, a missing count and an invalid count.
 
 <!-- learning-navigation: start 6.6 bottom -->
 

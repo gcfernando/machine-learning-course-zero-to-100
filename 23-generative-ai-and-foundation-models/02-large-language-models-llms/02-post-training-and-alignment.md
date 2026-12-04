@@ -1,14 +1,21 @@
 <!-- node-id: 23.2.2; role: section -->
 # Post-Training and Alignment
+
+**By the end of this unit, you can evaluate factual accuracy separately from compliance with a requested format.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → [23.2 Large Language Models (LLMs)](README.md#large-language-models-llms) → 23.2.2 Post-Training and Alignment
+
+**Build on the parent lesson.** [23.2 · Large Language Models (LLMs)](README.md#large-language-models-llms) introduces how to identify when a generated answer requires current application data.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Post-Training and Alignment](#lesson-23-2-2-part-1) · [2. Post-Training and Alignment](#lesson-23-2-2-part-2) · [3. What feedback would post-training on ranked responses require?](#lesson-23-2-2-part-3) · [Practice and answers](#lesson-23-2-2-practice)
+[1. Post-Training and Alignment](#lesson-23-2-2-part-1) · [2. Work it out · Evaluate factual accuracy separately from compliance with a requested format](#lesson-23-2-2-part-2) · [3. Model and app · What feedback would post-training on ranked responses require?](#lesson-23-2-2-part-3) · [Practice and answers](#lesson-23-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-23-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 23.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 23.2.2 / Steps 1–3 · Post-Training and Alignment</strong></p>
 
 <a id="lesson-23-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How can a preference comparison guide an update?
+An explanation can return perfectly formed JSON while giving the wrong percentage. How can a preference comparison guide an update?
 
-Preference-based post-training needs comparisons or feedback. In the worked program, start with <code>changes</code> at <code>[0.6, 0.1]</code>. Follow that value to the result in step 5.
+Preference-based post-training needs comparisons or feedback.
 
 <a id="lesson-23-2-2-step-2"></a>
 
@@ -55,11 +62,13 @@ Two candidate responses receive human preference labels under a rubric. A prefer
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Use post-training for targeted behavior or preferences and verify factual agreement independently.
 
 <a id="lesson-23-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 23.2.2 / Steps 4–5 · Post-Training and Alignment</strong></p>
+<p class="lesson-band"><strong>Section 23.2.2 / Steps 4–5 · Work it out · Evaluate factual accuracy separately from compliance with a requested format</strong></p>
 
 <a id="lesson-23-2-2-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. The difference is a diagnostic margin. Su
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An explanation can return perfectly formed JSON while giving the wrong percentage. Use this case to evaluate factual accuracy separately from compliance with a requested format.
+
+**Worked reasoning.** Parse its structure, then compare its fields against the verified response.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -94,6 +109,8 @@ Follow the input into the calculation. The difference is a diagnostic margin. Su
 | Line 2 · <code>preferred</code> | <code>0.6</code> |
 | Line 2 · <code>other</code> | <code>0.1</code> |
 | Terminal · final line | <code>0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 23.2.2 / Steps 6–7 · What feedback would post-training on ranked responses require?</strong></p>
+<p class="lesson-band"><strong>Section 23.2.2 / Steps 6–7 · Model and app · What feedback would post-training on ranked responses require?</strong></p>
 
 <a id="lesson-23-2-2-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-2-2)
 
-**Continue.** [23.2.3 · Inference and Decoding](03-inference-and-decoding.md#inference-and-decoding). Sampling temperature changes token choices in a generator. It has no role in the deterministic conversion of a saved call score to a percentage.
+**You’re ready to continue when you can evaluate factual accuracy separately from compliance with a requested format** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.2.3 · Inference and Decoding](03-inference-and-decoding.md#inference-and-decoding). There you will distinguish variation in generated wording from variation in verified facts.
 
 <!-- learning-navigation: start 23.2.2 bottom -->
 

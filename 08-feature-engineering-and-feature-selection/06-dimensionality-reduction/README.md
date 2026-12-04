@@ -1,16 +1,23 @@
 <!-- node-id: 8.6; role: topic -->
 # Reduce dimensions without using future outcomes
+
+**By the end of this unit, you can fit a reduced-coordinate representation without borrowing future input data.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → 8.6 Dimensionality Reduction as Feature Engineering
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8 · Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) introduces how to turn the available call fields into an ordered row a model can use.
+
+**Before you start.** A feature is an input to a model. A transformation expresses that input in a form the model can use. [Revisit 7 · Data Cleaning and Preprocessing](../../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Reduce dimensions without using future outcomes](#lesson-8-6-part-1) · [2. Reduce dimensions without using future outcomes](#lesson-8-6-part-2) · [3. Are the two channel indicators compressed without loss by dropping an arbitrary singular direction?](#lesson-8-6-part-3) · [Practice and answers](#lesson-8-6-practice)
+[1. Reduce dimensions without using future outcomes](#lesson-8-6-part-1) · [2. Work it out · Fit a reduced-coordinate representation without borrowing future input data](#lesson-8-6-part-2) · [3. Model and app · Are the two channel indicators compressed without loss by dropping an arbitrary singular direction?](#lesson-8-6-part-3) · [Practice and answers](#lesson-8-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 8.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 8.6 / Steps 1–3 · Reduce dimensions without using future outcomes</strong></p>
 
 <a id="lesson-8-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can two correlated measurements share a smaller representation?
+A future row has no label but still changes a fitted projection if included. Can two correlated measurements share a smaller representation?
 
-Fit a projection inside the training boundary and save the projection if later inputs use it. In the worked program, start with <code>query</code> at <code>[4, 8]</code>. Follow that value to the result in step 5.
+Fit a projection inside the training boundary and save the projection if later inputs use it.
 
 <a id="lesson-8-6-step-2"></a>
 
@@ -59,11 +66,13 @@ Truncated SVD can work on sparse text matrices without the same centering step. 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Transform information that exists at prediction time. If the raw observation is unavailable or invalid, address that before choosing a numerical representation.
+
 Fit dimension reduction on permitted training data and reuse its axes for all later calls.
 
 <a id="lesson-8-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 8.6 / Steps 4–5 · Reduce dimensions without using future outcomes</strong></p>
+<p class="lesson-band"><strong>Topic 8.6 / Steps 4–5 · Work it out · Fit a reduced-coordinate representation without borrowing future input data</strong></p>
 
 <a id="lesson-8-6-step-4"></a>
 
@@ -94,6 +103,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A future row has no label but still changes a fitted projection if included. Use this case to fit a reduced-coordinate representation without borrowing future input data.
+
+**Worked reasoning.** Keep it outside the fit and transform it afterward using the training rule.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 5 · <code>encoded</code> | <code>[[4.47214]]</code> |
 | Line 6 · <code>reconstructed</code> | <code>[[4, 8]]</code> |
 | Terminal · final line | <code>0.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -164,7 +181,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 8.6 / Steps 6–7 · Are the two channel indicators compressed without loss by dropping an arbitrary singular direction?</strong></p>
+<p class="lesson-band"><strong>Topic 8.6 / Steps 6–7 · Model and app · Are the two channel indicators compressed without loss by dropping an arbitrary singular direction?</strong></p>
 
 <a id="lesson-8-6-step-6"></a>
 
@@ -207,6 +224,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -236,7 +255,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-6)
 
-**Continue.** [8.7 · Keep preprocessing and prediction together](../07-pipelines/README.md#keep-preprocessing-and-prediction-together). Persist feature construction and scoring parameters together to prevent a mismatch at serving time.
+**You’re ready to continue when you can fit a reduced-coordinate representation without borrowing future input data** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.7 · Preprocessing Pipelines](../07-pipelines/README.md#keep-preprocessing-and-prediction-together). There you will reuse a complete fitted preprocessing chain for prediction.
 
 <!-- learning-navigation: start 8.6 bottom -->
 

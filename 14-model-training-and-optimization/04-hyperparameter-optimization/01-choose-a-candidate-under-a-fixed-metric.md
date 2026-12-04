@@ -1,16 +1,23 @@
 <!-- node-id: 14.4.1; role: section -->
 # Choose a candidate under a fixed metric
+
+**By the end of this unit, you can choose among candidate settings using the declared score direction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → [14.4 Hyperparameter Optimization](README.md#count-the-comparisons-in-a-search-budget) → 14.4.1 Search Strategies
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14.4 · Hyperparameter Optimization](README.md#count-the-comparisons-in-a-search-budget) introduces how to calculate the fitting budget for a hyperparameter search.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a candidate under a fixed metric](#lesson-14-4-1-part-1) · [2. Choose a candidate under a fixed metric](#lesson-14-4-1-part-2) · [3. When should you choose the candidate-selection metric?](#lesson-14-4-1-part-3) · [Practice and answers](#lesson-14-4-1-practice)
+[1. Choose a candidate under a fixed metric](#lesson-14-4-1-part-1) · [2. Work it out · Choose among candidate settings using the declared score direction](#lesson-14-4-1-part-2) · [3. Model and app · When should you choose the candidate-selection metric?](#lesson-14-4-1-part-3) · [Practice and answers](#lesson-14-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-14-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 14.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 14.4.1 / Steps 1–3 · Choose a candidate under a fixed metric</strong></p>
 
 <a id="lesson-14-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-When should you choose the candidate-selection metric?
+A rule minimizes loss. When should you choose the candidate-selection metric?
 
-Choose the metric before viewing the candidate table. In the worked program, start with <code>candidates</code> at <code>{&#x27;A&#x27;: 0.8, &#x27;B&#x27;: 0.6, &#x27;C&#x27;: 0.7}</code>. Follow that value to the result in step 5.
+Choose the metric before viewing the candidate table.
 
 <a id="lesson-14-4-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Write the candidate list, fit budget, metric direction and tie rule before viewi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Use a predeclared metric and tie rule to select among candidates under the same constraints.
 
 <a id="lesson-14-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 14.4.1 / Steps 4–5 · Choose a candidate under a fixed metric</strong></p>
+<p class="lesson-band"><strong>Section 14.4.1 / Steps 4–5 · Work it out · Choose among candidate settings using the declared score direction</strong></p>
 
 <a id="lesson-14-4-1-step-4"></a>
 
@@ -94,6 +103,12 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A rule minimizes loss. Use this case to choose among candidate settings using the declared score direction.
+
+**Worked reasoning.** Between 0.25 and 0.24 the latter wins on that development comparison. Keep the final test outside the choice.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read each bar together with its category label and printed number. This picture 
 | Line 2 · <code>selected</code> | <code>&#x27;B&#x27;</code> |
 | Line 4 · <code>values</code> | <code>[0.8, 0.6, 0.7]</code> |
 | Terminal · final line | <code>[0.8, 0.6, 0.7]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 14.4.1 / Steps 6–7 · When should you choose the candidate-selection metric?</strong></p>
+<p class="lesson-band"><strong>Section 14.4.1 / Steps 6–7 · Model and app · When should you choose the candidate-selection metric?</strong></p>
 
 <a id="lesson-14-4-1-step-6"></a>
 
@@ -188,6 +205,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -216,7 +235,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-4-1)
 
-**Continue.** [14.4.2 · Sample a scale and preserve the final test](02-sample-a-scale-and-preserve-the-final-test.md#sample-a-scale-and-preserve-the-final-test). Sample settings inside the earliest cohort. A large search over final outcomes compromises the fixed test even when the code is automated.
+**You’re ready to continue when you can choose among candidate settings using the declared score direction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.4.2 · Practice](02-sample-a-scale-and-preserve-the-final-test.md#sample-a-scale-and-preserve-the-final-test). There you will choose a search range appropriate to the scale of a parameter.
 
 <!-- learning-navigation: start 14.4.1 bottom -->
 

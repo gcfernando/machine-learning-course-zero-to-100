@@ -1,5 +1,8 @@
 <!-- node-id: 14; role: chapter -->
 # Model training and optimization
+
+**By the end of this unit, you can predict how moving a probability toward its observed answer changes training loss.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -16,11 +19,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Model training and optimization](#lesson-14-part-1) · [2. Model training and optimization](#lesson-14-part-2) · [3. What quantity would one numerical training step try to reduce?](#lesson-14-part-3) · [Practice and answers](#lesson-14-practice)
+[1. Model training and optimization](#lesson-14-part-1) · [2. Work it out · Predict how moving a probability toward its observed answer changes training loss](#lesson-14-part-2) · [3. Model and app · What quantity would one numerical training step try to reduce?](#lesson-14-part-3) · [Practice and answers](#lesson-14-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,7 +49,7 @@
 
 <a id="lesson-14-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 14 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 14 / Steps 1–3 · Model training and optimization</strong></p>
 
 <a id="lesson-14-step-1"></a>
 
@@ -97,6 +102,8 @@ Compute and numerically check one loss gradient. Run one bounded training update
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Optimize a declared objective using training data. Use development behavior to decide when optimization is sufficient.
 
 Training begins with deciding what counts as an error.
@@ -105,7 +112,7 @@ Use the four-call update to understand how parameters can be learned. The releas
 
 <a id="lesson-14-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 14 / Steps 4–5 · Model training and optimization</strong></p>
+<p class="lesson-band"><strong>Chapter 14 / Steps 4–5 · Work it out · Predict how moving a probability toward its observed answer changes training loss</strong></p>
 
 <a id="lesson-14-step-4"></a>
 
@@ -130,6 +137,10 @@ The four labels include two zeros and two ones. A shared probability guess incur
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For a positive outcome, a guess of 0.2 misses by 0.8. Use this case to predict how moving a probability toward its observed answer changes training loss.
+
+**Worked reasoning.** Raising it to 0.6 leaves a miss of 0.4. Squaring these misses preserves the improvement.
+
 **Work it through on paper.** Subtract 0.25 from 1 to get 0.75. Its square is 0.5625. The same guess on a negative outcome costs only 0.0625. Training trades off those errors across the fitting cohort.
 
 **Manual calculation or check.** Start at 0.25. For the two ones the squared error is 0.5625 each; for the zeros it is 0.0625 each. The mean is 0.3125. A step of 0.25 against slope −0.5 raises the guess to 0.375 and lowers the mean to 0.265625.
@@ -153,7 +164,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 14 / Steps 6–7 · What quantity would one numerical training step try to reduce?</strong></p>
+<p class="lesson-band"><strong>Chapter 14 / Steps 6–7 · Model and app · What quantity would one numerical training step try to reduce?</strong></p>
 
 <a id="lesson-14-step-6"></a>
 
@@ -206,7 +217,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-14)
 
-**Continue.** [14.1 · Choose what an error costs](01-loss-functions/README.md#choose-what-an-error-costs). Predicting one quarter on a subscribed call gives a much larger squared error than predicting it on a non-subscribed call.
+**You’re ready to continue when you can predict how moving a probability toward its observed answer changes training loss** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.1 · Loss Functions](01-loss-functions/README.md#choose-what-an-error-costs). There you will choose a training loss that reflects which mistakes matter.
 
 <!-- learning-navigation: start 14 bottom -->
 

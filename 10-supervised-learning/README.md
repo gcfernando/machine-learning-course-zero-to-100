@@ -1,5 +1,8 @@
 <!-- node-id: 10; role: chapter -->
 # Supervised learning
+
+**By the end of this unit, you can explain what a supervised model can predict when equal inputs have different observed answers.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -20,11 +23,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Supervised learning](#lesson-10-part-1) · [2. Supervised learning](#lesson-10-part-2) · [3. How would you decide which call prediction rule to trust for a new customer?](#lesson-10-part-3) · [Practice and answers](#lesson-10-practice)
+[1. Supervised learning](#lesson-10-part-1) · [2. Work it out · Explain what a supervised model can predict when equal inputs have different observed answers](#lesson-10-part-2) · [3. Model and app · How would you decide which call prediction rule to trust for a new customer?](#lesson-10-part-3) · [Practice and answers](#lesson-10-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -48,7 +53,7 @@
 
 <a id="lesson-10-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 10 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 10 / Steps 1–3 · Supervised learning</strong></p>
 
 <a id="lesson-10-step-1"></a>
 
@@ -105,6 +110,8 @@ Choose a task with a clear prediction cutoff. State the target, units, fitting p
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Use supervised learning when inputs and independently observed targets can be paired. Test the rule on later examples.
 
 A decision is due before the call.
@@ -113,7 +120,7 @@ Each training fold learns its own median, scaling, channel mapping and model. Al
 
 <a id="lesson-10-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 10 / Steps 4–5 · Supervised learning</strong></p>
+<p class="lesson-band"><strong>Chapter 10 / Steps 4–5 · Work it out · Explain what a supervised model can predict when equal inputs have different observed answers</strong></p>
 
 <a id="lesson-10-step-4"></a>
 
@@ -138,6 +145,10 @@ Both outcomes occur for the same two email features. A candidate that memorizes 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two callers have identical visible details and opposite outcomes. Use this case to explain what a supervised model can predict when equal inputs have different observed answers.
+
+**Worked reasoning.** A deterministic scorer sees the same inputs twice. It can estimate a chance while lacking evidence to distinguish the individuals.
+
 **Work it through on paper.** The two records supply the same inputs and two observed outcomes. A deterministic rule using those inputs must give both the same prediction. Test how well its probabilities work across many later opportunities.
 
 **Manual calculation or check.** Partition the first 48 customers into three held-out groups of 16. In each round fit on 32 customers (64 calls), score the other 32 calls, and pool the 96 held-out predictions. Smaller mean squared probability error is better.
@@ -156,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 10 / Steps 6–7 · How would you decide which call prediction rule to trust for a new customer?</strong></p>
+<p class="lesson-band"><strong>Chapter 10 / Steps 6–7 · Model and app · How would you decide which call prediction rule to trust for a new customer?</strong></p>
 
 <a id="lesson-10-step-6"></a>
 
@@ -209,7 +220,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-10)
 
-**Continue.** [10.1 · Regression baseline](01-baselines/README.md#regression-baseline). The constant predictor learns only the training subscription rate. A complicated model must earn its place against that number.
+**You’re ready to continue when you can explain what a supervised model can predict when equal inputs have different observed answers** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.1 · Baselines](01-baselines/README.md#regression-baseline). There you will compute a constant regression baseline and use it as a comparison.
 
 <!-- learning-navigation: start 10 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 30.4.2; role: section -->
 # Fashion-MNIST
+
+**By the end of this unit, you can match a predicted class index to the model’s own label vocabulary.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.4 Image Datasets](README.md#image-datasets) → 30.4.2 Fashion-MNIST
+
+**Build on the parent lesson.** [30.4 · Image Datasets](README.md#image-datasets) introduces how to split image examples by original source before augmenting them.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Fashion-MNIST](#lesson-30-4-2-part-1) · [2. Fashion-MNIST](#lesson-30-4-2-part-2) · [3. What categorical mapping needs to remain fixed for new examples?](#lesson-30-4-2-part-3) · [Practice and answers](#lesson-30-4-2-practice)
+[1. Fashion-MNIST](#lesson-30-4-2-part-1) · [2. Work it out · Match a predicted class index to the model’s own label vocabulary](#lesson-30-4-2-part-2) · [3. Model and app · What categorical mapping needs to remain fixed for new examples?](#lesson-30-4-2-part-3) · [Practice and answers](#lesson-30-4-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-4-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.4.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.4.2 / Steps 1–3 · Fashion-MNIST</strong></p>
 
 <a id="lesson-30-4-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which clothing classes are confused?
+Index zero can mean a digit in one dataset and an item of clothing in another. Which clothing classes are confused?
 
-Fashion classes name distinct items. In the worked program, start with <code>row</code> at <code>[8, 2, 0]</code>. Follow that value to the result in step 5.
+Fashion classes name distinct items.
 
 <a id="lesson-30-4-2-step-2"></a>
 
@@ -55,11 +62,13 @@ Fashion-MNIST uses clothing labels with the same 28 by 28 grayscale representati
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use the clothing dataset to test how changing label semantics affects a superficially identical image interface.
 
 <a id="lesson-30-4-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.4.2 / Steps 4–5 · Fashion-MNIST</strong></p>
+<p class="lesson-band"><strong>Section 30.4.2 / Steps 4–5 · Work it out · Match a predicted class index to the model’s own label vocabulary</strong></p>
 
 <a id="lesson-30-4-2-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. Here the true class is column zero. Exami
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Index zero can mean a digit in one dataset and an item of clothing in another. Use this case to match a predicted class index to the model’s own label vocabulary.
+
+**Worked reasoning.** Read the saved label map before displaying a name.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.4.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>row</code> | <code>[8, 2, 0]</code> |
 | Terminal · final line | <code>0.8</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-4-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.4.2 / Steps 6–7 · What categorical mapping needs to remain fixed for new examples?</strong></p>
+<p class="lesson-band"><strong>Section 30.4.2 / Steps 6–7 · Model and app · What categorical mapping needs to remain fixed for new examples?</strong></p>
 
 <a id="lesson-30-4-2-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-4-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -201,7 +220,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-4-2)
 
-**Continue.** [30.5 · Unsupervised Learning Datasets](../05-unsupervised-learning-datasets/README.md#unsupervised-learning-datasets). Begin unsupervised work by hiding the target. Then describe exactly what distances or similarities between observations mean.
+**You’re ready to continue when you can match a predicted class index to the model’s own label vocabulary** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.5 · Unsupervised Learning Datasets](../05-unsupervised-learning-datasets/README.md#unsupervised-learning-datasets). There you will evaluate an unlabeled grouping without inventing target labels.
 
 <!-- learning-navigation: start 30.4.2 bottom -->
 

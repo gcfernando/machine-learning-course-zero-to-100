@@ -1,16 +1,23 @@
 <!-- node-id: 8.3.1; role: section -->
 # Declare bin edges and boundary inclusion
+
+**By the end of this unit, you can assign a count to a bin using its stated endpoint convention.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.3 Feature Construction](README.md#build-a-feature-that-exists-at-prediction-time) → 8.3.1 Binning (Discretization)
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.3 · Feature Construction](README.md#build-a-feature-that-exists-at-prediction-time) introduces how to construct a derived input using only information available before contact.
+
+**Before you start.** A feature is an input to a model. A transformation expresses that input in a form the model can use. [Revisit 7 · Data Cleaning and Preprocessing](../../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Declare bin edges and boundary inclusion](#lesson-8-3-1-part-1) · [2. Declare bin edges and boundary inclusion](#lesson-8-3-1-part-2) · [3. Under bins [0,3) and [3,6), which bin receives three contacts?](#lesson-8-3-1-part-3) · [Practice and answers](#lesson-8-3-1-practice)
+[1. Declare bin edges and boundary inclusion](#lesson-8-3-1-part-1) · [2. Work it out · Assign a count to a bin using its stated endpoint convention](#lesson-8-3-1-part-2) · [3. Model and app · Under bins [0,3) and [3,6), which bin receives three contacts?](#lesson-8-3-1-part-3) · [Practice and answers](#lesson-8-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.3.1 / Steps 1–3 · Declare bin edges and boundary inclusion</strong></p>
 
 <a id="lesson-8-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which bin contains age twelve?
+In a bin from zero inclusive to two exclusive, 1 belongs and 2 does not. Which bin contains age twelve?
 
-Define interval edges and tell the learner where an exact boundary value goes. In the worked program, start with <code>query</code> at <code>12</code>. Follow that value to the result in step 5.
+Define interval edges and tell the learner where an exact boundary value goes.
 
 <a id="lesson-8-3-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Equal-width bins divide the numerical range. Equal-frequency bins use fitted qua
 
 ## 3. When and where to use it
 
+**Choose the situation.** Transform information that exists at prediction time. If the raw observation is unavailable or invalid, address that before choosing a numerical representation.
+
 Use bins for a deliberately coarse representation. Declare inclusion rules and handling outside the fitted range.
 
 <a id="lesson-8-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 8.3.1 / Steps 4–5 · Declare bin edges and boundary inclusion</strong></p>
+<p class="lesson-band"><strong>Section 8.3.1 / Steps 4–5 · Work it out · Assign a count to a bin using its stated endpoint convention</strong></p>
 
 <a id="lesson-8-3-1-step-4"></a>
 
@@ -88,12 +97,20 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** In a bin from zero inclusive to two exclusive, 1 belongs and 2 does not. Use this case to assign a count to a bin using its stated endpoint convention.
+
+**Worked reasoning.** Write the boundary rule before assigning counts.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>query</code> | <code>12</code> |
 | Terminal · final line | <code>Child</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.3.1 / Steps 6–7 · Under bins [0,3) and [3,6), which bin receives three contacts?</strong></p>
+<p class="lesson-band"><strong>Section 8.3.1 / Steps 6–7 · Model and app · Under bins [0,3) and [3,6), which bin receives three contacts?</strong></p>
 
 <a id="lesson-8-3-1-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-3-1)
 
-**Continue.** [8.3.2 · Inspect polynomial terms and interactions](02-inspect-polynomial-terms-and-interactions.md#inspect-polynomial-terms-and-interactions). Interaction terms can express different slopes across channels at the cost of more fitted terms.
+**You’re ready to continue when you can assign a count to a bin using its stated endpoint convention** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.3.2 · Polynomial Features (Feature Expansion)](02-inspect-polynomial-terms-and-interactions.md#inspect-polynomial-terms-and-interactions). There you will construct a squared count and a count-by-channel interaction.
 
 <!-- learning-navigation: start 8.3.1 bottom -->
 

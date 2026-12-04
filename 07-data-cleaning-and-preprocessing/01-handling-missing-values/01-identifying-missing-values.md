@@ -1,14 +1,21 @@
 <!-- node-id: 7.1.1; role: section -->
 # Which tokens carry missing information?
+
+**By the end of this unit, you can identify a missing observation without accidentally marking valid zeros as missing.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.1 Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) → 7.1.1 Identifying Missing Values
+
+**Build on the parent lesson.** [7.1 · Handling Missing Values](README.md#was-the-shelf-empty-or-unmeasured) introduces how to preserve the distinction between an unknown count and a measured zero.
+
+**Before you start.** A missing observation has no recorded value. Filling it supplies a substitute, and the original missing status can still matter. [Revisit 6.2.2 · Data Types, Common Issues, and Preprocessing Techniques](../../06-exploratory-data-analysis-eda/02-understanding-data-types/02-issues-and-preprocessing.md#match-a-data-issue-to-a-checked-action).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Which tokens carry missing information?](#lesson-7-1-1-part-1) · [2. Which tokens carry missing information?](#lesson-7-1-1-part-2) · [3. Is the word “unknown” automatically a numeric missing marker?](#lesson-7-1-1-part-3) · [Practice and answers](#lesson-7-1-1-practice)
+[1. Which tokens carry missing information?](#lesson-7-1-1-part-1) · [2. Work it out · Identify a missing observation without accidentally marking valid zeros as missing](#lesson-7-1-1-part-2) · [3. Model and app · Is the word “unknown” automatically a numeric missing marker?](#lesson-7-1-1-part-3) · [Practice and answers](#lesson-7-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-7-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.1.1 / Steps 1–3 · Which tokens carry missing information?</strong></p>
 
 <a id="lesson-7-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-The supplier reserves ?
+Inspect a tiny column containing a blank, 0 and 2. The supplier reserves ?
 
-Declare exactly which source tokens mean missing in each column. In the worked program, start with <code>raw</code> at <code>[&#x27;?&#x27;, &#x27;0&#x27;, &#x27;&#x27;, &#x27;4&#x27;]</code>. Follow that value to the result in step 5.
+Declare exactly which source tokens mean missing in each column.
 
 <a id="lesson-7-1-1-step-2"></a>
 
@@ -55,11 +62,13 @@ and an empty field for unknown quantity. Zero is valid. In a separate region fie
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a missing-value rule when information is absent. If the recorded value is impossible or the event is duplicated, investigate that different problem.
+
 Define the vocabulary of missing tokens with the data owner. Automatic string conversion can erase valid codes.
 
 <a id="lesson-7-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.1.1 / Steps 4–5 · Which tokens carry missing information?</strong></p>
+<p class="lesson-band"><strong>Section 7.1.1 / Steps 4–5 · Work it out · Identify a missing observation without accidentally marking valid zeros as missing</strong></p>
 
 <a id="lesson-7-1-1-step-4"></a>
 
@@ -83,6 +92,12 @@ The first two count cells are empty. A recorded count of one appears on the thir
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Inspect a tiny column containing a blank, 0 and 2. Use this case to identify a missing observation without accidentally marking valid zeros as missing.
+
+**Worked reasoning.** Only the blank lacks a measurement. A test based on truthiness can misclassify zero.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -90,6 +105,8 @@ The first two count cells are empty. A recorded count of one appears on the thir
 | Line 1 · <code>raw</code> | <code>[&#x27;?&#x27;, &#x27;0&#x27;, &#x27;&#x27;, &#x27;4&#x27;]</code> |
 | Line 2 · <code>parsed</code> | <code>[None, 0, None, 4]</code> |
 | Terminal · final line | <code>2</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.1.1 / Steps 6–7 · Is the word “unknown” automatically a numeric missing marker?</strong></p>
+<p class="lesson-band"><strong>Section 7.1.1 / Steps 6–7 · Model and app · Is the word “unknown” automatically a numeric missing marker?</strong></p>
 
 <a id="lesson-7-1-1-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -206,7 +225,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-1-1)
 
-**Continue.** [7.1.2 · Why might values be absent?](02-understanding-missingness-mechanisms.md#why-might-values-be-absent). Examine the generator or collection process before attributing missingness to chance.
+**You’re ready to continue when you can identify a missing observation without accidentally marking valid zeros as missing** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.1.2 · Understanding Missingness Mechanisms](02-understanding-missingness-mechanisms.md#why-might-values-be-absent). There you will explain what observed data can and cannot reveal about why counts are missing.
 
 <!-- learning-navigation: start 7.1.1 bottom -->
 

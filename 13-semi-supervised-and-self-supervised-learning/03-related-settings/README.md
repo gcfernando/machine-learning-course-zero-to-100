@@ -1,5 +1,8 @@
 <!-- node-id: 13.3; role: topic -->
 # Decide which scarce labels to acquire
+
+**By the end of this unit, you can distinguish requesting a label from receiving one.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [13 Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) → 13.3 Related Learning Settings
@@ -14,11 +17,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [13 · Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) introduces how to design a label-scarce experiment while preserving genuine outcomes for evaluation.
+
+**Before you start.** A verified label is an observed answer. A pseudo-label is a guess offered as training information. [Revisit 10 · Supervised Learning](../../10-supervised-learning/README.md#supervised-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Decide which scarce labels to acquire](#lesson-13-3-part-1) · [2. Decide which scarce labels to acquire](#lesson-13-3-part-2) · [3. Why evaluate active label acquisition on an independent sample?](#lesson-13-3-part-3) · [Practice and answers](#lesson-13-3-practice)
+[1. Decide which scarce labels to acquire](#lesson-13-3-part-1) · [2. Work it out · Distinguish requesting a label from receiving one](#lesson-13-3-part-2) · [3. Model and app · Why evaluate active label acquisition on an independent sample?](#lesson-13-3-part-3) · [Practice and answers](#lesson-13-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,15 +50,15 @@
 
 <a id="lesson-13-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 13.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 13.3 / Steps 1–3 · Decide which scarce labels to acquire</strong></p>
 
 <a id="lesson-13-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which uncertainty deserves review?
+Selecting a call for review creates a task. Which uncertainty deserves review?
 
-Choose which unknown labels would teach the model most, then evaluate on an independently labeled sample. In the worked program, start with <code>scores</code> at <code>{&#x27;A&#x27;: 0.9, &#x27;B&#x27;: 0.51, &#x27;C&#x27;: 0.2}</code>. Follow that value to the result in step 5.
+Choose which unknown labels would teach the model most, then evaluate on an independently labeled sample.
 
 <a id="lesson-13-3-step-2"></a>
 
@@ -67,11 +74,13 @@ Weak supervision combines noisy labeling rules with abstentions. Positive-unlabe
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use extra input-only examples when their relationship to the labeled task is defensible. Keep genuine held-out answers for judging the result.
+
 Use active selection when obtaining a real label is costly. Keep selected-but-unobserved cases distinct.
 
 <a id="lesson-13-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 13.3 / Steps 4–5 · Decide which scarce labels to acquire</strong></p>
+<p class="lesson-band"><strong>Topic 13.3 / Steps 4–5 · Work it out · Distinguish requesting a label from receiving one</strong></p>
 
 <a id="lesson-13-3-step-4"></a>
 
@@ -98,6 +107,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Selecting a call for review creates a task. Use this case to distinguish requesting a label from receiving one.
+
+**Worked reasoning.** Until the reviewer supplies a verified answer, keep its label missing.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 13.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -106,6 +121,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>query</code> | <code>&#x27;B&#x27;</code> |
 | Line 4 · <code>known</code> | <code>{&#x27;P1&#x27;: &#x27;positive&#x27;, &#x27;U1&#x27;: &#x27;unlabeled&#x27;}</code> |
 | Terminal · final line | <code>unlabeled</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-13-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 13.3 / Steps 6–7 · Why evaluate active label acquisition on an independent sample?</strong></p>
+<p class="lesson-band"><strong>Topic 13.3 / Steps 6–7 · Model and app · Why evaluate active label acquisition on an independent sample?</strong></p>
 
 <a id="lesson-13-3-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-13-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -226,7 +245,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-13-3)
 
-**Continue.** [13.3.1 · Evaluate before each incremental update](01-evaluate-before-each-incremental-update.md#evaluate-before-each-incremental-update). Make a prediction before incorporating the newly available outcome. Updating first lets the answer influence its own evaluation.
+**You’re ready to continue when you can distinguish requesting a label from receiving one** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [13.3.1 · Online, Incremental and Continual Learning](01-evaluate-before-each-incremental-update.md#evaluate-before-each-incremental-update). There you will evaluate an online prediction before learning from its eventual outcome.
 
 <!-- learning-navigation: start 13.3 bottom -->
 

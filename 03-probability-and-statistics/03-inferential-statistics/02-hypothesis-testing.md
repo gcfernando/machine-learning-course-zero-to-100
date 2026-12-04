@@ -1,14 +1,21 @@
 <!-- node-id: 3.3.2; role: section -->
 # Check how surprising a result is
+
+**By the end of this unit, you can calculate how surprising a small outcome pattern is under a stated hypothesis.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.3 Inferential Statistics](README.md#infer-from-a-sample) → 3.3.2 Hypothesis Testing
+
+**Build on the parent lesson.** [3.3 · Inferential Statistics](README.md#infer-from-a-sample) introduces how to explain what uncertainty remains when a population rate is estimated from a sample.
+
+**Before you start.** An estimate uses a sample to describe an unknown quantity. It would often change if you drew a new sample. [Revisit 3.1 · Probability Theory](../01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check how surprising a result is](#lesson-3-3-2-part-1) · [2. Check how surprising a result is](#lesson-3-3-2-part-2) · [3. Does a difference of two positives between channels prove that channel matters?](#lesson-3-3-2-part-3) · [Practice and answers](#lesson-3-3-2-practice)
+[1. Check how surprising a result is](#lesson-3-3-2-part-1) · [2. Work it out · Calculate how surprising a small outcome pattern is under a stated hypothesis](#lesson-3-3-2-part-2) · [3. Model and app · Does a difference of two positives between channels prove that channel matters?](#lesson-3-3-2-part-3) · [Practice and answers](#lesson-3-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-3-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.3.2 / Steps 1–3 · Check how surprising a result is</strong></p>
 
 <a id="lesson-3-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Does a difference of two positives between channels prove that channel matters?
+Assume independent calls each have a half chance of yes. Does a difference of two positives between channels prove that channel matters?
 
-Set a null hypothesis and choose the randomization unit before computing a surprise probability. In the worked program, start with <code>n</code> at <code>5</code>. Follow that value to the result in step 5.
+Set a null hypothesis and choose the randomization unit before computing a surprise probability.
 
 <a id="lesson-3-3-2-step-2"></a>
 
@@ -55,11 +62,13 @@ Prespecify a one-sided test of whether a packing step tends to help. In five ind
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sampling argument for uncertainty. If a group had no chance to enter the data, collecting representative records may matter more than a narrower interval.
+
 Specify the null model and the surprising event before calculating a tail probability. Repeated customer calls can invalidate an independence assumption.
 
 <a id="lesson-3-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.3.2 / Steps 4–5 · Check how surprising a result is</strong></p>
+<p class="lesson-band"><strong>Section 3.3.2 / Steps 4–5 · Work it out · Calculate how surprising a small outcome pattern is under a stated hypothesis</strong></p>
 
 <a id="lesson-3-3-2-step-4"></a>
 
@@ -80,6 +89,12 @@ The channel groups each contain a subscription and a non-subscription in this sl
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Assume independent calls each have a half chance of yes. Use this case to calculate how surprising a small outcome pattern is under a stated hypothesis.
+
+**Worked reasoning.** Two yes outcomes in two calls have probability one half times one half, or one quarter. The independence assumption matters.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -88,6 +103,8 @@ The channel groups each contain a subscription and a non-subscription in this sl
 | Line 3 · <code>improvements</code> | <code>5</code> |
 | Line 4 · <code>p</code> | <code>0.03125</code> |
 | Terminal · final line | <code>0.03125</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.3.2 / Steps 6–7 · Does a difference of two positives between channels prove that channel matters?</strong></p>
+<p class="lesson-band"><strong>Section 3.3.2 / Steps 6–7 · Model and app · Does a difference of two positives between channels prove that channel matters?</strong></p>
 
 <a id="lesson-3-3-2-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -208,7 +227,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-3-2)
 
-**Continue.** [3.3.3 · Measure benefit and a guardrail](03-experimentation-and-a-b-testing.md#measure-benefit-and-a-guardrail). Use a benefit measure together with a cost limit when evaluating a policy for contacting people.
+**You’re ready to continue when you can calculate how surprising a small outcome pattern is under a stated hypothesis** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.3.3 · Experimentation and A/B Testing](03-experimentation-and-a-b-testing.md#measure-benefit-and-a-guardrail). There you will specify both a benefit and a possible harm before comparing two contact policies.
 
 <!-- learning-navigation: start 3.3.2 bottom -->
 

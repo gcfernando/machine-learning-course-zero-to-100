@@ -1,16 +1,23 @@
 <!-- node-id: 5.2.6; role: section -->
 # Build a dataset as it existed at prediction time
+
+**By the end of this unit, you can reconstruct which values were available at a historical prediction time.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.2 Data Collection](README.md#collect-data-for-a-declared-observation) → 5.2.6 Build a Point-in-Time Dataset
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.2 · Data Collection](README.md#collect-data-for-a-declared-observation) introduces how to collect one row per opportunity with enough information to trace its source.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Build a dataset as it existed at prediction time](#lesson-5-2-6-part-1) · [2. Build a dataset as it existed at prediction time](#lesson-5-2-6-part-2) · [3. How many training labels were available by January 8?](#lesson-5-2-6-part-3) · [Practice and answers](#lesson-5-2-6-practice)
+[1. Build a dataset as it existed at prediction time](#lesson-5-2-6-part-1) · [2. Work it out · Reconstruct which values were available at a historical prediction time](#lesson-5-2-6-part-2) · [3. Model and app · How many training labels were available by January 8?](#lesson-5-2-6-part-3) · [Practice and answers](#lesson-5-2-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-5-2-6-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.2.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.2.6 / Steps 1–3 · Build a dataset as it existed at prediction time</strong></p>
 
 <a id="lesson-5-2-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which price could a model know on day ten?
+Suppose a correction is published a day after the call. Which price could a model know on day ten?
 
-Reconstruct the table as it was knowable at a historical cutoff before deriving features. In the worked program, start with <code>cutoff</code> at <code>10</code>. Follow that value to the result in step 5.
+Reconstruct the table as it was knowable at a historical cutoff before deriving features.
 
 <a id="lesson-5-2-6-step-2"></a>
 
@@ -59,11 +66,13 @@ Idempotent ingestion recognizes an already processed event ID and payload so a r
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Use an as-of reconstruction for historical training whenever corrections or late arrivals can change what an operator knew.
 
 <a id="lesson-5-2-6-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.2.6 / Steps 4–5 · Build a dataset as it existed at prediction time</strong></p>
+<p class="lesson-band"><strong>Section 5.2.6 / Steps 4–5 · Work it out · Reconstruct which values were available at a historical prediction time</strong></p>
 
 <a id="lesson-5-2-6-step-4"></a>
 
@@ -89,6 +98,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose a correction is published a day after the call. Use this case to reconstruct which values were available at a historical prediction time.
+
+**Worked reasoning.** For a replay of yesterday’s decision, choose the version available yesterday. Keep the correction for later uses.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.2.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>prices</code> | <code>[[&#x27;p1&#x27;, 8, 12, 100], [&#x27;p2&#x27;, 9, 9, 110]]</code> |
 | Line 4 · <code>latest</code> | <code>[&#x27;p2&#x27;, 9, 9, 110]</code> |
 | Terminal · final line | <code>unique ingested 1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -151,7 +168,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-2-6-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.2.6 / Steps 6–7 · How many training labels were available by January 8?</strong></p>
+<p class="lesson-band"><strong>Section 5.2.6 / Steps 6–7 · Model and app · How many training labels were available by January 8?</strong></p>
 
 <a id="lesson-5-2-6-step-6"></a>
 
@@ -194,6 +211,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-2-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -223,7 +242,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-2-6)
 
-**Continue.** [5.2.7 · Audit label validity and acquisition coverage](07-audit-label-validity-and-acquisition-coverage.md#audit-label-validity-and-acquisition-coverage). Track which examples received a usable label and why. Different coverage can distort comparisons.
+**You’re ready to continue when you can reconstruct which values were available at a historical prediction time** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.2.7 · Audit Labels and Annotation Quality](07-audit-label-validity-and-acquisition-coverage.md#audit-label-validity-and-acquisition-coverage). There you will check label quality by examining disagreements against the written rule.
 
 <!-- learning-navigation: start 5.2.6 bottom -->
 

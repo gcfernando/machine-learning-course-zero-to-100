@@ -1,16 +1,23 @@
 <!-- node-id: 4.2; role: topic -->
 # Match the learning setting to the available feedback
+
+**By the end of this unit, you can choose a learning task from the information available in a table.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [4 Machine Learning Fundamentals](../README.md#machine-learning-fundamentals) → 4.2 Learning Paradigms
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule) · [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals)
 
+**Build on the parent lesson.** [4 · Machine Learning Fundamentals](../README.md#machine-learning-fundamentals) introduces how to compare a learned prediction rule against a simple baseline on fresh calls.
+
+**Before you start.** A feature is information available when predicting. A target is the answer the learner will later compare with the prediction. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Match the learning setting to the available feedback](#lesson-4-2-part-1) · [2. Match the learning setting to the available feedback](#lesson-4-2-part-2) · [3. Which feedback does this file provide for supervised learning?](#lesson-4-2-part-3) · [Practice and answers](#lesson-4-2-practice)
+[1. Match the learning setting to the available feedback](#lesson-4-2-part-1) · [2. Work it out · Choose a learning task from the information available in a table](#lesson-4-2-part-2) · [3. Model and app · Which feedback does this file provide for supervised learning?](#lesson-4-2-part-3) · [Practice and answers](#lesson-4-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-4-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 4.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 4.2 / Steps 1–3 · Match the learning setting to the available feedback</strong></p>
 
 <a id="lesson-4-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What feedback can a learner use?
+Cover the subscription column. What feedback can a learner use?
 
-Distinguish learning from recorded answers, learning patterns without answers and learning from action feedback. In the worked program, start with <code>outcomes</code> at <code>[False, True, None, None]</code>. Follow that value to the result in step 5.
+Distinguish learning from recorded answers, learning patterns without answers and learning from action feedback.
 
 <a id="lesson-4-2-step-2"></a>
 
@@ -69,11 +76,13 @@ In the code, None marks an outcome not yet supplied. Two labeled rows can suppor
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use learned rules when past examples can inform future cases. Use a written rule directly for a fixed requirement such as rejecting negative counts.
+
 Use supervised learning with observed outcomes and input-only methods for structure when labels are missing. Keep their evaluation goals distinct.
 
 <a id="lesson-4-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 4.2 / Steps 4–5 · Match the learning setting to the available feedback</strong></p>
+<p class="lesson-band"><strong>Topic 4.2 / Steps 4–5 · Work it out · Choose a learning task from the information available in a table</strong></p>
 
 <a id="lesson-4-2-step-4"></a>
 
@@ -100,6 +109,12 @@ One customer contributes a first and a second opportunity. Hiding an outcome for
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Cover the subscription column. Use this case to choose a learning task from the information available in a table.
+
+**Worked reasoning.** You can still group similar calls using their inputs. Checking a prediction against the actual subscription now requires recovering the covered answer.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 4.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -107,6 +122,8 @@ One customer contributes a first and a second opportunity. Hiding an outcome for
 | Line 1 · <code>outcomes</code> | <code>[False, True, None, None]</code> |
 | Line 4 · <code>words</code> | <code>[&#x27;deliver&#x27;, &#x27;the&#x27;, &#x27;parcel&#x27;]</code> |
 | Terminal · final line | <code>the</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -164,7 +181,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-4-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 4.2 / Steps 6–7 · Which feedback does this file provide for supervised learning?</strong></p>
+<p class="lesson-band"><strong>Topic 4.2 / Steps 6–7 · Model and app · Which feedback does this file provide for supervised learning?</strong></p>
 
 <a id="lesson-4-2-step-6"></a>
 
@@ -207,6 +224,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-4-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -236,7 +255,9 @@ Write one row of the calculation on paper first. Identify its unit, output contr
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-4-2)
 
-**Continue.** [4.3 · Choose what form the prediction must take](../03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take). Match the output type to the user’s question. A probability gives a graded estimate and a threshold supplies an action.
+**You’re ready to continue when you can choose a learning task from the information available in a table** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [4.3 · Supervised Task Types](../03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take). There you will distinguish a predicted chance from the action taken at a cutoff.
 
 <!-- learning-navigation: start 4.2 bottom -->
 

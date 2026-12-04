@@ -1,5 +1,8 @@
 <!-- node-id: 21; role: chapter -->
 # Computer vision from pixels to deployment contracts
+
+**By the end of this unit, you can identify what an image model needs beyond the call form’s two inputs.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -17,11 +20,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Computer vision from pixels to deployment contracts](#lesson-21-part-1) · [2. Computer vision from pixels to deployment contracts](#lesson-21-part-2) · [3. What additional evidence would turn a tabular call record into a vision example?](#lesson-21-part-3) · [Practice and answers](#lesson-21-practice)
+[1. Computer vision from pixels to deployment contracts](#lesson-21-part-1) · [2. Work it out · Identify what an image model needs beyond the call form’s two inputs](#lesson-21-part-2) · [3. Model and app · What additional evidence would turn a tabular call record into a vision example?](#lesson-21-part-3) · [Practice and answers](#lesson-21-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,7 +50,7 @@
 
 <a id="lesson-21-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 21 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 21 / Steps 1–3 · Computer vision from pixels to deployment contracts</strong></p>
 
 <a id="lesson-21-step-1"></a>
 
@@ -85,6 +90,8 @@ Thirteen instructional units have distinct examples,diagrams,code,practical task
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Use vision models for pixel or video observations with labels and units appropriate to the task.
 
 A caller can tell you the channel without giving you a picture.
@@ -93,7 +100,7 @@ Use the worked miniature below when you need the technique's original input type
 
 <a id="lesson-21-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 21 / Steps 4–5 · Computer vision from pixels to deployment contracts</strong></p>
+<p class="lesson-band"><strong>Chapter 21 / Steps 4–5 · Work it out · Identify what an image model needs beyond the call form’s two inputs</strong></p>
 
 <a id="lesson-21-step-4"></a>
 
@@ -111,6 +118,10 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 <a id="lesson-21-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** To classify a photograph you need pixel values and a reference answer for the task. Use this case to identify what an image model needs beyond the call form’s two inputs.
+
+**Worked reasoning.** The existing call form supplies a count and a channel, neither of which holds the picture.
 
 **Work it through on paper.** The color belongs to the interface. The training row contains a category, not a grid of pixel measurements. Use the pixel miniature to practice image operations and retain the channel contract for the call model.
 
@@ -135,7 +146,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 21 / Steps 6–7 · What additional evidence would turn a tabular call record into a vision example?</strong></p>
+<p class="lesson-band"><strong>Chapter 21 / Steps 6–7 · Model and app · What additional evidence would turn a tabular call record into a vision example?</strong></p>
 
 <a id="lesson-21-step-6"></a>
 
@@ -190,7 +201,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-21)
 
-**Continue.** [21.1 · Read pixels and channels before choosing features](01-image-fundamentals/README.md#read-pixels-and-channels-before-choosing-features). An image needs dimensions and pixel values. Reading the word phone from a CSV reveals neither shape nor color.
+**You’re ready to continue when you can identify what an image model needs beyond the call form’s two inputs** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21.1 · Image Fundamentals](01-image-fundamentals/README.md#read-pixels-and-channels-before-choosing-features). There you will count pixel measurements from height, width and number of channels.
 
 <!-- learning-navigation: start 21 bottom -->
 

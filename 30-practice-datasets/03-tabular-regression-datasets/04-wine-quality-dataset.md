@@ -1,14 +1,21 @@
 <!-- node-id: 30.3.4; role: section -->
 # Wine Quality Dataset
+
+**By the end of this unit, you can use the order of a quality rating when measuring prediction errors.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.3 Tabular Regression Datasets](README.md#tabular-regression-datasets) → 30.3.4 Wine Quality Dataset
+
+**Build on the parent lesson.** [30.3 · Tabular Regression Datasets](README.md#tabular-regression-datasets) introduces how to interpret a numerical prediction error in the target’s units.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Wine Quality Dataset](#lesson-30-3-4-part-1) · [2. Wine Quality Dataset](#lesson-30-3-4-part-2) · [3. What information does an ordered quality rating carry beyond a binary flag?](#lesson-30-3-4-part-3) · [Practice and answers](#lesson-30-3-4-practice)
+[1. Wine Quality Dataset](#lesson-30-3-4-part-1) · [2. Work it out · Use the order of a quality rating when measuring prediction errors](#lesson-30-3-4-part-2) · [3. Model and app · What information does an ordered quality rating carry beyond a binary flag?](#lesson-30-3-4-part-3) · [Practice and answers](#lesson-30-3-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-3-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.3.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.3.4 / Steps 1–3 · Wine Quality Dataset</strong></p>
 
 <a id="lesson-30-3-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does a one-point wine quality error mean?
+Missing a rating of five by one level differs from missing it by four. What does a one-point wine quality error mean?
 
-A quality rating has ordered levels. In the worked program, start with <code>scores</code> at <code>[6, 7]</code>. Follow that value to the result in step 5.
+A quality rating has ordered levels.
 
 <a id="lesson-30-3-4-step-2"></a>
 
@@ -55,11 +62,13 @@ Wine Quality labels are sensory scores on an ordered scale. A prediction of six 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use an ordinal or continuous treatment of a rating only with an explicit interpretation of rating distances.
 
 <a id="lesson-30-3-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.3.4 / Steps 4–5 · Wine Quality Dataset</strong></p>
+<p class="lesson-band"><strong>Section 30.3.4 / Steps 4–5 · Work it out · Use the order of a quality rating when measuring prediction errors</strong></p>
 
 <a id="lesson-30-3-4-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. If styles differ by group, preserve style
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Missing a rating of five by one level differs from missing it by four. Use this case to use the order of a quality rating when measuring prediction errors.
+
+**Worked reasoning.** A distance in rating levels preserves information lost in a simple correct-or-incorrect count.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.3.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -94,6 +109,8 @@ Follow the input into the calculation. If styles differ by group, preserve style
 | Line 2 · <code>pred</code> | <code>6</code> |
 | Line 2 · <code>target</code> | <code>7</code> |
 | Terminal · final line | <code>1 rating steps</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-3-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.3.4 / Steps 6–7 · What information does an ordered quality rating carry beyond a binary flag?</strong></p>
+<p class="lesson-band"><strong>Section 30.3.4 / Steps 6–7 · Model and app · What information does an ordered quality rating carry beyond a binary flag?</strong></p>
 
 <a id="lesson-30-3-4-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-3-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-3-4)
 
-**Continue.** [30.4 · Image Datasets](../04-image-datasets/README.md#image-datasets). An image record must point to pixels and a label. A call record supplies fields rather than an image array.
+**You’re ready to continue when you can use the order of a quality rating when measuring prediction errors** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.4 · Image Datasets](../04-image-datasets/README.md#image-datasets). There you will split image examples by original source before augmenting them.
 
 <!-- learning-navigation: start 30.3.4 bottom -->
 

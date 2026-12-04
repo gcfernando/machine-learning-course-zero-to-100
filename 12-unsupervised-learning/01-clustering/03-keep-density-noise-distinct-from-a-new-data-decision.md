@@ -1,16 +1,23 @@
 <!-- node-id: 12.1.3; role: section -->
 # Keep density noise distinct from a new-data decision
+
+**By the end of this unit, you can distinguish a density-based noise label from a serving decision.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.1 Clustering](README.md#look-for-groups-without-outcome-labels) → 12.1.3 Density-Based Clustering
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.1 · Clustering](README.md#look-for-groups-without-outcome-labels) introduces how to group observations using chosen inputs and explain what the grouping means.
+
+**Before you start.** Unsupervised methods use patterns in input fields without a reference answer for every row. Distance depends on how those fields are represented. [Revisit 6.4 · Bivariate and Multivariate Analysis](../../06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Keep density noise distinct from a new-data decision](#lesson-12-1-3-part-1) · [2. Keep density noise distinct from a new-data decision](#lesson-12-1-3-part-2) · [3. Does a training noise label define what to do with a new channel?](#lesson-12-1-3-part-3) · [Practice and answers](#lesson-12-1-3-practice)
+[1. Keep density noise distinct from a new-data decision](#lesson-12-1-3-part-1) · [2. Work it out · Distinguish a density-based noise label from a serving decision](#lesson-12-1-3-part-2) · [3. Model and app · Does a training noise label define what to do with a new channel?](#lesson-12-1-3-part-3) · [Practice and answers](#lesson-12-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.1.3 / Steps 1–3 · Keep density noise distinct from a new-data decision</strong></p>
 
 <a id="lesson-12-1-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which points have enough neighbors?
+A training point has too few close neighbors to join a dense group. Which points have enough neighbors?
 
-An unseen channel needs an explicit serving policy. In the worked program, start with <code>query</code> at <code>0.25</code>. Follow that value to the result in step 5.
+An unseen channel needs an explicit serving policy.
 
 <a id="lesson-12-1-3-step-2"></a>
 
@@ -61,11 +68,13 @@ Density clusters can have curved shapes, but a single global eps can miss varyin
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use such methods to describe or flag patterns. If your claim is about subscribers, evaluate it separately against recorded subscription outcomes.
+
 Use density clustering for irregular groups and sparse regions. Define a separate policy for new requests if needed.
 
 <a id="lesson-12-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.1.3 / Steps 4–5 · Keep density noise distinct from a new-data decision</strong></p>
+<p class="lesson-band"><strong>Section 12.1.3 / Steps 4–5 · Work it out · Distinguish a density-based noise label from a serving decision</strong></p>
 
 <a id="lesson-12-1-3-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A training point has too few close neighbors to join a dense group. Use this case to distinguish a density-based noise label from a serving decision.
+
+**Worked reasoning.** This labels its position in that fit. Handling a new browser input still needs a defined rule.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 2 · <code>query</code> | <code>0.25</code> |
 | Line 3 · <code>points</code> | <code>[[0], [0.1], [0.2], [3], [3.1], [3.2], [9]]</code> |
 | Terminal · final line | <code>noise 1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.1.3 / Steps 6–7 · Does a training noise label define what to do with a new channel?</strong></p>
+<p class="lesson-band"><strong>Section 12.1.3 / Steps 6–7 · Model and app · Does a training noise label define what to do with a new channel?</strong></p>
 
 <a id="lesson-12-1-3-step-6"></a>
 
@@ -193,6 +210,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-12-1-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -222,7 +241,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-1-3)
 
-**Continue.** [12.1.4 · Read soft assignments from a mixture](04-read-soft-assignments-from-a-mixture.md#read-soft-assignments-from-a-mixture). A mixture component probability describes membership in a fitted group. Its denominator differs from the subscription probability in the browser.
+**You’re ready to continue when you can distinguish a density-based noise label from a serving decision** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.1.4 · Probabilistic Clustering](04-read-soft-assignments-from-a-mixture.md#read-soft-assignments-from-a-mixture). There you will interpret the component weights assigned by a mixture model.
 
 <!-- learning-navigation: start 12.1.3 bottom -->
 

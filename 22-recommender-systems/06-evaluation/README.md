@@ -1,5 +1,8 @@
 <!-- node-id: 22.6; role: topic -->
 # Read a ranking metric with its denominator
+
+**By the end of this unit, you can calculate precision and recall at a declared recommendation cutoff.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [22 Recommender Systems](../README.md#recommender-systems) → 22.6 Evaluation
@@ -12,11 +15,15 @@
 
 **Before you begin.** [9.3.2 · Respect group and time structure](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure) · [15.1.1 · Confusion-Matrix-Based Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics) · [18.5.2 · Mask future positions before attention](../../18-deep-learning/05-sequence-models/02-mask-future-positions-before-attention.md#mask-future-positions-before-attention)
 
+**Build on the parent lesson.** [22 · Recommender Systems](../README.md#recommender-systems) introduces how to distinguish no recorded interaction from a recorded rejection.
+
+**Before you start.** Exposure means the user had an opportunity to see an item. A recommendation ranks or selects items for such opportunities. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read a ranking metric with its denominator](#lesson-22-6-part-1) · [2. Read a ranking metric with its denominator](#lesson-22-6-part-2) · [3. What reference information would make a ranking score meaningful?](#lesson-22-6-part-3) · [Practice and answers](#lesson-22-6-practice)
+[1. Read a ranking metric with its denominator](#lesson-22-6-part-1) · [2. Work it out · Calculate precision and recall at a declared recommendation cutoff](#lesson-22-6-part-2) · [3. Model and app · What reference information would make a ranking score meaningful?](#lesson-22-6-part-3) · [Practice and answers](#lesson-22-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-22-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 22.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 22.6 / Steps 1–3 · Read a ranking metric with its denominator</strong></p>
 
 <a id="lesson-22-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What reference information would make a ranking score meaningful?
+Three of four displayed items are relevant and six relevant items exist. What reference information would make a ranking score meaningful?
 
-A ranking metric needs a candidate set and relevance judgments. In the worked program, start with <code>relevance</code> at <code>[0, 1, 1]</code>. Follow that value to the result in step 5.
+A ranking metric needs a candidate set and relevance judgments.
 
 <a id="lesson-22-6-step-2"></a>
 
@@ -65,11 +72,13 @@ Precision@k counts relevant items among k returned slots, while Recall@k divides
 
 ## 3. When and where to use it
 
+**Choose the situation.** Evaluate recommendations against what was available and shown. A missing interaction alone cannot establish dislike.
+
 State the cutoff and denominator when scoring ranked output.
 
 <a id="lesson-22-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 22.6 / Steps 4–5 · Read a ranking metric with its denominator</strong></p>
+<p class="lesson-band"><strong>Topic 22.6 / Steps 4–5 · Work it out · Calculate precision and recall at a declared recommendation cutoff</strong></p>
 
 <a id="lesson-22-6-step-4"></a>
 
@@ -99,6 +108,12 @@ Read the printed quantities with the denominator and candidate set stated above.
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Three of four displayed items are relevant and six relevant items exist. Use this case to calculate precision and recall at a declared recommendation cutoff.
+
+**Worked reasoning.** Precision at four is three fourths. Recall at four is three sixths.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 22.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -107,6 +122,8 @@ Read the printed quantities with the denominator and candidate set stated above.
 | Line 3 · <code>k</code> | <code>2</code> |
 | Line 9 · <code>values</code> | <code>[0.5, 0.5, 0.5, 0.386853]</code> |
 | Terminal · final line | <code>[0.5, 0.5, 0.5, 0.386853]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -158,7 +175,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-22-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 22.6 / Steps 6–7 · What reference information would make a ranking score meaningful?</strong></p>
+<p class="lesson-band"><strong>Topic 22.6 / Steps 6–7 · Model and app · What reference information would make a ranking score meaningful?</strong></p>
 
 <a id="lesson-22-6-step-6"></a>
 
@@ -201,6 +218,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-22-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -233,7 +252,9 @@ You are ready when your result agrees and your interpretation respects the candi
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-22-6)
 
-**Continue.** [22.6.1 · Audit an exposure-aware popularity policy](01-audit-an-exposure-aware-popularity-policy.md#audit-an-exposure-aware-popularity-policy). Count exposure to each channel before treating raw subscription totals as a popularity policy's performance.
+**You’re ready to continue when you can calculate precision and recall at a declared recommendation cutoff** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [22.6.1 · Evaluate an Exposure-Aware Ranking Policy](01-audit-an-exposure-aware-popularity-policy.md#audit-an-exposure-aware-popularity-policy). There you will compare item popularity using both clicks and exposure.
 
 <!-- learning-navigation: start 22.6 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 15.6.4; role: section -->
 # Compare Paired Results and Practical Effects
+
+**By the end of this unit, you can calculate a paired loss difference and interpret its sign.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.6 Model Selection and Comparison](README.md#model-selection-and-comparison) → 15.6.4 Compare Paired Results and Practical Effects
+
+**Build on the parent lesson.** [15.6 · Model Selection and Comparison](README.md#model-selection-and-comparison) introduces how to declare an evaluation rule for choosing between competing models.
+
+**Before you start.** A score is a numerical prediction. A threshold turns it into an action. A metric summarizes a specified kind of success or error. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare Paired Results and Practical Effects](#lesson-15-6-4-part-1) · [2. Compare Paired Results and Practical Effects](#lesson-15-6-4-part-2) · [3. Which two effects should a paired score-and-policy comparison report?](#lesson-15-6-4-part-3) · [Practice and answers](#lesson-15-6-4-practice)
+[1. Compare Paired Results and Practical Effects](#lesson-15-6-4-part-1) · [2. Work it out · Calculate a paired loss difference and interpret its sign](#lesson-15-6-4-part-2) · [3. Model and app · Which two effects should a paired score-and-policy comparison report?](#lesson-15-6-4-part-3) · [Practice and answers](#lesson-15-6-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-6-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.6.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.6.4 / Steps 1–3 · Compare Paired Results and Practical Effects</strong></p>
 
 <a id="lesson-15-6-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Is a measured improvement large enough to matter?
+If candidate and baseline losses are 0.10 and 0.14 on one call, candidate minus baseline is −0.04. Is a measured improvement large enough to matter?
 
-Compare both methods on the very same calls. In the worked program, start with <code>saved</code> at <code>[1, 3, 2]</code>. Follow that value to the result in step 5.
+Compare both methods on the very same calls.
 
 <a id="lesson-15-6-4-step-2"></a>
 
@@ -55,11 +62,13 @@ A system requires an average saving of two minutes per case. Paired savings of 1
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a metric for the specific probability, decision or user outcome being assessed. A single number rarely measures all three.
+
 Measure practical effect sizes on paired cases alongside statistical uncertainty.
 
 <a id="lesson-15-6-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.6.4 / Steps 4–5 · Compare Paired Results and Practical Effects</strong></p>
+<p class="lesson-band"><strong>Section 15.6.4 / Steps 4–5 · Work it out · Calculate a paired loss difference and interpret its sign</strong></p>
 
 <a id="lesson-15-6-4-step-4"></a>
 
@@ -85,12 +94,20 @@ Follow the input into the calculation. The threshold is a practical decision rul
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If candidate and baseline losses are 0.10 and 0.14 on one call, candidate minus baseline is −0.04. Use this case to calculate a paired loss difference and interpret its sign.
+
+**Worked reasoning.** A negative difference favors the candidate when lower loss is better.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.6.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>saved</code> | <code>[1, 3, 2]</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -126,7 +143,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-6-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.6.4 / Steps 6–7 · Which two effects should a paired score-and-policy comparison report?</strong></p>
+<p class="lesson-band"><strong>Section 15.6.4 / Steps 6–7 · Model and app · Which two effects should a paired score-and-policy comparison report?</strong></p>
 
 <a id="lesson-15-6-4-step-6"></a>
 
@@ -169,6 +186,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-6-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-6-4)
 
-**Continue.** [15.7 · Robustness and Reliability Testing](../07-robustness-and-reliability-testing/README.md#robustness-and-reliability-testing). Use deliberately malformed requests to check reliability separately from scoring clean held-out events.
+**You’re ready to continue when you can calculate a paired loss difference and interpret its sign** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.7 · Robustness and Reliability Testing](../07-robustness-and-reliability-testing/README.md#robustness-and-reliability-testing). There you will design separate probes for an unfamiliar valid value and an invalid value.
 
 <!-- learning-navigation: start 15.6.4 bottom -->
 

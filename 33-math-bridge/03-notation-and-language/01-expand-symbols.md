@@ -1,16 +1,23 @@
 <!-- node-id: 33.3.1; role: section -->
 # Read symbols and expand compact expressions
+
+**By the end of this unit, you can compute a mean by identifying the numerator and denominator separately.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.3 Notation and Mathematical Language](README.md#read-a-compact-calculation) → 33.3.1 Read Symbols and Expand Compact Expressions
 
 **Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → [33.3 · Read a compact calculation](README.md#read-a-compact-calculation) → 33.3.1 · Read Symbols and Expand Compact Expressions. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [33.3 · Notation and Mathematical Language](README.md#read-a-compact-calculation) introduces how to expand a compact sum into the individual outcomes it counts.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read symbols and expand compact expressions](#lesson-33-3-1-part-1) · [2. Work through the example](#lesson-33-3-1-part-2) · [3. Follow the prediction to the client](#lesson-33-3-1-part-3) · [Practice and answers](#lesson-33-3-1-practice)
+[1. Read symbols and expand compact expressions](#lesson-33-3-1-part-1) · [2. Work it out · Compute a mean by identifying the numerator and denominator separately](#lesson-33-3-1-part-2) · [3. From the saved model to the browser](#lesson-33-3-1-part-3) · [Practice and answers](#lesson-33-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-33-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 33.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 33.3.1 / Steps 1–3 · Read symbols and expand compact expressions</strong></p>
 
 <a id="lesson-33-3-1-step-1"></a>
 
@@ -53,11 +60,13 @@ You see a large Greek letter next to a list of outcomes. Imagine it as an instru
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use a mean for a per-event summary. Use a sum for a total. A weighted mean would answer a different question if some calls had more influence. State how missing outcomes are handled before fixing n.
 
 <a id="lesson-33-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 33.3.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 33.3.1 / Steps 4–5 · Work it out · Compute a mean by identifying the numerator and denominator separately</strong></p>
 
 <a id="lesson-33-3-1-step-4"></a>
 
@@ -75,6 +84,10 @@ The first call has an unknown feature but a known outcome. It still belongs in t
 <a id="lesson-33-3-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** For illustrative outcomes 1, 0 and 1, add to get two positives. Use this case to compute a mean by identifying the numerator and denominator separately.
+
+**Worked reasoning.** Divide by the three observed opportunities to get a positive share of two thirds.
 
 Set n to 4, expand the numerator as 1 + 0 + 0 + 1 and divide 2 by 4, giving 0.5. The program uses `sum(labels) / len(labels)` so that the denominator follows the actual included list.
 
@@ -148,6 +161,8 @@ Import makes Python's supplied math tools available. The list stores the values 
 
 **Exponents.** An exponent counts repeated multiplication for a positive whole-number power. Two to the third power is 2 × 2 × 2 = 8. In Python write `2**3`. The caret is a different operator.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -155,9 +170,11 @@ Import makes Python's supplied math tools available. The list stores the values 
 | Line 2 · <code>values</code> | <code>[2, 3, 4]</code> |
 | Terminal · final line | <code>[4]</code> |
 
+</details>
+
 <a id="lesson-33-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 33.3.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 33.3.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-3-1-step-6"></a>
 
@@ -185,6 +202,8 @@ The backend sends a single probability for a request. To compute a mean error yo
 
 <a id="quiz-33-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Change the explicit additions and multiplications along with the list. Ask which
 
 [Research record](../../docs/math-language-sources.md)
 
-Continue to [33.4 · Use angles and complex coordinates](../04-trigonometry-complex/README.md#use-angles-and-complex-coordinates).
+**You’re ready to continue when you can compute a mean by identifying the numerator and denominator separately** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.4 · Trigonometry and Complex Numbers](../04-trigonometry-complex/README.md#use-angles-and-complex-coordinates). There you will represent a repeating weekly position with a pair of circle coordinates.
 
 <!-- learning-navigation: start 33.3.1 bottom -->
 

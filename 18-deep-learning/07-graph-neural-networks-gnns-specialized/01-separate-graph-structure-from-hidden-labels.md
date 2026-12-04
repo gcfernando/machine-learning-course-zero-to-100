@@ -1,16 +1,23 @@
 <!-- node-id: 18.7.1; role: section -->
 # Separate graph structure from hidden labels
+
+**By the end of this unit, you can check graph edges as well as node fields for leaked target information.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → [18.7 Graph Neural Networks (GNNs) (Specialized)](README.md#aggregate-a-declared-neighborhood) → 18.7.1 Validate Message Passing and Graph Splits
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18.7 · Graph Neural Networks (GNNs) (Specialized)](README.md#aggregate-a-declared-neighborhood) introduces how to select graph neighbors available at the time of a prediction.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Separate graph structure from hidden labels](#lesson-18-7-1-part-1) · [2. Separate graph structure from hidden labels](#lesson-18-7-1-part-2) · [3. How can a graph accidentally move held-out information into training?](#lesson-18-7-1-part-3) · [Practice and answers](#lesson-18-7-1-practice)
+[1. Separate graph structure from hidden labels](#lesson-18-7-1-part-1) · [2. Work it out · Check graph edges as well as node fields for leaked target information](#lesson-18-7-1-part-2) · [3. Model and app · How can a graph accidentally move held-out information into training?](#lesson-18-7-1-part-3) · [Practice and answers](#lesson-18-7-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-7-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 18.7.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 18.7.1 / Steps 1–3 · Separate graph structure from hidden labels</strong></p>
 
 <a id="lesson-18-7-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How can a graph accidentally move held-out information into training?
+An edge created because two calls later subscribed reveals outcome information even when their label fields are hidden. How can a graph accidentally move held-out information into training?
 
-Edges between training and held-out customers can transfer label information. In the worked program, start with <code>adjacency</code> at <code>[[0, 1, 0], [1, 0, 1], [0, 1, 0]]</code>. Follow that value to the result in step 5.
+Edges between training and held-out customers can transfer label information.
 
 <a id="lesson-18-7-1-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 An adjacency matrix records edge weights; a combinatorial Laplacian is degree minus adjacency. Homophily associates nearby labels or attributes, while heterophily can violate a neighbor-similarity assumption. Repeated averaging can oversmooth distinct nodes. Sampling changes which neighborhoods and normalization are seen. A transductive protocol may expose unlabeled test-node features and edges under its rules. An inductive new-node evaluation must exclude prohibited future nodes, edges and labels from fitting.
 
@@ -59,11 +66,13 @@ An adjacency matrix records edge weights; a combinatorial Laplacian is degree mi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Audit how edges are constructed even when outcome columns are excluded from node inputs.
 
 <a id="lesson-18-7-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 18.7.1 / Steps 4–5 · Separate graph structure from hidden labels</strong></p>
+<p class="lesson-band"><strong>Section 18.7.1 / Steps 4–5 · Work it out · Check graph edges as well as node fields for leaked target information</strong></p>
 
 <a id="lesson-18-7-1-step-4"></a>
 
@@ -89,6 +98,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An edge created because two calls later subscribed reveals outcome information even when their label fields are hidden. Use this case to check graph edges as well as node fields for leaked target information.
+
+**Worked reasoning.** Trace how and when every edge was created.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.7.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 4 · <code>degree</code> | <code>[[1, 0, 0], [0, 2, 0], [0, 0, 1]]</code> |
 | Line 10 · <code>values</code> | <code>[1, 2, 1]</code> |
 | Terminal · final line | <code>[1.0, 2.0, 1.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-7-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 18.7.1 / Steps 6–7 · How can a graph accidentally move held-out information into training?</strong></p>
+<p class="lesson-band"><strong>Section 18.7.1 / Steps 6–7 · Model and app · How can a graph accidentally move held-out information into training?</strong></p>
 
 <a id="lesson-18-7-1-step-6"></a>
 
@@ -188,6 +205,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-7-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -216,7 +235,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-7-1)
 
-**Continue.** [18.8 · Freeze a feature extractor deliberately](../08-transfer-learning-and-fine-tuning/README.md#freeze-a-feature-extractor-deliberately). A frozen extractor still has a training history. Check which customers influenced its parameters before fitting a classifier on its outputs.
+**You’re ready to continue when you can check graph edges as well as node fields for leaked target information** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.8 · Transfer Learning and Fine-Tuning](../08-transfer-learning-and-fine-tuning/README.md#freeze-a-feature-extractor-deliberately). There you will verify which parameters may change during transfer learning.
 
 <!-- learning-navigation: start 18.7.1 bottom -->
 

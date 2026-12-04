@@ -1,14 +1,21 @@
 <!-- node-id: 24.4.2; role: section -->
 # Policy-Based Methods (Policy Optimization)
+
+**By the end of this unit, you can predict the direction of a simple policy update after an unexpectedly good return.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → [24.4 Model-Free Methods](README.md#model-free-methods) → 24.4.2 Policy-Based Methods (Policy Optimization)
+
+**Build on the parent lesson.** [24.4 · Model-Free Methods](README.md#model-free-methods) introduces how to update an action estimate from an observed transition.
+
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Policy-Based Methods (Policy Optimization)](#lesson-24-4-2-part-1) · [2. Policy-Based Methods (Policy Optimization)](#lesson-24-4-2-part-2) · [3. Which missing field prevents a direct policy-gradient calculation from these logs?](#lesson-24-4-2-part-3) · [Practice and answers](#lesson-24-4-2-practice)
+[1. Policy-Based Methods (Policy Optimization)](#lesson-24-4-2-part-1) · [2. Work it out · Predict the direction of a simple policy update after an unexpectedly good return](#lesson-24-4-2-part-2) · [3. Model and app · Which missing field prevents a direct policy-gradient calculation from these logs?](#lesson-24-4-2-part-3) · [Practice and answers](#lesson-24-4-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-24-4-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 24.4.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 24.4.2 / Steps 1–3 · Policy-Based Methods (Policy Optimization)</strong></p>
 
 <a id="lesson-24-4-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How does a positive advantage affect a sampled action?
+A sampled action earns more than its comparison baseline. How does a positive advantage affect a sampled action?
 
-A policy-gradient estimate needs the probability of the sampled action. In the worked program, start with <code>advantage</code> at <code>2</code>. Follow that value to the result in step 5.
+A policy-gradient estimate needs the probability of the sampled action.
 
 <a id="lesson-24-4-2-step-2"></a>
 
@@ -55,11 +62,13 @@ A binary policy selects action one with probability p. For its logit parameter t
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Optimize a policy directly when its action distribution is the object to learn.
 
 <a id="lesson-24-4-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 24.4.2 / Steps 4–5 · Policy-Based Methods (Policy Optimization)</strong></p>
+<p class="lesson-band"><strong>Section 24.4.2 / Steps 4–5 · Work it out · Predict the direction of a simple policy update after an unexpectedly good return</strong></p>
 
 <a id="lesson-24-4-2-step-4"></a>
 
@@ -89,12 +98,20 @@ Follow the input into the calculation. The update changes a parameter, not the a
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A sampled action earns more than its comparison baseline. Use this case to predict the direction of a simple policy update after an unexpectedly good return.
+
+**Worked reasoning.** In a basic policy-gradient update its positive advantage favors that action in similar states.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 24.4.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>advantage</code> | <code>2</code> |
 | Terminal · final line | <code>1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-4-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 24.4.2 / Steps 6–7 · Which missing field prevents a direct policy-gradient calculation from these logs?</strong></p>
+<p class="lesson-band"><strong>Section 24.4.2 / Steps 6–7 · Model and app · Which missing field prevents a direct policy-gradient calculation from these logs?</strong></p>
 
 <a id="lesson-24-4-2-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-24-4-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-4-2)
 
-**Continue.** [24.4.3 · Actor–Critic Methods](03-actor-critic-methods.md#actorcritic-methods). An actor proposes an action while a critic estimates its return. Probability prediction loss alone cannot train both roles from these observations.
+**You’re ready to continue when you can predict the direction of a simple policy update after an unexpectedly good return** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [24.4.3 · Actor–Critic Methods](03-actor-critic-methods.md#actorcritic-methods). There you will distinguish the actor’s choice from the critic’s assessment.
 
 <!-- learning-navigation: start 24.4.2 bottom -->
 

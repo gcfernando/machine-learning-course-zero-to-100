@@ -1,14 +1,21 @@
 <!-- node-id: 32.3.1; role: section -->
 # Predict with a threshold rule
+
+**By the end of this unit, you can apply a threshold rule at, below and above its cutoff.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [32 Getting Started From Zero](../README.md#getting-started-from-zero) → [32.3 First Prediction Exercise](README.md#choose-an-action-from-an-item-count) → 32.3.1 Predict With a Threshold Rule
+
+**Build on the parent lesson.** [32.3 · First Prediction Exercise](README.md#choose-an-action-from-an-item-count) introduces how to apply one simple decision rule to a value on either side of its boundary.
+
+**Before you start.** A file holds saved information. Its path identifies its folder and name. An editor changes text, and a terminal is a window for typing commands.
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Predict with a threshold rule](#lesson-32-3-1-part-1) · [2. Predict with a threshold rule](#lesson-32-3-1-part-2) · [3. What action follows from a probability of 0.33 and a cutoff of 0.1?](#lesson-32-3-1-part-3) · [Practice and answers](#lesson-32-3-1-practice)
+[1. Predict with a threshold rule](#lesson-32-3-1-part-1) · [2. Work it out · Apply a threshold rule at, below and above its cutoff](#lesson-32-3-1-part-2) · [3. Model and app · What action follows from a probability of 0.33 and a cutoff of 0.1?](#lesson-32-3-1-part-3) · [Practice and answers](#lesson-32-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-32-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 32.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 32.3.1 / Steps 1–3 · Predict with a threshold rule</strong></p>
 
 <a id="lesson-32-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Will a submitted order arrive late?
+A rule says “at least one half.” A chance of 0.49 falls below it, 0.50 meets it and 0.51 exceeds it. Will a submitted order arrive late?
 
-A score of about 0.33 exceeds the project's 0.1 threshold. In the worked program, start with <code>items</code> at <code>4</code>. Follow that value to the result in step 5.
+A score of about 0.33 exceeds the project's 0.1 threshold.
 
 <a id="lesson-32-3-1-step-2"></a>
 
@@ -67,11 +74,13 @@ Predict Yes for three or more items. For D, four is at least three, so the predi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a visible result that you can reproduce. Study the application internals later when you need to explain where its score comes from.
+
 Test values below, at and above a threshold when implementing an action rule.
 
 <a id="lesson-32-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 32.3.1 / Steps 4–5 · Predict with a threshold rule</strong></p>
+<p class="lesson-band"><strong>Section 32.3.1 / Steps 4–5 · Work it out · Apply a threshold rule at, below and above its cutoff</strong></p>
 
 <a id="lesson-32-3-1-step-4"></a>
 
@@ -96,6 +105,12 @@ An email after one prior contact led to two different outcomes in these rows. Pr
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A rule says “at least one half.” A chance of 0.49 falls below it, 0.50 meets it and 0.51 exceeds it. Use this case to apply a threshold rule at, below and above its cutoff.
+
+**Worked reasoning.** Follow the same comparison for the demo’s own cutoff.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 32.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -103,6 +118,8 @@ An email after one prior contact led to two different outcomes in these rows. Pr
 | Line 1 · <code>items</code> | <code>4</code> |
 | Line 2 · <code>prediction</code> | <code>&#x27;No&#x27;</code> |
 | Terminal · final line | <code>Yes</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -155,11 +172,15 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-32-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 32.3.1 / Steps 6–7 · What action follows from a probability of 0.33 and a cutoff of 0.1?</strong></p>
+<p class="lesson-band"><strong>Section 32.3.1 / Steps 6–7 · Model and app · What action follows from a probability of 0.33 and a cutoff of 0.1?</strong></p>
 
 <a id="lesson-32-3-1-step-6"></a>
 
 ## 6. Show how to apply the concept to a model
+
+The saved model supplies a probability. The policy compares that probability with its cutoff. Check below, equal to and above the cutoff without retraining anything.
+
+<details markdown="1"><summary>How the saved training procedure works</summary>
 
 Contact, because 0.33 exceeds 0.1. The probability stays about 33%, whether or not you choose that cutoff.
 
@@ -167,9 +188,15 @@ On the final 96 opportunities the fitted probabilities scored 0.215159 versus 0.
 
 The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
 
+</details>
+
 <a id="lesson-32-3-1-step-7"></a>
 
 ## 7. Show the complete client-application-to-model flow
+
+On the form, choose email and one earlier contact. The browser sends those fields. The server checks them, applies the saved preparation, scores the call and returns a probability. The browser displays 33.0%.
+
+<details markdown="1"><summary>Inspect the request, response and backend files</summary>
 
 Write down the comparison before trying a different threshold by hand.
 
@@ -195,6 +222,10 @@ The backend validates field names, types and units, fills and scales the count, 
     }
 
 The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
+</details>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz 32.3.1
 
@@ -222,7 +253,9 @@ If your result agrees with the answer and you can explain it, continue using the
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-32-3-1)
 
-**Continue.** [32.3.2 · Learn a rule from examples](02-learn-a-rule.md#learn-a-rule-from-examples). A learned rule uses examples to choose its numbers. Compare its final error with a rule that always uses the training fraction.
+**You’re ready to continue when you can apply a threshold rule at, below and above its cutoff** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [32.3.2 · Learn a Rule From Examples](02-learn-a-rule.md#learn-a-rule-from-examples). There you will distinguish using a given rule from learning a rule from examples.
 
 <!-- learning-navigation: start 32.3.1 bottom -->
 

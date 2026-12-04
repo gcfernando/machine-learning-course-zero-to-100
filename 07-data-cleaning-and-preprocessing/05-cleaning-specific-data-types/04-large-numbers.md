@@ -1,14 +1,21 @@
 <!-- node-id: 7.5.4; role: section -->
 # Preserve an integer identifier exactly
+
+**By the end of this unit, you can retain exact identifiers and check precision when reading large numbers.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.5 Cleaning Specific Data Types](README.md#give-each-field-a-contract) → 7.5.4 Large Numbers
+
+**Build on the parent lesson.** [7.5 · Cleaning Specific Data Types](README.md#give-each-field-a-contract) introduces how to write a validation rule appropriate to a field’s data type.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Preserve an integer identifier exactly](#lesson-7-5-4-part-1) · [2. Preserve an integer identifier exactly](#lesson-7-5-4-part-2) · [3. Why carry call IDs as strings from CSV through an audit join?](#lesson-7-5-4-part-3) · [Practice and answers](#lesson-7-5-4-practice)
+[1. Preserve an integer identifier exactly](#lesson-7-5-4-part-1) · [2. Work it out · Retain exact identifiers and check precision when reading large numbers](#lesson-7-5-4-part-2) · [3. Model and app · Why carry call IDs as strings from CSV through an audit join?](#lesson-7-5-4-part-3) · [Practice and answers](#lesson-7-5-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-7-5-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.5.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.5.4 / Steps 1–3 · Preserve an integer identifier exactly</strong></p>
 
 <a id="lesson-7-5-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why carry call IDs as strings from CSV through an audit join?
+Compare the text keys 0005 and 5. Why carry call IDs as strings from CSV through an audit join?
 
-Treat identifiers as exact keys even when they contain digits too large for convenient numeric conversion. In the worked program, start with <code>a</code> at <code>&#x27;9007199254740992&#x27;</code>. Follow that value to the result in step 5.
+Treat identifiers as exact keys even when they contain digits too large for convenient numeric conversion.
 
 <a id="lesson-7-5-4-step-2"></a>
 
@@ -55,11 +62,13 @@ Consecutive large integers can map to the same 64-bit floating-point value. An i
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Keep large identifiers in an exact representation. Floating-point arithmetic is unnecessary for identity.
 
 <a id="lesson-7-5-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.5.4 / Steps 4–5 · Preserve an integer identifier exactly</strong></p>
+<p class="lesson-band"><strong>Section 7.5.4 / Steps 4–5 · Work it out · Retain exact identifiers and check precision when reading large numbers</strong></p>
 
 <a id="lesson-7-5-4-step-4"></a>
 
@@ -78,6 +87,12 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Compare the text keys 0005 and 5. Use this case to retain exact identifiers and check precision when reading large numbers.
+
+**Worked reasoning.** Converting both to numbers merges their representations. Check whether the field is a measurement or an identifier before choosing storage.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.5.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -85,6 +100,8 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 | Line 1 · <code>a</code> | <code>&#x27;9007199254740992&#x27;</code> |
 | Line 2 · <code>b</code> | <code>&#x27;9007199254740993&#x27;</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -131,7 +148,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-5-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.5.4 / Steps 6–7 · Why carry call IDs as strings from CSV through an audit join?</strong></p>
+<p class="lesson-band"><strong>Section 7.5.4 / Steps 6–7 · Model and app · Why carry call IDs as strings from CSV through an audit join?</strong></p>
 
 <a id="lesson-7-5-4-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-5-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-5-4)
 
-**Continue.** [7.5.5 · Check a media asset against its label](05-image-audio-and-video-data.md#check-a-media-asset-against-its-label). For a media task, validate the asset, label and ownership of the example together.
+**You’re ready to continue when you can retain exact identifiers and check precision when reading large numbers** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.5.5 · Image, Audio, and Video Data](05-image-audio-and-video-data.md#check-a-media-asset-against-its-label). There you will identify which media measurements a call row actually supplies.
 
 <!-- learning-navigation: start 7.5.4 bottom -->
 

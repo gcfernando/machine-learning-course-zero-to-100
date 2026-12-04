@@ -1,16 +1,23 @@
 <!-- node-id: 18.3.3; role: section -->
 # Distinguish dropout training and evaluation
+
+**By the end of this unit, you can choose the proper prediction mode for a network trained with dropout.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → [18.3 Training Deep Networks](README.md#observe-loss-under-repeated-updates) → 18.3.3 Regularization in Deep Learning
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18.3 · Training Deep Networks](README.md#observe-loss-under-repeated-updates) introduces how to compare training and held-out losses to judge whether improvement transfers.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Distinguish dropout training and evaluation](#lesson-18-3-3-part-1) · [2. Distinguish dropout training and evaluation](#lesson-18-3-3-part-2) · [3. Which dropout behavior belongs in a deterministic serving path?](#lesson-18-3-3-part-3) · [Practice and answers](#lesson-18-3-3-practice)
+[1. Distinguish dropout training and evaluation](#lesson-18-3-3-part-1) · [2. Work it out · Choose the proper prediction mode for a network trained with dropout](#lesson-18-3-3-part-2) · [3. Model and app · Which dropout behavior belongs in a deterministic serving path?](#lesson-18-3-3-part-3) · [Practice and answers](#lesson-18-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 18.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 18.3.3 / Steps 1–3 · Distinguish dropout training and evaluation</strong></p>
 
 <a id="lesson-18-3-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which dropout behavior belongs in a deterministic serving path?
+Dropout randomly omits units during training. Which dropout behavior belongs in a deterministic serving path?
 
-Random dropout masks belong to the stated training procedure. In the worked program, start with <code>values</code> at <code>[0.962, 1]</code>. Follow that value to the result in step 5.
+Random dropout masks belong to the stated training procedure.
 
 <a id="lesson-18-3-3-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 In inverted dropout, a training activation is kept with probability one minus p and scaled by the reciprocal keep probability. Its expectation matches the unmasked activation under the mask model. Evaluation disables this random masking. Weight decay, augmentation and early stopping constrain training differently. Stochastic depth drops residual branches under its stated scaling rule.
 
@@ -59,11 +66,13 @@ In inverted dropout, a training activation is kept with probability one minus p 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Use dropout during fitting according to the training policy and evaluate ordinary deterministic predictions in evaluation mode.
 
 <a id="lesson-18-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 18.3.3 / Steps 4–5 · Distinguish dropout training and evaluation</strong></p>
+<p class="lesson-band"><strong>Section 18.3.3 / Steps 4–5 · Work it out · Choose the proper prediction mode for a network trained with dropout</strong></p>
 
 <a id="lesson-18-3-3-step-4"></a>
 
@@ -88,12 +97,20 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Dropout randomly omits units during training. Use this case to choose the proper prediction mode for a network trained with dropout.
+
+**Worked reasoning.** For a standard repeatability check, switch to evaluation mode and use the same prepared request twice.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 10 · <code>values</code> | <code>[0.962, 1]</code> |
 | Terminal · final line | <code>[0.962, 1.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -140,7 +157,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 18.3.3 / Steps 6–7 · Which dropout behavior belongs in a deterministic serving path?</strong></p>
+<p class="lesson-band"><strong>Section 18.3.3 / Steps 6–7 · Model and app · Which dropout behavior belongs in a deterministic serving path?</strong></p>
 
 <a id="lesson-18-3-3-step-6"></a>
 
@@ -183,6 +200,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -211,7 +230,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-3-3)
 
-**Continue.** [18.3.4 · Accumulate the same gradient under a declared reduction](04-accumulate-the-same-gradient-under-a-declared-reduction.md#accumulate-the-same-gradient-under-a-declared-reduction). Averaging two equal-sized batch means reproduces a four-call mean. Unequal final batches need weights proportional to their sizes.
+**You’re ready to continue when you can choose the proper prediction mode for a network trained with dropout** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.3.4 · Efficient Training](04-accumulate-the-same-gradient-under-a-declared-reduction.md#accumulate-the-same-gradient-under-a-declared-reduction). There you will combine unequal microbatch means into the mean for all calls.
 
 <!-- learning-navigation: start 18.3.3 bottom -->
 

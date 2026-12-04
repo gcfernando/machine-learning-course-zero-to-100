@@ -1,5 +1,8 @@
 <!-- node-id: 40; role: chapter -->
 # Clean your first dataset
+
+**By the end of this unit, you can account for every input record when cleaning a messy dataset.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -15,11 +18,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** Raw records are the values as delivered. A cleaning contract records what to accept, transform or quarantine and any replacements learned from training. [Revisit 7.1.1 · Identifying Missing Values](../07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md#which-tokens-carry-missing-information).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Clean your first dataset](#lesson-40-part-1) · [2. Clean your first dataset](#lesson-40-part-2) · [3. How can you demonstrate that every raw record was accounted for?](#lesson-40-part-3) · [Practice and answers](#lesson-40-practice)
+[1. Clean your first dataset](#lesson-40-part-1) · [2. Work it out · Account for every input record when cleaning a messy dataset](#lesson-40-part-2) · [3. Model and app · How can you demonstrate that every raw record was accounted for?](#lesson-40-part-3) · [Practice and answers](#lesson-40-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,7 +48,7 @@
 
 <a id="lesson-40-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 40 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 40 / Steps 1–3 · Clean your first dataset</strong></p>
 
 <a id="lesson-40-step-1"></a>
 
@@ -78,6 +83,8 @@ Complete the stock quiz and explain where every row went before proceeding.
 
 ## 3. When and where to use it
 
+**Choose the situation.** Preserve a raw copy and an audit trail. Reuse learned quantities on later records unless intentionally training a new version.
+
 Use the cleaning workflow when every accepted, repeated or invalid source row must be accounted for.
 
 Treat cleaning as an accounting exercise.
@@ -86,7 +93,7 @@ Clean the raw event stream before allocating accepted customers to cohorts. Incl
 
 <a id="lesson-40-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 40 / Steps 4–5 · Clean your first dataset</strong></p>
+<p class="lesson-band"><strong>Chapter 40 / Steps 4–5 · Work it out · Account for every input record when cleaning a messy dataset</strong></p>
 
 <a id="lesson-40-step-4"></a>
 
@@ -111,6 +118,10 @@ The first event appears twice with the same ID. The last two records violate dif
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** In a small example with six inputs, four accepted, one replay and one invalid record account for all six. Use this case to account for every input record when cleaning a messy dataset.
+
+**Worked reasoning.** Apply the same reconciliation to the full file.
+
 **Work it through on paper.** It could, while silently discarding valid unknowns. Reconcile accepted, duplicate and quarantined counts against all 388 source rows, then inspect how the fitted replacement handles an accepted blank.
 
 **Manual calculation or check.** Keep one copy of the replay. Put the unparseable date and negative count in the rejection report. Reconcile all 388 source rows as 384 accepted + 2 replays + 2 rejected.
@@ -129,7 +140,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-40-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 40 / Steps 6–7 · How can you demonstrate that every raw record was accounted for?</strong></p>
+<p class="lesson-band"><strong>Chapter 40 / Steps 6–7 · Model and app · How can you demonstrate that every raw record was accounted for?</strong></p>
 
 <a id="lesson-40-step-6"></a>
 
@@ -182,7 +193,9 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-40)
 
-**Continue.** [40.1 · Read the raw order files](01-read-the-raw-order-files/README.md#read-the-raw-order-files). Start by opening the raw CSV and locating the two repeated deliveries and the two invalid events at its end.
+**You’re ready to continue when you can account for every input record when cleaning a messy dataset** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [40.1 · Read the Raw Order Files](01-read-the-raw-order-files/README.md#read-the-raw-order-files). There you will read a raw order table without changing its identifiers or missing values.
 
 <!-- learning-navigation: start 40 bottom -->
 

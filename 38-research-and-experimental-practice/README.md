@@ -1,5 +1,8 @@
 <!-- node-id: 38; role: chapter -->
 # Research and Experimental Practice
+
+**By the end of this unit, you can turn an exploratory improvement into a repeatable comparison.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -14,11 +17,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A protocol states in advance what you will compare and how. An independent result comes from evidence that did not select the original finding. [Revisit 15.6.1 · Selection Principles](../15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/01-selection-principles.md#selection-principles).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Research and Experimental Practice](#lesson-38-part-1) · [2. Research and Experimental Practice](#lesson-38-part-2) · [3. What observation would count against the claim that the fitted call model improves predictions?](#lesson-38-part-3) · [Practice and answers](#lesson-38-practice)
+[1. Research and Experimental Practice](#lesson-38-part-1) · [2. Work it out · Turn an exploratory improvement into a repeatable comparison](#lesson-38-part-2) · [3. Model and app · What observation would count against the claim that the fitted call model improves predictions?](#lesson-38-part-3) · [Practice and answers](#lesson-38-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,7 +47,7 @@
 
 <a id="lesson-38-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 38 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 38 / Steps 1–3 · Research and Experimental Practice</strong></p>
 
 <a id="lesson-38-step-1"></a>
 
@@ -88,6 +93,8 @@ Each pair uses identical training and test rows. The added noise sensor increase
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use controlled comparisons for a research claim. When multiple things change, describe the result as a combined change until you can isolate its cause.
+
 Use a reproducible experiment to separate a promising observation from a test of a frozen claim.
 
 Begin with a claim someone else could disprove.
@@ -96,7 +103,7 @@ Fit the constant and the logistic model using the same allowed training informat
 
 <a id="lesson-38-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 38 / Steps 4–5 · Research and Experimental Practice</strong></p>
+<p class="lesson-band"><strong>Chapter 38 / Steps 4–5 · Work it out · Turn an exploratory improvement into a repeatable comparison</strong></p>
 
 <a id="lesson-38-step-4"></a>
 
@@ -116,6 +123,10 @@ The outcome can vary at the same inputs. A simple benchmark makes measurable wha
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Write down the metric, baseline and direction of improvement before the next test. Use this case to turn an exploratory improvement into a repeatable comparison.
+
+**Worked reasoning.** Fix the data split and repeat on evidence that did not select the original finding.
+
 **Work it through on paper.** Only the previously fixed choice retains that independent check. Record the hypothesis, fitting cohort, metric and candidate before revealing final outcomes.
 
 **Manual calculation or check.** Estimate the constant from training alone: 28/96 ≈ 0.291667. For each later call square the difference between the estimate and its zero-or-one outcome, then average the 96 errors. The model scores 0.215159 and the constant 0.210938.
@@ -132,7 +143,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-38-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 38 / Steps 6–7 · What observation would count against the claim that the fitted call model improves predictions?</strong></p>
+<p class="lesson-band"><strong>Chapter 38 / Steps 6–7 · Model and app · What observation would count against the claim that the fitted call model improves predictions?</strong></p>
 
 <a id="lesson-38-step-6"></a>
 
@@ -185,7 +196,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-38)
 
-**Continue.** [38.1 · Read and Plan](01-read-and-plan/README.md#read-and-plan). Write the dataset version, split, metric and comparison plan before inspecting results. Record why later customers form the test.
+**You’re ready to continue when you can turn an exploratory improvement into a repeatable comparison** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [38.1 · Read and Plan](01-read-and-plan/README.md#read-and-plan). There you will list the conditions needed to interpret a replication attempt.
 
 <!-- learning-navigation: start 38 bottom -->
 

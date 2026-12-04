@@ -1,14 +1,21 @@
 <!-- node-id: 23.3.3; role: section -->
 # Retrieval-Augmented Generation (RAG)
+
+**By the end of this unit, you can resolve a mismatch between retrieved documentation and a live prediction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → [23.3 Adapting Foundation Models](README.md#adapting-foundation-models) → 23.3.3 Retrieval-Augmented Generation (RAG)
+
+**Build on the parent lesson.** [23.3 · Adapting Foundation Models](README.md#adapting-foundation-models) introduces how to choose how to keep a generated explanation current when model facts change.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Retrieval-Augmented Generation (RAG)](#lesson-23-3-3-part-1) · [2. Retrieval-Augmented Generation (RAG)](#lesson-23-3-3-part-2) · [3. How can a generated statement about a channel be grounded in the local data?](#lesson-23-3-3-part-3) · [Practice and answers](#lesson-23-3-3-practice)
+[1. Retrieval-Augmented Generation (RAG)](#lesson-23-3-3-part-1) · [2. Work it out · Resolve a mismatch between retrieved documentation and a live prediction](#lesson-23-3-3-part-2) · [3. Model and app · How can a generated statement about a channel be grounded in the local data?](#lesson-23-3-3-part-3) · [Practice and answers](#lesson-23-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-23-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 23.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 23.3.3 / Steps 1–3 · Retrieval-Augmented Generation (RAG)</strong></p>
 
 <a id="lesson-23-3-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can the retriever surface the supporting paragraph?
+Compare the document version with the response version. Can the retriever surface the supporting paragraph?
 
-Retrieve the event by call ID and check the returned fields before formulating a sentence about its channel. In the worked program, start with <code>query</code> at <code>&#x27;parcel&#x27;</code>. Follow that value to the result in step 5.
+Retrieve the event by call ID and check the returned fields before formulating a sentence about its channel.
 
 <a id="lesson-23-3-3-step-2"></a>
 
@@ -55,11 +62,13 @@ A tiny corpus contains two records: A covers parcel weight, B covers train depar
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Use retrieval when the relevant evidence is external or changes over time. Check document versions before quoting it.
 
 <a id="lesson-23-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 23.3.3 / Steps 4–5 · Retrieval-Augmented Generation (RAG)</strong></p>
+<p class="lesson-band"><strong>Section 23.3.3 / Steps 4–5 · Work it out · Resolve a mismatch between retrieved documentation and a live prediction</strong></p>
 
 <a id="lesson-23-3-3-step-4"></a>
 
@@ -84,6 +93,12 @@ Follow the input into the calculation. If no record matches, request more eviden
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Compare the document version with the response version. Use this case to resolve a mismatch between retrieved documentation and a live prediction.
+
+**Worked reasoning.** Use the live result for this prediction and flag outdated documentation before citing it as current.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -91,6 +106,8 @@ Follow the input into the calculation. If no record matches, request more eviden
 | Line 1 · <code>query</code> | <code>&#x27;parcel&#x27;</code> |
 | Line 2 · <code>docs</code> | <code>{&#x27;A&#x27;: &#x27;parcel weight&#x27;, &#x27;B&#x27;: &#x27;train departure&#x27;}</code> |
 | Terminal · final line | <code>[&#x27;A&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 23.3.3 / Steps 6–7 · How can a generated statement about a channel be grounded in the local data?</strong></p>
+<p class="lesson-band"><strong>Section 23.3.3 / Steps 6–7 · Model and app · How can a generated statement about a channel be grounded in the local data?</strong></p>
 
 <a id="lesson-23-3-3-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -201,7 +220,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-3-3)
 
-**Continue.** [23.3.4 · Agents and Tool Use](04-agents-and-tool-use.md#agents-and-tool-use). A tool should receive only the fields it accepts. Validate a proposed argument object before allowing a request to reach the scorer.
+**You’re ready to continue when you can resolve a mismatch between retrieved documentation and a live prediction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.3.4 · Agents and Tool Use](04-agents-and-tool-use.md#agents-and-tool-use). There you will choose a narrowly scoped tool for explaining a prediction.
 
 <!-- learning-navigation: start 23.3.3 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 12; role: chapter -->
 # Unsupervised learning
+
+**By the end of this unit, you can select a useful question that can be studied without subscription labels.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -17,11 +20,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** Unsupervised methods use patterns in input fields without a reference answer for every row. Distance depends on how those fields are represented. [Revisit 6.4 · Bivariate and Multivariate Analysis](../06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Unsupervised learning](#lesson-12-part-1) · [2. Unsupervised learning](#lesson-12-part-2) · [3. Which questions remain answerable if you cover the subscription column?](#lesson-12-part-3) · [Practice and answers](#lesson-12-practice)
+[1. Unsupervised learning](#lesson-12-part-1) · [2. Work it out · Select a useful question that can be studied without subscription labels](#lesson-12-part-2) · [3. Model and app · Which questions remain answerable if you cover the subscription column?](#lesson-12-part-3) · [Practice and answers](#lesson-12-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,7 +50,7 @@
 
 <a id="lesson-12-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 12 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 12 / Steps 1–3 · Unsupervised learning</strong></p>
 
 <a id="lesson-12-step-1"></a>
 
@@ -89,6 +94,8 @@ An acceptable report connects the representation and metric with the engineering
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use such methods to describe or flag patterns. If your claim is about subscribers, evaluate it separately against recorded subscription outcomes.
+
 Use unsupervised methods for input structure when outcome labels are unavailable or outside the analysis question.
 
 Ask what patterns remain when the subscription column is hidden.
@@ -97,7 +104,7 @@ The classifier concatenates the standardized count and ordered indicators. A dif
 
 <a id="lesson-12-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 12 / Steps 4–5 · Unsupervised learning</strong></p>
+<p class="lesson-band"><strong>Chapter 12 / Steps 4–5 · Work it out · Select a useful question that can be studied without subscription labels</strong></p>
 
 <a id="lesson-12-step-4"></a>
 
@@ -122,6 +129,10 @@ Four channel names occupy just two distinct positions when written as indicators
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Cover the outcomes. Use this case to select a useful question that can be studied without subscription labels.
+
+**Worked reasoning.** You can still compare input patterns and group similar calls. To measure subscription prediction accuracy you would need the answers again.
+
 **Work it through on paper.** Yes. Their input coordinates agree, so a distance based only on those coordinates is zero. Such a grouping describes similarity in the inputs and supplies no missing subscription answer.
 
 **Manual calculation or check.** Write a row per call in email, phone order: (0,1), (0,1), (1,0), (1,0). Count four rows, two columns and two distinct row values. Each column has squared length two.
@@ -144,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 12 / Steps 6–7 · Which questions remain answerable if you cover the subscription column?</strong></p>
+<p class="lesson-band"><strong>Chapter 12 / Steps 6–7 · Model and app · Which questions remain answerable if you cover the subscription column?</strong></p>
 
 <a id="lesson-12-step-6"></a>
 
@@ -197,7 +208,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-12)
 
-**Continue.** [12.1 · Look for groups without outcome labels](01-clustering/README.md#look-for-groups-without-outcome-labels). The four calls occupy only two channel positions; grouping those points can recover channel without saying anything about subscription.
+**You’re ready to continue when you can select a useful question that can be studied without subscription labels** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.1 · Clustering](01-clustering/README.md#look-for-groups-without-outcome-labels). There you will group observations using chosen inputs and explain what the grouping means.
 
 <!-- learning-navigation: start 12 bottom -->
 

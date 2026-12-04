@@ -1,14 +1,21 @@
 <!-- node-id: 3.3.4; role: section -->
 # Check what interval coverage means
+
+**By the end of this unit, you can check an interval procedure by counting how often it covers a known value.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.3 Inferential Statistics](README.md#infer-from-a-sample) → 3.3.4 Sampling Distributions, Intervals and Resampling
+
+**Build on the parent lesson.** [3.3 · Inferential Statistics](README.md#infer-from-a-sample) introduces how to explain what uncertainty remains when a population rate is estimated from a sample.
+
+**Before you start.** An estimate uses a sample to describe an unknown quantity. It would often change if you drew a new sample. [Revisit 3.1 · Probability Theory](../01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check what interval coverage means](#lesson-3-3-4-part-1) · [2. Check what interval coverage means](#lesson-3-3-4-part-2) · [3. Does the one computed interval prove 95% coverage?](#lesson-3-3-4-part-3) · [Practice and answers](#lesson-3-3-4-practice)
+[1. Check what interval coverage means](#lesson-3-3-4-part-1) · [2. Work it out · Check an interval procedure by counting how often it covers a known value](#lesson-3-3-4-part-2) · [3. Model and app · Does the one computed interval prove 95% coverage?](#lesson-3-3-4-part-3) · [Practice and answers](#lesson-3-3-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-3-3-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.3.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.3.4 / Steps 1–3 · Check what interval coverage means</strong></p>
 
 <a id="lesson-3-3-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Does the one computed interval prove 95% coverage?
+In a simulation the true rate is known. Does the one computed interval prove 95% coverage?
 
-Check nominal interval coverage by repeating the entire sampling procedure in a known simulation. In the worked program, start with <code>covered</code> at <code>14</code>. Follow that value to the result in step 5.
+Check nominal interval coverage by repeating the entire sampling procedure in a known simulation.
 
 <a id="lesson-3-3-4-step-2"></a>
 
@@ -55,11 +62,13 @@ Imagine a population with exactly equal chances of success and failure. Enumerat
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sampling argument for uncertainty. If a group had no chance to enter the data, collecting representative records may matter more than a narrower interval.
+
 Study interval coverage by repeating the entire sampling procedure. A single observed interval cannot tell you its own long-run coverage.
 
 <a id="lesson-3-3-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.3.4 / Steps 4–5 · Check what interval coverage means</strong></p>
+<p class="lesson-band"><strong>Section 3.3.4 / Steps 4–5 · Work it out · Check an interval procedure by counting how often it covers a known value</strong></p>
 
 <a id="lesson-3-3-4-step-4"></a>
 
@@ -80,12 +89,20 @@ Two calls by one person can be related. There are fewer independently sampled pe
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** In a simulation the true rate is known. Use this case to check an interval procedure by counting how often it covers a known value.
+
+**Worked reasoning.** Circle each interval that contains it. Eight circles in ten runs give an observed coverage of 80% for those ten runs.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.3.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 3 · <code>covered</code> | <code>14</code> |
 | Terminal · final line | <code>14 16 0.875</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -124,7 +141,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-3-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.3.4 / Steps 6–7 · Does the one computed interval prove 95% coverage?</strong></p>
+<p class="lesson-band"><strong>Section 3.3.4 / Steps 6–7 · Model and app · Does the one computed interval prove 95% coverage?</strong></p>
 
 <a id="lesson-3-3-4-step-6"></a>
 
@@ -167,6 +184,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-3-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -198,7 +217,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-3-4)
 
-**Continue.** [3.3.5 · Choose the randomization unit](05-design-a-randomized-experiment.md#choose-the-randomization-unit). Randomize by customer when an earlier contact could affect a later opportunity for that customer.
+**You’re ready to continue when you can check an interval procedure by counting how often it covers a known value** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.3.5 · Design a Randomized Experiment](05-design-a-randomized-experiment.md#choose-the-randomization-unit). There you will choose a randomization unit that keeps linked calls under one policy.
 
 <!-- learning-navigation: start 3.3.4 bottom -->
 

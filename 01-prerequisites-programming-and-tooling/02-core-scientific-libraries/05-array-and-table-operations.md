@@ -1,5 +1,8 @@
 <!-- node-id: 1.2.5; role: section -->
 # Trace shape, ownership and memory
+
+**By the end of this unit, you can change a copied input vector and check whether the original vector changed.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.2 Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) → 1.2.5 Reason About Array and Table Operations
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.2 · Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) introduces how to choose a Python library for reading a table, calculating a number or drawing a figure.
+
+**Before you start.** A table organizes observations in rows and fields in columns. An array holds values in numbered positions. [Revisit 1.1 · Python for Machine Learning](../01-python-for-machine-learning/README.md#python-for-machine-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Trace shape, ownership and memory](#lesson-1-2-5-part-1) · [2. Work through the example](#lesson-1-2-5-part-2) · [3. Follow the prediction to the client](#lesson-1-2-5-part-3) · [Practice and answers](#lesson-1-2-5-practice)
+[1. Trace shape, ownership and memory](#lesson-1-2-5-part-1) · [2. Work it out · Change a copied input vector and check whether the original vector changed](#lesson-1-2-5-part-2) · [3. From the saved model to the browser](#lesson-1-2-5-part-3) · [Practice and answers](#lesson-1-2-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-2-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.2.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.2.5 / Steps 1–3 · Trace shape, ownership and memory</strong></p>
 
 <a id="lesson-1-2-5-step-1"></a>
 
@@ -55,11 +62,13 @@ A view reads and often writes a portion of shared storage. A copy has its own nu
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use labels to select named fields and positions for numerical operations. Check the names and order when moving from one representation to the other.
+
 Use a view when a read-only selection should be cheap. Use an explicit copy for a deliberate perturbation. For very large sparse category matrices, storing only nonzero entries can save memory, at the cost of more bookkeeping.
 
 <a id="lesson-1-2-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.2.5 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.2.5 / Steps 4–5 · Work it out · Change a copied input vector and check whether the original vector changed</strong></p>
 
 <a id="lesson-1-2-5-step-4"></a>
 
@@ -77,6 +86,10 @@ The first email has indicators [1, 0]. Our constructed probe changes them to [0,
 <a id="lesson-1-2-5-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Write [1, 0] on two slips. Use this case to change a copied input vector and check whether the original vector changed.
+
+**Worked reasoning.** Cross out the 1 on only the copy. A second name for the original slip would behave differently because both names refer to the same storage.
 
 Write the original vector on one slip and copy it to another. Cross out the 1 only on the second slip. The script uses `trial = indicators.copy()` before assigning to a cell. It prints [1, 0] for the original and [0, 0] for the probe.
 
@@ -141,6 +154,8 @@ positive measured times True
 
 `reshape` interprets the same six sequential values in two rows. The added vector has one value per column and broadcasts across both rows. Shapes must align from the right, with matching dimensions or a size of one. A length-two vector cannot be added to three-column rows. The sparse byte count includes data, indices and row pointers. For memory planning also consider temporary arrays and object overhead. The benchmark repeats each calculation and checks equality before comparing times. To see the actual seconds, add `print(loop_seconds, vector_seconds)`. Concurrency means tasks can make progress in overlapping periods. Parallelism means simultaneous execution on resources. See the efficient-code lesson for thread and process choices.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.2.5.** Timing values describe one execution and vary with the machine and other running work. Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -150,9 +165,11 @@ positive measured times True
 | Line 19 · <code>vector_seconds</code> | <code>2.5e-05</code> |
 | Terminal · final line | <code>positive measured times True</code> |
 
+</details>
+
 <a id="lesson-1-2-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.2.5 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.2.5 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-2-5-step-6"></a>
 
@@ -180,6 +197,8 @@ Use `post` in the channel field to exercise an unseen value; no one needs to edi
 
 <a id="quiz-1-2-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -198,7 +217,9 @@ You are ready when your changed program runs and you can explain its result. If 
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [carry records across file and program boundaries](../03-supporting-tools/README.md#move-a-record-between-representations).
+**You’re ready to continue when you can change a copied input vector and check whether the original vector changed** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.3 · Supporting Tools](../03-supporting-tools/README.md#move-a-record-between-representations). There you will turn a raw row into a request that can be exchanged between programs.
 
 <!-- learning-navigation: start 1.2.5 bottom -->
 

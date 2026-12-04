@@ -1,5 +1,8 @@
 <!-- node-id: 19; role: chapter -->
 # Time Series Analysis and Forecasting
+
+**By the end of this unit, you can choose a time axis that matches what a forecast is meant to predict.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -18,11 +21,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A forecast origin is the time when a prediction is made. Its horizon is how far ahead the answer lies. [Revisit 9.3.2 · Structure-Aware Methods](../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Time Series Analysis and Forecasting](#lesson-19-part-1) · [2. Time Series Analysis and Forecasting](#lesson-19-part-2) · [3. What information could a forecaster actually have on January 8?](#lesson-19-part-3) · [Practice and answers](#lesson-19-practice)
+[1. Time Series Analysis and Forecasting](#lesson-19-part-1) · [2. Work it out · Choose a time axis that matches what a forecast is meant to predict](#lesson-19-part-2) · [3. Model and app · What information could a forecaster actually have on January 8?](#lesson-19-part-3) · [Practice and answers](#lesson-19-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,7 +51,7 @@
 
 <a id="lesson-19-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 19 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 19 / Steps 1–3 · Time Series Analysis and Forecasting</strong></p>
 
 <a id="lesson-19-step-1"></a>
 
@@ -95,6 +100,8 @@ Hyndman and Athanasopoulos, Forecasting: Principles and Practice, third edition,
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use time order to test a forecast. A later report may be useful for evaluation while still being unavailable at the original forecast time.
+
 Define the event being forecast, forecast origin and horizon before building a time series.
 
 Before forecasting subscriptions for next week, ask which past outcomes have actually arrived.
@@ -103,7 +110,7 @@ Build training and evaluation inputs using the facts available at each predictio
 
 <a id="lesson-19-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 19 / Steps 4–5 · Time Series Analysis and Forecasting</strong></p>
+<p class="lesson-band"><strong>Chapter 19 / Steps 4–5 · Work it out · Choose a time axis that matches what a forecast is meant to predict</strong></p>
 
 <a id="lesson-19-step-4"></a>
 
@@ -122,6 +129,10 @@ Rows are ordered by customer in the CSV. Reading down the file is different from
 <a id="lesson-19-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** A subscription occurs Monday but is reported Thursday. Use this case to choose a time axis that matches what a forecast is meant to predict.
+
+**Worked reasoning.** Counting Thursday as its occurrence would turn reporting delays into an apparent change in demand.
 
 **Work it through on paper.** Start with opportunities that had occurred by then. Separately keep only outcomes released by that date. The earliest release in the shared table is January 11, so the count of available outcomes is zero.
 
@@ -145,7 +156,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-19-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 19 / Steps 6–7 · What information could a forecaster actually have on January 8?</strong></p>
+<p class="lesson-band"><strong>Chapter 19 / Steps 6–7 · Model and app · What information could a forecaster actually have on January 8?</strong></p>
 
 <a id="lesson-19-step-6"></a>
 
@@ -198,7 +209,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-19)
 
-**Continue.** [19.1 · Time Series Fundamentals](01-time-series-fundamentals/README.md#time-series-fundamentals). A call date and a label release date describe different series. Order each by the clock appropriate to the question.
+**You’re ready to continue when you can choose a time axis that matches what a forecast is meant to predict** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19.1 · Time Series Fundamentals](01-time-series-fundamentals/README.md#time-series-fundamentals). There you will distinguish a recorded zero from a missing day in a time series.
 
 <!-- learning-navigation: start 19 bottom -->
 

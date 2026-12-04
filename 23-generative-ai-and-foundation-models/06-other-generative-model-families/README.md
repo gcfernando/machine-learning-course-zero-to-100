@@ -1,5 +1,8 @@
 <!-- node-id: 23.6; role: topic -->
 # Other Generative Model Families
+
+**By the end of this unit, you can check both diversity and coverage of important cases in generated data.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → 23.6 Other Generative Model Families
@@ -10,11 +13,15 @@
 |---|---|---|
 | 23.6.1 | Section | [Introduce Energy-Based Models](01-introduce-energy-based-models.md#introduce-energy-based-models) |
 
+**Build on the parent lesson.** [23 · Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) introduces how to verify a generated explanation against the actual prediction response.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Other Generative Model Families](#lesson-23-6-part-1) · [2. Other Generative Model Families](#lesson-23-6-part-2) · [3. Why define the generated object before choosing a generative family?](#lesson-23-6-part-3) · [Practice and answers](#lesson-23-6-practice)
+[1. Other Generative Model Families](#lesson-23-6-part-1) · [2. Work it out · Check both diversity and coverage of important cases in generated data](#lesson-23-6-part-2) · [3. Model and app · Why define the generated object before choosing a generative family?](#lesson-23-6-part-3) · [Practice and answers](#lesson-23-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-23-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 23.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 23.6 / Steps 1–3 · Other Generative Model Families</strong></p>
 
 <a id="lesson-23-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does a denoiser predict?
+Ten visually different examples can all show the common case. What does a denoiser predict?
 
-A generative model must specify what it generates. In the worked program, start with <code>noisy_and_estimate</code> at <code>[6, 2]</code>. Follow that value to the result in step 5.
+A generative model must specify what it generates.
 
 <a id="lesson-23-6-step-2"></a>
 
@@ -61,11 +68,13 @@ A scalar signal has been perturbed by additive noise. A simple denoiser subtract
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Choose a generative family by the kind of output, sampling constraints and coverage the application demands.
 
 <a id="lesson-23-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 23.6 / Steps 4–5 · Other Generative Model Families</strong></p>
+<p class="lesson-band"><strong>Topic 23.6 / Steps 4–5 · Work it out · Check both diversity and coverage of important cases in generated data</strong></p>
 
 <a id="lesson-23-6-step-4"></a>
 
@@ -96,6 +105,12 @@ Follow the input into the calculation. This one-step calculation illustrates the
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Ten visually different examples can all show the common case. Use this case to check both diversity and coverage of important cases in generated data.
+
+**Worked reasoning.** Tally coverage of rare categories separately from surface variation.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -104,6 +119,8 @@ Follow the input into the calculation. This one-step calculation illustrates the
 | Line 2 · <code>noisy</code> | <code>6</code> |
 | Line 2 · <code>noise</code> | <code>2</code> |
 | Terminal · final line | <code>4</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 23.6 / Steps 6–7 · Why define the generated object before choosing a generative family?</strong></p>
+<p class="lesson-band"><strong>Topic 23.6 / Steps 6–7 · Model and app · Why define the generated object before choosing a generative family?</strong></p>
 
 <a id="lesson-23-6-step-6"></a>
 
@@ -188,6 +205,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -219,7 +238,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-6)
 
-**Continue.** [23.6.1 · Introduce Energy-Based Models](01-introduce-energy-based-models.md#introduce-energy-based-models). An energy score orders possibilities; turning scores into probabilities requires normalization over a declared outcome space.
+**You’re ready to continue when you can check both diversity and coverage of important cases in generated data** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.6.1 · Introduce Energy-Based Models](01-introduce-energy-based-models.md#introduce-energy-based-models). There you will interpret relative energy scores without treating them as normalized probabilities.
 
 <!-- learning-navigation: start 23.6 bottom -->
 

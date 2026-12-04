@@ -1,5 +1,8 @@
 <!-- node-id: 26.2; role: topic -->
 # Software Engineering for ML
+
+**By the end of this unit, you can write a regression check that detects request-time refitting.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [26 MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) → 26.2 Software Engineering for ML
@@ -10,11 +13,15 @@
 |---|---|---|
 | 26.2.1 | Section | [Move a Notebook Into Tested Software](01-move-a-notebook-into-tested-software.md#move-a-notebook-into-tested-software) |
 
+**Build on the parent lesson.** [26 · MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) introduces how to identify the artifacts needed to reproduce or roll back a model release.
+
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Software Engineering for ML](#lesson-26-2-part-1) · [2. Software Engineering for ML](#lesson-26-2-part-2) · [3. Why share a single validator between serving programs?](#lesson-26-2-part-3) · [Practice and answers](#lesson-26-2-practice)
+[1. Software Engineering for ML](#lesson-26-2-part-1) · [2. Work it out · Write a regression check that detects request-time refitting](#lesson-26-2-part-2) · [3. Model and app · Why share a single validator between serving programs?](#lesson-26-2-part-3) · [Practice and answers](#lesson-26-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-26-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 26.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 26.2 / Steps 1–3 · Software Engineering for ML</strong></p>
 
 <a id="lesson-26-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What input contract belongs at the model boundary?
+Score a blank input, score several large counts, then score the same blank again. What input contract belongs at the model boundary?
 
-Keep input validation in one scorer used by both backends. In the worked program, start with <code>count</code> at <code>4</code>. Follow that value to the result in step 5.
+Keep input validation in one scorer used by both backends.
 
 <a id="lesson-26-2-step-2"></a>
 
@@ -61,11 +68,13 @@ Write validation once and reuse it in a command-line tool, batch job and HTTP ha
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Use tests at numerical, schema and service boundaries when training code becomes a reusable product.
 
 <a id="lesson-26-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 26.2 / Steps 4–5 · Software Engineering for ML</strong></p>
+<p class="lesson-band"><strong>Topic 26.2 / Steps 4–5 · Work it out · Write a regression check that detects request-time refitting</strong></p>
 
 <a id="lesson-26-2-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. Python treats Boolean values as a kind of
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Score a blank input, score several large counts, then score the same blank again. Use this case to write a regression check that detects request-time refitting.
+
+**Worked reasoning.** Under frozen preprocessing and a deterministic scorer the two blank results should agree.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 26.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>count</code> | <code>4</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 26.2 / Steps 6–7 · Why share a single validator between serving programs?</strong></p>
+<p class="lesson-band"><strong>Topic 26.2 / Steps 6–7 · Model and app · Why share a single validator between serving programs?</strong></p>
 
 <a id="lesson-26-2-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-26-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-26-2)
 
-**Continue.** [26.2.1 · Move a Notebook Into Tested Software](01-move-a-notebook-into-tested-software.md#move-a-notebook-into-tested-software). Move the computation behind a callable function, retain a small input and compare its output with the original worked calculation.
+**You’re ready to continue when you can write a regression check that detects request-time refitting** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26.2.1 · Move a Notebook Into Tested Software](01-move-a-notebook-into-tested-software.md#move-a-notebook-into-tested-software). There you will turn a notebook into a repeatable training procedure with a proper split.
 
 <!-- learning-navigation: start 26.2 bottom -->
 

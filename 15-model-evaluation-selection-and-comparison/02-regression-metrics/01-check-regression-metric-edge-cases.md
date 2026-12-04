@@ -1,14 +1,21 @@
 <!-- node-id: 15.2.1; role: section -->
 # Check Regression Metric Edge Cases
+
+**By the end of this unit, you can identify when a regression metric’s denominator vanishes.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.2 Regression Metrics](README.md#regression-metrics) → 15.2.1 Check Regression Metric Edge Cases
+
+**Build on the parent lesson.** [15.2 · Regression Metrics](README.md#regression-metrics) introduces how to calculate absolute and squared errors with their units.
+
+**Before you start.** A score is a numerical prediction. A threshold turns it into an action. A metric summarizes a specified kind of success or error. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check Regression Metric Edge Cases](#lesson-15-2-1-part-1) · [2. Check Regression Metric Edge Cases](#lesson-15-2-1-part-2) · [3. Why is percentage error relative to an observed zero undefined?](#lesson-15-2-1-part-3) · [Practice and answers](#lesson-15-2-1-practice)
+[1. Check Regression Metric Edge Cases](#lesson-15-2-1-part-1) · [2. Work it out · Identify when a regression metric’s denominator vanishes](#lesson-15-2-1-part-2) · [3. Model and app · Why is percentage error relative to an observed zero undefined?](#lesson-15-2-1-part-3) · [Practice and answers](#lesson-15-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.2.1 / Steps 1–3 · Check Regression Metric Edge Cases</strong></p>
 
 <a id="lesson-15-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What if all observed targets are identical?
+If every reference duration is five, their mean is five and every deviation from that mean is zero. What if all observed targets are identical?
 
-A percentage error divided by an observed zero has no finite value. In the worked program, start with <code>pred</code> at <code>[3, 3, 3]</code>. Follow that value to the result in step 5.
+A percentage error divided by an observed zero has no finite value.
 
 <a id="lesson-15-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ R squared compares squared error with variation around the observed mean. Three 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a metric for the specific probability, decision or user outcome being assessed. A single number rarely measures all three.
+
 Inspect constant and zero targets before interpreting relative or variance-normalized error measures.
 
 <a id="lesson-15-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.2.1 / Steps 4–5 · Check Regression Metric Edge Cases</strong></p>
+<p class="lesson-band"><strong>Section 15.2.1 / Steps 4–5 · Work it out · Identify when a regression metric’s denominator vanishes</strong></p>
 
 <a id="lesson-15-2-1-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. A finite mean absolute error can describe
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If every reference duration is five, their mean is five and every deviation from that mean is zero. Use this case to identify when a regression metric’s denominator vanishes.
+
+**Worked reasoning.** A ratio that divides by their total squared deviation needs special handling.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. A finite mean absolute error can describe
 | Line 1 · <code>pred</code> | <code>[3, 3, 3]</code> |
 | Line 2 · <code>truth</code> | <code>[3, 3, 3]</code> |
 | Terminal · final line | <code>0.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.2.1 / Steps 6–7 · Why is percentage error relative to an observed zero undefined?</strong></p>
+<p class="lesson-band"><strong>Section 15.2.1 / Steps 6–7 · Model and app · Why is percentage error relative to an observed zero undefined?</strong></p>
 
 <a id="lesson-15-2-1-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-2-1)
 
-**Continue.** [15.3 · Metrics for Other Tasks](../03-metrics-for-other-tasks/README.md#metrics-for-other-tasks). Choose a metric that scores the output actually produced. The call file lacks relevance judgments, boxes and ordered ratings.
+**You’re ready to continue when you can identify when a regression metric’s denominator vanishes** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.3 · Metrics for Other Tasks](../03-metrics-for-other-tasks/README.md#metrics-for-other-tasks). There you will define an error in the units of the actual prediction task.
 
 <!-- learning-navigation: start 15.2.1 bottom -->
 

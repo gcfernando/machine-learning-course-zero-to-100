@@ -1,14 +1,21 @@
 <!-- node-id: 39.2.1; role: section -->
 # Demonstrate Intuition, Manual Work, Code and Transfer
+
+**By the end of this unit, you can transfer a fitted transformation to a new constructed input.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [39 Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) → [39.2 Reference Lessons](README.md#reference-lessons) → 39.2.1 Demonstrate Intuition, Manual Work, Code and Transfer
+
+**Build on the parent lesson.** [39.2 · Reference Lessons](README.md#reference-lessons) introduces how to check that a reference lesson’s worked example prepares you for its practice task.
+
+**Before you start.** A capstone brings earlier skills together. A reviewer needs a record that links a claim to the exact input, procedure and observable result. [Revisit 31.5.1 · Document Portfolio Evidence](../../31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md#document-portfolio-evidence).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Demonstrate Intuition, Manual Work, Code and Transfer](#lesson-39-2-1-part-1) · [2. Demonstrate Intuition, Manual Work, Code and Transfer](#lesson-39-2-1-part-2) · [3. How would you demonstrate manual reasoning, code and transfer using a missing count?](#lesson-39-2-1-part-3) · [Practice and answers](#lesson-39-2-1-practice)
+[1. Demonstrate Intuition, Manual Work, Code and Transfer](#lesson-39-2-1-part-1) · [2. Work it out · Transfer a fitted transformation to a new constructed input](#lesson-39-2-1-part-2) · [3. Model and app · How would you demonstrate manual reasoning, code and transfer using a missing count?](#lesson-39-2-1-part-3) · [Practice and answers](#lesson-39-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-39-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 39.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 39.2.1 / Steps 1–3 · Demonstrate Intuition, Manual Work, Code and Transfer</strong></p>
 
 <a id="lesson-39-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can you transfer an explanation to new costs?
+For a ruler fitted from zero to five, a new value of ten maps to two. Can you transfer an explanation to new costs?
 
-Predict a blank count's replacement by hand, run the saved scorer and transfer the rule to a different known input. In the worked program, start with <code>miss_cost</code> at <code>4</code>. Follow that value to the result in step 5.
+Predict a blank count's replacement by hand, run the saved scorer and transfer the rule to a different known input.
 
 <a id="lesson-39-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ A false alarm costs one staff-minute and a missed case costs four. Before progra
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the capstone to demonstrate transfer to a fresh case. If the check fails, revisit the specific skill it exposed before increasing the project scope.
+
 Check transfer on a changed input while preserving the original fitted model and declared assumptions.
 
 <a id="lesson-39-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 39.2.1 / Steps 4–5 · Demonstrate Intuition, Manual Work, Code and Transfer</strong></p>
+<p class="lesson-band"><strong>Section 39.2.1 / Steps 4–5 · Work it out · Transfer a fitted transformation to a new constructed input</strong></p>
 
 <a id="lesson-39-2-1-step-4"></a>
 
@@ -89,12 +98,20 @@ Follow the input into the calculation. Choose the lower total. With miss cost tw
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For a ruler fitted from zero to five, a new value of ten maps to two. Use this case to transfer a fitted transformation to a new constructed input.
+
+**Worked reasoning.** The endpoints stay fixed. A value beyond one can still be a valid original count.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 39.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>miss_cost</code> | <code>4</code> |
 | Terminal · final line | <code>A 7 B 9</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-39-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 39.2.1 / Steps 6–7 · How would you demonstrate manual reasoning, code and transfer using a missing count?</strong></p>
+<p class="lesson-band"><strong>Section 39.2.1 / Steps 6–7 · Model and app · How would you demonstrate manual reasoning, code and transfer using a missing count?</strong></p>
 
 <a id="lesson-39-2-1-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-39-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ Use each lesson's fixture, diagram, executable example and new-input exercise. K
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-39-2-1)
 
-**Continue.** [39.3 · Required Capstones](../03-required-capstones/README.md#required-capstones). A capstone can earn credit for reporting that a strong-looking model lost to the baseline on the chosen metric.
+**You’re ready to continue when you can transfer a fitted transformation to a new constructed input** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [39.3 · Required Capstones](../03-required-capstones/README.md#required-capstones). There you will assemble capstone evidence for both predictive quality and service behavior.
 
 <!-- learning-navigation: start 39.2.1 bottom -->
 

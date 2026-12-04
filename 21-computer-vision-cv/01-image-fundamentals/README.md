@@ -1,16 +1,23 @@
 <!-- node-id: 21.1; role: topic -->
 # Read pixels and channels before choosing features
+
+**By the end of this unit, you can count pixel measurements from height, width and number of channels.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → 21.1 Image Fundamentals
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [21 · Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) introduces how to identify what an image model needs beyond the call form’s two inputs.
+
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read pixels and channels before choosing features](#lesson-21-1-part-1) · [2. Read pixels and channels before choosing features](#lesson-21-1-part-2) · [3. Which image measurements are absent from a channel name?](#lesson-21-1-part-3) · [Practice and answers](#lesson-21-1-practice)
+[1. Read pixels and channels before choosing features](#lesson-21-1-part-1) · [2. Work it out · Count pixel measurements from height, width and number of channels](#lesson-21-1-part-2) · [3. Model and app · Which image measurements are absent from a channel name?](#lesson-21-1-part-3) · [Practice and answers](#lesson-21-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-21-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 21.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 21.1 / Steps 1–3 · Read pixels and channels before choosing features</strong></p>
 
 <a id="lesson-21-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What numbers make a picture?
+A two-by-three image has six pixel positions. What numbers make a picture?
 
-An image needs dimensions and pixel values. In the worked program, start with <code>image</code> at <code>[[0, 64], [128, 255]]</code>. Follow that value to the result in step 5.
+An image needs dimensions and pixel values.
 
 <a id="lesson-21-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Filtering combines neighboring pixels; Sobel estimates directional intensity cha
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Inspect image shape, channels and value range before computing visual features.
 
 <a id="lesson-21-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 21.1 / Steps 4–5 · Read pixels and channels before choosing features</strong></p>
+<p class="lesson-band"><strong>Topic 21.1 / Steps 4–5 · Work it out · Count pixel measurements from height, width and number of channels</strong></p>
 
 <a id="lesson-21-1-step-4"></a>
 
@@ -88,12 +97,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A two-by-three image has six pixel positions. Use this case to count pixel measurements from height, width and number of channels.
+
+**Worked reasoning.** With three color channels each, it has eighteen channel values. A single-channel image of the same size has six.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 21.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>image</code> | <code>[[0, 64], [128, 255]]</code> |
 | Terminal · final line | <code>horizontal change [64, 127]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -144,7 +161,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 21.1 / Steps 6–7 · Which image measurements are absent from a channel name?</strong></p>
+<p class="lesson-band"><strong>Topic 21.1 / Steps 6–7 · Model and app · Which image measurements are absent from a channel name?</strong></p>
 
 <a id="lesson-21-1-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-21-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-1)
 
-**Continue.** [21.2 · Transform images and annotations together](../02-preprocessing/README.md#transform-images-and-annotations-together). An image transform must move its annotations consistently. Here named channels are encoded without introducing a spatial coordinate system.
+**You’re ready to continue when you can count pixel measurements from height, width and number of channels** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21.2 · Image Preprocessing and Augmentation](../02-preprocessing/README.md#transform-images-and-annotations-together). There you will transform an image and its annotation consistently.
 
 <!-- learning-navigation: start 21.1 bottom -->
 

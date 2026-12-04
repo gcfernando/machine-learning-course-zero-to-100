@@ -1,5 +1,8 @@
 <!-- node-id: 10.5; role: topic -->
 # Use a probability model for the observed features
+
+**By the end of this unit, you can combine class frequency and feature evidence in a probabilistic classifier.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → 10.5 Probabilistic Models
@@ -13,11 +16,15 @@
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10 · Supervised Learning](../README.md#supervised-learning) introduces how to explain what a supervised model can predict when equal inputs have different observed answers.
+
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Use a probability model for the observed features](#lesson-10-5-part-1) · [2. Use a probability model for the observed features](#lesson-10-5-part-2) · [3. Which probability reverses the order of channel and outcome?](#lesson-10-5-part-3) · [Practice and answers](#lesson-10-5-practice)
+[1. Use a probability model for the observed features](#lesson-10-5-part-1) · [2. Work it out · Combine class frequency and feature evidence in a probabilistic classifier](#lesson-10-5-part-2) · [3. Model and app · Which probability reverses the order of channel and outcome?](#lesson-10-5-part-3) · [Practice and answers](#lesson-10-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,15 +49,15 @@
 
 <a id="lesson-10-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 10.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 10.5 / Steps 1–3 · Use a probability model for the observed features</strong></p>
 
 <a id="lesson-10-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which probability reverses the order of channel and outcome?
+If two classes make the observed features equally likely, the more frequent class starts with more probability. Which probability reverses the order of channel and outcome?
 
-Separate the chance of subscription from the chance of observing a particular channel given subscription. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+Separate the chance of subscription from the chance of observing a particular channel given subscription.
 
 <a id="lesson-10-5-step-2"></a>
 
@@ -66,11 +73,13 @@ A generative classifier models how features vary within each class, then combine
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Use a probabilistic feature model when its distributional assumptions are plausible enough for the task.
 
 <a id="lesson-10-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 10.5 / Steps 4–5 · Use a probability model for the observed features</strong></p>
+<p class="lesson-band"><strong>Topic 10.5 / Steps 4–5 · Work it out · Combine class frequency and feature evidence in a probabilistic classifier</strong></p>
 
 <a id="lesson-10-5-step-4"></a>
 
@@ -97,6 +106,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If two classes make the observed features equally likely, the more frequent class starts with more probability. Use this case to combine class frequency and feature evidence in a probabilistic classifier.
+
+**Worked reasoning.** Record these initial frequencies before comparing the feature evidence.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -105,6 +120,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 9 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
 | Line 17 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -170,7 +187,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 10.5 / Steps 6–7 · Which probability reverses the order of channel and outcome?</strong></p>
+<p class="lesson-band"><strong>Topic 10.5 / Steps 6–7 · Model and app · Which probability reverses the order of channel and outcome?</strong></p>
 
 <a id="lesson-10-5-step-6"></a>
 
@@ -213,6 +230,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -246,7 +265,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-5)
 
-**Continue.** [10.5.1 · Inspect the conditional-independence assumption](01-inspect-the-conditional-independence-assumption.md#inspect-the-conditional-independence-assumption). In the training calls one prior contact occurs with email and never with phone. Treating count and channel as independent within classes needs evidence.
+**You’re ready to continue when you can combine class frequency and feature evidence in a probabilistic classifier** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.5.1 · Naive Bayes](01-inspect-the-conditional-independence-assumption.md#inspect-the-conditional-independence-assumption). There you will recognize when duplicated evidence violates a naive Bayes assumption.
 
 <!-- learning-navigation: start 10.5 bottom -->
 

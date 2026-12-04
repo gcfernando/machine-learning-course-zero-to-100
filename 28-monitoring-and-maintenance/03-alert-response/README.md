@@ -1,5 +1,8 @@
 <!-- node-id: 28.3; role: topic -->
 # Tie alerts to an owner and a response
+
+**By the end of this unit, you can choose a first investigation for a monitoring alert.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [28 Monitoring and Maintenance](../README.md#monitoring-and-maintenance) → 28.3 Alerting and Response
@@ -12,11 +15,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [28 · Monitoring and Maintenance](../README.md#monitoring-and-maintenance) introduces how to separate immediately observable service signals from outcomes that arrive later.
+
+**Before you start.** Monitoring records what a running service does. A label is the observed outcome, which may arrive days after a prediction. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Tie alerts to an owner and a response](#lesson-28-3-part-1) · [2. Tie alerts to an owner and a response](#lesson-28-3-part-2) · [3. Who should act on an alert and when is its evidence mature enough?](#lesson-28-3-part-3) · [Practice and answers](#lesson-28-3-practice)
+[1. Tie alerts to an owner and a response](#lesson-28-3-part-1) · [2. Work it out · Choose a first investigation for a monitoring alert](#lesson-28-3-part-2) · [3. Model and app · Who should act on an alert and when is its evidence mature enough?](#lesson-28-3-part-3) · [Practice and answers](#lesson-28-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,7 +48,7 @@
 
 <a id="lesson-28-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 28.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 28.3 / Steps 1–3 · Tie alerts to an owner and a response</strong></p>
 
 <a id="lesson-28-3-step-1"></a>
 
@@ -65,11 +72,13 @@ Separate data-pipeline failures from changed world conditions. Inspect units,ver
 
 ## 3. When and where to use it
 
+**Choose the situation.** Monitor request behavior immediately. Wait for sufficiently mature, correctly linked outcomes before interpreting prediction error.
+
 Attach an alert to an owner, evidence-gathering action and reassessment time.
 
 <a id="lesson-28-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 28.3 / Steps 4–5 · Tie alerts to an owner and a response</strong></p>
+<p class="lesson-band"><strong>Topic 28.3 / Steps 4–5 · Work it out · Choose a first investigation for a monitoring alert</strong></p>
 
 <a id="lesson-28-3-step-4"></a>
 
@@ -95,12 +104,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** When unfamiliar channels increase, inspect a few raw events and the importer version. Use this case to choose a first investigation for a monitoring alert.
+
+**Worked reasoning.** This can distinguish a source spelling change from a change in users.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 28.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>incident</code> | <code>{&#x27;schema_ok&#x27;: True, &#x27;drift_alert&#x27;: True, &#x27;confirmed_harm&#x27;: False}</code> |
 | Terminal · final line | <code>investigate; await valid outcome evidence</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -147,7 +164,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-28-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 28.3 / Steps 6–7 · Who should act on an alert and when is its evidence mature enough?</strong></p>
+<p class="lesson-band"><strong>Topic 28.3 / Steps 6–7 · Model and app · Who should act on an alert and when is its evidence mature enough?</strong></p>
 
 <a id="lesson-28-3-step-6"></a>
 
@@ -190,6 +207,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-28-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -225,7 +244,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-28-3)
 
-**Continue.** [28.3.1 · Triage a changed cohort while labels mature](01-triage-a-changed-cohort-while-labels-mature.md#triage-a-changed-cohort-while-labels-mature). When recent outcomes have yet to arrive, inspect feature distributions and the release schedule first. Recompute outcome metrics after maturity.
+**You’re ready to continue when you can choose a first investigation for a monitoring alert** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [28.3.1 · Triage Drift With Delayed Labels](01-triage-a-changed-cohort-while-labels-mature.md#triage-a-changed-cohort-while-labels-mature). There you will report performance with its label maturity and coverage.
 
 <!-- learning-navigation: start 28.3 bottom -->
 

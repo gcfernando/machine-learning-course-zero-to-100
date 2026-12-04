@@ -1,16 +1,23 @@
 <!-- node-id: 18.1.3; role: section -->
 # Follow a gradient through a computation graph
+
+**By the end of this unit, you can trace how a small change propagates forward and how derivatives multiply backward.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → [18.1 Neural Network Fundamentals](README.md#read-a-weighted-input) → 18.1.3 Forward Propagation and Backpropagation
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18.1 · Neural Network Fundamentals](README.md#read-a-weighted-input) introduces how to calculate a neuron’s weighted input before its activation.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Follow a gradient through a computation graph](#lesson-18-1-3-part-1) · [2. Follow a gradient through a computation graph](#lesson-18-1-3-part-2) · [3. How might a flat activation affect an earlier weight update?](#lesson-18-1-3-part-3) · [Practice and answers](#lesson-18-1-3-practice)
+[1. Follow a gradient through a computation graph](#lesson-18-1-3-part-1) · [2. Work it out · Trace how a small change propagates forward and how derivatives multiply backward](#lesson-18-1-3-part-2) · [3. Model and app · How might a flat activation affect an earlier weight update?](#lesson-18-1-3-part-3) · [Practice and answers](#lesson-18-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 18.1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 18.1.3 / Steps 1–3 · Follow a gradient through a computation graph</strong></p>
 
 <a id="lesson-18-1-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How might a flat activation affect an earlier weight update?
+If a first stage doubles an input and the next triples it, a small input change is multiplied by six. How might a flat activation affect an earlier weight update?
 
-Follow the dependence of loss on an upstream weight. In the worked program, start with <code>weight</code> at <code>2</code>. Follow that value to the result in step 5.
+Follow the dependence of loss on an upstream weight.
 
 <a id="lesson-18-1-3-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 Backpropagation applies the chain rule in reverse through stored operations. It accumulates the effect of a parameter wherever that parameter was used. Reverse-mode automatic differentiation computes these derivatives mechanically; PyTorch autograd, TensorFlow GradientTape and JAX grad expose related interfaces under their own execution models.
 
@@ -59,11 +66,13 @@ Backpropagation applies the chain rule in reverse through stored operations. It 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Trace gradients when several dependent operations connect an input weight to a training loss.
 
 <a id="lesson-18-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 18.1.3 / Steps 4–5 · Follow a gradient through a computation graph</strong></p>
+<p class="lesson-band"><strong>Section 18.1.3 / Steps 4–5 · Work it out · Trace how a small change propagates forward and how derivatives multiply backward</strong></p>
 
 <a id="lesson-18-1-3-step-4"></a>
 
@@ -94,6 +103,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If a first stage doubles an input and the next triples it, a small input change is multiplied by six. Use this case to trace how a small change propagates forward and how derivatives multiply backward.
+
+**Worked reasoning.** For nonlinear stages, use each stage’s local slope at the current value.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 4 · <code>prediction</code> | <code>6</code> |
 | Line 7 · <code>values</code> | <code>[1, 6]</code> |
 | Terminal · final line | <code>[1.0, 6.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -152,7 +169,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 18.1.3 / Steps 6–7 · How might a flat activation affect an earlier weight update?</strong></p>
+<p class="lesson-band"><strong>Section 18.1.3 / Steps 6–7 · Model and app · How might a flat activation affect an earlier weight update?</strong></p>
 
 <a id="lesson-18-1-3-step-6"></a>
 
@@ -195,6 +212,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-1-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -223,7 +242,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-1-3)
 
-**Continue.** [18.1.4 · Match logits and targets to the loss interface](04-match-logits-and-targets-to-the-loss-interface.md#match-logits-and-targets-to-the-loss-interface). Binary subscription is one event, so declare whether the loss receives a raw score or a probability before passing it the target.
+**You’re ready to continue when you can trace how a small change propagates forward and how derivatives multiply backward** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.1.4 · Output Layers and Losses](04-match-logits-and-targets-to-the-loss-interface.md#match-logits-and-targets-to-the-loss-interface). There you will match a binary model’s output representation to its loss function.
 
 <!-- learning-navigation: start 18.1.3 bottom -->
 

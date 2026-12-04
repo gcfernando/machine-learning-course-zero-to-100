@@ -1,16 +1,23 @@
 <!-- node-id: 0.5; role: topic -->
 # Match a picture with its calculation
+
+**By the end of this unit, you can read a plotted call score and explain what determines its position.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.5 Visuals and Python at Every Learning Level
 
 **Learning map** · [0 · Orientation](../README.md) → 0.5 · Visuals and Python at Every Learning Level. [All planned units and step coverage](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [0 · Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) introduces how to build a pre-call request using only what the caller knows before contact.
+
+**Before you start.** A row is one recorded opportunity to contact a customer. A count of zero means someone knows there were no earlier contacts. A blank means the count is unknown.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Match a picture with its calculation](#lesson-0-5-part-1) · [2. Work through the example](#lesson-0-5-part-2) · [3. Follow the prediction to the client](#lesson-0-5-part-3) · [Practice and answers](#lesson-0-5-practice)
+[1. Match a picture with its calculation](#lesson-0-5-part-1) · [2. Work it out · Read a plotted call score and explain what determines its position](#lesson-0-5-part-2) · [3. From the saved model to the browser](#lesson-0-5-part-3) · [Practice and answers](#lesson-0-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-0-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 0.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 0.5 / Steps 1–3 · Match a picture with its calculation</strong></p>
 
 <a id="lesson-0-5-step-1"></a>
 
@@ -53,11 +60,13 @@ A **plot** assigns a position or mark to a value. A horizontal axis running from
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the call row to trace one example on paper. To decide whether a prediction rule works, you will need more rows with known outcomes.
+
 Use a table to look up an exact cell and a plot to notice a pattern across records. For just one value the table often suffices. Here the plot is useful because two different outcomes line up over the same count. Two observations cannot determine how common that pattern is in a population.
 
 <a id="lesson-0-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 0.5 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 0.5 / Steps 4–5 · Work it out · Read a plotted call score and explain what determines its position</strong></p>
 
 <a id="lesson-0-5-step-4"></a>
 
@@ -77,6 +86,10 @@ Both email opportunities had one prior contact. One led to a subscription and on
 <a id="lesson-0-5-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Would moving a table row change that caller’s inputs?
+
+**Worked reasoning.** Follow the ID to the plotted mark. Reordering two intact records changes their display order while preserving their individual scores.
 
 Place each event on its own labeled line. Move one step right for its recorded count. Use a square for the first event and a circle for the second, and write the observed outcome beside each. Read down the vertical line at 1. In `outcome_chart`, the source customer determines which records are plotted. In the check below, equality compares the two input messages field by field.
 
@@ -108,6 +121,8 @@ Expected output
 
 **At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(inputs(pair[0]) == inputs(pair[1]), [r["subscribed_within_7d"] for r in pair])`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 0.5.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -115,9 +130,11 @@ Expected output
 | Terminal · first line | <code>2</code> |
 | Terminal · final line | <code>22</code> |
 
+</details>
+
 <a id="lesson-0-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 0.5 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 0.5 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-0-5-step-6"></a>
 
@@ -132,6 +149,8 @@ A saved model using these two features must return the same estimate for these t
 Enter 1 and email. Compare the 33.0% displayed in the browser with the two observed outcomes drawn in the chart. The form sends neither an event ID nor an eventual answer. The server applies the same saved transformation and returns one estimate for this input pair. The chart labels refer to past outcomes; the app label refers to an estimate. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-5"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -162,7 +181,9 @@ The final two values are fifteen and thirty-nine.
 
 [Check your answers](solutions/answer.md)
 
-Next, turn the same two outcomes into a fraction you can explain in words.
+**You’re ready to continue when you can read a plotted call score and explain what determines its position** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [0.6 · How to Teach Someone Who Has Never Studied Math](../06-learn-from-zero/README.md#build-a-skill-with-a-small-example). There you will count subscriptions in a small set of calls and express the result as a share.
 
 <!-- learning-navigation: start 0.5 bottom -->
 

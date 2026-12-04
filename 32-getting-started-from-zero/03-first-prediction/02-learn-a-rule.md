@@ -1,14 +1,21 @@
 <!-- node-id: 32.3.2; role: section -->
 # Learn a rule from examples
+
+**By the end of this unit, you can distinguish using a given rule from learning a rule from examples.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [32 Getting Started From Zero](../README.md#getting-started-from-zero) → [32.3 First Prediction Exercise](README.md#choose-an-action-from-an-item-count) → 32.3.2 Learn a Rule From Examples
+
+**Build on the parent lesson.** [32.3 · First Prediction Exercise](README.md#choose-an-action-from-an-item-count) introduces how to apply one simple decision rule to a value on either side of its boundary.
+
+**Before you start.** A file holds saved information. Its path identifies its folder and name. An editor changes text, and a terminal is a window for typing commands.
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Learn a rule from examples](#lesson-32-3-2-part-1) · [2. Learn a rule from examples](#lesson-32-3-2-part-2) · [3. How does a learned rule differ from a constant reference learned from training counts?](#lesson-32-3-2-part-3) · [Practice and answers](#lesson-32-3-2-practice)
+[1. Learn a rule from examples](#lesson-32-3-2-part-1) · [2. Work it out · Distinguish using a given rule from learning a rule from examples](#lesson-32-3-2-part-2) · [3. Model and app · How does a learned rule differ from a constant reference learned from training counts?](#lesson-32-3-2-part-3) · [Practice and answers](#lesson-32-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-32-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 32.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 32.3.2 / Steps 1–3 · Learn a rule from examples</strong></p>
 
 <a id="lesson-32-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can known examples help us choose a rule?
+If someone hands you the cutoff, you can act without training examples. Can known examples help us choose a rule?
 
-A learned rule uses examples to choose its numbers. In the worked program, start with <code>training_rows</code> at <code>[[2, False], [3, False], [4, True], [5, False]]</code>. Follow that value to the result in step 5.
+A learned rule uses examples to choose its numbers.
 
 <a id="lesson-32-3-2-step-2"></a>
 
@@ -65,11 +72,13 @@ For threshold 4 the predictions are No, No, Yes, Yes. The first three agree with
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a visible result that you can reproduce. Study the application internals later when you need to explain where its score comes from.
+
 Use labeled examples to choose a rule only when the correct decision boundary has not already been specified.
 
 <a id="lesson-32-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 32.3.2 / Steps 4–5 · Learn a rule from examples</strong></p>
+<p class="lesson-band"><strong>Section 32.3.2 / Steps 4–5 · Work it out · Distinguish using a given rule from learning a rule from examples</strong></p>
 
 <a id="lesson-32-3-2-step-4"></a>
 
@@ -95,6 +104,12 @@ Read the three threshold labels from top to bottom. The middle bar, threshold 4,
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If someone hands you the cutoff, you can act without training examples. Use this case to distinguish using a given rule from learning a rule from examples.
+
+**Worked reasoning.** If you compare cutoffs against past labeled cases, those examples help choose the rule.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 32.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the three threshold labels from top to bottom. The middle bar, threshold 4,
 | Line 1 · <code>training_rows</code> | <code>[[2, False], [3, False], [4, True], [5, False]]</code> |
 | Line 2 · <code>correct</code> | <code>0</code> |
 | Terminal · final line | <code>3</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -155,11 +172,15 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-32-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 32.3.2 / Steps 6–7 · How does a learned rule differ from a constant reference learned from training counts?</strong></p>
+<p class="lesson-band"><strong>Section 32.3.2 / Steps 6–7 · Model and app · How does a learned rule differ from a constant reference learned from training counts?</strong></p>
 
 <a id="lesson-32-3-2-step-6"></a>
 
 ## 6. Show how to apply the concept to a model
+
+In the shared project the choice of a rule comes from earlier labeled examples. A new caller uses the saved choice rather than selecting a fresh rule.
+
+<details markdown="1"><summary>How the saved training procedure works</summary>
 
 A learned rule uses examples to choose its numbers. Compare its final error with a rule that always uses the training fraction.
 
@@ -167,9 +188,15 @@ On the final 96 opportunities the fitted probabilities scored 0.215159 versus 0.
 
 The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
 
+</details>
+
 <a id="lesson-32-3-2-step-7"></a>
 
 ## 7. Show the complete client-application-to-model flow
+
+On the form, choose email and one earlier contact. The browser sends those fields. The server checks them, applies the saved preparation, scores the call and returns a probability. The browser displays 33.0%.
+
+<details markdown="1"><summary>Inspect the request, response and backend files</summary>
 
 Compare its final error with a rule that always uses the training fraction.
 
@@ -195,6 +222,10 @@ The backend validates field names, types and units, fills and scales the count, 
     }
 
 The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
+</details>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz 32.3.2
 
@@ -222,7 +253,9 @@ If your result agrees with the answer and you can explain it, continue using the
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-32-3-2)
 
-**Continue.** [32.4 · Plan a useful second attempt](../04-entry-diagnostic/README.md#plan-a-useful-second-attempt). Change one input at a time on a retry. A blank phone count and zero contacts make a revealing first pair of probes.
+**You’re ready to continue when you can distinguish using a given rule from learning a rule from examples** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [32.4 · Entry Diagnostics and Study Planning](../04-entry-diagnostic/README.md#plan-a-useful-second-attempt). There you will identify the first step of a prediction you cannot yet explain.
 
 <!-- learning-navigation: start 32.3.2 bottom -->
 

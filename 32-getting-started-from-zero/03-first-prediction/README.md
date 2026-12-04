@@ -1,5 +1,8 @@
 <!-- node-id: 32.3; role: topic -->
 # Choose an action from an item count
+
+**By the end of this unit, you can apply one simple decision rule to a value on either side of its boundary.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [32 Getting Started From Zero](../README.md#getting-started-from-zero) → 32.3 First Prediction Exercise
@@ -11,11 +14,15 @@
 | 32.3.1 | Section | [Predict with a threshold rule](01-threshold-rule.md#predict-with-a-threshold-rule) |
 | 32.3.2 | Section | [Learn a rule from examples](02-learn-a-rule.md#learn-a-rule-from-examples) |
 
+**Build on the parent lesson.** [32 · Getting Started From Zero](../README.md#getting-started-from-zero) introduces how to run a supplied prediction and explain what the displayed number means.
+
+**Before you start.** A file holds saved information. Its path identifies its folder and name. An editor changes text, and a terminal is a window for typing commands.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose an action from an item count](#lesson-32-3-part-1) · [2. Choose an action from an item count](#lesson-32-3-part-2) · [3. How does a cutoff turn a score into an action?](#lesson-32-3-part-3) · [Practice and answers](#lesson-32-3-practice)
+[1. Choose an action from an item count](#lesson-32-3-part-1) · [2. Work it out · Apply one simple decision rule to a value on either side of its boundary](#lesson-32-3-part-2) · [3. Model and app · How does a cutoff turn a score into an action?](#lesson-32-3-part-3) · [Practice and answers](#lesson-32-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -40,15 +47,15 @@
 
 <a id="lesson-32-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 32.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 32.3 / Steps 1–3 · Choose an action from an item count</strong></p>
 
 <a id="lesson-32-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Should an order with three items receive a late-delivery warning?
+A toy rule flags counts of at least two. Should an order with three items receive a late-delivery warning?
 
-A cutoff turns one number into a decision. In the worked program, start with <code>items</code> at <code>3</code>. Follow that value to the result in step 5.
+A cutoff turns one number into a decision.
 
 <a id="lesson-32-3-step-2"></a>
 
@@ -62,11 +69,13 @@ Begin after the counting bridge. A rule is an instruction for deciding. This dem
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a visible result that you can reproduce. Study the application internals later when you need to explain where its score comes from.
+
 Use a threshold on a count when the required action follows a declared cutoff.
 
 <a id="lesson-32-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 32.3 / Steps 4–5 · Choose an action from an item count</strong></p>
+<p class="lesson-band"><strong>Topic 32.3 / Steps 4–5 · Work it out · Apply one simple decision rule to a value on either side of its boundary</strong></p>
 
 <a id="lesson-32-3-step-4"></a>
 
@@ -92,12 +101,20 @@ Orders A through E have one, two, three, four and five items. Start at C, the fi
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A toy rule flags counts of at least two. Use this case to apply one simple decision rule to a value on either side of its boundary.
+
+**Worked reasoning.** Count one does not qualify, two does, and three does. Check equality explicitly.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 32.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>items</code> | <code>3</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,11 +149,15 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-32-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 32.3 / Steps 6–7 · How does a cutoff turn a score into an action?</strong></p>
+<p class="lesson-band"><strong>Topic 32.3 / Steps 6–7 · Model and app · How does a cutoff turn a score into an action?</strong></p>
 
 <a id="lesson-32-3-step-6"></a>
 
 ## 6. Show how to apply the concept to a model
+
+The same comparison used in the toy rule turns the model’s number into an action. Changing a cutoff can change the decision without changing the model’s estimate.
+
+<details markdown="1"><summary>How the saved training procedure works</summary>
 
 A cutoff turns one number into a decision. Calculate a decision for a recorded request and compare it with the displayed action.
 
@@ -144,9 +165,15 @@ On the final 96 opportunities the fitted probabilities scored 0.215159 versus 0.
 
 The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
 
+</details>
+
 <a id="lesson-32-3-step-7"></a>
 
 ## 7. Show the complete client-application-to-model flow
+
+On the form, choose email and one earlier contact. The browser sends those fields. The server checks them, applies the saved preparation, scores the call and returns a probability. The browser displays 33.0%.
+
+<details markdown="1"><summary>Inspect the request, response and backend files</summary>
 
 Calculate a decision for a recorded request and compare it with the displayed action.
 
@@ -173,7 +200,11 @@ The backend validates field names, types and units, fills and scales the count, 
 
 The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
+</details>
+
 <a id="quiz-32-3"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz 32.3
 
@@ -203,7 +234,9 @@ You are ready when your output agrees and you can explain it. Otherwise revisit 
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-32-3)
 
-**Continue.** [32.3.1 · Predict with a threshold rule](01-threshold-rule.md#predict-with-a-threshold-rule). A score of about 0.33 exceeds the project's 0.1 threshold. Write down the comparison before trying a different threshold by hand.
+**You’re ready to continue when you can apply one simple decision rule to a value on either side of its boundary** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [32.3.1 · Predict With a Threshold Rule](01-threshold-rule.md#predict-with-a-threshold-rule). There you will apply a threshold rule at, below and above its cutoff.
 
 <!-- learning-navigation: start 32.3 bottom -->
 

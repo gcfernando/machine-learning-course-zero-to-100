@@ -1,5 +1,8 @@
 <!-- node-id: 27; role: chapter -->
 # Model Deployment and Serving
+
+**By the end of this unit, you can show a useful result or error for the current browser request.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -18,11 +21,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A client sends a request to a service. The service validates it, prepares the inputs, scores a saved model and returns a response. [Revisit 25.1 · System Design Process](../25-machine-learning-system-design/01-design-process/README.md#design-the-decision-and-its-interfaces).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Model Deployment and Serving](#lesson-27-part-1) · [2. Model Deployment and Serving](#lesson-27-part-2) · [3. What makes a fitted model usable by the browser?](#lesson-27-part-3) · [Practice and answers](#lesson-27-practice)
+[1. Model Deployment and Serving](#lesson-27-part-1) · [2. Work it out · Show a useful result or error for the current browser request](#lesson-27-part-2) · [3. Model and app · What makes a fitted model usable by the browser?](#lesson-27-part-3) · [Practice and answers](#lesson-27-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,7 +51,7 @@
 
 <a id="lesson-27-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 27 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 27 / Steps 1–3 · Model Deployment and Serving</strong></p>
 
 <a id="lesson-27-step-1"></a>
 
@@ -89,6 +94,8 @@ scikit-learn developers, [model persistence](https://scikit-learn.org/stable/mod
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use request-time scoring when fresh input matters. Scheduled results may suffice when inputs are stable and the decision need not be immediate.
+
 Choose a serving pattern only after specifying valid inputs, response deadlines and failure behavior.
 
 A fitted rule becomes usable when another program can send a valid request and understand the result or error.
@@ -97,7 +104,7 @@ Run input checks ahead of the stored imputer and encoder. Reject impossible valu
 
 <a id="lesson-27-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 27 / Steps 4–5 · Model Deployment and Serving</strong></p>
+<p class="lesson-band"><strong>Chapter 27 / Steps 4–5 · Work it out · Show a useful result or error for the current browser request</strong></p>
 
 <a id="lesson-27-step-4"></a>
 
@@ -116,6 +123,10 @@ A negative count in the file breaches a physical constraint. A valid row can sti
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose the first request succeeds and the next loses its connection. Use this case to show a useful result or error for the current browser request.
+
+**Worked reasoning.** Clear the first result and display the second request’s failure so the old estimate cannot be mistaken for a new one.
+
 **Work it through on paper.** The count violates the contract before preprocessing. Validation returns an error. For a valid count the service instead reuses the fitted representation, scores it and returns the model version with the estimate.
 
 **Manual calculation or check.** Use the integer 1 and the string email with schema pre-call-v1. As constructed probes, replace 1 with −3 or add a fourth field. Both are rejected before scoring.
@@ -133,7 +144,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-27-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 27 / Steps 6–7 · What makes a fitted model usable by the browser?</strong></p>
+<p class="lesson-band"><strong>Chapter 27 / Steps 6–7 · Model and app · What makes a fitted model usable by the browser?</strong></p>
 
 <a id="lesson-27-step-6"></a>
 
@@ -186,7 +197,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-27)
 
-**Continue.** [27.1 · Deployment Patterns](01-deployment-patterns/README.md#deployment-patterns). Choose a batch for a scheduled report and an individual request for the interactive form. Preserve event identity in both.
+**You’re ready to continue when you can show a useful result or error for the current browser request** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [27.1 · Deployment Patterns](01-deployment-patterns/README.md#deployment-patterns). There you will choose between scheduled batch scores and a request-time prediction.
 
 <!-- learning-navigation: start 27 bottom -->
 

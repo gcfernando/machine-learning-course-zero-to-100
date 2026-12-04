@@ -1,16 +1,23 @@
 <!-- node-id: 2.3.3; role: section -->
 # Constraints and multipliers
+
+**By the end of this unit, you can locate an optimum when a bound restricts the allowed answer.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.3 Optimization Foundations](README.md#optimization-choose-a-setting-by-a-declared-objective) → 2.3.3 Constrained Optimization
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.3 · Optimization: choose a setting by a declared objective](README.md#optimization-choose-a-setting-by-a-declared-objective) → 2.3.3 · Constrained Optimization. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.3 · Optimization Foundations](README.md#optimization-choose-a-setting-by-a-declared-objective) introduces how to choose a guess by comparing its training loss with another candidate’s.
+
+**Before you start.** A loss is a numerical measure of error. Optimization searches the allowed choices for a smaller loss. [Revisit 2.2 · Calculus](../02-calculus/README.md#calculus-measure-how-a-small-change-matters).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Constraints and multipliers](#lesson-2-3-3-part-1) · [2. Work through the example](#lesson-2-3-3-part-2) · [3. Follow the prediction to the client](#lesson-2-3-3-part-3) · [Practice and answers](#lesson-2-3-3-practice)
+[1. Constraints and multipliers](#lesson-2-3-3-part-1) · [2. Work it out · Locate an optimum when a bound restricts the allowed answer](#lesson-2-3-3-part-2) · [3. From the saved model to the browser](#lesson-2-3-3-part-3) · [Practice and answers](#lesson-2-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.3.3 / Steps 1–3 · Constraints and multipliers</strong></p>
 
 <a id="lesson-2-3-3-step-1"></a>
 
@@ -53,11 +60,13 @@ A constraint restricts the allowed settings. A multiplier describes how the cons
 
 ## 3. When and where to use it
 
+**Choose the situation.** Compare feasible choices using the same loss. A mathematical minimum cannot override a real constraint on an action.
+
 Use a real constraint when the problem actually requires one. A bound on a probability parameter, a bound on a contact count and a decision threshold apply to different objects. Quietly interchanging them changes the task.
 
 <a id="lesson-2-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.3.3 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.3.3 / Steps 4–5 · Work it out · Locate an optimum when a bound restricts the allowed answer</strong></p>
 
 <a id="lesson-2-3-3-step-4"></a>
 
@@ -79,6 +88,10 @@ The curve evaluates constant guesses on these four observed outcomes. The square
 <a id="lesson-2-3-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Suppose one half minimizes the loss without limits. Use this case to locate an optimum when a bound restricts the allowed answer.
+
+**Worked reasoning.** With a cap of 0.3 the best answer cannot reach one half. Raise the cap above one half and the original optimum becomes available.
 
 On [0,0.4], take q=0.4. Its slope is 2×0.4−1=−0.2. The constraint q−0.4 has slope +1, so a multiplier of 0.2 gives −0.2 + 0.2×1 = 0. The bound is active and the multiplier is nonnegative. The program checks the boundary solution.
 
@@ -124,6 +137,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -133,9 +148,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 1 · <code>multiplier</code> | <code>-1</code> |
 | Terminal · final line | <code>0.0 0.0</code> |
 
+</details>
+
 <a id="lesson-2-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.3.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.3.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-3-3-step-6"></a>
 
@@ -163,6 +180,8 @@ Validation legitimately rejects a negative contact count. That is a constraint o
 
 <a id="quiz-2-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -180,7 +199,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [2.3.4 · Coordinate and proximal updates; when to stop](04-coordinate-and-proximal-updates-when-to-stop.md#coordinate-and-proximal-updates-when-to-stop).
+**You’re ready to continue when you can locate an optimum when a bound restricts the allowed answer** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.3.4 · Coordinate, Proximal and Stopping Methods](04-coordinate-and-proximal-updates-when-to-stop.md#coordinate-and-proximal-updates-when-to-stop). There you will apply a soft threshold to a positive and a negative coefficient.
 
 <!-- learning-navigation: start 2.3.3 bottom -->
 

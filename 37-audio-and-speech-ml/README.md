@@ -1,5 +1,8 @@
 <!-- node-id: 37; role: chapter -->
 # Audio and speech machine learning
+
+**By the end of this unit, you can distinguish call metadata from an audio signal.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -13,11 +16,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A waveform is a sequence of measured amplitudes. Sample rate counts those measurements per second. Frequency counts cycles per second, measured in hertz. [Revisit 33.4.1 · Read a Periodic Signal](../33-math-bridge/04-trigonometry-complex/01-read-amplitude-frequency-and-phase.md#read-amplitudefrequency-and-phase).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Audio and speech machine learning](#lesson-37-part-1) · [2. Audio and speech machine learning](#lesson-37-part-2) · [3. What observations would turn a phone contact record into a speech example?](#lesson-37-part-3) · [Practice and answers](#lesson-37-practice)
+[1. Audio and speech machine learning](#lesson-37-part-1) · [2. Work it out · Distinguish call metadata from an audio signal](#lesson-37-part-2) · [3. Model and app · What observations would turn a phone contact record into a speech example?](#lesson-37-part-3) · [Practice and answers](#lesson-37-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,7 +46,7 @@
 
 <a id="lesson-37-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 37 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 37 / Steps 1–3 · Audio and speech machine learning</strong></p>
 
 <a id="lesson-37-step-1"></a>
 
@@ -77,6 +82,8 @@ Four instructional units include explanations,diagrams,code,practical tasks,keys
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use signal calculations on actual samples with a known rate. A channel name or total duration cannot recover the sound.
+
 Use audio models when sampled sound is available. A call record containing only a channel and duration supports tabular analysis.
 
 A call record says phone.
@@ -85,7 +92,7 @@ Use the worked miniature below when you need the technique's original input type
 
 <a id="lesson-37-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 37 / Steps 4–5 · Audio and speech machine learning</strong></p>
+<p class="lesson-band"><strong>Chapter 37 / Steps 4–5 · Work it out · Distinguish call metadata from an audio signal</strong></p>
 
 <a id="lesson-37-step-4"></a>
 
@@ -103,6 +110,10 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 <a id="lesson-37-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Two recordings can have the same duration but different pitches. Use this case to distinguish call metadata from an audio signal.
+
+**Worked reasoning.** Duration and a phone label do not supply the waveform needed to measure a frequency.
 
 **Work it through on paper.** No audio samples accompany the category. A synthetic tone sampled at 2,000 measurements per second provides ten measurements per cycle for a 200 Hz tone. The audio miniature supplies the missing type of evidence.
 
@@ -127,7 +138,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-37-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 37 / Steps 6–7 · What observations would turn a phone contact record into a speech example?</strong></p>
+<p class="lesson-band"><strong>Chapter 37 / Steps 6–7 · Model and app · What observations would turn a phone contact record into a speech example?</strong></p>
 
 <a id="lesson-37-step-6"></a>
 
@@ -182,7 +193,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-37)
 
-**Continue.** [37.1 · Sample a waveform with units and an identity](01-signals-representations/README.md#sample-a-waveform-with-units-and-an-identity). A waveform is an ordered series of pressure-related samples. Contact duration gives elapsed seconds but supplies none of the sample amplitudes.
+**You’re ready to continue when you can distinguish call metadata from an audio signal** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [37.1 · Audio Signals and Representations](01-signals-representations/README.md#sample-a-waveform-with-units-and-an-identity). There you will convert between sample count, sample rate and recording duration.
 
 <!-- learning-navigation: start 37 bottom -->
 

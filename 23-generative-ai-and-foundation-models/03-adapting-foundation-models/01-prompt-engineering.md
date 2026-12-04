@@ -1,14 +1,21 @@
 <!-- node-id: 23.3.1; role: section -->
 # Prompt Engineering
+
+**By the end of this unit, you can write an instruction that preserves a verified probability and decision.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → [23.3 Adapting Foundation Models](README.md#adapting-foundation-models) → 23.3.1 Prompt Engineering
+
+**Build on the parent lesson.** [23.3 · Adapting Foundation Models](README.md#adapting-foundation-models) introduces how to choose how to keep a generated explanation current when model facts change.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Prompt Engineering](#lesson-23-3-1-part-1) · [2. Prompt Engineering](#lesson-23-3-1-part-2) · [3. Why validate a request even when its prompt quoted the correct field names?](#lesson-23-3-1-part-3) · [Practice and answers](#lesson-23-3-1-practice)
+[1. Prompt Engineering](#lesson-23-3-1-part-1) · [2. Work it out · Write an instruction that preserves a verified probability and decision](#lesson-23-3-1-part-2) · [3. Model and app · Why validate a request even when its prompt quoted the correct field names?](#lesson-23-3-1-part-3) · [Practice and answers](#lesson-23-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-23-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 23.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 23.3.1 / Steps 1–3 · Prompt Engineering</strong></p>
 
 <a id="lesson-23-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Will the examples fit in the prompt?
+Ask for one plain sentence using the probability and action exactly as supplied. Will the examples fit in the prompt?
 
-Use the exact field names and units in a request template. In the worked program, start with <code>examples</code> at <code>3</code>. Follow that value to the result in step 5.
+Use the exact field names and units in a request template.
 
 <a id="lesson-23-3-1-step-2"></a>
 
@@ -55,11 +62,13 @@ The task instructions occupy eight tokens in a deliberately tiny 32-token input 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Make prompt success testable against a specified response format and verified source facts.
 
 <a id="lesson-23-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 23.3.1 / Steps 4–5 · Prompt Engineering</strong></p>
+<p class="lesson-band"><strong>Section 23.3.1 / Steps 4–5 · Work it out · Write an instruction that preserves a verified probability and decision</strong></p>
 
 <a id="lesson-23-3-1-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. Test prompts on withheld tasks. A longer 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Ask for one plain sentence using the probability and action exactly as supplied. Use this case to write an instruction that preserves a verified probability and decision.
+
+**Worked reasoning.** Then compare the generated numbers and action with the original fields.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>examples</code> | <code>3</code> |
 | Terminal · final line | <code>6</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -125,7 +142,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 23.3.1 / Steps 6–7 · Why validate a request even when its prompt quoted the correct field names?</strong></p>
+<p class="lesson-band"><strong>Section 23.3.1 / Steps 6–7 · Model and app · Why validate a request even when its prompt quoted the correct field names?</strong></p>
 
 <a id="lesson-23-3-1-step-6"></a>
 
@@ -168,6 +185,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -194,7 +213,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-3-1)
 
-**Continue.** [23.3.2 · Fine-Tuning](02-fine-tuning.md#fine-tuning). Fine-tuning must exclude the customers used to evaluate the adapted model. Decide on the split before making training examples.
+**You’re ready to continue when you can write an instruction that preserves a verified probability and decision** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.3.2 · Fine-Tuning](02-fine-tuning.md#fine-tuning). There you will decide when fine-tuning is worthwhile and when to look up a changing fact.
 
 <!-- learning-navigation: start 23.3.1 bottom -->
 

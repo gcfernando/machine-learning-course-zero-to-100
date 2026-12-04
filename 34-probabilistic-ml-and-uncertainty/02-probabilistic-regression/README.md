@@ -1,5 +1,8 @@
 <!-- node-id: 34.2; role: topic -->
 # Probabilistic Regression
+
+**By the end of this unit, you can describe what a predictive distribution adds to a mean prediction.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [34 Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) → 34.2 Probabilistic Regression
@@ -12,11 +15,15 @@
 | 34.2.2 | Section | [Gaussian Process Regression](02-gaussian-process-regression.md#gaussian-process-regression) |
 | 34.2.3 | Section | [Share Information Across Groups With Partial Pooling](03-share-information-across-groups-with-partial-pooling.md#share-information-across-groups-with-partial-pooling) |
 
+**Build on the parent lesson.** [34 · Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) introduces how to distinguish a probability for one outcome from a measure of uncertainty about a model.
+
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Probabilistic Regression](#lesson-34-2-part-1) · [2. Probabilistic Regression](#lesson-34-2-part-2) · [3. What extra assumptions belong to a probabilistic numerical target?](#lesson-34-2-part-3) · [Practice and answers](#lesson-34-2-practice)
+[1. Probabilistic Regression](#lesson-34-2-part-1) · [2. Work it out · Describe what a predictive distribution adds to a mean prediction](#lesson-34-2-part-2) · [3. Model and app · What extra assumptions belong to a probabilistic numerical target?](#lesson-34-2-part-3) · [Practice and answers](#lesson-34-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,15 +48,15 @@
 
 <a id="lesson-34-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 34.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 34.2 / Steps 1–3 · Probabilistic Regression</strong></p>
 
 <a id="lesson-34-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why add noise when predicting a future measurement?
+Two duration models both give a mean of ten minutes. Why add noise when predicting a future measurement?
 
-A distribution for a continuous amount needs units and assumptions about noise. In the worked program, start with <code>noise_var</code> at <code>4</code>. Follow that value to the result in step 5.
+A distribution for a continuous amount needs units and assumptions about noise.
 
 <a id="lesson-34-2-step-2"></a>
 
@@ -63,11 +70,13 @@ If a fitted mean has variance one and independent new measurement noise has vari
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Predict a distribution when spread, quantiles or extreme outcomes affect the decision.
 
 <a id="lesson-34-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 34.2 / Steps 4–5 · Probabilistic Regression</strong></p>
+<p class="lesson-band"><strong>Topic 34.2 / Steps 4–5 · Work it out · Describe what a predictive distribution adds to a mean prediction</strong></p>
 
 <a id="lesson-34-2-step-4"></a>
 
@@ -98,12 +107,20 @@ Follow the input into the calculation. Variances add under independence. Standar
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two duration models both give a mean of ten minutes. Use this case to describe what a predictive distribution adds to a mean prediction.
+
+**Worked reasoning.** One expects values near ten and the other expects a wide spread. A prediction distribution can distinguish them.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 34.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>noise_var</code> | <code>4</code> |
 | Terminal · final line | <code>5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 34.2 / Steps 6–7 · What extra assumptions belong to a probabilistic numerical target?</strong></p>
+<p class="lesson-band"><strong>Topic 34.2 / Steps 6–7 · Model and app · What extra assumptions belong to a probabilistic numerical target?</strong></p>
 
 <a id="lesson-34-2-step-6"></a>
 
@@ -188,6 +205,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-34-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-34-2)
 
-**Continue.** [34.2.1 · Bayesian Linear Regression](01-bayesian-linear-regression.md#bayesian-linear-regression). A Bayesian posterior changes prior beliefs using a likelihood. The customer bootstrap in this project uses resampling without specifying such a prior.
+**You’re ready to continue when you can describe what a predictive distribution adds to a mean prediction** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34.2.1 · Bayesian Linear Regression](01-bayesian-linear-regression.md#bayesian-linear-regression). There you will identify two sources of uncertainty in a Bayesian regression prediction.
 
 <!-- learning-navigation: start 34.2 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 14.2.1; role: section -->
 # Compare full and sequential gradients
+
+**By the end of this unit, you can explain why a sequence of small updates can differ from one batch update.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → [14.2 Optimization Algorithms](README.md#take-a-step-using-the-objective-slope) → 14.2.1 Gradient Descent Variants
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14.2 · Optimization Algorithms](README.md#take-a-step-using-the-objective-slope) introduces how to calculate one gradient-descent update from a slope and a step size.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare full and sequential gradients](#lesson-14-2-1-part-1) · [2. Compare full and sequential gradients](#lesson-14-2-1-part-2) · [3. Why can sequential updates differ from a full-batch update?](#lesson-14-2-1-part-3) · [Practice and answers](#lesson-14-2-1-practice)
+[1. Compare full and sequential gradients](#lesson-14-2-1-part-1) · [2. Work it out · Explain why a sequence of small updates can differ from one batch update](#lesson-14-2-1-part-2) · [3. Model and app · Why can sequential updates differ from a full-batch update?](#lesson-14-2-1-part-3) · [Practice and answers](#lesson-14-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-14-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 14.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 14.2.1 / Steps 1–3 · Compare full and sequential gradients</strong></p>
 
 <a id="lesson-14-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why can sequential updates differ from a full-batch update?
+After the first single-call update the weight has changed. Why can sequential updates differ from a full-batch update?
 
-Full-batch and sequential updates read the same four labels but use different intermediate predictions. In the worked program, start with <code>targets</code> at <code>[2, 4]</code>. Follow that value to the result in step 5.
+Full-batch and sequential updates read the same four labels but use different intermediate predictions.
 
 <a id="lesson-14-2-1-step-2"></a>
 
@@ -59,11 +66,13 @@ A full batch averages every training contribution before updating. SGD updates f
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Use minibatch or sequential updates when full gradients are expensive, accounting for differing noise and update order.
 
 <a id="lesson-14-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 14.2.1 / Steps 4–5 · Compare full and sequential gradients</strong></p>
+<p class="lesson-band"><strong>Section 14.2.1 / Steps 4–5 · Work it out · Explain why a sequence of small updates can differ from one batch update</strong></p>
 
 <a id="lesson-14-2-1-step-4"></a>
 
@@ -94,6 +103,12 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** After the first single-call update the weight has changed. Use this case to explain why a sequence of small updates can differ from one batch update.
+
+**Worked reasoning.** The second call’s slope is evaluated at that new weight. A batch calculation uses the original weight for both.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read each bar together with its category label and printed number. This picture 
 | Line 2 · <code>rate</code> | <code>0.1</code> |
 | Line 7 · <code>values</code> | <code>[0.6, 1.12]</code> |
 | Terminal · final line | <code>[0.6, 1.12]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -152,7 +169,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 14.2.1 / Steps 6–7 · Why can sequential updates differ from a full-batch update?</strong></p>
+<p class="lesson-band"><strong>Section 14.2.1 / Steps 6–7 · Model and app · Why can sequential updates differ from a full-batch update?</strong></p>
 
 <a id="lesson-14-2-1-step-6"></a>
 
@@ -195,6 +212,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -223,7 +242,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-2-1)
 
-**Continue.** [14.2.2 · Track a remembered gradient](02-track-a-remembered-gradient.md#track-a-remembered-gradient). Keeping a running gradient can change the next step from the same starting probability. Include that memory in any training checkpoint.
+**You’re ready to continue when you can explain why a sequence of small updates can differ from one batch update** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.2.2 · Momentum and Adaptive Methods](02-track-a-remembered-gradient.md#track-a-remembered-gradient). There you will combine a retained update with a new gradient under a declared momentum rule.
 
 <!-- learning-navigation: start 14.2.1 bottom -->
 

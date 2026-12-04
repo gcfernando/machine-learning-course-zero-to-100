@@ -1,5 +1,8 @@
 <!-- node-id: 1.2.2; role: section -->
 # Select rows from a named table
+
+**By the end of this unit, you can filter rows by channel while preserving the identities needed to recover their outcomes.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.2 Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) → 1.2.2 pandas and Polars
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.2 · Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) introduces how to choose a Python library for reading a table, calculating a number or drawing a figure.
+
+**Before you start.** A table organizes observations in rows and fields in columns. An array holds values in numbered positions. [Revisit 1.1 · Python for Machine Learning](../01-python-for-machine-learning/README.md#python-for-machine-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Select rows from a named table](#lesson-1-2-2-part-1) · [2. Work through the example](#lesson-1-2-2-part-2) · [3. Follow the prediction to the client](#lesson-1-2-2-part-3) · [Practice and answers](#lesson-1-2-2-practice)
+[1. Select rows from a named table](#lesson-1-2-2-part-1) · [2. Work it out · Filter rows by channel while preserving the identities needed to recover their outcomes](#lesson-1-2-2-part-2) · [3. From the saved model to the browser](#lesson-1-2-2-part-3) · [Practice and answers](#lesson-1-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.2.2 / Steps 1–3 · Select rows from a named table</strong></p>
 
 <a id="lesson-1-2-2-step-1"></a>
 
@@ -55,11 +62,13 @@ A DataFrame is a table with named columns. A filter applies a yes/no question to
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use labels to select named fields and positions for numerical operations. Check the names and order when moving from one representation to the other.
+
 Use a named table for filtering, grouping and combining records. A short list is fine for a few already identified values. Keep a stable event ID when sorting or filtering because a row’s position can change.
 
 <a id="lesson-1-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.2.2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.2.2 / Steps 4–5 · Work it out · Filter rows by channel while preserving the identities needed to recover their outcomes</strong></p>
 
 <a id="lesson-1-2-2-step-4"></a>
 
@@ -77,6 +86,10 @@ The two email calls share one customer and the same contact count, but have diff
 <a id="lesson-1-2-2-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** If two retained rows both say email, what tells you which is which?
+
+**Worked reasoning.** Keep their call IDs alongside the values. A new row number after filtering cannot identify the original event by itself.
 
 Mark the email condition false, false, true, true. Keep the final two full rows. In `frame.loc[frame["channel"] == "email", "call_id"]` the first expression selects rows and the second names the column to read. The check returns both event IDs in source order.
 
@@ -147,6 +160,8 @@ print(result.to_dict(as_series=False))
 
 **Guided change.** Change the final count from 4 to 7 in both tables. Predict both grouped outputs. Add a second lookup row for A and explain the rejection. [Check your answer](solutions/table_extensions.md).
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.2.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -154,9 +169,11 @@ print(result.to_dict(as_series=False))
 | Terminal · first line | <code>(3, 2)</code> |
 | Terminal · final line | <code>9</code> |
 
+</details>
+
 <a id="lesson-1-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.2.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.2.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-2-2-step-6"></a>
 
@@ -184,6 +201,8 @@ Filtering a review table changes what the reviewer sees. It introduces no filter
 
 <a id="quiz-1-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -206,7 +225,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [plot the selected rows without hiding either observation](03-visualization-libraries.md#save-a-labeled-parcel-plot).
+**You’re ready to continue when you can filter rows by channel while preserving the identities needed to recover their outcomes** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.2.3 · Visualization Libraries](03-visualization-libraries.md#save-a-labeled-parcel-plot). There you will read two outcomes from a labeled plot and explain the limits of a two-point comparison.
 
 <!-- learning-navigation: start 1.2.2 bottom -->
 

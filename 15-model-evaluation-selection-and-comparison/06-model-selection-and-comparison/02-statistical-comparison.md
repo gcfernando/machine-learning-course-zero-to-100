@@ -1,14 +1,21 @@
 <!-- node-id: 15.6.2; role: section -->
 # Statistical Comparison
+
+**By the end of this unit, you can preserve pairing and customer grouping when comparing two models.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.6 Model Selection and Comparison](README.md#model-selection-and-comparison) → 15.6.2 Statistical Comparison
+
+**Build on the parent lesson.** [15.6 · Model Selection and Comparison](README.md#model-selection-and-comparison) introduces how to declare an evaluation rule for choosing between competing models.
+
+**Before you start.** A score is a numerical prediction. A threshold turns it into an action. A metric summarizes a specified kind of success or error. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Statistical Comparison](#lesson-15-6-2-part-1) · [2. Statistical Comparison](#lesson-15-6-2-part-2) · [3. Why resample by customer when comparing results?](#lesson-15-6-2-part-3) · [Practice and answers](#lesson-15-6-2-practice)
+[1. Statistical Comparison](#lesson-15-6-2-part-1) · [2. Work it out · Preserve pairing and customer grouping when comparing two models](#lesson-15-6-2-part-2) · [3. Model and app · Why resample by customer when comparing results?](#lesson-15-6-2-part-3) · [Practice and answers](#lesson-15-6-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-6-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.6.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.6.2 / Steps 1–3 · Statistical Comparison</strong></p>
 
 <a id="lesson-15-6-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why pair results on the same cases?
+Write two losses beside the same call ID. Why pair results on the same cases?
 
-Resample customers as pairs of calls when estimating variation. In the worked program, start with <code>differences</code> at <code>[1, -1, 3]</code>. Follow that value to the result in step 5.
+Resample customers as pairs of calls when estimating variation.
 
 <a id="lesson-15-6-2-step-2"></a>
 
@@ -55,11 +62,13 @@ Subtract each candidate error from its baseline error on the identical order. Th
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a metric for the specific probability, decision or user outcome being assessed. A single number rarely measures all three.
+
 Use paired or grouped comparisons when candidates score the same customers.
 
 <a id="lesson-15-6-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.6.2 / Steps 4–5 · Statistical Comparison</strong></p>
+<p class="lesson-band"><strong>Section 15.6.2 / Steps 4–5 · Work it out · Preserve pairing and customer grouping when comparing two models</strong></p>
 
 <a id="lesson-15-6-2-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. A zero average can hide large opposing ch
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Write two losses beside the same call ID. Use this case to preserve pairing and customer grouping when comparing two models.
+
+**Worked reasoning.** When resampling a customer, carry both models’ entries for all of that customer’s calls together.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.6.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>differences</code> | <code>[1, -1, 3]</code> |
 | Terminal · final line | <code>1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -127,7 +144,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-6-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.6.2 / Steps 6–7 · Why resample by customer when comparing results?</strong></p>
+<p class="lesson-band"><strong>Section 15.6.2 / Steps 6–7 · Model and app · Why resample by customer when comparing results?</strong></p>
 
 <a id="lesson-15-6-2-step-6"></a>
 
@@ -170,6 +187,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-6-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -196,7 +215,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-6-2)
 
-**Continue.** [15.6.3 · Information Criteria (Statistical Models)](03-information-criteria-statistical-models.md#information-criteria-statistical-models). Comparing information criteria requires a compatible likelihood and parameter count. The available Brier ranking answers another question.
+**You’re ready to continue when you can preserve pairing and customer grouping when comparing two models** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.6.3 · Information Criteria (Statistical Models)](03-information-criteria-statistical-models.md#information-criteria-statistical-models). There you will identify the fit and complexity information needed for an information criterion.
 
 <!-- learning-navigation: start 15.6.2 bottom -->
 

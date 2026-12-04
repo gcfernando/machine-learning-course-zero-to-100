@@ -1,5 +1,8 @@
 <!-- node-id: 39.1; role: topic -->
 # Readiness and Spaced Review
+
+**By the end of this unit, you can check whether you can apply a learned distinction after a delay.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [39 Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) → 39.1 Readiness and Spaced Review
@@ -10,11 +13,15 @@
 |---|---|---|
 | 39.1.1 | Section | [Show Progress at Each Stage](01-show-progress-at-each-stage.md#show-progress-at-each-stage) |
 
+**Build on the parent lesson.** [39 · Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) introduces how to provide evidence that another learner can use to check a claimed result.
+
+**Before you start.** A capstone brings earlier skills together. A reviewer needs a record that links a claim to the exact input, procedure and observable result. [Revisit 31.5.1 · Document Portfolio Evidence](../../31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md#document-portfolio-evidence).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Readiness and Spaced Review](#lesson-39-1-part-1) · [2. Readiness and Spaced Review](#lesson-39-1-part-2) · [3. Why is explaining identical predictions and different outcomes a good review check?](#lesson-39-1-part-3) · [Practice and answers](#lesson-39-1-practice)
+[1. Readiness and Spaced Review](#lesson-39-1-part-1) · [2. Work it out · Check whether you can apply a learned distinction after a delay](#lesson-39-1-part-2) · [3. Model and app · Why is explaining identical predictions and different outcomes a good review check?](#lesson-39-1-part-3) · [Practice and answers](#lesson-39-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-39-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 39.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 39.1 / Steps 1–3 · Readiness and Spaced Review</strong></p>
 
 <a id="lesson-39-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which skills are due for a fresh attempt?
+Close the lesson and explain a blank versus zero in your own words. Which skills are due for a fresh attempt?
 
-Explain why equal input pairs yield equal scores and different observed outcomes. In the worked program, start with <code>today</code> at <code>5</code>. Follow that value to the result in step 5.
+Explain why equal input pairs yield equal scores and different observed outcomes.
 
 <a id="lesson-39-1-step-2"></a>
 
@@ -61,11 +68,13 @@ Set a review date after an unaided exercise. Move from recognition to explanatio
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the capstone to demonstrate transfer to a fresh case. If the check fails, revisit the specific skill it exposed before increasing the project scope.
+
 Schedule fresh attempts after a delay when assessing retention rather than immediate imitation.
 
 <a id="lesson-39-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 39.1 / Steps 4–5 · Readiness and Spaced Review</strong></p>
+<p class="lesson-band"><strong>Topic 39.1 / Steps 4–5 · Work it out · Check whether you can apply a learned distinction after a delay</strong></p>
 
 <a id="lesson-39-1-step-4"></a>
 
@@ -94,6 +103,12 @@ Follow the input into the calculation. After attempting the exercise, record wha
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Close the lesson and explain a blank versus zero in your own words. Use this case to check whether you can apply a learned distinction after a delay.
+
+**Worked reasoning.** Later try a fresh input and predict how it should be handled before opening the solution.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 39.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -101,6 +116,8 @@ Follow the input into the calculation. After attempting the exercise, record wha
 | Line 1 · <code>today</code> | <code>5</code> |
 | Line 2 · <code>due</code> | <code>{&#x27;split&#x27;: 3, &#x27;metrics&#x27;: 5, &#x27;serving&#x27;: 8}</code> |
 | Terminal · final line | <code>[&#x27;metrics&#x27;, &#x27;split&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -142,7 +159,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-39-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 39.1 / Steps 6–7 · Why is explaining identical predictions and different outcomes a good review check?</strong></p>
+<p class="lesson-band"><strong>Topic 39.1 / Steps 6–7 · Model and app · Why is explaining identical predictions and different outcomes a good review check?</strong></p>
 
 <a id="lesson-39-1-step-6"></a>
 
@@ -185,6 +202,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-39-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -213,7 +232,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-39-1)
 
-**Continue.** [39.1.1 · Show Progress at Each Stage](01-show-progress-at-each-stage.md#show-progress-at-each-stage). Track progress using a reproducible result and a fresh probe rather than counting pages opened.
+**You’re ready to continue when you can check whether you can apply a learned distinction after a delay** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [39.1.1 · Show Progress at Each Stage](01-show-progress-at-each-stage.md#show-progress-at-each-stage). There you will show progress with a small independently checkable task.
 
 <!-- learning-navigation: start 39.1 bottom -->
 

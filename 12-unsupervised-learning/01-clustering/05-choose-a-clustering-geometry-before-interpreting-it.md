@@ -1,16 +1,23 @@
 <!-- node-id: 12.1.5; role: section -->
 # Choose a clustering geometry before interpreting it
+
+**By the end of this unit, you can predict how weighting a distance changes which observations appear similar.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.1 Clustering](README.md#look-for-groups-without-outcome-labels) → 12.1.5 Other Clustering Methods
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.1 · Clustering](README.md#look-for-groups-without-outcome-labels) introduces how to group observations using chosen inputs and explain what the grouping means.
+
+**Before you start.** Unsupervised methods use patterns in input fields without a reference answer for every row. Distance depends on how those fields are represented. [Revisit 6.4 · Bivariate and Multivariate Analysis](../../06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a clustering geometry before interpreting it](#lesson-12-1-5-part-1) · [2. Choose a clustering geometry before interpreting it](#lesson-12-1-5-part-2) · [3. Which trade-off defines the distance between two call records?](#lesson-12-1-5-part-3) · [Practice and answers](#lesson-12-1-5-practice)
+[1. Choose a clustering geometry before interpreting it](#lesson-12-1-5-part-1) · [2. Work it out · Predict how weighting a distance changes which observations appear similar](#lesson-12-1-5-part-2) · [3. Model and app · Which trade-off defines the distance between two call records?](#lesson-12-1-5-part-3) · [Practice and answers](#lesson-12-1-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-1-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.1.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.1.5 / Steps 1–3 · Choose a clustering geometry before interpreting it</strong></p>
 
 <a id="lesson-12-1-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which similarity graph or summary should define a group?
+Give a channel mismatch a larger cost. Which similarity graph or summary should define a group?
 
-Choose whether two additional contacts should outweigh a change of channel before interpreting distance-based groups. In the worked program, start with <code>query</code> at <code>0.5</code>. Follow that value to the result in step 5.
+Choose whether two additional contacts should outweigh a change of channel before interpreting distance-based groups.
 
 <a id="lesson-12-1-5-step-2"></a>
 
@@ -61,11 +68,13 @@ The fixture runs BIRCH on the same six separated scalar measurements. The thresh
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use such methods to describe or flag patterns. If your claim is about subscribers, evaluate it separately against recorded subscription outcomes.
+
 Choose distance, scaling and categorical representation before interpreting cluster membership.
 
 <a id="lesson-12-1-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.1.5 / Steps 4–5 · Choose a clustering geometry before interpreting it</strong></p>
+<p class="lesson-band"><strong>Section 12.1.5 / Steps 4–5 · Work it out · Predict how weighting a distance changes which observations appear similar</strong></p>
 
 <a id="lesson-12-1-5-step-4"></a>
 
@@ -90,12 +99,20 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Give a channel mismatch a larger cost. Use this case to predict how weighting a distance changes which observations appear similar.
+
+**Worked reasoning.** Two same-channel calls keep their channel contribution of zero. Calls from different channels grow farther apart.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.1.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>query</code> | <code>0.5</code> |
 | Terminal · final line | <code>4</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -147,7 +164,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-1-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.1.5 / Steps 6–7 · Which trade-off defines the distance between two call records?</strong></p>
+<p class="lesson-band"><strong>Section 12.1.5 / Steps 6–7 · Model and app · Which trade-off defines the distance between two call records?</strong></p>
 
 <a id="lesson-12-1-5-step-6"></a>
 
@@ -190,6 +207,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-12-1-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -219,7 +238,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-1-5)
 
-**Continue.** [12.1.6 · Measure separation and agreement without confusing them](06-measure-separation-and-agreement-without-confusing-them.md#measure-separation-and-agreement-without-confusing-them). Good separation between channels can coexist with both channels containing subscriptions and non-subscriptions. Compare the two questions separately.
+**You’re ready to continue when you can predict how weighting a distance changes which observations appear similar** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.1.6 · Evaluating Clusters](06-measure-separation-and-agreement-without-confusing-them.md#measure-separation-and-agreement-without-confusing-them). There you will choose a cluster evaluation that reflects the intended use.
 
 <!-- learning-navigation: start 12.1.5 bottom -->
 

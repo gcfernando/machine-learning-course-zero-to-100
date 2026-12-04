@@ -1,16 +1,23 @@
 <!-- node-id: 21.2.1; role: section -->
 # Choose color only when its signal matters
+
+**By the end of this unit, you can decide whether converting an image to grayscale would erase task information.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → [21.2 Image Preprocessing and Augmentation](README.md#transform-images-and-annotations-together) → 21.2.1 Choose Grayscale or Color
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [21.2 · Image Preprocessing and Augmentation](README.md#transform-images-and-annotations-together) introduces how to transform an image and its annotation consistently.
+
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose color only when its signal matters](#lesson-21-2-1-part-1) · [2. Choose color only when its signal matters](#lesson-21-2-1-part-2) · [3. Why do colors chosen for the teaching chart say nothing about image features in the data?](#lesson-21-2-1-part-3) · [Practice and answers](#lesson-21-2-1-practice)
+[1. Choose color only when its signal matters](#lesson-21-2-1-part-1) · [2. Work it out · Decide whether converting an image to grayscale would erase task information](#lesson-21-2-1-part-2) · [3. Model and app · Why do colors chosen for the teaching chart say nothing about image features in the data?](#lesson-21-2-1-part-3) · [Practice and answers](#lesson-21-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-21-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 21.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 21.2.1 / Steps 1–3 · Choose color only when its signal matters</strong></p>
 
 <a id="lesson-21-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Could grayscale erase the class distinction?
+Imagine two colored marks with equal brightness. Could grayscale erase the class distinction?
 
-The categories email and phone can be represented by colored marks for teaching. In the worked program, start with <code>rgb</code> at <code>[[[255, 0, 0], [0, 255, 0]]]</code>. Follow that value to the result in step 5.
+The categories email and phone can be represented by colored marks for teaching.
 
 <a id="lesson-21-2-1-step-2"></a>
 
@@ -59,11 +66,13 @@ The tiny red/green pair converts with Pillow's luminance convention and displays
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Keep color channels when hue carries task information that grayscale would erase.
 
 <a id="lesson-21-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 21.2.1 / Steps 4–5 · Choose color only when its signal matters</strong></p>
+<p class="lesson-band"><strong>Section 21.2.1 / Steps 4–5 · Work it out · Decide whether converting an image to grayscale would erase task information</strong></p>
 
 <a id="lesson-21-2-1-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Imagine two colored marks with equal brightness. Use this case to decide whether converting an image to grayscale would erase task information.
+
+**Worked reasoning.** They can look identical after conversion to gray. Keep color if their distinction determines the answer.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 21.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -95,6 +110,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 3 · <code>rgb</code> | <code>[[[255, 0, 0], [0, 255, 0]]]</code> |
 | Line 4 · <code>gray</code> | <code>[[76, 150]]</code> |
 | Terminal · final line | <code>[[76, 150]]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -139,7 +156,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 21.2.1 / Steps 6–7 · Why do colors chosen for the teaching chart say nothing about image features in the data?</strong></p>
+<p class="lesson-band"><strong>Section 21.2.1 / Steps 6–7 · Model and app · Why do colors chosen for the teaching chart say nothing about image features in the data?</strong></p>
 
 <a id="lesson-21-2-1-step-6"></a>
 
@@ -182,6 +199,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-21-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -211,7 +230,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-2-1)
 
-**Continue.** [21.3 · Choose outputs for the vision question](../03-vision-tasks/README.md#choose-outputs-for-the-vision-question). A box, a mask and a class probability answer different questions. This demo returns a subscription probability and a contact decision.
+**You’re ready to continue when you can decide whether converting an image to grayscale would erase task information** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21.3 · Core Vision Tasks](../03-vision-tasks/README.md#choose-outputs-for-the-vision-question). There you will match a vision question to a class, a box or a pixel mask.
 
 <!-- learning-navigation: start 21.2.1 bottom -->
 

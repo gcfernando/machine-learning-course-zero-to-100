@@ -1,5 +1,8 @@
 <!-- node-id: 28; role: chapter -->
 # Monitoring and maintenance
+
+**By the end of this unit, you can separate immediately observable service signals from outcomes that arrive later.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -17,11 +20,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** Monitoring records what a running service does. A label is the observed outcome, which may arrive days after a prediction. [Revisit 15.5 · Error Analysis](../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Monitoring and maintenance](#lesson-28-part-1) · [2. Monitoring and maintenance](#lesson-28-part-2) · [3. Which checks are possible immediately and which depend on label maturity?](#lesson-28-part-3) · [Practice and answers](#lesson-28-practice)
+[1. Monitoring and maintenance](#lesson-28-part-1) · [2. Work it out · Separate immediately observable service signals from outcomes that arrive later](#lesson-28-part-2) · [3. Model and app · Which checks are possible immediately and which depend on label maturity?](#lesson-28-part-3) · [Practice and answers](#lesson-28-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,7 +50,7 @@
 
 <a id="lesson-28-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 28 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 28 / Steps 1–3 · Monitoring and maintenance</strong></p>
 
 <a id="lesson-28-step-1"></a>
 
@@ -83,6 +88,8 @@ Run `python projects/pre-call/monitor.py` from the course root using the pinned 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Monitor request behavior immediately. Wait for sufficiently mature, correctly linked outcomes before interpreting prediction error.
+
 Monitor immediately observable service behavior and later outcome quality on their respective timelines.
 
 A score is immediate and its answer arrives later.
@@ -91,7 +98,7 @@ Exclude eventual call duration from fitting. On this synthetic file it reveals t
 
 <a id="lesson-28-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 28 / Steps 4–5 · Monitoring and maintenance</strong></p>
+<p class="lesson-band"><strong>Chapter 28 / Steps 4–5 · Work it out · Separate immediately observable service signals from outcomes that arrive later</strong></p>
 
 <a id="lesson-28-step-4"></a>
 
@@ -109,6 +116,10 @@ The label is released ten days after each call. Duration is recorded after conta
 <a id="lesson-28-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** At request time you can count requests and errors. Use this case to separate immediately observable service signals from outcomes that arrive later.
+
+**Worked reasoning.** The seven-day subscription label cannot be scored until its observation window and reporting process permit it.
 
 **Work it through on paper.** Wait for its outcome to be recorded and join it to the original prediction identity. Until then, count it among pending outcomes and report the fraction of cases with known answers.
 
@@ -134,7 +145,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-28-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 28 / Steps 6–7 · Which checks are possible immediately and which depend on label maturity?</strong></p>
+<p class="lesson-band"><strong>Chapter 28 / Steps 6–7 · Model and app · Which checks are possible immediately and which depend on label maturity?</strong></p>
 
 <a id="lesson-28-step-6"></a>
 
@@ -187,7 +198,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-28)
 
-**Continue.** [28.1 · Monitor data,decisions,outcomes and service together](01-monitoring-signals/README.md#monitor-datadecisionsoutcomes-and-service-together). Separate input, prediction, action and delayed outcome records before calculating a success rate.
+**You’re ready to continue when you can separate immediately observable service signals from outcomes that arrive later** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [28.1 · What to Monitor](01-monitoring-signals/README.md#monitor-datadecisionsoutcomes-and-service-together). There you will report how many predictions are actually covered by an outcome metric.
 
 <!-- learning-navigation: start 28 bottom -->
 

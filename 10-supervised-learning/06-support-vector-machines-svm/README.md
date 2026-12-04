@@ -1,16 +1,23 @@
 <!-- node-id: 10.6; role: topic -->
 # Fit a margin on a scaled feature
+
+**By the end of this unit, you can explain why the units of an input can affect a margin-based model.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → 10.6 Support Vector Machines (SVM)
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10 · Supervised Learning](../README.md#supervised-learning) introduces how to explain what a supervised model can predict when equal inputs have different observed answers.
+
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Fit a margin on a scaled feature](#lesson-10-6-part-1) · [2. Fit a margin on a scaled feature](#lesson-10-6-part-2) · [3. Why scale counts before interpreting the margin?](#lesson-10-6-part-3) · [Practice and answers](#lesson-10-6-practice)
+[1. Fit a margin on a scaled feature](#lesson-10-6-part-1) · [2. Work it out · Explain why the units of an input can affect a margin-based model](#lesson-10-6-part-2) · [3. Model and app · Why scale counts before interpreting the margin?](#lesson-10-6-part-3) · [Practice and answers](#lesson-10-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-10-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 10.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 10.6 / Steps 1–3 · Fit a margin on a scaled feature</strong></p>
 
 <a id="lesson-10-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why scale counts before interpreting the margin?
+Write a distance first in individual contacts and then in hundreds. Why scale counts before interpreting the margin?
 
-Distance to a separating boundary depends on feature units. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+Distance to a separating boundary depends on feature units.
 
 <a id="lesson-10-6-step-2"></a>
 
@@ -59,11 +66,13 @@ An SVM chooses a separating boundary using a margin objective. Support vectors d
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Fit scaling with a margin model when features use differing numerical units.
 
 <a id="lesson-10-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 10.6 / Steps 4–5 · Fit a margin on a scaled feature</strong></p>
+<p class="lesson-band"><strong>Topic 10.6 / Steps 4–5 · Work it out · Explain why the units of an input can affect a margin-based model</strong></p>
 
 <a id="lesson-10-6-step-4"></a>
 
@@ -88,6 +97,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Write a distance first in individual contacts and then in hundreds. Use this case to explain why the units of an input can affect a margin-based model.
+
+**Worked reasoning.** Its numerical size changes even though the caller did not. The scaler and penalty must be considered together.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 11 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
 | Line 19 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -156,7 +173,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 10.6 / Steps 6–7 · Why scale counts before interpreting the margin?</strong></p>
+<p class="lesson-band"><strong>Topic 10.6 / Steps 6–7 · Model and app · Why scale counts before interpreting the margin?</strong></p>
 
 <a id="lesson-10-6-step-6"></a>
 
@@ -199,6 +216,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -227,7 +246,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-6)
 
-**Continue.** [10.7 · Read a root split and its leaves](../07-decision-trees/README.md#read-a-root-split-and-its-leaves). A shallow tree splits the training calls and assigns one probability per leaf. Read its held-out error against the logistic rule.
+**You’re ready to continue when you can explain why the units of an input can affect a margin-based model** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.7 · Decision Trees](../07-decision-trees/README.md#read-a-root-split-and-its-leaves). There you will trace a record through the threshold rule of a decision tree.
 
 <!-- learning-navigation: start 10.6 bottom -->
 

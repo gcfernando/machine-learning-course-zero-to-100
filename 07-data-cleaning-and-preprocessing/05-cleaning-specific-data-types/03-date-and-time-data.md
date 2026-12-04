@@ -1,14 +1,21 @@
 <!-- node-id: 7.5.3; role: section -->
 # Put two clock readings on one timeline
+
+**By the end of this unit, you can compare timestamps after accounting for their time zones.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.5 Cleaning Specific Data Types](README.md#give-each-field-a-contract) → 7.5.3 Date and Time Data
+
+**Build on the parent lesson.** [7.5 · Cleaning Specific Data Types](README.md#give-each-field-a-contract) introduces how to write a validation rule appropriate to a field’s data type.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Put two clock readings on one timeline](#lesson-7-5-3-part-1) · [2. Put two clock readings on one timeline](#lesson-7-5-3-part-2) · [3. Could two differently formatted clock readings represent the same instant?](#lesson-7-5-3-part-3) · [Practice and answers](#lesson-7-5-3-practice)
+[1. Put two clock readings on one timeline](#lesson-7-5-3-part-1) · [2. Work it out · Compare timestamps after accounting for their time zones](#lesson-7-5-3-part-2) · [3. Model and app · Could two differently formatted clock readings represent the same instant?](#lesson-7-5-3-part-3) · [Practice and answers](#lesson-7-5-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,7 +40,7 @@
 
 <a id="lesson-7-5-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.5.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.5.3 / Steps 1–3 · Put two clock readings on one timeline</strong></p>
 
 <a id="lesson-7-5-3-step-1"></a>
 
@@ -55,11 +62,13 @@ A departure at 09:00 with offset +02:00 is 07:00 UTC. An arrival at 08:00 UTC is
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Resolve time zones before comparing clocks, computing delays or splitting events by date.
 
 <a id="lesson-7-5-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.5.3 / Steps 4–5 · Put two clock readings on one timeline</strong></p>
+<p class="lesson-band"><strong>Section 7.5.3 / Steps 4–5 · Work it out · Compare timestamps after accounting for their time zones</strong></p>
 
 <a id="lesson-7-5-3-step-4"></a>
 
@@ -78,11 +87,19 @@ The label is released ten days after each call. Duration is recorded after conta
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** At UTC+2, 02:00 refers to 00:00 UTC on the same date. Use this case to compare timestamps after accounting for their time zones.
+
+**Worked reasoning.** Convert to one common time basis before subtracting timestamps.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.5.3.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · final line | <code>1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -129,7 +146,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-5-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.5.3 / Steps 6–7 · Could two differently formatted clock readings represent the same instant?</strong></p>
+<p class="lesson-band"><strong>Section 7.5.3 / Steps 6–7 · Model and app · Could two differently formatted clock readings represent the same instant?</strong></p>
 
 <a id="lesson-7-5-3-step-6"></a>
 
@@ -172,6 +189,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-5-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -200,7 +219,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-5-3)
 
-**Continue.** [7.5.4 · Preserve an integer identifier exactly](04-large-numbers.md#preserve-an-integer-identifier-exactly). Treat identifiers as exact keys even when they contain digits too large for convenient numeric conversion.
+**You’re ready to continue when you can compare timestamps after accounting for their time zones** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.5.4 · Large Numbers](04-large-numbers.md#preserve-an-integer-identifier-exactly). There you will retain exact identifiers and check precision when reading large numbers.
 
 <!-- learning-navigation: start 7.5.3 bottom -->
 

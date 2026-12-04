@@ -1,16 +1,23 @@
 <!-- node-id: 16.2; role: topic -->
 # Read coefficients on the scale they were fitted
+
+**By the end of this unit, you can translate a coefficient’s input unit back into a real measurement.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [16 Interpretability and Explainable AI (XAI)](../README.md#interpretability-and-explainable-ai) → 16.2 Intrinsically Interpretable Models
 
 **Before you begin.** [4.4.5 · Choose an action using expected loss](../../04-machine-learning-fundamentals/04-core-concepts/05-risk-and-decisions.md#choose-an-action-using-expected-loss) · [8.5.4 · Measure importance on a held-out development set](../../08-feature-engineering-and-feature-selection/05-feature-selection/04-measure-importance-on-a-held-out-development-set.md#measure-importance-on-a-held-out-development-set)
 
+**Build on the parent lesson.** [16 · Interpretability and Explainable AI (XAI)](../README.md#interpretability-and-explainable-ai) introduces how to distinguish an explanation of a model score from a claim about a real-world cause.
+
+**Before you start.** An explanation describes how a particular model uses information. A causal effect would describe what changes in the world after an intervention. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read coefficients on the scale they were fitted](#lesson-16-2-part-1) · [2. Read coefficients on the scale they were fitted](#lesson-16-2-part-2) · [3. In what units does the numeric coefficient operate?](#lesson-16-2-part-3) · [Practice and answers](#lesson-16-2-practice)
+[1. Read coefficients on the scale they were fitted](#lesson-16-2-part-1) · [2. Work it out · Translate a coefficient’s input unit back into a real measurement](#lesson-16-2-part-2) · [3. Model and app · In what units does the numeric coefficient operate?](#lesson-16-2-part-3) · [Practice and answers](#lesson-16-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-16-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 16.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 16.2 / Steps 1–3 · Read coefficients on the scale they were fitted</strong></p>
 
 <a id="lesson-16-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does one coefficient measure?
+If one standardized unit represents two raw contacts, increasing the raw count by one changes that feature by one half. What does one coefficient measure?
 
-The numeric coefficient multiplies a standardized count. In the worked program, start with <code>query</code> at <code>1</code>. Follow that value to the result in step 5.
+The numeric coefficient multiplies a standardized count.
 
 <a id="lesson-16-2-step-2"></a>
 
@@ -61,11 +68,13 @@ Small decision trees and rule lists expose paths or conditions. Generalized Addi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use explanations to inspect the fitted rule. Use a separate causal design before recommending an intervention based on that explanation.
+
 Interpret a coefficient on the representation and output scale actually fitted.
 
 <a id="lesson-16-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 16.2 / Steps 4–5 · Read coefficients on the scale they were fitted</strong></p>
+<p class="lesson-band"><strong>Topic 16.2 / Steps 4–5 · Work it out · Translate a coefficient’s input unit back into a real measurement</strong></p>
 
 <a id="lesson-16-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If one standardized unit represents two raw contacts, increasing the raw count by one changes that feature by one half. Use this case to translate a coefficient’s input unit back into a real measurement.
+
+**Worked reasoning.** Interpret the coefficient on its fitted scale.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 16.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>coefficient</code> | <code>0.693147</code> |
 | Line 6 · <code>probability</code> | <code>0.666667</code> |
 | Terminal · final line | <code>0.6931 2.0 0.6667</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-16-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 16.2 / Steps 6–7 · In what units does the numeric coefficient operate?</strong></p>
+<p class="lesson-band"><strong>Topic 16.2 / Steps 6–7 · Model and app · In what units does the numeric coefficient operate?</strong></p>
 
 <a id="lesson-16-2-step-6"></a>
 
@@ -193,6 +210,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-16-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -222,7 +241,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-16-2)
 
-**Continue.** [16.3 · Ask what a global perturbation changes](../03-global-methods/README.md#ask-what-a-global-perturbation-changes). Shuffling channel or contact count can create combinations absent from training. Inspect observed pairs before interpreting global importance.
+**You’re ready to continue when you can translate a coefficient’s input unit back into a real measurement** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [16.3 · Global Model-Agnostic Methods](../03-global-methods/README.md#ask-what-a-global-perturbation-changes). There you will spot a limitation of a global feature-importance experiment.
 
 <!-- learning-navigation: start 16.2 bottom -->
 

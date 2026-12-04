@@ -1,16 +1,23 @@
 <!-- node-id: 28.1.3; role: section -->
 # Monitor request reliability and resource use
+
+**By the end of this unit, you can calculate request throughput and success rate with explicit denominators.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [28 Monitoring and Maintenance](../README.md#monitoring-and-maintenance) → [28.1 What to Monitor](README.md#monitor-datadecisionsoutcomes-and-service-together) → 28.1.3 Operational Monitoring
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [28.1 · What to Monitor](README.md#monitor-datadecisionsoutcomes-and-service-together) introduces how to report how many predictions are actually covered by an outcome metric.
+
+**Before you start.** Monitoring records what a running service does. A label is the observed outcome, which may arrive days after a prediction. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Monitor request reliability and resource use](#lesson-28-1-3-part-1) · [2. Monitor request reliability and resource use](#lesson-28-1-3-part-2) · [3. How do invalid-request counts differ from prediction-error counts?](#lesson-28-1-3-part-3) · [Practice and answers](#lesson-28-1-3-practice)
+[1. Monitor request reliability and resource use](#lesson-28-1-3-part-1) · [2. Work it out · Calculate request throughput and success rate with explicit denominators](#lesson-28-1-3-part-2) · [3. Model and app · How do invalid-request counts differ from prediction-error counts?](#lesson-28-1-3-part-3) · [Practice and answers](#lesson-28-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-28-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 28.1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 28.1.3 / Steps 1–3 · Monitor request reliability and resource use</strong></p>
 
 <a id="lesson-28-1-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Are callers getting usable results on time?
+Twenty requests arrive in four seconds and eighteen succeed. Are callers getting usable results on time?
 
-Count invalid requests and server failures separately from wrong predictions. In the worked program, start with <code>latencies</code> at <code>[20, 30, 50, 150]</code>. Follow that value to the result in step 5.
+Count invalid requests and server failures separately from wrong predictions.
 
 <a id="lesson-28-1-3-step-2"></a>
 
@@ -59,11 +66,13 @@ CPU,GPU and memory measurements need a sampling interval and scope. Quantile agg
 
 ## 3. When and where to use it
 
+**Choose the situation.** Monitor request behavior immediately. Wait for sufficiently mature, correctly linked outcomes before interpreting prediction error.
+
 Measure throughput, success and tail latency under the same declared time window and workload.
 
 <a id="lesson-28-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 28.1.3 / Steps 4–5 · Monitor request reliability and resource use</strong></p>
+<p class="lesson-band"><strong>Section 28.1.3 / Steps 4–5 · Work it out · Calculate request throughput and success rate with explicit denominators</strong></p>
 
 <a id="lesson-28-1-3-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Twenty requests arrive in four seconds and eighteen succeed. Use this case to calculate request throughput and success rate with explicit denominators.
+
+**Worked reasoning.** Arrival throughput is five per second. The observed success fraction is eighteen twentieths.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 28.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -95,6 +110,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 1 · <code>latencies</code> | <code>[20, 30, 50, 150]</code> |
 | Line 2 · <code>deadline</code> | <code>100</code> |
 | Terminal · final line | <code>throughput 2.0 requests per second over2seconds</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -137,7 +154,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-28-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 28.1.3 / Steps 6–7 · How do invalid-request counts differ from prediction-error counts?</strong></p>
+<p class="lesson-band"><strong>Section 28.1.3 / Steps 6–7 · Model and app · How do invalid-request counts differ from prediction-error counts?</strong></p>
 
 <a id="lesson-28-1-3-step-6"></a>
 
@@ -180,6 +197,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-28-1-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -211,7 +230,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-28-1-3)
 
-**Continue.** [28.1.4 · Match late outcomes to frozen prediction identities](04-match-late-outcomes-to-frozen-prediction-identities.md#match-late-outcomes-to-frozen-prediction-identities). Join an outcome by immutable event ID. Joining only on customer can attach the second call's answer to the first prediction.
+**You’re ready to continue when you can calculate request throughput and success rate with explicit denominators** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [28.1.4 · Match Batch Predictions to Later Outcomes](04-match-late-outcomes-to-frozen-prediction-identities.md#match-late-outcomes-to-frozen-prediction-identities). There you will match a delayed label to the original scoring opportunity.
 
 <!-- learning-navigation: start 28.1.3 bottom -->
 

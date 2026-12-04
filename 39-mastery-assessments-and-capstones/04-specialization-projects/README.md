@@ -1,5 +1,8 @@
 <!-- node-id: 39.4; role: topic -->
 # Specialization Projects
+
+**By the end of this unit, you can identify what changes and what stays comparable in a domain capstone.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [39 Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) → 39.4 Specialization Projects
@@ -10,11 +13,15 @@
 |---|---|---|
 | 39.4.1 | Section | [Demonstrate Transfer in a Chosen Domain](01-demonstrate-transfer-in-a-chosen-domain.md#demonstrate-transfer-in-a-chosen-domain) |
 
+**Build on the parent lesson.** [39 · Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) introduces how to provide evidence that another learner can use to check a claimed result.
+
+**Before you start.** A capstone brings earlier skills together. A reviewer needs a record that links a claim to the exact input, procedure and observable result. [Revisit 31.5.1 · Document Portfolio Evidence](../../31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md#document-portfolio-evidence).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Specialization Projects](#lesson-39-4-part-1) · [2. Specialization Projects](#lesson-39-4-part-2) · [3. Which observations and evaluation units must a new specialization supply?](#lesson-39-4-part-3) · [Practice and answers](#lesson-39-4-practice)
+[1. Specialization Projects](#lesson-39-4-part-1) · [2. Work it out · Identify what changes and what stays comparable in a domain capstone](#lesson-39-4-part-2) · [3. Model and app · Which observations and evaluation units must a new specialization supply?](#lesson-39-4-part-3) · [Practice and answers](#lesson-39-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-39-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 39.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 39.4 / Steps 1–3 · Specialization Projects</strong></p>
 
 <a id="lesson-39-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What changes when transferring a forecasting project?
+Moving to speech needs recordings, reference transcripts or labels, and appropriate metrics. What changes when transferring a forecasting project?
 
-A specialization project must document its new source of observations and its evaluation unit before adding a new modality. In the worked program, start with <code>horizon</code> at <code>1</code>. Follow that value to the result in step 5.
+A specialization project must document its new source of observations and its evaluation unit before adding a new modality.
 
 <a id="lesson-39-4-step-2"></a>
 
@@ -61,11 +68,13 @@ A specialization project should identify an assumption that fails in a new setti
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the capstone to demonstrate transfer to a fresh case. If the check fails, revisit the specific skill it exposed before increasing the project scope.
+
 Choose a specialization project with domain-appropriate observations, baseline and evaluation.
 
 <a id="lesson-39-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 39.4 / Steps 4–5 · Specialization Projects</strong></p>
+<p class="lesson-band"><strong>Topic 39.4 / Steps 4–5 · Work it out · Identify what changes and what stays comparable in a domain capstone</strong></p>
 
 <a id="lesson-39-4-step-4"></a>
 
@@ -90,6 +99,12 @@ Follow the input into the calculation. Coverage is a feasibility criterion. Meas
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Moving to speech needs recordings, reference transcripts or labels, and appropriate metrics. Use this case to identify what changes and what stays comparable in a domain capstone.
+
+**Worked reasoning.** Keep the explicit split, baseline and repeatable run that made the tabular comparison checkable.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 39.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Follow the input into the calculation. Coverage is a feasibility criterion. Meas
 | Line 1 · <code>horizon</code> | <code>1</code> |
 | Line 2 · <code>lead</code> | <code>3</code> |
 | Terminal · final line | <code>2 uncovered days</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -139,7 +156,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-39-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 39.4 / Steps 6–7 · Which observations and evaluation units must a new specialization supply?</strong></p>
+<p class="lesson-band"><strong>Topic 39.4 / Steps 6–7 · Model and app · Which observations and evaluation units must a new specialization supply?</strong></p>
 
 <a id="lesson-39-4-step-6"></a>
 
@@ -184,6 +201,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-39-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -212,7 +231,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-39-4)
 
-**Continue.** [39.4.1 · Demonstrate Transfer in a Chosen Domain](01-demonstrate-transfer-in-a-chosen-domain.md#demonstrate-transfer-in-a-chosen-domain). Show what transfers from grouped call evaluation and what must change when the new domain groups by speaker, document or scene.
+**You’re ready to continue when you can identify what changes and what stays comparable in a domain capstone** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [39.4.1 · Demonstrate Transfer in a Chosen Domain](01-demonstrate-transfer-in-a-chosen-domain.md#demonstrate-transfer-in-a-chosen-domain). There you will state what a small transfer experiment supports when a candidate ties its baseline.
 
 <!-- learning-navigation: start 39.4 bottom -->
 

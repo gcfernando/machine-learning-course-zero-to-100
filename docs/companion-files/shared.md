@@ -18,6 +18,7 @@ Open this folder’s README first. It introduces the material and links to the s
 | [.editorconfig](../../.editorconfig) | Supporting project file. | Shared resource |
 | [.gitattributes](../../.gitattributes) | Supporting project file. | Shared resource |
 | [.gitignore](../../.gitignore) | Supporting project file. | Shared resource |
+| [.tern-workspace.json](../../.tern-workspace.json) | Machine-readable records, settings or results. | Shared resource |
 | [CHANGELOG.md](../../CHANGELOG.md) | Changes | Shared resource |
 | [CONTRIBUTING.md](../../CONTRIBUTING.md) | Corrections and contributions | Shared resource |
 | [LICENSE](../../LICENSE) | Supporting project file. | Shared resource |
@@ -217,7 +218,9 @@ Use the file descriptions to find the original source or supporting record for t
 | [advanced-depth-workshop.md](../advanced-depth-workshop.md) | 🔬 Advanced objective workshop | Shared resource |
 | [advanced-release-review.md](../advanced-release-review.md) | Advanced applications and content review | Shared resource |
 | [audit-additions.md](../audit-additions.md) | Twelve additions and their acceptance checks | Shared resource |
+| [beginner-readability-review.html](../beginner-readability-review.html) | Application or reader layout. | Shared resource |
 | [beginner-route.md](../beginner-route.md) | 🧭 Optional beginner path | Shared resource |
+| [beginner-unit-review.json](../beginner-unit-review.json) | Machine-readable records, settings or results. | Shared resource |
 | [ch03-ch07-exercise-review.md](../ch03-ch07-exercise-review.md) | Independent Chapter 03 and core Chapter 07 exercise review | Shared resource |
 | [chapter-one-completion-nodes.json](../chapter-one-completion-nodes.json) | Machine-readable records, settings or results. | Shared resource |
 | [chapter-one-tools-nodes.json](../chapter-one-tools-nodes.json) | Machine-readable records, settings or results. | Shared resource |

@@ -1,16 +1,23 @@
 <!-- node-id: 8.5.4; role: section -->
 # Measure importance on a held-out development set
+
+**By the end of this unit, you can measure how shuffling a feature changes held-out performance.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.5 Feature Selection](README.md#keep-a-feature-only-for-a-stated-reason) → 8.5.4 Model-Agnostic Importance
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.5 · Feature Selection](README.md#keep-a-feature-only-for-a-stated-reason) introduces how to decide whether a proposed feature can survive selection and deployment.
+
+**Before you start.** Feature selection chooses which inputs a model may use. A held-out group consists of records excluded from fitting. [Revisit 4.4.2 · Generalization](../../04-machine-learning-fundamentals/04-core-concepts/02-generalization.md#compare-training-success-with-new-cases).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Measure importance on a held-out development set](#lesson-8-5-4-part-1) · [2. Measure importance on a held-out development set](#lesson-8-5-4-part-2) · [3. What does shuffling the channel column actually test?](#lesson-8-5-4-part-3) · [Practice and answers](#lesson-8-5-4-practice)
+[1. Measure importance on a held-out development set](#lesson-8-5-4-part-1) · [2. Work it out · Measure how shuffling a feature changes held-out performance](#lesson-8-5-4-part-2) · [3. Model and app · What does shuffling the channel column actually test?](#lesson-8-5-4-part-3) · [Practice and answers](#lesson-8-5-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-5-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.5.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.5.4 / Steps 1–3 · Measure importance on a held-out development set</strong></p>
 
 <a id="lesson-8-5-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What changes when a feature’s values are shuffled?
+Keep each held-out outcome fixed and permute the channel column. What changes when a feature’s values are shuffled?
 
-Measure permutation importance on held-out development rows while respecting dependencies. In the worked program, start with <code>query</code> at <code>[12, 0]</code>. Follow that value to the result in step 5.
+Measure permutation importance on held-out development rows while respecting dependencies.
 
 <a id="lesson-8-5-4-step-2"></a>
 
@@ -59,11 +66,13 @@ Fit a linear model using development-training x and an unrelated alternating fea
 
 ## 3. When and where to use it
 
+**Choose the situation.** Select inputs within development data. A useful-looking feature that arrives after the decision still fails the availability requirement.
+
 Measure permutation importance on held-out data when the question concerns dependence of a frozen model on a feature.
 
 <a id="lesson-8-5-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 8.5.4 / Steps 4–5 · Measure importance on a held-out development set</strong></p>
+<p class="lesson-band"><strong>Section 8.5.4 / Steps 4–5 · Work it out · Measure how shuffling a feature changes held-out performance</strong></p>
 
 <a id="lesson-8-5-4-step-4"></a>
 
@@ -89,6 +98,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Keep each held-out outcome fixed and permute the channel column. Use this case to measure how shuffling a feature changes held-out performance.
+
+**Worked reasoning.** Score the same frozen model again. The difference measures sensitivity to breaking the association in that sample.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.5.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 6 · <code>y</code> | <code>[0, 2, 4, 6, 8, 10, 12, 14, 16, 18]</code> |
 | Line 8 · <code>y_validation</code> | <code>[20, 22, 24, 26, 28, 30, 32, 34, 36, 38]</code> |
 | Terminal · final line | <code>24.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -155,7 +172,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-5-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.5.4 / Steps 6–7 · What does shuffling the channel column actually test?</strong></p>
+<p class="lesson-band"><strong>Section 8.5.4 / Steps 6–7 · Model and app · What does shuffling the channel column actually test?</strong></p>
 
 <a id="lesson-8-5-4-step-6"></a>
 
@@ -198,6 +215,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-5-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -227,7 +246,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-5-4)
 
-**Continue.** [8.5.5 · Read a feature comparison with its units](05-read-a-feature-comparison-with-its-units.md#read-a-feature-comparison-with-its-units). Interpret a coefficient with the units of its fitted input before comparing magnitudes.
+**You’re ready to continue when you can measure how shuffling a feature changes held-out performance** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.5.5 · Visualization for Feature Engineering and Selection](05-read-a-feature-comparison-with-its-units.md#read-a-feature-comparison-with-its-units). There you will interpret feature importance with its scale and units visible.
 
 <!-- learning-navigation: start 8.5.4 bottom -->
 

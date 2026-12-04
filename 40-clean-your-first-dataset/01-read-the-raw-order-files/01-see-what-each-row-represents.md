@@ -1,16 +1,23 @@
 <!-- node-id: 40.1.1; role: section -->
 # See what each row represents
+
+**By the end of this unit, you can distinguish equal item counts from duplicate events.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [40 Clean Your First Dataset](../README.md#clean-your-first-dataset) → [40.1 Read the Raw Order Files](README.md#read-the-raw-order-files) → 40.1.1 See What Each Row Represents
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [40.1 · Read the Raw Order Files](README.md#read-the-raw-order-files) introduces how to read a raw order table without changing its identifiers or missing values.
+
+**Before you start.** Raw records are the values as delivered. A cleaning contract records what to accept, transform or quarantine and any replacements learned from training. [Revisit 7.1.1 · Identifying Missing Values](../../07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md#which-tokens-carry-missing-information).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. See what each row represents](#lesson-40-1-1-part-1) · [2. See what each row represents](#lesson-40-1-1-part-2) · [3. Why is a repeated customer ID insufficient evidence of a duplicate?](#lesson-40-1-1-part-3) · [Practice and answers](#lesson-40-1-1-practice)
+[1. See what each row represents](#lesson-40-1-1-part-1) · [2. Work it out · Distinguish equal item counts from duplicate events](#lesson-40-1-1-part-2) · [3. Model and app · Why is a repeated customer ID insufficient evidence of a duplicate?](#lesson-40-1-1-part-3) · [Practice and answers](#lesson-40-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-40-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 40.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 40.1.1 / Steps 1–3 · See what each row represents</strong></p>
 
 <a id="lesson-40-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why is a repeated customer ID insufficient evidence of a duplicate?
+Two stores each report eight units. Why is a repeated customer ID insufficient evidence of a duplicate?
 
-A row represents an opportunity rather than a unique customer. In the worked program, start with <code>row</code> at <code>{&#x27;order_id&#x27;: &#x27;A003&#x27;, &#x27;service&#x27;: &#x27;STD&#x27;, &#x27;items&#x27;: &#x27;&#x27;}</code>. Follow that value to the result in step 5.
+A row represents an opportunity rather than a unique customer.
 
 <a id="lesson-40-1-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Follow A003. Its service says STD and its final field is blank. Blank means no c
 
 ## 3. When and where to use it
 
+**Choose the situation.** Preserve a raw copy and an audit trail. Reuse learned quantities on later records unless intentionally training a new version.
+
 Define one stock or delivery observation before deciding which rows can be aggregated or removed.
 
 <a id="lesson-40-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 40.1.1 / Steps 4–5 · See what each row represents</strong></p>
+<p class="lesson-band"><strong>Section 40.1.1 / Steps 4–5 · Work it out · Distinguish equal item counts from duplicate events</strong></p>
 
 <a id="lesson-40-1-1-step-4"></a>
 
@@ -92,12 +101,20 @@ Read each labeled card separately. The printed values describe the worked record
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two stores each report eight units. Use this case to distinguish equal item counts from duplicate events.
+
+**Worked reasoning.** Equal measurements do not identify a repeated delivery. Compare event keys and source history before dropping a row.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 40.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 4 · <code>row</code> | <code>{&#x27;order_id&#x27;: &#x27;A003&#x27;, &#x27;service&#x27;: &#x27;STD&#x27;, &#x27;items&#x27;: &#x27;&#x27;}</code> |
 | Terminal · final line | <code>A003 &#x27;&#x27;</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -149,7 +166,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-40-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 40.1.1 / Steps 6–7 · Why is a repeated customer ID insufficient evidence of a duplicate?</strong></p>
+<p class="lesson-band"><strong>Section 40.1.1 / Steps 6–7 · Model and app · Why is a repeated customer ID insufficient evidence of a duplicate?</strong></p>
 
 <a id="lesson-40-1-1-step-6"></a>
 
@@ -191,6 +208,8 @@ The backend validates field names, types and units, fills and scales the count, 
 The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-40.1.1"></a>
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -222,7 +241,9 @@ Sources read for this lesson are Python csv, Python statistics and scikit-learn 
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-40-1-1)
 
-**Continue.** [40.2 · Clean the training file](../02-clean-the-training-file/README.md#clean-the-training-file). Use explicit field rules first and then learn replacements on training rows. Mixing the order can distort the median.
+**You’re ready to continue when you can distinguish equal item counts from duplicate events** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [40.2 · Clean the Training File](../02-clean-the-training-file/README.md#clean-the-training-file). There you will separate fixed cleaning rules from quantities learned on training records.
 
 <!-- learning-navigation: start 40.1.1 bottom -->
 

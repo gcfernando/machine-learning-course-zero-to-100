@@ -1,16 +1,23 @@
 <!-- node-id: 6.2.2; role: section -->
 # Match a data issue to a checked action
+
+**By the end of this unit, you can choose a type-specific action for a missing or inconsistent value.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → [6.2 Understanding Data Types](README.md#give-each-field-a-meaning-before-converting-it) → 6.2.2 Data Types, Common Issues, and Preprocessing Techniques
 
 **Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
 
+**Build on the parent lesson.** [6.2 · Understanding Data Types](README.md#give-each-field-a-meaning-before-converting-it) introduces how to choose an operation that respects what a column means.
+
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Match a data issue to a checked action](#lesson-6-2-2-part-1) · [2. Match a data issue to a checked action](#lesson-6-2-2-part-2) · [3. Should a blank count and a negative count receive the same cleaning action?](#lesson-6-2-2-part-3) · [Practice and answers](#lesson-6-2-2-practice)
+[1. Match a data issue to a checked action](#lesson-6-2-2-part-1) · [2. Work it out · Choose a type-specific action for a missing or inconsistent value](#lesson-6-2-2-part-2) · [3. Model and app · Should a blank count and a negative count receive the same cleaning action?](#lesson-6-2-2-part-3) · [Practice and answers](#lesson-6-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-6-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 6.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 6.2.2 / Steps 1–3 · Match a data issue to a checked action</strong></p>
 
 <a id="lesson-6-2-2-step-1"></a>
 
@@ -59,11 +66,13 @@ Before applying a transformation, record what a valid value means. Keep the raw 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Match the action to the defect: review identity for duplicates, validate ranges for impossible values and handle missing measurements separately.
 
 <a id="lesson-6-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 6.2.2 / Steps 4–5 · Match a data issue to a checked action</strong></p>
+<p class="lesson-band"><strong>Section 6.2.2 / Steps 4–5 · Work it out · Choose a type-specific action for a missing or inconsistent value</strong></p>
 
 <a id="lesson-6-2-2-step-4"></a>
 
@@ -94,11 +103,19 @@ Large integers can lose precision when converted to floating point. Preserve ide
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A missing route length gives no measurement. Use this case to choose a type-specific action for a missing or inconsistent value.
+
+**Worked reasoning.** A route length of zero is a measurement. Preserve the difference before choosing a replacement.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 6.2.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · final line | <code>missing by field {&#x27;items&#x27;: 0, &#x27;distance_km&#x27;: 1, &#x27;channel&#x27;: 0, &#x27;late&#x27;: 0}</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 6.2.2 / Steps 6–7 · Should a blank count and a negative count receive the same cleaning action?</strong></p>
+<p class="lesson-band"><strong>Section 6.2.2 / Steps 6–7 · Model and app · Should a blank count and a negative count receive the same cleaning action?</strong></p>
 
 <a id="lesson-6-2-2-step-6"></a>
 
@@ -193,6 +210,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-6-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ You are ready when your output matches your hand calculation and your explanatio
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-2-2)
 
-**Continue.** [6.3 · Inspect one distribution at a time](../03-univariate-analysis/README.md#inspect-one-distribution-at-a-time). Inspect the spread of observed training counts before deciding whether an unusual value is impossible.
+**You’re ready to continue when you can choose a type-specific action for a missing or inconsistent value** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6.3 · Univariate Analysis](../03-univariate-analysis/README.md#inspect-one-distribution-at-a-time). There you will describe one variable using its distribution and a typical value.
 
 <!-- learning-navigation: start 6.2.2 bottom -->
 

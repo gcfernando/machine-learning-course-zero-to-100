@@ -1,14 +1,21 @@
 <!-- node-id: 7.2.2; role: section -->
 # Use a similarity match as a review candidate
+
+**By the end of this unit, you can investigate a possible near-duplicate before combining records.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.2 Removing Duplicates](README.md#define-one-observation-before-deduplicating) → 7.2.2 Near-Duplicates
+
+**Build on the parent lesson.** [7.2 · Removing Duplicates](README.md#define-one-observation-before-deduplicating) introduces how to decide whether two similar records represent one event or two.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Use a similarity match as a review candidate](#lesson-7-2-2-part-1) · [2. Use a similarity match as a review candidate](#lesson-7-2-2-part-2) · [3. Can shared channel and count justify merging two calls?](#lesson-7-2-2-part-3) · [Practice and answers](#lesson-7-2-2-practice)
+[1. Use a similarity match as a review candidate](#lesson-7-2-2-part-1) · [2. Work it out · Investigate a possible near-duplicate before combining records](#lesson-7-2-2-part-2) · [3. Model and app · Can shared channel and count justify merging two calls?](#lesson-7-2-2-part-3) · [Practice and answers](#lesson-7-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-7-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.2.2 / Steps 1–3 · Use a similarity match as a review candidate</strong></p>
 
 <a id="lesson-7-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can shared channel and count justify merging two calls?
+Two calls have similar timestamps and the same channel but different IDs. Can shared channel and count justify merging two calls?
 
-Use near matches as candidates for human review when identities are uncertain. In the worked program, start with <code>names</code> at <code>[&#x27;North Dock&#x27;, &#x27;north  dock&#x27;, &#x27;North Docks&#x27;]</code>. Follow that value to the result in step 5.
+Use near matches as candidates for human review when identities are uncertain.
 
 <a id="lesson-7-2-2-step-2"></a>
 
@@ -55,11 +62,13 @@ North Dock and north  dock differ only in case and spaces. Normalizing both give
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Use approximate matching to prioritize review where exact keys are imperfect. Require evidence before merging records.
 
 <a id="lesson-7-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.2.2 / Steps 4–5 · Use a similarity match as a review candidate</strong></p>
+<p class="lesson-band"><strong>Section 7.2.2 / Steps 4–5 · Work it out · Investigate a possible near-duplicate before combining records</strong></p>
 
 <a id="lesson-7-2-2-step-4"></a>
 
@@ -78,12 +87,20 @@ Searching for a customer gives two matching events. A particular event has one c
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two calls have similar timestamps and the same channel but different IDs. Use this case to investigate a possible near-duplicate before combining records.
+
+**Worked reasoning.** Similarity makes a review worthwhile. It does not by itself establish identity.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>names</code> | <code>[&#x27;North Dock&#x27;, &#x27;north  dock&#x27;, &#x27;North Docks&#x27;]</code> |
 | Terminal · final line | <code>[&#x27;north dock&#x27;, &#x27;north dock&#x27;, &#x27;north docks&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -126,7 +143,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.2.2 / Steps 6–7 · Can shared channel and count justify merging two calls?</strong></p>
+<p class="lesson-band"><strong>Section 7.2.2 / Steps 6–7 · Model and app · Can shared channel and count justify merging two calls?</strong></p>
 
 <a id="lesson-7-2-2-step-6"></a>
 
@@ -169,6 +186,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -197,7 +216,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-2-2)
 
-**Continue.** [7.3 · Normalize units before comparing values](../03-fixing-inconsistent-data/README.md#normalize-units-before-comparing-values). Bring time fields into one declared unit and timezone before subtracting them.
+**You’re ready to continue when you can investigate a possible near-duplicate before combining records** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.3 · Fixing Inconsistent Data](../03-fixing-inconsistent-data/README.md#normalize-units-before-comparing-values). There you will standardize representations without changing what the original values mean.
 
 <!-- learning-navigation: start 7.2.2 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 18.5.1; role: section -->
 # Inspect a gated recurrent unit's shape
+
+**By the end of this unit, you can count the hidden state values needed for a batch of sequences.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → [18.5 Sequence Models](README.md#carry-a-state-through-ordered-inputs) → 18.5.1 Recurrent Neural Networks (RNNs)
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18.5 · Sequence Models](README.md#carry-a-state-through-ordered-inputs) introduces how to order observations before using a sequence model.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Inspect a gated recurrent unit's shape](#lesson-18-5-1-part-1) · [2. Inspect a gated recurrent unit's shape](#lesson-18-5-1-part-2) · [3. What distinguishes a batch axis from a sequence axis?](#lesson-18-5-1-part-3) · [Practice and answers](#lesson-18-5-1-practice)
+[1. Inspect a gated recurrent unit's shape](#lesson-18-5-1-part-1) · [2. Work it out · Count the hidden state values needed for a batch of sequences](#lesson-18-5-1-part-2) · [3. Model and app · What distinguishes a batch axis from a sequence axis?](#lesson-18-5-1-part-3) · [Practice and answers](#lesson-18-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 18.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 18.5.1 / Steps 1–3 · Inspect a gated recurrent unit&#x27;s shape</strong></p>
 
 <a id="lesson-18-5-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What distinguishes a batch axis from a sequence axis?
+Three customer sequences with a hidden state of width two each need six numbers for one state per sequence. What distinguishes a batch axis from a sequence axis?
 
-Declare the batch, sequence and hidden-state dimensions. In the worked program, start with <code>sequence</code> at <code>[[[1], [2], [3]]]</code>. Follow that value to the result in step 5.
+Declare the batch, sequence and hidden-state dimensions.
 
 <a id="lesson-18-5-1-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 RNNs reuse state-transition parameters across time. Long chains can attenuate or amplify gradients. LSTM adds a cell state and gates; GRU uses a different gating structure. A bidirectional model sees future positions and is unsuitable for a strictly pre-event prediction unless those positions are already available. Stacked layers add depth across representations.
 
@@ -59,11 +66,13 @@ RNNs reuse state-transition parameters across time. Long chains can attenuate or
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Check batch, time, direction and hidden dimensions before connecting recurrent outputs to a prediction head.
 
 <a id="lesson-18-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 18.5.1 / Steps 4–5 · Inspect a gated recurrent unit's shape</strong></p>
+<p class="lesson-band"><strong>Section 18.5.1 / Steps 4–5 · Work it out · Count the hidden state values needed for a batch of sequences</strong></p>
 
 <a id="lesson-18-5-1-step-4"></a>
 
@@ -94,6 +103,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Three customer sequences with a hidden state of width two each need six numbers for one state per sequence. Use this case to count the hidden state values needed for a batch of sequences.
+
+**Worked reasoning.** Time steps and state width play different roles.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 6 · <code>state</code> | <code>[[[-0.0536232, -0.0523387]]]</code> |
 | Line 8 · <code>values</code> | <code>[1, 3, 2]</code> |
 | Terminal · final line | <code>[1.0, 3.0, 2.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -152,7 +169,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 18.5.1 / Steps 6–7 · What distinguishes a batch axis from a sequence axis?</strong></p>
+<p class="lesson-band"><strong>Section 18.5.1 / Steps 6–7 · Model and app · What distinguishes a batch axis from a sequence axis?</strong></p>
 
 <a id="lesson-18-5-1-step-6"></a>
 
@@ -195,6 +212,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -223,7 +242,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-5-1)
 
-**Continue.** [18.5.2 · Mask future positions before attention](02-mask-future-positions-before-attention.md#mask-future-positions-before-attention). Masking future inputs prevents a representation for an earlier call from seeing events that have yet to occur.
+**You’re ready to continue when you can count the hidden state values needed for a batch of sequences** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.5.2 · Attention and Transformers](02-mask-future-positions-before-attention.md#mask-future-positions-before-attention). There you will check what an attention mechanism may see at prediction time.
 
 <!-- learning-navigation: start 18.5.1 bottom -->
 

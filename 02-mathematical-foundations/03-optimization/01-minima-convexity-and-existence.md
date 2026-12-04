@@ -1,16 +1,23 @@
 <!-- node-id: 2.3.1; role: section -->
 # Minima, convexity and existence
+
+**By the end of this unit, you can choose the lowest-loss prediction from the values a problem permits.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.3 Optimization Foundations](README.md#optimization-choose-a-setting-by-a-declared-objective) → 2.3.1 Optimization Problems
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.3 · Optimization: choose a setting by a declared objective](README.md#optimization-choose-a-setting-by-a-declared-objective) → 2.3.1 · Optimization Problems. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.3 · Optimization Foundations](README.md#optimization-choose-a-setting-by-a-declared-objective) introduces how to choose a guess by comparing its training loss with another candidate’s.
+
+**Before you start.** A loss is a numerical measure of error. Optimization searches the allowed choices for a smaller loss. [Revisit 2.2 · Calculus](../02-calculus/README.md#calculus-measure-how-a-small-change-matters).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Minima, convexity and existence](#lesson-2-3-1-part-1) · [2. Work through the example](#lesson-2-3-1-part-2) · [3. Follow the prediction to the client](#lesson-2-3-1-part-3) · [Practice and answers](#lesson-2-3-1-practice)
+[1. Minima, convexity and existence](#lesson-2-3-1-part-1) · [2. Work it out · Choose the lowest-loss prediction from the values a problem permits](#lesson-2-3-1-part-2) · [3. From the saved model to the browser](#lesson-2-3-1-part-3) · [Practice and answers](#lesson-2-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.3.1 / Steps 1–3 · Minima, convexity and existence</strong></p>
 
 <a id="lesson-2-3-1-step-1"></a>
 
@@ -53,11 +60,13 @@ A global minimum is an allowed setting whose loss is no larger than any other al
 
 ## 3. When and where to use it
 
+**Choose the situation.** Compare feasible choices using the same loss. A mathematical minimum cannot override a real constraint on an action.
+
 Use convexity to reason about global optimality when its assumptions hold. On an open or unbounded set, a continuously decreasing loss may approach its best bound without attaining it. Always name the set of allowable values.
 
 <a id="lesson-2-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.3.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.3.1 / Steps 4–5 · Work it out · Choose the lowest-loss prediction from the values a problem permits</strong></p>
 
 <a id="lesson-2-3-1-step-4"></a>
 
@@ -79,6 +88,10 @@ The curve evaluates constant guesses on these four observed outcomes. The square
 <a id="lesson-2-3-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** For a single observed yes, moving the guess toward one reduces its squared error. Use this case to choose the lowest-loss prediction from the values a problem permits.
+
+**Worked reasoning.** If the permitted range ends at 0.8, the best allowed guess stops at 0.8.
 
 For all four calls complete the square: L(q)=(q−0.5)²+0.25. A square is nonnegative, so 0.25 is attainable at q=0.5. For the one-positive slice, (q−1)² can get arbitrarily close to zero on 0<q<1, but zero itself is unattainable there.
 
@@ -122,6 +135,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.3.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -129,9 +144,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Terminal · first line | <code>[1.0, 0.367879, 0.135335, 0.006738]</code> |
 | Terminal · final line | <code>0 1 -1</code> |
 
+</details>
+
 <a id="lesson-2-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.3.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.3.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-3-1-step-6"></a>
 
@@ -159,6 +176,8 @@ A valid request yields a probability from the saved model. The extreme probabili
 
 <a id="quiz-2-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -176,7 +195,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [2.3.2 · Gradient steps and learning rates](02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates).
+**You’re ready to continue when you can choose the lowest-loss prediction from the values a problem permits** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.3.2 · Gradient-Based Methods](02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates). There you will apply one gradient update and check that it moves toward a lower loss.
 
 <!-- learning-navigation: start 2.3.1 bottom -->
 

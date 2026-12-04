@@ -1,14 +1,21 @@
 <!-- node-id: 31.2; role: topic -->
 # Intermediate Projects
+
+**By the end of this unit, you can extend a working predictor with a fair baseline comparison.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [31 Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) → 31.2 Intermediate Projects
+
+**Build on the parent lesson.** [31 · Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) introduces how to assemble evidence that lets another learner repeat one complete project.
+
+**Before you start.** A baseline is a simple reference method. A repeatable project includes the inputs, runnable steps, outputs and a defined comparison. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Intermediate Projects](#lesson-31-2-part-1) · [2. Intermediate Projects](#lesson-31-2-part-2) · [3. How could an intermediate project compare more models without spending its final test?](#lesson-31-2-part-3) · [Practice and answers](#lesson-31-2-practice)
+[1. Intermediate Projects](#lesson-31-2-part-1) · [2. Work it out · Extend a working predictor with a fair baseline comparison](#lesson-31-2-part-2) · [3. Model and app · How could an intermediate project compare more models without spending its final test?](#lesson-31-2-part-3) · [Practice and answers](#lesson-31-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-31-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 31.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 31.2 / Steps 1–3 · Intermediate Projects</strong></p>
 
 <a id="lesson-31-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Is the intermediate project using future information?
+Fit a constant baseline and a candidate using the same allowed training data. Is the intermediate project using future information?
 
-Extend the project with a training-only comparison while keeping later calibration, policy and final cohorts untouched. In the worked program, start with <code>arrival</code> at <code>9</code>. Follow that value to the result in step 5.
+Extend the project with a training-only comparison while keeping later calibration, policy and final cohorts untouched.
 
 <a id="lesson-31-2-step-2"></a>
 
@@ -55,11 +62,13 @@ A demand project knows yesterday's sales and today's planned promotion at the fo
 
 ## 3. When and where to use it
 
+**Choose the situation.** Build the smallest project that tests your claim. Add deployment or monitoring work when the claim requires evidence about operational behavior.
+
 Add candidate comparison after establishing a baseline and repeatable split.
 
 <a id="lesson-31-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 31.2 / Steps 4–5 · Intermediate Projects</strong></p>
+<p class="lesson-band"><strong>Topic 31.2 / Steps 4–5 · Work it out · Extend a working predictor with a fair baseline comparison</strong></p>
 
 <a id="lesson-31-2-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. Event time alone is insufficient if recor
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Fit a constant baseline and a candidate using the same allowed training data. Use this case to extend a working predictor with a fair baseline comparison.
+
+**Worked reasoning.** Score both on the same held-out calls before deciding whether the extra complexity helped.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 31.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -92,6 +107,8 @@ Follow the input into the calculation. Event time alone is insufficient if recor
 | Line 1 · <code>arrival</code> | <code>9</code> |
 | Line 2 · <code>cutoff</code> | <code>10</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -128,7 +145,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-31-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 31.2 / Steps 6–7 · How could an intermediate project compare more models without spending its final test?</strong></p>
+<p class="lesson-band"><strong>Topic 31.2 / Steps 6–7 · Model and app · How could an intermediate project compare more models without spending its final test?</strong></p>
 
 <a id="lesson-31-2-step-6"></a>
 
@@ -171,6 +188,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-31-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -197,7 +216,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-31-2)
 
-**Continue.** [31.3 · Advanced / Production Projects](../03-advanced-production-projects/README.md#advanced-production-projects). Show reproducible inputs, saved transformations and a visible failure path before calling a prototype ready for a production review.
+**You’re ready to continue when you can extend a working predictor with a fair baseline comparison** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [31.3 · Advanced / Production Projects](../03-advanced-production-projects/README.md#advanced-production-projects). There you will distinguish a working local demonstration from evidence needed for deployment.
 
 <!-- learning-navigation: start 31.2 bottom -->
 

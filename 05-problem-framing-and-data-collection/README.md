@@ -1,5 +1,8 @@
 <!-- node-id: 5; role: chapter -->
 # Problem framing and data collection
+
+**By the end of this unit, you can recognize fields that would give a pre-call prediction information from the future.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -13,11 +16,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Problem framing and data collection](#lesson-5-part-1) · [2. Problem framing and data collection](#lesson-5-part-2) · [3. What is one row in the project?](#lesson-5-part-3) · [Practice and answers](#lesson-5-practice)
+[1. Problem framing and data collection](#lesson-5-part-1) · [2. Work it out · Recognize fields that would give a pre-call prediction information from the future](#lesson-5-part-2) · [3. Model and app · What is one row in the project?](#lesson-5-part-3) · [Practice and answers](#lesson-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,7 +46,7 @@
 
 <a id="lesson-5-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 5 / Steps 1–3 · Problem framing and data collection</strong></p>
 
 <a id="lesson-5-step-1"></a>
 
@@ -73,6 +78,8 @@ Every topic and section has its own example, diagram, executable code, practical
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Frame the prediction around a decision that someone can take before an outcome occurs. A retrospective explanation has a different information boundary.
 
 Frame a question around an identifiable event before collecting explanatory fields.
@@ -81,7 +88,7 @@ Exclude eventual call duration from fitting. On this synthetic file it reveals t
 
 <a id="lesson-5-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 5 / Steps 4–5 · Problem framing and data collection</strong></p>
+<p class="lesson-band"><strong>Chapter 5 / Steps 4–5 · Work it out · Recognize fields that would give a pre-call prediction information from the future</strong></p>
 
 <a id="lesson-5-step-4"></a>
 
@@ -99,6 +106,10 @@ The label is released ten days after each call. Duration is recorded after conta
 <a id="lesson-5-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** While a phone is still ringing, can anyone know the final call duration?
+
+**Worked reasoning.** Leave that field out even if it is perfectly filled in the historical file.
 
 **Work it through on paper.** Record both dates with distinct meanings. On January 1 the channel and earlier contacts are available. Ten days later the recorded outcome can be used to evaluate that earlier decision.
 
@@ -124,7 +135,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 5 / Steps 6–7 · What is one row in the project?</strong></p>
+<p class="lesson-band"><strong>Chapter 5 / Steps 6–7 · Model and app · What is one row in the project?</strong></p>
 
 <a id="lesson-5-step-6"></a>
 
@@ -177,7 +188,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-5)
 
-**Continue.** [5.1 · Define the decision before fitting a model](01-problem-definition/README.md#define-the-decision-before-fitting-a-model). Separate the decision to make contact from the uncertainty about a future subscription.
+**You’re ready to continue when you can recognize fields that would give a pre-call prediction information from the future** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.1 · Problem Definition](01-problem-definition/README.md#define-the-decision-before-fitting-a-model). There you will describe the user, action and deadline for a proposed prediction.
 
 <!-- learning-navigation: start 5 bottom -->
 

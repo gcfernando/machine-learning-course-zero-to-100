@@ -1,5 +1,8 @@
 <!-- node-id: 1.3.4; role: section -->
 # Estimate a computation before choosing hardware
+
+**By the end of this unit, you can estimate the storage for a numerical input and state what that estimate leaves out.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.3 Supporting Tools](README.md#move-a-record-between-representations) → 1.3.4 Compute Environments
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.3 · Supporting Tools](README.md#move-a-record-between-representations) introduces how to turn a raw row into a request that can be exchanged between programs.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Estimate a computation before choosing hardware](#lesson-1-3-4-part-1) · [2. Work through the example](#lesson-1-3-4-part-2) · [3. Follow the prediction to the client](#lesson-1-3-4-part-3) · [Practice and answers](#lesson-1-3-4-practice)
+[1. Estimate a computation before choosing hardware](#lesson-1-3-4-part-1) · [2. Work it out · Estimate the storage for a numerical input and state what that estimate leaves out](#lesson-1-3-4-part-2) · [3. From the saved model to the browser](#lesson-1-3-4-part-3) · [Practice and answers](#lesson-1-3-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-3-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.3.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.3.4 / Steps 1–3 · Estimate a computation before choosing hardware</strong></p>
 
 <a id="lesson-1-3-4-step-1"></a>
 
@@ -55,11 +62,13 @@ A byte measures storage. A 64-bit floating-point number occupies eight bytes bec
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 Estimate storage and work before selecting a CPU or accelerator. The size of one input matrix answers a narrow question. A complete training process also needs memory for the program, intermediate arrays and solver state.
 
 <a id="lesson-1-3-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.3.4 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.3.4 / Steps 4–5 · Work it out · Estimate the storage for a numerical input and state what that estimate leaves out</strong></p>
 
 <a id="lesson-1-3-4-step-4"></a>
 
@@ -77,6 +86,10 @@ One raw call has a count and a channel. It becomes three numeric inputs after pr
 <a id="lesson-1-3-4-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Suppose a row has three 64-bit numbers. Use this case to estimate the storage for a numerical input and state what that estimate leaves out.
+
+**Worked reasoning.** How many bytes hold those values? Each uses eight bytes, so the values use 24 bytes before array metadata or temporary copies.
 
 There are 96 training rows. Three values per row give 288 numbers. Eight bytes each gives 2,304 bytes. The program constructs an illustrative zero-filled array of the same shape and checks its `nbytes`. The zeros stand in for storage slots; they are not observed feature values.
 
@@ -126,6 +139,8 @@ input bytes 72
 
 `@` performs matrix multiplication. Each first-row output is zero plus one plus two, giving three. Each second-row output is three plus four plus five, giving twelve. CUDA is NVIDIA's device programming platform. CUDA code needs compatible drivers, runtime and hardware. Framework device APIs can inspect availability before moving tensors. Always retain a CPU path for this course. A cloud notebook supplies a remote interactive environment. Managed ML platforms such as SageMaker, Vertex AI and Azure ML add job submission, tracking, artifacts and deployment. Compare the measured runtime, memory, setup, data location and ongoing resource cost before choosing one. This local exercise makes no cloud account or GPU requirement. A remote restart may discard a notebook's local files, so retain required inputs and outputs in a durable location you control.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.3.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -135,9 +150,11 @@ input bytes 72
 | Line 5 · <code>result</code> | <code>[[3, 3, 3, 3], [12, 12, 12, 12]]</code> |
 | Terminal · final line | <code>input bytes 72</code> |
 
+</details>
+
 <a id="lesson-1-3-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.3.4 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.3.4 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-3-4-step-6"></a>
 
@@ -165,6 +182,8 @@ At prediction time the form sends one named record and the server scores three t
 
 <a id="quiz-1-3-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -183,7 +202,9 @@ You are ready when your changed program runs and you can explain its result. If 
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [check a complete data-format round trip](05-read-exchange-and-serialize.md#check-a-csv-and-json-round-trip).
+**You’re ready to continue when you can estimate the storage for a numerical input and state what that estimate leaves out** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.3.5 · Read, Exchange and Serialize Data](05-read-exchange-and-serialize.md#check-a-csv-and-json-round-trip). There you will serialize one valid request and identify an extra field that the service should reject.
 
 <!-- learning-navigation: start 1.3.4 bottom -->
 

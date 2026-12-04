@@ -1,14 +1,21 @@
 <!-- node-id: 3.1.1; role: section -->
 # Reverse a conditional probability
+
+**By the end of this unit, you can choose the denominator that matches the condition in a probability question.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.1 Probability Theory](README.md#count-possible-outcomes) → 3.1.1 Fundamentals
+
+**Build on the parent lesson.** [3.1 · Probability Theory](README.md#count-possible-outcomes) introduces how to calculate a probability from equally likely recorded events.
+
+**Before you start.** A sample is the set of observations you have. A population is the larger group you want to say something about. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Reverse a conditional probability](#lesson-3-1-1-part-1) · [2. Reverse a conditional probability](#lesson-3-1-1-part-2) · [3. Of 28 positives, 15 were emails. Is 15/28 the chance an email succeeds?](#lesson-3-1-1-part-3) · [Practice and answers](#lesson-3-1-1-practice)
+[1. Reverse a conditional probability](#lesson-3-1-1-part-1) · [2. Work it out · Choose the denominator that matches the condition in a probability question](#lesson-3-1-1-part-2) · [3. Model and app · Of 28 positives, 15 were emails. Is 15/28 the chance an email succeeds?](#lesson-3-1-1-part-3) · [Practice and answers](#lesson-3-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-3-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.1.1 / Steps 1–3 · Reverse a conditional probability</strong></p>
 
 <a id="lesson-3-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Of 28 positives, 15 were emails. Is 15/28 the chance an email succeeds?
+Three positives occur among six phone calls. Of 28 positives, 15 were emails. Is 15/28 the chance an email succeeds?
 
-Reverse a condition by rebuilding its denominator. In the worked program, start with <code>damaged</code> at <code>2</code>. Follow that value to the result in step 5.
+Reverse a condition by rebuilding its denominator.
 
 <a id="lesson-3-1-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Twenty batches contain two damaged ones. Both damaged batches trigger an alarm, 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use observed counts to describe the sample. Generalizing to new callers also requires a reason the sample represents them.
+
 Use a conditional probability whenever the question starts with a known fact about a caller. Decide which calls belong in the denominator first.
 
 <a id="lesson-3-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.1.1 / Steps 4–5 · Reverse a conditional probability</strong></p>
+<p class="lesson-band"><strong>Section 3.1.1 / Steps 4–5 · Work it out · Choose the denominator that matches the condition in a probability question</strong></p>
 
 <a id="lesson-3-1-1-step-4"></a>
 
@@ -80,6 +89,12 @@ Filtering to email leaves two events here, with different outcomes. Filtering to
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Three positives occur among six phone calls. Use this case to choose the denominator that matches the condition in a probability question.
+
+**Worked reasoning.** What is the positive fraction given phone? Use six phone calls as the denominator, even if the table also contains email.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -87,6 +102,8 @@ Filtering to email leaves two events here, with different outcomes. Filtering to
 | Line 1 · <code>damaged</code> | <code>2</code> |
 | Line 2 · <code>false_alarms</code> | <code>3</code> |
 | Terminal · final line | <code>0.4</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.1.1 / Steps 6–7 · Of 28 positives, 15 were emails. Is 15/28 the chance an email succeeds?</strong></p>
+<p class="lesson-band"><strong>Section 3.1.1 / Steps 6–7 · Model and app · Of 28 positives, 15 were emails. Is 15/28 the chance an email succeeds?</strong></p>
 
 <a id="lesson-3-1-1-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -207,7 +226,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-1-1)
 
-**Continue.** [3.1.2 · Read a distribution as a table](02-random-variables.md#read-a-distribution-as-a-table). Represent the recorded yes/no outcome with a table of probability mass before attempting a continuous density.
+**You’re ready to continue when you can choose the denominator that matches the condition in a probability question** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.1.2 · Random Variables](02-random-variables.md#read-a-distribution-as-a-table). There you will construct a probability table for a binary outcome and check its total.
 
 <!-- learning-navigation: start 3.1.1 bottom -->
 

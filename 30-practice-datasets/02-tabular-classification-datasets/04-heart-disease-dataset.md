@@ -1,14 +1,21 @@
 <!-- node-id: 30.2.4; role: section -->
 # Heart Disease Dataset
+
+**By the end of this unit, you can state the limits of a classroom classification result.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.2 Tabular Classification Datasets](README.md#tabular-classification-datasets) → 30.2.4 Heart Disease Dataset
+
+**Build on the parent lesson.** [30.2 · Tabular Classification Datasets](README.md#tabular-classification-datasets) introduces how to compare accuracy with positive-class recall on an imbalanced task.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Heart Disease Dataset](#lesson-30-2-4-part-1) · [2. Heart Disease Dataset](#lesson-30-2-4-part-2) · [3. Why cannot a classroom decision threshold be transferred directly to a diagnostic task?](#lesson-30-2-4-part-3) · [Practice and answers](#lesson-30-2-4-practice)
+[1. Heart Disease Dataset](#lesson-30-2-4-part-1) · [2. Work it out · State the limits of a classroom classification result](#lesson-30-2-4-part-2) · [3. Model and app · Why cannot a classroom decision threshold be transferred directly to a diagnostic task?](#lesson-30-2-4-part-3) · [Practice and answers](#lesson-30-2-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-2-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.2.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.2.4 / Steps 1–3 · Heart Disease Dataset</strong></p>
 
 <a id="lesson-30-2-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What happens to sensitivity when there are few positive cases?
+A held-out classroom score describes the labeled cases and split used in that exercise. What happens to sensitivity when there are few positive cases?
 
-A diagnostic label and a seven-day subscription label lead to different error costs. In the worked program, start with <code>found</code> at <code>3</code>. Follow that value to the result in step 5.
+A diagnostic label and a seven-day subscription label lead to different error costs.
 
 <a id="lesson-30-2-4-step-2"></a>
 
@@ -55,11 +62,13 @@ This Heart Disease-style teaching table uses invented aggregate counts. Sensitiv
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use the health dataset as a classroom evaluation exercise with a declared population and target.
 
 <a id="lesson-30-2-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.2.4 / Steps 4–5 · Heart Disease Dataset</strong></p>
+<p class="lesson-band"><strong>Section 30.2.4 / Steps 4–5 · Work it out · State the limits of a classroom classification result</strong></p>
 
 <a id="lesson-30-2-4-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. A one-case change moves sensitivity by 25
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A held-out classroom score describes the labeled cases and split used in that exercise. Use this case to state the limits of a classroom classification result.
+
+**Worked reasoning.** It supplies no independent evidence that a system works for a different patient population or clinical use.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.2.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. A one-case change moves sensitivity by 25
 | Line 1 · <code>found</code> | <code>3</code> |
 | Line 2 · <code>positives</code> | <code>4</code> |
 | Terminal · final line | <code>0.75</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-2-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.2.4 / Steps 6–7 · Why cannot a classroom decision threshold be transferred directly to a diagnostic task?</strong></p>
+<p class="lesson-band"><strong>Section 30.2.4 / Steps 6–7 · Model and app · Why cannot a classroom decision threshold be transferred directly to a diagnostic task?</strong></p>
 
 <a id="lesson-30-2-4-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-2-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-2-4)
 
-**Continue.** [30.2.5 · Iris Dataset](05-iris-dataset.md#iris-dataset). A flower measurement carries length units while a channel indicator takes values zero and one. Preserve the meaning of each feature axis.
+**You’re ready to continue when you can state the limits of a classroom classification result** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.2.5 · Iris Dataset](05-iris-dataset.md#iris-dataset). There you will choose an evaluation that matches a multiclass prediction task.
 
 <!-- learning-navigation: start 30.2.4 bottom -->
 

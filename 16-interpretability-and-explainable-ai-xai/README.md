@@ -1,5 +1,8 @@
 <!-- node-id: 16; role: chapter -->
 # Interpretability and explainable AI
+
+**By the end of this unit, you can distinguish an explanation of a model score from a claim about a real-world cause.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -17,11 +20,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** An explanation describes how a particular model uses information. A causal effect would describe what changes in the world after an intervention. [Revisit 15.5 · Error Analysis](../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Interpretability and explainable AI](#lesson-16-part-1) · [2. Interpretability and explainable AI](#lesson-16-part-2) · [3. Which output would you name before explaining the 33% display?](#lesson-16-part-3) · [Practice and answers](#lesson-16-practice)
+[1. Interpretability and explainable AI](#lesson-16-part-1) · [2. Work it out · Distinguish an explanation of a model score from a claim about a real-world cause](#lesson-16-part-2) · [3. Model and app · Which output would you name before explaining the 33% display?](#lesson-16-part-3) · [Practice and answers](#lesson-16-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,7 +50,7 @@
 
 <a id="lesson-16-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 16 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 16 / Steps 1–3 · Interpretability and explainable AI</strong></p>
 
 <a id="lesson-16-step-1"></a>
 
@@ -87,6 +92,8 @@ Use the separate fresh retries in 16.4 and 16.6.1 if you cannot yet explain the 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use explanations to inspect the fitted rule. Use a separate causal design before recommending an intervention based on that explanation.
+
 Explain a frozen model output for a stated audience and distinguish it from a claim about a real intervention.
 
 A caller asks why the browser shows a percentage.
@@ -95,7 +102,7 @@ Train a logistic classifier for the binary event. Calibrate its numerical score 
 
 <a id="lesson-16-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 16 / Steps 4–5 · Interpretability and explainable AI</strong></p>
+<p class="lesson-band"><strong>Chapter 16 / Steps 4–5 · Work it out · Distinguish an explanation of a model score from a claim about a real-world cause</strong></p>
 
 <a id="lesson-16-step-4"></a>
 
@@ -114,6 +121,10 @@ An email after one prior contact led to two different outcomes in these rows. Pr
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Change an input on a copied request and observe the score change. Use this case to distinguish an explanation of a model score from a claim about a real-world cause.
+
+**Worked reasoning.** That comparison describes the model’s response. It does not show what would happen if someone intervened in a customer’s life.
+
 **Work it through on paper.** Hold the earlier-contact count and saved model version fixed. A difference compares two predictions made by the model. Estimating what switching the real channel would cause requires different evidence.
 
 **Manual calculation or check.** For this input the model returns about 0.330067. Multiply by 100 for 33.0% at one decimal place. If the answer is zero its squared probability error is about 0.108944; if one it is about 0.448811.
@@ -130,7 +141,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-16-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 16 / Steps 6–7 · Which output would you name before explaining the 33% display?</strong></p>
+<p class="lesson-band"><strong>Chapter 16 / Steps 6–7 · Model and app · Which output would you name before explaining the 33% display?</strong></p>
 
 <a id="lesson-16-step-6"></a>
 
@@ -183,7 +194,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-16)
 
-**Continue.** [16.1 · State what an explanation is allowed to explain](01-foundations/README.md#state-what-an-explanation-is-allowed-to-explain). Explaining the probability and explaining the cutoff decision are different jobs. Identify which result the user asked about.
+**You’re ready to continue when you can distinguish an explanation of a model score from a claim about a real-world cause** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [16.1 · Foundations](01-foundations/README.md#state-what-an-explanation-is-allowed-to-explain). There you will explain a contact recommendation by tracing both the score and the policy.
 
 <!-- learning-navigation: start 16 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 0.7; role: topic -->
 # Check a lesson before trusting its result
+
+**By the end of this unit, you can design a comparison that isolates how the app handles a blank count.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.7 Course Production and Review
 
 **Learning map** · [0 · Orientation](../README.md) → 0.7 · Course Production and Review. [All planned units and step coverage](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [0 · Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) introduces how to build a pre-call request using only what the caller knows before contact.
+
+**Before you start.** A row is one recorded opportunity to contact a customer. A count of zero means someone knows there were no earlier contacts. A blank means the count is unknown.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check a lesson before trusting its result](#lesson-0-7-part-1) · [2. Work through the example](#lesson-0-7-part-2) · [3. Follow the prediction to the client](#lesson-0-7-part-3) · [Practice and answers](#lesson-0-7-practice)
+[1. Check a lesson before trusting its result](#lesson-0-7-part-1) · [2. Work it out · Design a comparison that isolates how the app handles a blank count](#lesson-0-7-part-2) · [3. From the saved model to the browser](#lesson-0-7-part-3) · [Practice and answers](#lesson-0-7-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-0-7-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 0.7 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 0.7 / Steps 1–3 · Check a lesson before trusting its result</strong></p>
 
 <a id="lesson-0-7-step-1"></a>
 
@@ -53,11 +60,13 @@ A **probe** is a deliberately constructed input with a known property you can ch
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the call row to trace one example on paper. To decide whether a prediction rule works, you will need more rows with known outcomes.
+
 Use a small probe when a change can be checked without knowing a future outcome. Compare exact response values for computation, formatted text for display and a separate held-out set for statistical performance. A pair of matching screenshots would be insufficient to tell apart two nearby probabilities rounded to one decimal place.
 
 <a id="lesson-0-7-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 0.7 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 0.7 / Steps 4–5 · Work it out · Design a comparison that isolates how the app handles a blank count</strong></p>
 
 <a id="lesson-0-7-step-4"></a>
 
@@ -73,6 +82,10 @@ The blank comes from the first observed phone record. The original record with a
 <a id="lesson-0-7-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** What should stay fixed when comparing a blank with zero?
+
+**Worked reasoning.** Keep the channel and model version fixed. Otherwise a score difference could come from either change.
 
 Start with the first raw phone row. Make a copy of its request and set only the unknown count to the saved value 3. Predict both. Compare the entire returned objects before rounding. Then construct a zero-count phone probe to check that the test could distinguish a different treatment. Blank and 3 both give about 0.294899; zero gives about 0.348396.
 
@@ -104,6 +117,8 @@ True
 
 **At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(result == predict(model, dict(request, prior_contacts=int(model["median"]))))`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 0.7.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -111,9 +126,11 @@ True
 | Terminal · first line | <code>12</code> |
 | Terminal · final line | <code>True</code> |
 
+</details>
+
 <a id="lesson-0-7-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 0.7 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 0.7 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-0-7-step-6"></a>
 
@@ -130,6 +147,8 @@ Review has two independent parts. Re-running `evaluate.py` checks that the fitte
 In the shared flow, inspect the payload at box 2 and the full response at box 6. Blank phone and phone/3 both display 29.5%, whereas phone/0 displays 34.8%. An unavailable server triggers an error message. Compare the actual response before blaming the trained model for a display issue. A local demonstration with fictional data and no operational monitoring is suitable for learning. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-7"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -160,7 +179,9 @@ Check the raw inputs before deciding which output to change.
 
 [Check your answers](solutions/answer.md)
 
-Continue to Chapter 01 to learn how the Python instructions that performed these checks work.
+**You’re ready to continue when you can design a comparison that isolates how the app handles a blank count** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1 · Prerequisites: Programming and Tooling](../../01-prerequisites-programming-and-tooling/README.md#programming-and-tooling). There you will separate the work Python does during training from the work it repeats for one incoming call.
 
 <!-- learning-navigation: start 0.7 bottom -->
 

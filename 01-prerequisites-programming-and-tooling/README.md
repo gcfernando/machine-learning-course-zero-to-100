@@ -1,5 +1,8 @@
 <!-- node-id: 1; role: chapter -->
 # Programming and tooling
+
+**By the end of this unit, you can separate the work Python does during training from the work it repeats for one incoming call.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Learning map** · [All seven-step lessons and planned units](../docs/seven-step-coverage.md) → 1 · Prerequisites: Programming and Tooling.
@@ -14,11 +17,13 @@ Start after the [orientation](../00-start-here-and-choose-a-learning-path/README
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Programming and tooling](#lesson-1-part-1) · [2. Work through the example](#lesson-1-part-2) · [3. Follow the prediction to the client](#lesson-1-part-3) · [Practice and answers](#lesson-1-practice)
+[1. Programming and tooling](#lesson-1-part-1) · [2. Work it out · Separate the work Python does during training from the work it repeats for one incoming call](#lesson-1-part-2) · [3. From the saved model to the browser](#lesson-1-part-3) · [Practice and answers](#lesson-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,7 +47,7 @@ Start after the [orientation](../00-start-here-and-choose-a-learning-path/README
 
 <a id="lesson-1-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 1 / Steps 1–3 · Programming and tooling</strong></p>
 
 <a id="lesson-1-step-1"></a>
 
@@ -61,6 +66,8 @@ A program is an ordered set of instructions. A tool helps you write, run, inspec
 <a id="lesson-1-step-3"></a>
 
 ## 3. When and where to use it
+
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
 
 Work by hand on four calls to decide what the program should do. Use Python once your steps are precise. A program repeats an ambiguous instruction just as faithfully as a clear one.
 
@@ -85,7 +92,7 @@ Use the [Windows and Linux setup checks](../docs/setup-release-review.md) to ver
 
 <a id="lesson-1-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Chapter 1 / Steps 4–5 · Work it out · Separate the work Python does during training from the work it repeats for one incoming call</strong></p>
 
 <a id="lesson-1-step-4"></a>
 
@@ -104,6 +111,10 @@ The target sequence is 1, 0, 0, 1. Its sum is two subscriptions. The blanks belo
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Should a new caller change what a missing count means?
+
+**Worked reasoning.** Read the saved replacement during prediction. Learning that replacement belongs to training.
+
 **Work it through on paper.** Start at zero. The successive totals are 1, 1, 1 and 2. A loop over four rows should visit each record once, including rows that add nothing.
 
 Read the header, select the target by name, convert its text to a whole number and count. Four raw text fields become four integer outcomes. Compare the program’s list with the four cells before doing more arithmetic.
@@ -117,7 +128,7 @@ The following lines come from the complete program. Run `python projects/pre-cal
 
 <a id="lesson-1-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Chapter 1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-step-6"></a>
 
@@ -143,7 +154,9 @@ Try a blank count and phone. The client preserves the blank, the backend validat
 
 [Check the shared-project answers](shared-project-answers.md#answer-1)
 
-Next, [trace a running count one record at a time](01-python-for-machine-learning/README.md#python-for-machine-learning).
+**You’re ready to continue when you can separate the work Python does during training from the work it repeats for one incoming call** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.1 · Python for Machine Learning](01-python-for-machine-learning/README.md#python-for-machine-learning). There you will trace a running total through a list of call outcomes.
 
 <!-- learning-navigation: start 1 bottom -->
 

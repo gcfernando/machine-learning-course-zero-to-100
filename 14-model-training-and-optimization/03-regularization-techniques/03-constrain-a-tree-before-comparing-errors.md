@@ -1,16 +1,23 @@
 <!-- node-id: 14.3.3; role: section -->
 # Constrain a tree before comparing errors
+
+**By the end of this unit, you can evaluate a model-specific constraint on held-out examples.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → [14.3 Regularization Techniques](README.md#choose-which-complexity-you-constrain) → 14.3.3 Model-Specific Regularization
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14.3 · Regularization Techniques](README.md#choose-which-complexity-you-constrain) introduces how to distinguish different ways of limiting model complexity.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Constrain a tree before comparing errors](#lesson-14-3-3-part-1) · [2. Constrain a tree before comparing errors](#lesson-14-3-3-part-2) · [3. How can you measure whether restricting a tree helped?](#lesson-14-3-3-part-3) · [Practice and answers](#lesson-14-3-3-practice)
+[1. Constrain a tree before comparing errors](#lesson-14-3-3-part-1) · [2. Work it out · Evaluate a model-specific constraint on held-out examples](#lesson-14-3-3-part-2) · [3. Model and app · How can you measure whether restricting a tree helped?](#lesson-14-3-3-part-3) · [Practice and answers](#lesson-14-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-14-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 14.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 14.3.3 / Steps 1–3 · Constrain a tree before comparing errors</strong></p>
 
 <a id="lesson-14-3-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How can you measure whether restricting a tree helped?
+Two trees fit the same calls but only one has a depth limit. How can you measure whether restricting a tree helped?
 
-A depth-two tree can separate only a limited set of call patterns. In the worked program, start with <code>predictions</code> at <code>[8, 10, 12]</code>. Follow that value to the result in step 5.
+A depth-two tree can separate only a limited set of call patterns.
 
 <a id="lesson-14-3-3-step-2"></a>
 
@@ -59,11 +66,13 @@ Tree depth, minimum leaf counts and pruning constrain its partitions. Boosting l
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Limit tree depth or leaf size when splits isolate very small groups.
 
 <a id="lesson-14-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 14.3.3 / Steps 4–5 · Constrain a tree before comparing errors</strong></p>
+<p class="lesson-band"><strong>Section 14.3.3 / Steps 4–5 · Work it out · Evaluate a model-specific constraint on held-out examples</strong></p>
 
 <a id="lesson-14-3-3-step-4"></a>
 
@@ -94,6 +103,12 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two trees fit the same calls but only one has a depth limit. Use this case to evaluate a model-specific constraint on held-out examples.
+
+**Worked reasoning.** Compare their errors on the same development calls to test whether that limit helped.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read each bar together with its category label and printed number. This picture 
 | Line 2 · <code>average</code> | <code>10</code> |
 | Line 3 · <code>values</code> | <code>[8, 10, 12, 10]</code> |
 | Terminal · final line | <code>[8.0, 10.0, 12.0, 10.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 14.3.3 / Steps 6–7 · How can you measure whether restricting a tree helped?</strong></p>
+<p class="lesson-band"><strong>Section 14.3.3 / Steps 6–7 · Model and app · How can you measure whether restricting a tree helped?</strong></p>
 
 <a id="lesson-14-3-3-step-6"></a>
 
@@ -186,6 +203,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-3-3)
 
-**Continue.** [14.4 · Count the comparisons in a search budget](../04-hyperparameter-optimization/README.md#count-the-comparisons-in-a-search-budget). Nine candidates each receive the same three customer-group folds. Count the resulting 27 fits before budgeting another search.
+**You’re ready to continue when you can evaluate a model-specific constraint on held-out examples** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.4 · Hyperparameter Optimization](../04-hyperparameter-optimization/README.md#count-the-comparisons-in-a-search-budget). There you will calculate the fitting budget for a hyperparameter search.
 
 <!-- learning-navigation: start 14.3.3 bottom -->
 

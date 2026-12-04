@@ -1,16 +1,23 @@
 <!-- node-id: 18.3.4; role: section -->
 # Accumulate the same gradient under a declared reduction
+
+**By the end of this unit, you can combine unequal microbatch means into the mean for all calls.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → [18.3 Training Deep Networks](README.md#observe-loss-under-repeated-updates) → 18.3.4 Efficient Training
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18.3 · Training Deep Networks](README.md#observe-loss-under-repeated-updates) introduces how to compare training and held-out losses to judge whether improvement transfers.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Accumulate the same gradient under a declared reduction](#lesson-18-3-4-part-1) · [2. Accumulate the same gradient under a declared reduction](#lesson-18-3-4-part-2) · [3. When is averaging two batch means equal to averaging all calls?](#lesson-18-3-4-part-3) · [Practice and answers](#lesson-18-3-4-practice)
+[1. Accumulate the same gradient under a declared reduction](#lesson-18-3-4-part-1) · [2. Work it out · Combine unequal microbatch means into the mean for all calls](#lesson-18-3-4-part-2) · [3. Model and app · When is averaging two batch means equal to averaging all calls?](#lesson-18-3-4-part-3) · [Practice and answers](#lesson-18-3-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-3-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 18.3.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 18.3.4 / Steps 1–3 · Accumulate the same gradient under a declared reduction</strong></p>
 
 <a id="lesson-18-3-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-When is averaging two batch means equal to averaging all calls?
+A batch of one has mean gradient two and a batch of three has mean four. When is averaging two batch means equal to averaging all calls?
 
-Averaging two equal-sized batch means reproduces a four-call mean. In the worked program, start with <code>x</code> at <code>[1, 2]</code>. Follow that value to the result in step 5.
+Averaging two equal-sized batch means reproduces a four-call mean.
 
 <a id="lesson-18-3-4-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 To emulate a larger batch, sum micro-batch gradient contributions with the correct weights before taking one optimizer step. Mixed FP16/BF16 training changes range and precision. Loss scaling and finite-gradient checks address some underflow issues. Activation checkpointing recomputes selected intermediates to save memory. Compilation may add startup and shape constraints. Record warmup and schedule behavior with the run.
 
@@ -59,11 +66,13 @@ To emulate a larger batch, sum micro-batch gradient contributions with the corre
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Use weighted gradient accumulation to approximate a larger batch when memory limits require microbatches.
 
 <a id="lesson-18-3-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 18.3.4 / Steps 4–5 · Accumulate the same gradient under a declared reduction</strong></p>
+<p class="lesson-band"><strong>Section 18.3.4 / Steps 4–5 · Work it out · Combine unequal microbatch means into the mean for all calls</strong></p>
 
 <a id="lesson-18-3-4-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A batch of one has mean gradient two and a batch of three has mean four. Use this case to combine unequal microbatch means into the mean for all calls.
+
+**Worked reasoning.** Add their totals two and twelve, then divide by four to get 3.5.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.3.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 3 · <code>target</code> | <code>[2, 4]</code> |
 | Line 9 · <code>values</code> | <code>[-10, -10]</code> |
 | Terminal · final line | <code>[-10.0, -10.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -144,7 +161,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-3-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 18.3.4 / Steps 6–7 · When is averaging two batch means equal to averaging all calls?</strong></p>
+<p class="lesson-band"><strong>Section 18.3.4 / Steps 6–7 · Model and app · When is averaging two batch means equal to averaging all calls?</strong></p>
 
 <a id="lesson-18-3-4-step-6"></a>
 
@@ -187,6 +204,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-3-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -215,7 +234,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-3-4)
 
-**Continue.** [18.3.5 · Check a tiny batch before scaling up](05-check-a-tiny-batch-before-scaling-up.md#check-a-tiny-batch-before-scaling-up). Try fitting the two identical email inputs with opposite labels. Perfect deterministic classification on both is impossible with those fields.
+**You’re ready to continue when you can combine unequal microbatch means into the mean for all calls** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.3.5 · Debugging Neural Networks](05-check-a-tiny-batch-before-scaling-up.md#check-a-tiny-batch-before-scaling-up). There you will use a tiny fitting test to diagnose a broken training setup.
 
 <!-- learning-navigation: start 18.3.4 bottom -->
 

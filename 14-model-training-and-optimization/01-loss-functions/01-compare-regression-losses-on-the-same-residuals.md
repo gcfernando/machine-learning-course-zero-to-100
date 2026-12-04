@@ -1,16 +1,23 @@
 <!-- node-id: 14.1.1; role: section -->
 # Compare regression losses on the same residuals
+
+**By the end of this unit, you can calculate mean absolute error and mean squared error for numerical predictions.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → [14.1 Loss Functions](README.md#choose-what-an-error-costs) → 14.1.1 Regression Losses
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14.1 · Loss Functions](README.md#choose-what-an-error-costs) introduces how to choose a training loss that reflects which mistakes matter.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare regression losses on the same residuals](#lesson-14-1-1-part-1) · [2. Compare regression losses on the same residuals](#lesson-14-1-1-part-2) · [3. What changes when you square a large residual instead of taking its absolute value?](#lesson-14-1-1-part-3) · [Practice and answers](#lesson-14-1-1-practice)
+[1. Compare regression losses on the same residuals](#lesson-14-1-1-part-1) · [2. Work it out · Calculate mean absolute error and mean squared error for numerical predictions](#lesson-14-1-1-part-2) · [3. Model and app · What changes when you square a large residual instead of taking its absolute value?](#lesson-14-1-1-part-3) · [Practice and answers](#lesson-14-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-14-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 14.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 14.1.1 / Steps 1–3 · Compare regression losses on the same residuals</strong></p>
 
 <a id="lesson-14-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What changes when you square a large residual instead of taking its absolute value?
+For misses of zero and four minutes, the mean absolute error is two minutes. What changes when you square a large residual instead of taking its absolute value?
 
-Absolute and squared errors weigh a large mistake differently. In the worked program, start with <code>error</code> at <code>[1, 3]</code>. Follow that value to the result in step 5.
+Absolute and squared errors weigh a large mistake differently.
 
 <a id="lesson-14-1-1-step-2"></a>
 
@@ -59,11 +66,13 @@ MSE squares a residual and is sensitive to its magnitude. MAE has constant slope
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Compare absolute and squared losses when occasional large residuals can drive the fitted rule.
 
 <a id="lesson-14-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 14.1.1 / Steps 4–5 · Compare regression losses on the same residuals</strong></p>
+<p class="lesson-band"><strong>Section 14.1.1 / Steps 4–5 · Work it out · Calculate mean absolute error and mean squared error for numerical predictions</strong></p>
 
 <a id="lesson-14-1-1-step-4"></a>
 
@@ -94,6 +103,12 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For misses of zero and four minutes, the mean absolute error is two minutes. Use this case to calculate mean absolute error and mean squared error for numerical predictions.
+
+**Worked reasoning.** Squaring first gives an average of eight squared minutes.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read each bar together with its category label and printed number. This picture 
 | Line 3 · <code>delta</code> | <code>1</code> |
 | Line 5 · <code>values</code> | <code>[5, 2, 1.5]</code> |
 | Terminal · final line | <code>[5.0, 2.0, 1.5]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 14.1.1 / Steps 6–7 · What changes when you square a large residual instead of taking its absolute value?</strong></p>
+<p class="lesson-band"><strong>Section 14.1.1 / Steps 6–7 · Model and app · What changes when you square a large residual instead of taking its absolute value?</strong></p>
 
 <a id="lesson-14-1-1-step-6"></a>
 
@@ -193,6 +210,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-1-1)
 
-**Continue.** [14.1.2 · Read a probability loss before thresholding](02-read-a-probability-loss-before-thresholding.md#read-a-probability-loss-before-thresholding). The probability can be wrong even if the cutoff happens to produce the desired action. Score it before applying the cutoff.
+**You’re ready to continue when you can calculate mean absolute error and mean squared error for numerical predictions** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.1.2 · Classification Losses](02-read-a-probability-loss-before-thresholding.md#read-a-probability-loss-before-thresholding). There you will calculate the squared probability error for one binary outcome.
 
 <!-- learning-navigation: start 14.1.1 bottom -->
 

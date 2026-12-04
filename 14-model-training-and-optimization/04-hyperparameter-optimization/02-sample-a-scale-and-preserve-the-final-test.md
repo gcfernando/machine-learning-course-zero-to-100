@@ -1,16 +1,23 @@
 <!-- node-id: 14.4.2; role: section -->
 # Sample a scale and preserve the final test
+
+**By the end of this unit, you can choose a search range appropriate to the scale of a parameter.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → [14.4 Hyperparameter Optimization](README.md#count-the-comparisons-in-a-search-budget) → 14.4.2 Practice
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14.4 · Hyperparameter Optimization](README.md#count-the-comparisons-in-a-search-budget) introduces how to calculate the fitting budget for a hyperparameter search.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Sample a scale and preserve the final test](#lesson-14-4-2-part-1) · [2. Sample a scale and preserve the final test](#lesson-14-4-2-part-2) · [3. Why should a random search leave the final cohort sealed?](#lesson-14-4-2-part-3) · [Practice and answers](#lesson-14-4-2-practice)
+[1. Sample a scale and preserve the final test](#lesson-14-4-2-part-1) · [2. Work it out · Choose a search range appropriate to the scale of a parameter](#lesson-14-4-2-part-2) · [3. Model and app · Why should a random search leave the final cohort sealed?](#lesson-14-4-2-part-3) · [Practice and answers](#lesson-14-4-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-14-4-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 14.4.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 14.4.2 / Steps 1–3 · Sample a scale and preserve the final test</strong></p>
 
 <a id="lesson-14-4-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why should a random search leave the final cohort sealed?
+Steps from 0.001 to 0.01 to 0.1 each multiply the rate by ten. Why should a random search leave the final cohort sealed?
 
-Sample settings inside the earliest cohort. In the worked program, start with <code>values</code> at <code>[0.0750389, 0.491633, 0.212352, 0.00473829]</code>. Follow that value to the result in step 5.
+Sample settings inside the earliest cohort.
 
 <a id="lesson-14-4-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Regularization and learning rates often span orders of magnitude. A log-uniform 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Use a meaningful search scale and keep the final cohort outside both parameter sampling and stopping decisions.
 
 <a id="lesson-14-4-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 14.4.2 / Steps 4–5 · Sample a scale and preserve the final test</strong></p>
+<p class="lesson-band"><strong>Section 14.4.2 / Steps 4–5 · Work it out · Choose a search range appropriate to the scale of a parameter</strong></p>
 
 <a id="lesson-14-4-2-step-4"></a>
 
@@ -89,12 +98,20 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Steps from 0.001 to 0.01 to 0.1 each multiply the rate by ten. Use this case to choose a search range appropriate to the scale of a parameter.
+
+**Worked reasoning.** This explores different orders of magnitude without crowding the entire budget around large values.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.4.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 3 · <code>values</code> | <code>[0.0750389, 0.491633, 0.212352, 0.00473829]</code> |
 | Terminal · final line | <code>[0.075039, 0.491633, 0.212352, 0.004738]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -135,7 +152,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-4-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 14.4.2 / Steps 6–7 · Why should a random search leave the final cohort sealed?</strong></p>
+<p class="lesson-band"><strong>Section 14.4.2 / Steps 6–7 · Model and app · Why should a random search leave the final cohort sealed?</strong></p>
 
 <a id="lesson-14-4-2-step-6"></a>
 
@@ -178,6 +195,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-4-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -206,7 +225,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-4-2)
 
-**Continue.** [14.4.3 · Audit an automated selection result](03-audit-an-automated-selection-result.md#audit-an-automated-selection-result). Trace an automated winner back to the exact folds, input transformations and objective. The training-cohort winner has no automatic release authority.
+**You’re ready to continue when you can choose a search range appropriate to the scale of a parameter** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.4.3 · Automated Machine Learning (AutoML)](03-audit-an-automated-selection-result.md#audit-an-automated-selection-result). There you will record enough search information for a second person to reproduce the winner.
 
 <!-- learning-navigation: start 14.4.2 bottom -->
 

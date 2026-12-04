@@ -1,16 +1,23 @@
 <!-- node-id: 5.2.2; role: section -->
 # Keep version, metadata and lineage
+
+**By the end of this unit, you can identify the exact data version used for a training run.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.2 Data Collection](README.md#collect-data-for-a-declared-observation) → 5.2.2 Data Storage and Management
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.2 · Data Collection](README.md#collect-data-for-a-declared-observation) introduces how to collect one row per opportunity with enough information to trace its source.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Keep version, metadata and lineage](#lesson-5-2-2-part-1) · [2. Keep version, metadata and lineage](#lesson-5-2-2-part-2) · [3. Which version should accompany a screenshot of a result?](#lesson-5-2-2-part-3) · [Practice and answers](#lesson-5-2-2-practice)
+[1. Keep version, metadata and lineage](#lesson-5-2-2-part-1) · [2. Work it out · Identify the exact data version used for a training run](#lesson-5-2-2-part-2) · [3. Model and app · Which version should accompany a screenshot of a result?](#lesson-5-2-2-part-3) · [Practice and answers](#lesson-5-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-5-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.2.2 / Steps 1–3 · Keep version, metadata and lineage</strong></p>
 
 <a id="lesson-5-2-2-step-1"></a>
 
@@ -59,11 +66,13 @@ Local folders suit these small exercises. Object stores hold named blobs; relati
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Record version and lineage at ingestion so later training and scoring discrepancies can be traced to a particular source.
 
 <a id="lesson-5-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.2.2 / Steps 4–5 · Keep version, metadata and lineage</strong></p>
+<p class="lesson-band"><strong>Section 5.2.2 / Steps 4–5 · Work it out · Identify the exact data version used for a training run</strong></p>
 
 <a id="lesson-5-2-2-step-4"></a>
 
@@ -88,12 +97,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two CSV exports have the same name. Use this case to identify the exact data version used for a training run.
+
+**Worked reasoning.** Compare a fingerprint of their contents and retain the version used for training so a later result can be reproduced.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.2.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>synthetic-v1 1</code> |
 | Terminal · final line | <code>False</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -139,7 +156,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.2.2 / Steps 6–7 · Which version should accompany a screenshot of a result?</strong></p>
+<p class="lesson-band"><strong>Section 5.2.2 / Steps 6–7 · Model and app · Which version should accompany a screenshot of a result?</strong></p>
 
 <a id="lesson-5-2-2-step-6"></a>
 
@@ -182,6 +199,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -211,7 +230,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-2-2)
 
-**Continue.** [5.2.3 · Write annotation rules before collecting labels](03-write-annotation-rules-before-collecting-labels.md#write-annotation-rules-before-collecting-labels). Before labeling, define yes, no and the conditions under which an answer is still unknown.
+**You’re ready to continue when you can identify the exact data version used for a training run** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.2.3 · Data Labeling and Annotation](03-write-annotation-rules-before-collecting-labels.md#write-annotation-rules-before-collecting-labels). There you will apply one written outcome definition consistently when assigning labels.
 
 <!-- learning-navigation: start 5.2.2 bottom -->
 

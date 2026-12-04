@@ -1,16 +1,23 @@
 <!-- node-id: 28.2; role: topic -->
 # Choose a drift comparison with assumptions
+
+**By the end of this unit, you can design comparable windows for an input-drift check.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [28 Monitoring and Maintenance](../README.md#monitoring-and-maintenance) → 28.2 Drift Detection Methods
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [28 · Monitoring and Maintenance](../README.md#monitoring-and-maintenance) introduces how to separate immediately observable service signals from outcomes that arrive later.
+
+**Before you start.** Monitoring records what a running service does. A label is the observed outcome, which may arrive days after a prediction. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a drift comparison with assumptions](#lesson-28-2-part-1) · [2. Choose a drift comparison with assumptions](#lesson-28-2-part-2) · [3. What makes a drift reference population comparable?](#lesson-28-2-part-3) · [Practice and answers](#lesson-28-2-practice)
+[1. Choose a drift comparison with assumptions](#lesson-28-2-part-1) · [2. Work it out · Design comparable windows for an input-drift check](#lesson-28-2-part-2) · [3. Model and app · What makes a drift reference population comparable?](#lesson-28-2-part-3) · [Practice and answers](#lesson-28-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-28-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 28.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 28.2 / Steps 1–3 · Choose a drift comparison with assumptions</strong></p>
 
 <a id="lesson-28-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does a distribution test establish?
+A busy weekday and a quiet weekend may differ in size and composition. What does a distribution test establish?
 
-Compare a declared reference cohort with a comparable current cohort. In the worked program, start with <code>reference</code> at <code>[0, 1, 2, 3]</code>. Follow that value to the result in step 5.
+Compare a declared reference cohort with a comparable current cohort.
 
 <a id="lesson-28-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Window selection,sample size,dependencies and repeated tests affect alerts. A ti
 
 ## 3. When and where to use it
 
+**Choose the situation.** Monitor request behavior immediately. Wait for sufficiently mature, correctly linked outcomes before interpreting prediction error.
+
 Choose drift measures suited to the feature type, scale and size of the comparison windows.
 
 <a id="lesson-28-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 28.2 / Steps 4–5 · Choose a drift comparison with assumptions</strong></p>
+<p class="lesson-band"><strong>Topic 28.2 / Steps 4–5 · Work it out · Design comparable windows for an input-drift check</strong></p>
 
 <a id="lesson-28-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A busy weekday and a quiet weekend may differ in size and composition. Use this case to design comparable windows for an input-drift check.
+
+**Worked reasoning.** Record window lengths, group sizes and the reference population before interpreting a drift statistic.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 28.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>reference</code> | <code>[0, 1, 2, 3]</code> |
 | Line 3 · <code>current</code> | <code>[1, 2, 3, 4]</code> |
 | Terminal · final line | <code>1.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -147,7 +164,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-28-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 28.2 / Steps 6–7 · What makes a drift reference population comparable?</strong></p>
+<p class="lesson-band"><strong>Topic 28.2 / Steps 6–7 · Model and app · What makes a drift reference population comparable?</strong></p>
 
 <a id="lesson-28-2-step-6"></a>
 
@@ -190,6 +207,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-28-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-28-2)
 
-**Continue.** [28.3 · Tie alerts to an owner and a response](../03-alert-response/README.md#tie-alerts-to-an-owner-and-a-response). An alert needs an owner and a decision. Define how many mature outcomes are required before changing a contact policy.
+**You’re ready to continue when you can design comparable windows for an input-drift check** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [28.3 · Alerting and Response](../03-alert-response/README.md#tie-alerts-to-an-owner-and-a-response). There you will choose a first investigation for a monitoring alert.
 
 <!-- learning-navigation: start 28.2 bottom -->
 

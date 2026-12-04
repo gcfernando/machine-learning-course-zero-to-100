@@ -1,5 +1,8 @@
 <!-- node-id: 26; role: chapter -->
 # MLOps and Machine Learning Engineering
+
+**By the end of this unit, you can identify the artifacts needed to reproduce or roll back a model release.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -18,11 +21,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. MLOps and Machine Learning Engineering](#lesson-26-part-1) · [2. MLOps and Machine Learning Engineering](#lesson-26-part-2) · [3. What needs to accompany the stored coefficients when another person reruns the demo?](#lesson-26-part-3) · [Practice and answers](#lesson-26-practice)
+[1. MLOps and Machine Learning Engineering](#lesson-26-part-1) · [2. Work it out · Identify the artifacts needed to reproduce or roll back a model release](#lesson-26-part-2) · [3. Model and app · What needs to accompany the stored coefficients when another person reruns the demo?](#lesson-26-part-3) · [Practice and answers](#lesson-26-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,7 +51,7 @@
 
 <a id="lesson-26-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 26 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 26 / Steps 1–3 · MLOps and Machine Learning Engineering</strong></p>
 
 <a id="lesson-26-step-1"></a>
 
@@ -92,6 +97,8 @@ Machine-learning operations, often called MLOps, covers the repeatable work of t
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Use release engineering when training, approval, serving and rollback must reproduce one another’s assumptions.
 
 Imagine opening yesterday's project on a new computer.
@@ -100,7 +107,7 @@ The fitted artifact stores preprocessing, classifier parameters, calibration and
 
 <a id="lesson-26-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 26 / Steps 4–5 · MLOps and Machine Learning Engineering</strong></p>
+<p class="lesson-band"><strong>Chapter 26 / Steps 4–5 · Work it out · Identify the artifacts needed to reproduce or roll back a model release</strong></p>
 
 <a id="lesson-26-step-4"></a>
 
@@ -119,6 +126,10 @@ The raw file names its features. A stored numeric array instead relies on positi
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A saved coefficient multiplies one particular prepared feature. Use this case to identify the artifacts needed to reproduce or roll back a model release.
+
+**Worked reasoning.** Restoring it without its feature order, preprocessing and compatible service can change the result.
+
 **Work it through on paper.** Use the matching saved preprocessing, coefficients, calibration and decision threshold. A recorded artifact fingerprint identifies the bytes that produced the earlier result.
 
 **Manual calculation or check.** Verify the artifact digest, then load the median, scale, coefficients, calibration, cutoff and category order together. Score 1/email before and after reload. The experiment checks equality of the complete result.
@@ -135,7 +146,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 26 / Steps 6–7 · What needs to accompany the stored coefficients when another person reruns the demo?</strong></p>
+<p class="lesson-band"><strong>Chapter 26 / Steps 6–7 · Model and app · What needs to accompany the stored coefficients when another person reruns the demo?</strong></p>
 
 <a id="lesson-26-step-6"></a>
 
@@ -188,7 +199,9 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-26)
 
-**Continue.** [26.1 · MLOps Foundations](01-mlops-foundations/README.md#mlops-foundations). Record the approved artifact digest and verify the full response after reloading. The tested artifact is the deployable unit.
+**You’re ready to continue when you can identify the artifacts needed to reproduce or roll back a model release** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26.1 · MLOps Foundations](01-mlops-foundations/README.md#mlops-foundations). There you will link a served prediction to the exact release that produced it.
 
 <!-- learning-navigation: start 26 bottom -->
 

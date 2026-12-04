@@ -1,16 +1,23 @@
 <!-- node-id: 9.4.3; role: section -->
 # Reserve calibration, policy and final cohorts
+
+**By the end of this unit, you can separate choosing a probability mapping from choosing an action threshold.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → [9.4 Data Leakage](README.md#recognize-an-unfair-look-at-the-answer) → 9.4.3 Allocate Data for Selection and Final Evaluation
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9.4 · Data Leakage](README.md#recognize-an-unfair-look-at-the-answer) introduces how to trace a suspiciously accurate input back to when and how it was created.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Reserve calibration, policy and final cohorts](#lesson-9-4-3-part-1) · [2. Reserve calibration, policy and final cohorts](#lesson-9-4-3-part-2) · [3. Which step chooses the 0.1 threshold?](#lesson-9-4-3-part-3) · [Practice and answers](#lesson-9-4-3-practice)
+[1. Reserve calibration, policy and final cohorts](#lesson-9-4-3-part-1) · [2. Work it out · Separate choosing a probability mapping from choosing an action threshold](#lesson-9-4-3-part-2) · [3. Model and app · Which step chooses the 0.1 threshold?](#lesson-9-4-3-part-3) · [Practice and answers](#lesson-9-4-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-9-4-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 9.4.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 9.4.3 / Steps 1–3 · Reserve calibration, policy and final cohorts</strong></p>
 
 <a id="lesson-9-4-3-step-1"></a>
 
@@ -59,11 +66,13 @@ With limited data use a carefully declared cross-fitting design for development 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Use separate later cohorts when calibration and action selection both consume outcome evidence.
 
 <a id="lesson-9-4-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 9.4.3 / Steps 4–5 · Reserve calibration, policy and final cohorts</strong></p>
+<p class="lesson-band"><strong>Section 9.4.3 / Steps 4–5 · Work it out · Separate choosing a probability mapping from choosing an action threshold</strong></p>
 
 <a id="lesson-9-4-3-step-4"></a>
 
@@ -89,12 +98,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A calibration rule changes the number shown as a chance. Use this case to separate choosing a probability mapping from choosing an action threshold.
+
+**Worked reasoning.** A cutoff changes the action taken at that chance. Select them in their assigned groups before the final evaluation.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.4.3.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>train 96 0 95</code> |
 | Terminal · final line | <code>final 96 288 383</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -142,7 +159,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-4-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 9.4.3 / Steps 6–7 · Which step chooses the 0.1 threshold?</strong></p>
+<p class="lesson-band"><strong>Section 9.4.3 / Steps 6–7 · Model and app · Which step chooses the 0.1 threshold?</strong></p>
 
 <a id="lesson-9-4-3-step-6"></a>
 
@@ -185,6 +202,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-4-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-4-3)
 
-**Continue.** [9.5 · Evaluate the distribution you intend to serve](../05-distribution/README.md#evaluate-the-distribution-you-intend-to-serve). Evaluate on the mixture of people and opportunities you actually intend to serve.
+**You’re ready to continue when you can separate choosing a probability mapping from choosing an action threshold** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.5 · Distribution Considerations](../05-distribution/README.md#evaluate-the-distribution-you-intend-to-serve). There you will identify new evaluation evidence needed when deployment inputs change.
 
 <!-- learning-navigation: start 9.4.3 bottom -->
 

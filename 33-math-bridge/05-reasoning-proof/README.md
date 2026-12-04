@@ -1,5 +1,8 @@
 <!-- node-id: 33.5; role: topic -->
 # Check the logic behind a claim
+
+**By the end of this unit, you can distinguish a supported example from a universal claim.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → 33.5 Reasoning and Proof
@@ -8,11 +11,15 @@
 
 1. **33.5.1** [State assumptions in a proof](01-state-assumptions-in-a-proof.md#state-assumptions-in-a-proof)
 
+**Build on the parent lesson.** [33 · Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) introduces how to describe the same calls using a count and a fraction with named units.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check the logic behind a claim](#lesson-33-5-part-1) · [2. Work through the example](#lesson-33-5-part-2) · [3. Follow the prediction to the client](#lesson-33-5-part-3) · [Practice and answers](#lesson-33-5-practice)
+[1. Check the logic behind a claim](#lesson-33-5-part-1) · [2. Work it out · Distinguish a supported example from a universal claim](#lesson-33-5-part-2) · [3. From the saved model to the browser](#lesson-33-5-part-3) · [Practice and answers](#lesson-33-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@
 
 <a id="lesson-33-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 33.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 33.5 / Steps 1–3 · Check the logic behind a claim</strong></p>
 
 <a id="lesson-33-5-step-1"></a>
 
@@ -55,11 +62,13 @@ A universal claim says something holds in every case. A counterexample is one al
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Look for counterexamples when a claim says always or never. Use representative held-out data when the claim is about typical performance. One exception can disprove a universal claim, but it does not estimate how frequent exceptions are.
 
 <a id="lesson-33-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 33.5 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 33.5 / Steps 4–5 · Work it out · Distinguish a supported example from a universal claim</strong></p>
 
 <a id="lesson-33-5-step-4"></a>
 
@@ -77,6 +86,10 @@ The two email calls have identical permitted input values: one prior contact and
 <a id="lesson-33-5-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** One repeated request gives the same estimate twice. Use this case to distinguish a supported example from a universal claim.
+
+**Worked reasoning.** That supports the specific replay. It does not show that every model version or every possible request gives that number.
 
 Write the three-field request for each event and compare the dictionaries. They match. Now compare their recorded targets: 0 differs from 1. This one pair contradicts the claim that identical inputs guarantee identical observed outcomes.
 
@@ -117,6 +130,8 @@ converse counterexample True False
 
 **Read the result.** One counterexample is enough to disprove a converse. Read the two Boolean results in order and name the implication that the counterexample actually tests.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -124,9 +139,11 @@ converse counterexample True False
 | Line 2 · <code>counterexamples</code> | <code>[1, 3, 5]</code> |
 | Terminal · final line | <code>converse counterexample True False</code> |
 
+</details>
+
 <a id="lesson-33-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 33.5 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 33.5 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-5-step-6"></a>
 
@@ -154,6 +171,8 @@ Send the requests one after the other. The browser displays 33.0% both times bec
 
 <a id="quiz-33-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -175,7 +194,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 - [33.5.1 State assumptions in a proof](01-state-assumptions-in-a-proof.md)
 
-Continue to [33.5.1 · State assumptions in a proof](01-state-assumptions-in-a-proof.md#state-assumptions-in-a-proof).
+**You’re ready to continue when you can distinguish a supported example from a universal claim** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.5.1 · Check a Claim and State Its Assumptions](01-state-assumptions-in-a-proof.md#state-assumptions-in-a-proof). There you will state the assumptions under which two model predictions must agree.
 
 <!-- learning-navigation: start 33.5 bottom -->
 

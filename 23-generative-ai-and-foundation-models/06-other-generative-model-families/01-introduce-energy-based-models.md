@@ -1,14 +1,21 @@
 <!-- node-id: 23.6.1; role: section -->
 # Introduce Energy-Based Models
+
+**By the end of this unit, you can interpret relative energy scores without treating them as normalized probabilities.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → [23.6 Other Generative Model Families](README.md#other-generative-model-families) → 23.6.1 Introduce Energy-Based Models
+
+**Build on the parent lesson.** [23.6 · Other Generative Model Families](README.md#other-generative-model-families) introduces how to check both diversity and coverage of important cases in generated data.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Introduce Energy-Based Models](#lesson-23-6-1-part-1) · [2. Introduce Energy-Based Models](#lesson-23-6-1-part-2) · [3. Can a raw energy value be displayed as a probability?](#lesson-23-6-1-part-3) · [Practice and answers](#lesson-23-6-1-practice)
+[1. Introduce Energy-Based Models](#lesson-23-6-1-part-1) · [2. Work it out · Interpret relative energy scores without treating them as normalized probabilities](#lesson-23-6-1-part-2) · [3. Model and app · Can a raw energy value be displayed as a probability?](#lesson-23-6-1-part-3) · [Practice and answers](#lesson-23-6-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-23-6-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 23.6.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 23.6.1 / Steps 1–3 · Introduce Energy-Based Models</strong></p>
 
 <a id="lesson-23-6-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which state does an energy model favor?
+A lower energy ranks one candidate as more favored under the model. Which state does an energy model favor?
 
-An energy score orders possibilities; turning scores into probabilities requires normalization over a declared outcome space. In the worked program, start with <code>energy_b</code> at <code>0</code>. Follow that value to the result in step 5.
+An energy score orders possibilities; turning scores into probabilities requires normalization over a declared outcome space.
 
 <a id="lesson-23-6-1-step-2"></a>
 
@@ -55,11 +62,13 @@ In a two-state energy model, probabilities are proportional to exp(−energy). S
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Use energy comparisons for relative preference unless a justified normalization supplies probabilities.
 
 <a id="lesson-23-6-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 23.6.1 / Steps 4–5 · Introduce Energy-Based Models</strong></p>
+<p class="lesson-band"><strong>Section 23.6.1 / Steps 4–5 · Work it out · Interpret relative energy scores without treating them as normalized probabilities</strong></p>
 
 <a id="lesson-23-6-1-step-4"></a>
 
@@ -84,6 +93,12 @@ Follow the input into the calculation. A relative energy difference matters; add
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A lower energy ranks one candidate as more favored under the model. Use this case to interpret relative energy scores without treating them as normalized probabilities.
+
+**Worked reasoning.** Converting that ranking into probabilities requires normalization over the possible candidates.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.6.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -91,6 +106,8 @@ Follow the input into the calculation. A relative energy difference matters; add
 | Line 1 · <code>energy_b</code> | <code>0</code> |
 | Line 3 · <code>w</code> | <code>1</code> |
 | Terminal · final line | <code>0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -127,7 +144,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-6-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 23.6.1 / Steps 6–7 · Can a raw energy value be displayed as a probability?</strong></p>
+<p class="lesson-band"><strong>Section 23.6.1 / Steps 6–7 · Model and app · Can a raw energy value be displayed as a probability?</strong></p>
 
 <a id="lesson-23-6-1-step-6"></a>
 
@@ -170,6 +187,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-6-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -196,7 +215,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-6-1)
 
-**Continue.** [23.7 · LLM Engineering and Operations (LLMOps)](../07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops). Keep model versions, request contracts and evaluation fixtures together. A local deterministic response makes a reproducible operations check.
+**You’re ready to continue when you can interpret relative energy scores without treating them as normalized probabilities** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.7 · LLM Engineering and Operations (LLMOps)](../07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops). There you will record the versions needed to reproduce a generated explanation.
 
 <!-- learning-navigation: start 23.6.1 bottom -->
 

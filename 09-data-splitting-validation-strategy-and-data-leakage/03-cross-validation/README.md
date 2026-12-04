@@ -1,5 +1,8 @@
 <!-- node-id: 9.3; role: topic -->
 # Rotate development folds while preserving the contract
+
+**By the end of this unit, you can trace which customers are fitted and which are held out in one validation round.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → 9.3 Cross-Validation
@@ -17,11 +20,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9 · Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) introduces how to design a split that tests future calls from previously unseen customers.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Rotate development folds while preserving the contract](#lesson-9-3-part-1) · [2. Rotate development folds while preserving the contract](#lesson-9-3-part-2) · [3. Which rows can estimate preprocessing in any of the three folds?](#lesson-9-3-part-3) · [Practice and answers](#lesson-9-3-practice)
+[1. Rotate development folds while preserving the contract](#lesson-9-3-part-1) · [2. Work it out · Trace which customers are fitted and which are held out in one validation round](#lesson-9-3-part-2) · [3. Model and app · Which rows can estimate preprocessing in any of the three folds?](#lesson-9-3-part-3) · [Practice and answers](#lesson-9-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,7 +53,7 @@
 
 <a id="lesson-9-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 9.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 9.3 / Steps 1–3 · Rotate development folds while preserving the contract</strong></p>
 
 <a id="lesson-9-3-step-1"></a>
 
@@ -70,11 +77,13 @@ The same fold results can select a candidate, but then they provide optimistic e
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Rotate validation groups for development comparisons and keep all observations of a held-out customer together.
 
 <a id="lesson-9-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 9.3 / Steps 4–5 · Rotate development folds while preserving the contract</strong></p>
+<p class="lesson-band"><strong>Topic 9.3 / Steps 4–5 · Work it out · Trace which customers are fitted and which are held out in one validation round</strong></p>
 
 <a id="lesson-9-3-step-4"></a>
 
@@ -105,12 +114,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Divide six customers into three equal groups. Use this case to trace which customers are fitted and which are held out in one validation round.
+
+**Worked reasoning.** Hold out two and fit on the other four. Rotate the held-out group so each customer is evaluated once.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.3.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>[2, 3, 4, 5] [0, 1]</code> |
 | Terminal · final line | <code>[0, 1, 2, 3] [4, 5]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -158,7 +175,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 9.3 / Steps 6–7 · Which rows can estimate preprocessing in any of the three folds?</strong></p>
+<p class="lesson-band"><strong>Topic 9.3 / Steps 6–7 · Model and app · Which rows can estimate preprocessing in any of the three folds?</strong></p>
 
 <a id="lesson-9-3-step-6"></a>
 
@@ -201,6 +218,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -239,7 +258,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-3)
 
-**Continue.** [9.3.1 · Compare standard cross-validation schemes](01-compare-standard-cross-validation-schemes.md#compare-standard-cross-validation-schemes). Choose ordinary, stratified, grouped or time-based folds according to what would constitute a genuinely new case.
+**You’re ready to continue when you can trace which customers are fitted and which are held out in one validation round** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.3.1 · Standard Methods](01-compare-standard-cross-validation-schemes.md#compare-standard-cross-validation-schemes). There you will choose a fold design that represents a rare outcome when the rows permit it.
 
 <!-- learning-navigation: start 9.3 bottom -->
 

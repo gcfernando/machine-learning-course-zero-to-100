@@ -1,16 +1,23 @@
 <!-- node-id: 21.4.1; role: section -->
 # Distinguish object motion from camera motion
+
+**By the end of this unit, you can estimate relative motion after accounting for camera movement.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → [21.4 Video Understanding](README.md#sample-video-with-a-temporal-question) → 21.4.1 Analyze Motion in Video
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [21.4 · Video Understanding](README.md#sample-video-with-a-temporal-question) introduces how to check whether frame sampling can miss a short event.
+
+**Before you start.** A pixel is one measurement location in an image. An annotation is a reference label such as an object name or a marked region. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Distinguish object motion from camera motion](#lesson-21-4-1-part-1) · [2. Distinguish object motion from camera motion](#lesson-21-4-1-part-2) · [3. What measurements would distinguish camera motion from object motion?](#lesson-21-4-1-part-3) · [Practice and answers](#lesson-21-4-1-practice)
+[1. Distinguish object motion from camera motion](#lesson-21-4-1-part-1) · [2. Work it out · Estimate relative motion after accounting for camera movement](#lesson-21-4-1-part-2) · [3. Model and app · What measurements would distinguish camera motion from object motion?](#lesson-21-4-1-part-3) · [Practice and answers](#lesson-21-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-21-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 21.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 21.4.1 / Steps 1–3 · Distinguish object motion from camera motion</strong></p>
 
 <a id="lesson-21-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What moved between two frames?
+A background point moves right one pixel and a foreground object moves right four. What moved between two frames?
 
-Motion estimates need positions observed over time plus a frame of reference. In the worked program, start with <code>before</code> at <code>[2, 3]</code>. Follow that value to the result in step 5.
+Motion estimates need positions observed over time plus a frame of reference.
 
 <a id="lesson-21-4-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Compare raw clips,frame intervals and camera motion before interpreting flow as 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use image methods when matching pictures and annotations exist. The call form’s channel name does not supply image pixels.
+
 Compensate for camera motion when estimating object motion relative to a scene.
 
 <a id="lesson-21-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 21.4.1 / Steps 4–5 · Distinguish object motion from camera motion</strong></p>
+<p class="lesson-band"><strong>Section 21.4.1 / Steps 4–5 · Work it out · Estimate relative motion after accounting for camera movement</strong></p>
 
 <a id="lesson-21-4-1-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A background point moves right one pixel and a foreground object moves right four. Use this case to estimate relative motion after accounting for camera movement.
+
+**Worked reasoning.** Under a common translation assumption, the object moves about three pixels relative to the background.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 21.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>after</code> | <code>[5, 3]</code> |
 | Line 6 · <code>relative</code> | <code>[1, 0]</code> |
 | Terminal · final line | <code>[3.0, 0.0] [1.0, 0.0] [2.0, 0.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-21-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 21.4.1 / Steps 6–7 · What measurements would distinguish camera motion from object motion?</strong></p>
+<p class="lesson-band"><strong>Section 21.4.1 / Steps 6–7 · Model and app · What measurements would distinguish camera motion from object motion?</strong></p>
 
 <a id="lesson-21-4-1-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-21-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-4-1)
 
-**Continue.** [21.5 · Inspect image-text similarity and grounding](../05-multimodal/README.md#inspect-image-text-similarity-and-grounding). A call ID retrieves a known event exactly. Grounding an image-text result additionally needs an actual image and support for the textual claim.
+**You’re ready to continue when you can estimate relative motion after accounting for camera movement** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21.5 · Multimodal Vision](../05-multimodal/README.md#inspect-image-text-similarity-and-grounding). There you will test whether a model uses the relationship between an image and its caption.
 
 <!-- learning-navigation: start 21.4.1 bottom -->
 

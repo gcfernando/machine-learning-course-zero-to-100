@@ -1,16 +1,23 @@
 <!-- node-id: 8.3.4; role: section -->
 # Bound automated feature generation
+
+**By the end of this unit, you can screen an automatically proposed feature for future information.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.3 Feature Construction](README.md#build-a-feature-that-exists-at-prediction-time) → 8.3.4 Automated Feature Engineering
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.3 · Feature Construction](README.md#build-a-feature-that-exists-at-prediction-time) introduces how to construct a derived input using only information available before contact.
+
+**Before you start.** A feature is an input to a model. A transformation expresses that input in a form the model can use. [Revisit 7 · Data Cleaning and Preprocessing](../../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Bound automated feature generation](#lesson-8-3-4-part-1) · [2. Bound automated feature generation](#lesson-8-3-4-part-2) · [3. Which attractive generated feature must be discarded even if it predicts well?](#lesson-8-3-4-part-3) · [Practice and answers](#lesson-8-3-4-practice)
+[1. Bound automated feature generation](#lesson-8-3-4-part-1) · [2. Work it out · Screen an automatically proposed feature for future information](#lesson-8-3-4-part-2) · [3. Model and app · Which attractive generated feature must be discarded even if it predicts well?](#lesson-8-3-4-part-3) · [Practice and answers](#lesson-8-3-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-3-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.3.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.3.4 / Steps 1–3 · Bound automated feature generation</strong></p>
 
 <a id="lesson-8-3-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does an automated feature generator actually automate?
+A generator proposes total duration for all of a customer’s calls. What does an automated feature generator actually automate?
 
-Limit automated feature generation to permitted source tables and timestamps. In the worked program, start with <code>query</code> at <code>[2, 4, 6]</code>. Follow that value to the result in step 5.
+Limit automated feature generation to permitted source tables and timestamps.
 
 <a id="lesson-8-3-4-step-2"></a>
 
@@ -59,11 +66,13 @@ A small local substitute can enumerate sum, mean and count for a known history. 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Transform information that exists at prediction time. If the raw observation is unavailable or invalid, address that before choosing a numerical representation.
+
 Limit automated feature searches by data availability, computational budget and leakage checks.
 
 <a id="lesson-8-3-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 8.3.4 / Steps 4–5 · Bound automated feature generation</strong></p>
+<p class="lesson-band"><strong>Section 8.3.4 / Steps 4–5 · Work it out · Screen an automatically proposed feature for future information</strong></p>
 
 <a id="lesson-8-3-4-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A generator proposes total duration for all of a customer’s calls. Use this case to screen an automatically proposed feature for future information.
+
+**Worked reasoning.** Check the latest contributing time. If it includes tomorrow’s call the feature is unavailable today.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.3.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -95,6 +110,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 1 · <code>query</code> | <code>[2, 4, 6]</code> |
 | Line 2 · <code>features</code> | <code>{&#x27;count&#x27;: 3, &#x27;sum&#x27;: 12, &#x27;mean&#x27;: 4}</code> |
 | Terminal · final line | <code>{&#x27;count&#x27;: 3, &#x27;sum&#x27;: 12, &#x27;mean&#x27;: 4.0}</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -151,7 +168,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-3-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.3.4 / Steps 6–7 · Which attractive generated feature must be discarded even if it predicts well?</strong></p>
+<p class="lesson-band"><strong>Section 8.3.4 / Steps 6–7 · Model and app · Which attractive generated feature must be discarded even if it predicts well?</strong></p>
 
 <a id="lesson-8-3-4-step-6"></a>
 
@@ -194,6 +211,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-3-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -223,7 +242,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-3-4)
 
-**Continue.** [8.3.5 · Check spline boundaries and historical windows](05-check-spline-boundaries-and-historical-windows.md#check-spline-boundaries-and-historical-windows). Fit spline knots on training values and compute historical windows using only earlier events.
+**You’re ready to continue when you can screen an automatically proposed feature for future information** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.3.5 · Construct Spline and Point-in-Time Features](05-check-spline-boundaries-and-historical-windows.md#check-spline-boundaries-and-historical-windows). There you will construct a rolling feature whose inputs stop before prediction.
 
 <!-- learning-navigation: start 8.3.4 bottom -->
 

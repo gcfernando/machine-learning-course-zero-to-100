@@ -1,5 +1,8 @@
 <!-- node-id: 1.3.3; role: section -->
 # Ask a small database for totals
+
+**By the end of this unit, you can count events and positive outcomes within one group of a table.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.3 Supporting Tools](README.md#move-a-record-between-representations) → 1.3.3 Data Access
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.3 · Supporting Tools](README.md#move-a-record-between-representations) introduces how to turn a raw row into a request that can be exchanged between programs.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Ask a small database for totals](#lesson-1-3-3-part-1) · [2. Work through the example](#lesson-1-3-3-part-2) · [3. Follow the prediction to the client](#lesson-1-3-3-part-3) · [Practice and answers](#lesson-1-3-3-practice)
+[1. Ask a small database for totals](#lesson-1-3-3-part-1) · [2. Work it out · Count events and positive outcomes within one group of a table](#lesson-1-3-3-part-2) · [3. From the saved model to the browser](#lesson-1-3-3-part-3) · [Practice and answers](#lesson-1-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.3.3 / Steps 1–3 · Ask a small database for totals</strong></p>
 
 <a id="lesson-1-3-3-step-1"></a>
 
@@ -55,11 +62,13 @@ SQL is a language for asking questions of tables. Grouping collects rows with th
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 Use a grouped query for one summary per channel. Keep event-level rows for an audit or a prediction request. Joining another table with more than one matching row per event could multiply records and inflate both counts.
 
 <a id="lesson-1-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.3.3 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.3.3 / Steps 4–5 · Work it out · Count events and positive outcomes within one group of a table</strong></p>
 
 <a id="lesson-1-3-3-step-4"></a>
 
@@ -77,6 +86,10 @@ The first four records are two phone calls followed by two email calls. In each 
 <a id="lesson-1-3-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** For two illustrative email outcomes 1 and 0, what would a grouped summary report?
+
+**Worked reasoning.** Count both events, sum the outcomes to one, and divide one by two.
 
 Write two tally lines by hand, one per channel. Add one event tick for every row and a positive tick only for outcome 1. The program inserts the four typed records into an in-memory SQLite table and groups by channel. The output is (email, 2, 1) and (phone, 2, 1).
 
@@ -159,6 +172,8 @@ print("Parquet and Avro round trips match")
 
 **Guided change.** Change A's second count to five. Predict the running totals and run. [Check your answer](solutions/sql_extensions.md).
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -166,9 +181,11 @@ print("Parquet and Avro round trips match")
 | Line 5 · <code>rows</code> | <code>[[&#x27;A&#x27;, 5], [&#x27;B&#x27;, 4]]</code> |
 | Terminal · final line | <code>[(&#x27;A&#x27;, 5), (&#x27;B&#x27;, 4)]</code> |
 
+</details>
+
 <a id="lesson-1-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.3.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.3.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-3-3-step-6"></a>
 
@@ -196,6 +213,8 @@ The backend accepts one count and channel. Submitting the report’s two email c
 
 <a id="quiz-1-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [estimate the resources needed for a computation](04-compute-environments.md#estimate-a-computation-before-choosing-hardware).
+**You’re ready to continue when you can count events and positive outcomes within one group of a table** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.3.4 · Compute Environments](04-compute-environments.md#estimate-a-computation-before-choosing-hardware). There you will estimate the storage for a numerical input and state what that estimate leaves out.
 
 <!-- learning-navigation: start 1.3.3 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 33.5.1; role: section -->
 # State assumptions in a proof
+
+**By the end of this unit, you can state the assumptions under which two model predictions must agree.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.5 Reasoning and Proof](README.md#check-the-logic-behind-a-claim) → 33.5.1 Check a Claim and State Its Assumptions
 
 **Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → [33.5 · Check the logic behind a claim](README.md#check-the-logic-behind-a-claim) → 33.5.1 · Check a Claim and State Its Assumptions. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [33.5 · Reasoning and Proof](README.md#check-the-logic-behind-a-claim) introduces how to distinguish a supported example from a universal claim.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. State assumptions in a proof](#lesson-33-5-1-part-1) · [2. Work through the example](#lesson-33-5-1-part-2) · [3. Follow the prediction to the client](#lesson-33-5-1-part-3) · [Practice and answers](#lesson-33-5-1-practice)
+[1. State assumptions in a proof](#lesson-33-5-1-part-1) · [2. Work it out · State the assumptions under which two model predictions must agree](#lesson-33-5-1-part-2) · [3. From the saved model to the browser](#lesson-33-5-1-part-3) · [Practice and answers](#lesson-33-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-33-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 33.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 33.5.1 / Steps 1–3 · State assumptions in a proof</strong></p>
 
 <a id="lesson-33-5-1-step-1"></a>
 
@@ -53,11 +60,13 @@ An assumption is a condition a conclusion relies on. Here a deterministic calcul
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use a proof for a property implied by the calculation. Use a test to check that the implementation actually follows it in selected cases. A model version change, a request-time refit or a different input invalidates an assumption and calls for another check.
 
 <a id="lesson-33-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 33.5.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 33.5.1 / Steps 4–5 · Work it out · State the assumptions under which two model predictions must agree</strong></p>
 
 <a id="lesson-33-5-1-step-4"></a>
 
@@ -75,6 +84,10 @@ The two email rows have different call IDs and targets but the same permitted fe
 <a id="lesson-33-5-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** The same raw inputs, deterministic operations and identical saved parameters give the same result. Use this case to state the assumptions under which two model predictions must agree.
+
+**Worked reasoning.** Changing the fitted scaler creates a new case to check.
 
 Manually follow equal requests through validation, count scaling, category encoding, scoring, calibration and threshold comparison. Equal inputs at each deterministic step give equal outputs for the next. The program checks this implication on the email pair using the same loaded artifact.
 
@@ -122,6 +135,8 @@ duplicate columns True
 
 **Read the result.** At n = 10 the explicit sum and the formula both give 55. Checking several values helps find errors. The inductive step explains why the claim extends to every positive integer.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -129,9 +144,11 @@ duplicate columns True
 | Line 6 · <code>A</code> | <code>[[1, 1], [2, 2]]</code> |
 | Terminal · final line | <code>duplicate columns True</code> |
 
+</details>
+
 <a id="lesson-33-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 33.5.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 33.5.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-5-1-step-6"></a>
 
@@ -159,6 +176,8 @@ The two equal requests return matching probabilities, actions and version string
 
 <a id="quiz-33-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -176,7 +195,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [34 · Probabilistic ML and Uncertainty](../../34-probabilistic-ml-and-uncertainty/README.md#probabilistic-ml-and-uncertainty).
+**You’re ready to continue when you can state the assumptions under which two model predictions must agree** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34 · Probabilistic ML and Uncertainty](../../34-probabilistic-ml-and-uncertainty/README.md#probabilistic-ml-and-uncertainty). There you will distinguish a probability for one outcome from a measure of uncertainty about a model.
 
 <!-- learning-navigation: start 33.5.1 bottom -->
 

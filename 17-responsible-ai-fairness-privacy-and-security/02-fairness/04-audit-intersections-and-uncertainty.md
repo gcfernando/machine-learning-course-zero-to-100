@@ -1,16 +1,23 @@
 <!-- node-id: 17.2.4; role: section -->
 # Audit intersections and uncertainty
+
+**By the end of this unit, you can report group support alongside an observed fairness rate.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [17 Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) → [17.2 Fairness and Bias](README.md#compare-harms-using-an-explicit-decision-policy) → 17.2.4 Fairness Auditing
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [17.2 · Fairness and Bias](README.md#compare-harms-using-an-explicit-decision-policy) introduces how to define the group, outcome and denominator before interpreting a fairness difference.
+
+**Before you start.** A selection rate divides selected people or cases by the eligible people or cases in a group. A true-positive rate uses only actual positives. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Audit intersections and uncertainty](#lesson-17-2-4-part-1) · [2. Audit intersections and uncertainty](#lesson-17-2-4-part-2) · [3. Why do uncertainty and group counts matter in an intersectional audit?](#lesson-17-2-4-part-3) · [Practice and answers](#lesson-17-2-4-practice)
+[1. Audit intersections and uncertainty](#lesson-17-2-4-part-1) · [2. Work it out · Report group support alongside an observed fairness rate](#lesson-17-2-4-part-2) · [3. Model and app · Why do uncertainty and group counts matter in an intersectional audit?](#lesson-17-2-4-part-3) · [Practice and answers](#lesson-17-2-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-17-2-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 17.2.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 17.2.4 / Steps 1–3 · Audit intersections and uncertainty</strong></p>
 
 <a id="lesson-17-2-4-step-1"></a>
 
@@ -59,11 +66,13 @@ Choose slices relevant to a plausible harm before inspecting final results, and 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Declare the group and the decision before comparing rates. Different denominators answer different fairness questions.
+
 Inspect intersections when aggregate rates conceal differences, and flag estimates based on very few observations.
 
 <a id="lesson-17-2-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 17.2.4 / Steps 4–5 · Audit intersections and uncertainty</strong></p>
+<p class="lesson-band"><strong>Section 17.2.4 / Steps 4–5 · Work it out · Report group support alongside an observed fairness rate</strong></p>
 
 <a id="lesson-17-2-4-step-4"></a>
 
@@ -90,12 +99,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** One success in one call and ten successes in ten calls both give 100%. Use this case to report group support alongside an observed fairness rate.
+
+**Worked reasoning.** Showing the denominators reveals how little evidence the first group supplies.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 17.2.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>slices</code> | <code>{&#x27;A/north&#x27;: [0, 1], &#x27;A/south&#x27;: [3, 9], &#x27;B/north&#x27;: [1, 2], &#x27;B/south&#x27;: [2, 8]}</code> |
 | Terminal · final line | <code>B/south 2 8 0.25</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-17-2-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 17.2.4 / Steps 6–7 · Why do uncertainty and group counts matter in an intersectional audit?</strong></p>
+<p class="lesson-band"><strong>Section 17.2.4 / Steps 6–7 · Model and app · Why do uncertainty and group counts matter in an intersectional audit?</strong></p>
 
 <a id="lesson-17-2-4-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-17-2-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -210,7 +229,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-17-2-4)
 
-**Continue.** [17.2.5 · Combine fairness evidence with recourse](05-combine-fairness-evidence-with-recourse.md#combine-fairness-evidence-with-recourse). A person cannot change a historical contact count after the fact. Separate a possible data correction from actionable recourse.
+**You’re ready to continue when you can report group support alongside an observed fairness rate** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [17.2.5 · Audit Fairness and Document Recourse](05-combine-fairness-evidence-with-recourse.md#combine-fairness-evidence-with-recourse). There you will test whether a person can trace and challenge a specific decision.
 
 <!-- learning-navigation: start 17.2.4 bottom -->
 

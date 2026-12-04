@@ -1,5 +1,8 @@
 <!-- node-id: 35.1; role: topic -->
 # Time-to-Event Data and Observation
+
+**By the end of this unit, you can record when observation ended and whether the event was actually seen.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [35 Survival and Time-to-Event Analysis](../README.md#survival-and-time-to-event-analysis) → 35.1 Time-to-Event Data and Observation
@@ -10,11 +13,15 @@
 |---|---|---|
 | 35.1.1 | Section | [Define the Risk Set and Observation Window](01-define-the-risk-set-and-observation-window.md#define-the-risk-set-and-observation-window) |
 
+**Build on the parent lesson.** [35 · Survival and Time-to-Event Analysis](../README.md#survival-and-time-to-event-analysis) introduces how to identify what a seven-day subscription flag leaves unknown about time to an event.
+
+**Before you start.** Follow-up is the time a subject is observed. Censoring means observation ended before the event was seen. A risk set contains subjects still observed and event-free at a stated time. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Time-to-Event Data and Observation](#lesson-35-1-part-1) · [2. Time-to-Event Data and Observation](#lesson-35-1-part-2) · [3. How does an incomplete observation window differ from a recorded negative?](#lesson-35-1-part-3) · [Practice and answers](#lesson-35-1-practice)
+[1. Time-to-Event Data and Observation](#lesson-35-1-part-1) · [2. Work it out · Record when observation ended and whether the event was actually seen](#lesson-35-1-part-2) · [3. Model and app · How does an incomplete observation window differ from a recorded negative?](#lesson-35-1-part-3) · [Practice and answers](#lesson-35-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-35-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 35.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 35.1 / Steps 1–3 · Time-to-Event Data and Observation</strong></p>
 
 <a id="lesson-35-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What do we learn from a machine still running?
+A person leaves follow-up on day three without an observed event. What do we learn from a machine still running?
 
-A call still inside its observation window may later subscribe. In the worked program, start with <code>observed</code> at <code>[1, 0, 1, 1, 0]</code>. Follow that value to the result in step 5.
+A call still inside its observation window may later subscribe.
 
 <a id="lesson-35-1-step-2"></a>
 
@@ -61,11 +68,13 @@ Five machines enter a maintenance study. Two are still operating when observatio
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use event-time methods when timing and follow-up are recorded. A seven-day yes-or-no flag alone cannot specify every event time.
+
 Define time origin, observation end and event indicator when people have unequal follow-up.
 
 <a id="lesson-35-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 35.1 / Steps 4–5 · Time-to-Event Data and Observation</strong></p>
+<p class="lesson-band"><strong>Topic 35.1 / Steps 4–5 · Work it out · Record when observation ended and whether the event was actually seen</strong></p>
 
 <a id="lesson-35-1-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. Keep both follow-up duration and the even
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A person leaves follow-up on day three without an observed event. Use this case to record when observation ended and whether the event was actually seen.
+
+**Worked reasoning.** Record three days of observation and an indicator that the event was not seen. Their later outcome remains unknown.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 35.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>observed</code> | <code>[1, 0, 1, 1, 0]</code> |
 | Terminal · final line | <code>3 failures among 5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-35-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 35.1 / Steps 6–7 · How does an incomplete observation window differ from a recorded negative?</strong></p>
+<p class="lesson-band"><strong>Topic 35.1 / Steps 6–7 · Model and app · How does an incomplete observation window differ from a recorded negative?</strong></p>
 
 <a id="lesson-35-1-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-35-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -209,7 +228,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-35-1)
 
-**Continue.** [35.1.1 · Define the Risk Set and Observation Window](01-define-the-risk-set-and-observation-window.md#define-the-risk-set-and-observation-window). The risk set contains people still under observation and event-free just before a chosen time. The binary window alone cannot reconstruct every event time.
+**You’re ready to continue when you can record when observation ended and whether the event was actually seen** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [35.1.1 · Define the Risk Set and Observation Window](01-define-the-risk-set-and-observation-window.md#define-the-risk-set-and-observation-window). There you will identify who is still observed and at risk just before an event time.
 
 <!-- learning-navigation: start 35.1 bottom -->
 

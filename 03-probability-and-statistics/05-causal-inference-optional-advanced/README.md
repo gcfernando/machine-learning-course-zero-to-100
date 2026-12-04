@@ -1,5 +1,8 @@
 <!-- node-id: 3.5; role: topic -->
 # Compare like with like
+
+**By the end of this unit, you can identify a pre-existing difference that can distort a channel comparison.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → 3.5 Causal Inference (Optional / Advanced)
@@ -10,11 +13,15 @@
 |---|---|---|
 | 3.5.1 | Section | [Check identification before fitting](01-identification-estimation-and-sensitivity.md#check-identification-before-fitting) |
 
+**Build on the parent lesson.** [3 · Probability and Statistics](../README.md#probability-and-statistics) introduces how to distinguish a fraction observed in a few calls from a prediction for future calls.
+
+**Before you start.** A sample is the set of observations you have. A population is the larger group you want to say something about. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare like with like](#lesson-3-5-part-1) · [2. Compare like with like](#lesson-3-5-part-2) · [3. Can this training group directly compare phone and email at exactly one known prior contact?](#lesson-3-5-part-3) · [Practice and answers](#lesson-3-5-practice)
+[1. Compare like with like](#lesson-3-5-part-1) · [2. Work it out · Identify a pre-existing difference that can distort a channel comparison](#lesson-3-5-part-2) · [3. Model and app · Can this training group directly compare phone and email at exactly one known prior contact?](#lesson-3-5-part-3) · [Practice and answers](#lesson-3-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-3-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 3.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 3.5 / Steps 1–3 · Compare like with like</strong></p>
 
 <a id="lesson-3-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Do trained packers make fewer errors?
+If frequent customers are more often phoned, would a phone-versus-email difference isolate the channel effect?
 
-Check overlap before comparing customers with apparently similar histories across channels. In the worked program, start with <code>trained</code> at <code>[0.1, 0.3]</code>. Follow that value to the result in step 5.
+Check overlap before comparing customers with apparently similar histories across channels.
 
 <a id="lesson-3-5-step-2"></a>
 
@@ -61,11 +68,13 @@ A shift manager assigns training mainly to the harder night shift. Raw rates com
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use observed counts to describe the sample. Generalizing to new callers also requires a reason the sample represents them.
+
 Compare similar customer histories before interpreting a channel association. A descriptive table alone cannot remove unmeasured confounding.
 
 <a id="lesson-3-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 3.5 / Steps 4–5 · Compare like with like</strong></p>
+<p class="lesson-band"><strong>Topic 3.5 / Steps 4–5 · Work it out · Identify a pre-existing difference that can distort a channel comparison</strong></p>
 
 <a id="lesson-3-5-step-4"></a>
 
@@ -89,6 +98,12 @@ The recorded channel describes what happened. It supplies no probability for how
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If frequent customers are more often phoned, would a phone-versus-email difference isolate the channel effect?
+
+**Worked reasoning.** First consider how earlier contact history differs between the two groups.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ The recorded channel describes what happened. It supplies no probability for how
 | Line 1 · <code>trained</code> | <code>[0.1, 0.3]</code> |
 | Line 2 · <code>untrained</code> | <code>[0.15, 0.35]</code> |
 | Terminal · final line | <code>-5 points</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -141,7 +158,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 3.5 / Steps 6–7 · Can this training group directly compare phone and email at exactly one known prior contact?</strong></p>
+<p class="lesson-band"><strong>Topic 3.5 / Steps 6–7 · Model and app · Can this training group directly compare phone and email at exactly one known prior contact?</strong></p>
 
 <a id="lesson-3-5-step-6"></a>
 
@@ -184,6 +201,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -215,7 +234,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-5)
 
-**Continue.** [3.5.1 · Check identification before fitting](01-identification-estimation-and-sensitivity.md#check-identification-before-fitting). Identify the intervention, eligible population and common support before fitting a causal effect model.
+**You’re ready to continue when you can identify a pre-existing difference that can distort a channel comparison** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.5.1 · Identification, Estimation and Sensitivity](01-identification-estimation-and-sensitivity.md#check-identification-before-fitting). There you will check whether both choices are represented before interpreting a causal comparison.
 
 <!-- learning-navigation: start 3.5 bottom -->
 

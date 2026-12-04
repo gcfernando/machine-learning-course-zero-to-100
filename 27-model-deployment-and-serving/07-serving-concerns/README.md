@@ -1,5 +1,8 @@
 <!-- node-id: 27.7; role: topic -->
 # Serving Concerns
+
+**By the end of this unit, you can reason about concurrent requests with frozen preprocessing.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [27 Model Deployment and Serving](../README.md#model-deployment-and-serving) → 27.7 Serving Concerns
@@ -10,11 +13,15 @@
 |---|---|---|
 | 27.7.1 | Section | [Test Serving Failure Modes and Edge Deployment](01-test-serving-failure-modes-and-edge-deployment.md#test-serving-failure-modes-and-edge-deployment) |
 
+**Build on the parent lesson.** [27 · Model Deployment and Serving](../README.md#model-deployment-and-serving) introduces how to show a useful result or error for the current browser request.
+
+**Before you start.** A client sends a request to a service. The service validates it, prepares the inputs, scores a saved model and returns a response. [Revisit 25.1 · System Design Process](../../25-machine-learning-system-design/01-design-process/README.md#design-the-decision-and-its-interfaces).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Serving Concerns](#lesson-27-7-part-1) · [2. Serving Concerns](#lesson-27-7-part-2) · [3. Which error signal can arrive before outcomes for a new channel are available?](#lesson-27-7-part-3) · [Practice and answers](#lesson-27-7-practice)
+[1. Serving Concerns](#lesson-27-7-part-1) · [2. Work it out · Reason about concurrent requests with frozen preprocessing](#lesson-27-7-part-2) · [3. Model and app · Which error signal can arrive before outcomes for a new channel are available?](#lesson-27-7-part-3) · [Practice and answers](#lesson-27-7-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-27-7-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 27.7 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 27.7 / Steps 1–3 · Serving Concerns</strong></p>
 
 <a id="lesson-27-7-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How much deadline remains for inference?
+A request with nine contacts should not change how another person’s blank count is filled. How much deadline remains for inference?
 
-A new channel can arrive before labels do. In the worked program, start with <code>elapsed</code> at <code>60</code>. Follow that value to the result in step 5.
+A new channel can arrive before labels do.
 
 <a id="lesson-27-7-step-2"></a>
 
@@ -61,11 +68,13 @@ A 100 ms request budget includes parsing, network time and scoring. When 60 ms h
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use request-time scoring when fresh input matters. Scheduled results may suffice when inputs are stable and the decision need not be immediate.
+
 Treat shared parameters as read-only across concurrent prediction requests.
 
 <a id="lesson-27-7-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 27.7 / Steps 4–5 · Serving Concerns</strong></p>
+<p class="lesson-band"><strong>Topic 27.7 / Steps 4–5 · Work it out · Reason about concurrent requests with frozen preprocessing</strong></p>
 
 <a id="lesson-27-7-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. When the budget reaches zero, use the dec
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A request with nine contacts should not change how another person’s blank count is filled. Use this case to reason about concurrent requests with frozen preprocessing.
+
+**Worked reasoning.** Treat fitted state as read-only throughout both predictions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 27.7.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>elapsed</code> | <code>60</code> |
 | Terminal · final line | <code>40</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-27-7-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 27.7 / Steps 6–7 · Which error signal can arrive before outcomes for a new channel are available?</strong></p>
+<p class="lesson-band"><strong>Topic 27.7 / Steps 6–7 · Model and app · Which error signal can arrive before outcomes for a new channel are available?</strong></p>
 
 <a id="lesson-27-7-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-27-7"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-27-7)
 
-**Continue.** [27.7.1 · Test Serving Failure Modes and Edge Deployment](01-test-serving-failure-modes-and-edge-deployment.md#test-serving-failure-modes-and-edge-deployment). Simulate an invalid artifact or missing backend and check the client's error state. A stale percentage must not look like a new estimate.
+**You’re ready to continue when you can reason about concurrent requests with frozen preprocessing** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [27.7.1 · Test Serving Failure Modes and Edge Deployment](01-test-serving-failure-modes-and-edge-deployment.md#test-serving-failure-modes-and-edge-deployment). There you will choose an explicit failure response when no trusted scorer is available.
 
 <!-- learning-navigation: start 27.7 bottom -->
 

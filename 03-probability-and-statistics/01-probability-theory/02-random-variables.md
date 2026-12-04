@@ -1,14 +1,21 @@
 <!-- node-id: 3.1.2; role: section -->
 # Read a distribution as a table
+
+**By the end of this unit, you can construct a probability table for a binary outcome and check its total.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.1 Probability Theory](README.md#count-possible-outcomes) → 3.1.2 Random Variables
+
+**Build on the parent lesson.** [3.1 · Probability Theory](README.md#count-possible-outcomes) introduces how to calculate a probability from equally likely recorded events.
+
+**Before you start.** A sample is the set of observations you have. A population is the larger group you want to say something about. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read a distribution as a table](#lesson-3-1-2-part-1) · [2. Read a distribution as a table](#lesson-3-1-2-part-2) · [3. Where does the probability mass go for the four outcomes?](#lesson-3-1-2-part-3) · [Practice and answers](#lesson-3-1-2-practice)
+[1. Read a distribution as a table](#lesson-3-1-2-part-1) · [2. Work it out · Construct a probability table for a binary outcome and check its total](#lesson-3-1-2-part-2) · [3. Model and app · Where does the probability mass go for the four outcomes?](#lesson-3-1-2-part-3) · [Practice and answers](#lesson-3-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-3-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.1.2 / Steps 1–3 · Read a distribution as a table</strong></p>
 
 <a id="lesson-3-1-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Where does the probability mass go for the four outcomes?
+For outcomes yes, no, no, the two probabilities are one third and two thirds. Where does the probability mass go for the four outcomes?
 
-Represent the recorded yes/no outcome with a table of probability mass before attempting a continuous density. In the worked program, start with <code>counts</code> at <code>[0, 0, 1, 3]</code>. Follow that value to the result in step 5.
+Represent the recorded yes/no outcome with a table of probability mass before attempting a continuous density.
 
 <a id="lesson-3-1-2-step-2"></a>
 
@@ -55,11 +62,13 @@ Four equally likely shifts receive 0, 0, 1 or 3 orders. A random variable assign
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use observed counts to describe the sample. Generalizing to new callers also requires a reason the sample represents them.
+
 A probability table suits discrete outcomes such as subscription. For a continuous measurement, choose intervals or a density with stated units.
 
 <a id="lesson-3-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.1.2 / Steps 4–5 · Read a distribution as a table</strong></p>
+<p class="lesson-band"><strong>Section 3.1.2 / Steps 4–5 · Work it out · Construct a probability table for a binary outcome and check its total</strong></p>
 
 <a id="lesson-3-1-2-step-4"></a>
 
@@ -80,6 +89,12 @@ Two subscriptions appear among four opportunities, and the same customer contrib
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For outcomes yes, no, no, the two probabilities are one third and two thirds. Use this case to construct a probability table for a binary outcome and check its total.
+
+**Worked reasoning.** Their sum is one because the two categories exhaust the possibilities.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -87,6 +102,8 @@ Two subscriptions appear among four opportunities, and the same customer contrib
 | Line 1 · <code>counts</code> | <code>[0, 0, 1, 3]</code> |
 | Line 2 · <code>average</code> | <code>1</code> |
 | Terminal · final line | <code>1.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.1.2 / Steps 6–7 · Where does the probability mass go for the four outcomes?</strong></p>
+<p class="lesson-band"><strong>Section 3.1.2 / Steps 6–7 · Model and app · Where does the probability mass go for the four outcomes?</strong></p>
 
 <a id="lesson-3-1-2-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-1-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -207,7 +226,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-1-2)
 
-**Continue.** [3.1.3 · Choose a count model](03-common-probability-distributions.md#choose-a-count-model). A yes on one call is a binary event. A count of yes outcomes over several calls also needs assumptions about dependence.
+**You’re ready to continue when you can construct a probability table for a binary outcome and check its total** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.1.3 · Common Probability Distributions](03-common-probability-distributions.md#choose-a-count-model). There you will choose a count distribution by asking how the opportunities arise.
 
 <!-- learning-navigation: start 3.1.2 bottom -->
 

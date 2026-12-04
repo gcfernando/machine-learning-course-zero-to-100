@@ -1,16 +1,23 @@
 <!-- node-id: 2.1.4; role: section -->
 # Solve a small prediction system
+
+**By the end of this unit, you can calculate a fitted value, its residual and the sum of squared residuals.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.1 Linear Algebra](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.4 Linear Algebra in ML
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.1 · Linear algebra: calculate with ordered measurements](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.4 · Linear Algebra in ML. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.1 · Linear Algebra](README.md#linear-algebra-calculate-with-ordered-measurements) introduces how to assemble an ordered input vector and trace how it contributes to a score.
+
+**Before you start.** A row of numbers keeps its entries in an agreed order. A formula names the operations to perform on those entries. [Revisit 1.2.1 · NumPy](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Solve a small prediction system](#lesson-2-1-4-part-1) · [2. Work through the example](#lesson-2-1-4-part-2) · [3. Follow the prediction to the client](#lesson-2-1-4-part-3) · [Practice and answers](#lesson-2-1-4-practice)
+[1. Solve a small prediction system](#lesson-2-1-4-part-1) · [2. Work it out · Calculate a fitted value, its residual and the sum of squared residuals](#lesson-2-1-4-part-2) · [3. From the saved model to the browser](#lesson-2-1-4-part-3) · [Practice and answers](#lesson-2-1-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-1-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.1.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.1.4 / Steps 1–3 · Solve a small prediction system</strong></p>
 
 <a id="lesson-2-1-4-step-1"></a>
 
@@ -53,11 +60,13 @@ Least squares chooses coefficients that minimize the sum of squared residuals. A
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a small numerical case to check signs and units. A correct calculation on one case does not establish accuracy on new calls.
+
 Use least squares for a numerical approximation when that error is appropriate. A linear model for binary outcomes can give values outside the probability range on new designs. The full course classifier uses logistic regression and separate calibration.
 
 <a id="lesson-2-1-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.1.4 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.1.4 / Steps 4–5 · Work it out · Calculate a fitted value, its residual and the sum of squared residuals</strong></p>
 
 <a id="lesson-2-1-4-step-4"></a>
 
@@ -75,6 +84,10 @@ The phone pair has outcomes 1 and 0. The email pair has 0 and 1. Guessing one co
 <a id="lesson-2-1-4-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Two otherwise identical cases have outcomes 0 and 1. Use this case to calculate a fitted value, its residual and the sum of squared residuals.
+
+**Worked reasoning.** At a fitted value of one half their residuals are minus and plus one half. Their squared contributions add to one half.
 
 For phone, the two squared differences at guess 0.5 are 0.25 and 0.25. At guess 0 they are 1 and 0. The complete system has two nonoverlapping columns and the equations are 2 × email guess = 1 and 2 × phone guess = 1. Solve each to get 0.5. The script uses a numerical least-squares solver.
 
@@ -125,6 +138,8 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 
 **Pseudoinverses.** If two identical columns require w₁ + w₂ = 2, both (2,0) and (1,1) fit. The Moore–Penrose solution picks (1,1), which has the smallest Euclidean norm. Try a target of four: the minimum-norm answer becomes (2,2).
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.1.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -134,9 +149,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 7 · <code>rank2</code> | <code>2</code> |
 | Terminal · final line | <code>[1.0, 1.0, 1.0] 2</code> |
 
+</details>
+
 <a id="lesson-2-1-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.1.4 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.1.4 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-1-4-step-6"></a>
 
@@ -164,6 +181,8 @@ The miniature fit predicts 0.5 for email on this slice. Sending 1/email to the a
 
 <a id="quiz-2-1-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -181,7 +200,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [2.2 · Calculus: measure how a small change matters](../02-calculus/README.md#calculus-measure-how-a-small-change-matters).
+**You’re ready to continue when you can calculate a fitted value, its residual and the sum of squared residuals** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.2 · Calculus](../02-calculus/README.md#calculus-measure-how-a-small-change-matters). There you will compare the loss of two guesses for the same outcomes.
 
 <!-- learning-navigation: start 2.1.4 bottom -->
 

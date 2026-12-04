@@ -1,16 +1,23 @@
 <!-- node-id: 18.2; role: topic -->
 # Read a batch and its device
+
+**By the end of this unit, you can write the shape of an input batch using calls as rows and features as columns.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → 18.2 Deep Learning Frameworks
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18 · Deep Learning](../README.md#deep-learning) introduces how to explain what a neural network can and cannot learn from the available call inputs.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read a batch and its device](#lesson-18-2-part-1) · [2. Read a batch and its device](#lesson-18-2-part-2) · [3. What does one row of a four-call batch represent?](#lesson-18-2-part-3) · [Practice and answers](#lesson-18-2-practice)
+[1. Read a batch and its device](#lesson-18-2-part-1) · [2. Work it out · Write the shape of an input batch using calls as rows and features as columns](#lesson-18-2-part-2) · [3. Model and app · What does one row of a four-call batch represent?](#lesson-18-2-part-3) · [Practice and answers](#lesson-18-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 18.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 18.2 / Steps 1–3 · Read a batch and its device</strong></p>
 
 <a id="lesson-18-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does one row of a four-call batch represent?
+Stack two calls with three inputs each. What does one row of a four-call batch represent?
 
-Four calls can be evaluated together if they share the same feature order. In the worked program, start with <code>x</code> at <code>[[1], [2], [3], [4]]</code>. Follow that value to the result in step 5.
+Four calls can be evaluated together if they share the same feature order.
 
 <a id="lesson-18-2-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 A tensor has values, shape, dtype and device. An nn.Module registers parameters and submodules. Dataset represents examples and DataLoader batches them. Framework execution models differ: TensorFlow/Keras exposes Sequential and Functional model APIs; Keras 3 can use different backends. JAX grad, jit and vmap transform functions, with Flax supplying neural modules. Lightning organizes PyTorch training. The CPU fixture checks the same batch idea without an accelerator.
 
@@ -59,11 +66,13 @@ A tensor has values, shape, dtype and device. An nn.Module registers parameters 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Inspect batch dimensions and device placement before interpreting a tensor error or benchmarking speed.
 
 <a id="lesson-18-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 18.2 / Steps 4–5 · Read a batch and its device</strong></p>
+<p class="lesson-band"><strong>Topic 18.2 / Steps 4–5 · Work it out · Write the shape of an input batch using calls as rows and features as columns</strong></p>
 
 <a id="lesson-18-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Stack two calls with three inputs each. Use this case to write the shape of an input batch using calls as rows and features as columns.
+
+**Worked reasoning.** The resulting array has two rows and three columns, containing six numbers in total.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 4 · <code>x</code> | <code>[[1], [2], [3], [4]]</code> |
 | Line 5 · <code>y</code> | <code>[[3], [5], [7], [9]]</code> |
 | Terminal · final line | <code>[8.0, 16.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 18.2 / Steps 6–7 · What does one row of a four-call batch represent?</strong></p>
+<p class="lesson-band"><strong>Topic 18.2 / Steps 6–7 · Model and app · What does one row of a four-call batch represent?</strong></p>
 
 <a id="lesson-18-2-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -217,7 +236,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-2)
 
-**Continue.** [18.3 · Observe loss under repeated updates](../03-training-deep-networks/README.md#observe-loss-under-repeated-updates). Repeating an update reuses the newly calculated parameter. Track held-out error to distinguish memorization from useful progress.
+**You’re ready to continue when you can write the shape of an input batch using calls as rows and features as columns** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.3 · Training Deep Networks](../03-training-deep-networks/README.md#observe-loss-under-repeated-updates). There you will compare training and held-out losses to judge whether improvement transfers.
 
 <!-- learning-navigation: start 18.2 bottom -->
 

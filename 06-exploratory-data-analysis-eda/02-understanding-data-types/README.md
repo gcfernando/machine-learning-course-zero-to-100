@@ -1,5 +1,8 @@
 <!-- node-id: 6.2; role: topic -->
 # Give each field a meaning before converting it
+
+**By the end of this unit, you can choose an operation that respects what a column means.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → 6.2 Understanding Data Types
@@ -13,11 +16,15 @@
 
 **Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
 
+**Build on the parent lesson.** [6 · Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) introduces how to use a small exploratory summary to ask a specific question about the calls.
+
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Give each field a meaning before converting it](#lesson-6-2-part-1) · [2. Give each field a meaning before converting it](#lesson-6-2-part-2) · [3. Should the digits inside a call ID be treated as a measured quantity?](#lesson-6-2-part-3) · [Practice and answers](#lesson-6-2-practice)
+[1. Give each field a meaning before converting it](#lesson-6-2-part-1) · [2. Work it out · Choose an operation that respects what a column means](#lesson-6-2-part-2) · [3. Model and app · Should the digits inside a call ID be treated as a measured quantity?](#lesson-6-2-part-3) · [Practice and answers](#lesson-6-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,7 +49,7 @@
 
 <a id="lesson-6-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 6.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 6.2 / Steps 1–3 · Give each field a meaning before converting it</strong></p>
 
 <a id="lesson-6-2-step-1"></a>
 
@@ -66,11 +73,13 @@ Read a row as one submitted order. items counts parcels, distance_km measures ro
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Define field meaning before type conversion. An identifier, measured zero and empty cell have distinct roles.
 
 <a id="lesson-6-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 6.2 / Steps 4–5 · Give each field a meaning before converting it</strong></p>
+<p class="lesson-band"><strong>Topic 6.2 / Steps 4–5 · Work it out · Choose an operation that respects what a column means</strong></p>
 
 <a id="lesson-6-2-step-4"></a>
 
@@ -95,12 +104,20 @@ The values stored by a library and the statistical meaning are separate decision
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Both a call ID and a count can contain digits. Use this case to choose an operation that respects what a column means.
+
+**Worked reasoning.** Averaging the count has a meaning. Averaging identifiers does not describe any call.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 6.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>{&#x27;items&#x27;: &#x27;discrete count&#x27;, &#x27;distance_km&#x27;: &#x27;continuous measurement&#x27;, &#x27;channel&#x27;: &#x27;nominal category&#x27;, &#x27;late&#x27;: &#x27;binary outcome&#x27;}</code> |
 | Terminal · final line | <code>rows 12 unique order IDs 12</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -160,7 +177,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 6.2 / Steps 6–7 · Should the digits inside a call ID be treated as a measured quantity?</strong></p>
+<p class="lesson-band"><strong>Topic 6.2 / Steps 6–7 · Model and app · Should the digits inside a call ID be treated as a measured quantity?</strong></p>
 
 <a id="lesson-6-2-step-6"></a>
 
@@ -205,6 +222,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-6-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -238,7 +257,9 @@ You are ready when your output matches your hand calculation and your explanatio
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-2)
 
-**Continue.** [6.2.1 · Choose a plot that matches the kind of value](01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value). Use bars or a count table for yes/no outcomes. Use a numerical scale for a count that represents magnitude.
+**You’re ready to continue when you can choose an operation that respects what a column means** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6.2.1 · Statistical Data Types](01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value). There you will distinguish a category, an ordered value and a measured quantity.
 
 <!-- learning-navigation: start 6.2 bottom -->
 

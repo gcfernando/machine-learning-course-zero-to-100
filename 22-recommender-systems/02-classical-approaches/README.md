@@ -1,16 +1,23 @@
 <!-- node-id: 22.2; role: topic -->
 # Compare a popularity score and content similarity
+
+**By the end of this unit, you can choose a recommendation baseline for an item with no interaction history.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [22 Recommender Systems](../README.md#recommender-systems) → 22.2 Classical Approaches
 
 **Before you begin.** [9.3.2 · Respect group and time structure](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure) · [15.1.1 · Confusion-Matrix-Based Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics) · [18.5.2 · Mask future positions before attention](../../18-deep-learning/05-sequence-models/02-mask-future-positions-before-attention.md#mask-future-positions-before-attention)
 
+**Build on the parent lesson.** [22 · Recommender Systems](../README.md#recommender-systems) introduces how to distinguish no recorded interaction from a recorded rejection.
+
+**Before you start.** Exposure means the user had an opportunity to see an item. A recommendation ranks or selects items for such opportunities. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare a popularity score and content similarity](#lesson-22-2-part-1) · [2. Compare a popularity score and content similarity](#lesson-22-2-part-2) · [3. How can popularity and success after exposure favor different options?](#lesson-22-2-part-3) · [Practice and answers](#lesson-22-2-practice)
+[1. Compare a popularity score and content similarity](#lesson-22-2-part-1) · [2. Work it out · Choose a recommendation baseline for an item with no interaction history](#lesson-22-2-part-2) · [3. Model and app · How can popularity and success after exposure favor different options?](#lesson-22-2-part-3) · [Practice and answers](#lesson-22-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-22-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 22.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 22.2 / Steps 1–3 · Compare a popularity score and content similarity</strong></p>
 
 <a id="lesson-22-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How can popularity and success after exposure favor different options?
+A new item has a description but no clicks. How can popularity and success after exposure favor different options?
 
-A popularity count can rank frequently seen options. In the worked program, start with <code>training</code> at <code>[&#x27;A&#x27;, &#x27;B&#x27;, &#x27;A&#x27;, &#x27;C&#x27;, &#x27;B&#x27;]</code>. Follow that value to the result in step 5.
+A popularity count can rank frequently seen options.
 
 <a id="lesson-22-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Popularity counts past interactions and supplies a required simple baseline. Con
 
 ## 3. When and where to use it
 
+**Choose the situation.** Evaluate recommendations against what was available and shown. A missing interaction alone cannot establish dislike.
+
 Compare popularity for a historical baseline with content matching for items with few interactions.
 
 <a id="lesson-22-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 22.2 / Steps 4–5 · Compare a popularity score and content similarity</strong></p>
+<p class="lesson-band"><strong>Topic 22.2 / Steps 4–5 · Work it out · Choose a recommendation baseline for an item with no interaction history</strong></p>
 
 <a id="lesson-22-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the printed quantities with the denominator and candidate set stated above.
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A new item has a description but no clicks. Use this case to choose a recommendation baseline for an item with no interaction history.
+
+**Worked reasoning.** Content similarity can compare its description with known items. A history-only method lacks that item’s observed interactions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 22.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the printed quantities with the denominator and candidate set stated above.
 | Line 5 · <code>profile</code> | <code>[1, 0]</code> |
 | Line 9 · <code>values</code> | <code>[0.970143, 0.110432, 0.83205]</code> |
 | Terminal · final line | <code>[0.970143, 0.110432, 0.83205]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -149,7 +166,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-22-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 22.2 / Steps 6–7 · How can popularity and success after exposure favor different options?</strong></p>
+<p class="lesson-band"><strong>Topic 22.2 / Steps 6–7 · Model and app · How can popularity and success after exposure favor different options?</strong></p>
 
 <a id="lesson-22-2-step-6"></a>
 
@@ -192,6 +209,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-22-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ You are ready when your result agrees and your interpretation respects the candi
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-22-2)
 
-**Continue.** [22.3 · Inspect a two-tower retrieval score](../03-deep-learning-for-recommendations/README.md#inspect-a-two-tower-retrieval-score). A two-tower score requires both a user representation and an item representation. The channel indicator alone does not identify personalized relevance.
+**You’re ready to continue when you can choose a recommendation baseline for an item with no interaction history** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [22.3 · Deep Learning for Recommendations](../03-deep-learning-for-recommendations/README.md#inspect-a-two-tower-retrieval-score). There you will rank two items using a learned user vector and item vectors.
 
 <!-- learning-navigation: start 22.2 bottom -->
 

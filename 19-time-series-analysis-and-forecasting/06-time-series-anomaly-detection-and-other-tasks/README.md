@@ -1,14 +1,21 @@
 <!-- node-id: 19.6; role: topic -->
 # Time Series Anomaly Detection and Other Tasks
+
+**By the end of this unit, you can investigate a spike in a time series using the event and reporting dates.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [19 Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) → 19.6 Time Series Anomaly Detection and Other Tasks
+
+**Build on the parent lesson.** [19 · Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) introduces how to choose a time axis that matches what a forecast is meant to predict.
+
+**Before you start.** A forecast origin is the time when a prediction is made. Its horizon is how far ahead the answer lies. [Revisit 9.3.2 · Structure-Aware Methods](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Time Series Anomaly Detection and Other Tasks](#lesson-19-6-part-1) · [2. Time Series Anomaly Detection and Other Tasks](#lesson-19-6-part-2) · [3. What other explanation should you consider for an unusual daily subscription total?](#lesson-19-6-part-3) · [Practice and answers](#lesson-19-6-practice)
+[1. Time Series Anomaly Detection and Other Tasks](#lesson-19-6-part-1) · [2. Work it out · Investigate a spike in a time series using the event and reporting dates](#lesson-19-6-part-2) · [3. Model and app · What other explanation should you consider for an unusual daily subscription total?](#lesson-19-6-part-3) · [Practice and answers](#lesson-19-6-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-19-6-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 19.6 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 19.6 / Steps 1–3 · Time Series Anomaly Detection and Other Tasks</strong></p>
 
 <a id="lesson-19-6-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Is a spike the same as a level change?
+Ten labels arrive together after an outage. Is a spike the same as a level change?
 
-An unusual daily count can mean a change in contact volume. In the worked program, start with <code>recent</code> at <code>[13, 14, 15]</code>. Follow that value to the result in step 5.
+An unusual daily count can mean a change in contact volume.
 
 <a id="lesson-19-6-step-2"></a>
 
@@ -55,11 +62,13 @@ A frozen baseline is ten units. Examine only current and past residuals. The mon
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use time order to test a forecast. A later report may be useful for evaluation while still being unavailable at the original forecast time.
+
 Check source outages, seasonality and reporting delays before interpreting a time anomaly as changed demand.
 
 <a id="lesson-19-6-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 19.6 / Steps 4–5 · Time Series Anomaly Detection and Other Tasks</strong></p>
+<p class="lesson-band"><strong>Topic 19.6 / Steps 4–5 · Work it out · Investigate a spike in a time series using the event and reporting dates</strong></p>
 
 <a id="lesson-19-6-step-4"></a>
 
@@ -86,12 +95,20 @@ Follow the input into the calculation. A flag identifies a pattern under a decla
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Ten labels arrive together after an outage. Use this case to investigate a spike in a time series using the event and reporting dates.
+
+**Worked reasoning.** Sort by their event dates. If the events were spread over a week, the release spike describes logging, not necessarily demand.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 19.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>recent</code> | <code>[13, 14, 15]</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-19-6-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 19.6 / Steps 6–7 · What other explanation should you consider for an unusual daily subscription total?</strong></p>
+<p class="lesson-band"><strong>Topic 19.6 / Steps 6–7 · Model and app · What other explanation should you consider for an unusual daily subscription total?</strong></p>
 
 <a id="lesson-19-6-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-19-6"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-19-6)
 
-**Continue.** [19.7 · Tools](../07-tools/README.md#tools). Check that the selected time-series tool preserves UTC timestamps, missing dates and the origin of each forecast.
+**You’re ready to continue when you can investigate a spike in a time series using the event and reporting dates** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19.7 · Tools](../07-tools/README.md#tools). There you will record the information needed to repeat a historical forecast.
 
 <!-- learning-navigation: start 19.6 bottom -->
 

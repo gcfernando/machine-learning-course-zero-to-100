@@ -1,5 +1,8 @@
 <!-- node-id: 11; role: chapter -->
 # Ensemble Learning
+
+**By the end of this unit, you can combine candidate predictions under a declared weighting rule.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -16,11 +19,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** An ensemble combines several fitted rules. A base learner is one contributing rule. [Revisit 10.7 · Decision Trees](../10-supervised-learning/07-decision-trees/README.md#read-a-root-split-and-its-leaves).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Ensemble Learning](#lesson-11-part-1) · [2. Ensemble Learning](#lesson-11-part-2) · [3. What must be held fixed when comparing a fitted ensemble with a single rule?](#lesson-11-part-3) · [Practice and answers](#lesson-11-practice)
+[1. Ensemble Learning](#lesson-11-part-1) · [2. Work it out · Combine candidate predictions under a declared weighting rule](#lesson-11-part-2) · [3. Model and app · What must be held fixed when comparing a fitted ensemble with a single rule?](#lesson-11-part-3) · [Practice and answers](#lesson-11-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,7 +49,7 @@
 
 <a id="lesson-11-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 11 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 11 / Steps 1–3 · Ensemble Learning</strong></p>
 
 <a id="lesson-11-step-1"></a>
 
@@ -93,6 +98,8 @@ scikit-learn 1.6.1, ensemble documentation, read 2026-12-03. It covers bagging, 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use an ensemble when its members provide useful differences. Evaluate whether the improvement pays for the added computation.
+
 Combine models when their errors differ and their outputs refer to the same target and time horizon.
 
 Ask several predictors for an estimate on exactly the same customers.
@@ -101,7 +108,7 @@ Each training fold learns its own median, scaling, channel mapping and model. Al
 
 <a id="lesson-11-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 11 / Steps 4–5 · Ensemble Learning</strong></p>
+<p class="lesson-band"><strong>Chapter 11 / Steps 4–5 · Work it out · Combine candidate predictions under a declared weighting rule</strong></p>
 
 <a id="lesson-11-step-4"></a>
 
@@ -126,6 +133,10 @@ Both outcomes occur for the same two email features. A candidate that memorizes 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two models return chances 0.2 and 0.6. Use this case to combine candidate predictions under a declared weighting rule.
+
+**Worked reasoning.** With equal weights add them and divide by two to get 0.4. Check that they predict the same event.
+
 **Work it through on paper.** Add 0.2 and 0.6, then divide by two to obtain 0.4. Averaging arithmetic is easy to check. Whether it helps requires later outcomes for the same opportunities scored by both rules.
 
 **Manual calculation or check.** Partition the first 48 customers into three held-out groups of 16. In each round fit on 32 customers (64 calls), score the other 32 calls, and pool the 96 held-out predictions. Smaller mean squared probability error is better.
@@ -144,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-11-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 11 / Steps 6–7 · What must be held fixed when comparing a fitted ensemble with a single rule?</strong></p>
+<p class="lesson-band"><strong>Chapter 11 / Steps 6–7 · Model and app · What must be held fixed when comparing a fitted ensemble with a single rule?</strong></p>
 
 <a id="lesson-11-step-6"></a>
 
@@ -197,7 +208,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-11)
 
-**Continue.** [11.1 · Ensemble Principles](01-ensemble-principles/README.md#ensemble-principles). Two models that always make the same error gain nothing by averaging. Compare the soft vote with its component rules.
+**You’re ready to continue when you can combine candidate predictions under a declared weighting rule** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [11.1 · Ensemble Principles](01-ensemble-principles/README.md#ensemble-principles). There you will combine votes and state what a majority hides.
 
 <!-- learning-navigation: start 11 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 10.5.1; role: section -->
 # Inspect the conditional-independence assumption
+
+**By the end of this unit, you can recognize when duplicated evidence violates a naive Bayes assumption.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → [10.5 Probabilistic Models](README.md#use-a-probability-model-for-the-observed-features) → 10.5.1 Naive Bayes
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10.5 · Probabilistic Models](README.md#use-a-probability-model-for-the-observed-features) introduces how to combine class frequency and feature evidence in a probabilistic classifier.
+
+**Before you start.** Supervised learning uses input rows with known answers. Regression predicts a number; classification predicts a category or its probability. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Inspect the conditional-independence assumption](#lesson-10-5-1-part-1) · [2. Inspect the conditional-independence assumption](#lesson-10-5-1-part-2) · [3. Why inspect the combinations of channel and count when using naive Bayes?](#lesson-10-5-1-part-3) · [Practice and answers](#lesson-10-5-1-practice)
+[1. Inspect the conditional-independence assumption](#lesson-10-5-1-part-1) · [2. Work it out · Recognize when duplicated evidence violates a naive Bayes assumption](#lesson-10-5-1-part-2) · [3. Model and app · Why inspect the combinations of channel and count when using naive Bayes?](#lesson-10-5-1-part-3) · [Practice and answers](#lesson-10-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-10-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 10.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 10.5.1 / Steps 1–3 · Inspect the conditional-independence assumption</strong></p>
 
 <a id="lesson-10-5-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why inspect the combinations of channel and count when using naive Bayes?
+Copy the same count into two columns. Why inspect the combinations of channel and count when using naive Bayes?
 
-In the training calls one prior contact occurs with email and never with phone. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+In the training calls one prior contact occurs with email and never with phone.
 
 <a id="lesson-10-5-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Naive Bayes factors feature likelihoods given the class. Features can be related
 
 ## 3. When and where to use it
 
+**Choose the situation.** Fit supervised models when reference answers are available. Without outcome labels you can explore patterns but cannot measure supervised prediction error.
+
 Check class-conditional dependence when several features encode overlapping information.
 
 <a id="lesson-10-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 10.5.1 / Steps 4–5 · Inspect the conditional-independence assumption</strong></p>
+<p class="lesson-band"><strong>Section 10.5.1 / Steps 4–5 · Work it out · Recognize when duplicated evidence violates a naive Bayes assumption</strong></p>
 
 <a id="lesson-10-5-1-step-4"></a>
 
@@ -93,6 +102,12 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Copy the same count into two columns. Use this case to recognize when duplicated evidence violates a naive Bayes assumption.
+
+**Worked reasoning.** Treating them as independent pieces of evidence can count one measurement twice.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -101,6 +116,8 @@ Look first at the hollow circles, then compare the four crosses. The horizontal 
 | Line 9 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
 | Line 17 · <code>query</code> | <code>[[3.5]]</code> |
 | Terminal · final line | <code>fresh input 3.5 [0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -165,7 +182,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 10.5.1 / Steps 6–7 · Why inspect the combinations of channel and count when using naive Bayes?</strong></p>
+<p class="lesson-band"><strong>Section 10.5.1 / Steps 6–7 · Model and app · Why inspect the combinations of channel and count when using naive Bayes?</strong></p>
 
 <a id="lesson-10-5-1-step-6"></a>
 
@@ -208,6 +225,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -238,7 +257,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-5-1)
 
-**Continue.** [10.5.2 · Compare a shared covariance with separate class covariance](02-compare-a-shared-covariance-with-separate-class-covariance.md#compare-a-shared-covariance-with-separate-class-covariance). The email and phone indicators always add to one on familiar channels. This dependence can make a covariance matrix singular.
+**You’re ready to continue when you can recognize when duplicated evidence violates a naive Bayes assumption** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.5.2 · Discriminant Analysis](02-compare-a-shared-covariance-with-separate-class-covariance.md#compare-a-shared-covariance-with-separate-class-covariance). There you will distinguish shared from class-specific assumptions about feature spread.
 
 <!-- learning-navigation: start 10.5.1 bottom -->
 

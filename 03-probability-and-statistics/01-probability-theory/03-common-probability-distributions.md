@@ -1,14 +1,21 @@
 <!-- node-id: 3.1.3; role: section -->
 # Choose a count model
+
+**By the end of this unit, you can choose a count distribution by asking how the opportunities arise.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.1 Probability Theory](README.md#count-possible-outcomes) → 3.1.3 Common Probability Distributions
+
+**Build on the parent lesson.** [3.1 · Probability Theory](README.md#count-possible-outcomes) introduces how to calculate a probability from equally likely recorded events.
+
+**Before you start.** A sample is the set of observations you have. A population is the larger group you want to say something about. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a count model](#lesson-3-1-3-part-1) · [2. Choose a count model](#lesson-3-1-3-part-2) · [3. Can we model two calls to one customer as two independent coin tosses simply because their labels are binary?](#lesson-3-1-3-part-3) · [Practice and answers](#lesson-3-1-3-practice)
+[1. Choose a count model](#lesson-3-1-3-part-1) · [2. Work it out · Choose a count distribution by asking how the opportunities arise](#lesson-3-1-3-part-2) · [3. Model and app · Can we model two calls to one customer as two independent coin tosses simply because their labels are binary?](#lesson-3-1-3-part-3) · [Practice and answers](#lesson-3-1-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,7 +40,7 @@
 
 <a id="lesson-3-1-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.1.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.1.3 / Steps 1–3 · Choose a count model</strong></p>
 
 <a id="lesson-3-1-3-step-1"></a>
 
@@ -55,11 +62,13 @@ A box contains three independently packed items. Each has a one-half chance of a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use observed counts to describe the sample. Generalizing to new callers also requires a reason the sample represents them.
+
 Choose a binomial model for successes in a fixed number of comparable trials. For arrivals in a fixed time, consider a rate model and check its assumptions.
 
 <a id="lesson-3-1-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.1.3 / Steps 4–5 · Choose a count model</strong></p>
+<p class="lesson-band"><strong>Section 3.1.3 / Steps 4–5 · Work it out · Choose a count distribution by asking how the opportunities arise</strong></p>
 
 <a id="lesson-3-1-3-step-4"></a>
 
@@ -80,6 +89,12 @@ Filtering to email leaves two events here, with different outcomes. Filtering to
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Is counting positives in a fixed batch the same as counting arrivals over an hour?
+
+**Worked reasoning.** In the first setting the number of trials is fixed. In the second the total number of arrivals can vary.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -87,6 +102,8 @@ Filtering to email leaves two events here, with different outcomes. Filtering to
 | Line 2 · <code>trials</code> | <code>[[0, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 1], [1, 0, 0], [1, 0, 1], [1, 1, 0], [1, 1, 1]]</code> |
 | Line 3 · <code>hits</code> | <code>3</code> |
 | Terminal · final line | <code>0.375</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-1-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.1.3 / Steps 6–7 · Can we model two calls to one customer as two independent coin tosses simply because their labels are binary?</strong></p>
+<p class="lesson-band"><strong>Section 3.1.3 / Steps 6–7 · Model and app · Can we model two calls to one customer as two independent coin tosses simply because their labels are binary?</strong></p>
 
 <a id="lesson-3-1-3-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-1-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -208,7 +227,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-1-3)
 
-**Continue.** [3.1.4 · Compare individual outcomes with sample means](04-limit-theorems.md#compare-individual-outcomes-with-sample-means). Repeated samples can stabilize a mean even when individual outcomes still vary. Keep both calls for each sampled customer.
+**You’re ready to continue when you can choose a count distribution by asking how the opportunities arise** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.1.4 · Limit Theorems](04-limit-theorems.md#compare-individual-outcomes-with-sample-means). There you will distinguish one binary observation from an average of many observations.
 
 <!-- learning-navigation: start 3.1.3 bottom -->
 

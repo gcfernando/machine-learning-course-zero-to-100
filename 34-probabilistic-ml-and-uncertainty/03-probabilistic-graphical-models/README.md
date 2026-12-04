@@ -1,5 +1,8 @@
 <!-- node-id: 34.3; role: topic -->
 # Probabilistic Graphical Models
+
+**By the end of this unit, you can distinguish a graphical probability model from evidence of causation.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [34 Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) → 34.3 Probabilistic Graphical Models
@@ -10,11 +13,15 @@
 |---|---|---|
 | 34.3.1 | Section | [Factorization and Inference](01-factorization-and-inference.md#factorization-and-inference) |
 
+**Build on the parent lesson.** [34 · Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) introduces how to distinguish a probability for one outcome from a measure of uncertainty about a model.
+
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Probabilistic Graphical Models](#lesson-34-3-part-1) · [2. Probabilistic Graphical Models](#lesson-34-3-part-2) · [3. Why inspect the observed pairs before factoring probabilities?](#lesson-34-3-part-3) · [Practice and answers](#lesson-34-3-practice)
+[1. Probabilistic Graphical Models](#lesson-34-3-part-1) · [2. Work it out · Distinguish a graphical probability model from evidence of causation](#lesson-34-3-part-2) · [3. Model and app · Why inspect the observed pairs before factoring probabilities?](#lesson-34-3-part-3) · [Practice and answers](#lesson-34-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-34-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 34.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 34.3 / Steps 1–3 · Probabilistic Graphical Models</strong></p>
 
 <a id="lesson-34-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does a probability graph let us reuse?
+Drawing an arrow specifies a relationship in a model. What does a probability graph let us reuse?
 
-A graphical model factors joint probabilities according to conditional assumptions. In the worked program, start with <code>hot</code> at <code>0.2</code>. Follow that value to the result in step 5.
+A graphical model factors joint probabilities according to conditional assumptions.
 
 <a id="lesson-34-3-step-2"></a>
 
@@ -61,11 +68,13 @@ A directed graph factors a joint distribution into a probability for each variab
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Use a graphical model to declare conditional dependencies and assumptions before performing inference.
 
 <a id="lesson-34-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 34.3 / Steps 4–5 · Probabilistic Graphical Models</strong></p>
+<p class="lesson-band"><strong>Topic 34.3 / Steps 4–5 · Work it out · Distinguish a graphical probability model from evidence of causation</strong></p>
 
 <a id="lesson-34-3-step-4"></a>
 
@@ -92,12 +101,20 @@ Follow the input into the calculation. This joint event requires both heat and a
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Drawing an arrow specifies a relationship in a model. Use this case to distinguish a graphical probability model from evidence of causation.
+
+**Worked reasoning.** To interpret it as the effect of an intervention requires additional design or assumptions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 34.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>hot</code> | <code>0.2</code> |
 | Terminal · final line | <code>0.18</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -139,7 +156,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 34.3 / Steps 6–7 · Why inspect the observed pairs before factoring probabilities?</strong></p>
+<p class="lesson-band"><strong>Topic 34.3 / Steps 6–7 · Model and app · Why inspect the observed pairs before factoring probabilities?</strong></p>
 
 <a id="lesson-34-3-step-6"></a>
 
@@ -182,6 +199,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-34-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -210,7 +229,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-34-3)
 
-**Continue.** [34.3.1 · Factorization and Inference](01-factorization-and-inference.md#factorization-and-inference). Read the direction of conditioning from the denominator. Email given subscription and subscription given email use the same numerator.
+**You’re ready to continue when you can distinguish a graphical probability model from evidence of causation** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34.3.1 · Factorization and Inference](01-factorization-and-inference.md#factorization-and-inference). There you will factor a joint probability into a marginal and a conditional probability.
 
 <!-- learning-navigation: start 34.3 bottom -->
 

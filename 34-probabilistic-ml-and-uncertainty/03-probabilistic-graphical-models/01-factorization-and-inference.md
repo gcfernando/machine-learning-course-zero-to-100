@@ -1,14 +1,21 @@
 <!-- node-id: 34.3.1; role: section -->
 # Factorization and Inference
+
+**By the end of this unit, you can factor a joint probability into a marginal and a conditional probability.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [34 Probabilistic ML and Uncertainty](../README.md#probabilistic-ml-and-uncertainty) → [34.3 Probabilistic Graphical Models](README.md#probabilistic-graphical-models) → 34.3.1 Factorization and Inference
+
+**Build on the parent lesson.** [34.3 · Probabilistic Graphical Models](README.md#probabilistic-graphical-models) introduces how to distinguish a graphical probability model from evidence of causation.
+
+**Before you start.** A probability is a chance under a stated model. A distribution assigns chances across possible outcomes. An interval needs a named quantity and interpretation. [Revisit 3.4 · Bayesian Statistics](../../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Factorization and Inference](#lesson-34-3-1-part-1) · [2. Factorization and Inference](#lesson-34-3-1-part-2) · [3. How can you identify the direction of conditioning from a numerical calculation?](#lesson-34-3-1-part-3) · [Practice and answers](#lesson-34-3-1-practice)
+[1. Factorization and Inference](#lesson-34-3-1-part-1) · [2. Work it out · Factor a joint probability into a marginal and a conditional probability](#lesson-34-3-1-part-2) · [3. Model and app · How can you identify the direction of conditioning from a numerical calculation?](#lesson-34-3-1-part-3) · [Practice and answers](#lesson-34-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-34-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 34.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 34.3.1 / Steps 1–3 · Factorization and Inference</strong></p>
 
 <a id="lesson-34-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Given an alert, what is the probability of heat?
+If the chance of email is one half and the chance of yes given email is one quarter, the joint chance of email and yes is one eighth. Given an alert, what is the probability of heat?
 
-Read the direction of conditioning from the denominator. In the worked program, start with <code>prior</code> at <code>0.2</code>. Follow that value to the result in step 5.
+Read the direction of conditioning from the denominator.
 
 <a id="lesson-34-3-1-step-2"></a>
 
@@ -55,11 +62,13 @@ An alert has probability 0.9 when hot and 0.1 when cool. Sum the hot-alert and c
 
 ## 3. When and where to use it
 
+**Choose the situation.** Describe uncertainty when a single point prediction hides variation. Check the assumptions behind any claimed coverage.
+
 Factor a joint distribution when conditional pieces simplify a calculation or make assumptions visible.
 
 <a id="lesson-34-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 34.3.1 / Steps 4–5 · Factorization and Inference</strong></p>
+<p class="lesson-band"><strong>Section 34.3.1 / Steps 4–5 · Work it out · Factor a joint probability into a marginal and a conditional probability</strong></p>
 
 <a id="lesson-34-3-1-step-4"></a>
 
@@ -86,6 +95,12 @@ Follow the input into the calculation. Eliminating variables early saves repeate
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose half the calls are emails and one quarter of those emails lead to subscription. What share of all calls are positive emails?
+
+**Worked reasoning.** Multiply one half by one quarter to get one eighth. The second fraction is conditional on email.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 34.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -94,6 +109,8 @@ Follow the input into the calculation. Eliminating variables early saves repeate
 | Line 2 · <code>joint_hot</code> | <code>0.18</code> |
 | Line 3 · <code>joint_cool</code> | <code>0.08</code> |
 | Terminal · final line | <code>0.692</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -137,7 +154,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-34-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 34.3.1 / Steps 6–7 · How can you identify the direction of conditioning from a numerical calculation?</strong></p>
+<p class="lesson-band"><strong>Section 34.3.1 / Steps 6–7 · Model and app · How can you identify the direction of conditioning from a numerical calculation?</strong></p>
 
 <a id="lesson-34-3-1-step-6"></a>
 
@@ -180,6 +197,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-34-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -206,7 +225,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-34-3-1)
 
-**Continue.** [34.4 · Predictive Uncertainty Methods](../04-predictive-uncertainty-methods/README.md#predictive-uncertainty-methods). A method that quantifies uncertainty needs its target stated explicitly. A group-rate interval is different from a predictive set.
+**You’re ready to continue when you can factor a joint probability into a marginal and a conditional probability** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [34.4 · Predictive Uncertainty Methods](../04-predictive-uncertainty-methods/README.md#predictive-uncertainty-methods). There you will check what evidence supports an uncertainty estimate on an unfamiliar input.
 
 <!-- learning-navigation: start 34.3.1 bottom -->
 

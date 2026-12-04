@@ -1,16 +1,23 @@
 <!-- node-id: 13.2.2; role: section -->
 # Compare representation similarities
+
+**By the end of this unit, you can decide which two versions of an example should be treated as related.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [13 Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) → [13.2 Self-Supervised Learning](README.md#create-supervision-from-the-input-itself) → 13.2.2 Contrastive and Non-Contrastive Learning
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [13.2 · Self-Supervised Learning](README.md#create-supervision-from-the-input-itself) introduces how to construct a training question from the observed inputs themselves.
+
+**Before you start.** A verified label is an observed answer. A pseudo-label is a guess offered as training information. [Revisit 10 · Supervised Learning](../../10-supervised-learning/README.md#supervised-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare representation similarities](#lesson-13-2-2-part-1) · [2. Compare representation similarities](#lesson-13-2-2-part-2) · [3. What does equality of channel vectors establish?](#lesson-13-2-2-part-3) · [Practice and answers](#lesson-13-2-2-practice)
+[1. Compare representation similarities](#lesson-13-2-2-part-1) · [2. Work it out · Decide which two versions of an example should be treated as related](#lesson-13-2-2-part-2) · [3. Model and app · What does equality of channel vectors establish?](#lesson-13-2-2-part-3) · [Practice and answers](#lesson-13-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-13-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 13.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 13.2.2 / Steps 1–3 · Compare representation similarities</strong></p>
 
 <a id="lesson-13-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which examples should be close?
+Before declaring two views equivalent, name the information the representation should preserve. Which examples should be close?
 
-Compare channel vectors with a declared similarity. In the worked program, start with <code>positive_similarity</code> at <code>1</code>. Follow that value to the result in step 5.
+Compare channel vectors with a declared similarity.
 
 <a id="lesson-13-2-2-step-2"></a>
 
@@ -59,11 +66,13 @@ BYOL and SimSiam use predictor/target asymmetry rather than explicit negatives. 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use extra input-only examples when their relationship to the labeled task is defensible. Keep genuine held-out answers for judging the result.
+
 Compare representations when similarity is explicitly defined for positive and negative pairs.
 
 <a id="lesson-13-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 13.2.2 / Steps 4–5 · Compare representation similarities</strong></p>
+<p class="lesson-band"><strong>Section 13.2.2 / Steps 4–5 · Work it out · Decide which two versions of an example should be treated as related</strong></p>
 
 <a id="lesson-13-2-2-step-4"></a>
 
@@ -94,6 +103,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Before declaring two views equivalent, name the information the representation should preserve. Use this case to decide which two versions of an example should be treated as related.
+
+**Worked reasoning.** Two edits of the same call may change that information.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 13.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -102,6 +117,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 3 · <code>negative_similarity</code> | <code>0</code> |
 | Line 5 · <code>p</code> | <code>0.731059</code> |
 | Terminal · final line | <code>0.731059 0.313262</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-13-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 13.2.2 / Steps 6–7 · What does equality of channel vectors establish?</strong></p>
+<p class="lesson-band"><strong>Section 13.2.2 / Steps 6–7 · Model and app · What does equality of channel vectors establish?</strong></p>
 
 <a id="lesson-13-2-2-step-6"></a>
 
@@ -193,6 +210,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-13-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -222,7 +241,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-13-2-2)
 
-**Continue.** [13.2.3 · Freeze representations for a linear probe](03-freeze-representations-for-a-linear-probe.md#freeze-representations-for-a-linear-probe). Freeze the representation before fitting a classifier on scarce labels. Keep validation customers outside both fitting steps.
+**You’re ready to continue when you can decide which two versions of an example should be treated as related** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [13.2.3 · Using Self-Supervised Representations](03-freeze-representations-for-a-linear-probe.md#freeze-representations-for-a-linear-probe). There you will test a learned representation while holding its encoder fixed.
 
 <!-- learning-navigation: start 13.2.2 bottom -->
 

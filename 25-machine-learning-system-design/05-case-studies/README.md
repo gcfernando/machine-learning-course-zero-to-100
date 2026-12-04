@@ -1,16 +1,23 @@
 <!-- node-id: 25.5; role: topic -->
 # Apply one design method to different use cases
+
+**By the end of this unit, you can adapt an application contract when the decision changes.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [25 Machine Learning System Design](../README.md#machine-learning-system-design) → 25.5 Classic System Design Case Studies
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [25 · Machine Learning System Design](../README.md#machine-learning-system-design) introduces how to trace a decision deadline through the pieces of a prediction service.
+
+**Before you start.** A system consists of components that exchange data. An interface states what each component accepts and returns. [Revisit 5.1.4 · Constraints and Assumptions](../../05-problem-framing-and-data-collection/01-problem-definition/04-make-constraints-measurable.md#make-constraints-measurable).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Apply one design method to different use cases](#lesson-25-5-part-1) · [2. Apply one design method to different use cases](#lesson-25-5-part-2) · [3. What changes when transferring the call-service design to image input?](#lesson-25-5-part-3) · [Practice and answers](#lesson-25-5-practice)
+[1. Apply one design method to different use cases](#lesson-25-5-part-1) · [2. Work it out · Adapt an application contract when the decision changes](#lesson-25-5-part-2) · [3. Model and app · What changes when transferring the call-service design to image input?](#lesson-25-5-part-3) · [Practice and answers](#lesson-25-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-25-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 25.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 25.5 / Steps 1–3 · Apply one design method to different use cases</strong></p>
 
 <a id="lesson-25-5-step-1"></a>
 
@@ -59,11 +66,13 @@ For each case,write the prediction cutoff,label horizon,action,baseline,metric a
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start design with the decision deadline and contract. More components can increase cost or delay without improving the user’s decision.
+
 Reuse design questions across applications but redefine candidates, outputs and evaluation for the new decision.
 
 <a id="lesson-25-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 25.5 / Steps 4–5 · Apply one design method to different use cases</strong></p>
+<p class="lesson-band"><strong>Topic 25.5 / Steps 4–5 · Work it out · Adapt an application contract when the decision changes</strong></p>
 
 <a id="lesson-25-5-step-4"></a>
 
@@ -88,12 +97,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Returning a ranked list requires item identifiers, an ordering and a defined list length. Use this case to adapt an application contract when the decision changes.
+
+**Worked reasoning.** A single contact flag cannot express which item comes second.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 25.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>candidates</code> | <code>[[&#x27;A&#x27;, 0.9, &#x27;books&#x27;], [&#x27;B&#x27;, 0.8, &#x27;books&#x27;], [&#x27;C&#x27;, 0.7, &#x27;food&#x27;]]</code> |
 | Terminal · final line | <code>[&#x27;A&#x27;, &#x27;C&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -145,7 +162,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-25-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 25.5 / Steps 6–7 · What changes when transferring the call-service design to image input?</strong></p>
+<p class="lesson-band"><strong>Topic 25.5 / Steps 6–7 · Model and app · What changes when transferring the call-service design to image input?</strong></p>
 
 <a id="lesson-25-5-step-6"></a>
 
@@ -190,6 +207,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-25-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-25-5)
 
-**Continue.** [26 · MLOps and Machine Learning Engineering](../../26-mlops-and-machine-learning-engineering/README.md#mlops-and-machine-learning-engineering). Imagine opening yesterday's project on a new computer. A saved model needs its preprocessing, data contract and checks to make the same prediction.
+**You’re ready to continue when you can adapt an application contract when the decision changes** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26 · MLOps and Machine Learning Engineering](../../26-mlops-and-machine-learning-engineering/README.md#mlops-and-machine-learning-engineering). There you will identify the artifacts needed to reproduce or roll back a model release.
 
 <!-- learning-navigation: start 25.5 bottom -->
 

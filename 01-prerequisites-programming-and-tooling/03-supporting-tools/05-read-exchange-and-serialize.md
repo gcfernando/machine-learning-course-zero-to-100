@@ -1,5 +1,8 @@
 <!-- node-id: 1.3.5; role: section -->
 # Check a CSV and JSON round trip
+
+**By the end of this unit, you can serialize one valid request and identify an extra field that the service should reject.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.3 Supporting Tools](README.md#move-a-record-between-representations) → 1.3.5 Read, Exchange and Serialize Data
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.3 · Supporting Tools](README.md#move-a-record-between-representations) introduces how to turn a raw row into a request that can be exchanged between programs.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check a CSV and JSON round trip](#lesson-1-3-5-part-1) · [2. Work through the example](#lesson-1-3-5-part-2) · [3. Follow the prediction to the client](#lesson-1-3-5-part-3) · [Practice and answers](#lesson-1-3-5-practice)
+[1. Check a CSV and JSON round trip](#lesson-1-3-5-part-1) · [2. Work it out · Serialize one valid request and identify an extra field that the service should reject](#lesson-1-3-5-part-2) · [3. From the saved model to the browser](#lesson-1-3-5-part-3) · [Practice and answers](#lesson-1-3-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-3-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.3.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.3.5 / Steps 1–3 · Check a CSV and JSON round trip</strong></p>
 
 <a id="lesson-1-3-5-step-1"></a>
 
@@ -55,11 +62,13 @@ A data contract names the accepted fields, types and units. A round-trip test en
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 Use this check when one program writes data for another. Preserve identifiers in the source and audit trail. Include only permitted inputs in the prediction contract. Converting every string that looks numeric can corrupt identifiers and field semantics.
 
 <a id="lesson-1-3-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.3.5 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.3.5 / Steps 4–5 · Work it out · Serialize one valid request and identify an extra field that the service should reject</strong></p>
 
 <a id="lesson-1-3-5-step-4"></a>
 
@@ -77,6 +86,10 @@ The first row has the text ID call-0-00-0, a blank count, channel phone and a la
 <a id="lesson-1-3-5-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Would adding the eventual outcome help reproduce a real pre-call request?
+
+**Worked reasoning.** That outcome is unknown at decision time and is outside the request contract.
 
 Read the CSV by header, map the blank to None, and create the named request. Encode it as JSON and decode it again. The final project check sends that decoded value to the frozen predictor, which returns about 0.294899. A test probe replacing null with the string “null” should fail.
 
@@ -155,6 +168,8 @@ Run `python -c "import sys; print(sys.executable)"` from the same terminal when 
 
 The existing mock in this lesson accepts a JSON array with id and parcels fields. In a real receiver first check that the root is a list and each row is a dictionary, then apply those field checks and reject repeated IDs. Keep leading zeros in identifiers by preserving their text type. Parameterize SQL values as shown in the data-access lesson so values enter as data.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.3.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -162,9 +177,11 @@ The existing mock in this lesson accepts a JSON array with id and parcels fields
 | Line 21 · <code>original</code> | <code>[{&#x27;id&#x27;: &#x27;001&#x27;, &#x27;parcels&#x27;: 2}, {&#x27;id&#x27;: &#x27;002&#x27;, &#x27;parcels&#x27;: 5}]</code> |
 | Terminal · final line | <code>7</code> |
 
+</details>
+
 <a id="lesson-1-3-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.3.5 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.3.5 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-3-5-step-6"></a>
 
@@ -192,6 +209,8 @@ Trace the first row through the shared sequence diagram. The browser sends `prio
 
 <a id="quiz-1-3-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [use mathematical tools to explain operations on these ordered features](../../02-mathematical-foundations/README.md#mathematical-foundations).
+**You’re ready to continue when you can serialize one valid request and identify an extra field that the service should reject** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2 · Mathematical Foundations](../../02-mathematical-foundations/README.md#mathematical-foundations). There you will use a small table of outcomes to calculate the squared error of a probability guess.
 
 <!-- learning-navigation: start 1.3.5 bottom -->
 

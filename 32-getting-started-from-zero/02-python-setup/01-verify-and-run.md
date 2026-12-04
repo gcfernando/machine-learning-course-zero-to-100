@@ -1,14 +1,21 @@
 <!-- node-id: 32.2.1; role: section -->
 # Verify the interpreter and run a script
+
+**By the end of this unit, you can run a saved Python script and distinguish a path error from a missing interpreter.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [32 Getting Started From Zero](../README.md#getting-started-from-zero) → [32.2 Python and Editor Setup](README.md#check-that-your-interpreter-runs) → 32.2.1 Verify the Interpreter and Run a Script
+
+**Build on the parent lesson.** [32.2 · Python and Editor Setup](README.md#check-that-your-interpreter-runs) introduces how to identify the Python interpreter that will run a saved program.
+
+**Before you start.** A file holds saved information. Its path identifies its folder and name. An editor changes text, and a terminal is a window for typing commands.
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Verify the interpreter and run a script](#lesson-32-2-1-part-1) · [2. Verify the interpreter and run a script](#lesson-32-2-1-part-2) · [3. What should you verify when a saved script runs but reports a missing package?](#lesson-32-2-1-part-3) · [Practice and answers](#lesson-32-2-1-practice)
+[1. Verify the interpreter and run a script](#lesson-32-2-1-part-1) · [2. Work it out · Run a saved Python script and distinguish a path error from a missing interpreter](#lesson-32-2-1-part-2) · [3. Model and app · What should you verify when a saved script runs but reports a missing package?](#lesson-32-2-1-part-3) · [Practice and answers](#lesson-32-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,7 +40,7 @@
 
 <a id="lesson-32-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 32.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 32.2.1 / Steps 1–3 · Verify the interpreter and run a script</strong></p>
 
 <a id="lesson-32-2-1-step-1"></a>
 
@@ -59,11 +66,13 @@ Use Python 3.12 for the tested course setup. If `python --version` fails on Wind
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with a visible result that you can reproduce. Study the application internals later when you need to explain where its score comes from.
+
 Separate a missing executable, a wrong script path and a missing package when a first run fails.
 
 <a id="lesson-32-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 32.2.1 / Steps 4–5 · Verify the interpreter and run a script</strong></p>
+<p class="lesson-band"><strong>Section 32.2.1 / Steps 4–5 · Work it out · Run a saved Python script and distinguish a path error from a missing interpreter</strong></p>
 
 <a id="lesson-32-2-1-step-4"></a>
 
@@ -88,11 +97,19 @@ Read the path in the middle first. Use exactly the same file path in the command
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If Python reports it cannot open a named file, the interpreter has started. Use this case to run a saved Python script and distinguish a path error from a missing interpreter.
+
+**Worked reasoning.** Check the current folder and the exact filename before reinstalling anything.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 32.2.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · final line | <code>I can run Python</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -137,11 +154,15 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-32-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 32.2.1 / Steps 6–7 · What should you verify when a saved script runs but reports a missing package?</strong></p>
+<p class="lesson-band"><strong>Section 32.2.1 / Steps 6–7 · Model and app · What should you verify when a saved script runs but reports a missing package?</strong></p>
 
 <a id="lesson-32-2-1-step-6"></a>
 
 ## 6. Show how to apply the concept to a model
+
+Running the small script checks the interpreter and path. A successful greeting is enough for this step; the full model has additional package requirements.
+
+<details markdown="1"><summary>How the saved training procedure works</summary>
 
 A correct interpreter needs the project's installed libraries. Verify its version and path before diagnosing a model-loading problem.
 
@@ -149,9 +170,15 @@ On reload the artifact must reproduce the score for one earlier contact and emai
 
 The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
 
+</details>
+
 <a id="lesson-32-2-1-step-7"></a>
 
 ## 7. Show the complete client-application-to-model flow
+
+On the form, choose phone and a blank count. The browser sends those fields. The server checks them, applies the saved preparation, scores the call and returns a probability. The browser displays 29.5%.
+
+<details markdown="1"><summary>Inspect the request, response and backend files</summary>
 
 Verify its version and path before diagnosing a model-loading problem.
 
@@ -177,6 +204,10 @@ The backend validates field names, types and units, fills and scales the count, 
     }
 
 The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
+</details>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz 32.2.1
 
@@ -204,7 +235,9 @@ If your result agrees with the answer and you can explain it, continue using the
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-32-2-1)
 
-**Continue.** [32.3 · Choose an action from an item count](../03-first-prediction/README.md#choose-an-action-from-an-item-count). A cutoff turns one number into a decision. Calculate a decision for a recorded request and compare it with the displayed action.
+**You’re ready to continue when you can run a saved Python script and distinguish a path error from a missing interpreter** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [32.3 · First Prediction Exercise](../03-first-prediction/README.md#choose-an-action-from-an-item-count). There you will apply one simple decision rule to a value on either side of its boundary.
 
 <!-- learning-navigation: start 32.2.1 bottom -->
 

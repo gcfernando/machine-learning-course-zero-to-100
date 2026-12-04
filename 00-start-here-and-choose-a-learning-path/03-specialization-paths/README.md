@@ -1,16 +1,23 @@
 <!-- node-id: 0.3; role: topic -->
 # Pick a specialization after its bridge
+
+**By the end of this unit, you can choose a specialization by naming the evidence its task needs.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.3 Specialization Paths
 
 **Learning map** · [0 · Orientation](../README.md) → 0.3 · Specialization Paths. [All planned units and step coverage](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [0 · Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) introduces how to build a pre-call request using only what the caller knows before contact.
+
+**Before you start.** A row is one recorded opportunity to contact a customer. A count of zero means someone knows there were no earlier contacts. A blank means the count is unknown.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Pick a specialization after its bridge](#lesson-0-3-part-1) · [2. Work through the example](#lesson-0-3-part-2) · [3. Follow the prediction to the client](#lesson-0-3-part-3) · [Practice and answers](#lesson-0-3-practice)
+[1. Pick a specialization after its bridge](#lesson-0-3-part-1) · [2. Work it out · Choose a specialization by naming the evidence its task needs](#lesson-0-3-part-2) · [3. From the saved model to the browser](#lesson-0-3-part-3) · [Practice and answers](#lesson-0-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-0-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 0.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 0.3 / Steps 1–3 · Pick a specialization after its bridge</strong></p>
 
 <a id="lesson-0-3-step-1"></a>
 
@@ -53,6 +60,8 @@ A **specialization** studies methods suited to a particular kind of evidence. A 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the call row to trace one example on paper. To decide whether a prediction rule works, you will need more rows with known outcomes.
+
 Start with a table-based model when the question is whether a customer might subscribe and the known facts are a count and a channel. Choose speech analysis for questions about a recording, or text search for finding relevant passages. Those branches require different data and preparation. The branch map below gives the prerequisite route for each interest.
 
 | Interest | Starting bridge and route |
@@ -65,7 +74,7 @@ Start with a table-based model when the question is whether a customer might sub
 
 <a id="lesson-0-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 0.3 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 0.3 / Steps 4–5 · Work it out · Choose a specialization by naming the evidence its task needs</strong></p>
 
 <a id="lesson-0-3-step-4"></a>
 
@@ -81,6 +90,10 @@ The phone row includes 120 seconds of eventual duration. Even that number contai
 <a id="lesson-0-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Could a channel name tell you what someone said?
+
+**Worked reasoning.** A search over conversations needs the actual words and a way to identify their source.
 
 List the evidence available before contact begins: a possibly unknown count and a channel name. Cross duration off your candidate inputs because its clock has not started yet. Cross a transcript off because none was collected. The remaining two named fields support a table-based task. You can explore the linked audio or retrieval branch separately with a suitable teaching fixture.
 
@@ -114,6 +127,8 @@ Project: 23.3.3
 
 **At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(list(inputs(rows[2]))[1:])`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 0.3.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -121,9 +136,11 @@ Project: 23.3.3
 | Terminal · first line | <code>First: Phase 4</code> |
 | Terminal · final line | <code>Project: 23.3.3</code> |
 
+</details>
+
 <a id="lesson-0-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 0.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 0.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-0-3-step-6"></a>
 
@@ -138,6 +155,8 @@ The fitted model encodes email and phone as two indicator numbers, one for each 
 Use the probe `post` with 3 prior contacts to represent a new channel. The server accepts a short nonempty channel name, applies its original fixed encoding, and returns `unknown_channel: true`. The browser still shows 29.5% after rounding and adds “This channel was absent from training.” The warning explains a limitation of transferring the fitted model to a new category. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-3"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -168,7 +187,9 @@ The domain route begins after Phase 5. Look for audio in the table.
 
 [Check your answers](solutions/answer.md)
 
-Next, build a checkpoint that proves what happened to the rows you actually have.
+**You’re ready to continue when you can choose a specialization by naming the evidence its task needs** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [0.4 · Connected Checkpoints and Projects](../04-checkpoints-and-projects/README.md#keep-evidence-from-each-checkpoint). There you will use the audit to distinguish a repeated delivery from another call.
 
 <!-- learning-navigation: start 0.3 bottom -->
 

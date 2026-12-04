@@ -1,5 +1,8 @@
 <!-- node-id: 1.2.1; role: section -->
 # Read an array by row and column
+
+**By the end of this unit, you can write a channel as an ordered row of numerical indicators.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.2 Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) → 1.2.1 NumPy
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.2 · Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) introduces how to choose a Python library for reading a table, calculating a number or drawing a figure.
+
+**Before you start.** A table organizes observations in rows and fields in columns. An array holds values in numbered positions. [Revisit 1.1 · Python for Machine Learning](../01-python-for-machine-learning/README.md#python-for-machine-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read an array by row and column](#lesson-1-2-1-part-1) · [2. Work through the example](#lesson-1-2-1-part-2) · [3. Follow the prediction to the client](#lesson-1-2-1-part-3) · [Practice and answers](#lesson-1-2-1-practice)
+[1. Read an array by row and column](#lesson-1-2-1-part-1) · [2. Work it out · Write a channel as an ordered row of numerical indicators](#lesson-1-2-1-part-2) · [3. From the saved model to the browser](#lesson-1-2-1-part-3) · [Practice and answers](#lesson-1-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.2.1 / Steps 1–3 · Read an array by row and column</strong></p>
 
 <a id="lesson-1-2-1-step-1"></a>
 
@@ -55,11 +62,13 @@ An array is a rectangular collection of values. Its shape gives the number of en
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use labels to select named fields and positions for numerical operations. Check the names and order when moving from one representation to the other.
+
 Use arrays when rows share a fixed numerical layout. Keep column names separately because an array index is just a position. A table is easier to read when labels change or columns have different types.
 
 <a id="lesson-1-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.2.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.2.1 / Steps 4–5 · Work it out · Write a channel as an ordered row of numerical indicators</strong></p>
 
 <a id="lesson-1-2-1-step-4"></a>
 
@@ -77,6 +86,10 @@ The first two channels are phone and the next two are email. With columns ordere
 <a id="lesson-1-2-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Write the headings email and phone. Use this case to write a channel as an ordered row of numerical indicators.
+
+**Worked reasoning.** Which box gets a 1 for phone? Under those headings the row is [0, 1]. Swapping only the headings changes its meaning.
 
 Write the two category names across the top. For each channel compare it with each header, writing 1 on a match and 0 otherwise. `indicators[2]` means the third row because indexing starts at zero. The result is [1, 0].
 
@@ -140,6 +153,8 @@ print(draw.tolist())
 
 **Guided change.** Change the first row to [1,4], predict the slice and weighted first-row result, then run. Answer and retry are in [the extension key](solutions/array_extensions.md).
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -147,9 +162,11 @@ print(draw.tolist())
 | Line 2 · <code>counts</code> | <code>[[2, 3], [4, 5]]</code> |
 | Terminal · final line | <code>[[3, 4], [5, 6]]</code> |
 
+</details>
+
 <a id="lesson-1-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.2.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.2.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-2-1-step-6"></a>
 
@@ -177,6 +194,8 @@ A user supplies the name email. The backend constructs the two indicators intern
 
 <a id="quiz-1-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -199,7 +218,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [keep event IDs attached when filtering](02-pandas-and-polars.md#select-rows-from-a-named-table).
+**You’re ready to continue when you can write a channel as an ordered row of numerical indicators** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.2.2 · pandas and Polars](02-pandas-and-polars.md#select-rows-from-a-named-table). There you will filter rows by channel while preserving the identities needed to recover their outcomes.
 
 <!-- learning-navigation: start 1.2.1 bottom -->
 

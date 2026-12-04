@@ -1,14 +1,21 @@
 <!-- node-id: 11.3.2; role: section -->
 # Gradient Boosting Machines (GBM)
+
+**By the end of this unit, you can compute a residual that a new boosting stage should correct.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [11 Ensemble Learning](../README.md#ensemble-learning) → [11.3 Boosting](README.md#boosting) → 11.3.2 Gradient Boosting Machines (GBM)
+
+**Build on the parent lesson.** [11.3 · Boosting](README.md#boosting) introduces how to distinguish learning from earlier mistakes from fitting independent resamples.
+
+**Before you start.** An ensemble combines several fitted rules. A base learner is one contributing rule. [Revisit 10.7 · Decision Trees](../../10-supervised-learning/07-decision-trees/README.md#read-a-root-split-and-its-leaves).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Gradient Boosting Machines (GBM)](#lesson-11-3-2-part-1) · [2. Gradient Boosting Machines (GBM)](#lesson-11-3-2-part-2) · [3. What is a small boosting correction trying to change?](#lesson-11-3-2-part-3) · [Practice and answers](#lesson-11-3-2-practice)
+[1. Gradient Boosting Machines (GBM)](#lesson-11-3-2-part-1) · [2. Work it out · Compute a residual that a new boosting stage should correct](#lesson-11-3-2-part-2) · [3. Model and app · What is a small boosting correction trying to change?](#lesson-11-3-2-part-3) · [Practice and answers](#lesson-11-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-11-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 11.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 11.3.2 / Steps 1–3 · Gradient Boosting Machines (GBM)</strong></p>
 
 <a id="lesson-11-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What correction belongs in a tree leaf?
+A current prediction of 0.4 falls short of a target of 1. What correction belongs in a tree leaf?
 
-Repeated small corrections can reduce an objective. In the worked program, start with <code>residuals</code> at <code>[2, 6]</code>. Follow that value to the result in step 5.
+Repeated small corrections can reduce an objective.
 
 <a id="lesson-11-3-2-step-2"></a>
 
@@ -55,11 +62,13 @@ Two training residuals in one leaf are two and six. For squared error, the const
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use an ensemble when its members provide useful differences. Evaluate whether the improvement pays for the added computation.
+
 Use gradient boosting when a differentiable objective supplies informative updates for successive learners.
 
 <a id="lesson-11-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 11.3.2 / Steps 4–5 · Gradient Boosting Machines (GBM)</strong></p>
+<p class="lesson-band"><strong>Section 11.3.2 / Steps 4–5 · Work it out · Compute a residual that a new boosting stage should correct</strong></p>
 
 <a id="lesson-11-3-2-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. Only rows in this training leaf contribut
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A current prediction of 0.4 falls short of a target of 1. Use this case to compute a residual that a new boosting stage should correct.
+
+**Worked reasoning.** Subtract 0.4 from 1 to get a positive correction of 0.6 under squared error.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 11.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>residuals</code> | <code>[2, 6]</code> |
 | Terminal · final line | <code>6.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-11-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 11.3.2 / Steps 6–7 · What is a small boosting correction trying to change?</strong></p>
+<p class="lesson-band"><strong>Section 11.3.2 / Steps 6–7 · Model and app · What is a small boosting correction trying to change?</strong></p>
 
 <a id="lesson-11-3-2-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-11-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -207,7 +226,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-11-3-2)
 
-**Continue.** [11.3.3 · Modern Gradient Boosting Libraries](03-modern-gradient-boosting-libraries.md#modern-gradient-boosting-libraries). Keep inputs, customers and scoring rules fixed across implementations. Library names alone cannot determine which probability estimate to serve.
+**You’re ready to continue when you can compute a residual that a new boosting stage should correct** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [11.3.3 · Modern Gradient Boosting Libraries](03-modern-gradient-boosting-libraries.md#modern-gradient-boosting-libraries). There you will make a fair comparison between boosting implementations.
 
 <!-- learning-navigation: start 11.3.2 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 20.8; role: topic -->
 # Choose a library by its task and artifact contract
+
+**By the end of this unit, you can identify the text-processing artifacts that must accompany a trained model.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.8 NLP Libraries
 
 **Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
 
+**Build on the parent lesson.** [20 · Natural Language Processing (NLP)](../README.md#natural-language-processing) introduces how to identify the text and target needed for a genuine language task.
+
+**Before you start.** A document is one text example. A token is one piece a language program reads. In the shared call table, email is a category name rather than a message. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a library by its task and artifact contract](#lesson-20-8-part-1) · [2. Choose a library by its task and artifact contract](#lesson-20-8-part-2) · [3. What language-processing artifacts would need to accompany a saved text model?](#lesson-20-8-part-3) · [Practice and answers](#lesson-20-8-practice)
+[1. Choose a library by its task and artifact contract](#lesson-20-8-part-1) · [2. Work it out · Identify the text-processing artifacts that must accompany a trained model](#lesson-20-8-part-2) · [3. Model and app · What language-processing artifacts would need to accompany a saved text model?](#lesson-20-8-part-3) · [Practice and answers](#lesson-20-8-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-20-8-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 20.8 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 20.8 / Steps 1–3 · Choose a library by its task and artifact contract</strong></p>
 
 <a id="lesson-20-8-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What should a library provide for this project?
+If one tokenizer calls email token 4 and another calls it token 9, the same string reaches different weights. What should a library provide for this project?
 
-A saved tokenizer and vocabulary are part of a text model's serving contract, just as the channel order is part of this tabular artifact. In the worked program, start with <code>query</code> at <code>&#x27;scikit-learn&#x27;</code>. Follow that value to the result in step 5.
+A saved tokenizer and vocabulary are part of a text model's serving contract, just as the channel order is part of this tabular artifact.
 
 <a id="lesson-20-8-step-2"></a>
 
@@ -61,11 +68,13 @@ This inspection example reports whether a named package distribution is availabl
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a text method on actual language observations. When only channel and count are available, the tabular model is the appropriate comparison.
+
 Choose a library whose tokenizer, model format and outputs can be reproduced at serving time.
 
 <a id="lesson-20-8-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 20.8 / Steps 4–5 · Choose a library by its task and artifact contract</strong></p>
+<p class="lesson-band"><strong>Topic 20.8 / Steps 4–5 · Work it out · Identify the text-processing artifacts that must accompany a trained model</strong></p>
 
 <a id="lesson-20-8-step-4"></a>
 
@@ -90,12 +99,20 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If one tokenizer calls email token 4 and another calls it token 9, the same string reaches different weights. Use this case to identify the text-processing artifacts that must accompany a trained model.
+
+**Worked reasoning.** Save the tokenizer, vocabulary and configuration used for fitting.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 20.8.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>query</code> | <code>&#x27;scikit-learn&#x27;</code> |
 | Terminal · final line | <code>available True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -149,7 +166,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-20-8-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 20.8 / Steps 6–7 · What language-processing artifacts would need to accompany a saved text model?</strong></p>
+<p class="lesson-band"><strong>Topic 20.8 / Steps 6–7 · Model and app · What language-processing artifacts would need to accompany a saved text model?</strong></p>
 
 <a id="lesson-20-8-step-6"></a>
 
@@ -192,6 +209,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-20-8"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-8)
 
-**Continue.** [21 · Computer vision from pixels to deployment contracts](../../21-computer-vision-cv/README.md#computer-vision-from-pixels-to-deployment-contracts). A caller can tell you the channel without giving you a picture. Identify the measured input before choosing a vision method.
+**You’re ready to continue when you can identify the text-processing artifacts that must accompany a trained model** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [21 · Computer Vision (CV)](../../21-computer-vision-cv/README.md#computer-vision-from-pixels-to-deployment-contracts). There you will identify what an image model needs beyond the call form’s two inputs.
 
 <!-- learning-navigation: start 20.8 bottom -->
 

@@ -280,6 +280,7 @@ class Workbook:
             link(page, unit_page("0"), "Start the first lesson"),
             link(page, file_page("projects/pre-call/lesson.md"), "Run the shared application"),
             link(page, file_page("docs/seven-step-coverage.md"), "Check all seven steps"),
+            link(page, ROOT / "docs/beginner-readability-review.html", "Find lessons by difficulty"),
         ]) + "</p>"
         for node in self.nodes:
             if node["role"] == "chapter":

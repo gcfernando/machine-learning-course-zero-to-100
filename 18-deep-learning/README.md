@@ -1,5 +1,8 @@
 <!-- node-id: 18; role: chapter -->
 # Deep learning
+
+**By the end of this unit, you can explain what a neural network can and cannot learn from the available call inputs.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -20,11 +23,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Deep learning](#lesson-18-part-1) · [2. Deep learning](#lesson-18-part-2) · [3. How could you justify replacing the two-feature model with a neural network?](#lesson-18-part-3) · [Practice and answers](#lesson-18-practice)
+[1. Deep learning](#lesson-18-part-1) · [2. Work it out · Explain what a neural network can and cannot learn from the available call inputs](#lesson-18-part-2) · [3. Model and app · How could you justify replacing the two-feature model with a neural network?](#lesson-18-part-3) · [Practice and answers](#lesson-18-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -48,7 +53,7 @@
 
 <a id="lesson-18-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 18 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 18 / Steps 1–3 · Deep learning</strong></p>
 
 <a id="lesson-18-step-1"></a>
 
@@ -103,6 +108,8 @@ Manually compute a tiny forward pass and one gradient, compare autograd with fin
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Compare a neural candidate with a simple baseline when additional representation capacity might help.
 
 A small neural network is one candidate for the two inputs.
@@ -111,7 +118,7 @@ Each training fold learns its own median, scaling, channel mapping and model. Al
 
 <a id="lesson-18-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 18 / Steps 4–5 · Deep learning</strong></p>
+<p class="lesson-band"><strong>Chapter 18 / Steps 4–5 · Work it out · Explain what a neural network can and cannot learn from the available call inputs</strong></p>
 
 <a id="lesson-18-step-4"></a>
 
@@ -136,6 +143,10 @@ Both outcomes occur for the same two email features. A candidate that memorizes 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two requests have identical counts and channels. Use this case to explain what a neural network can and cannot learn from the available call inputs.
+
+**Worked reasoning.** A fixed network in deterministic prediction mode receives the same numbers twice. Extra layers cannot reveal information absent from those inputs.
+
 **Work it through on paper.** A fixed network gives the same output for the same vector at inference. Additional layers cannot reconstruct a difference omitted from the inputs. The two observed outcomes still contribute separate training errors.
 
 **Manual calculation or check.** Partition the first 48 customers into three held-out groups of 16. In each round fit on 32 customers (64 calls), score the other 32 calls, and pool the 96 held-out predictions. Smaller mean squared probability error is better.
@@ -154,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 18 / Steps 6–7 · How could you justify replacing the two-feature model with a neural network?</strong></p>
+<p class="lesson-band"><strong>Chapter 18 / Steps 6–7 · Model and app · How could you justify replacing the two-feature model with a neural network?</strong></p>
 
 <a id="lesson-18-step-6"></a>
 
@@ -207,7 +218,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-18)
 
-**Continue.** [18.1 · Read a weighted input](01-neural-network-fundamentals/README.md#read-a-weighted-input). A weighted input multiplies a fitted weight by a number in the model's training units. The count enters after standardization.
+**You’re ready to continue when you can explain what a neural network can and cannot learn from the available call inputs** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.1 · Neural Network Fundamentals](01-neural-network-fundamentals/README.md#read-a-weighted-input). There you will calculate a neuron’s weighted input before its activation.
 
 <!-- learning-navigation: start 18 bottom -->
 

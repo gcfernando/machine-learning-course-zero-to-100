@@ -1,5 +1,8 @@
 <!-- node-id: 30; role: chapter -->
 # Practice Datasets
+
+**By the end of this unit, you can check whether a second dataset supports the same prediction question.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -18,11 +21,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Practice Datasets](#lesson-30-part-1) · [2. Practice Datasets](#lesson-30-part-2) · [3. Which facts would you document before deciding to use a named dataset?](#lesson-30-part-3) · [Practice and answers](#lesson-30-practice)
+[1. Practice Datasets](#lesson-30-part-1) · [2. Work it out · Check whether a second dataset supports the same prediction question](#lesson-30-part-2) · [3. Model and app · Which facts would you document before deciding to use a named dataset?](#lesson-30-part-3) · [Practice and answers](#lesson-30-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,7 +51,7 @@
 
 <a id="lesson-30-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 30 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 30 / Steps 1–3 · Practice Datasets</strong></p>
 
 <a id="lesson-30-step-1"></a>
 
@@ -103,6 +108,8 @@ A dataset card records the origin, population, units, target, limitations and in
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Choose a practice dataset by its observation unit, target and serving contract before comparing model results.
 
 A dataset name rarely tells you what one row means.
@@ -111,7 +118,7 @@ Use the worked miniature below when you need the technique's original input type
 
 <a id="lesson-30-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 30 / Steps 4–5 · Practice Datasets</strong></p>
+<p class="lesson-band"><strong>Chapter 30 / Steps 4–5 · Work it out · Check whether a second dataset supports the same prediction question</strong></p>
 
 <a id="lesson-30-step-4"></a>
 
@@ -129,6 +136,10 @@ The CSV stores identifiers, timestamps, two input features and eventual outcomes
 <a id="lesson-30-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Compare what one row represents, what is known at decision time and what counts as a positive outcome. Use this case to check whether a second dataset supports the same prediction question.
+
+**Worked reasoning.** Matching column names alone cannot align different tasks.
 
 **Work it through on paper.** Use the call ID for an individual opportunity. The customer ID can occur on another row, and the flag is the target. Choosing the wrong row unit changes both counts and split boundaries.
 
@@ -153,7 +164,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 30 / Steps 6–7 · Which facts would you document before deciding to use a named dataset?</strong></p>
+<p class="lesson-band"><strong>Chapter 30 / Steps 6–7 · Model and app · Which facts would you document before deciding to use a named dataset?</strong></p>
 
 <a id="lesson-30-step-6"></a>
 
@@ -208,7 +219,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-30)
 
-**Continue.** [30.1 · How to Use These Datasets](01-how-to-use-these-datasets/README.md#how-to-use-these-datasets). Read a dataset card alongside a few raw rows. Use the call file's count, category and delayed target as a checklist for another dataset.
+**You’re ready to continue when you can check whether a second dataset supports the same prediction question** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.1 · How to Use These Datasets](01-how-to-use-these-datasets/README.md#how-to-use-these-datasets). There you will describe a dataset using both its rows and the entities behind them.
 
 <!-- learning-navigation: start 30 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 8.5.5; role: section -->
 # Read a feature comparison with its units
+
+**By the end of this unit, you can interpret feature importance with its scale and units visible.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.5 Feature Selection](README.md#keep-a-feature-only-for-a-stated-reason) → 8.5.5 Visualization for Feature Engineering and Selection
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.5 · Feature Selection](README.md#keep-a-feature-only-for-a-stated-reason) introduces how to decide whether a proposed feature can survive selection and deployment.
+
+**Before you start.** Feature selection chooses which inputs a model may use. A held-out group consists of records excluded from fitting. [Revisit 4.4.2 · Generalization](../../04-machine-learning-fundamentals/04-core-concepts/02-generalization.md#compare-training-success-with-new-cases).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read a feature comparison with its units](#lesson-8-5-5-part-1) · [2. Read a feature comparison with its units](#lesson-8-5-5-part-2) · [3. Does one unit of standardized count equal one additional contact?](#lesson-8-5-5-part-3) · [Practice and answers](#lesson-8-5-5-practice)
+[1. Read a feature comparison with its units](#lesson-8-5-5-part-1) · [2. Work it out · Interpret feature importance with its scale and units visible](#lesson-8-5-5-part-2) · [3. Model and app · Does one unit of standardized count equal one additional contact?](#lesson-8-5-5-part-3) · [Practice and answers](#lesson-8-5-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-5-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.5.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.5.5 / Steps 1–3 · Read a feature comparison with its units</strong></p>
 
 <a id="lesson-8-5-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which feature ranking is supported by a bar chart?
+A one-unit change after standardization is one fitted standard deviation. Which feature ranking is supported by a bar chart?
 
-Interpret a coefficient with the units of its fitted input before comparing magnitudes. In the worked program, start with <code>query</code> at <code>5</code>. Follow that value to the result in step 5.
+Interpret a coefficient with the units of its fitted input before comparing magnitudes.
 
 <a id="lesson-8-5-5-step-2"></a>
 
@@ -59,11 +66,13 @@ Pair plots reveal associations between columns, correlation heatmaps compare lin
 
 ## 3. When and where to use it
 
+**Choose the situation.** Select inputs within development data. A useful-looking feature that arrives after the decision still fails the availability requirement.
+
 Interpret coefficients and scores in their actual units. Rank comparisons need a justified common scale.
 
 <a id="lesson-8-5-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 8.5.5 / Steps 4–5 · Read a feature comparison with its units</strong></p>
+<p class="lesson-band"><strong>Section 8.5.5 / Steps 4–5 · Work it out · Interpret feature importance with its scale and units visible</strong></p>
 
 <a id="lesson-8-5-5-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A one-unit change after standardization is one fitted standard deviation. Use this case to interpret feature importance with its scale and units visible.
+
+**Worked reasoning.** It equals one raw contact only when the fitted deviation is exactly one contact.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.5.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 2 · <code>baseline_mae</code> | <code>2</code> |
 | Line 4 · <code>importance</code> | <code>{&#x27;items&#x27;: 3, &#x27;id&#x27;: 0.2}</code> |
 | Terminal · final line | <code>{&#x27;items&#x27;: 3.0, &#x27;id&#x27;: 0.2}</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-5-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.5.5 / Steps 6–7 · Does one unit of standardized count equal one additional contact?</strong></p>
+<p class="lesson-band"><strong>Section 8.5.5 / Steps 6–7 · Model and app · Does one unit of standardized count equal one additional contact?</strong></p>
 
 <a id="lesson-8-5-5-step-6"></a>
 
@@ -193,6 +210,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-5-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -222,7 +241,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-5-5)
 
-**Continue.** [8.5.6 · Measure how a selected feature changes across folds](06-measure-how-a-selected-feature-changes-across-folds.md#measure-how-a-selected-feature-changes-across-folds). Repeat feature selection across appropriate training folds to see whether choices are stable.
+**You’re ready to continue when you can interpret feature importance with its scale and units visible** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.5.6 · Measure Feature Stability Across Development Folds](06-measure-how-a-selected-feature-changes-across-folds.md#measure-how-a-selected-feature-changes-across-folds). There you will summarize how consistently a feature is selected across folds.
 
 <!-- learning-navigation: start 8.5.5 bottom -->
 

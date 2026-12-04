@@ -1,5 +1,8 @@
 <!-- node-id: 7.4; role: topic -->
 # Handling outliers
+
+**By the end of this unit, you can investigate an extreme measurement before choosing a response.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → 7.4 Handling Outliers
@@ -14,11 +17,15 @@
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [7 · Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) introduces how to choose how to handle a replay, a missing count and an invalid count.
+
+**Before you start.** An unusual value is far from many others. An invalid value breaks a rule about what can happen. The two judgments use different evidence. [Revisit 6.3 · Univariate Analysis](../../06-exploratory-data-analysis-eda/03-univariate-analysis/README.md#inspect-one-distribution-at-a-time).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Handling outliers](#lesson-7-4-part-1) · [2. Handling outliers](#lesson-7-4-part-2) · [3. What separates a count of six from a count of minus three?](#lesson-7-4-part-3) · [Practice and answers](#lesson-7-4-practice)
+[1. Handling outliers](#lesson-7-4-part-1) · [2. Work it out · Investigate an extreme measurement before choosing a response](#lesson-7-4-part-2) · [3. Model and app · What separates a count of six from a count of minus three?](#lesson-7-4-part-3) · [Practice and answers](#lesson-7-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,15 +50,15 @@
 
 <a id="lesson-7-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 7.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 7.4 / Steps 1–3 · Handling outliers</strong></p>
 
 <a id="lesson-7-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What should you do when a meter reports 40 beside readings of 10, 12, 14, 16 and 18?
+A value of nine exceeds every observed training count. What should you do when a meter reports 40 beside readings of 10, 12, 14, 16 and 18?
 
-Investigate extremes using units, input rules and the training distribution before applying a cap. In the worked program, start with <code>readings</code> at <code>[10, 12, 14, 16, 18, 40]</code>. Follow that value to the result in step 5.
+Investigate extremes using units, input rules and the training distribution before applying a cap.
 
 <a id="lesson-7-4-step-2"></a>
 
@@ -65,11 +72,13 @@ A reading is one observation from the meter, measured in units. Compare the numb
 
 ## 3. When and where to use it
 
+**Choose the situation.** Flag an unusual value for source review. Change its stored measurement only when the evidence justifies the change.
+
 Investigate an extreme measurement before choosing a treatment. A valid unusual caller may particularly need a reliable prediction.
 
 <a id="lesson-7-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 7.4 / Steps 4–5 · Handling outliers</strong></p>
+<p class="lesson-band"><strong>Topic 7.4 / Steps 4–5 · Work it out · Investigate an extreme measurement before choosing a response</strong></p>
 
 <a id="lesson-7-4-step-4"></a>
 
@@ -94,12 +103,20 @@ Look first at the marks from 10 to 18, then follow the empty gap to 40. Each dot
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A value of nine exceeds every observed training count. Use this case to investigate an extreme measurement before choosing a response.
+
+**Worked reasoning.** It could still describe a real caller. Check its meaning and source before editing it.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>readings</code> | <code>[10, 12, 14, 16, 18, 40]</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 7.4 / Steps 6–7 · What separates a count of six from a count of minus three?</strong></p>
+<p class="lesson-band"><strong>Topic 7.4 / Steps 6–7 · Model and app · What separates a count of six from a count of minus three?</strong></p>
 
 <a id="lesson-7-4-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7.4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -216,7 +235,9 @@ Statistical and model-based detection extensions follow the visual methods on th
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-4)
 
-**Continue.** [7.4.1 · Detection methods](01-detection-methods.md#detection-methods). Choose a detection rule that identifies a reason for investigation. A flag alone cannot establish corruption.
+**You’re ready to continue when you can investigate an extreme measurement before choosing a response** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.4.1 · Detection Methods](01-detection-methods.md#detection-methods). There you will distinguish a detection signal from evidence that a record is wrong.
 
 <!-- learning-navigation: start 7.4 bottom -->
 

@@ -42,6 +42,10 @@ def heading_coverage(markdown):
 
 def render(require_complete=False):
     manifest = json.loads((ROOT / "course-manifest.json").read_text(encoding="utf-8"))
+    judgments = json.loads((ROOT / "docs/beginner-unit-review.json").read_text(encoding="utf-8"))
+    by_id = {row["id"]: row for row in judgments}
+    if len(judgments) != len(by_id) or set(by_id) != {node["id"] for node in manifest["nodes"]}:
+        raise ValueError("First-read judgments must cover every registered unit exactly once")
     pages = {}
     sections = []
     answer_pages = {}
@@ -54,6 +58,20 @@ def render(require_complete=False):
         if path not in pages:
             pages[path] = {unit.node: unit.markdown for unit in units((ROOT / path).read_text(encoding="utf-8-sig"))}
         body = pages[path][node["id"]]
+        rating = by_id[node["id"]]
+        if rating["difficulty"] not in {"Approachable", "Needs guidance", "Hard"} or not rating["reason"].strip():
+            raise ValueError(f"{node['id']} needs a supported first-read judgment")
+        if require_complete:
+            goal = re.match(r"^#{1,6} [^\n]+\n\n\*\*By the end of this unit, you can ([^\n]+)\.\*\*", body)
+            if not goal or f"**You’re ready to continue when you can {goal[1]}**" not in body:
+                raise ValueError(f"{node['id']} lacks a matching opening goal and readiness check")
+            labels = re.findall(r"\[\d\. ([^\]]+)\]\(#lesson-", body)
+            if len(labels) != 3 or len(set(labels)) != 3:
+                raise ValueError(f"{node['id']} needs three distinct reading-map labels")
+            trial = body.index("**Try this before running code.**")
+            work = body.index("**Worked reasoning.**")
+            if not body.index("5. Show how to fix") < trial < work < body.index("6. Show how to apply"):
+                raise ValueError(f"{node['id']} needs a prediction before the worked example")
         found = heading_coverage(body)
         if len(found) == 7:
             if require_complete:
@@ -71,8 +89,8 @@ def render(require_complete=False):
             first_pending = node
         if node["role"] == "chapter":
             sections += ["", f"## Chapter {int(node['id']):02} · {node['title']}", "",
-                         "| ID | Level | Unit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | Practice | Solution |",
-                         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+                         "| ID | Level | Unit | 1 | 2 | 3 | 4 | 5 | 6 | 7 | Practice | Solution | First read | Why |",
+                         "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
         prefix = "lesson-" + node["id"].replace(".", "-")
         lesson_url = "../" + quote(path)
         marks = []
@@ -108,6 +126,7 @@ def render(require_complete=False):
             marks.extend([f"[Try]({lesson_url}#{prefix}-practice)", f"[Answer]({answer_url})"])
         else:
             marks.extend(["—", "—"])
+        marks.extend([rating["difficulty"], rating["reason"].replace("|", "\\|")])
         label = node.get("title", node["objective"]).replace("|", "\\|")
         sections.append(f"| {node['id']} | {node['role']} | [{label}](../{path}#{node['anchor']}) | " +
                         " | ".join(marks) + " |")
@@ -124,7 +143,7 @@ def render(require_complete=False):
     head += ["Use the dotted IDs to follow the hierarchy. Start with Chapter 00 if a dataset, model, or prediction is new to you. Chapter 01 supplies the programming prerequisites. The linked chapter and lesson pages identify more specific prerequisites. The original course labels one embedded subtopic 33.1.st01.", "",
              "The seven columns correspond to the following teaching steps.", ""]
     head.extend(f"{i}. {label}" for i, label in enumerate(STEPS, 1))
-    head += ["", "The headings are a structural check. Model and application results have separate [execution notes](../projects/pre-call/lesson.md#reproduce-the-checks)."]
+    head += ["", "The first-read judgments are editorial estimates for a learner new to ML. Approachable means the visible task or a small hand calculation is sufficient. Needs guidance means an earlier idea or worked example is helpful. Hard means several mathematical, modeling or software ideas must work together. The final column identifies reasoning from the individual lesson. Model and application results have separate [execution notes](../projects/pre-call/lesson.md#reproduce-the-checks)."]
     return "\n".join(head + sections) + "\n"
 
 

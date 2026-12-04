@@ -1,14 +1,21 @@
 <!-- node-id: 11.2.2; role: section -->
 # Random Forest
+
+**By the end of this unit, you can explain how random feature choices can diversify a forest.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [11 Ensemble Learning](../README.md#ensemble-learning) → [11.2 Bagging](README.md#bagging) → 11.2.2 Random Forest
+
+**Build on the parent lesson.** [11.2 · Bagging](README.md#bagging) introduces how to sample related observations together when building a bagged ensemble.
+
+**Before you start.** An ensemble combines several fitted rules. A base learner is one contributing rule. [Revisit 10.7 · Decision Trees](../../10-supervised-learning/07-decision-trees/README.md#read-a-root-split-and-its-leaves).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Random Forest](#lesson-11-2-2-part-1) · [2. Random Forest](#lesson-11-2-2-part-2) · [3. Why does the lowest forest error on training folds require further evaluation?](#lesson-11-2-2-part-3) · [Practice and answers](#lesson-11-2-2-practice)
+[1. Random Forest](#lesson-11-2-2-part-1) · [2. Work it out · Explain how random feature choices can diversify a forest](#lesson-11-2-2-part-2) · [3. Model and app · Why does the lowest forest error on training folds require further evaluation?](#lesson-11-2-2-part-3) · [Practice and answers](#lesson-11-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-11-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 11.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 11.2.2 / Steps 1–3 · Random Forest</strong></p>
 
 <a id="lesson-11-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How do forest leaf probabilities combine?
+If every tree always splits first on count, their mistakes may be similar. How do forest leaf probabilities combine?
 
-Forests combine randomized trees. In the worked program, start with <code>leaf_counts</code> at <code>[1, 3]</code>. Follow that value to the result in step 5.
+Forests combine randomized trees.
 
 <a id="lesson-11-2-2-step-2"></a>
 
@@ -55,11 +62,13 @@ Trees use bootstrap samples and randomly selected candidate features at splits. 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use an ensemble when its members provide useful differences. Evaluate whether the improvement pays for the added computation.
+
 Use a random forest when decorrelating tree predictions may reduce the variance of a single tree.
 
 <a id="lesson-11-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 11.2.2 / Steps 4–5 · Random Forest</strong></p>
+<p class="lesson-band"><strong>Section 11.2.2 / Steps 4–5 · Work it out · Explain how random feature choices can diversify a forest</strong></p>
 
 <a id="lesson-11-2-2-step-4"></a>
 
@@ -90,12 +99,20 @@ Follow the input into the calculation. Each count has its own four-case denomina
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If every tree always splits first on count, their mistakes may be similar. Use this case to explain how random feature choices can diversify a forest.
+
+**Worked reasoning.** Sometimes offering only other eligible features can lead trees to use different splits.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 11.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>leaf_counts</code> | <code>[1, 3]</code> |
 | Terminal · final line | <code>0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-11-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 11.2.2 / Steps 6–7 · Why does the lowest forest error on training folds require further evaluation?</strong></p>
+<p class="lesson-band"><strong>Section 11.2.2 / Steps 6–7 · Model and app · Why does the lowest forest error on training folds require further evaluation?</strong></p>
 
 <a id="lesson-11-2-2-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-11-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-11-2-2)
 
-**Continue.** [11.3 · Boosting](../03-boosting/README.md#boosting). Boosting builds the next learner in response to mistakes made so far. Reserve entire customers for measuring the combined rule.
+**You’re ready to continue when you can explain how random feature choices can diversify a forest** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [11.3 · Boosting](../03-boosting/README.md#boosting). There you will distinguish learning from earlier mistakes from fitting independent resamples.
 
 <!-- learning-navigation: start 11.2.2 bottom -->
 

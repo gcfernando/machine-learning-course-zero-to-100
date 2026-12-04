@@ -1,10 +1,17 @@
 <!-- node-id: 17.1; role: topic -->
 # Record who is accountable and how decisions can be challenged
+
+**By the end of this unit, you can separate replaying a disputed score from resolving the caller’s complaint.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [17 Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) → 17.1 Ethics and Governance
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+**Build on the parent lesson.** [17 · Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) introduces how to identify who can review, correct and communicate a disputed contact decision.
+
+**Before you start.** A policy specifies an action. Accountability means that someone is assigned to examine that action and can respond when it is disputed. [Revisit 5.1 · Problem Definition](../../05-problem-framing-and-data-collection/01-problem-definition/README.md#define-the-decision-before-fitting-a-model).
 
 <!-- unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-17-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 17.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 17.1 / Steps 1–3 · Record who is accountable and how decisions can be challenged</strong></p>
 
 <a id="lesson-17-1-step-1"></a>
 
@@ -54,6 +61,8 @@ For the shared demo, keep two questions distinct. “What score did this version
 <a id="lesson-17-1-step-3"></a>
 
 ## 3. When and where to use it
+
+**Choose the situation.** Use operational records to review actual decisions. A numerical score alone cannot resolve a complaint or establish fairness.
 
 Assign a responsible reviewer before using an automated recommendation in a process someone may challenge. Replaying a score cannot settle a dispute about the original input.
 
@@ -84,6 +93,10 @@ Read the miniature from the decision to the owner and then to the open appeal. �
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For a blank phone count, preserve the original blank and the model version. Use this case to separate replaying a disputed score from resolving the caller’s complaint.
+
+**Worked reasoning.** A replay can reproduce a score. A named reviewer still needs authority to decide whether the source record is wrong.
+
 **Manual check.** In the fictional case below, tick off four fields: case identity, decision, owner and appeal status. All four are present. The value “operations” names the accountable team, and “open” means someone still has to verify the disputed input. If you delete the owner field, the presence check becomes false. If you leave its name in place but make its value empty, checking only field names will miss the problem.
 
 | Moment | Evidence to keep | What the reviewer can establish |
@@ -94,12 +107,16 @@ Read the miniature from the decision to the owner and then to the open appeal. �
 
 This table describes an illustrative review procedure. The runnable scoring service returns a prediction. The small case-record program demonstrates the first two field checks separately.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 17.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>case</code> | <code>{&#x27;id&#x27;: &#x27;fictional-1&#x27;, &#x27;decision&#x27;: &#x27;review&#x27;, &#x27;owner&#x27;: &#x27;operations&#x27;, &#x27;appeal&#x27;: &#x27;open&#x27;}</code> |
 | Terminal · final line | <code>operations open</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -169,6 +186,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-17-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -200,7 +219,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-17-1)
 
-**Continue.** [17.2 · Compare harms using an explicit decision policy](../02-fairness/README.md#compare-harms-using-an-explicit-decision-policy). Compare who receives an action and who experiences a mistake under a stated threshold. Channel is an observed operational slice.
+**You’re ready to continue when you can separate replaying a disputed score from resolving the caller’s complaint** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [17.2 · Fairness and Bias](../02-fairness/README.md#compare-harms-using-an-explicit-decision-policy). There you will define the group, outcome and denominator before interpreting a fairness difference.
 
 <!-- learning-navigation: start 17.1 bottom -->
 

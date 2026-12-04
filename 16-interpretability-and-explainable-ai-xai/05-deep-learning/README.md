@@ -1,16 +1,23 @@
 <!-- node-id: 16.5; role: topic -->
 # Check a gradient attribution against its output difference
+
+**By the end of this unit, you can check whether additive contributions account for the difference from a baseline.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [16 Interpretability and Explainable AI (XAI)](../README.md#interpretability-and-explainable-ai) → 16.5 Deep Learning Interpretability
 
 **Before you begin.** [4.4.5 · Choose an action using expected loss](../../04-machine-learning-fundamentals/04-core-concepts/05-risk-and-decisions.md#choose-an-action-using-expected-loss) · [8.5.4 · Measure importance on a held-out development set](../../08-feature-engineering-and-feature-selection/05-feature-selection/04-measure-importance-on-a-held-out-development-set.md#measure-importance-on-a-held-out-development-set)
 
+**Build on the parent lesson.** [16 · Interpretability and Explainable AI (XAI)](../README.md#interpretability-and-explainable-ai) introduces how to distinguish an explanation of a model score from a claim about a real-world cause.
+
+**Before you start.** An explanation describes how a particular model uses information. A causal effect would describe what changes in the world after an intervention. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check a gradient attribution against its output difference](#lesson-16-5-part-1) · [2. Check a gradient attribution against its output difference](#lesson-16-5-part-2) · [3. Why might a derivative at one count fail to predict a large finite change?](#lesson-16-5-part-3) · [Practice and answers](#lesson-16-5-practice)
+[1. Check a gradient attribution against its output difference](#lesson-16-5-part-1) · [2. Work it out · Check whether additive contributions account for the difference from a baseline](#lesson-16-5-part-2) · [3. Model and app · Why might a derivative at one count fail to predict a large finite change?](#lesson-16-5-part-3) · [Practice and answers](#lesson-16-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-16-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 16.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 16.5 / Steps 1–3 · Check a gradient attribution against its output difference</strong></p>
 
 <a id="lesson-16-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a gradient explain a saturated network?
+A baseline of 0.2 and a prediction of 0.35 differ by 0.15. Can a gradient explain a saturated network?
 
-A local derivative describes an infinitesimal change. In the worked program, start with <code>query</code> at <code>[2, 3]</code>. Follow that value to the result in step 5.
+A local derivative describes an infinitesimal change.
 
 <a id="lesson-16-5-step-2"></a>
 
@@ -61,11 +68,13 @@ Grad-CAM uses gradients and convolutional activations for a spatial class map. T
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use explanations to inspect the fitted rule. Use a separate causal design before recommending an intervention based on that explanation.
+
 Check an attribution against the difference between outputs on a common scale and at stated endpoints.
 
 <a id="lesson-16-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 16.5 / Steps 4–5 · Check a gradient attribution against its output difference</strong></p>
+<p class="lesson-band"><strong>Topic 16.5 / Steps 4–5 · Work it out · Check whether additive contributions account for the difference from a baseline</strong></p>
 
 <a id="lesson-16-5-step-4"></a>
 
@@ -96,6 +105,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A baseline of 0.2 and a prediction of 0.35 differ by 0.15. Use this case to check whether additive contributions account for the difference from a baseline.
+
+**Worked reasoning.** On that same output scale, contributions claimed to be additive should sum to 0.15.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 16.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -104,6 +119,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>x</code> | <code>[2, 3]</code> |
 | Line 8 · <code>output</code> | <code>8</code> |
 | Terminal · final line | <code>8.0 8.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -167,7 +184,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-16-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 16.5 / Steps 6–7 · Why might a derivative at one count fail to predict a large finite change?</strong></p>
+<p class="lesson-band"><strong>Topic 16.5 / Steps 6–7 · Model and app · Why might a derivative at one count fail to predict a large finite change?</strong></p>
 
 <a id="lesson-16-5-step-6"></a>
 
@@ -210,6 +227,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-16-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -239,7 +258,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-16-5)
 
-**Continue.** [16.6 · Test the limits before communicating an explanation](../06-limitations-and-practice/README.md#test-the-limits-before-communicating-an-explanation). Identical requests receive identical model explanations despite different eventual outcomes. Feature attribution cannot explain an individual's actual decision.
+**You’re ready to continue when you can check whether additive contributions account for the difference from a baseline** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [16.6 · Limitations and Good Practice](../06-limitations-and-practice/README.md#test-the-limits-before-communicating-an-explanation). There you will check whether a suggested change is feasible for the person receiving it.
 
 <!-- learning-navigation: start 16.5 bottom -->
 

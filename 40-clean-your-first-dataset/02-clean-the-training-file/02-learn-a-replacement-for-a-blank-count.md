@@ -1,16 +1,23 @@
 <!-- node-id: 40.2.2; role: section -->
 # Learn a replacement for a blank count
+
+**By the end of this unit, you can calculate a median replacement from accepted measured training counts.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [40 Clean Your First Dataset](../README.md#clean-your-first-dataset) → [40.2 Clean the Training File](README.md#clean-the-training-file) → 40.2.2 Learn a Replacement for a Blank Count
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [40.2 · Clean the Training File](README.md#clean-the-training-file) introduces how to separate fixed cleaning rules from quantities learned on training records.
+
+**Before you start.** Raw records are the values as delivered. A cleaning contract records what to accept, transform or quarantine and any replacements learned from training. [Revisit 7.1.1 · Identifying Missing Values](../../07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md#which-tokens-carry-missing-information).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Learn a replacement for a blank count](#lesson-40-2-2-part-1) · [2. Learn a replacement for a blank count](#lesson-40-2-2-part-2) · [3. Which stored number lets the service process an unknown count?](#lesson-40-2-2-part-3) · [Practice and answers](#lesson-40-2-2-practice)
+[1. Learn a replacement for a blank count](#lesson-40-2-2-part-1) · [2. Work it out · Calculate a median replacement from accepted measured training counts](#lesson-40-2-2-part-2) · [3. Model and app · Which stored number lets the service process an unknown count?](#lesson-40-2-2-part-3) · [Practice and answers](#lesson-40-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-40-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 40.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 40.2.2 / Steps 1–3 · Learn a replacement for a blank count</strong></p>
 
 <a id="lesson-40-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which stored number lets the service process an unknown count?
+Sort an illustrative training list 2, 4 and 9. Which stored number lets the service process an unknown count?
 
-Calculate the median from known training counts and save it. In the worked program, start with <code>counts</code> at <code>[2, 4, 40, 4]</code>. Follow that value to the result in step 5.
+Calculate the median from known training counts and save it.
 
 <a id="lesson-40-2-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Recorded accepted training counts are 2, 4, 40, 4. Sorting gives 2, 4, 4, 40. Th
 
 ## 3. When and where to use it
 
+**Choose the situation.** Preserve a raw copy and an audit trail. Reuse learned quantities on later records unless intentionally training a new version.
+
 Use observed eligible training counts to learn a replacement and store it for later files.
 
 <a id="lesson-40-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 40.2.2 / Steps 4–5 · Learn a replacement for a blank count</strong></p>
+<p class="lesson-band"><strong>Section 40.2.2 / Steps 4–5 · Work it out · Calculate a median replacement from accepted measured training counts</strong></p>
 
 <a id="lesson-40-2-2-step-4"></a>
 
@@ -93,12 +102,20 @@ Read each labeled card separately. The printed values describe the worked record
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Sort an illustrative training list 2, 4 and 9. Use this case to calculate a median replacement from accepted measured training counts.
+
+**Worked reasoning.** The middle value is four. A later blank can receive four without using later values to recalculate it.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 40.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>counts</code> | <code>[2, 4, 40, 4]</code> |
 | Terminal · final line | <code>4.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -150,7 +167,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-40-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 40.2.2 / Steps 6–7 · Which stored number lets the service process an unknown count?</strong></p>
+<p class="lesson-band"><strong>Section 40.2.2 / Steps 6–7 · Model and app · Which stored number lets the service process an unknown count?</strong></p>
 
 <a id="lesson-40-2-2-step-6"></a>
 
@@ -192,6 +209,8 @@ The backend validates field names, types and units, fills and scales the count, 
 The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-40.2.2"></a>
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -223,7 +242,9 @@ Sources read for this lesson are Python csv, Python statistics and scikit-learn 
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-40-2-2)
 
-**Continue.** [40.3 · Use the same rules on later orders](../03-use-the-same-rules-on-later-orders/README.md#use-the-same-rules-on-later-orders). Later inputs must pass through the same fitted rules in the same order. Test one missing count and one unfamiliar channel.
+**You’re ready to continue when you can calculate a median replacement from accepted measured training counts** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [40.3 · Use the Same Rules on Later Orders](../03-use-the-same-rules-on-later-orders/README.md#use-the-same-rules-on-later-orders). There you will apply the saved cleaning rules when a later valid value exceeds the training maximum.
 
 <!-- learning-navigation: start 40.2.2 bottom -->
 

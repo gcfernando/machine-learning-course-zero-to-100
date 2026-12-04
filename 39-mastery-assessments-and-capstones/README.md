@@ -1,5 +1,8 @@
 <!-- node-id: 39; role: chapter -->
 # Mastery Assessments and Capstones
+
+**By the end of this unit, you can provide evidence that another learner can use to check a claimed result.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -15,11 +18,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A capstone brings earlier skills together. A reviewer needs a record that links a claim to the exact input, procedure and observable result. [Revisit 31.5.1 · Document Portfolio Evidence](../31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md#document-portfolio-evidence).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Mastery Assessments and Capstones](#lesson-39-part-1) · [2. Mastery Assessments and Capstones](#lesson-39-part-2) · [3. What should a new reader be able to do with a completed capstone?](#lesson-39-part-3) · [Practice and answers](#lesson-39-practice)
+[1. Mastery Assessments and Capstones](#lesson-39-part-1) · [2. Work it out · Provide evidence that another learner can use to check a claimed result](#lesson-39-part-2) · [3. Model and app · What should a new reader be able to do with a completed capstone?](#lesson-39-part-3) · [Practice and answers](#lesson-39-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,7 +48,7 @@
 
 <a id="lesson-39-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 39 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 39 / Steps 1–3 · Mastery Assessments and Capstones</strong></p>
 
 <a id="lesson-39-step-1"></a>
 
@@ -86,6 +91,8 @@ Original course projects and their versioned synthetic fixtures.
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the capstone to demonstrate transfer to a fresh case. If the check fails, revisit the specific skill it exposed before increasing the project scope.
+
 Use a capstone to demonstrate independent reconstruction, explanation and transfer to an unfamiliar input.
 
 A capstone reader should be able to recreate a result, explain it and challenge it with a fresh request.
@@ -94,7 +101,7 @@ The fitted artifact stores preprocessing, classifier parameters, calibration and
 
 <a id="lesson-39-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 39 / Steps 4–5 · Mastery Assessments and Capstones</strong></p>
+<p class="lesson-band"><strong>Chapter 39 / Steps 4–5 · Work it out · Provide evidence that another learner can use to check a claimed result</strong></p>
 
 <a id="lesson-39-step-4"></a>
 
@@ -113,6 +120,10 @@ The raw file names its features. A stored numeric array instead relies on positi
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A screenshot of 33% omits which request was scored. Use this case to provide evidence that another learner can use to check a claimed result.
+
+**Worked reasoning.** Record the input fields, model version, command and returned value together.
+
 **Work it through on paper.** Supply the original request, frozen artifact, validation rules and response. The reviewer can replay the request, compare the probability and explain where the rounded screen value came from.
 
 **Manual calculation or check.** Verify the artifact digest, then load the median, scale, coefficients, calibration, cutoff and category order together. Score 1/email before and after reload. The experiment checks equality of the complete result.
@@ -129,7 +140,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-39-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 39 / Steps 6–7 · What should a new reader be able to do with a completed capstone?</strong></p>
+<p class="lesson-band"><strong>Chapter 39 / Steps 6–7 · Model and app · What should a new reader be able to do with a completed capstone?</strong></p>
 
 <a id="lesson-39-step-6"></a>
 
@@ -182,7 +193,9 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-39)
 
-**Continue.** [39.1 · Readiness and Spaced Review](01-readiness-and-spaced-review/README.md#readiness-and-spaced-review). Explain why equal input pairs yield equal scores and different observed outcomes. Revisit that distinction after a delay.
+**You’re ready to continue when you can provide evidence that another learner can use to check a claimed result** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [39.1 · Readiness and Spaced Review](01-readiness-and-spaced-review/README.md#readiness-and-spaced-review). There you will check whether you can apply a learned distinction after a delay.
 
 <!-- learning-navigation: start 39 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 2.5.1; role: section -->
 # Check stability against a reference
+
+**By the end of this unit, you can distinguish a tiny mathematical probability from the rounded or limiting value a computer reports.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.5 Numerical Computing](README.md#numerical-computing-recognize-finite-precision) → 2.5.1 Check Stability With a Reference Calculation
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.5 · Numerical computing: recognize finite precision](README.md#numerical-computing-recognize-finite-precision) → 2.5.1 · Check Stability With a Reference Calculation. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.5 · Numerical Computing](README.md#numerical-computing-recognize-finite-precision) introduces how to test whether rounding a score changes a threshold decision.
+
+**Before you start.** A computer stores finite approximations to many numbers. A displayed decimal can hide a difference in the stored value. [Revisit 2.1 · Linear Algebra](../01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check stability against a reference](#lesson-2-5-1-part-1) · [2. Work through the example](#lesson-2-5-1-part-2) · [3. Follow the prediction to the client](#lesson-2-5-1-part-3) · [Practice and answers](#lesson-2-5-1-practice)
+[1. Check stability against a reference](#lesson-2-5-1-part-1) · [2. Work it out · Distinguish a tiny mathematical probability from the rounded or limiting value a computer reports](#lesson-2-5-1-part-2) · [3. From the saved model to the browser](#lesson-2-5-1-part-3) · [Practice and answers](#lesson-2-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.5.1 / Steps 1–3 · Check stability against a reference</strong></p>
 
 <a id="lesson-2-5-1-step-1"></a>
 
@@ -53,11 +60,13 @@ The sigmoid function converts a real score z into a value between zero and one u
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small reference calculation to check rounding. Inspect actual field units as well when the discrepancy is much larger.
+
 Use a stable evaluation when model scores can vary widely. Compare simple reference points, expected bounds and monotonic order. Checking only one ordinary call will miss extreme-value failures.
 
 <a id="lesson-2-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.5.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.5.1 / Steps 4–5 · Work it out · Distinguish a tiny mathematical probability from the rounded or limiting value a computer reports</strong></p>
 
 <a id="lesson-2-5-1-step-4"></a>
 
@@ -75,6 +84,10 @@ The actual email score is moderate and its final calibrated probability is about
 <a id="lesson-2-5-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** As a logistic score becomes very negative, its probability approaches zero. Use this case to distinguish a tiny mathematical probability from the rounded or limiting value a computer reports.
+
+**Worked reasoning.** A finite score still corresponds mathematically to a positive probability even when numerical output displays zero.
 
 At z=0 the result is 1/(1+1)=0.5. For a negative z the service evaluates exp(z)/(1+exp(z)); the exponential is at most 1. For a nonnegative z it uses the usual form with exp(−z), also at most 1. The probes return 0.0, 0.5 and 1.0 at machine precision.
 
@@ -132,6 +145,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -139,9 +154,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 4 · <code>scores</code> | <code>[1000, 1001]</code> |
 | Terminal · final line | <code>4e+08 [0.0, 2.0]</code> |
 
+</details>
+
 <a id="lesson-2-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.5.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.5.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-5-1-step-6"></a>
 
@@ -169,6 +186,8 @@ Sending an invented raw score to the API would violate the schema. Run the inter
 
 <a id="quiz-2-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -186,7 +205,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [3 · Probability and statistics](../../03-probability-and-statistics/README.md#probability-and-statistics).
+**You’re ready to continue when you can distinguish a tiny mathematical probability from the rounded or limiting value a computer reports** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3 · Probability and Statistics](../../03-probability-and-statistics/README.md#probability-and-statistics). There you will distinguish a fraction observed in a few calls from a prediction for future calls.
 
 <!-- learning-navigation: start 2.5.1 bottom -->
 

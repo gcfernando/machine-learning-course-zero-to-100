@@ -1,5 +1,8 @@
 <!-- node-id: 14.2; role: topic -->
 # Take a step using the objective slope
+
+**By the end of this unit, you can calculate one gradient-descent update from a slope and a step size.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [14 Model Training and Optimization](../README.md#model-training-and-optimization) → 14.2 Optimization Algorithms
@@ -15,11 +18,15 @@
 
 **Before you begin.** [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [2.3.2 · Gradient steps and learning rates](../../02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [10.2.1 · Fit linear regression with a stable solver](../../10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md#fit-linear-regression-with-a-stable-solver)
 
+**Build on the parent lesson.** [14 · Model Training and Optimization](../README.md#model-training-and-optimization) introduces how to predict how moving a probability toward its observed answer changes training loss.
+
+**Before you start.** An update changes a model parameter. A loss quantifies prediction error. A gradient gives local directions of increase in that loss. [Revisit 2.3 · Optimization Foundations](../../02-mathematical-foundations/03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Take a step using the objective slope](#lesson-14-2-part-1) · [2. Take a step using the objective slope](#lesson-14-2-part-2) · [3. Which direction does a negative loss slope suggest for the next update?](#lesson-14-2-part-3) · [Practice and answers](#lesson-14-2-practice)
+[1. Take a step using the objective slope](#lesson-14-2-part-1) · [2. Work it out · Calculate one gradient-descent update from a slope and a step size](#lesson-14-2-part-2) · [3. Model and app · Which direction does a negative loss slope suggest for the next update?](#lesson-14-2-part-3) · [Practice and answers](#lesson-14-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,15 +51,15 @@
 
 <a id="lesson-14-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 14.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 14.2 / Steps 1–3 · Take a step using the objective slope</strong></p>
 
 <a id="lesson-14-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which direction does a negative loss slope suggest for the next update?
+Start at three with upward slope two. Which direction does a negative loss slope suggest for the next update?
 
-A slope tells which small change locally lowers error. In the worked program, start with <code>weight</code> at <code>0</code>. Follow that value to the result in step 5.
+A slope tells which small change locally lowers error.
 
 <a id="lesson-14-2-step-2"></a>
 
@@ -68,11 +75,13 @@ A parameter is a fitted value. A gradient gives the local objective slope for ea
 
 ## 3. When and where to use it
 
+**Choose the situation.** Tune settings on development data. A decrease in training loss alone is insufficient evidence of improvement on new calls.
+
 Use gradient descent when a local slope is available. Inspect both update direction and step magnitude.
 
 <a id="lesson-14-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 14.2 / Steps 4–5 · Take a step using the objective slope</strong></p>
+<p class="lesson-band"><strong>Topic 14.2 / Steps 4–5 · Work it out · Calculate one gradient-descent update from a slope and a step size</strong></p>
 
 <a id="lesson-14-2-step-4"></a>
 
@@ -103,6 +112,12 @@ Read each bar together with its category label and printed number. This picture 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Start at three with upward slope two. Use this case to calculate one gradient-descent update from a slope and a step size.
+
+**Worked reasoning.** A step size of 0.1 subtracts 0.2, giving 2.8. The direction is downhill for a sufficiently small step.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 14.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -111,6 +126,8 @@ Read each bar together with its category label and printed number. This picture 
 | Line 2 · <code>rate</code> | <code>0.1</code> |
 | Line 5 · <code>values</code> | <code>[0, 0.6]</code> |
 | Terminal · final line | <code>[0.0, 0.6]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -161,7 +178,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-14-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 14.2 / Steps 6–7 · Which direction does a negative loss slope suggest for the next update?</strong></p>
+<p class="lesson-band"><strong>Topic 14.2 / Steps 6–7 · Model and app · Which direction does a negative loss slope suggest for the next update?</strong></p>
 
 <a id="lesson-14-2-step-6"></a>
 
@@ -204,6 +221,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-14-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -239,7 +258,9 @@ You are ready when your result agrees and you can explain what was chosen from t
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-14-2)
 
-**Continue.** [14.2.1 · Compare full and sequential gradients](01-compare-full-and-sequential-gradients.md#compare-full-and-sequential-gradients). Full-batch and sequential updates read the same four labels but use different intermediate predictions. Record the order before comparing them.
+**You’re ready to continue when you can calculate one gradient-descent update from a slope and a step size** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [14.2.1 · Gradient Descent Variants](01-compare-full-and-sequential-gradients.md#compare-full-and-sequential-gradients). There you will explain why a sequence of small updates can differ from one batch update.
 
 <!-- learning-navigation: start 14.2 bottom -->
 

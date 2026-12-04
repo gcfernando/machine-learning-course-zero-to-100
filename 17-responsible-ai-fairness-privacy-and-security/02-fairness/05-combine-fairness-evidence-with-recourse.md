@@ -1,16 +1,23 @@
 <!-- node-id: 17.2.5; role: section -->
 # Combine fairness evidence with recourse
+
+**By the end of this unit, you can test whether a person can trace and challenge a specific decision.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [17 Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) → [17.2 Fairness and Bias](README.md#compare-harms-using-an-explicit-decision-policy) → 17.2.5 Audit Fairness and Document Recourse
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [17.2 · Fairness and Bias](README.md#compare-harms-using-an-explicit-decision-policy) introduces how to define the group, outcome and denominator before interpreting a fairness difference.
+
+**Before you start.** A selection rate divides selected people or cases by the eligible people or cases in a group. A true-positive rate uses only actual positives. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Combine fairness evidence with recourse](#lesson-17-2-5-part-1) · [2. Combine fairness evidence with recourse](#lesson-17-2-5-part-2) · [3. Which historical input could a customer correct but not change retroactively?](#lesson-17-2-5-part-3) · [Practice and answers](#lesson-17-2-5-practice)
+[1. Combine fairness evidence with recourse](#lesson-17-2-5-part-1) · [2. Work it out · Test whether a person can trace and challenge a specific decision](#lesson-17-2-5-part-2) · [3. Model and app · Which historical input could a customer correct but not change retroactively?](#lesson-17-2-5-part-3) · [Practice and answers](#lesson-17-2-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-17-2-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 17.2.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 17.2.5 / Steps 1–3 · Combine fairness evidence with recourse</strong></p>
 
 <a id="lesson-17-2-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can the person challenge the inputs and decision?
+Take one disputed event ID and try to recover the decision, reviewer and correction path. Can the person challenge the inputs and decision?
 
-A person cannot change a historical contact count after the fact. In the worked program, start with <code>audit</code> at <code>{&#x27;known&#x27;: 3, &#x27;pending&#x27;: 2, &#x27;unobserved&#x27;: 15}</code>. Follow that value to the result in step 5.
+A person cannot change a historical contact count after the fact.
 
 <a id="lesson-17-2-5-step-2"></a>
 
@@ -59,11 +66,13 @@ Selected-only labels can hide false negatives among people never offered a servi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Declare the group and the decision before comparing rates. Different denominators answer different fairness questions.
+
 Evaluate whether a person can obtain a meaningful correction as well as whether metrics differ between groups.
 
 <a id="lesson-17-2-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 17.2.5 / Steps 4–5 · Combine fairness evidence with recourse</strong></p>
+<p class="lesson-band"><strong>Section 17.2.5 / Steps 4–5 · Work it out · Test whether a person can trace and challenge a specific decision</strong></p>
 
 <a id="lesson-17-2-5-step-4"></a>
 
@@ -92,6 +101,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Take one disputed event ID and try to recover the decision, reviewer and correction path. Use this case to test whether a person can trace and challenge a specific decision.
+
+**Worked reasoning.** A visible review button alone does not demonstrate that the process works.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 17.2.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -99,6 +114,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 1 · <code>audit</code> | <code>{&#x27;known&#x27;: 3, &#x27;pending&#x27;: 2, &#x27;unobserved&#x27;: 15}</code> |
 | Line 3 · <code>case</code> | <code>{&#x27;input_correction&#x27;: &#x27;available&#x27;, &#x27;review_owner&#x27;: &#x27;human-review-team&#x27;}</code> |
 | Terminal · final line | <code>available True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-17-2-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 17.2.5 / Steps 6–7 · Which historical input could a customer correct but not change retroactively?</strong></p>
+<p class="lesson-band"><strong>Section 17.2.5 / Steps 6–7 · Model and app · Which historical input could a customer correct but not change retroactively?</strong></p>
 
 <a id="lesson-17-2-5-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-17-2-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-17-2-5)
 
-**Continue.** [17.3 · State the privacy mechanism and threat model](../03-privacy/README.md#state-the-privacy-mechanism-and-threat-model). A customer ID is needed to keep training groups disjoint. Excluding it from the request limits disclosure but does not prove anonymity.
+**You’re ready to continue when you can test whether a person can trace and challenge a specific decision** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [17.3 · Privacy](../03-privacy/README.md#state-the-privacy-mechanism-and-threat-model). There you will identify what must be accounted for across repeated releases of protected statistics.
 
 <!-- learning-navigation: start 17.2.5 bottom -->
 

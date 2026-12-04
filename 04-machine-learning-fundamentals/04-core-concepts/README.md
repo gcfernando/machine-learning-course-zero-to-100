@@ -1,5 +1,8 @@
 <!-- node-id: 4.4; role: topic -->
 # Separate choosing a model from checking it
+
+**By the end of this unit, you can assign distinct roles to the data used to choose and to judge a model.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [4 Machine Learning Fundamentals](../README.md#machine-learning-fundamentals) → 4.4 Core Concepts of Learning
@@ -16,11 +19,15 @@
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule) · [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals)
 
+**Build on the parent lesson.** [4 · Machine Learning Fundamentals](../README.md#machine-learning-fundamentals) introduces how to compare a learned prediction rule against a simple baseline on fresh calls.
+
+**Before you start.** A feature is information available when predicting. A target is the answer the learner will later compare with the prediction. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Separate choosing a model from checking it](#lesson-4-4-part-1) · [2. Separate choosing a model from checking it](#lesson-4-4-part-2) · [3. Which group may choose the action cutoff?](#lesson-4-4-part-3) · [Practice and answers](#lesson-4-4-practice)
+[1. Separate choosing a model from checking it](#lesson-4-4-part-1) · [2. Work it out · Assign distinct roles to the data used to choose and to judge a model](#lesson-4-4-part-2) · [3. Model and app · Which group may choose the action cutoff?](#lesson-4-4-part-3) · [Practice and answers](#lesson-4-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,15 +52,15 @@
 
 <a id="lesson-4-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 4.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 4.4 / Steps 1–3 · Separate choosing a model from checking it</strong></p>
 
 <a id="lesson-4-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What evidence belongs in a model choice?
+If you choose whichever rule wins on a set of calls, its winning score helped make your choice. What evidence belongs in a model choice?
 
-Assign different jobs to training, calibration, policy selection and final checking before comparing candidates. In the worked program, start with <code>training</code> at <code>[2, 4, 6]</code>. Follow that value to the result in step 5.
+Assign different jobs to training, calibration, policy selection and final checking before comparing candidates.
 
 <a id="lesson-4-4-step-2"></a>
 
@@ -73,11 +80,13 @@ The candidate family is small and easy to explain. It may underfit real variatio
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use learned rules when past examples can inform future cases. Use a written rule directly for a fixed requirement such as rejecting negative counts.
+
 Separate candidate selection from evaluation whenever you compare alternatives. The data used to choose the winner are development data.
 
 <a id="lesson-4-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 4.4 / Steps 4–5 · Separate choosing a model from checking it</strong></p>
+<p class="lesson-band"><strong>Topic 4.4 / Steps 4–5 · Work it out · Assign distinct roles to the data used to choose and to judge a model</strong></p>
 
 <a id="lesson-4-4-step-4"></a>
 
@@ -103,6 +112,12 @@ Two events share one customer. The first call from the next cohort comes later a
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If you choose whichever rule wins on a set of calls, its winning score helped make your choice. Use this case to assign distinct roles to the data used to choose and to judge a model.
+
+**Worked reasoning.** Reserve a fresh group for the final check.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 4.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -110,6 +125,8 @@ Two events share one customer. The first call from the next cohort comes later a
 | Line 1 · <code>training</code> | <code>[2, 4, 6]</code> |
 | Line 5 · <code>chosen</code> | <code>4</code> |
 | Terminal · final line | <code>1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -163,7 +180,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-4-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 4.4 / Steps 6–7 · Which group may choose the action cutoff?</strong></p>
+<p class="lesson-band"><strong>Topic 4.4 / Steps 6–7 · Model and app · Which group may choose the action cutoff?</strong></p>
 
 <a id="lesson-4-4-step-6"></a>
 
@@ -206,6 +223,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-4-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -243,7 +262,9 @@ Write one row of the calculation on paper first. Identify its unit, output contr
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-4-4)
 
-**Continue.** [4.4.1 · Name inputs, labels and the candidate family](01-formal-setup.md#name-inputs-labels-and-the-candidate-family). Write down a feature, target and candidate family before choosing a library.
+**You’re ready to continue when you can assign distinct roles to the data used to choose and to judge a model** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [4.4.1 · Formal Setup](01-formal-setup.md#name-inputs-labels-and-the-candidate-family). There you will identify the input, target and family of rules in one prediction problem.
 
 <!-- learning-navigation: start 4.4 bottom -->
 

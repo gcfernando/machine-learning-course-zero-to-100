@@ -1,16 +1,23 @@
 <!-- node-id: 9.3.3; role: section -->
 # Keep candidate selection inside nested validation
+
+**By the end of this unit, you can keep an outer validation group independent of inner model selection.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → [9.3 Cross-Validation](README.md#rotate-development-folds-while-preserving-the-contract) → 9.3.3 Nested Cross-Validation
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9.3 · Cross-Validation](README.md#rotate-development-folds-while-preserving-the-contract) introduces how to trace which customers are fitted and which are held out in one validation round.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Keep candidate selection inside nested validation](#lesson-9-3-3-part-1) · [2. Keep candidate selection inside nested validation](#lesson-9-3-3-part-2) · [3. Is the lowest of the nine displayed development scores an unbiased final score for the selected method?](#lesson-9-3-3-part-3) · [Practice and answers](#lesson-9-3-3-practice)
+[1. Keep candidate selection inside nested validation](#lesson-9-3-3-part-1) · [2. Work it out · Keep an outer validation group independent of inner model selection](#lesson-9-3-3-part-2) · [3. Model and app · Is the lowest of the nine displayed development scores an unbiased final score for the selected method?](#lesson-9-3-3-part-3) · [Practice and answers](#lesson-9-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-9-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 9.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 9.3.3 / Steps 1–3 · Keep candidate selection inside nested validation</strong></p>
 
 <a id="lesson-9-3-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can you use the same validation score to pick and judge a setting?
+Put one group of customers in a sealed envelope. Can you use the same validation score to pick and judge a setting?
 
-Nested validation separates choosing a candidate from estimating the quality of that choice. In the worked program, start with <code>ids</code> at <code>[0, 1, 2, 3, 4, 5, 6, 7]</code>. Follow that value to the result in step 5.
+Nested validation separates choosing a candidate from estimating the quality of that choice.
 
 <a id="lesson-9-3-3-step-2"></a>
 
@@ -59,11 +66,13 @@ The outer scores estimate the whole selection procedure at that training size, n
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Use an inner loop for tuning when an outer loop is intended to estimate selection-procedure performance.
 
 <a id="lesson-9-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 9.3.3 / Steps 4–5 · Keep candidate selection inside nested validation</strong></p>
+<p class="lesson-band"><strong>Section 9.3.3 / Steps 4–5 · Work it out · Keep an outer validation group independent of inner model selection</strong></p>
 
 <a id="lesson-9-3-3-step-4"></a>
 
@@ -94,12 +103,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Put one group of customers in a sealed envelope. Use this case to keep an outer validation group independent of inner model selection.
+
+**Worked reasoning.** Select the penalty using only customers outside the envelope. Open it after the selection decision.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>ids</code> | <code>[0, 1, 2, 3, 4, 5, 6, 7]</code> |
 | Terminal · final line | <code>inner [0, 1] [2, 3]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -153,7 +170,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 9.3.3 / Steps 6–7 · Is the lowest of the nine displayed development scores an unbiased final score for the selected method?</strong></p>
+<p class="lesson-band"><strong>Section 9.3.3 / Steps 6–7 · Model and app · Is the lowest of the nine displayed development scores an unbiased final score for the selected method?</strong></p>
 
 <a id="lesson-9-3-3-step-6"></a>
 
@@ -196,6 +213,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -225,7 +244,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-3-3)
 
-**Continue.** [9.3.4 · Choose the partition for your deployment claim](04-choose-the-partition-for-your-deployment-claim.md#choose-the-partition-for-your-deployment-claim). State whether an evaluation estimates generalization across time, people, or both.
+**You’re ready to continue when you can keep an outer validation group independent of inner model selection** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.3.4 · Choose Grouped, Temporal or Spatial Validation](04-choose-the-partition-for-your-deployment-claim.md#choose-the-partition-for-your-deployment-claim). There you will match a grouped or temporal validation design to an intended deployment claim.
 
 <!-- learning-navigation: start 9.3.3 bottom -->
 

@@ -1,5 +1,8 @@
 <!-- node-id: 1.1.2; role: section -->
 # Make repeated numerical work measurable
+
+**By the end of this unit, you can predict the result of a numerical operation and name the work a timing comparison should include.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.1 Python for Machine Learning](README.md#python-for-machine-learning) → 1.1.2 Writing Efficient Numerical Code
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.1 · Python for Machine Learning](README.md#python-for-machine-learning) introduces how to trace a running total through a list of call outcomes.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Make repeated numerical work measurable](#lesson-1-1-2-part-1) · [2. Work through the example](#lesson-1-1-2-part-2) · [3. Follow the prediction to the client](#lesson-1-1-2-part-3) · [Practice and answers](#lesson-1-1-2-practice)
+[1. Make repeated numerical work measurable](#lesson-1-1-2-part-1) · [2. Work it out · Predict the result of a numerical operation and name the work a timing comparison should include](#lesson-1-1-2-part-2) · [3. From the saved model to the browser](#lesson-1-1-2-part-3) · [Practice and answers](#lesson-1-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.1.2 / Steps 1–3 · Make repeated numerical work measurable</strong></p>
 
 <a id="lesson-1-1-2-step-1"></a>
 
@@ -55,11 +62,13 @@ Numerical efficiency concerns time and memory for a specified calculation. A vec
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 For four outcomes use the clearest correct calculation. For many repeated calculations, time representative data and include conversion if the real workflow pays for it. Multiple workers can spend more time coordinating than computing on a tiny input.
 
 <a id="lesson-1-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.1.2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.1.2 / Steps 4–5 · Work it out · Predict the result of a numerical operation and name the work a timing comparison should include</strong></p>
 
 <a id="lesson-1-1-2-step-4"></a>
 
@@ -77,6 +86,10 @@ The values are just four small integer outcomes. Timing two methods on different
 <a id="lesson-1-1-2-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** What if a new call contributes the outcome zero?
+
+**Worked reasoning.** Its addition leaves the sum unchanged, although reading and storing another value still takes work.
 
 First add 1 + 0 + 0 + 1 = 2. The script constructs an integer array once, checks that both implementations give 2, and times 1,000 reductions three times. It reports the smallest time for each on your machine, in seconds. Treat it as a warm-input measurement. Changing array size can change the ranking.
 
@@ -145,15 +158,19 @@ profile captured True
 
 `astype` converts the displayed values to integers. `nbytes` counts the array buffer. Contiguous means neighboring elements are stored together in this row. cProfile records calls and time by function. Run `python -m cProfile -s cumulative` followed by the script path to see its report. For line timing, open the example and add `from line_profiler import LineProfiler`. Replace the cProfile construction by `profiler = LineProfiler(double)`, call `profiler.runcall(double, 4)`, and use `profiler.print_stats()` to inspect calls by source line. See the [verified profiler example](examples/line_profile.py). Timing depends on the machine. Use repeated timeit measurements for a speed comparison. Thread workers can overlap waiting or compiled work that releases Python's interpreter lock. For CPU Python code, use joblib's process backend or multiprocessing with a main guard. Processes have separate memory and startup overhead. A shorter tiny job may become slower after parallelization. Compare measured time, memory and identical results before choosing.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.1.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · final line | <code>[2, 4, 6, 8]</code> |
 
+</details>
+
 <a id="lesson-1-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.1.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.1.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-1-2-step-6"></a>
 
@@ -181,6 +198,8 @@ The browser does no training-time aggregation. An identical payload must produce
 
 <a id="quiz-1-1-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -199,7 +218,9 @@ You are ready when your changed program runs and you can explain its result. If 
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [locate the first operation that fails](03-trace-debug-test.md#trace-debug-and-test-a-python-program).
+**You’re ready to continue when you can predict the result of a numerical operation and name the work a timing comparison should include** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.1.3 · Trace, Debug and Test a Python Program](03-trace-debug-test.md#trace-debug-and-test-a-python-program). There you will design one passing and one failing test for a call input.
 
 <!-- learning-navigation: start 1.1.2 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 33.2.1; role: section -->
 # Read a graph and evaluate a function
+
+**By the end of this unit, you can read which plotted inputs reach a chosen horizontal level.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.2 Algebra, Functions and Graphs](README.md#use-a-rule-with-a-changing-input) → 33.2.1 Read a Graph and Evaluate a Function
 
 **Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → [33.2 · Use a rule with a changing input](README.md#use-a-rule-with-a-changing-input) → 33.2.1 · Read a Graph and Evaluate a Function. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [33.2 · Algebra, Functions and Graphs](README.md#use-a-rule-with-a-changing-input) introduces how to read a plotted estimate together with the inputs that produced it.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read a graph and evaluate a function](#lesson-33-2-1-part-1) · [2. Work through the example](#lesson-33-2-1-part-2) · [3. Follow the prediction to the client](#lesson-33-2-1-part-3) · [Practice and answers](#lesson-33-2-1-practice)
+[1. Read a graph and evaluate a function](#lesson-33-2-1-part-1) · [2. Work it out · Read which plotted inputs reach a chosen horizontal level](#lesson-33-2-1-part-2) · [3. From the saved model to the browser](#lesson-33-2-1-part-3) · [Practice and answers](#lesson-33-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-33-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 33.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 33.2.1 / Steps 1–3 · Read a graph and evaluate a function</strong></p>
 
 <a id="lesson-33-2-1-step-1"></a>
 
@@ -53,11 +60,13 @@ A graph places input values along one axis and outputs along another. A horizont
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use discrete marks for whole-number contact counts. A connecting curve might invite a reader to submit half a contact. Use an exact response instead of a rounded mark for a decision very close to a threshold.
 
 <a id="lesson-33-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 33.2.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 33.2.1 / Steps 4–5 · Work it out · Read which plotted inputs reach a chosen horizontal level</strong></p>
 
 <a id="lesson-33-2-1-step-4"></a>
 
@@ -79,6 +88,10 @@ These four marks are model outputs for constructed requests. Counts 0 and 1 reac
 <a id="lesson-33-2-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Draw a horizontal line through a selected percentage. Use this case to read which plotted inputs reach a chosen horizontal level.
+
+**Worked reasoning.** Points on or above it qualify in your paper comparison. Drawing a line does not change the app’s actual policy.
 
 Read left to right at counts 0, 1, 2, 3. The first two marks, 34.84% and 33.00%, lie above 32%. The other two lie below. The program uses the full-precision values for its comparison.
 
@@ -139,6 +152,8 @@ False
 
 A `for` loop repeats the indented lines once for each value in the square-bracketed list. The two names given to print are displayed on the same line. Read each line as parcel count followed by minutes. The last two lines check two claims. True confirms that two parcels give seven minutes. False shows that three parcels exceed eight minutes. If every row has the same time, check that the calculation is indented inside the loop. Try changing the slot from 8 to 9. The final comparison becomes True.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.2.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -146,9 +161,11 @@ A `for` loop repeats the indented lines once for each value in the square-bracke
 | Terminal · first line | <code>0 3</code> |
 | Terminal · final line | <code>False</code> |
 
+</details>
+
 <a id="lesson-33-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 33.2.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 33.2.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-2-1-step-6"></a>
 
@@ -176,6 +193,8 @@ For count 2 and phone the estimate lies below the chart’s 32% line, yet the ap
 
 <a id="quiz-33-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -194,7 +213,9 @@ The output at zero gives setup time. Check each permitted count against seven.
 
 [Research record](../../docs/math-language-sources.md)
 
-Continue to [33.3 · Read a compact calculation](../03-notation-and-language/README.md#read-a-compact-calculation).
+**You’re ready to continue when you can read which plotted inputs reach a chosen horizontal level** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.3 · Notation and Mathematical Language](../03-notation-and-language/README.md#read-a-compact-calculation). There you will expand a compact sum into the individual outcomes it counts.
 
 <!-- learning-navigation: start 33.2.1 bottom -->
 

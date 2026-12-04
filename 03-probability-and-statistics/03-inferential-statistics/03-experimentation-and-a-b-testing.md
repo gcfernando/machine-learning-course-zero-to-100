@@ -1,14 +1,21 @@
 <!-- node-id: 3.3.3; role: section -->
 # Measure benefit and a guardrail
+
+**By the end of this unit, you can specify both a benefit and a possible harm before comparing two contact policies.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [3 Probability and Statistics](../README.md#probability-and-statistics) → [3.3 Inferential Statistics](README.md#infer-from-a-sample) → 3.3.3 Experimentation and A/B Testing
+
+**Build on the parent lesson.** [3.3 · Inferential Statistics](README.md#infer-from-a-sample) introduces how to explain what uncertainty remains when a population rate is estimated from a sample.
+
+**Before you start.** An estimate uses a sample to describe an unknown quantity. It would often change if you drew a new sample. [Revisit 3.1 · Probability Theory](../01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Measure benefit and a guardrail](#lesson-3-3-3-part-1) · [2. Measure benefit and a guardrail](#lesson-3-3-3-part-2) · [3. Which guardrail would expose a policy that contacts everyone?](#lesson-3-3-3-part-3) · [Practice and answers](#lesson-3-3-3-practice)
+[1. Measure benefit and a guardrail](#lesson-3-3-3-part-1) · [2. Work it out · Specify both a benefit and a possible harm before comparing two contact policies](#lesson-3-3-3-part-2) · [3. Model and app · Which guardrail would expose a policy that contacts everyone?](#lesson-3-3-3-part-3) · [Practice and answers](#lesson-3-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,7 +40,7 @@
 
 <a id="lesson-3-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 3.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 3.3.3 / Steps 1–3 · Measure benefit and a guardrail</strong></p>
 
 <a id="lesson-3-3-3-step-1"></a>
 
@@ -55,11 +62,13 @@ Suppose 100 customers are assigned to each version of a checkout page. Thirty fi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sampling argument for uncertainty. If a group had no chance to enter the data, collecting representative records may matter more than a narrower interval.
+
 Choose a primary benefit and a guardrail before a trial. One favorable outcome cannot identify a harmful side effect in another measure.
 
 <a id="lesson-3-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 3.3.3 / Steps 4–5 · Measure benefit and a guardrail</strong></p>
+<p class="lesson-band"><strong>Section 3.3.3 / Steps 4–5 · Work it out · Specify both a benefit and a possible harm before comparing two contact policies</strong></p>
 
 <a id="lesson-3-3-3-step-4"></a>
 
@@ -79,12 +88,20 @@ These are later evaluation opportunities. A contact recommendation can be follow
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose one policy raises subscriptions while doubling unwanted calls. Use this case to specify both a benefit and a possible harm before comparing two contact policies.
+
+**Worked reasoning.** Counting only subscriptions would hide the second change. Define a unit and a denominator for each measure.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 3.3.3.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>completion 5 percentage points</code> |
 | Terminal · final line | <code>complaints 4 percentage points</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -122,7 +139,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-3-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 3.3.3 / Steps 6–7 · Which guardrail would expose a policy that contacts everyone?</strong></p>
+<p class="lesson-band"><strong>Section 3.3.3 / Steps 6–7 · Model and app · Which guardrail would expose a policy that contacts everyone?</strong></p>
 
 <a id="lesson-3-3-3-step-6"></a>
 
@@ -165,6 +182,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-3-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -196,7 +215,9 @@ Continue when you can identify the population or comparison and explain the resu
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-3-3-3)
 
-**Continue.** [3.3.4 · Check what interval coverage means](04-sampling-distributions-intervals-and-resampling.md#check-what-interval-coverage-means). Check nominal interval coverage by repeating the entire sampling procedure in a known simulation.
+**You’re ready to continue when you can specify both a benefit and a possible harm before comparing two contact policies** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [3.3.4 · Sampling Distributions, Intervals and Resampling](04-sampling-distributions-intervals-and-resampling.md#check-what-interval-coverage-means). There you will check an interval procedure by counting how often it covers a known value.
 
 <!-- learning-navigation: start 3.3.3 bottom -->
 

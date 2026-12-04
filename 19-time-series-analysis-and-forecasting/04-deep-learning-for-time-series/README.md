@@ -1,14 +1,21 @@
 <!-- node-id: 19.4; role: topic -->
 # Deep Learning for Time Series
+
+**By the end of this unit, you can create neural forecasting windows without sharing future observations across the split.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [19 Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) → 19.4 Deep Learning for Time Series
+
+**Build on the parent lesson.** [19 · Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) introduces how to choose a time axis that matches what a forecast is meant to predict.
+
+**Before you start.** A forecast origin is the time when a prediction is made. Its horizon is how far ahead the answer lies. [Revisit 9.3.2 · Structure-Aware Methods](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Deep Learning for Time Series](#lesson-19-4-part-1) · [2. Deep Learning for Time Series](#lesson-19-4-part-2) · [3. What limits a deep sequence model fitted separately to these customers?](#lesson-19-4-part-3) · [Practice and answers](#lesson-19-4-practice)
+[1. Deep Learning for Time Series](#lesson-19-4-part-1) · [2. Work it out · Create neural forecasting windows without sharing future observations across the split](#lesson-19-4-part-2) · [3. Model and app · What limits a deep sequence model fitted separately to these customers?](#lesson-19-4-part-3) · [Practice and answers](#lesson-19-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-19-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 19.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 19.4 / Steps 1–3 · Deep Learning for Time Series</strong></p>
 
 <a id="lesson-19-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What history can a causal convolution read?
+Two consecutive windows can share nearly every observation. What history can a causal convolution read?
 
-A sequence network needs ordered, sufficiently long histories. In the worked program, start with <code>last_three</code> at <code>[2, 4, 8]</code>. Follow that value to the result in step 5.
+A sequence network needs ordered, sufficiently long histories.
 
 <a id="lesson-19-4-step-2"></a>
 
@@ -55,11 +62,13 @@ One causal filter gives the current reading weight one half, the previous readin
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use time order to test a forecast. A later report may be useful for evaluation while still being unavailable at the original forecast time.
+
 Use sequence models when ordering matters and enough independent temporal evidence exists for evaluation.
 
 <a id="lesson-19-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 19.4 / Steps 4–5 · Deep Learning for Time Series</strong></p>
+<p class="lesson-band"><strong>Topic 19.4 / Steps 4–5 · Work it out · Create neural forecasting windows without sharing future observations across the split</strong></p>
 
 <a id="lesson-19-4-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. The latest time gets the largest weight i
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two consecutive windows can share nearly every observation. Use this case to create neural forecasting windows without sharing future observations across the split.
+
+**Worked reasoning.** Split by the evaluation date and inspect window endpoints before allowing them into fitting.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 19.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. The latest time gets the largest weight i
 | Line 2 · <code>a</code> | <code>2</code> |
 | Line 2 · <code>c</code> | <code>8</code> |
 | Terminal · final line | <code>5.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-19-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 19.4 / Steps 6–7 · What limits a deep sequence model fitted separately to these customers?</strong></p>
+<p class="lesson-band"><strong>Topic 19.4 / Steps 6–7 · Model and app · What limits a deep sequence model fitted separately to these customers?</strong></p>
 
 <a id="lesson-19-4-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-19-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -203,7 +222,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-19-4)
 
-**Continue.** [19.5 · Evaluation for Time Series](../05-evaluation-for-time-series/README.md#evaluation-for-time-series). Compare forecasts at equal horizons. A short-horizon training result is a different question from performance on later customer groups.
+**You’re ready to continue when you can create neural forecasting windows without sharing future observations across the split** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19.5 · Evaluation for Time Series](../05-evaluation-for-time-series/README.md#evaluation-for-time-series). There you will compare forecast errors at a common horizon and set of origins.
 
 <!-- learning-navigation: start 19.4 bottom -->
 

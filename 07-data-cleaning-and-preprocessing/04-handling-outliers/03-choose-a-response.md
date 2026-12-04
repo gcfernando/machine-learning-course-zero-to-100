@@ -1,16 +1,23 @@
 <!-- node-id: 7.4.3; role: section -->
 # Choose a robust response to an extreme value
+
+**By the end of this unit, you can compare how a correction to one extreme value affects different centers.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.4 Handling Outliers](README.md#handling-outliers) → 7.4.3 Choose a Robust Response to an Extreme Value
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [7.4 · Handling Outliers](README.md#handling-outliers) introduces how to investigate an extreme measurement before choosing a response.
+
+**Before you start.** An unusual value is far from many others. An invalid value breaks a rule about what can happen. The two judgments use different evidence. [Revisit 6.3 · Univariate Analysis](../../06-exploratory-data-analysis-eda/03-univariate-analysis/README.md#inspect-one-distribution-at-a-time).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Choose a robust response to an extreme value](#lesson-7-4-3-part-1) · [2. Choose a robust response to an extreme value](#lesson-7-4-3-part-2) · [3. Why can one very large observed count move a mean more than a median?](#lesson-7-4-3-part-3) · [Practice and answers](#lesson-7-4-3-practice)
+[1. Choose a robust response to an extreme value](#lesson-7-4-3-part-1) · [2. Work it out · Compare how a correction to one extreme value affects different centers](#lesson-7-4-3-part-2) · [3. Model and app · Why can one very large observed count move a mean more than a median?](#lesson-7-4-3-part-3) · [Practice and answers](#lesson-7-4-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-7-4-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.4.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.4.3 / Steps 1–3 · Choose a robust response to an extreme value</strong></p>
 
 <a id="lesson-7-4-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How does 40 change a typical reading?
+For 1, 2 and 12 the mean is 5 and the median is 2. How does 40 change a typical reading?
 
-Compare a robust replacement with a mean on training data before changing the approved artifact. In the worked program, start with <code>readings</code> at <code>[10, 12, 14, 16, 18, 40]</code>. Follow that value to the result in step 5.
+Compare a robust replacement with a mean on training data before changing the approved artifact.
 
 <a id="lesson-7-4-3-step-2"></a>
 
@@ -57,11 +64,13 @@ Add 10, 12, 14, 16, 18 and 40 to get 110. Share across six readings to get about
 
 ## 3. When and where to use it
 
+**Choose the situation.** Flag an unusual value for source review. Change its stored measurement only when the evidence justifies the change.
+
 Prefer a robust summary when a few large valid values dominate the center or spread. Document changes to the meaning of the feature.
 
 <a id="lesson-7-4-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.4.3 / Steps 4–5 · Choose a robust response to an extreme value</strong></p>
+<p class="lesson-band"><strong>Section 7.4.3 / Steps 4–5 · Work it out · Compare how a correction to one extreme value affects different centers</strong></p>
 
 <a id="lesson-7-4-3-step-4"></a>
 
@@ -91,12 +100,20 @@ Look first at the marks from 10 to 18, then follow the empty gap to 40. Each dot
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For 1, 2 and 12 the mean is 5 and the median is 2. Use this case to compare how a correction to one extreme value affects different centers.
+
+**Worked reasoning.** Replace 12 by 3. The mean becomes 2 while the median stays 2.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.4.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>readings</code> | <code>[10, 12, 14, 16, 18, 40]</code> |
 | Terminal · final line | <code>15.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -186,7 +203,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-4-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.4.3 / Steps 6–7 · Why can one very large observed count move a mean more than a median?</strong></p>
+<p class="lesson-band"><strong>Section 7.4.3 / Steps 6–7 · Model and app · Why can one very large observed count move a mean more than a median?</strong></p>
 
 <a id="lesson-7-4-3-step-6"></a>
 
@@ -229,6 +246,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-7.4.3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -258,7 +277,9 @@ Sort first and locate the third reading.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-4-3)
 
-**Continue.** [7.5 · Give each field a contract](../05-cleaning-specific-data-types/README.md#give-each-field-a-contract). Specify the name, type, unit and time of availability for each field that crosses the app boundary.
+**You’re ready to continue when you can compare how a correction to one extreme value affects different centers** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.5 · Cleaning Specific Data Types](../05-cleaning-specific-data-types/README.md#give-each-field-a-contract). There you will write a validation rule appropriate to a field’s data type.
 
 <!-- learning-navigation: start 7.4.3 bottom -->
 

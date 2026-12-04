@@ -1,16 +1,23 @@
 <!-- node-id: 2.3.2; role: section -->
 # Gradient steps and learning rates
+
+**By the end of this unit, you can apply one gradient update and check that it moves toward a lower loss.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.3 Optimization Foundations](README.md#optimization-choose-a-setting-by-a-declared-objective) → 2.3.2 Gradient-Based Methods
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.3 · Optimization: choose a setting by a declared objective](README.md#optimization-choose-a-setting-by-a-declared-objective) → 2.3.2 · Gradient-Based Methods. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.3 · Optimization Foundations](README.md#optimization-choose-a-setting-by-a-declared-objective) introduces how to choose a guess by comparing its training loss with another candidate’s.
+
+**Before you start.** A loss is a numerical measure of error. Optimization searches the allowed choices for a smaller loss. [Revisit 2.2 · Calculus](../02-calculus/README.md#calculus-measure-how-a-small-change-matters).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Gradient steps and learning rates](#lesson-2-3-2-part-1) · [2. Work through the example](#lesson-2-3-2-part-2) · [3. Follow the prediction to the client](#lesson-2-3-2-part-3) · [Practice and answers](#lesson-2-3-2-practice)
+[1. Gradient steps and learning rates](#lesson-2-3-2-part-1) · [2. Work it out · Apply one gradient update and check that it moves toward a lower loss](#lesson-2-3-2-part-2) · [3. From the saved model to the browser](#lesson-2-3-2-part-3) · [Practice and answers](#lesson-2-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.3.2 / Steps 1–3 · Gradient steps and learning rates</strong></p>
 
 <a id="lesson-2-3-2-step-1"></a>
 
@@ -53,11 +60,13 @@ Gradient descent subtracts a positive multiple of the slope from the current set
 
 ## 3. When and where to use it
 
+**Choose the situation.** Compare feasible choices using the same loss. A mathematical minimum cannot override a real constraint on an action.
+
 Use repeated updates when a direct solution is impractical. Here the direct mean gives the answer and lets us check the update. A large learning rate or an unconstrained update can leave the permissible interval.
 
 <a id="lesson-2-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.3.2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.3.2 / Steps 4–5 · Work it out · Apply one gradient update and check that it moves toward a lower loss</strong></p>
 
 <a id="lesson-2-3-2-step-4"></a>
 
@@ -79,6 +88,10 @@ The curve evaluates constant guesses on these four observed outcomes. The square
 <a id="lesson-2-3-2-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Suppose the slope is −0.4 and the step size is 0.1. Use this case to apply one gradient update and check that it moves toward a lower loss.
+
+**Worked reasoning.** Subtract their product from the current guess. Subtracting −0.04 raises the guess by 0.04.
 
 Choose a learning rate of 0.25. Calculate q_new = 0.25 − 0.25 × (−0.5) = 0.375. Substituting it into the loss gives 0.265625. This improvement is measured on the four teaching calls only.
 
@@ -127,6 +140,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -136,9 +151,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 6 · <code>newton</code> | <code>3</code> |
 | Terminal · final line | <code>Newton 3.0</code> |
 
+</details>
+
 <a id="lesson-2-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.3.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.3.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-3-2-step-6"></a>
 
@@ -166,6 +183,8 @@ Two identical browser requests do not cause two training steps. The saved model 
 
 <a id="quiz-2-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -183,7 +202,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [2.3.3 · Constraints and multipliers](03-constraints-and-multipliers.md#constraints-and-multipliers).
+**You’re ready to continue when you can apply one gradient update and check that it moves toward a lower loss** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.3.3 · Constrained Optimization](03-constraints-and-multipliers.md#constraints-and-multipliers). There you will locate an optimum when a bound restricts the allowed answer.
 
 <!-- learning-navigation: start 2.3.2 bottom -->
 

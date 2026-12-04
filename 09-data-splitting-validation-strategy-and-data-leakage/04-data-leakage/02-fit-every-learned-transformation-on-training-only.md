@@ -1,16 +1,23 @@
 <!-- node-id: 9.4.2; role: section -->
 # Fit every learned transformation on training only
+
+**By the end of this unit, you can verify that later records cannot change the preprocessing learned earlier.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → [9.4 Data Leakage](README.md#recognize-an-unfair-look-at-the-answer) → 9.4.2 Prevention
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9.4 · Data Leakage](README.md#recognize-an-unfair-look-at-the-answer) introduces how to trace a suspiciously accurate input back to when and how it was created.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Fit every learned transformation on training only](#lesson-9-4-2-part-1) · [2. Fit every learned transformation on training only](#lesson-9-4-2-part-2) · [3. What would a median calculated from the final cohort reveal during model training?](#lesson-9-4-2-part-3) · [Practice and answers](#lesson-9-4-2-practice)
+[1. Fit every learned transformation on training only](#lesson-9-4-2-part-1) · [2. Work it out · Verify that later records cannot change the preprocessing learned earlier](#lesson-9-4-2-part-2) · [3. Model and app · What would a median calculated from the final cohort reveal during model training?](#lesson-9-4-2-part-3) · [Practice and answers](#lesson-9-4-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-9-4-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 9.4.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 9.4.2 / Steps 1–3 · Fit every learned transformation on training only</strong></p>
 
 <a id="lesson-9-4-2-step-1"></a>
 
@@ -59,11 +66,13 @@ Apply the same discipline to scaling, encoders, feature selection, resampling an
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Fit every learned transformation on training rows and apply it unchanged to validation.
 
 <a id="lesson-9-4-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 9.4.2 / Steps 4–5 · Fit every learned transformation on training only</strong></p>
+<p class="lesson-band"><strong>Section 9.4.2 / Steps 4–5 · Work it out · Verify that later records cannot change the preprocessing learned earlier</strong></p>
 
 <a id="lesson-9-4-2-step-4"></a>
 
@@ -93,12 +102,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Replace a final-test count with a very large number on paper. Use this case to verify that later records cannot change the preprocessing learned earlier.
+
+**Worked reasoning.** If that changes your training median, the final row entered the fit and must be removed from it.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.4.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>training median [3.0]</code> |
 | Terminal · final line | <code>INVALID all-data median [4.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -153,7 +170,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-4-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 9.4.2 / Steps 6–7 · What would a median calculated from the final cohort reveal during model training?</strong></p>
+<p class="lesson-band"><strong>Section 9.4.2 / Steps 6–7 · Model and app · What would a median calculated from the final cohort reveal during model training?</strong></p>
 
 <a id="lesson-9-4-2-step-6"></a>
 
@@ -196,6 +213,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-4-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -225,7 +244,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-4-2)
 
-**Continue.** [9.4.3 · Reserve calibration, policy and final cohorts](03-reserve-calibration-policy-and-final-cohorts.md#reserve-calibration-policy-and-final-cohorts). Reserve separate data for probability calibration, decision policy and final evaluation.
+**You’re ready to continue when you can verify that later records cannot change the preprocessing learned earlier** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.4.3 · Allocate Data for Selection and Final Evaluation](03-reserve-calibration-policy-and-final-cohorts.md#reserve-calibration-policy-and-final-cohorts). There you will separate choosing a probability mapping from choosing an action threshold.
 
 <!-- learning-navigation: start 9.4.2 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 12.1.2; role: section -->
 # Inspect how a hierarchy joins nearby groups
+
+**By the end of this unit, you can identify the first merge in a simple hierarchical clustering.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.1 Clustering](README.md#look-for-groups-without-outcome-labels) → 12.1.2 Hierarchical Clustering
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.1 · Clustering](README.md#look-for-groups-without-outcome-labels) introduces how to group observations using chosen inputs and explain what the grouping means.
+
+**Before you start.** Unsupervised methods use patterns in input fields without a reference answer for every row. Distance depends on how those fields are represented. [Revisit 6.4 · Bivariate and Multivariate Analysis](../../06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Inspect how a hierarchy joins nearby groups](#lesson-12-1-2-part-1) · [2. Inspect how a hierarchy joins nearby groups](#lesson-12-1-2-part-2) · [3. Why are some early hierarchy joins tied?](#lesson-12-1-2-part-3) · [Practice and answers](#lesson-12-1-2-practice)
+[1. Inspect how a hierarchy joins nearby groups](#lesson-12-1-2-part-1) · [2. Work it out · Identify the first merge in a simple hierarchical clustering](#lesson-12-1-2-part-2) · [3. Model and app · Why are some early hierarchy joins tied?](#lesson-12-1-2-part-3) · [Practice and answers](#lesson-12-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.1.2 / Steps 1–3 · Inspect how a hierarchy joins nearby groups</strong></p>
 
 <a id="lesson-12-1-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which observations merge first?
+Put counts 1, 2 and 8 on a line. Which observations merge first?
 
-A hierarchy of the four channel vectors joins identical rows first. In the worked program, start with <code>query</code> at <code>&#x27;complete&#x27;</code>. Follow that value to the result in step 5.
+A hierarchy of the four channel vectors joins identical rows first.
 
 <a id="lesson-12-1-2-step-2"></a>
 
@@ -61,11 +68,13 @@ Single linkage uses the nearest pair between clusters and can chain through brid
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use such methods to describe or flag patterns. If your claim is about subscribers, evaluate it separately against recorded subscription outcomes.
+
 Use hierarchical clustering when nested similarity matters or several cut levels deserve inspection.
 
 <a id="lesson-12-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.1.2 / Steps 4–5 · Inspect how a hierarchy joins nearby groups</strong></p>
+<p class="lesson-band"><strong>Section 12.1.2 / Steps 4–5 · Work it out · Identify the first merge in a simple hierarchical clustering</strong></p>
 
 <a id="lesson-12-1-2-step-4"></a>
 
@@ -96,12 +105,20 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Put counts 1, 2 and 8 on a line. Use this case to identify the first merge in a simple hierarchical clustering.
+
+**Worked reasoning.** The smallest initial gap is between one and two, so that pair merges first under ordinary distance.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>query</code> | <code>&#x27;complete&#x27;</code> |
 | Terminal · final line | <code>[np.float64(1.0), np.float64(1.0), np.float64(8.0)]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -161,7 +178,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.1.2 / Steps 6–7 · Why are some early hierarchy joins tied?</strong></p>
+<p class="lesson-band"><strong>Section 12.1.2 / Steps 6–7 · Model and app · Why are some early hierarchy joins tied?</strong></p>
 
 <a id="lesson-12-1-2-step-6"></a>
 
@@ -204,6 +221,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-12-1-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -233,7 +252,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-1-2)
 
-**Continue.** [12.1.3 · Keep density noise distinct from a new-data decision](03-keep-density-noise-distinct-from-a-new-data-decision.md#keep-density-noise-distinct-from-a-new-data-decision). An unseen channel needs an explicit serving policy. A density algorithm's noise label on training data alone supplies none.
+**You’re ready to continue when you can identify the first merge in a simple hierarchical clustering** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.1.3 · Density-Based Clustering](03-keep-density-noise-distinct-from-a-new-data-decision.md#keep-density-noise-distinct-from-a-new-data-decision). There you will distinguish a density-based noise label from a serving decision.
 
 <!-- learning-navigation: start 12.1.2 bottom -->
 

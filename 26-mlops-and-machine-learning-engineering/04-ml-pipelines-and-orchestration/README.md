@@ -1,5 +1,8 @@
 <!-- node-id: 26.4; role: topic -->
 # ML Pipelines and Orchestration
+
+**By the end of this unit, you can trace a candidate through fitting, checking and promotion.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [26 MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) → 26.4 ML Pipelines and Orchestration
@@ -10,11 +13,15 @@
 |---|---|---|
 | 26.4.1 | Section | [Evolve a Data Contract Safely](01-evolve-a-data-contract-safely.md#evolve-a-data-contract-safely) |
 
+**Build on the parent lesson.** [26 · MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) introduces how to identify the artifacts needed to reproduce or roll back a model release.
+
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. ML Pipelines and Orchestration](#lesson-26-4-part-1) · [2. ML Pipelines and Orchestration](#lesson-26-4-part-2) · [3. Why put preprocessing, fitting, calibration and policy selection in a fixed order?](#lesson-26-4-part-3) · [Practice and answers](#lesson-26-4-practice)
+[1. ML Pipelines and Orchestration](#lesson-26-4-part-1) · [2. Work it out · Trace a candidate through fitting, checking and promotion](#lesson-26-4-part-2) · [3. Model and app · Why put preprocessing, fitting, calibration and policy selection in a fixed order?](#lesson-26-4-part-3) · [Practice and answers](#lesson-26-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-26-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 26.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 26.4 / Steps 1–3 · ML Pipelines and Orchestration</strong></p>
 
 <a id="lesson-26-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which pipeline steps become stale after the training data change?
+Suppose fitting writes a valid file but approval rejects it. Which pipeline steps become stale after the training data change?
 
-Put cleaning, fitting, calibration and policy selection in their declared order. In the worked program, start with <code>changed</code> at <code>&#x27;raw&#x27;</code>. Follow that value to the result in step 5.
+Put cleaning, fitting, calibration and policy selection in their declared order.
 
 <a id="lesson-26-4-step-2"></a>
 
@@ -61,11 +68,13 @@ A feature build depends on the raw snapshot, and fitting depends on that feature
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Use ordered pipeline stages with visible failure states when later artifacts depend on earlier checks.
 
 <a id="lesson-26-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 26.4 / Steps 4–5 · ML Pipelines and Orchestration</strong></p>
+<p class="lesson-band"><strong>Topic 26.4 / Steps 4–5 · Work it out · Trace a candidate through fitting, checking and promotion</strong></p>
 
 <a id="lesson-26-4-step-4"></a>
 
@@ -91,6 +100,12 @@ Follow the input into the calculation. This example is a linear pipeline. In a d
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose fitting writes a valid file but approval rejects it. Use this case to trace a candidate through fitting, checking and promotion.
+
+**Worked reasoning.** The active release still points to the approved model. Writing a candidate is distinct from activating it.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 26.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Follow the input into the calculation. This example is a linear pipeline. In a d
 | Line 1 · <code>changed</code> | <code>&#x27;raw&#x27;</code> |
 | Line 2 · <code>order</code> | <code>[&#x27;raw&#x27;, &#x27;features&#x27;, &#x27;fit&#x27;, &#x27;evaluate&#x27;]</code> |
 | Terminal · final line | <code>[&#x27;raw&#x27;, &#x27;features&#x27;, &#x27;fit&#x27;, &#x27;evaluate&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -134,7 +151,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 26.4 / Steps 6–7 · Why put preprocessing, fitting, calibration and policy selection in a fixed order?</strong></p>
+<p class="lesson-band"><strong>Topic 26.4 / Steps 6–7 · Model and app · Why put preprocessing, fitting, calibration and policy selection in a fixed order?</strong></p>
 
 <a id="lesson-26-4-step-6"></a>
 
@@ -177,6 +194,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-26-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -205,7 +224,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-26-4)
 
-**Continue.** [26.4.1 · Evolve a Data Contract Safely](01-evolve-a-data-contract-safely.md#evolve-a-data-contract-safely). A fourth request field currently fails validation. Introducing it as a new feature would require an explicit contract and model version.
+**You’re ready to continue when you can trace a candidate through fitting, checking and promotion** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26.4.1 · Evolve a Data Contract Safely](01-evolve-a-data-contract-safely.md#evolve-a-data-contract-safely). There you will introduce a schema change without silently reinterpreting incoming fields.
 
 <!-- learning-navigation: start 26.4 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 7.5.2; role: section -->
 # Do not turn every nonempty string into true
+
+**By the end of this unit, you can parse a yes-or-no field using its declared vocabulary.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.5 Cleaning Specific Data Types](README.md#give-each-field-a-contract) → 7.5.2 Boolean Data
+
+**Build on the parent lesson.** [7.5 · Cleaning Specific Data Types](README.md#give-each-field-a-contract) introduces how to write a validation rule appropriate to a field’s data type.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Do not turn every nonempty string into true](#lesson-7-5-2-part-1) · [2. Do not turn every nonempty string into true](#lesson-7-5-2-part-2) · [3. Should the string “false” be accepted as a prior-contact count?](#lesson-7-5-2-part-3) · [Practice and answers](#lesson-7-5-2-practice)
+[1. Do not turn every nonempty string into true](#lesson-7-5-2-part-1) · [2. Work it out · Parse a yes-or-no field using its declared vocabulary](#lesson-7-5-2-part-2) · [3. Model and app · Should the string “false” be accepted as a prior-contact count?](#lesson-7-5-2-part-3) · [Practice and answers](#lesson-7-5-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-7-5-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.5.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.5.2 / Steps 1–3 · Do not turn every nonempty string into true</strong></p>
 
 <a id="lesson-7-5-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Should the string “false” be accepted as a prior-contact count?
+The string “0” contains a character. Should the string “false” be accepted as a prior-contact count?
 
-Parse booleans by meaning. In the worked program, start with <code>mapping</code> at <code>{&#x27;y&#x27;: True, &#x27;n&#x27;: False}</code>. Follow that value to the result in step 5.
+Parse booleans by meaning.
 
 <a id="lesson-7-5-2-step-2"></a>
 
@@ -55,11 +62,13 @@ The string No contains characters, so Python bool('No') returns True. Interpret 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Parse Boolean fields against explicit allowed literals. Nonempty text is an unsuitable substitute for a truth rule.
 
 <a id="lesson-7-5-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.5.2 / Steps 4–5 · Do not turn every nonempty string into true</strong></p>
+<p class="lesson-band"><strong>Section 7.5.2 / Steps 4–5 · Work it out · Parse a yes-or-no field using its declared vocabulary</strong></p>
 
 <a id="lesson-7-5-2-step-4"></a>
 
@@ -78,12 +87,20 @@ A negative count in the file breaches a physical constraint. A valid row can sti
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** The string “0” contains a character. Use this case to parse a yes-or-no field using its declared vocabulary.
+
+**Worked reasoning.** A nonempty-string test calls it true. Use an explicit mapping if the source defines “0” as false.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.5.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>mapping</code> | <code>{&#x27;y&#x27;: True, &#x27;n&#x27;: False}</code> |
 | Terminal · final line | <code>&#x27;&#x27; None</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -124,7 +141,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-5-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.5.2 / Steps 6–7 · Should the string “false” be accepted as a prior-contact count?</strong></p>
+<p class="lesson-band"><strong>Section 7.5.2 / Steps 6–7 · Model and app · Should the string “false” be accepted as a prior-contact count?</strong></p>
 
 <a id="lesson-7-5-2-step-6"></a>
 
@@ -167,6 +184,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-5-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-5-2)
 
-**Continue.** [7.5.3 · Put two clock readings on one timeline](03-date-and-time-data.md#put-two-clock-readings-on-one-timeline). Represent prediction and outcome times on the same UTC timeline.
+**You’re ready to continue when you can parse a yes-or-no field using its declared vocabulary** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.5.3 · Date and Time Data](03-date-and-time-data.md#put-two-clock-readings-on-one-timeline). There you will compare timestamps after accounting for their time zones.
 
 <!-- learning-navigation: start 7.5.2 bottom -->
 

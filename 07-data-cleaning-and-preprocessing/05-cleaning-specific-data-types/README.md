@@ -1,5 +1,8 @@
 <!-- node-id: 7.5; role: topic -->
 # Give each field a contract
+
+**By the end of this unit, you can write a validation rule appropriate to a field’s data type.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → 7.5 Cleaning Specific Data Types
@@ -15,11 +18,15 @@
 | 7.5.5 | Section | [Check a media asset against its label](05-image-audio-and-video-data.md#check-a-media-asset-against-its-label) |
 | 7.5.6 | Section | [Validate coordinates and links](06-prepare-spatial-and-graph-records.md#validate-coordinates-and-links) |
 
+**Build on the parent lesson.** [7 · Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) introduces how to choose how to handle a replay, a missing count and an invalid count.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Give each field a contract](#lesson-7-5-part-1) · [2. Give each field a contract](#lesson-7-5-part-2) · [3. Which fields may appear in a valid prediction request?](#lesson-7-5-part-3) · [Practice and answers](#lesson-7-5-practice)
+[1. Give each field a contract](#lesson-7-5-part-1) · [2. Work it out · Write a validation rule appropriate to a field’s data type](#lesson-7-5-part-2) · [3. Model and app · Which fields may appear in a valid prediction request?](#lesson-7-5-part-3) · [Practice and answers](#lesson-7-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,15 +51,15 @@
 
 <a id="lesson-7-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 7.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 7.5 / Steps 1–3 · Give each field a contract</strong></p>
 
 <a id="lesson-7-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which fields may appear in a valid prediction request?
+Try the text “two” in an integer count field. Which fields may appear in a valid prediction request?
 
-Specify the name, type, unit and time of availability for each field that crosses the app boundary. In the worked program, start with <code>row</code> at <code>[&#x27;001&#x27;, &#x27;0&#x27;, &#x27;1&#x27;]</code>. Follow that value to the result in step 5.
+Specify the name, type, unit and time of availability for each field that crosses the app boundary.
 
 <a id="lesson-7-5-step-2"></a>
 
@@ -66,11 +73,13 @@ The characters 001, 0 and 1 belong to different fields. The first is a depot ID 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Define a field’s type, unit, validity and missing policy before writing a converter.
 
 <a id="lesson-7-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 7.5 / Steps 4–5 · Give each field a contract</strong></p>
+<p class="lesson-band"><strong>Topic 7.5 / Steps 4–5 · Work it out · Write a validation rule appropriate to a field’s data type</strong></p>
 
 <a id="lesson-7-5-step-4"></a>
 
@@ -89,12 +98,20 @@ A negative count in the file breaches a physical constraint. A valid row can sti
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Try the text “two” in an integer count field. Use this case to write a validation rule appropriate to a field’s data type.
+
+**Worked reasoning.** A human can guess its meaning, but the service contract requires a numerical count. Handle text categories separately.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>row</code> | <code>[&#x27;001&#x27;, &#x27;0&#x27;, &#x27;1&#x27;]</code> |
 | Terminal · final line | <code>001 0 True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -136,7 +153,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 7.5 / Steps 6–7 · Which fields may appear in a valid prediction request?</strong></p>
+<p class="lesson-band"><strong>Topic 7.5 / Steps 6–7 · Model and app · Which fields may appear in a valid prediction request?</strong></p>
 
 <a id="lesson-7-5-step-6"></a>
 
@@ -179,6 +196,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -214,7 +233,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-5)
 
-**Continue.** [7.5.1 · Preserve meaning when cleaning text](01-text-data-cleaning.md#preserve-meaning-when-cleaning-text). Decide which text differences matter before stripping or changing characters.
+**You’re ready to continue when you can write a validation rule appropriate to a field’s data type** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.5.1 · Text Data Cleaning](01-text-data-cleaning.md#preserve-meaning-when-cleaning-text). There you will decide whether a text normalization preserves the meaning of a field.
 
 <!-- learning-navigation: start 7.5 bottom -->
 

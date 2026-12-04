@@ -1,5 +1,8 @@
 <!-- node-id: 33.1.1; role: section -->
 # Compare numbers with meaningful units
+
+**By the end of this unit, you can compare measurements only after identifying and reconciling their units.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.1 Arithmetic, Measurement and Rates](README.md#count-the-parcels) → 33.1.1 Compare Numbers With Meaningful Units
@@ -8,11 +11,15 @@
 
 1. **33.1.1.1** [Read a share and a packing rate](01-compare-units.md#read-a-share-and-a-packing-rate)
 
+**Build on the parent lesson.** [33.1 · Arithmetic, Measurement and Rates](README.md#count-the-parcels) introduces how to count events, positive outcomes and distinct customers separately.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare numbers with meaningful units](#lesson-33-1-1-part-1) · [2. Work through the example](#lesson-33-1-1-part-2) · [3. Follow the prediction to the client](#lesson-33-1-1-part-3) · [Practice and answers](#lesson-33-1-1-practice)
+[1. Compare numbers with meaningful units](#lesson-33-1-1-part-1) · [2. Work it out · Compare measurements only after identifying and reconciling their units](#lesson-33-1-1-part-2) · [3. From the saved model to the browser](#lesson-33-1-1-part-3) · [Practice and answers](#lesson-33-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@
 
 <a id="lesson-33-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 33.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 33.1.1 / Steps 1–3 · Compare numbers with meaningful units</strong></p>
 
 <a id="lesson-33-1-1-step-1"></a>
 
@@ -55,11 +62,13 @@ A unit specifies how a quantity is measured. Timestamps identify instants; subtr
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Convert durations to the same unit before comparing them. Compare contact counts directly only if they count the same kind of event. Timestamps can support splitting records even though they are excluded from this form’s model inputs.
 
 <a id="lesson-33-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 33.1.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 33.1.1 / Steps 4–5 · Work it out · Compare measurements only after identifying and reconciling their units</strong></p>
 
 <a id="lesson-33-1-1-step-4"></a>
 
@@ -75,6 +84,10 @@ The first opportunity is at midnight UTC on January 1 and the second on January 
 <a id="lesson-33-1-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** One day is 24 hours, so two days is 48 hours. Use this case to compare measurements only after identifying and reconciling their units.
+
+**Worked reasoning.** Hours express elapsed time. They cannot be put into a field counting earlier calls.
 
 Count day boundaries from January 1 to January 8. There are seven. The program parses both timestamps, subtracts them and reads the difference in days. If you also want hours, multiply 7 days by 24 hours per day to get 168 hours.
 
@@ -118,6 +131,8 @@ Your screen should show
 
 The slash means divide. The inner round brackets make Python add the two times before dividing by two. The dot in 3.0 marks the decimal place. Here 3.0 is exactly three. Try changing 120 to 60. The mean becomes 2.5 minutes, halfway between two and three. If a sheet labels 120 as hours but the packing timer shows seconds, ask which unit is correct before saving a converted value.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -127,9 +142,11 @@ The slash means divide. The inner round brackets make Python add the two times b
 | Line 3 · <code>minutes_b</code> | <code>4</code> |
 | Terminal · final line | <code>3.0</code> |
 
+</details>
+
 <a id="lesson-33-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 33.1.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 33.1.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-1-1-step-6"></a>
 
@@ -156,6 +173,8 @@ The form asks for a count. Typing 120 to represent seconds gives a valid-looking
 [Check the shared-project answers](../shared-project-answers.md#answer-33-1-1)
 
 <a id="quiz-33-1-1"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -184,7 +203,9 @@ The output is 1.0 then 2.0. F took longer. Four total minutes shared across two 
 
 </details>
 
-Continue to [33.1.1.1 · Read a share and a packing rate](01-compare-units.md#read-a-share-and-a-packing-rate).
+**You’re ready to continue when you can compare measurements only after identifying and reconciling their units** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.1.1.1 · Read a share and a packing rate](01-compare-units.md#read-a-share-and-a-packing-rate). There you will distinguish a share of positive calls from a rate of calls per customer.
 
 <!-- learning-navigation: start 33.1.1 bottom -->
 
@@ -203,15 +224,22 @@ Continue to [33.1.1.1 · Read a share and a packing rate](01-compare-units.md#re
 <!-- learning-navigation: end 33.1.1 bottom -->
 <!-- node-id: 33.1.1.1; role: subsection -->
 ## Read a share and a packing rate
+
+**By the end of this unit, you can distinguish a share of positive calls from a rate of calls per customer.**
+
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.1 Arithmetic, Measurement and Rates](README.md#count-the-parcels) → [33.1.1 Compare Numbers With Meaningful Units](01-compare-units.md#compare-numbers-with-meaningful-units) → 33.1.1.1 Read a share and a packing rate
 
 **Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → [33.1 · Count the parcels](README.md#count-the-parcels) → [33.1.1 · Compare numbers with meaningful units](01-compare-units.md#compare-numbers-with-meaningful-units) → 33.1.1.1 · Read a share and a packing rate. [Full numbered map](../../docs/seven-step-coverage.md)
+
+**Build on the parent lesson.** [33.1.1 · Compare Numbers With Meaningful Units](01-compare-units.md#compare-numbers-with-meaningful-units) introduces how to compare measurements only after identifying and reconciling their units.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read a share and a packing rate](#lesson-33-1-1-1-part-1) · [2. Work through the example](#lesson-33-1-1-1-part-2) · [3. Follow the prediction to the client](#lesson-33-1-1-1-part-3) · [Practice and answers](#lesson-33-1-1-1-practice)
+[1. Read a share and a packing rate](#lesson-33-1-1-1-part-1) · [2. Work it out · Distinguish a share of positive calls from a rate of calls per customer](#lesson-33-1-1-1-part-2) · [3. From the saved model to the browser](#lesson-33-1-1-1-part-3) · [Practice and answers](#lesson-33-1-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -236,7 +264,7 @@ Continue to [33.1.1.1 · Read a share and a packing rate](01-compare-units.md#re
 
 <a id="lesson-33-1-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Subsection 33.1.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Subsection 33.1.1.1 / Steps 1–3 · Read a share and a packing rate</strong></p>
 
 <a id="lesson-33-1-1-1-step-1"></a>
 
@@ -254,11 +282,13 @@ A share is a part divided by its whole. A rate compares quantities that can have
 
 ### 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use a share for a question about the fraction of opportunities with an outcome. Use a per-customer rate to describe exposure. A zero denominator leaves either calculation undefined. Substituting zero would make a misleading claim.
 
 <a id="lesson-33-1-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Subsection 33.1.1.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Subsection 33.1.1.1 / Steps 4–5 · Work it out · Distinguish a share of positive calls from a rate of calls per customer</strong></p>
 
 <a id="lesson-33-1-1-1-step-4"></a>
 
@@ -276,6 +306,10 @@ The same two customer IDs recur in the first four lines of data. Counting the ID
 <a id="lesson-33-1-1-1-step-5"></a>
 
 ### 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Two subscriptions in four calls give 2/4, or 50%. Use this case to distinguish a share of positive calls from a rate of calls per customer.
+
+**Worked reasoning.** Four calls shared between two customers give 4/2, or two calls per customer. Say the denominator aloud each time.
 
 Make a mark for each of the four calls, circle two positives and underline the two distinct customer names. The fraction is 2/4 = 50%. The event rate is 4/2 = 2 opportunities per customer. A call that did not lead to subscription stays in the share’s denominator.
 
@@ -311,6 +345,8 @@ It prints
 
 The star means multiply. The first line of output is the share. The second expresses it as a percentage. Suppose the four orders took two hours in all. The final division gives a rate of two orders per hour. This rate measures work completed per unit of time. If all four had finished on time, the share would rise from 75 to 100 percent, a difference of 25 percentage points. A group with zero orders has no defined on-time share because division by zero is undefined.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.1.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -320,9 +356,11 @@ The star means multiply. The first line of output is the share. The second expre
 | Line 3 · <code>share</code> | <code>0.75</code> |
 | Terminal · final line | <code>2.0</code> |
 
+</details>
+
 <a id="lesson-33-1-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Subsection 33.1.1.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Subsection 33.1.1.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-1-1-1-step-6"></a>
 
@@ -349,6 +387,8 @@ The displayed chance for 1/email concerns one possible subscription in the follo
 [Check the shared-project answers](../shared-project-answers.md#answer-33-1-1-1)
 
 <a id="quiz-33-1-1-1"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ### Practical quiz
 
@@ -377,7 +417,9 @@ Use all orders for the percentage denominator and all hours for the rate denomin
 
 [Return to the first prediction exercise](../../32-getting-started-from-zero/03-first-prediction/README.md) · [Chapter](../README.md) · [Home](../../README.md)
 
-Continue to [33.2 · Use a rule with a changing input](../02-algebra-functions-and-graphs/README.md#use-a-rule-with-a-changing-input).
+**You’re ready to continue when you can distinguish a share of positive calls from a rate of calls per customer** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.2 · Algebra, Functions and Graphs](../02-algebra-functions-and-graphs/README.md#use-a-rule-with-a-changing-input). There you will read a plotted estimate together with the inputs that produced it.
 
 <!-- learning-navigation: start 33.1.1.1 bottom -->
 

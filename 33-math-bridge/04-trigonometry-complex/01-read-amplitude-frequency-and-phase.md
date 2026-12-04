@@ -1,16 +1,23 @@
 <!-- node-id: 33.4.1; role: section -->
 # Read amplitude,frequency and phase
+
+**By the end of this unit, you can read a cycle’s period and relate it to the location of a peak.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.4 Trigonometry and Complex Numbers](README.md#use-angles-and-complex-coordinates) → 33.4.1 Read a Periodic Signal
 
 **Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → [33.4 · Use angles and complex coordinates](README.md#use-angles-and-complex-coordinates) → 33.4.1 · Read a Periodic Signal. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [33.4 · Trigonometry and Complex Numbers](README.md#use-angles-and-complex-coordinates) introduces how to represent a repeating weekly position with a pair of circle coordinates.
+
+**Before you start.** A count tells how many. A unit names what is being counted or measured. A fraction compares its numerator with a named denominator. [Revisit 0.6 · How to Teach Someone Who Has Never Studied Math](../../00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md#build-a-skill-with-a-small-example).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Read amplitude,frequency and phase](#lesson-33-4-1-part-1) · [2. Work through the example](#lesson-33-4-1-part-2) · [3. Follow the prediction to the client](#lesson-33-4-1-part-3) · [Practice and answers](#lesson-33-4-1-practice)
+[1. Read amplitude,frequency and phase](#lesson-33-4-1-part-1) · [2. Work it out · Read a cycle’s period and relate it to the location of a peak](#lesson-33-4-1-part-2) · [3. From the saved model to the browser](#lesson-33-4-1-part-3) · [Practice and answers](#lesson-33-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-33-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 33.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 33.4.1 / Steps 1–3 · Read amplitude,frequency and phase</strong></p>
 
 <a id="lesson-33-4-1-step-1"></a>
 
@@ -53,11 +60,13 @@ Amplitude is the distance from the middle to a peak. Period is the time for one 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Write units beside each number before comparing them. The same numeral can refer to calls, customers, days or a percentage.
+
 Use this language for an observed or deliberately modeled repeating signal. Two Wednesdays alone cannot show that customer subscriptions follow a weekly wave. A mathematical probe can illustrate the concept without turning it into a claim about customer behavior.
 
 <a id="lesson-33-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 33.4.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 33.4.1 / Steps 4–5 · Work it out · Read a cycle’s period and relate it to the location of a peak</strong></p>
 
 <a id="lesson-33-4-1-step-4"></a>
 
@@ -73,6 +82,10 @@ The two observed Wednesdays share a weekday but have different binary outcomes. 
 <a id="lesson-33-4-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** For a sine wave starting at zero and rising, the first peak is one quarter of a period later. Use this case to read a cycle’s period and relate it to the location of a peak.
+
+**Worked reasoning.** If the period doubles, the time to that peak doubles as well.
 
 Start a constructed cycle at height zero. At times 0, 1.75, 3.5, 5.25 and 7 days, the heights are about 0, 1, 0, −1 and 0. The Python check computes sin(2π × day / 7). Finite precision may display a signed zero at the last point. These heights have no probability unit.
 
@@ -115,6 +128,8 @@ period seconds 1.0
 
 **Read the result.** The samples rise to 2, fall to −2 and return to approximately zero after one second. The peak size is the amplitude; the time for a complete cycle is the period.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 33.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -124,9 +139,11 @@ period seconds 1.0
 | Line 4 · <code>values</code> | <code>[0, 2, 2.44929e-16, -2, -4.89859e-16]</code> |
 | Terminal · final line | <code>period seconds 1.0</code> |
 
+</details>
+
 <a id="lesson-33-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 33.4.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 33.4.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-33-4-1-step-6"></a>
 
@@ -154,6 +171,8 @@ The local application validates a nonnegative whole contact count. The construct
 
 <a id="quiz-33-4-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -175,7 +194,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 Look first at the two-unit peak at.25seconds. One full cycle takes one second.
 
-Continue to [33.5 · Check the logic behind a claim](../05-reasoning-proof/README.md#check-the-logic-behind-a-claim).
+**You’re ready to continue when you can read a cycle’s period and relate it to the location of a peak** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [33.5 · Reasoning and Proof](../05-reasoning-proof/README.md#check-the-logic-behind-a-claim). There you will distinguish a supported example from a universal claim.
 
 <!-- learning-navigation: start 33.4.1 bottom -->
 

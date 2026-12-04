@@ -1,16 +1,23 @@
 <!-- node-id: 8.1.4; role: section -->
 # Control a growing category vocabulary
+
+**By the end of this unit, you can handle an unfamiliar category without silently changing feature width.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.1 Encoding Categorical Data](README.md#turn-category-names-into-model-inputs) → 8.1.4 Other Encodings
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.1 · Encoding Categorical Data](README.md#turn-category-names-into-model-inputs) introduces how to explain how to represent a category without inventing numerical distance.
+
+**Before you start.** A category names a group. Encoding turns that name into one or more numerical entries with a declared meaning. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Control a growing category vocabulary](#lesson-8-1-4-part-1) · [2. Control a growing category vocabulary](#lesson-8-1-4-part-2) · [3. What width does the approved channel vector have for an unseen channel?](#lesson-8-1-4-part-3) · [Practice and answers](#lesson-8-1-4-practice)
+[1. Control a growing category vocabulary](#lesson-8-1-4-part-1) · [2. Work it out · Handle an unfamiliar category without silently changing feature width](#lesson-8-1-4-part-2) · [3. Model and app · What width does the approved channel vector have for an unseen channel?](#lesson-8-1-4-part-3) · [Practice and answers](#lesson-8-1-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-1-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.1.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.1.4 / Steps 1–3 · Control a growing category vocabulary</strong></p>
 
 <a id="lesson-8-1-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What if there are thousands of names?
+A fitted model expects three inputs. What if there are thousands of names?
 
-Plan for new or rare categories without expanding the serving matrix on sight. In the worked program, start with <code>query</code> at <code>&#x27;north&#x27;</code>. Follow that value to the result in step 5.
+Plan for new or rare categories without expanding the serving matrix on sight.
 
 <a id="lesson-8-1-4-step-2"></a>
 
@@ -59,11 +66,13 @@ Rare grouping replaces infrequent names with Other, using a training-only cutoff
 
 ## 3. When and where to use it
 
+**Choose the situation.** Encode a category when a numerical model needs it. A genuine count already has a meaningful numerical distance.
+
 Bound a large vocabulary during fitting. Use a documented fallback for categories unseen by the frozen model.
 
 <a id="lesson-8-1-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 8.1.4 / Steps 4–5 · Control a growing category vocabulary</strong></p>
+<p class="lesson-band"><strong>Section 8.1.4 / Steps 4–5 · Work it out · Handle an unfamiliar category without silently changing feature width</strong></p>
 
 <a id="lesson-8-1-4-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A fitted model expects three inputs. Use this case to handle an unfamiliar category without silently changing feature width.
+
+**Worked reasoning.** What happens if a new channel adds a fourth column? The new vector no longer matches the saved weights. Use the fitted encoding policy.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.1.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>training</code> | <code>[&#x27;north&#x27;, &#x27;north&#x27;, &#x27;south&#x27;, &#x27;west&#x27;]</code> |
 | Line 6 · <code>group</code> | <code>&#x27;north&#x27;</code> |
 | Terminal · final line | <code>2 0.5 north</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -149,7 +166,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-1-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.1.4 / Steps 6–7 · What width does the approved channel vector have for an unseen channel?</strong></p>
+<p class="lesson-band"><strong>Section 8.1.4 / Steps 6–7 · Model and app · What width does the approved channel vector have for an unseen channel?</strong></p>
 
 <a id="lesson-8-1-4-step-6"></a>
 
@@ -192,6 +209,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-8-1-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-1-4)
 
-**Continue.** [8.2 · Choose a scale in the fitting partition](../02-scaling-and-transformation/README.md#choose-a-scale-in-the-fitting-partition). Fit location and scale only on permitted training data and reuse them for incoming counts.
+**You’re ready to continue when you can handle an unfamiliar category without silently changing feature width** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.2 · Feature Scaling and Transformation](../02-scaling-and-transformation/README.md#choose-a-scale-in-the-fitting-partition). There you will compare distances in raw contacts and on a fitted scale.
 
 <!-- learning-navigation: start 8.1.4 bottom -->
 

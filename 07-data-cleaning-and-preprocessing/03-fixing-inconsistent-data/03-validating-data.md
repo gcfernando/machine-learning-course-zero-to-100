@@ -1,14 +1,21 @@
 <!-- node-id: 7.3.3; role: section -->
 # Check values together
+
+**By the end of this unit, you can use field validation to distinguish permitted unknowns from impossible inputs.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.3 Fixing Inconsistent Data](README.md#normalize-units-before-comparing-values) → 7.3.3 Validating Data
+
+**Build on the parent lesson.** [7.3 · Fixing Inconsistent Data](README.md#normalize-units-before-comparing-values) introduces how to standardize representations without changing what the original values mean.
+
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Check values together](#lesson-7-3-3-part-1) · [2. Check values together](#lesson-7-3-3-part-2) · [3. Which two valid-looking timestamps could together violate the training contract?](#lesson-7-3-3-part-3) · [Practice and answers](#lesson-7-3-3-practice)
+[1. Check values together](#lesson-7-3-3-part-1) · [2. Work it out · Use field validation to distinguish permitted unknowns from impossible inputs](#lesson-7-3-3-part-2) · [3. Model and app · Which two valid-looking timestamps could together violate the training contract?](#lesson-7-3-3-part-3) · [Practice and answers](#lesson-7-3-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-7-3-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 7.3.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 7.3.3 / Steps 1–3 · Check values together</strong></p>
 
 <a id="lesson-7-3-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which two valid-looking timestamps could together violate the training contract?
+A count may be blank or a nonnegative integer. Which two valid-looking timestamps could together violate the training contract?
 
-Check relationships between fields as well as each field’s type. In the worked program, start with <code>trips</code> at <code>[[&#x27;A&#x27;, 2, 5], [&#x27;B&#x27;, 8, 6]]</code>. Follow that value to the result in step 5.
+Check relationships between fields as well as each field’s type.
 
 <a id="lesson-7-3-3-step-2"></a>
 
@@ -55,11 +62,13 @@ A trip's finish time cannot precede its start. Each timestamp might be valid alo
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Check relationships between fields after individual parsing. A valid timestamp can still contradict the event it describes.
 
 <a id="lesson-7-3-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 7.3.3 / Steps 4–5 · Check values together</strong></p>
+<p class="lesson-band"><strong>Section 7.3.3 / Steps 4–5 · Work it out · Use field validation to distinguish permitted unknowns from impossible inputs</strong></p>
 
 <a id="lesson-7-3-3-step-4"></a>
 
@@ -78,12 +87,20 @@ The label is released ten days after each call. Duration is recorded after conta
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A count may be blank or a nonnegative integer. Use this case to use field validation to distinguish permitted unknowns from impossible inputs.
+
+**Worked reasoning.** Test 0 and −1 by hand. Zero passes the lower bound and −1 fails it before any model calculation.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 7.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>trips</code> | <code>[[&#x27;A&#x27;, 2, 5], [&#x27;B&#x27;, 8, 6]]</code> |
 | Terminal · final line | <code>B end_before_start</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -130,7 +147,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-3-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 7.3.3 / Steps 6–7 · Which two valid-looking timestamps could together violate the training contract?</strong></p>
+<p class="lesson-band"><strong>Section 7.3.3 / Steps 6–7 · Model and app · Which two valid-looking timestamps could together violate the training contract?</strong></p>
 
 <a id="lesson-7-3-3-step-6"></a>
 
@@ -173,6 +190,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-7-3-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -201,7 +220,9 @@ Continue when you can give both the result and the reason for the action.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-3-3)
 
-**Continue.** [7.4 · Handling outliers](../04-handling-outliers/README.md#handling-outliers). Investigate extremes using units, input rules and the training distribution before applying a cap.
+**You’re ready to continue when you can use field validation to distinguish permitted unknowns from impossible inputs** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.4 · Handling Outliers](../04-handling-outliers/README.md#handling-outliers). There you will investigate an extreme measurement before choosing a response.
 
 <!-- learning-navigation: start 7.3.3 bottom -->
 

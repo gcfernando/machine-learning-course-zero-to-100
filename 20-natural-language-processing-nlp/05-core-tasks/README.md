@@ -1,16 +1,23 @@
 <!-- node-id: 20.5; role: topic -->
 # Specify the output contract of a language task
+
+**By the end of this unit, you can choose an output that matches a language task.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.5 Core NLP Tasks
 
 **Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
 
+**Build on the parent lesson.** [20 · Natural Language Processing (NLP)](../README.md#natural-language-processing) introduces how to identify the text and target needed for a genuine language task.
+
+**Before you start.** A document is one text example. A token is one piece a language program reads. In the shared call table, email is a category name rather than a message. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Specify the output contract of a language task](#lesson-20-5-part-1) · [2. Specify the output contract of a language task](#lesson-20-5-part-2) · [3. How would a text-extraction response differ from the current API response?](#lesson-20-5-part-3) · [Practice and answers](#lesson-20-5-practice)
+[1. Specify the output contract of a language task](#lesson-20-5-part-1) · [2. Work it out · Choose an output that matches a language task](#lesson-20-5-part-2) · [3. Model and app · How would a text-extraction response differ from the current API response?](#lesson-20-5-part-3) · [Practice and answers](#lesson-20-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-20-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 20.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 20.5 / Steps 1–3 · Specify the output contract of a language task</strong></p>
 
 <a id="lesson-20-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What must a language system return?
+Finding names in a message requires names or their character spans. What must a language system return?
 
-Subscription is a scalar probability. In the worked program, start with <code>query</code> at <code>&#x27;Ada Lane met Acme&#x27;</code>. Follow that value to the result in step 5.
+Subscription is a scalar probability.
 
 <a id="lesson-20-5-step-2"></a>
 
@@ -61,11 +68,13 @@ This tiny rule extractor recognizes a capitalized two-word person followed by �
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a text method on actual language observations. When only channel and count are available, the tabular model is the appropriate comparison.
+
 Specify whether the client needs a class, text, spans or scores before choosing a language model.
 
 <a id="lesson-20-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 20.5 / Steps 4–5 · Specify the output contract of a language task</strong></p>
+<p class="lesson-band"><strong>Topic 20.5 / Steps 4–5 · Work it out · Choose an output that matches a language task</strong></p>
 
 <a id="lesson-20-5-step-4"></a>
 
@@ -90,12 +99,20 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Finding names in a message requires names or their character spans. Use this case to choose an output that matches a language task.
+
+**Worked reasoning.** A single subscription probability cannot tell the client where a name begins or ends.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 20.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>query</code> | <code>&#x27;Ada Lane met Acme&#x27;</code> |
 | Terminal · final line | <code>[&#x27;Ada Lane&#x27;, &#x27;Acme&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -153,7 +170,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-20-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 20.5 / Steps 6–7 · How would a text-extraction response differ from the current API response?</strong></p>
+<p class="lesson-band"><strong>Topic 20.5 / Steps 6–7 · Model and app · How would a text-extraction response differ from the current API response?</strong></p>
 
 <a id="lesson-20-5-step-6"></a>
 
@@ -196,6 +213,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-20-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -225,7 +244,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-5)
 
-**Continue.** [20.6 · Score complete entity spans separately from tokens](../06-evaluation/README.md#score-complete-entity-spans-separately-from-tokens). Entity evaluation requires the original text plus labeled span boundaries. The two word-like channel categories provide neither.
+**You’re ready to continue when you can choose an output that matches a language task** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [20.6 · NLP Evaluation](../06-evaluation/README.md#score-complete-entity-spans-separately-from-tokens). There you will score a text prediction using the declared matching rule.
 
 <!-- learning-navigation: start 20.5 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 12.3.4; role: section -->
 # Compare novelty alerts under a fixed queue budget
+
+**By the end of this unit, you can compare anomaly detectors under a fixed review budget.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.3 Anomaly and Outlier Detection](README.md#investigate-an-unusual-observation-before-acting) → 12.3.4 Evaluate Novelty Detection Under an Alert Budget
 
 **Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
 
+**Build on the parent lesson.** [12.3 · Anomaly and Outlier Detection](README.md#investigate-an-unusual-observation-before-acting) introduces how to interpret an anomaly alert as an invitation to inspect a record.
+
+**Before you start.** Unsupervised methods use patterns in input fields without a reference answer for every row. Distance depends on how those fields are represented. [Revisit 6.4 · Bivariate and Multivariate Analysis](../../06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare novelty alerts under a fixed queue budget](#lesson-12-3-4-part-1) · [2. Compare novelty alerts under a fixed queue budget](#lesson-12-3-4-part-2) · [3. How does a fixed queue budget differ from marking all calls above a threshold?](#lesson-12-3-4-part-3) · [Practice and answers](#lesson-12-3-4-practice)
+[1. Compare novelty alerts under a fixed queue budget](#lesson-12-3-4-part-1) · [2. Work it out · Compare anomaly detectors under a fixed review budget](#lesson-12-3-4-part-2) · [3. Model and app · How does a fixed queue budget differ from marking all calls above a threshold?](#lesson-12-3-4-part-3) · [Practice and answers](#lesson-12-3-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-12-3-4-part-1"></a>
 
-<p class="lesson-band"><strong>Section 12.3.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 12.3.4 / Steps 1–3 · Compare novelty alerts under a fixed queue budget</strong></p>
 
 <a id="lesson-12-3-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How many cases can a reviewer handle?
+If staff can inspect five alerts, compare the top five from each detector on the same calls. How many cases can a reviewer handle?
 
-At a fixed queue capacity, order candidates and document ties. In the worked program, start with <code>query</code> at <code>2</code>. Follow that value to the result in step 5.
+At a fixed queue capacity, order candidates and document ties.
 
 <a id="lesson-12-3-4-step-2"></a>
 
@@ -61,11 +68,13 @@ This evaluation fixture includes a pending outcome. Report total queue volume, k
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use such methods to describe or flag patterns. If your claim is about subscribers, evaluate it separately against recorded subscription outcomes.
+
 Use a fixed review budget to compare alert rankings at equal operational cost.
 
 <a id="lesson-12-3-4-part-2"></a>
 
-<p class="lesson-band"><strong>Section 12.3.4 / Steps 4–5 · Compare novelty alerts under a fixed queue budget</strong></p>
+<p class="lesson-band"><strong>Section 12.3.4 / Steps 4–5 · Work it out · Compare anomaly detectors under a fixed review budget</strong></p>
 
 <a id="lesson-12-3-4-step-4"></a>
 
@@ -91,6 +100,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If staff can inspect five alerts, compare the top five from each detector on the same calls. Use this case to compare anomaly detectors under a fixed review budget.
+
+**Worked reasoning.** Comparing all alerts rewards or penalizes different workloads.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 12.3.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 4 · <code>query</code> | <code>2</code> |
 | Line 7 · <code>later</code> | <code>[[0, 0], [6, 6], [1, 1], [-0.2, 0.3], [-7, 5]]</code> |
 | Terminal · final line | <code>IsolationForest [4, 1] 2 2 0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -159,7 +176,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-12-3-4-part-3"></a>
 
-<p class="lesson-band"><strong>Section 12.3.4 / Steps 6–7 · How does a fixed queue budget differ from marking all calls above a threshold?</strong></p>
+<p class="lesson-band"><strong>Section 12.3.4 / Steps 6–7 · Model and app · How does a fixed queue budget differ from marking all calls above a threshold?</strong></p>
 
 <a id="lesson-12-3-4-step-6"></a>
 
@@ -202,6 +219,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-12-3-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -231,7 +250,9 @@ Keep the original fitting data and all settings except the declared query variat
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-3-4)
 
-**Continue.** [12.4 · Compute support, confidence and lift from baskets](../04-association-rules/README.md#compute-support-confidence-and-lift-from-baskets). Fifteen email subscriptions support a joint event. Divide by the correct population before calling the result support, confidence or lift.
+**You’re ready to continue when you can compare anomaly detectors under a fixed review budget** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [12.4 · Association Rule Mining](../04-association-rules/README.md#compute-support-confidence-and-lift-from-baskets). There you will calculate a conditional rule frequency using the right baskets.
 
 <!-- learning-navigation: start 12.3.4 bottom -->
 

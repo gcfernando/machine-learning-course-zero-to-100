@@ -1,16 +1,23 @@
 <!-- node-id: 2.2.5; role: section -->
 # Verify a derivative numerically
+
+**By the end of this unit, you can check the direction of a derivative using two nearby loss values.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.2 Calculus](README.md#calculus-measure-how-a-small-change-matters) → 2.2.5 Verify a Derivative Numerically
 
 **Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.2 · Calculus: measure how a small change matters](README.md#calculus-measure-how-a-small-change-matters) → 2.2.5 · Verify a Derivative Numerically. [Full numbered map](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [2.2 · Calculus](README.md#calculus-measure-how-a-small-change-matters) introduces how to compare the loss of two guesses for the same outcomes.
+
+**Before you start.** A slope compares a change in output with the change in input that produced it. A derivative describes that slope very close to a given point. [Revisit 2.1 · Linear Algebra](../01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Verify a derivative numerically](#lesson-2-2-5-part-1) · [2. Work through the example](#lesson-2-2-5-part-2) · [3. Follow the prediction to the client](#lesson-2-2-5-part-3) · [Practice and answers](#lesson-2-2-5-practice)
+[1. Verify a derivative numerically](#lesson-2-2-5-part-1) · [2. Work it out · Check the direction of a derivative using two nearby loss values](#lesson-2-2-5-part-2) · [3. From the saved model to the browser](#lesson-2-2-5-part-3) · [Practice and answers](#lesson-2-2-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-2-2-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 2.2.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 2.2.5 / Steps 1–3 · Verify a derivative numerically</strong></p>
 
 <a id="lesson-2-2-5-step-1"></a>
 
@@ -53,11 +60,13 @@ A centered finite difference estimates a derivative by dividing the change betwe
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a slope to understand a small change. For a large change, calculate the result again because the slope can vary.
+
 Use this as a check on a differentiable calculation. Too large a step can include curvature effects; too small a step can lose precision when subtracting nearly equal floating-point numbers. At a boundary you may need a one-sided check.
 
 <a id="lesson-2-2-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 2.2.5 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 2.2.5 / Steps 4–5 · Work it out · Check the direction of a derivative using two nearby loss values</strong></p>
 
 <a id="lesson-2-2-5-step-4"></a>
 
@@ -79,6 +88,10 @@ The curve evaluates constant guesses on these four observed outcomes. The square
 <a id="lesson-2-2-5-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** If the loss on the right is larger, what sign should a slope have?
+
+**Worked reasoning.** Subtract left loss from right loss and divide by a positive distance. Reversing only the numerator flips the sign.
 
 Manually choose h=0.01. L(0.26)=0.3076 and L(0.24)=0.3176. Their difference divided by 0.02 gives −0.5. The script uses h=0.0001 and checks closeness to the derivative propagated through the calculation.
 
@@ -133,6 +146,8 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.2.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -142,9 +157,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 6 · <code>gradient</code> | <code>[-4]</code> |
 | Terminal · final line | <code>1e-08 -4.0</code> |
 
+</details>
+
 <a id="lesson-2-2-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 2.2.5 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 2.2.5 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-2-5-step-6"></a>
 
@@ -172,6 +189,8 @@ Use the numerical check on q offline. Passing a fractional contact count such as
 
 <a id="quiz-2-2-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -189,7 +208,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Source record](../sources.md)
 
-Continue to [2.3 · Optimization: choose a setting by a declared objective](../03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective).
+**You’re ready to continue when you can check the direction of a derivative using two nearby loss values** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.3 · Optimization Foundations](../03-optimization/README.md#optimization-choose-a-setting-by-a-declared-objective). There you will choose a guess by comparing its training loss with another candidate’s.
 
 <!-- learning-navigation: start 2.2.5 bottom -->
 

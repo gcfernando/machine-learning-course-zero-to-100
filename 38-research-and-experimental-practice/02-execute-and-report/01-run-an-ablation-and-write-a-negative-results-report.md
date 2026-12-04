@@ -1,14 +1,21 @@
 <!-- node-id: 38.2.1; role: section -->
 # Run an Ablation and Write a Negative-Results Report
+
+**By the end of this unit, you can isolate one feature’s contribution with an ablation comparison.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [38 Research and Experimental Practice](../README.md#research-and-experimental-practice) → [38.2 Execute and Report](README.md#execute-and-report) → 38.2.1 Run an Ablation and Write a Negative-Results Report
+
+**Build on the parent lesson.** [38.2 · Execute and Report](README.md#execute-and-report) introduces how to report a reproduction even when the improvement is smaller than expected.
+
+**Before you start.** A protocol states in advance what you will compare and how. An independent result comes from evidence that did not select the original finding. [Revisit 15.6.1 · Selection Principles](../../15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/01-selection-principles.md#selection-principles).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Run an Ablation and Write a Negative-Results Report](#lesson-38-2-1-part-1) · [2. Run an Ablation and Write a Negative-Results Report](#lesson-38-2-1-part-2) · [3. What happened to the metric and decisions when the training fraction replaced the fitted probabilities?](#lesson-38-2-1-part-3) · [Practice and answers](#lesson-38-2-1-practice)
+[1. Run an Ablation and Write a Negative-Results Report](#lesson-38-2-1-part-1) · [2. Work it out · Isolate one feature’s contribution with an ablation comparison](#lesson-38-2-1-part-2) · [3. Model and app · What happened to the metric and decisions when the training fraction replaced the fitted probabilities?](#lesson-38-2-1-part-3) · [Practice and answers](#lesson-38-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-38-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 38.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 38.2.1 / Steps 1–3 · Run an Ablation and Write a Negative-Results Report</strong></p>
 
 <a id="lesson-38-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can an added feature hurt on held-out data?
+Fit one candidate with channel and another without it. Can an added feature hurt on held-out data?
 
-Removing the features and predicting the training fraction provides a simple reference. In the worked program, start with <code>new_error</code> at <code>1.3</code>. Follow that value to the result in step 5.
+Removing the features and predicting the training fraction provides a simple reference.
 
 <a id="lesson-38-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ A new sensor may duplicate a signal or encode random noise. Keep the same train/
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use controlled comparisons for a research claim. When multiple things change, describe the result as a combined change until you can isolate its cause.
+
 Use an ablation when the goal is to isolate the contribution of one modeling choice.
 
 <a id="lesson-38-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 38.2.1 / Steps 4–5 · Run an Ablation and Write a Negative-Results Report</strong></p>
+<p class="lesson-band"><strong>Section 38.2.1 / Steps 4–5 · Work it out · Isolate one feature’s contribution with an ablation comparison</strong></p>
 
 <a id="lesson-38-2-1-step-4"></a>
 
@@ -85,12 +94,20 @@ Follow the input into the calculation. Publish a failure at the frozen setting. 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Fit one candidate with channel and another without it. Use this case to isolate one feature’s contribution with an ablation comparison.
+
+**Worked reasoning.** Keep data splits, fitting procedure and metric fixed so the comparison addresses the contribution of channel.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 38.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>new_error</code> | <code>1.3</code> |
 | Terminal · final line | <code>0.3</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -125,7 +142,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-38-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 38.2.1 / Steps 6–7 · What happened to the metric and decisions when the training fraction replaced the fitted probabilities?</strong></p>
+<p class="lesson-band"><strong>Section 38.2.1 / Steps 6–7 · Model and app · What happened to the metric and decisions when the training fraction replaced the fitted probabilities?</strong></p>
 
 <a id="lesson-38-2-1-step-6"></a>
 
@@ -168,6 +185,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-38-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -194,7 +213,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-38-2-1)
 
-**Continue.** [38.3 · Advanced Electives](../03-advanced-electives/README.md#advanced-electives). Extending a method to another scientific setting requires identifying which assumptions the call data can actually check.
+**You’re ready to continue when you can isolate one feature’s contribution with an ablation comparison** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [38.3 · Advanced Electives](../03-advanced-electives/README.md#advanced-electives). There you will decide whether a specialization has an appropriate observation and a testable objective.
 
 <!-- learning-navigation: start 38.2.1 bottom -->
 

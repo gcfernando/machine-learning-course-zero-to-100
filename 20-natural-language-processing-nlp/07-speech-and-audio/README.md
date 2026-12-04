@@ -1,16 +1,23 @@
 <!-- node-id: 20.7; role: topic -->
 # Inspect the sampling contract before a speech model
+
+**By the end of this unit, you can calculate audio duration from a sample count and a sampling rate.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.7 Speech and Audio Processing (Optional)
 
 **Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
 
+**Build on the parent lesson.** [20 · Natural Language Processing (NLP)](../README.md#natural-language-processing) introduces how to identify the text and target needed for a genuine language task.
+
+**Before you start.** A document is one text example. A token is one piece a language program reads. In the shared call table, email is a category name rather than a message. [Revisit 6.2.1 · Statistical Data Types](../../06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md#choose-a-plot-that-matches-the-kind-of-value).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Inspect the sampling contract before a speech model](#lesson-20-7-part-1) · [2. Inspect the sampling contract before a speech model](#lesson-20-7-part-2) · [3. Which two properties should you verify before interpreting a speech signal?](#lesson-20-7-part-3) · [Practice and answers](#lesson-20-7-practice)
+[1. Inspect the sampling contract before a speech model](#lesson-20-7-part-1) · [2. Work it out · Calculate audio duration from a sample count and a sampling rate](#lesson-20-7-part-2) · [3. Model and app · Which two properties should you verify before interpreting a speech signal?](#lesson-20-7-part-3) · [Practice and answers](#lesson-20-7-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-20-7-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 20.7 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 20.7 / Steps 1–3 · Inspect the sampling contract before a speech model</strong></p>
 
 <a id="lesson-20-7-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How many samples represent a tenth of a second?
+A recording has 16,000 samples at 8,000 samples per second. How many samples represent a tenth of a second?
 
-A phone call record gives no sampling rate or waveform. In the worked program, start with <code>query</code> at <code>440</code>. Follow that value to the result in step 5.
+A phone call record gives no sampling rate or waveform.
 
 <a id="lesson-20-7-step-2"></a>
 
@@ -61,11 +68,13 @@ Whisper/wav2vec-style systems perform speech recognition, text-to-speech systems
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a text method on actual language observations. When only channel and count are available, the tabular model is the appropriate comparison.
+
 Check sample rate, channels and duration before using speech features or comparing audio clips.
 
 <a id="lesson-20-7-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 20.7 / Steps 4–5 · Inspect the sampling contract before a speech model</strong></p>
+<p class="lesson-band"><strong>Topic 20.7 / Steps 4–5 · Work it out · Calculate audio duration from a sample count and a sampling rate</strong></p>
 
 <a id="lesson-20-7-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A recording has 16,000 samples at 8,000 samples per second. Use this case to calculate audio duration from a sample count and a sampling rate.
+
+**Worked reasoning.** Divide sample count by sample rate to get two seconds. A channel label alone contains neither measurement.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 20.7.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 3 · <code>sample_rate</code> | <code>16000</code> |
 | Line 8 · <code>peak</code> | <code>440</code> |
 | Terminal · final line | <code>440.0 8000.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -161,7 +178,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-20-7-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 20.7 / Steps 6–7 · Which two properties should you verify before interpreting a speech signal?</strong></p>
+<p class="lesson-band"><strong>Topic 20.7 / Steps 6–7 · Model and app · Which two properties should you verify before interpreting a speech signal?</strong></p>
 
 <a id="lesson-20-7-step-6"></a>
 
@@ -206,6 +223,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-20-7"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -235,7 +254,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-7)
 
-**Continue.** [20.8 · Choose a library by its task and artifact contract](../08-libraries/README.md#choose-a-library-by-its-task-and-artifact-contract). A saved tokenizer and vocabulary are part of a text model's serving contract, just as the channel order is part of this tabular artifact.
+**You’re ready to continue when you can calculate audio duration from a sample count and a sampling rate** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [20.8 · NLP Libraries](../08-libraries/README.md#choose-a-library-by-its-task-and-artifact-contract). There you will identify the text-processing artifacts that must accompany a trained model.
 
 <!-- learning-navigation: start 20.7 bottom -->
 

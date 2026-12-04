@@ -1,16 +1,23 @@
 <!-- node-id: 9.3.2; role: section -->
 # Respect group and time structure
+
+**By the end of this unit, you can respect time and label availability when constructing a validation fold.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → [9.3 Cross-Validation](README.md#rotate-development-folds-while-preserving-the-contract) → 9.3.2 Structure-Aware Methods
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9.3 · Cross-Validation](README.md#rotate-development-folds-while-preserving-the-contract) introduces how to trace which customers are fitted and which are held out in one validation round.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Respect group and time structure](#lesson-9-3-2-part-1) · [2. Respect group and time structure](#lesson-9-3-2-part-2) · [3. Which observed dates verify that the earliest group’s labels had arrived before calibration began?](#lesson-9-3-2-part-3) · [Practice and answers](#lesson-9-3-2-practice)
+[1. Respect group and time structure](#lesson-9-3-2-part-1) · [2. Work it out · Respect time and label availability when constructing a validation fold](#lesson-9-3-2-part-2) · [3. Model and app · Which observed dates verify that the earliest group’s labels had arrived before calibration began?](#lesson-9-3-2-part-3) · [Practice and answers](#lesson-9-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-9-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 9.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 9.3.2 / Steps 1–3 · Respect group and time structure</strong></p>
 
 <a id="lesson-9-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can the same customer appear on both sides?
+An early call’s outcome is reported after training ends. Can the same customer appear on both sides?
 
-Respect both customer boundaries and label availability when constructing evaluation groups. In the worked program, start with <code>groups</code> at <code>[&#x27;A&#x27;, &#x27;A&#x27;, &#x27;B&#x27;, &#x27;B&#x27;, &#x27;C&#x27;, &#x27;C&#x27;]</code>. Follow that value to the result in step 5.
+Respect both customer boundaries and label availability when constructing evaluation groups.
 
 <a id="lesson-9-3-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Spatial folds hold out regions or separated blocks when nearby observations shar
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Match group or time splits to the source of dependence. Check when labels mature as well as when events occur.
 
 <a id="lesson-9-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 9.3.2 / Steps 4–5 · Respect group and time structure</strong></p>
+<p class="lesson-band"><strong>Section 9.3.2 / Steps 4–5 · Work it out · Respect time and label availability when constructing a validation fold</strong></p>
 
 <a id="lesson-9-3-2-step-4"></a>
 
@@ -89,12 +98,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An early call’s outcome is reported after training ends. Use this case to respect time and label availability when constructing a validation fold.
+
+**Worked reasoning.** The call date alone makes it look eligible. Its label release time rules it out of that fit.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>groups</code> | <code>[&#x27;A&#x27;, &#x27;A&#x27;, &#x27;B&#x27;, &#x27;B&#x27;, &#x27;C&#x27;, &#x27;C&#x27;]</code> |
 | Terminal · final line | <code>time [0, 1, 2] [4, 5]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -144,7 +161,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 9.3.2 / Steps 6–7 · Which observed dates verify that the earliest group’s labels had arrived before calibration began?</strong></p>
+<p class="lesson-band"><strong>Section 9.3.2 / Steps 6–7 · Model and app · Which observed dates verify that the earliest group’s labels had arrived before calibration began?</strong></p>
 
 <a id="lesson-9-3-2-step-6"></a>
 
@@ -187,6 +204,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -216,7 +235,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-3-2)
 
-**Continue.** [9.3.3 · Keep candidate selection inside nested validation](03-keep-candidate-selection-inside-nested-validation.md#keep-candidate-selection-inside-nested-validation). Nested validation separates choosing a candidate from estimating the quality of that choice.
+**You’re ready to continue when you can respect time and label availability when constructing a validation fold** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.3.3 · Nested Cross-Validation](03-keep-candidate-selection-inside-nested-validation.md#keep-candidate-selection-inside-nested-validation). There you will keep an outer validation group independent of inner model selection.
 
 <!-- learning-navigation: start 9.3.2 bottom -->
 

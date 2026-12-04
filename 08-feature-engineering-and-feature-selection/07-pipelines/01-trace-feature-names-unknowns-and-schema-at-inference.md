@@ -1,16 +1,23 @@
 <!-- node-id: 8.7.1; role: section -->
 # Trace feature names, unknowns and schema at inference
+
+**By the end of this unit, you can verify feature order and width when an incoming category is unfamiliar.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.7 Preprocessing Pipelines](README.md#keep-preprocessing-and-prediction-together) → 8.7.1 Verify a Fitted Transformation at Inference
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8.7 · Preprocessing Pipelines](README.md#keep-preprocessing-and-prediction-together) introduces how to reuse a complete fitted preprocessing chain for prediction.
+
+**Before you start.** A feature is an input to a model. A transformation expresses that input in a form the model can use. [Revisit 7 · Data Cleaning and Preprocessing](../../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Trace feature names, unknowns and schema at inference](#lesson-8-7-1-part-1) · [2. Trace feature names, unknowns and schema at inference](#lesson-8-7-1-part-2) · [3. What would a third channel column do to the current estimator?](#lesson-8-7-1-part-3) · [Practice and answers](#lesson-8-7-1-practice)
+[1. Trace feature names, unknowns and schema at inference](#lesson-8-7-1-part-1) · [2. Work it out · Verify feature order and width when an incoming category is unfamiliar](#lesson-8-7-1-part-2) · [3. Model and app · What would a third channel column do to the current estimator?](#lesson-8-7-1-part-3) · [Practice and answers](#lesson-8-7-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-8-7-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 8.7.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 8.7.1 / Steps 1–3 · Trace feature names, unknowns and schema at inference</strong></p>
 
 <a id="lesson-8-7-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which raw field becomes which numerical column?
+Take a new channel the encoder has never seen. Which raw field becomes which numerical column?
 
-Trace a named feature through validation, its saved encoded position and the response warning. In the worked program, start with <code>query</code> at <code>[None, &#x27;drone&#x27;]</code>. Follow that value to the result in step 5.
+Trace a named feature through validation, its saved encoded position and the response warning.
 
 <a id="lesson-8-7-1-step-2"></a>
 
@@ -61,11 +68,13 @@ The script checks rejection of an unexpected field, transforms the fresh query, 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Transform information that exists at prediction time. If the raw observation is unavailable or invalid, address that before choosing a numerical representation.
+
 Validate raw names and units before encoding and keep the numerical vector consistent with the saved model.
 
 <a id="lesson-8-7-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 8.7.1 / Steps 4–5 · Trace feature names, unknowns and schema at inference</strong></p>
+<p class="lesson-band"><strong>Section 8.7.1 / Steps 4–5 · Work it out · Verify feature order and width when an incoming category is unfamiliar</strong></p>
 
 <a id="lesson-8-7-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Take a new channel the encoder has never seen. Use this case to verify feature order and width when an incoming category is unfamiliar.
+
+**Worked reasoning.** Count the output slots before scoring. The fallback can change their values, but the model still needs its fitted number and order of inputs.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.7.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 11 · <code>request</code> | <code>{&#x27;items&#x27;: None, &#x27;service&#x27;: &#x27;drone&#x27;}</code> |
 | Line 20 · <code>bad</code> | <code>{&#x27;items&#x27;: None, &#x27;service&#x27;: &#x27;drone&#x27;, &#x27;post_call_duration&#x27;: 99}</code> |
 | Terminal · final line | <code>extra field rejected True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -174,7 +191,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-7-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 8.7.1 / Steps 6–7 · What would a third channel column do to the current estimator?</strong></p>
+<p class="lesson-band"><strong>Section 8.7.1 / Steps 6–7 · Model and app · What would a third channel column do to the current estimator?</strong></p>
 
 <a id="lesson-8-7-1-step-6"></a>
 
@@ -217,6 +234,8 @@ The client displays **29.5%** and the contact decision. It also displays a warni
 
 <a id="quiz-8-7-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -246,7 +265,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-7-1)
 
-**Continue.** [9 · Split data for the question you will answer](../../09-data-splitting-validation-strategy-and-data-leakage/README.md#split-data-for-the-question-you-will-answer). Match the split to the intended deployment claim and reserve final outcomes until choices are frozen.
+**You’re ready to continue when you can verify feature order and width when an incoming category is unfamiliar** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9 · Data Splitting, Validation Strategy, and Data Leakage](../../09-data-splitting-validation-strategy-and-data-leakage/README.md#split-data-for-the-question-you-will-answer). There you will design a split that tests future calls from previously unseen customers.
 
 <!-- learning-navigation: start 8.7.1 bottom -->
 

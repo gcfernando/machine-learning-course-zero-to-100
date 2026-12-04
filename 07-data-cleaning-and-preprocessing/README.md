@@ -1,5 +1,8 @@
 <!-- node-id: 7; role: chapter -->
 # Data cleaning and preprocessing
+
+**By the end of this unit, you can choose how to handle a replay, a missing count and an invalid count.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -17,11 +20,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A cleaning rule checks what a value means. A learned replacement is a number calculated from accepted training values. [Revisit 6.2 · Understanding Data Types](../06-exploratory-data-analysis-eda/02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Data cleaning and preprocessing](#lesson-7-part-1) · [2. Data cleaning and preprocessing](#lesson-7-part-2) · [3. Which cleaning action depends on training statistics?](#lesson-7-part-3) · [Practice and answers](#lesson-7-practice)
+[1. Data cleaning and preprocessing](#lesson-7-part-1) · [2. Work it out · Choose how to handle a replay, a missing count and an invalid count](#lesson-7-part-2) · [3. Model and app · Which cleaning action depends on training statistics?](#lesson-7-part-3) · [Practice and answers](#lesson-7-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,7 +50,7 @@
 
 <a id="lesson-7-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 7 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 7 / Steps 1–3 · Data cleaning and preprocessing</strong></p>
 
 <a id="lesson-7-step-1"></a>
 
@@ -79,6 +84,8 @@ After the topic quizzes, [run the order and stock cleaning project](../40-clean-
 
 ## 3. When and where to use it
 
+**Choose the situation.** Apply fixed domain checks as soon as the field is understood. Learn numerical replacements from the training records after splitting.
+
 Apply deterministic intake rules before fitting preprocessing. Preserve the source rows and the reasons for any rejection.
 
 Handle each defect according to the field contract before learning any replacement from data.
@@ -87,7 +94,7 @@ Clean the raw event stream before allocating accepted customers to cohorts. Incl
 
 <a id="lesson-7-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 7 / Steps 4–5 · Data cleaning and preprocessing</strong></p>
+<p class="lesson-band"><strong>Chapter 7 / Steps 4–5 · Work it out · Choose how to handle a replay, a missing count and an invalid count</strong></p>
 
 <a id="lesson-7-step-4"></a>
 
@@ -112,6 +119,10 @@ The first event appears twice with the same ID. The last two records violate dif
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Would dropping every imperfect row fix all three?
+
+**Worked reasoning.** A replay needs deduplication, a permitted blank can be retained, and an impossible count needs its own recorded disposition.
+
 **Work it through on paper.** Account for 384 accepted rows, two replayed deliveries and two quarantined rows. The total is 388. An accepted row can still have an unknown contact count.
 
 **Manual calculation or check.** Keep one copy of the replay. Put the unparseable date and negative count in the rejection report. Reconcile all 388 source rows as 384 accepted + 2 replays + 2 rejected.
@@ -130,7 +141,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-7-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 7 / Steps 6–7 · Which cleaning action depends on training statistics?</strong></p>
+<p class="lesson-band"><strong>Chapter 7 / Steps 6–7 · Model and app · Which cleaning action depends on training statistics?</strong></p>
 
 <a id="lesson-7-step-6"></a>
 
@@ -183,7 +194,9 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-7)
 
-**Continue.** [7.1 · Was the shelf empty or unmeasured?](01-handling-missing-values/README.md#was-the-shelf-empty-or-unmeasured). Distinguish a missing measurement from a known zero before aggregating contact history.
+**You’re ready to continue when you can choose how to handle a replay, a missing count and an invalid count** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [7.1 · Handling Missing Values](01-handling-missing-values/README.md#was-the-shelf-empty-or-unmeasured). There you will preserve the distinction between an unknown count and a measured zero.
 
 <!-- learning-navigation: start 7 bottom -->
 

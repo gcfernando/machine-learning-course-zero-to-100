@@ -1,16 +1,23 @@
 <!-- node-id: 17.2.2; role: section -->
 # Name the denominator in each fairness definition
+
+**By the end of this unit, you can calculate group-specific rates and state what each denominator represents.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [17 Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) → [17.2 Fairness and Bias](README.md#compare-harms-using-an-explicit-decision-policy) → 17.2.2 Fairness Definitions
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [17.2 · Fairness and Bias](README.md#compare-harms-using-an-explicit-decision-policy) introduces how to define the group, outcome and denominator before interpreting a fairness difference.
+
+**Before you start.** A selection rate divides selected people or cases by the eligible people or cases in a group. A true-positive rate uses only actual positives. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Name the denominator in each fairness definition](#lesson-17-2-2-part-1) · [2. Name the denominator in each fairness definition](#lesson-17-2-2-part-2) · [3. What denominator is implied by 15 out of 48 email calls?](#lesson-17-2-2-part-3) · [Practice and answers](#lesson-17-2-2-practice)
+[1. Name the denominator in each fairness definition](#lesson-17-2-2-part-1) · [2. Work it out · Calculate group-specific rates and state what each denominator represents](#lesson-17-2-2-part-2) · [3. Model and app · What denominator is implied by 15 out of 48 email calls?](#lesson-17-2-2-part-3) · [Practice and answers](#lesson-17-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-17-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 17.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 17.2.2 / Steps 1–3 · Name the denominator in each fairness definition</strong></p>
 
 <a id="lesson-17-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does equality compare?
+Three contacted positives among five actual positives give a true-positive rate of 3/5. What does equality compare?
 
-Fifteen positives among 48 email calls answers a rate question about email calls. In the worked program, start with <code>counts</code> at <code>{&#x27;A&#x27;: [3, 1, 1, 3], &#x27;B&#x27;: [1, 1, 3, 3]}</code>. Follow that value to the result in step 5.
+Fifteen positives among 48 email calls answers a rate question about email calls.
 
 <a id="lesson-17-2-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Individual fairness requires a justified similarity measure. Counterfactual fair
 
 ## 3. When and where to use it
 
+**Choose the situation.** Declare the group and the decision before comparing rates. Different denominators answer different fairness questions.
+
 Choose a fairness rate by its denominator and the decision error whose burden you want to measure.
 
 <a id="lesson-17-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 17.2.2 / Steps 4–5 · Name the denominator in each fairness definition</strong></p>
+<p class="lesson-band"><strong>Section 17.2.2 / Steps 4–5 · Work it out · Calculate group-specific rates and state what each denominator represents</strong></p>
 
 <a id="lesson-17-2-2-step-4"></a>
 
@@ -90,12 +99,20 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Three contacted positives among five actual positives give a true-positive rate of 3/5. Use this case to calculate group-specific rates and state what each denominator represents.
+
+**Worked reasoning.** False-positive rate uses actual negatives as its denominator instead.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 17.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>counts</code> | <code>{&#x27;A&#x27;: [3, 1, 1, 3], &#x27;B&#x27;: [1, 1, 3, 3]}</code> |
 | Terminal · final line | <code>B TPR 0.25 FPR 0.25 PPV 0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -143,7 +160,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-17-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 17.2.2 / Steps 6–7 · What denominator is implied by 15 out of 48 email calls?</strong></p>
+<p class="lesson-band"><strong>Section 17.2.2 / Steps 6–7 · Model and app · What denominator is implied by 15 out of 48 email calls?</strong></p>
 
 <a id="lesson-17-2-2-step-6"></a>
 
@@ -186,6 +203,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-17-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -215,7 +234,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-17-2-2)
 
-**Continue.** [17.2.3 · Mitigate a stated harm and verify side effects](03-mitigate-a-stated-harm-and-verify-side-effects.md#mitigate-a-stated-harm-and-verify-side-effects). A different threshold can reduce some unwanted contacts while missing subscribers. Recount benefits and costs for each affected group.
+**You’re ready to continue when you can calculate group-specific rates and state what each denominator represents** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [17.2.3 · Mitigation Strategies](03-mitigate-a-stated-harm-and-verify-side-effects.md#mitigate-a-stated-harm-and-verify-side-effects). There you will evaluate the benefit and cost of a proposed fairness intervention.
 
 <!-- learning-navigation: start 17.2.2 bottom -->
 

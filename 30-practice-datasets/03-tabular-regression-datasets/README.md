@@ -1,5 +1,8 @@
 <!-- node-id: 30.3; role: topic -->
 # Tabular Regression Datasets
+
+**By the end of this unit, you can interpret a numerical prediction error in the target’s units.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → 30.3 Tabular Regression Datasets
@@ -13,11 +16,15 @@
 | 30.3.3 | Section | [Boston Housing Dataset (Deprecated) → California Housing](03-boston-housing-dataset-deprecated-california-housing.md#boston-housing-dataset-deprecated-california-housing) |
 | 30.3.4 | Section | [Wine Quality Dataset](04-wine-quality-dataset.md#wine-quality-dataset) |
 
+**Build on the parent lesson.** [30 · Practice Datasets](../README.md#practice-datasets) introduces how to check whether a second dataset supports the same prediction question.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Tabular Regression Datasets](#lesson-30-3-part-1) · [2. Tabular Regression Datasets](#lesson-30-3-part-2) · [3. What units would you expect from a continuous response versus a probability error?](#lesson-30-3-part-3) · [Practice and answers](#lesson-30-3-practice)
+[1. Tabular Regression Datasets](#lesson-30-3-part-1) · [2. Work it out · Interpret a numerical prediction error in the target’s units](#lesson-30-3-part-2) · [3. Model and app · What units would you expect from a continuous response versus a probability error?](#lesson-30-3-part-3) · [Practice and answers](#lesson-30-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,15 +49,15 @@
 
 <a id="lesson-30-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 30.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 30.3 / Steps 1–3 · Tabular Regression Datasets</strong></p>
 
 <a id="lesson-30-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How far off is a continuous prediction?
+An absolute error of five could mean minutes or euros. How far off is a continuous prediction?
 
-A continuous response has units and a range. In the worked program, start with <code>errors</code> at <code>[-2, 4]</code>. Follow that value to the result in step 5.
+A continuous response has units and a range.
 
 <a id="lesson-30-3-step-2"></a>
 
@@ -64,11 +71,13 @@ Regression predicts a numeric quantity. For a small synthetic price table calcul
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Choose regression when the requested target is a numerical measurement with meaningful units.
 
 <a id="lesson-30-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 30.3 / Steps 4–5 · Tabular Regression Datasets</strong></p>
+<p class="lesson-band"><strong>Topic 30.3 / Steps 4–5 · Work it out · Interpret a numerical prediction error in the target’s units</strong></p>
 
 <a id="lesson-30-3-step-4"></a>
 
@@ -99,12 +108,20 @@ Follow the input into the calculation. Report test size, units and a simple base
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An absolute error of five could mean minutes or euros. Use this case to interpret a numerical prediction error in the target’s units.
+
+**Worked reasoning.** Read the target definition before interpreting the size of that error.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>errors</code> | <code>[-2, 4]</code> |
 | Terminal · final line | <code>3.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 30.3 / Steps 6–7 · What units would you expect from a continuous response versus a probability error?</strong></p>
+<p class="lesson-band"><strong>Topic 30.3 / Steps 6–7 · Model and app · What units would you expect from a continuous response versus a probability error?</strong></p>
 
 <a id="lesson-30-3-step-6"></a>
 
@@ -189,6 +206,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -220,7 +239,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-3)
 
-**Continue.** [30.3.1 · Salary and Experience Dataset](01-salary-and-experience-dataset.md#salary-and-experience-dataset). Salary and experience are measured on different axes. In the shared model, standardization applies to a contact count and preserves its declared raw unit.
+**You’re ready to continue when you can interpret a numerical prediction error in the target’s units** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.3.1 · Salary and Experience Dataset](01-salary-and-experience-dataset.md#salary-and-experience-dataset). There you will put salary measurements on a common time basis before fitting.
 
 <!-- learning-navigation: start 30.3 bottom -->
 

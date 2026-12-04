@@ -1,5 +1,8 @@
 <!-- node-id: 24.4; role: topic -->
 # Model-Free Methods
+
+**By the end of this unit, you can update an action estimate from an observed transition.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → 24.4 Model-Free Methods
@@ -13,11 +16,15 @@
 | 24.4.3 | Section | [Actor–Critic Methods](03-actor-critic-methods.md#actorcritic-methods) |
 | 24.4.4 | Section | [Verify a Tabular RL Experiment](04-verify-a-tabular-rl-experiment.md#verify-a-tabular-rl-experiment) |
 
+**Build on the parent lesson.** [24 · Reinforcement Learning](../README.md#reinforcement-learning) introduces how to identify which action outcomes a historical contact table cannot show.
+
+**Before you start.** A policy chooses actions. A state describes the situation, and a reward is a numerical consequence assigned under a stated rule. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Model-Free Methods](#lesson-24-4-part-1) · [2. Model-Free Methods](#lesson-24-4-part-2) · [3. How can incomplete action coverage limit model-free learning?](#lesson-24-4-part-3) · [Practice and answers](#lesson-24-4-practice)
+[1. Model-Free Methods](#lesson-24-4-part-1) · [2. Work it out · Update an action estimate from an observed transition](#lesson-24-4-part-2) · [3. Model and app · How can incomplete action coverage limit model-free learning?](#lesson-24-4-part-3) · [Practice and answers](#lesson-24-4-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -42,15 +49,15 @@
 
 <a id="lesson-24-4-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 24.4 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 24.4 / Steps 1–3 · Model-Free Methods</strong></p>
 
 <a id="lesson-24-4-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What can we estimate from complete episodes?
+Record the state, chosen action, reward and next state from one step. What can we estimate from complete episodes?
 
-Learning from experience still requires evidence of the actions tried. In the worked program, start with <code>returns</code> at <code>[2, 4, 0]</code>. Follow that value to the result in step 5.
+Learning from experience still requires evidence of the actions tried.
 
 <a id="lesson-24-4-step-2"></a>
 
@@ -64,11 +71,13 @@ Monte Carlo evaluation averages sampled returns from episodes that visited the s
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a sequential decision model when actions affect later opportunities. A static call table contains only the action actually recorded for each opportunity.
+
 Use model-free learning when sampled experience is available in place of a trusted transition table.
 
 <a id="lesson-24-4-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 24.4 / Steps 4–5 · Model-Free Methods</strong></p>
+<p class="lesson-band"><strong>Topic 24.4 / Steps 4–5 · Work it out · Update an action estimate from an observed transition</strong></p>
 
 <a id="lesson-24-4-step-4"></a>
 
@@ -98,12 +107,20 @@ Follow the input into the calculation. Track the number of episodes along with t
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Record the state, chosen action, reward and next state from one step. Use this case to update an action estimate from an observed transition.
+
+**Worked reasoning.** These observations can form a learning target even when no complete transition table is known.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 24.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>returns</code> | <code>[2, 4, 0]</code> |
 | Terminal · final line | <code>2.0</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -144,7 +161,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-24-4-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 24.4 / Steps 6–7 · How can incomplete action coverage limit model-free learning?</strong></p>
+<p class="lesson-band"><strong>Topic 24.4 / Steps 6–7 · Model and app · How can incomplete action coverage limit model-free learning?</strong></p>
 
 <a id="lesson-24-4-step-6"></a>
 
@@ -187,6 +204,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-24-4"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -218,7 +237,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-4)
 
-**Continue.** [24.4.1 · Value-Based Methods](01-value-based-methods.md#value-based-methods). An action-value estimates a future return under an action. A subscription probability cannot become that return without a reward and dynamics.
+**You’re ready to continue when you can update an action estimate from an observed transition** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [24.4.1 · Value-Based Methods](01-value-based-methods.md#value-based-methods). There you will move an action value part of the way toward a learning target.
 
 <!-- learning-navigation: start 24.4 bottom -->
 

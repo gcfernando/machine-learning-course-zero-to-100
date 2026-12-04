@@ -1,16 +1,23 @@
 <!-- node-id: 22.6.1; role: section -->
 # Audit an exposure-aware popularity policy
+
+**By the end of this unit, you can compare item popularity using both clicks and exposure.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [22 Recommender Systems](../README.md#recommender-systems) → [22.6 Evaluation](README.md#read-a-ranking-metric-with-its-denominator) → 22.6.1 Evaluate an Exposure-Aware Ranking Policy
 
 **Before you begin.** [9.3.2 · Respect group and time structure](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure) · [15.1.1 · Confusion-Matrix-Based Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics) · [18.5.2 · Mask future positions before attention](../../18-deep-learning/05-sequence-models/02-mask-future-positions-before-attention.md#mask-future-positions-before-attention)
 
+**Build on the parent lesson.** [22.6 · Evaluation](README.md#read-a-ranking-metric-with-its-denominator) introduces how to calculate precision and recall at a declared recommendation cutoff.
+
+**Before you start.** Exposure means the user had an opportunity to see an item. A recommendation ranks or selects items for such opportunities. [Revisit 15.1 · Classification Metrics](../../15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md#classification-metrics).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Audit an exposure-aware popularity policy](#lesson-22-6-1-part-1) · [2. Audit an exposure-aware popularity policy](#lesson-22-6-1-part-2) · [3. Why inspect exposures alongside totals in a popularity audit?](#lesson-22-6-1-part-3) · [Practice and answers](#lesson-22-6-1-practice)
+[1. Audit an exposure-aware popularity policy](#lesson-22-6-1-part-1) · [2. Work it out · Compare item popularity using both clicks and exposure](#lesson-22-6-1-part-2) · [3. Model and app · Why inspect exposures alongside totals in a popularity audit?](#lesson-22-6-1-part-3) · [Practice and answers](#lesson-22-6-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-22-6-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 22.6.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 22.6.1 / Steps 1–3 · Audit an exposure-aware popularity policy</strong></p>
 
 <a id="lesson-22-6-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why inspect exposures alongside totals in a popularity audit?
+An item with eight clicks in eighty displays has a lower click rate than one with four clicks in ten displays, even though it has more total clicks. Why inspect exposures alongside totals in a popularity audit?
 
-Count exposure to each channel before treating raw subscription totals as a popularity policy's performance. In the worked program, start with <code>training</code> at <code>[&#x27;A&#x27;, &#x27;B&#x27;, &#x27;A&#x27;, &#x27;C&#x27;, &#x27;B&#x27;]</code>. Follow that value to the result in step 5.
+Count exposure to each channel before treating raw subscription totals as a popularity policy's performance.
 
 <a id="lesson-22-6-1-step-2"></a>
 
@@ -59,11 +66,13 @@ Fit popularity only on events before day five. At day eight, evaluate fixed elig
 
 ## 3. When and where to use it
 
+**Choose the situation.** Evaluate recommendations against what was available and shown. A missing interaction alone cannot establish dislike.
+
 Compare popularity under comparable exposure, especially when position changes the chance of interaction.
 
 <a id="lesson-22-6-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 22.6.1 / Steps 4–5 · Audit an exposure-aware popularity policy</strong></p>
+<p class="lesson-band"><strong>Section 22.6.1 / Steps 4–5 · Work it out · Compare item popularity using both clicks and exposure</strong></p>
 
 <a id="lesson-22-6-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the printed quantities with the denominator and candidate set stated above.
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Which has the larger click rate, eight clicks in eighty displays or four clicks in ten displays?
+
+**Worked reasoning.** Eight divided by eighty gives 10%, while four divided by ten gives 40%. Total clicks alone reverse that comparison.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 22.6.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the printed quantities with the denominator and candidate set stated above.
 | Line 4 · <code>candidates</code> | <code>{&#x27;U1&#x27;: [&#x27;C&#x27;, &#x27;E&#x27;], &#x27;U5&#x27;: [&#x27;A&#x27;, &#x27;C&#x27;], &#x27;U2&#x27;: [&#x27;B&#x27;, &#x27;E&#x27;]}</code> |
 | Line 10 · <code>values</code> | <code>[0.666667]</code> |
 | Terminal · final line | <code>[0.666667]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -153,7 +170,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-22-6-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 22.6.1 / Steps 6–7 · Why inspect exposures alongside totals in a popularity audit?</strong></p>
+<p class="lesson-band"><strong>Section 22.6.1 / Steps 6–7 · Model and app · Why inspect exposures alongside totals in a popularity audit?</strong></p>
 
 <a id="lesson-22-6-1-step-6"></a>
 
@@ -196,6 +213,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-22-6-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -224,7 +243,9 @@ You are ready when your result agrees and your interpretation respects the candi
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-22-6-1)
 
-**Continue.** [22.7 · Declare an exploration probability](../07-advanced-topics-optional/README.md#declare-an-exploration-probability). An exploration probability has to be logged when selecting a channel. It cannot be recovered from one unobserved action's zero row count.
+**You’re ready to continue when you can compare item popularity using both clicks and exposure** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [22.7 · Advanced Topics (Optional)](../07-advanced-topics-optional/README.md#declare-an-exploration-probability). There you will identify when historical display choices prevent an offline policy comparison.
 
 <!-- learning-navigation: start 22.6.1 bottom -->
 

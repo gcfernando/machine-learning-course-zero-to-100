@@ -1,5 +1,8 @@
 <!-- node-id: 17; role: chapter -->
 # Responsible AI: fairness, privacy and security
+
+**By the end of this unit, you can identify who can review, correct and communicate a disputed contact decision.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -16,11 +19,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A policy specifies an action. Accountability means that someone is assigned to examine that action and can respond when it is disputed. [Revisit 5.1 · Problem Definition](../05-problem-framing-and-data-collection/01-problem-definition/README.md#define-the-decision-before-fitting-a-model).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Responsible AI: fairness, privacy and security](#lesson-17-part-1) · [2. Responsible AI: fairness, privacy and security](#lesson-17-part-2) · [3. What evidence would help someone challenge a contact decision?](#lesson-17-part-3) · [Practice and answers](#lesson-17-practice)
+[1. Responsible AI: fairness, privacy and security](#lesson-17-part-1) · [2. Work it out · Identify who can review, correct and communicate a disputed contact decision](#lesson-17-part-2) · [3. Model and app · What evidence would help someone challenge a contact decision?](#lesson-17-part-3) · [Practice and answers](#lesson-17-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -44,7 +49,7 @@
 
 <a id="lesson-17-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 17 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 17 / Steps 1–3 · Responsible AI: fairness, privacy and security</strong></p>
 
 <a id="lesson-17-step-1"></a>
 
@@ -81,6 +86,8 @@ Ten instructional units include explanations, local diagrams, practical code, se
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use operational records to review actual decisions. A numerical score alone cannot resolve a complaint or establish fairness.
+
 Review possible harms when predictions influence people or scarce resources. Define the decision and the party who can intervene.
 
 A contact recommendation can affect people.
@@ -89,7 +96,7 @@ Threshold selection happens after probability calibration. Changing the cutoff c
 
 <a id="lesson-17-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 17 / Steps 4–5 · Responsible AI: fairness, privacy and security</strong></p>
+<p class="lesson-band"><strong>Chapter 17 / Steps 4–5 · Work it out · Identify who can review, correct and communicate a disputed contact decision</strong></p>
 
 <a id="lesson-17-step-4"></a>
 
@@ -109,6 +116,10 @@ These are later evaluation opportunities. A contact recommendation can be follow
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** An operator can see “contact” but cannot correct a wrong count. Use this case to identify who can review, correct and communicate a disputed contact decision.
+
+**Worked reasoning.** Name who can recover the original record, judge the correction and tell the caller what happened.
+
 **Work it through on paper.** Keep the decision time, submitted values, model version and decision policy needed to reconstruct the result. A customer’s later outcome alone cannot explain which rule the operator used.
 
 **Manual calculation or check.** At cutoff 0.1 all 96 final calls are marked for contact. The 29 subscriptions earn 29 × 5 points and 67 non-subscriptions cost 67 × 2. The total is 145 − 134 = 11 points.
@@ -125,7 +136,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-17-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 17 / Steps 6–7 · What evidence would help someone challenge a contact decision?</strong></p>
+<p class="lesson-band"><strong>Chapter 17 / Steps 6–7 · Model and app · What evidence would help someone challenge a contact decision?</strong></p>
 
 <a id="lesson-17-step-6"></a>
 
@@ -178,7 +189,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-17)
 
-**Continue.** [17.1 · Record who is accountable and how decisions can be challenged](01-governance/README.md#record-who-is-accountable-and-how-decisions-can-be-challenged). A reviewer needs the decision time and model version to reconstruct what the client saw. Preserve the evidence needed for a challenge.
+**You’re ready to continue when you can identify who can review, correct and communicate a disputed contact decision** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [17.1 · Ethics and Governance](01-governance/README.md#record-who-is-accountable-and-how-decisions-can-be-challenged). There you will separate replaying a disputed score from resolving the caller’s complaint.
 
 <!-- learning-navigation: start 17 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 18.1.2; role: section -->
 # Compare activations at a stated input
+
+**By the end of this unit, you can compare two activation functions on the same input.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [18 Deep Learning](../README.md#deep-learning) → [18.1 Neural Network Fundamentals](README.md#read-a-weighted-input) → 18.1.2 Activation Functions
 
 **Before you begin.** [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [2.2.1 · Derivatives from nearby values](../../02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md#derivatives-from-nearby-values) · [14.2 · Take a step using the objective slope](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope)
 
+**Build on the parent lesson.** [18.1 · Neural Network Fundamentals](README.md#read-a-weighted-input) introduces how to calculate a neuron’s weighted input before its activation.
+
+**Before you start.** A weight multiplies an input. A bias adds a constant. A layer applies such operations and a further rule, called an activation. A gradient tracks how an error changes with a weight. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare activations at a stated input](#lesson-18-1-2-part-1) · [2. Compare activations at a stated input](#lesson-18-1-2-part-2) · [3. Why check an activation on both sides of a bend?](#lesson-18-1-2-part-3) · [Practice and answers](#lesson-18-1-2-practice)
+[1. Compare activations at a stated input](#lesson-18-1-2-part-1) · [2. Work it out · Compare two activation functions on the same input](#lesson-18-1-2-part-2) · [3. Model and app · Why check an activation on both sides of a bend?](#lesson-18-1-2-part-3) · [Practice and answers](#lesson-18-1-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,21 +42,21 @@
 
 <a id="lesson-18-1-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 18.1.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 18.1.2 / Steps 1–3 · Compare activations at a stated input</strong></p>
 
 <a id="lesson-18-1-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why check an activation on both sides of a bend?
+At input zero, ReLU takes the larger of zero and zero. Why check an activation on both sides of a bend?
 
-A nonlinear activation changes both the output and how a training correction travels backward. In the worked program, start with <code>x</code> at <code>[1]</code>. Follow that value to the result in step 5.
+A nonlinear activation changes both the output and how a training correction travels backward.
 
 <a id="lesson-18-1-2-step-2"></a>
 
 ## 2. What it is and why it matters
 
-What does this tiny neural calculation change? Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
+If a tensor is unfamiliar, think of a table with a declared size along each axis. Complete the [chapter setup](../README.md), including tensor shapes and the gradient bridge, before using it.
 
 Sigmoid and tanh saturate for large-magnitude inputs and their derivatives can become small. ReLU keeps positive inputs and clips negatives at zero; a zero region can stop its local gradient. Leaky ReLU and ELU retain a negative-side response. GELU and SiLU are smooth choices used in neural systems. GLU and SwiGLU multiply value and gate branches. Softmax normalizes class scores along a declared class dimension.
 
@@ -59,11 +66,13 @@ Sigmoid and tanh saturate for large-magnitude inputs and their derivatives can b
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a neural candidate when the available observations support the proposed representation. Compare against a simple model on the same held-out calls.
+
 Select an activation for the range and gradient behavior required at that layer.
 
 <a id="lesson-18-1-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 18.1.2 / Steps 4–5 · Compare activations at a stated input</strong></p>
+<p class="lesson-band"><strong>Section 18.1.2 / Steps 4–5 · Work it out · Compare two activation functions on the same input</strong></p>
 
 <a id="lesson-18-1-2-step-4"></a>
 
@@ -94,6 +103,12 @@ Read the category and its printed value together. The surrounding calculation st
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** At input zero, ReLU takes the larger of zero and zero. Use this case to compare two activation functions on the same input.
+
+**Worked reasoning.** The sigmoid gives one half. Their output ranges make them useful for different purposes.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 18.1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -101,6 +116,8 @@ Read the category and its printed value together. The surrounding calculation st
 | Line 3 · <code>x</code> | <code>[1]</code> |
 | Line 4 · <code>values</code> | <code>[0.731059, 0.761594, 1, 0.841345, 0.731059]</code> |
 | Terminal · final line | <code>[0.731059, 0.761594, 1.0, 0.841345, 0.731059]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-18-1-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 18.1.2 / Steps 6–7 · Why check an activation on both sides of a bend?</strong></p>
+<p class="lesson-band"><strong>Section 18.1.2 / Steps 6–7 · Model and app · Why check an activation on both sides of a bend?</strong></p>
 
 <a id="lesson-18-1-2-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-18-1-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -219,7 +238,9 @@ You are ready when your calculation agrees and your explanation preserves the de
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-18-1-2)
 
-**Continue.** [18.1.3 · Follow a gradient through a computation graph](03-follow-a-gradient-through-a-computation-graph.md#follow-a-gradient-through-a-computation-graph). Follow the dependence of loss on an upstream weight. A flat activation can block the update even when the probability is wrong.
+**You’re ready to continue when you can compare two activation functions on the same input** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [18.1.3 · Forward Propagation and Backpropagation](03-follow-a-gradient-through-a-computation-graph.md#follow-a-gradient-through-a-computation-graph). There you will trace how a small change propagates forward and how derivatives multiply backward.
 
 <!-- learning-navigation: start 18.1.2 bottom -->
 

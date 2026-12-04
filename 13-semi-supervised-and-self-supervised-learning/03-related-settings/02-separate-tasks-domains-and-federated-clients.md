@@ -1,16 +1,23 @@
 <!-- node-id: 13.3.2; role: section -->
 # Separate tasks, domains and federated clients
+
+**By the end of this unit, you can weight client updates according to the agreed unit of influence.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [13 Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) → [13.3 Related Learning Settings](README.md#decide-which-scarce-labels-to-acquire) → 13.3.2 Meta-Learning, Domain Generalization and Federated Learning
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [13.3 · Related Learning Settings](README.md#decide-which-scarce-labels-to-acquire) introduces how to distinguish requesting a label from receiving one.
+
+**Before you start.** A verified label is an observed answer. A pseudo-label is a guess offered as training information. [Revisit 10 · Supervised Learning](../../10-supervised-learning/README.md#supervised-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Separate tasks, domains and federated clients](#lesson-13-3-2-part-1) · [2. Separate tasks, domains and federated clients](#lesson-13-3-2-part-2) · [3. Does a domain defined by channel also identify a federated client?](#lesson-13-3-2-part-3) · [Practice and answers](#lesson-13-3-2-practice)
+[1. Separate tasks, domains and federated clients](#lesson-13-3-2-part-1) · [2. Work it out · Weight client updates according to the agreed unit of influence](#lesson-13-3-2-part-2) · [3. Model and app · Does a domain defined by channel also identify a federated client?](#lesson-13-3-2-part-3) · [Practice and answers](#lesson-13-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-13-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 13.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 13.3.2 / Steps 1–3 · Separate tasks, domains and federated clients</strong></p>
 
 <a id="lesson-13-3-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What is the evaluation unit?
+One site has one call and another has three. What is the evaluation unit?
 
-Treating channels as domains changes the question to transfer across channels. In the worked program, start with <code>clients</code> at <code>[[2, 1], [6, 3]]</code>. Follow that value to the result in step 5.
+Treating channels as domains changes the question to transfer across channels.
 
 <a id="lesson-13-3-2-step-2"></a>
 
@@ -59,11 +66,13 @@ Federated learning leaves local records on clients and aggregates updates. A cli
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use extra input-only examples when their relationship to the labeled task is defensible. Keep genuine held-out answers for judging the result.
+
 Choose task, domain or client comparisons according to the actual differences between data sources.
 
 <a id="lesson-13-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 13.3.2 / Steps 4–5 · Separate tasks, domains and federated clients</strong></p>
+<p class="lesson-band"><strong>Section 13.3.2 / Steps 4–5 · Work it out · Weight client updates according to the agreed unit of influence</strong></p>
 
 <a id="lesson-13-3-2-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** One site has one call and another has three. Use this case to weight client updates according to the agreed unit of influence.
+
+**Worked reasoning.** Giving every call equal weight assigns the sites one quarter and three quarters respectively.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 13.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>weighted</code> | <code>2.5</code> |
 | Line 3 · <code>equal</code> | <code>2</code> |
 | Terminal · final line | <code>client squared errors [2.25, 0.25]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -147,7 +164,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-13-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 13.3.2 / Steps 6–7 · Does a domain defined by channel also identify a federated client?</strong></p>
+<p class="lesson-band"><strong>Section 13.3.2 / Steps 6–7 · Model and app · Does a domain defined by channel also identify a federated client?</strong></p>
 
 <a id="lesson-13-3-2-step-6"></a>
 
@@ -190,6 +207,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-13-3-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -219,7 +238,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-13-3-2)
 
-**Continue.** [13.3.3 · Compare training orders with a fixed budget](03-compare-training-orders-with-a-fixed-budget.md#compare-training-orders-with-a-fixed-budget). Compare two training orders using the same customers, starting values and update budget. Reserve later customer cohorts for the frozen evaluation.
+**You’re ready to continue when you can weight client updates according to the agreed unit of influence** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [13.3.3 · Teach a Model in Order of Difficulty](03-compare-training-orders-with-a-fixed-budget.md#compare-training-orders-with-a-fixed-budget). There you will test a curriculum order without changing the amount of training.
 
 <!-- learning-navigation: start 13.3.2 bottom -->
 

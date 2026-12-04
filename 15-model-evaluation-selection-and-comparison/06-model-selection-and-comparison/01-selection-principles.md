@@ -1,14 +1,21 @@
 <!-- node-id: 15.6.1; role: section -->
 # Selection Principles
+
+**By the end of this unit, you can keep model selection evidence distinct from a final performance estimate.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.6 Model Selection and Comparison](README.md#model-selection-and-comparison) → 15.6.1 Selection Principles
+
+**Build on the parent lesson.** [15.6 · Model Selection and Comparison](README.md#model-selection-and-comparison) introduces how to declare an evaluation rule for choosing between competing models.
+
+**Before you start.** A score is a numerical prediction. A threshold turns it into an action. A metric summarizes a specified kind of success or error. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Selection Principles](#lesson-15-6-1-part-1) · [2. Selection Principles](#lesson-15-6-1-part-2) · [3. Why keep repeated opportunities together during selection?](#lesson-15-6-1-part-3) · [Practice and answers](#lesson-15-6-1-practice)
+[1. Selection Principles](#lesson-15-6-1-part-1) · [2. Work it out · Keep model selection evidence distinct from a final performance estimate](#lesson-15-6-1-part-2) · [3. Model and app · Why keep repeated opportunities together during selection?](#lesson-15-6-1-part-3) · [Practice and answers](#lesson-15-6-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-6-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.6.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.6.1 / Steps 1–3 · Selection Principles</strong></p>
 
 <a id="lesson-15-6-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-When would you keep a simpler model?
+If ten candidates compete on the same final score, the winner benefited from that selection. When would you keep a simpler model?
 
-Separate candidate selection from the final assessment. In the worked program, start with <code>candidate</code> at <code>4</code>. Follow that value to the result in step 5.
+Separate candidate selection from the final assessment.
 
 <a id="lesson-15-6-1-step-2"></a>
 
@@ -55,11 +62,13 @@ The baseline costs five minutes of error per case. Deployment requires at least 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a metric for the specific probability, decision or user outcome being assessed. A single number rarely measures all three.
+
 Declare the selection criterion and untouched final data before choosing among models.
 
 <a id="lesson-15-6-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.6.1 / Steps 4–5 · Selection Principles</strong></p>
+<p class="lesson-band"><strong>Section 15.6.1 / Steps 4–5 · Work it out · Keep model selection evidence distinct from a final performance estimate</strong></p>
 
 <a id="lesson-15-6-1-step-4"></a>
 
@@ -85,12 +94,20 @@ Follow the input into the calculation. Selecting this requirement after seeing f
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If ten candidates compete on the same final score, the winner benefited from that selection. Use this case to keep model selection evidence distinct from a final performance estimate.
+
+**Worked reasoning.** Use a separate development group to choose it.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.6.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>candidate</code> | <code>4</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -126,7 +143,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-6-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.6.1 / Steps 6–7 · Why keep repeated opportunities together during selection?</strong></p>
+<p class="lesson-band"><strong>Section 15.6.1 / Steps 6–7 · Model and app · Why keep repeated opportunities together during selection?</strong></p>
 
 <a id="lesson-15-6-1-step-6"></a>
 
@@ -169,6 +186,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-6-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-6-1)
 
-**Continue.** [15.6.2 · Statistical Comparison](02-statistical-comparison.md#statistical-comparison). Resample customers as pairs of calls when estimating variation. An interval from individual call draws ignores the paired design.
+**You’re ready to continue when you can keep model selection evidence distinct from a final performance estimate** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.6.2 · Statistical Comparison](02-statistical-comparison.md#statistical-comparison). There you will preserve pairing and customer grouping when comparing two models.
 
 <!-- learning-navigation: start 15.6.1 bottom -->
 

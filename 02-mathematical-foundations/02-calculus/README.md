@@ -1,5 +1,8 @@
 <!-- node-id: 2.2; role: topic -->
 # Calculus: measure how a small change matters
+
+**By the end of this unit, you can compare the loss of two guesses for the same outcomes.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → 2.2 Calculus
@@ -12,11 +15,15 @@
 4. **2.2.4** [Matrix calculus and automatic differentiation](04-matrix-calculus-and-automatic-differentiation.md#matrix-calculus-and-automatic-differentiation)
 5. **2.2.5** [Verify a derivative numerically](05-verify-a-derivative-numerically.md#verify-a-derivative-numerically)
 
+**Build on the parent lesson.** [2 · Mathematical Foundations](../README.md#mathematical-foundations) introduces how to use a small table of outcomes to calculate the squared error of a probability guess.
+
+**Before you start.** A slope compares a change in output with the change in input that produced it. A derivative describes that slope very close to a given point. [Revisit 2.1 · Linear Algebra](../01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Calculus: measure how a small change matters](#lesson-2-2-part-1) · [2. Work through the example](#lesson-2-2-part-2) · [3. Follow the prediction to the client](#lesson-2-2-part-3) · [Practice and answers](#lesson-2-2-practice)
+[1. Calculus: measure how a small change matters](#lesson-2-2-part-1) · [2. Work it out · Compare the loss of two guesses for the same outcomes](#lesson-2-2-part-2) · [3. From the saved model to the browser](#lesson-2-2-part-3) · [Practice and answers](#lesson-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,7 +48,7 @@
 
 <a id="lesson-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 2.2 / Steps 1–3 · Calculus: measure how a small change matters</strong></p>
 
 <a id="lesson-2-2-step-1"></a>
 
@@ -59,11 +66,13 @@ A loss assigns a numerical penalty to a prediction. Use the mean squared probabi
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a slope to understand a small change. For a large change, calculate the result again because the slope can vary.
+
 Use calculus when you can vary a numerical setting smoothly. Use a finite comparison for distinct categories such as phone and email. Converting email into the number 1 does not create a meaningful halfway channel.
 
 <a id="lesson-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 2.2 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 2.2 / Steps 4–5 · Work it out · Compare the loss of two guesses for the same outcomes</strong></p>
 
 <a id="lesson-2-2-step-4"></a>
 
@@ -85,6 +94,10 @@ The curve evaluates constant guesses on these four observed outcomes. The square
 <a id="lesson-2-2-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** With two zeros and two ones, how often does a constant zero miss by one?
+
+**Worked reasoning.** Twice. Its average squared error is one half. Guessing one half makes each squared error one quarter.
 
 For the two yes calls, (0.25 − 1)² = 0.5625 each. For the two no calls, (0.25 − 0)² = 0.0625 each. The four-call mean is 0.3125. Move the dial to 0.5 and every squared error becomes 0.25.
 
@@ -133,6 +146,8 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 
 **Hessians.** For a loss x² + 3y², the gradient is (2x,6y). Its derivative is the diagonal matrix with entries 2 and 6. The loss bends more steeply in the y direction, so the same step size can affect the two coordinates differently.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -140,9 +155,11 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 | Line 1 · <code>estimate</code> | <code>5</code> |
 | Terminal · final line | <code>local slope 4.0</code> |
 
+</details>
+
 <a id="lesson-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 2.2 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 2.2 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-2-2-step-6"></a>
 
@@ -170,6 +187,8 @@ The user enters earlier contacts and channel, not q. Changing a trial q in the o
 
 <a id="quiz-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -195,7 +214,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 - [2.2.4 Matrix calculus and automatic differentiation](04-matrix-calculus-and-automatic-differentiation.md)
 - [2.2.5 Verify a derivative numerically](05-verify-a-derivative-numerically.md)
 
-Continue to [2.2.1 · Derivatives from nearby values](01-derivatives-from-nearby-values.md#derivatives-from-nearby-values).
+**You’re ready to continue when you can compare the loss of two guesses for the same outcomes** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [2.2.1 · Single-Variable Calculus](01-derivatives-from-nearby-values.md#derivatives-from-nearby-values). There you will use the sign of a derivative to choose a direction for improving one guess.
 
 <!-- learning-navigation: start 2.2 bottom -->
 

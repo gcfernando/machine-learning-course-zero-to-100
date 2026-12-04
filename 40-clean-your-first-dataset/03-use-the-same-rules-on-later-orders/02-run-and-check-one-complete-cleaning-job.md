@@ -1,16 +1,23 @@
 <!-- node-id: 40.3.2; role: section -->
 # Run and check one complete cleaning job
+
+**By the end of this unit, you can verify repeatability by comparing cleaned records and their audit trail.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [40 Clean Your First Dataset](../README.md#clean-your-first-dataset) → [40.3 Use the Same Rules on Later Orders](README.md#use-the-same-rules-on-later-orders) → 40.3.2 Run and Check One Complete Cleaning Job
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [40.3 · Use the Same Rules on Later Orders](README.md#use-the-same-rules-on-later-orders) introduces how to apply the saved cleaning rules when a later valid value exceeds the training maximum.
+
+**Before you start.** Raw records are the values as delivered. A cleaning contract records what to accept, transform or quarantine and any replacements learned from training. [Revisit 7.1.1 · Identifying Missing Values](../../07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md#which-tokens-carry-missing-information).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Run and check one complete cleaning job](#lesson-40-3-2-part-1) · [2. Run and check one complete cleaning job](#lesson-40-3-2-part-2) · [3. Which three counts should reconcile with the source record count?](#lesson-40-3-2-part-3) · [Practice and answers](#lesson-40-3-2-practice)
+[1. Run and check one complete cleaning job](#lesson-40-3-2-part-1) · [2. Work it out · Verify repeatability by comparing cleaned records and their audit trail](#lesson-40-3-2-part-2) · [3. Model and app · Which three counts should reconcile with the source record count?](#lesson-40-3-2-part-3) · [Practice and answers](#lesson-40-3-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-40-3-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 40.3.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 40.3.2 / Steps 1–3 · Run and check one complete cleaning job</strong></p>
 
 <a id="lesson-40-3-2-step-1"></a>
 
@@ -59,11 +66,13 @@ Run fit on the training file first and apply on the later file second using the 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Preserve a raw copy and an audit trail. Reuse learned quantities on later records unless intentionally training a new version.
+
 Run the entire job on a bounded fixture when checking that parsing, fitting and auditing work together.
 
 <a id="lesson-40-3-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 40.3.2 / Steps 4–5 · Run and check one complete cleaning job</strong></p>
+<p class="lesson-band"><strong>Section 40.3.2 / Steps 4–5 · Work it out · Verify repeatability by comparing cleaned records and their audit trail</strong></p>
 
 <a id="lesson-40-3-2-step-4"></a>
 
@@ -94,11 +103,19 @@ Read each labeled card separately. The printed values describe the worked record
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Run the same input under the same saved rules twice. Use this case to verify repeatability by comparing cleaned records and their audit trail.
+
+**Worked reasoning.** Compare record identity, cleaned values and reasons for exclusions. Matching totals alone could hide a swapped record.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 40.3.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · final line | <code>5 [&#x27;duplicate&#x27;, &#x27;invalid_count&#x27;]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -146,7 +163,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-40-3-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 40.3.2 / Steps 6–7 · Which three counts should reconcile with the source record count?</strong></p>
+<p class="lesson-band"><strong>Section 40.3.2 / Steps 6–7 · Model and app · Which three counts should reconcile with the source record count?</strong></p>
 
 <a id="lesson-40-3-2-step-6"></a>
 
@@ -188,6 +205,8 @@ The backend validates field names, types and units, fills and scales the count, 
 The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-40.3.2"></a>
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -229,7 +248,9 @@ The commands write outputs/train-clean.csv, outputs/train-review.csv, outputs/ev
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-40-3-2)
 
-**Continue.** [40.3.3 · Check what an importer changes](03-check-what-an-importer-changes.md#check-what-an-importer-changes). Inspect how the importer represents an empty cell. Converting it to zero would change both the median calculation and the displayed probability.
+**You’re ready to continue when you can verify repeatability by comparing cleaned records and their audit trail** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [40.3.3 · Check What an Importer Changes](03-check-what-an-importer-changes.md#check-what-an-importer-changes). There you will detect a type conversion that destroys a meaningful source value.
 
 <!-- learning-navigation: start 40.3.2 bottom -->
 

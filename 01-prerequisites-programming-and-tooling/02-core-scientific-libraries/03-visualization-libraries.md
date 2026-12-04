@@ -1,5 +1,8 @@
 <!-- node-id: 1.2.3; role: section -->
 # Save a labeled parcel plot
+
+**By the end of this unit, you can read two outcomes from a labeled plot and explain the limits of a two-point comparison.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.2 Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) → 1.2.3 Visualization Libraries
@@ -8,11 +11,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1.2 · Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) introduces how to choose a Python library for reading a table, calculating a number or drawing a figure.
+
+**Before you start.** A table organizes observations in rows and fields in columns. An array holds values in numbered positions. [Revisit 1.1 · Python for Machine Learning](../01-python-for-machine-learning/README.md#python-for-machine-learning).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Save a labeled parcel plot](#lesson-1-2-3-part-1) · [2. Work through the example](#lesson-1-2-3-part-2) · [3. Follow the prediction to the client](#lesson-1-2-3-part-3) · [Practice and answers](#lesson-1-2-3-practice)
+[1. Save a labeled parcel plot](#lesson-1-2-3-part-1) · [2. Work it out · Read two outcomes from a labeled plot and explain the limits of a two-point comparison](#lesson-1-2-3-part-2) · [3. From the saved model to the browser](#lesson-1-2-3-part-3) · [Practice and answers](#lesson-1-2-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -37,7 +44,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-2-3-part-1"></a>
 
-<p class="lesson-band"><strong>Section 1.2.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 1.2.3 / Steps 1–3 · Save a labeled parcel plot</strong></p>
 
 <a id="lesson-1-2-3-step-1"></a>
 
@@ -55,11 +62,13 @@ An axis gives a position meaning. Here horizontal distance measures prior contac
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use labels to select named fields and positions for numerical operations. Check the names and order when moving from one representation to the other.
+
 Use a labeled plot for comparing observations at a glance and a table to report precise values. For just two observations avoid a smoothed curve: it would suggest a trend the data cannot support.
 
 <a id="lesson-1-2-3-part-2"></a>
 
-<p class="lesson-band"><strong>Section 1.2.3 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Section 1.2.3 / Steps 4–5 · Work it out · Read two outcomes from a labeled plot and explain the limits of a two-point comparison</strong></p>
 
 <a id="lesson-1-2-3-step-4"></a>
 
@@ -81,6 +90,10 @@ Read the count at the horizontal position and the outcome beside each mark. [Com
 <a id="lesson-1-2-3-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Two email calls with one earlier contact have outcomes 0 and 1. Use this case to read two outcomes from a labeled plot and explain the limits of a two-point comparison.
+
+**Worked reasoning.** Would a line joining them establish a trend? You have two observations at the same input, showing different outcomes.
 
 In `outcome_chart` each event receives its own horizontal line. Place both marks at x = 1, write the event ID at the left margin, and label the observed result beside each mark. The programming example prints the two source pairs (1, 0) and (1, 1).
 
@@ -178,6 +191,8 @@ print("PNG and offline HTML saved")
 
 **Guided change.** Change B to six parcels, predict which bar will be tallest, and regenerate both files. [Check your answer](solutions/plot_extensions.md).
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.2.3.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -185,9 +200,11 @@ print("PNG and offline HTML saved")
 | Terminal · first line | <code>A 2 parcels</code> |
 | Terminal · final line | <code>outputs/van-parcels.png</code> |
 
+</details>
+
 <a id="lesson-1-2-3-part-3"></a>
 
-<p class="lesson-band"><strong>Section 1.2.3 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Section 1.2.3 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-2-3-step-6"></a>
 
@@ -215,6 +232,8 @@ The chart in the lesson displays historical outcomes. The form’s 33.0% for 1/e
 
 <a id="quiz-1-2-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -237,7 +256,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [connect fitted transformations with an estimator](04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface).
+**You’re ready to continue when you can read two outcomes from a labeled plot and explain the limits of a two-point comparison** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.2.4 · Machine Learning Libraries](04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface). There you will identify the preprocessing values a fitted model needs for a new call.
 
 <!-- learning-navigation: start 1.2.3 bottom -->
 

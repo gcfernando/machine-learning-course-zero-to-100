@@ -1,14 +1,21 @@
 <!-- node-id: 30.1.1; role: section -->
 # Specify and Verify a Dataset Card
+
+**By the end of this unit, you can write a dataset description that identifies the target and limits of its evidence.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [30 Practice Datasets](../README.md#practice-datasets) → [30.1 How to Use These Datasets](README.md#how-to-use-these-datasets) → 30.1.1 Specify and Verify a Dataset Card
+
+**Build on the parent lesson.** [30.1 · How to Use These Datasets](README.md#how-to-use-these-datasets) introduces how to describe a dataset using both its rows and the entities behind them.
+
+**Before you start.** A dataset’s unit is what one row represents. Its target is what the exercise asks you to predict. Both can change when switching domains. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Specify and Verify a Dataset Card](#lesson-30-1-1-part-1) · [2. Specify and Verify a Dataset Card](#lesson-30-1-1-part-2) · [3. How can you verify the prediction-time claim on a dataset card?](#lesson-30-1-1-part-3) · [Practice and answers](#lesson-30-1-1-practice)
+[1. Specify and Verify a Dataset Card](#lesson-30-1-1-part-1) · [2. Work it out · Write a dataset description that identifies the target and limits of its evidence](#lesson-30-1-1-part-2) · [3. Model and app · How can you verify the prediction-time claim on a dataset card?](#lesson-30-1-1-part-3) · [Practice and answers](#lesson-30-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-30-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 30.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 30.1.1 / Steps 1–3 · Specify and Verify a Dataset Card</strong></p>
 
 <a id="lesson-30-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can someone identify the exact dataset you used?
+For the shared data write “subscribes within seven days” and “fictional calls.” Those two statements prevent confusing the intended target with real-world performance. Can someone identify the exact dataset you used?
 
-State when each label becomes available and which fields are available at prediction. In the worked program, start with <code>content</code> at <code>&#x27;a,b&#x27;</code>. Follow that value to the result in step 5.
+State when each label becomes available and which fields are available at prediction.
 
 <a id="lesson-30-1-1-step-2"></a>
 
@@ -55,11 +62,13 @@ A dataset card records provenance, version, rights, unit, target, schema, permit
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a practice dataset to test a named skill. Compare performance numbers only when the data, target, units and evaluation justify that comparison.
+
 Use a dataset card to record provenance, permitted uses, units, labels and known limitations.
 
 <a id="lesson-30-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 30.1.1 / Steps 4–5 · Specify and Verify a Dataset Card</strong></p>
+<p class="lesson-band"><strong>Section 30.1.1 / Steps 4–5 · Work it out · Write a dataset description that identifies the target and limits of its evidence</strong></p>
 
 <a id="lesson-30-1-1-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. The digest establishes byte identity. Ver
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** How would you write a dataset description that identifies the target and limits of its evidence?
+
+**Worked reasoning.** For the shared data write “subscribes within seven days” and “fictional calls.” Those two statements prevent confusing the intended target with real-world performance.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 30.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>content</code> | <code>&#x27;a,b&#x27;</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -133,7 +150,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-30-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 30.1.1 / Steps 6–7 · How can you verify the prediction-time claim on a dataset card?</strong></p>
+<p class="lesson-band"><strong>Section 30.1.1 / Steps 6–7 · Model and app · How can you verify the prediction-time claim on a dataset card?</strong></p>
 
 <a id="lesson-30-1-1-step-6"></a>
 
@@ -176,6 +193,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-30-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -202,7 +221,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-30-1-1)
 
-**Continue.** [30.2 · Tabular Classification Datasets](../02-tabular-classification-datasets/README.md#tabular-classification-datasets). Tabular classification needs an agreed class definition. Here one means subscription within seven days of a particular opportunity.
+**You’re ready to continue when you can write a dataset description that identifies the target and limits of its evidence** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [30.2 · Tabular Classification Datasets](../02-tabular-classification-datasets/README.md#tabular-classification-datasets). There you will compare accuracy with positive-class recall on an imbalanced task.
 
 <!-- learning-navigation: start 30.1.1 bottom -->
 

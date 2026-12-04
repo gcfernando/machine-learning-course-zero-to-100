@@ -1,16 +1,23 @@
 <!-- node-id: 6.3; role: topic -->
 # Inspect one distribution at a time
+
+**By the end of this unit, you can describe one variable using its distribution and a typical value.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → 6.3 Univariate Analysis
 
 **Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
 
+**Build on the parent lesson.** [6 · Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) introduces how to use a small exploratory summary to ask a specific question about the calls.
+
+**Before you start.** Exploring a dataset means counting, comparing or drawing its observed values before choosing a model. Keep the identity of each original row. [Revisit 5.1.2 · Framing the ML Task](../../05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Inspect one distribution at a time](#lesson-6-3-part-1) · [2. Inspect one distribution at a time](#lesson-6-3-part-2) · [3. Is six prior contacts an invalid request because the training maximum was five?](#lesson-6-3-part-3) · [Practice and answers](#lesson-6-3-practice)
+[1. Inspect one distribution at a time](#lesson-6-3-part-1) · [2. Work it out · Describe one variable using its distribution and a typical value](#lesson-6-3-part-2) · [3. Model and app · Is six prior contacts an invalid request because the training maximum was five?](#lesson-6-3-part-3) · [Practice and answers](#lesson-6-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-6-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 6.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 6.3 / Steps 1–3 · Inspect one distribution at a time</strong></p>
 
 <a id="lesson-6-3-step-1"></a>
 
@@ -59,11 +66,13 @@ Look first at the histogram. Its bins count observations in stated item ranges. 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use exploration to discover questions on development data. Use a fresh evaluation group to check claims chosen through exploration.
+
 Inspect an individual feature’s spread and missing count before studying relationships between features.
 
 <a id="lesson-6-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 6.3 / Steps 4–5 · Inspect one distribution at a time</strong></p>
+<p class="lesson-band"><strong>Topic 6.3 / Steps 4–5 · Work it out · Describe one variable using its distribution and a typical value</strong></p>
 
 <a id="lesson-6-3-step-4"></a>
 
@@ -88,12 +97,20 @@ A distribution is the pattern of frequencies across possible values. Skew refers
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For illustrative counts 0, 0, 1, 5, tally the frequencies before averaging. Use this case to describe one variable using its distribution and a typical value.
+
+**Worked reasoning.** Zero is the most frequent value even though the arithmetic mean is positive.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 6.3.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Terminal · first line | <code>items total,mean,median 61 5.083 4.0</code> |
 | Terminal · final line | <code>unique item values 7</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-6-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 6.3 / Steps 6–7 · Is six prior contacts an invalid request because the training maximum was five?</strong></p>
+<p class="lesson-band"><strong>Topic 6.3 / Steps 6–7 · Model and app · Is six prior contacts an invalid request because the training maximum was five?</strong></p>
 
 <a id="lesson-6-3-step-6"></a>
 
@@ -191,6 +208,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-6-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -219,7 +238,9 @@ You are ready when your output matches your hand calculation and your explanatio
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-3)
 
-**Continue.** [6.4 · Describe association without claiming its cause](../04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause). Compare conditional rates before investigating explanations, then examine how the records were generated.
+**You’re ready to continue when you can describe one variable using its distribution and a typical value** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [6.4 · Bivariate and Multivariate Analysis](../04-bivariate-and-multivariate-analysis/README.md#describe-association-without-claiming-its-cause). There you will compare two variables without treating an association as proof of cause.
 
 <!-- learning-navigation: start 6.3 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 31.3; role: topic -->
 # Advanced / Production Projects
+
+**By the end of this unit, you can distinguish a working local demonstration from evidence needed for deployment.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [31 Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) → 31.3 Advanced / Production Projects
+
+**Build on the parent lesson.** [31 · Practical Projects and Real-World Applications](../README.md#practical-projects-and-real-world-applications) introduces how to assemble evidence that lets another learner repeat one complete project.
+
+**Before you start.** A baseline is a simple reference method. A repeatable project includes the inputs, runnable steps, outputs and a defined comparison. [Revisit 10.1 · Baselines](../../10-supervised-learning/01-baselines/README.md#regression-baseline).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Advanced / Production Projects](#lesson-31-3-part-1) · [2. Advanced / Production Projects](#lesson-31-3-part-2) · [3. What must a production-oriented portfolio example show in addition to an estimate?](#lesson-31-3-part-3) · [Practice and answers](#lesson-31-3-practice)
+[1. Advanced / Production Projects](#lesson-31-3-part-1) · [2. Work it out · Distinguish a working local demonstration from evidence needed for deployment](#lesson-31-3-part-2) · [3. Model and app · What must a production-oriented portfolio example show in addition to an estimate?](#lesson-31-3-part-3) · [Practice and answers](#lesson-31-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-31-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 31.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 31.3 / Steps 1–3 · Advanced / Production Projects</strong></p>
 
 <a id="lesson-31-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What evidence makes a project production-ready?
+A successful request shows one path works. What evidence makes a project production-ready?
 
-Show reproducible inputs, saved transformations and a visible failure path before calling a prototype ready for a production review. In the worked program, start with <code>checks</code> at <code>[True, True, False]</code>. Follow that value to the result in step 5.
+Show reproducible inputs, saved transformations and a visible failure path before calling a prototype ready for a production review.
 
 <a id="lesson-31-3-step-2"></a>
 
@@ -55,11 +62,13 @@ The project requires a reproducible fit, schema validation and a rollback drill.
 
 ## 3. When and where to use it
 
+**Choose the situation.** Build the smallest project that tests your claim. Add deployment or monitoring work when the claim requires evidence about operational behavior.
+
 Use production-oriented exercises when recovery, ownership and monitoring can be tested under stated conditions.
 
 <a id="lesson-31-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 31.3 / Steps 4–5 · Advanced / Production Projects</strong></p>
+<p class="lesson-band"><strong>Topic 31.3 / Steps 4–5 · Work it out · Distinguish a working local demonstration from evidence needed for deployment</strong></p>
 
 <a id="lesson-31-3-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. Name each missing capability and link to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A successful request shows one path works. Use this case to distinguish a working local demonstration from evidence needed for deployment.
+
+**Worked reasoning.** Test expected load, failure handling, monitoring and recovery under the intended environment before claiming operational readiness.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 31.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>checks</code> | <code>[True, True, False]</code> |
 | Terminal · final line | <code>1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -124,7 +141,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-31-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 31.3 / Steps 6–7 · What must a production-oriented portfolio example show in addition to an estimate?</strong></p>
+<p class="lesson-band"><strong>Topic 31.3 / Steps 6–7 · Model and app · What must a production-oriented portfolio example show in addition to an estimate?</strong></p>
 
 <a id="lesson-31-3-step-6"></a>
 
@@ -167,6 +184,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-31-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -193,7 +212,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-31-3)
 
-**Continue.** [31.4 · Real-World Application Areas](../04-real-world-application-areas/README.md#real-world-application-areas). Translating the project to a new application requires checking when that application's measurements arrive and what its outcomes mean.
+**You’re ready to continue when you can distinguish a working local demonstration from evidence needed for deployment** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [31.4 · Real-World Application Areas](../04-real-world-application-areas/README.md#real-world-application-areas). There you will reframe the project for a new decision before reusing its machinery.
 
 <!-- learning-navigation: start 31.3 bottom -->
 

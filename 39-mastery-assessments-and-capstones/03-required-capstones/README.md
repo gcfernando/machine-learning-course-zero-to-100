@@ -1,5 +1,8 @@
 <!-- node-id: 39.3; role: topic -->
 # Required Capstones
+
+**By the end of this unit, you can assemble capstone evidence for both predictive quality and service behavior.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [39 Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) → 39.3 Required Capstones
@@ -11,11 +14,15 @@
 | 39.3.1 | Section | [Classical ML and Decision-Making](01-classical-ml-and-decision-making.md#classical-ml-and-decision-making) |
 | 39.3.2 | Section | [Local Production and Monitoring](02-local-production-and-monitoring.md#local-production-and-monitoring) |
 
+**Build on the parent lesson.** [39 · Mastery Assessments and Capstones](../README.md#mastery-assessments-and-capstones) introduces how to provide evidence that another learner can use to check a claimed result.
+
+**Before you start.** A capstone brings earlier skills together. A reviewer needs a record that links a claim to the exact input, procedure and observable result. [Revisit 31.5.1 · Document Portfolio Evidence](../../31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md#document-portfolio-evidence).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Required Capstones](#lesson-39-3-part-1) · [2. Required Capstones](#lesson-39-3-part-2) · [3. Can a carefully reported negative comparison count as a successful capstone?](#lesson-39-3-part-3) · [Practice and answers](#lesson-39-3-practice)
+[1. Required Capstones](#lesson-39-3-part-1) · [2. Work it out · Assemble capstone evidence for both predictive quality and service behavior](#lesson-39-3-part-2) · [3. Model and app · Can a carefully reported negative comparison count as a successful capstone?](#lesson-39-3-part-3) · [Practice and answers](#lesson-39-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -40,15 +47,15 @@
 
 <a id="lesson-39-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 39.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 39.3 / Steps 1–3 · Required Capstones</strong></p>
 
 <a id="lesson-39-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What evidence would stop a capstone release?
+One held-out comparison shows how a model scores. What evidence would stop a capstone release?
 
-A capstone can earn credit for reporting that a strong-looking model lost to the baseline on the chosen metric. In the worked program, start with <code>gates</code> at <code>[1, 0]</code>. Follow that value to the result in step 5.
+A capstone can earn credit for reporting that a strong-looking model lost to the baseline on the chosen metric.
 
 <a id="lesson-39-3-step-2"></a>
 
@@ -62,11 +69,13 @@ A capstone must survive independent replay. Missing frozen evaluation or recover
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the capstone to demonstrate transfer to a fresh case. If the check fails, revisit the specific skill it exposed before increasing the project scope.
+
 Choose complementary capstones for predictive quality and operational behavior.
 
 <a id="lesson-39-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 39.3 / Steps 4–5 · Required Capstones</strong></p>
+<p class="lesson-band"><strong>Topic 39.3 / Steps 4–5 · Work it out · Assemble capstone evidence for both predictive quality and service behavior</strong></p>
 
 <a id="lesson-39-3-step-4"></a>
 
@@ -92,12 +101,20 @@ Follow the input into the calculation. A gate passing makes a candidate eligible
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** One held-out comparison shows how a model scores. Use this case to assemble capstone evidence for both predictive quality and service behavior.
+
+**Worked reasoning.** One recorded request-response check shows what the service does. Keep both linked to the same model version.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 39.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>gates</code> | <code>[1, 0]</code> |
 | Terminal · final line | <code>hold</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -132,7 +149,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-39-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 39.3 / Steps 6–7 · Can a carefully reported negative comparison count as a successful capstone?</strong></p>
+<p class="lesson-band"><strong>Topic 39.3 / Steps 6–7 · Model and app · Can a carefully reported negative comparison count as a successful capstone?</strong></p>
 
 <a id="lesson-39-3-step-6"></a>
 
@@ -175,6 +192,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-39-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -204,7 +223,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-39-3)
 
-**Continue.** [39.3.1 · Classical ML and Decision-Making](01-classical-ml-and-decision-making.md#classical-ml-and-decision-making). Compute utility under the explicit reward table and compare it with probability error. Agreement on actions can hide a worse score.
+**You’re ready to continue when you can assemble capstone evidence for both predictive quality and service behavior** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [39.3.1 · Classical ML and Decision-Making](01-classical-ml-and-decision-making.md#classical-ml-and-decision-making). There you will report probability improvement separately from a change in decisions.
 
 <!-- learning-navigation: start 39.3 bottom -->
 

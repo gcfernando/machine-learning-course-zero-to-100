@@ -1,5 +1,8 @@
 <!-- node-id: 8.5; role: topic -->
 # Keep a feature only for a stated reason
+
+**By the end of this unit, you can decide whether a proposed feature can survive selection and deployment.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → 8.5 Feature Selection
@@ -17,11 +20,15 @@
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8 · Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) introduces how to turn the available call fields into an ordered row a model can use.
+
+**Before you start.** Feature selection chooses which inputs a model may use. A held-out group consists of records excluded from fitting. [Revisit 4.4.2 · Generalization](../../04-machine-learning-fundamentals/04-core-concepts/02-generalization.md#compare-training-success-with-new-cases).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Keep a feature only for a stated reason](#lesson-8-5-part-1) · [2. Keep a feature only for a stated reason](#lesson-8-5-part-2) · [3. Would a smaller training loss alone justify keeping a feature?](#lesson-8-5-part-3) · [Practice and answers](#lesson-8-5-practice)
+[1. Keep a feature only for a stated reason](#lesson-8-5-part-1) · [2. Work it out · Decide whether a proposed feature can survive selection and deployment](#lesson-8-5-part-2) · [3. Model and app · Would a smaller training loss alone justify keeping a feature?](#lesson-8-5-part-3) · [Practice and answers](#lesson-8-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -46,15 +53,15 @@
 
 <a id="lesson-8-5-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 8.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 8.5 / Steps 1–3 · Keep a feature only for a stated reason</strong></p>
 
 <a id="lesson-8-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a column that never changes help distinguish examples?
+A future field gives a beautiful development score. Can a column that never changes help distinguish examples?
 
-Specify how keeping a feature would improve the intended decision before running many searches. In the worked program, start with <code>query</code> at <code>[4, 1]</code>. Follow that value to the result in step 5.
+Specify how keeping a feature would improve the intended decision before running many searches.
 
 <a id="lesson-8-5-step-2"></a>
 
@@ -70,11 +77,13 @@ Feature selection can remove irrelevant or redundant inputs, reduce cost and imp
 
 ## 3. When and where to use it
 
+**Choose the situation.** Select inputs within development data. A useful-looking feature that arrives after the decision still fails the availability requirement.
+
 Select features to meet a declared aim, such as lower validation error or reduced serving cost.
 
 <a id="lesson-8-5-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 8.5 / Steps 4–5 · Keep a feature only for a stated reason</strong></p>
+<p class="lesson-band"><strong>Topic 8.5 / Steps 4–5 · Work it out · Decide whether a proposed feature can survive selection and deployment</strong></p>
 
 <a id="lesson-8-5-step-4"></a>
 
@@ -100,12 +109,20 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A future field gives a beautiful development score. Use this case to decide whether a proposed feature can survive selection and deployment.
+
+**Worked reasoning.** Cover all information unavailable at prediction. A field that disappears under that test cannot be part of the serving inputs.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 2 · <code>query</code> | <code>[4, 1]</code> |
 | Terminal · final line | <code>[[4]]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -157,7 +174,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-5-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 8.5 / Steps 6–7 · Would a smaller training loss alone justify keeping a feature?</strong></p>
+<p class="lesson-band"><strong>Topic 8.5 / Steps 6–7 · Model and app · Would a smaller training loss alone justify keeping a feature?</strong></p>
 
 <a id="lesson-8-5-step-6"></a>
 
@@ -200,6 +217,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -238,7 +257,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-5)
 
-**Continue.** [8.5.1 · Match a filter statistic to its inputs](01-match-a-filter-statistic-to-its-inputs.md#match-a-filter-statistic-to-its-inputs). Match a filter statistic to the input and target types and inspect the underlying counts.
+**You’re ready to continue when you can decide whether a proposed feature can survive selection and deployment** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.5.1 · Filter Methods](01-match-a-filter-statistic-to-its-inputs.md#match-a-filter-statistic-to-its-inputs). There you will choose a feature-screening statistic that respects the meaning of its values.
 
 <!-- learning-navigation: start 8.5 bottom -->
 

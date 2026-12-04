@@ -1,14 +1,21 @@
 <!-- node-id: 23.3.5; role: section -->
 # Verify Grounded Answers and Tool Trajectories
+
+**By the end of this unit, you can check that cited evidence actually supports the generated statement.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [23 Generative AI and Foundation Models](../README.md#generative-ai-and-foundation-models) → [23.3 Adapting Foundation Models](README.md#adapting-foundation-models) → 23.3.5 Verify Grounded Answers and Tool Trajectories
+
+**Build on the parent lesson.** [23.3 · Adapting Foundation Models](README.md#adapting-foundation-models) introduces how to choose how to keep a generated explanation current when model facts change.
+
+**Before you start.** A generator produces a possible output, such as a sentence. A verified response records the result actually returned for a call. [Revisit 20 · Natural Language Processing (NLP)](../../20-natural-language-processing-nlp/README.md#natural-language-processing).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Verify Grounded Answers and Tool Trajectories](#lesson-23-3-5-part-1) · [2. Verify Grounded Answers and Tool Trajectories](#lesson-23-3-5-part-2) · [3. Why check a retrieved event as well as a proposed tool's arguments?](#lesson-23-3-5-part-3) · [Practice and answers](#lesson-23-3-5-practice)
+[1. Verify Grounded Answers and Tool Trajectories](#lesson-23-3-5-part-1) · [2. Work it out · Check that cited evidence actually supports the generated statement](#lesson-23-3-5-part-2) · [3. Model and app · Why check a retrieved event as well as a proposed tool's arguments?](#lesson-23-3-5-part-3) · [Practice and answers](#lesson-23-3-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-23-3-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 23.3.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 23.3.5 / Steps 1–3 · Verify Grounded Answers and Tool Trajectories</strong></p>
 
 <a id="lesson-23-3-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Did the answer cite the evidence it actually used?
+Open the cited record and locate the numerical field. Did the answer cite the evidence it actually used?
 
-Check a claimed channel against the retrieved event and check the tool arguments separately. In the worked program, start with <code>answer</code> at <code>[&#x27;A&#x27;, 7]</code>. Follow that value to the result in step 5.
+Check a claimed channel against the retrieved event and check the tool arguments separately.
 
 <a id="lesson-23-3-5-step-2"></a>
 
@@ -55,11 +62,13 @@ A store policy card has stable ID A and states that returns take seven days. The
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use generation to express or explore information. For a live score, action or version, consult the specific verified record.
+
 Verify the result of each material tool action and check that retrieved evidence supports the final claim.
 
 <a id="lesson-23-3-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 23.3.5 / Steps 4–5 · Verify Grounded Answers and Tool Trajectories</strong></p>
+<p class="lesson-band"><strong>Section 23.3.5 / Steps 4–5 · Work it out · Check that cited evidence actually supports the generated statement</strong></p>
 
 <a id="lesson-23-3-5-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. For free text, evaluate claim support sep
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Open the cited record and locate the numerical field. Use this case to check that cited evidence actually supports the generated statement.
+
+**Worked reasoning.** A correct filename with a value that does not appear there fails the evidence check.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 23.3.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>answer</code> | <code>[&#x27;A&#x27;, 7]</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -130,7 +147,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-23-3-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 23.3.5 / Steps 6–7 · Why check a retrieved event as well as a proposed tool's arguments?</strong></p>
+<p class="lesson-band"><strong>Section 23.3.5 / Steps 6–7 · Model and app · Why check a retrieved event as well as a proposed tool&#x27;s arguments?</strong></p>
 
 <a id="lesson-23-3-5-step-6"></a>
 
@@ -173,6 +190,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-23-3-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -199,7 +218,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-23-3-5)
 
-**Continue.** [23.3.6 · Connect a Lesson Tool Through Model Context Protocol](06-connect-a-lesson-tool-through-model-context-protocol.md#connect-a-lesson-tool-through-model-context-protocol). Advertised tool schemas help construct requests. Authorization and server-side validation are separate from discovery.
+**You’re ready to continue when you can check that cited evidence actually supports the generated statement** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [23.3.6 · Connect a Lesson Tool Through Model Context Protocol](06-connect-a-lesson-tool-through-model-context-protocol.md#connect-a-lesson-tool-through-model-context-protocol). There you will verify a lesson tool’s inputs, authorization and result across an MCP interface.
 
 <!-- learning-navigation: start 23.3.5 bottom -->
 

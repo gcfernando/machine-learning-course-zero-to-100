@@ -1,5 +1,8 @@
 <!-- node-id: 8.3; role: topic -->
 # Build a feature that exists at prediction time
+
+**By the end of this unit, you can construct a derived input using only information available before contact.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → 8.3 Feature Construction
@@ -16,11 +19,15 @@
 
 **Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
 
+**Build on the parent lesson.** [8 · Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) introduces how to turn the available call fields into an ordered row a model can use.
+
+**Before you start.** A feature is an input to a model. A transformation expresses that input in a form the model can use. [Revisit 7 · Data Cleaning and Preprocessing](../../07-data-cleaning-and-preprocessing/README.md#data-cleaning-and-preprocessing).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Build a feature that exists at prediction time](#lesson-8-3-part-1) · [2. Build a feature that exists at prediction time](#lesson-8-3-part-2) · [3. Why exclude a very predictive post-call duration?](#lesson-8-3-part-3) · [Practice and answers](#lesson-8-3-practice)
+[1. Build a feature that exists at prediction time](#lesson-8-3-part-1) · [2. Work it out · Construct a derived input using only information available before contact](#lesson-8-3-part-2) · [3. Model and app · Why exclude a very predictive post-call duration?](#lesson-8-3-part-3) · [Practice and answers](#lesson-8-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -45,15 +52,15 @@
 
 <a id="lesson-8-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 8.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 8.3 / Steps 1–3 · Build a feature that exists at prediction time</strong></p>
 
 <a id="lesson-8-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a useful feature be computed when a prediction is needed?
+Could you square a known contact count before the call?
 
-Construct features only from records already available at prediction time. In the worked program, start with <code>query</code> at <code>[3, 6]</code>. Follow that value to the result in step 5.
+Construct features only from records already available at prediction time.
 
 <a id="lesson-8-3-step-2"></a>
 
@@ -69,11 +76,13 @@ Construction includes bins, polynomial terms, domain ratios, text lengths, time 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Transform information that exists at prediction time. If the raw observation is unavailable or invalid, address that before choosing a numerical representation.
+
 Construct a derived feature only from inputs whose values are available by the prediction instant.
 
 <a id="lesson-8-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 8.3 / Steps 4–5 · Build a feature that exists at prediction time</strong></p>
+<p class="lesson-band"><strong>Topic 8.3 / Steps 4–5 · Work it out · Construct a derived input using only information available before contact</strong></p>
 
 <a id="lesson-8-3-step-4"></a>
 
@@ -98,6 +107,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Could you square a known contact count before the call?
+
+**Worked reasoning.** Yes. You cannot calculate a feature from the current call’s final duration at that time.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 8.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -106,6 +121,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 2 · <code>items</code> | <code>3</code> |
 | Line 2 · <code>weight_kg</code> | <code>6</code> |
 | Terminal · final line | <code>kg per item</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -165,7 +182,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-8-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 8.3 / Steps 6–7 · Why exclude a very predictive post-call duration?</strong></p>
+<p class="lesson-band"><strong>Topic 8.3 / Steps 6–7 · Model and app · Why exclude a very predictive post-call duration?</strong></p>
 
 <a id="lesson-8-3-step-6"></a>
 
@@ -208,6 +225,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-8-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -245,7 +264,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-3)
 
-**Continue.** [8.3.1 · Declare bin edges and boundary inclusion](01-declare-bin-edges-and-boundary-inclusion.md#declare-bin-edges-and-boundary-inclusion). Define interval edges and tell the learner where an exact boundary value goes.
+**You’re ready to continue when you can construct a derived input using only information available before contact** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [8.3.1 · Binning (Discretization)](01-declare-bin-edges-and-boundary-inclusion.md#declare-bin-edges-and-boundary-inclusion). There you will assign a count to a bin using its stated endpoint convention.
 
 <!-- learning-navigation: start 8.3 bottom -->
 

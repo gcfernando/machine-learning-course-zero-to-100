@@ -1,16 +1,23 @@
 <!-- node-id: 10.2.7; role: section -->
 # Combine occurrence and positive count size
+
+**By the end of this unit, you can combine the chance of any event with the expected count when events occur.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → [10.2 Linear Models for Regression](README.md#a-fitted-line-on-measured-inputs) → 10.2.7 Model Counts With Many Zeros
 
 **Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
 
+**Build on the parent lesson.** [10.2 · Linear Models for Regression](README.md#a-fitted-line-on-measured-inputs) introduces how to read a prediction and its units from a fitted straight line.
+
+**Before you start.** A coefficient is a multiplier for one input. An intercept is the starting value added even when inputs are zero. [Revisit 2.1 · Linear Algebra](../../02-mathematical-foundations/01-linear-algebra/README.md#linear-algebra-calculate-with-ordered-measurements).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Combine occurrence and positive count size](#lesson-10-2-7-part-1) · [2. Combine occurrence and positive count size](#lesson-10-2-7-part-2) · [3. What measurement would a two-part purchase-size model still need?](#lesson-10-2-7-part-3) · [Practice and answers](#lesson-10-2-7-practice)
+[1. Combine occurrence and positive count size](#lesson-10-2-7-part-1) · [2. Work it out · Combine the chance of any event with the expected count when events occur](#lesson-10-2-7-part-2) · [3. Model and app · What measurement would a two-part purchase-size model still need?](#lesson-10-2-7-part-3) · [Practice and answers](#lesson-10-2-7-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-10-2-7-part-1"></a>
 
-<p class="lesson-band"><strong>Section 10.2.7 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 10.2.7 / Steps 1–3 · Combine occurrence and positive count size</strong></p>
 
 <a id="lesson-10-2-7-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What measurement would a two-part purchase-size model still need?
+Suppose half the callers have zero future contacts and the rest average two. What measurement would a two-part purchase-size model still need?
 
-The file records whether a subscription occurred. In the worked program, start with <code>training</code> at <code>{&#x27;quiet&#x27;: [0, 0, 0, 8], &#x27;busy&#x27;: [0, 4, 6, 8]}</code>. Follow that value to the result in step 5.
+The file records whether a subscription occurred.
 
 <a id="lesson-10-2-7-step-2"></a>
 
@@ -59,11 +66,13 @@ If a count is positive on one of four days and has average size eight on those d
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a fitted relationship to predict the specified numerical target. Change the evaluation and response if the user instead needs categories or several outputs.
+
 Use a two-part model when the occurrence of a positive count and its size represent distinct processes.
 
 <a id="lesson-10-2-7-part-2"></a>
 
-<p class="lesson-band"><strong>Section 10.2.7 / Steps 4–5 · Combine occurrence and positive count size</strong></p>
+<p class="lesson-band"><strong>Section 10.2.7 / Steps 4–5 · Work it out · Combine the chance of any event with the expected count when events occur</strong></p>
 
 <a id="lesson-10-2-7-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the expected-count axis as events per day. A count expectation may be fract
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Suppose half the callers have zero future contacts and the rest average two. Use this case to combine the chance of any event with the expected count when events occur.
+
+**Worked reasoning.** Across all callers the expected count is one. The two parts answer different questions.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 10.2.7.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the expected-count axis as events per day. A count expectation may be fract
 | Line 12 · <code>predicted</code> | <code>{&#x27;quiet&#x27;: 2, &#x27;busy&#x27;: 4.5}</code> |
 | Line 22 · <code>positive_mae</code> | <code>1.33333</code> |
 | Terminal · final line | <code>predicted zero share and positive-size MAE 0.5 1.3333</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -169,7 +186,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-10-2-7-part-3"></a>
 
-<p class="lesson-band"><strong>Section 10.2.7 / Steps 6–7 · What measurement would a two-part purchase-size model still need?</strong></p>
+<p class="lesson-band"><strong>Section 10.2.7 / Steps 6–7 · Model and app · What measurement would a two-part purchase-size model still need?</strong></p>
 
 <a id="lesson-10-2-7-step-6"></a>
 
@@ -212,6 +229,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-10-2-7"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -242,7 +261,9 @@ You are ready when your prediction matches the frozen model's output and your ex
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-2-7)
 
-**Continue.** [10.3 · Predict an event before choosing an action](../03-linear-models-for-classification/README.md#predict-an-event-before-choosing-an-action). Ask how likely the event is before asking what to do. Many distinct likelihoods in this project lead to the same contact decision.
+**You’re ready to continue when you can combine the chance of any event with the expected count when events occur** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [10.3 · Linear Models for Classification](../03-linear-models-for-classification/README.md#predict-an-event-before-choosing-an-action). There you will separate a classifier’s numerical score from its chosen action.
 
 <!-- learning-navigation: start 10.2.7 bottom -->
 

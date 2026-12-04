@@ -1,14 +1,21 @@
 <!-- node-id: 15.1.1; role: section -->
 # Confusion-Matrix-Based Metrics
+
+**By the end of this unit, you can calculate precision and recall using their different denominators.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.1 Classification Metrics](README.md#classification-metrics) → 15.1.1 Confusion-Matrix-Based Metrics
+
+**Build on the parent lesson.** [15.1 · Classification Metrics](README.md#classification-metrics) introduces how to derive true and false decisions by crossing actions with observed outcomes.
+
+**Before you start.** A positive case has the target event. A positive prediction is the model or policy saying yes. These two groups can contain different calls. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Confusion-Matrix-Based Metrics](#lesson-15-1-1-part-1) · [2. Confusion-Matrix-Based Metrics](#lesson-15-1-1-part-2) · [3. What does contacting every final call do to the missed-subscriber count?](#lesson-15-1-1-part-3) · [Practice and answers](#lesson-15-1-1-practice)
+[1. Confusion-Matrix-Based Metrics](#lesson-15-1-1-part-1) · [2. Work it out · Calculate precision and recall using their different denominators](#lesson-15-1-1-part-2) · [3. Model and app · What does contacting every final call do to the missed-subscriber count?](#lesson-15-1-1-part-3) · [Practice and answers](#lesson-15-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.1.1 / Steps 1–3 · Confusion-Matrix-Based Metrics</strong></p>
 
 <a id="lesson-15-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How many alerts were useful?
+Three useful alerts, one false alert and two missed positives give four alerts and five actual positives. How many alerts were useful?
 
-With everyone marked for contact, all 29 positives are found and 67 non-subscribers also get contacted. In the worked program, start with <code>counts</code> at <code>[3, 1, 2]</code>. Follow that value to the result in step 5.
+With everyone marked for contact, all 29 positives are found and 67 non-subscribers also get contacted.
 
 <a id="lesson-15-1-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Catch three late orders, flag one on-time order and miss two late ones. Precisio
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with the cases your denominator describes. Change the metric when the decision question changes.
+
 Use confusion-matrix rates when the consequence depends on which type of case is accepted or missed.
 
 <a id="lesson-15-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.1.1 / Steps 4–5 · Confusion-Matrix-Based Metrics</strong></p>
+<p class="lesson-band"><strong>Section 15.1.1 / Steps 4–5 · Work it out · Calculate precision and recall using their different denominators</strong></p>
 
 <a id="lesson-15-1-1-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. Neither formula uses the number of correc
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Three useful alerts, one false alert and two missed positives give four alerts and five actual positives. Use this case to calculate precision and recall using their different denominators.
+
+**Worked reasoning.** Precision is 3/4 and recall is 3/5.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. Neither formula uses the number of correc
 | Line 2 · <code>tp</code> | <code>3</code> |
 | Line 2 · <code>fn</code> | <code>2</code> |
 | Terminal · final line | <code>0.75 0.6</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -128,7 +145,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.1.1 / Steps 6–7 · What does contacting every final call do to the missed-subscriber count?</strong></p>
+<p class="lesson-band"><strong>Section 15.1.1 / Steps 6–7 · Model and app · What does contacting every final call do to the missed-subscriber count?</strong></p>
 
 <a id="lesson-15-1-1-step-6"></a>
 
@@ -171,6 +188,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -200,7 +219,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-1-1)
 
-**Continue.** [15.1.2 · Threshold-Independent Metrics](02-threshold-independent-metrics.md#threshold-independent-metrics). Ranking metrics judge score order over pairs; identical requests tie. A tie can contain one positive and one negative call.
+**You’re ready to continue when you can calculate precision and recall using their different denominators** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.1.2 · Threshold-Independent Metrics](02-threshold-independent-metrics.md#threshold-independent-metrics). There you will distinguish changing a score ranking from changing one action cutoff.
 
 <!-- learning-navigation: start 15.1.1 bottom -->
 

@@ -1,14 +1,21 @@
 <!-- node-id: 15.1.5; role: section -->
 # Measure Calibration and Choose a Decision
+
+**By the end of this unit, you can separate checking probability calibration from choosing a contact decision.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.1 Classification Metrics](README.md#classification-metrics) → 15.1.5 Measure Calibration and Choose a Decision
+
+**Build on the parent lesson.** [15.1 · Classification Metrics](README.md#classification-metrics) introduces how to derive true and false decisions by crossing actions with observed outcomes.
+
+**Before you start.** A positive case has the target event. A positive prediction is the model or policy saying yes. These two groups can contain different calls. [Revisit 4.3 · Supervised Task Types](../../04-machine-learning-fundamentals/03-supervised-task-types/README.md#choose-what-form-the-prediction-must-take).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Measure Calibration and Choose a Decision](#lesson-15-1-5-part-1) · [2. Measure Calibration and Choose a Decision](#lesson-15-1-5-part-2) · [3. Which cohorts serve calibration and threshold selection?](#lesson-15-1-5-part-3) · [Practice and answers](#lesson-15-1-5-practice)
+[1. Measure Calibration and Choose a Decision](#lesson-15-1-5-part-1) · [2. Work it out · Separate checking probability calibration from choosing a contact decision](#lesson-15-1-5-part-2) · [3. Model and app · Which cohorts serve calibration and threshold selection?](#lesson-15-1-5-part-3) · [Practice and answers](#lesson-15-1-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-15-1-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 15.1.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 15.1.5 / Steps 1–3 · Measure Calibration and Choose a Decision</strong></p>
 
 <a id="lesson-15-1-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can a calibrated score still be expensive?
+A probability curve can improve while the chosen action stays the same. Can a calibrated score still be expensive?
 
-Use the second cohort to calibrate probabilities and the third to choose the action threshold. In the worked program, start with <code>p</code> at <code>0.25</code>. Follow that value to the result in step 5.
+Use the second cohort to calibrate probabilities and the third to choose the action threshold.
 
 <a id="lesson-15-1-5-step-2"></a>
 
@@ -55,11 +62,13 @@ With an event probability p, an unnecessary alert costs two points and a missed 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Start with the cases your denominator describes. Change the metric when the decision question changes.
+
 Calibrate probability and choose policy in distinct steps when both depend on labeled outcomes.
 
 <a id="lesson-15-1-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 15.1.5 / Steps 4–5 · Measure Calibration and Choose a Decision</strong></p>
+<p class="lesson-band"><strong>Section 15.1.5 / Steps 4–5 · Work it out · Separate checking probability calibration from choosing a contact decision</strong></p>
 
 <a id="lesson-15-1-5-step-4"></a>
 
@@ -85,6 +94,12 @@ Follow the input into the calculation. A probability model and its chosen action
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A probability curve can improve while the chosen action stays the same. Use this case to separate checking probability calibration from choosing a contact decision.
+
+**Worked reasoning.** Fit the probability mapping first, then select the cutoff using the separate policy group.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 15.1.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -93,6 +108,8 @@ Follow the input into the calculation. A probability model and its chosen action
 | Line 2 · <code>alert</code> | <code>1.5</code> |
 | Line 3 · <code>silent</code> | <code>2</code> |
 | Terminal · final line | <code>alert</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -130,7 +147,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-15-1-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 15.1.5 / Steps 6–7 · Which cohorts serve calibration and threshold selection?</strong></p>
+<p class="lesson-band"><strong>Section 15.1.5 / Steps 6–7 · Model and app · Which cohorts serve calibration and threshold selection?</strong></p>
 
 <a id="lesson-15-1-5-step-6"></a>
 
@@ -173,6 +190,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-15-1-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -199,7 +218,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-1-5)
 
-**Continue.** [15.1.6 · Evaluate a Policy That Sends Some Cases to People](06-evaluate-a-policy-that-sends-some-cases-to-people.md#evaluate-a-policy-that-sends-some-cases-to-people). A human-review policy would need a review action, capacity and cost. The current boolean response has only contact or skip.
+**You’re ready to continue when you can separate checking probability calibration from choosing a contact decision** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [15.1.6 · Evaluate a Policy That Sends Some Cases to People](06-evaluate-a-policy-that-sends-some-cases-to-people.md#evaluate-a-policy-that-sends-some-cases-to-people). There you will calculate the share of cases automated and the share sent to a person.
 
 <!-- learning-navigation: start 15.1.5 bottom -->
 

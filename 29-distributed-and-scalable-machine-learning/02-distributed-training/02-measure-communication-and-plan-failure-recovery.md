@@ -1,16 +1,23 @@
 <!-- node-id: 29.2.2; role: section -->
 # Measure communication and plan failure recovery
+
+**By the end of this unit, you can prevent a retried worker contribution from being applied twice.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [29 Distributed and Scalable Machine Learning](../README.md#distributed-and-scalable-machine-learning) → [29.2 Distributed Training](README.md#synchronize-one-declared-training-objective) → 29.2.2 Infrastructure and Communication
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [29.2 · Distributed Training](README.md#synchronize-one-declared-training-objective) introduces how to calculate a global average update from unequal worker batches.
+
+**Before you start.** A worker handles part of a computation. A batch groups several records. A mean is a total divided by a count. [Revisit 14.2 · Optimization Algorithms](../../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Measure communication and plan failure recovery](#lesson-29-2-2-part-1) · [2. Measure communication and plan failure recovery](#lesson-29-2-2-part-2) · [3. What costs should be measured in addition to local computation time?](#lesson-29-2-2-part-3) · [Practice and answers](#lesson-29-2-2-practice)
+[1. Measure communication and plan failure recovery](#lesson-29-2-2-part-1) · [2. Work it out · Prevent a retried worker contribution from being applied twice](#lesson-29-2-2-part-2) · [3. Model and app · What costs should be measured in addition to local computation time?](#lesson-29-2-2-part-3) · [Practice and answers](#lesson-29-2-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-29-2-2-part-1"></a>
 
-<p class="lesson-band"><strong>Section 29.2.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 29.2.2 / Steps 1–3 · Measure communication and plan failure recovery</strong></p>
 
 <a id="lesson-29-2-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What must every worker receive?
+Record the update step and worker contribution that was committed. What must every worker receive?
 
-A replacement worker needs the exact same model artifact. In the worked program, start with <code>gradients</code> at <code>[[1, 2], [3, 4]]</code>. Follow that value to the result in step 5.
+A replacement worker needs the exact same model artifact.
 
 <a id="lesson-29-2-2-step-2"></a>
 
@@ -59,11 +66,13 @@ All workers must agree on collective order,shapes and membership. A stalled work
 
 ## 3. When and where to use it
 
+**Choose the situation.** Distribute work when one process is insufficient. Verify against a small single-process calculation before interpreting speed or cost gains.
+
 Measure communication overhead and prevent duplicate updates when recovering from a worker failure.
 
 <a id="lesson-29-2-2-part-2"></a>
 
-<p class="lesson-band"><strong>Section 29.2.2 / Steps 4–5 · Measure communication and plan failure recovery</strong></p>
+<p class="lesson-band"><strong>Section 29.2.2 / Steps 4–5 · Work it out · Prevent a retried worker contribution from being applied twice</strong></p>
 
 <a id="lesson-29-2-2-step-4"></a>
 
@@ -88,6 +97,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Record the update step and worker contribution that was committed. Use this case to prevent a retried worker contribution from being applied twice.
+
+**Worked reasoning.** After an interruption check that record before accepting the same update again.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 29.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 4 · <code>summed</code> | <code>[4, 6]</code> |
 | Line 5 · <code>mean</code> | <code>[2, 3]</code> |
 | Terminal · final line | <code>[4.0, 6.0] [2.0, 3.0]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-29-2-2-part-3"></a>
 
-<p class="lesson-band"><strong>Section 29.2.2 / Steps 6–7 · What costs should be measured in addition to local computation time?</strong></p>
+<p class="lesson-band"><strong>Section 29.2.2 / Steps 6–7 · Model and app · What costs should be measured in addition to local computation time?</strong></p>
 
 <a id="lesson-29-2-2-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-29-2-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -210,7 +229,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-29-2-2)
 
-**Continue.** [29.2.3 · Distribute trials without touching final evidence](03-distribute-trials-without-touching-final-evidence.md#distribute-trials-without-touching-final-evidence). Parallel training trials may share fold definitions. None may read the final cohort to decide which settings to return.
+**You’re ready to continue when you can prevent a retried worker contribution from being applied twice** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [29.2.3 · Distributed Classical ML](03-distribute-trials-without-touching-final-evidence.md#distribute-trials-without-touching-final-evidence). There you will run parallel model searches without selecting candidates on final outcomes.
 
 <!-- learning-navigation: start 29.2.2 bottom -->
 

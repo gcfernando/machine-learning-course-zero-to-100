@@ -1,5 +1,8 @@
 <!-- node-id: 19.2; role: topic -->
 # Statistical Forecasting Methods
+
+**By the end of this unit, you can compare a last-observation forecast with a moving average.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [19 Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) → 19.2 Statistical Forecasting Methods
@@ -10,11 +13,15 @@
 |---|---|---|
 | 19.2.1 | Section | [Build AR, MA, ARMA and Intermittent-Demand Baselines](01-build-ar-ma-arma-and-intermittent-demand-baselines.md#build-ar-ma-arma-and-intermittent-demand-baselines) |
 
+**Build on the parent lesson.** [19 · Time Series Analysis and Forecasting](../README.md#time-series-analysis-and-forecasting) introduces how to choose a time axis that matches what a forecast is meant to predict.
+
+**Before you start.** A forecast origin is the time when a prediction is made. Its horizon is how far ahead the answer lies. [Revisit 9.3.2 · Structure-Aware Methods](../../09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md#respect-group-and-time-structure).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Statistical Forecasting Methods](#lesson-19-2-part-1) · [2. Statistical Forecasting Methods](#lesson-19-2-part-2) · [3. What does one lag mean in a daily count series?](#lesson-19-2-part-3) · [Practice and answers](#lesson-19-2-practice)
+[1. Statistical Forecasting Methods](#lesson-19-2-part-1) · [2. Work it out · Compare a last-observation forecast with a moving average](#lesson-19-2-part-2) · [3. Model and app · What does one lag mean in a daily count series?](#lesson-19-2-part-3) · [Practice and answers](#lesson-19-2-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-19-2-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 19.2 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 19.2 / Steps 1–3 · Statistical Forecasting Methods</strong></p>
 
 <a id="lesson-19-2-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which past value makes a fair baseline?
+For illustrative daily counts 2, 4 and 6, the latest count predicts six. Which past value makes a fair baseline?
 
-Count calls per calendar day before constructing lagged values. In the worked program, start with <code>history</code> at <code>[2, 8, 3, 9]</code>. Follow that value to the result in step 5.
+Count calls per calendar day before constructing lagged values.
 
 <a id="lesson-19-2-step-2"></a>
 
@@ -61,11 +68,13 @@ For a cycle of length two, the next slot corresponds to the penultimate observat
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use time order to test a forecast. A later report may be useful for evaluation while still being unavailable at the original forecast time.
+
 Compare time-series models against simple level, last-value and seasonal baselines where appropriate.
 
 <a id="lesson-19-2-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 19.2 / Steps 4–5 · Statistical Forecasting Methods</strong></p>
+<p class="lesson-band"><strong>Topic 19.2 / Steps 4–5 · Work it out · Compare a last-observation forecast with a moving average</strong></p>
 
 <a id="lesson-19-2-step-4"></a>
 
@@ -92,12 +101,20 @@ Follow the input into the calculation. At forecast time both values are known. C
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For illustrative daily counts 2, 4 and 6, the latest count predicts six. Use this case to compare a last-observation forecast with a moving average.
+
+**Worked reasoning.** Averaging the three predicts four. Write down which rule produced each number.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 19.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>history</code> | <code>[2, 8, 3, 9]</code> |
 | Terminal · final line | <code>9 3</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -139,7 +156,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-19-2-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 19.2 / Steps 6–7 · What does one lag mean in a daily count series?</strong></p>
+<p class="lesson-band"><strong>Topic 19.2 / Steps 6–7 · Model and app · What does one lag mean in a daily count series?</strong></p>
 
 <a id="lesson-19-2-step-6"></a>
 
@@ -182,6 +199,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-19-2"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -212,7 +231,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-19-2)
 
-**Continue.** [19.2.1 · Build AR, MA, ARMA and Intermittent-Demand Baselines](01-build-ar-ma-arma-and-intermittent-demand-baselines.md#build-ar-ma-arma-and-intermittent-demand-baselines). A forecast from January 8 may use prior call volume. It cannot use delayed subscription labels that first arrive on January 11.
+**You’re ready to continue when you can compare a last-observation forecast with a moving average** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [19.2.1 · Build AR, MA, ARMA and Intermittent-Demand Baselines](01-build-ar-ma-arma-and-intermittent-demand-baselines.md#build-ar-ma-arma-and-intermittent-demand-baselines). There you will distinguish a lagged observation from a lagged forecast error.
 
 <!-- learning-navigation: start 19.2 bottom -->
 

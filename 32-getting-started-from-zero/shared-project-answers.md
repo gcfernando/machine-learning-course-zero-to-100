@@ -41,8 +41,8 @@ For the original practical quiz, compare your result with the [worked answer for
 
 | Attempt | Question or exercise | Worked answer |
 |---|---|---|
-| Check | What distinguishes the CSV from the program that reads it? | Open the course directory and locate the CSV and its field names before running any training command. |
-| Practice | You changed a sample program, but running it still prints the old output. What two simple checks come first? | Save the edited file, then verify the command points to that same path. Editing one copy and executing another would explain the result. |
+| Check | Which part of examples/hello.py locates the folder, and which part names the program? | The folder is `examples` and the program is `hello.py`. The slash separates the two parts of its path. |
+| Practice | Save hello.py with a new message of your choice. Close and reopen the saved file. Write its path and the exact words you expect Python to print. If you see the old message, what will you check first? | For example, save `print("Hello again")` in `examples/hello.py`. The expected output is `Hello again`. Reopen the saved file to verify the text and extension. From the course folder, `python examples/hello.py` must point to that same copy. |
 
 **Project check.** The output includes `request` = `{"schema": "pre-call-v1", "prior_contacts": 1, "channel": "email"}`.
 

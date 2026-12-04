@@ -1,14 +1,21 @@
 <!-- node-id: 26.5.1; role: section -->
 # Promote, Recover and Reproduce a Model Release
+
+**By the end of this unit, you can verify rollback by replaying a known decision against the recovered service.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [26 MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) → [26.5 CI/CD for Machine Learning](README.md#cicd-for-machine-learning) → 26.5.1 Promote, Recover and Reproduce a Model Release
+
+**Build on the parent lesson.** [26.5 · CI/CD for Machine Learning](README.md#cicd-for-machine-learning) introduces how to place validation checks between building a candidate and exposing it to callers.
+
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Promote, Recover and Reproduce a Model Release](#lesson-26-5-1-part-1) · [2. Promote, Recover and Reproduce a Model Release](#lesson-26-5-1-part-2) · [3. What evidence allows a previous serving version to be recovered and checked?](#lesson-26-5-1-part-3) · [Practice and answers](#lesson-26-5-1-practice)
+[1. Promote, Recover and Reproduce a Model Release](#lesson-26-5-1-part-1) · [2. Work it out · Verify rollback by replaying a known decision against the recovered service](#lesson-26-5-1-part-2) · [3. Model and app · What evidence allows a previous serving version to be recovered and checked?](#lesson-26-5-1-part-3) · [Practice and answers](#lesson-26-5-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-26-5-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 26.5.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 26.5.1 / Steps 1–3 · Promote, Recover and Reproduce a Model Release</strong></p>
 
 <a id="lesson-26-5-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Which model version serves after a rejected upgrade?
+Record the last good version and score for a fixed raw call. Which model version serves after a rejected upgrade?
 
-Keep the previous approved artifact and a fixed replay request for recovery checks. In the worked program, start with <code>approved</code> at <code>False</code>. Follow that value to the result in step 5.
+Keep the previous approved artifact and a fixed replay request for recovery checks.
 
 <a id="lesson-26-5-1-step-2"></a>
 
@@ -55,11 +62,13 @@ Keep the approved artifact active until the candidate passes validation. A faile
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Use an approved rollback target and replay check when a new release breaks a previously valid request.
 
 <a id="lesson-26-5-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 26.5.1 / Steps 4–5 · Promote, Recover and Reproduce a Model Release</strong></p>
+<p class="lesson-band"><strong>Section 26.5.1 / Steps 4–5 · Work it out · Verify rollback by replaying a known decision against the recovered service</strong></p>
 
 <a id="lesson-26-5-1-step-4"></a>
 
@@ -84,6 +93,12 @@ Follow the input into the calculation. The pre-call HTTP check exercises an actu
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Record the last good version and score for a fixed raw call. Use this case to verify rollback by replaying a known decision against the recovered service.
+
+**Worked reasoning.** After recovery, check both the reported version and the repeated score.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 26.5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -91,6 +106,8 @@ Follow the input into the calculation. The pre-call HTTP check exercises an actu
 | Line 1 · <code>approved</code> | <code>False</code> |
 | Line 2 · <code>active</code> | <code>&#x27;model-1&#x27;</code> |
 | Terminal · final line | <code>model-1</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -128,7 +145,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-5-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 26.5.1 / Steps 6–7 · What evidence allows a previous serving version to be recovered and checked?</strong></p>
+<p class="lesson-band"><strong>Section 26.5.1 / Steps 6–7 · Model and app · What evidence allows a previous serving version to be recovered and checked?</strong></p>
 
 <a id="lesson-26-5-1-step-6"></a>
 
@@ -171,6 +188,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-26-5-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -197,7 +216,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-26-5-1)
 
-**Continue.** [26.6 · Containers and Infrastructure](../06-containers-and-infrastructure/README.md#containers-and-infrastructure). Packaging a service in a container does not establish its throughput. Measure ordering and latency under the actual runner.
+**You’re ready to continue when you can verify rollback by replaying a known decision against the recovered service** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26.6 · Containers and Infrastructure](../06-containers-and-infrastructure/README.md#containers-and-infrastructure). There you will recognize an incomplete serving environment at startup.
 
 <!-- learning-navigation: start 26.5.1 bottom -->
 

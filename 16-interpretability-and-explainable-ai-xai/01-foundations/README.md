@@ -1,16 +1,23 @@
 <!-- node-id: 16.1; role: topic -->
 # State what an explanation is allowed to explain
+
+**By the end of this unit, you can explain a contact recommendation by tracing both the score and the policy.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [16 Interpretability and Explainable AI (XAI)](../README.md#interpretability-and-explainable-ai) → 16.1 Foundations
 
 **Before you begin.** [4.4.5 · Choose an action using expected loss](../../04-machine-learning-fundamentals/04-core-concepts/05-risk-and-decisions.md#choose-an-action-using-expected-loss) · [8.5.4 · Measure importance on a held-out development set](../../08-feature-engineering-and-feature-selection/05-feature-selection/04-measure-importance-on-a-held-out-development-set.md#measure-importance-on-a-held-out-development-set)
 
+**Build on the parent lesson.** [16 · Interpretability and Explainable AI (XAI)](../README.md#interpretability-and-explainable-ai) introduces how to distinguish an explanation of a model score from a claim about a real-world cause.
+
+**Before you start.** An explanation describes how a particular model uses information. A causal effect would describe what changes in the world after an intervention. [Revisit 15.5 · Error Analysis](../../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. State what an explanation is allowed to explain](#lesson-16-1-part-1) · [2. State what an explanation is allowed to explain](#lesson-16-1-part-2) · [3. How do a probability explanation and an action explanation differ?](#lesson-16-1-part-3) · [Practice and answers](#lesson-16-1-practice)
+[1. State what an explanation is allowed to explain](#lesson-16-1-part-1) · [2. Work it out · Explain a contact recommendation by tracing both the score and the policy](#lesson-16-1-part-2) · [3. Model and app · How do a probability explanation and an action explanation differ?](#lesson-16-1-part-3) · [Practice and answers](#lesson-16-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-16-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 16.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 16.1 / Steps 1–3 · State what an explanation is allowed to explain</strong></p>
 
 <a id="lesson-16-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Why did the model assign a score to this order?
+A score of 0.3 can yield contact under one cutoff and skip under another. Why did the model assign a score to this order?
 
-Explaining the probability and explaining the cutoff decision are different jobs. In the worked program, start with <code>query</code> at <code>[2, 1]</code>. Follow that value to the result in step 5.
+Explaining the probability and explaining the cutoff decision are different jobs.
 
 <a id="lesson-16-1-step-2"></a>
 
@@ -61,11 +68,13 @@ The declared score here is one point plus two points per item plus three for exp
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use explanations to inspect the fitted rule. Use a separate causal design before recommending an intervention based on that explanation.
+
 Choose whether the explanation is for a score, probability, decision or historical outcome before generating it.
 
 <a id="lesson-16-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 16.1 / Steps 4–5 · State what an explanation is allowed to explain</strong></p>
+<p class="lesson-band"><strong>Topic 16.1 / Steps 4–5 · Work it out · Explain a contact recommendation by tracing both the score and the policy</strong></p>
 
 <a id="lesson-16-1-step-4"></a>
 
@@ -90,6 +99,12 @@ Read the top box first. It names the query. Follow the fitted representation to 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A score of 0.3 can yield contact under one cutoff and skip under another. Use this case to explain a contact recommendation by tracing both the score and the policy.
+
+**Worked reasoning.** To explain the action, record the score and the cutoff applied.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 16.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -98,6 +113,8 @@ Read the top box first. It names the query. Follow the fitted representation to 
 | Line 2 · <code>items</code> | <code>2</code> |
 | Line 3 · <code>contributions</code> | <code>[1, 4, 3]</code> |
 | Terminal · final line | <code>8</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -149,7 +166,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-16-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 16.1 / Steps 6–7 · How do a probability explanation and an action explanation differ?</strong></p>
+<p class="lesson-band"><strong>Topic 16.1 / Steps 6–7 · Model and app · How do a probability explanation and an action explanation differ?</strong></p>
 
 <a id="lesson-16-1-step-6"></a>
 
@@ -192,6 +209,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-16-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -221,7 +240,9 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-16-1)
 
-**Continue.** [16.2 · Read coefficients on the scale they were fitted](../02-interpretable-models/README.md#read-coefficients-on-the-scale-they-were-fitted). The numeric coefficient multiplies a standardized count. Convert a one-contact change into training-scale units before interpreting its size.
+**You’re ready to continue when you can explain a contact recommendation by tracing both the score and the policy** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [16.2 · Intrinsically Interpretable Models](../02-interpretable-models/README.md#read-coefficients-on-the-scale-they-were-fitted). There you will translate a coefficient’s input unit back into a real measurement.
 
 <!-- learning-navigation: start 16.1 bottom -->
 

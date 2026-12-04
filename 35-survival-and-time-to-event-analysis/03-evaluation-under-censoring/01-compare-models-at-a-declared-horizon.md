@@ -1,14 +1,21 @@
 <!-- node-id: 35.3.1; role: section -->
 # Compare Models at a Declared Horizon
+
+**By the end of this unit, you can compare survival predictions at the same horizon while accounting for incomplete follow-up.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [35 Survival and Time-to-Event Analysis](../README.md#survival-and-time-to-event-analysis) → [35.3 Evaluation Under Censoring](README.md#evaluation-under-censoring) → 35.3.1 Compare Models at a Declared Horizon
+
+**Build on the parent lesson.** [35.3 · Evaluation Under Censoring](README.md#evaluation-under-censoring) introduces how to distinguish confirmed survival to a horizon from ending observation early.
+
+**Before you start.** Follow-up is the time a subject is observed. Censoring means observation ended before the event was seen. A risk set contains subjects still observed and event-free at a stated time. [Revisit 3.1 · Probability Theory](../../03-probability-and-statistics/01-probability-theory/README.md#count-possible-outcomes).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare Models at a Declared Horizon](#lesson-35-3-1-part-1) · [2. Compare Models at a Declared Horizon](#lesson-35-3-1-part-2) · [3. Why compare predicted event risks at the same horizon?](#lesson-35-3-1-part-3) · [Practice and answers](#lesson-35-3-1-practice)
+[1. Compare Models at a Declared Horizon](#lesson-35-3-1-part-1) · [2. Work it out · Compare survival predictions at the same horizon while accounting for incomplete follow-up](#lesson-35-3-1-part-2) · [3. Model and app · Why compare predicted event risks at the same horizon?](#lesson-35-3-1-part-3) · [Practice and answers](#lesson-35-3-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,21 +40,21 @@
 
 <a id="lesson-35-3-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 35.3.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 35.3.1 / Steps 1–3 · Compare Models at a Declared Horizon</strong></p>
 
 <a id="lesson-35-3-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What is a known survivor's contribution at day four?
+Two machines were working yesterday. Today only one sends a reading. Can you tell whether the silent machine failed?
 
-The demo predicts one seven-day event. In the worked program, start with <code>survival</code> at <code>0.8</code>. Follow that value to the result in step 5.
+The demo predicts one seven-day event.
 
 <a id="lesson-35-3-1-step-2"></a>
 
 ## 2. What it is and why it matters
 
-The Brier score compares predicted survival with observed survival status at the declared horizon. A machine followed beyond day four contributes (1-S)^2 weighted by inverse censoring survival at four. Early failures use the censoring survival just before their failure. Censoring before the horizon leaves that status unknown.
+Choose one day, called the horizon, and ask which machines are known to be working on that day. A survival probability is the estimated chance of lasting past that day. Write S for that number. The Brier score squares the difference between the estimate and the observed yes-or-no status. Weighting adjusts contributions to account for incomplete follow-up. A machine followed beyond day four contributes (1-S)^2 weighted by inverse censoring survival at four. Early failures use the censoring survival just before their failure. Censoring before the horizon leaves that status unknown.
 
 **In the shared project.** Time-to-event analysis asks how long until a defined event. Censoring means observation ends before the exact event time is known. A risk set consists of units still eligible to experience the event at a given time.
 
@@ -55,11 +62,13 @@ The Brier score compares predicted survival with observed survival status at the
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use event-time methods when timing and follow-up are recorded. A seven-day yes-or-no flag alone cannot specify every event time.
+
 Compare models at a predeclared horizon with an appropriate treatment of cases censored before it.
 
 <a id="lesson-35-3-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 35.3.1 / Steps 4–5 · Compare Models at a Declared Horizon</strong></p>
+<p class="lesson-band"><strong>Section 35.3.1 / Steps 4–5 · Work it out · Compare survival predictions at the same horizon while accounting for incomplete follow-up</strong></p>
 
 <a id="lesson-35-3-1-step-4"></a>
 
@@ -84,6 +93,12 @@ Follow the input into the calculation. Sum weighted contributions and divide by 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Choose day four. One machine failed on day three, one was working on day five, and one disappeared from observation on day two. Which day-four outcomes are known?
+
+**Worked reasoning.** The first machine had failed and the second had survived through day four. The third has unknown status at the horizon. Counting it as a confirmed survivor would distort the comparison.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 35.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -91,6 +106,8 @@ Follow the input into the calculation. Sum weighted contributions and divide by 
 | Line 1 · <code>survival</code> | <code>0.8</code> |
 | Line 2 · <code>g</code> | <code>0.8</code> |
 | Terminal · final line | <code>0.05</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -126,7 +143,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-35-3-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 35.3.1 / Steps 6–7 · Why compare predicted event risks at the same horizon?</strong></p>
+<p class="lesson-band"><strong>Section 35.3.1 / Steps 6–7 · Model and app · Why compare predicted event risks at the same horizon?</strong></p>
 
 <a id="lesson-35-3-1-step-6"></a>
 
@@ -169,6 +186,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-35-3-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -199,7 +218,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-35-3-1)
 
-**Continue.** [36 · Search and Information Retrieval](../../36-search-and-information-retrieval/README.md#search-and-information-retrieval). A user wants the channel of a past event. Retrieving the recorded row and predicting a future outcome answer different questions.
+**You’re ready to continue when you can compare survival predictions at the same horizon while accounting for incomplete follow-up** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [36 · Search and Information Retrieval](../../36-search-and-information-retrieval/README.md#search-and-information-retrieval). There you will choose between retrieving a known fact and predicting an unknown outcome.
 
 <!-- learning-navigation: start 35.3.1 bottom -->
 

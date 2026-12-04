@@ -1,16 +1,23 @@
 <!-- node-id: 0.1; role: topic -->
 # Find the page that teaches your next skill
+
+**By the end of this unit, you can find one recorded outcome by its file, call ID and column.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.1 How the Course Is Organized
 
 **Learning map** · [0 · Orientation](../README.md) → 0.1 · How the Course Is Organized. [All planned units and step coverage](../../docs/seven-step-coverage.md)
 
+**Build on the parent lesson.** [0 · Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) introduces how to build a pre-call request using only what the caller knows before contact.
+
+**Before you start.** A row is one recorded opportunity to contact a customer. A count of zero means someone knows there were no earlier contacts. A blank means the count is unknown.
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Find the page that teaches your next skill](#lesson-0-1-part-1) · [2. Work through the example](#lesson-0-1-part-2) · [3. Follow the prediction to the client](#lesson-0-1-part-3) · [Practice and answers](#lesson-0-1-practice)
+[1. Find the page that teaches your next skill](#lesson-0-1-part-1) · [2. Work it out · Find one recorded outcome by its file, call ID and column](#lesson-0-1-part-2) · [3. From the saved model to the browser](#lesson-0-1-part-3) · [Practice and answers](#lesson-0-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,7 +42,7 @@
 
 <a id="lesson-0-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 0.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 0.1 / Steps 1–3 · Find the page that teaches your next skill</strong></p>
 
 <a id="lesson-0-1-step-1"></a>
 
@@ -53,11 +60,13 @@ A chapter covers a broad subject. A topic narrows the question, and a section ta
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the call row to trace one example on paper. To decide whether a prediction rule works, you will need more rows with known outcomes.
+
 Use the numbered map when you know what you want to understand. Use a file path when you need the exact record or program. A list of chapter titles can help you choose a subject, but it cannot tell you what happened to this particular customer. For that you need a row and a column.
 
 <a id="lesson-0-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 0.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 0.1 / Steps 4–5 · Work it out · Find one recorded outcome by its file, call ID and column</strong></p>
 
 <a id="lesson-0-1-step-4"></a>
 
@@ -73,6 +82,10 @@ Looking up only “phone” finds both calls. The final digit of the call identi
 <a id="lesson-0-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Could “phone” identify one call?
+
+**Worked reasoning.** Many rows say phone. Match the call ID first and read the outcome in that row.
 
 Read across the header before reading down the numbers. Find `call-0-00-0`, follow it to `subscribed_within_7d`, and read 1 as yes. Now follow it to `prior_contacts` and read the empty cell as unknown. Write your source as “raw.csv, call-0-00-0, subscribed_within_7d”. A classmate can repeat this lookup even if the table has been sorted.
 
@@ -106,6 +119,8 @@ Section 32.1.1
 
 **At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(rows[0]["subscribed_within_7d"])`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 0.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
 
 | Place in the worked program | Value from the executed example |
@@ -113,9 +128,11 @@ Section 32.1.1
 | Terminal · first line | <code>Chapter 32</code> |
 | Terminal · final line | <code>Section 32.1.1</code> |
 
+</details>
+
 <a id="lesson-0-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 0.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 0.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-0-1-step-6"></a>
 
@@ -132,6 +149,8 @@ Different files answer different questions about the same call. `contract.py` id
 Use the diagram as an index. The blank first contact count originates in the CSV, becomes `null` in the request from `index.html`, and becomes 3 inside `service.predict`. The response displays 29.5%. If the number drawn on the page is wrong, compare the response and the display formatting before inspecting training. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-1"></a>
+
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
 
 ## Practical quiz
 
@@ -162,7 +181,9 @@ The chapter index lists setup after files and folders. A section ID has one more
 
 [Check your answers](solutions/answer.md)
 
-Next, choose a study order that lets you reproduce a lookup yourself.
+**You’re ready to continue when you can find one recorded outcome by its file, call ID and column** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [0.2 · Exact Default Path for Absolute Beginners](../02-exact-default-path/README.md#choose-the-next-required-step). There you will choose a preparation lesson for the first operation you cannot yet perform.
 
 <!-- learning-navigation: start 0.1 bottom -->
 

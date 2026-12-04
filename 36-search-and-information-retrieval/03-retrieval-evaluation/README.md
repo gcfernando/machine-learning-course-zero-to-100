@@ -1,5 +1,8 @@
 <!-- node-id: 36.3; role: topic -->
 # Retrieval Evaluation
+
+**By the end of this unit, you can choose a retrieval measure that matches how many results a user will inspect.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [36 Search and Information Retrieval](../README.md#search-and-information-retrieval) → 36.3 Retrieval Evaluation
@@ -10,11 +13,15 @@
 |---|---|---|
 | 36.3.1 | Section | [Separate Relevance, Index Recall and Downstream Quality](01-separate-relevance-index-recall-and-downstream-quality.md#separate-relevance-index-recall-and-downstream-quality) |
 
+**Build on the parent lesson.** [36 · Search and Information Retrieval](../README.md#search-and-information-retrieval) introduces how to choose between retrieving a known fact and predicting an unknown outcome.
+
+**Before you start.** Retrieval finds existing records. Ranking orders the records found. A relevant document is one that helps answer the particular query. [Revisit 20.2 · Text Representation](../../20-natural-language-processing-nlp/02-text-representation/README.md#fit-a-vocabulary-on-training-documents).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Retrieval Evaluation](#lesson-36-3-part-1) · [2. Retrieval Evaluation](#lesson-36-3-part-2) · [3. What establishes relevance for an exact-event query?](#lesson-36-3-part-3) · [Practice and answers](#lesson-36-3-practice)
+[1. Retrieval Evaluation](#lesson-36-3-part-1) · [2. Work it out · Choose a retrieval measure that matches how many results a user will inspect](#lesson-36-3-part-2) · [3. Model and app · What establishes relevance for an exact-event query?](#lesson-36-3-part-3) · [Practice and answers](#lesson-36-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -39,15 +46,15 @@
 
 <a id="lesson-36-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 36.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 36.3 / Steps 1–3 · Retrieval Evaluation</strong></p>
 
 <a id="lesson-36-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-How quickly does a reader reach a relevant result?
+If a user reads only the first result, a correct record at rank five does not fulfill that need. How quickly does a reader reach a relevant result?
 
-Define what counts as a relevant event before evaluating a search. In the worked program, start with <code>relevance</code> at <code>[0, 1, 1]</code>. Follow that value to the result in step 5.
+Define what counts as a relevant event before evaluating a search.
 
 <a id="lesson-36-3-step-2"></a>
 
@@ -61,11 +68,13 @@ For a binary relevance list in rank order, reciprocal rank is one divided by the
 
 ## 3. When and where to use it
 
+**Choose the situation.** Look up recorded facts directly when an identifier is known. A prediction model serves a different purpose when the answer is still unknown.
+
 Choose retrieval metrics around how many results users see and how relevance is judged.
 
 <a id="lesson-36-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 36.3 / Steps 4–5 · Retrieval Evaluation</strong></p>
+<p class="lesson-band"><strong>Topic 36.3 / Steps 4–5 · Work it out · Choose a retrieval measure that matches how many results a user will inspect</strong></p>
 
 <a id="lesson-36-3-step-4"></a>
 
@@ -90,6 +99,12 @@ Follow the input into the calculation. A second relevant document does not chang
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If a user reads only the first result, a correct record at rank five does not fulfill that need. Use this case to choose a retrieval measure that matches how many results a user will inspect.
+
+**Worked reasoning.** State the display cutoff before reporting success.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 36.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -97,6 +112,8 @@ Follow the input into the calculation. A second relevant document does not chang
 | Line 1 · <code>relevance</code> | <code>[0, 1, 1]</code> |
 | Line 2 · <code>hits</code> | <code>[2, 3]</code> |
 | Terminal · final line | <code>0.5</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -138,7 +155,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-36-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 36.3 / Steps 6–7 · What establishes relevance for an exact-event query?</strong></p>
+<p class="lesson-band"><strong>Topic 36.3 / Steps 6–7 · Model and app · What establishes relevance for an exact-event query?</strong></p>
 
 <a id="lesson-36-3-step-6"></a>
 
@@ -181,6 +198,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-36-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -209,7 +228,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-36-3)
 
-**Continue.** [36.3.1 · Separate Relevance, Index Recall and Downstream Quality](01-separate-relevance-index-recall-and-downstream-quality.md#separate-relevance-index-recall-and-downstream-quality). Score retrieval of the right event separately from correctness of the final answer about its channel or subscription.
+**You’re ready to continue when you can choose a retrieval measure that matches how many results a user will inspect** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [36.3.1 · Separate Relevance, Index Recall and Downstream Quality](01-separate-relevance-index-recall-and-downstream-quality.md#separate-relevance-index-recall-and-downstream-quality). There you will trace an answer error to retrieval, ranking or use of the retrieved evidence.
 
 <!-- learning-navigation: start 36.3 bottom -->
 

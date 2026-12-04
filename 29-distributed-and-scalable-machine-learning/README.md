@@ -1,5 +1,8 @@
 <!-- node-id: 29; role: chapter -->
 # Distributed and scalable machine learning
+
+**By the end of this unit, you can preserve event identity when recombining distributed predictions.**
+
 <link rel="stylesheet" href="../assets/lesson-pages.css">
 
 **Numbered learning map**
@@ -15,11 +18,13 @@
 
 **Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
 
+**Before you start.** A worker handles part of a computation. A batch groups several records. A mean is a total divided by a count. [Revisit 14.2 · Optimization Algorithms](../14-model-training-and-optimization/02-optimization-algorithms/README.md#take-a-step-using-the-objective-slope).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Distributed and scalable machine learning](#lesson-29-part-1) · [2. Distributed and scalable machine learning](#lesson-29-part-2) · [3. What result would establish that distributing inference preserved correctness?](#lesson-29-part-3) · [Practice and answers](#lesson-29-practice)
+[1. Distributed and scalable machine learning](#lesson-29-part-1) · [2. Work it out · Preserve event identity when recombining distributed predictions](#lesson-29-part-2) · [3. Model and app · What result would establish that distributing inference preserved correctness?](#lesson-29-part-3) · [Practice and answers](#lesson-29-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -43,7 +48,7 @@
 
 <a id="lesson-29-part-1"></a>
 
-<p class="lesson-band"><strong>Chapter 29 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Chapter 29 / Steps 1–3 · Distributed and scalable machine learning</strong></p>
 
 <a id="lesson-29-step-1"></a>
 
@@ -81,6 +86,8 @@ Eight instructional units include explanations,diagrams,code,practical tasks,key
 
 ## 3. When and where to use it
 
+**Choose the situation.** Distribute work when one process is insufficient. Verify against a small single-process calculation before interpreting speed or cost gains.
+
 Use distributed processing when resource or deadline limits justify it and outputs can be reconciled by identity.
 
 Suppose four call records arrive at two workers.
@@ -89,7 +96,7 @@ Apply the same saved transformations independently to each input. Compare ordere
 
 <a id="lesson-29-part-2"></a>
 
-<p class="lesson-band"><strong>Chapter 29 / Steps 4–5 · Distributed and scalable machine learning</strong></p>
+<p class="lesson-band"><strong>Chapter 29 / Steps 4–5 · Work it out · Preserve event identity when recombining distributed predictions</strong></p>
 
 <a id="lesson-29-step-4"></a>
 
@@ -110,6 +117,10 @@ Repeated inputs make an easy ordering check. The first two calls are phone, the 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Two workers return results in reverse order. Use this case to preserve event identity when recombining distributed predictions.
+
+**Worked reasoning.** Joining by the original event ID recovers the right caller. Attaching scores by arrival order can swap their actions.
+
 **Work it through on paper.** Keep the event IDs and return each probability to its original position. Compare all four ID–probability pairs with a serial run. The same average can hide two answers exchanged between users.
 
 **Manual calculation or check.** Score the four inputs in order. Then form two chunks of two, score each and concatenate their results in the original order. Both runs yield approximately 0.294899, 0.294899, 0.330067 and 0.330067.
@@ -127,7 +138,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-29-part-3"></a>
 
-<p class="lesson-band"><strong>Chapter 29 / Steps 6–7 · What result would establish that distributing inference preserved correctness?</strong></p>
+<p class="lesson-band"><strong>Chapter 29 / Steps 6–7 · Model and app · What result would establish that distributing inference preserved correctness?</strong></p>
 
 <a id="lesson-29-step-6"></a>
 
@@ -180,7 +191,9 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 [Check the worked solutions after your attempt](shared-project-answers.md#answer-29)
 
-**Continue.** [29.1 · Process data in bounded chunks](01-data-processing/README.md#process-data-in-bounded-chunks). Partition four inputs into two chunks of two. Concatenate in event order and compare every returned probability with the serial result.
+**You’re ready to continue when you can preserve event identity when recombining distributed predictions** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [29.1 · Scaling Data Processing](01-data-processing/README.md#process-data-in-bounded-chunks). There you will combine partition statistics using their record counts.
 
 <!-- learning-navigation: start 29 bottom -->
 

@@ -1,16 +1,23 @@
 <!-- node-id: 5.1.1; role: section -->
 # Understand the use case and its baseline
+
+**By the end of this unit, you can construct a simple baseline for comparison with a learned model.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.1 Problem Definition](README.md#define-the-decision-before-fitting-a-model) → 5.1.1 Understanding the Problem
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [5.1 · Problem Definition](README.md#define-the-decision-before-fitting-a-model) introduces how to describe the user, action and deadline for a proposed prediction.
+
+**Before you start.** The decision time is the moment an operator must act. Inputs must be available by that time, even when the answer comes much later. [Revisit 4.5 · The Machine Learning Lifecycle](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Understand the use case and its baseline](#lesson-5-1-1-part-1) · [2. Understand the use case and its baseline](#lesson-5-1-1-part-2) · [3. Where does the constant probability come from?](#lesson-5-1-1-part-3) · [Practice and answers](#lesson-5-1-1-practice)
+[1. Understand the use case and its baseline](#lesson-5-1-1-part-1) · [2. Work it out · Construct a simple baseline for comparison with a learned model](#lesson-5-1-1-part-2) · [3. Model and app · Where does the constant probability come from?](#lesson-5-1-1-part-3) · [Practice and answers](#lesson-5-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-5-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 5.1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 5.1.1 / Steps 1–3 · Understand the use case and its baseline</strong></p>
 
 <a id="lesson-5-1-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Could a simple checklist solve the problem?
+With one yes among four training calls, a constant baseline can return one quarter for every new call. Could a simple checklist solve the problem?
 
-Ask whether a constant rate or existing rule already meets the stated need before adding an estimator. In the worked program, start with <code>orders</code> at <code>{&#x27;A&#x27;: 1, &#x27;B&#x27;: 4, &#x27;C&#x27;: 5}</code>. Follow that value to the result in step 5.
+Ask whether a constant rate or existing rule already meets the stated need before adding an estimator.
 
 <a id="lesson-5-1-1-step-2"></a>
 
@@ -59,11 +66,13 @@ A machine learning project needs a recurring decision, usable historical example
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use the decision and time window to choose data. A field that describes the later outcome can be useful for evaluation and still be unsuitable as input.
+
 Compare against the current process or a training-only constant before investing in a more complicated candidate.
 
 <a id="lesson-5-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 5.1.1 / Steps 4–5 · Understand the use case and its baseline</strong></p>
+<p class="lesson-band"><strong>Section 5.1.1 / Steps 4–5 · Work it out · Construct a simple baseline for comparison with a learned model</strong></p>
 
 <a id="lesson-5-1-1-step-4"></a>
 
@@ -89,6 +98,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** With one yes among four training calls, a constant baseline can return one quarter for every new call. Use this case to construct a simple baseline for comparison with a learned model.
+
+**Worked reasoning.** It needs the training fraction but no details about the next caller.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 5.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -96,6 +111,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 1 · <code>orders</code> | <code>{&#x27;A&#x27;: 1, &#x27;B&#x27;: 4, &#x27;C&#x27;: 5}</code> |
 | Line 2 · <code>flagged</code> | <code>[&#x27;B&#x27;, &#x27;C&#x27;]</code> |
 | Terminal · final line | <code>work items 2</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -137,7 +154,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-5-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 5.1.1 / Steps 6–7 · Where does the constant probability come from?</strong></p>
+<p class="lesson-band"><strong>Section 5.1.1 / Steps 6–7 · Model and app · Where does the constant probability come from?</strong></p>
 
 <a id="lesson-5-1-1-step-6"></a>
 
@@ -180,6 +197,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-5-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -209,7 +228,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-1-1)
 
-**Continue.** [5.1.2 · Choose a task, target and observation unit](02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit). Fix the prediction unit before counting labels or splitting examples.
+**You’re ready to continue when you can construct a simple baseline for comparison with a learned model** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [5.1.2 · Framing the ML Task](02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit). There you will count prediction opportunities separately from the number of people.
 
 <!-- learning-navigation: start 5.1.1 bottom -->
 

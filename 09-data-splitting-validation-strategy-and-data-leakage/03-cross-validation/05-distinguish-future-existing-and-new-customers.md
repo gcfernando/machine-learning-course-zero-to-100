@@ -1,16 +1,23 @@
 <!-- node-id: 9.3.5; role: section -->
 # Distinguish future existing and new customers
+
+**By the end of this unit, you can distinguish testing a returning customer from testing a new customer.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [9 Data Splitting, Validation Strategy, and Data Leakage](../README.md#split-data-for-the-question-you-will-answer) → [9.3 Cross-Validation](README.md#rotate-development-folds-while-preserving-the-contract) → 9.3.5 Compare Existing and New Customers Over Time
 
 **Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
 
+**Build on the parent lesson.** [9.3 · Cross-Validation](README.md#rotate-development-folds-while-preserving-the-contract) introduces how to trace which customers are fitted and which are held out in one validation round.
+
+**Before you start.** A split assigns different records to learning and checking. A fold is one temporary grouping used during repeated fitting and evaluation. [Revisit 5.1.5 · Draw the Prediction and Label Timeline](../../05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Distinguish future existing and new customers](#lesson-9-3-5-part-1) · [2. Distinguish future existing and new customers](#lesson-9-3-5-part-2) · [3. Would recognizing a returning customer demonstrate performance on new customers?](#lesson-9-3-5-part-3) · [Practice and answers](#lesson-9-3-5-practice)
+[1. Distinguish future existing and new customers](#lesson-9-3-5-part-1) · [2. Work it out · Distinguish testing a returning customer from testing a new customer](#lesson-9-3-5-part-2) · [3. Model and app · Would recognizing a returning customer demonstrate performance on new customers?](#lesson-9-3-5-part-3) · [Practice and answers](#lesson-9-3-5-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-9-3-5-part-1"></a>
 
-<p class="lesson-band"><strong>Section 9.3.5 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 9.3.5 / Steps 1–3 · Distinguish future existing and new customers</strong></p>
 
 <a id="lesson-9-3-5-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What does February performance mean?
+Train on a person’s first call and hold out their second. What does February performance mean?
 
-A future opportunity for a known customer and a first opportunity for a new customer are different targets for evaluation. In the worked program, start with <code>january</code> at <code>[[&#x27;A&#x27;, 1], [&#x27;B&#x27;, 1]]</code>. Follow that value to the result in step 5.
+A future opportunity for a known customer and a first opportunity for a new customer are different targets for evaluation.
 
 <a id="lesson-9-3-5-step-2"></a>
 
@@ -59,11 +66,13 @@ A time split can reuse identities legitimately when the target is future existin
 
 ## 3. When and where to use it
 
+**Choose the situation.** Choose a split that mimics the intended future use. Random row splits can give a misleading answer when calls from one customer depend on each other.
+
 Evaluate returning and previously unseen customers separately when both types will appear in service.
 
 <a id="lesson-9-3-5-part-2"></a>
 
-<p class="lesson-band"><strong>Section 9.3.5 / Steps 4–5 · Distinguish future existing and new customers</strong></p>
+<p class="lesson-band"><strong>Section 9.3.5 / Steps 4–5 · Work it out · Distinguish testing a returning customer from testing a new customer</strong></p>
 
 <a id="lesson-9-3-5-step-4"></a>
 
@@ -92,6 +101,12 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** Train on a person’s first call and hold out their second. Use this case to distinguish testing a returning customer from testing a new customer.
+
+**Worked reasoning.** You are testing a later call for a known customer. Holding out both calls tests a new person.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 9.3.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -100,6 +115,8 @@ Read the boxes from top to bottom. Start with the inputs and follow the calculat
 | Line 2 · <code>february</code> | <code>[[&#x27;A&#x27;, 2], [&#x27;C&#x27;, 2]]</code> |
 | Line 5 · <code>new</code> | <code>[[&#x27;C&#x27;, 2]]</code> |
 | Terminal · final line | <code>new [(&#x27;C&#x27;, 2)]</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -151,7 +168,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-9-3-5-part-3"></a>
 
-<p class="lesson-band"><strong>Section 9.3.5 / Steps 6–7 · Would recognizing a returning customer demonstrate performance on new customers?</strong></p>
+<p class="lesson-band"><strong>Section 9.3.5 / Steps 6–7 · Model and app · Would recognizing a returning customer demonstrate performance on new customers?</strong></p>
 
 <a id="lesson-9-3-5-step-6"></a>
 
@@ -194,6 +211,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-9-3-5"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -223,7 +242,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-9-3-5)
 
-**Continue.** [9.3.6 · Weight evaluation for the intended population](06-weight-evaluation-for-the-intended-population.md#weight-evaluation-for-the-intended-population). Match per-call or per-person weighting to the population the reported number describes.
+**You’re ready to continue when you can distinguish testing a returning customer from testing a new customer** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [9.3.6 · Use an Evaluation Sample That Represents the Intended Population](06-weight-evaluation-for-the-intended-population.md#weight-evaluation-for-the-intended-population). There you will choose whether an evaluation average gives equal weight to calls or customers.
 
 <!-- learning-navigation: start 9.3.5 bottom -->
 

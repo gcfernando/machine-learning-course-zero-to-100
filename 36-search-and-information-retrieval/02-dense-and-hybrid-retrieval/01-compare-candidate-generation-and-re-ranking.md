@@ -1,14 +1,21 @@
 <!-- node-id: 36.2.1; role: section -->
 # Compare Candidate Generation and Re-Ranking
+
+**By the end of this unit, you can distinguish a missing candidate from a wrongly ordered candidate.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [36 Search and Information Retrieval](../README.md#search-and-information-retrieval) → [36.2 Dense and Hybrid Retrieval](README.md#dense-and-hybrid-retrieval) → 36.2.1 Compare Candidate Generation and Re-Ranking
+
+**Build on the parent lesson.** [36.2 · Dense and Hybrid Retrieval](README.md#dense-and-hybrid-retrieval) introduces how to combine exact matching and semantic similarity for differently worded queries.
+
+**Before you start.** Retrieval finds existing records. Ranking orders the records found. A relevant document is one that helps answer the particular query. [Revisit 20.2 · Text Representation](../../20-natural-language-processing-nlp/02-text-representation/README.md#fit-a-vocabulary-on-training-documents).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Compare Candidate Generation and Re-Ranking](#lesson-36-2-1-part-1) · [2. Compare Candidate Generation and Re-Ranking](#lesson-36-2-1-part-2) · [3. Which correct answers cannot be recovered by re-ranking?](#lesson-36-2-1-part-3) · [Practice and answers](#lesson-36-2-1-practice)
+[1. Compare Candidate Generation and Re-Ranking](#lesson-36-2-1-part-1) · [2. Work it out · Distinguish a missing candidate from a wrongly ordered candidate](#lesson-36-2-1-part-2) · [3. Model and app · Which correct answers cannot be recovered by re-ranking?](#lesson-36-2-1-part-3) · [Practice and answers](#lesson-36-2-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-36-2-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 36.2.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 36.2.1 / Steps 1–3 · Compare Candidate Generation and Re-Ranking</strong></p>
 
 <a id="lesson-36-2-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can reranking recover a document the first stage missed?
+If the relevant passage is absent from the initial shortlist, a reranker never sees it. Can reranking recover a document the first stage missed?
 
-First collect candidate events, then re-rank them. In the worked program, start with <code>candidates</code> at <code>[&#x27;A&#x27;, &#x27;R&#x27;]</code>. Follow that value to the result in step 5.
+First collect candidate events, then re-rank them.
 
 <a id="lesson-36-2-1-step-2"></a>
 
@@ -55,11 +62,13 @@ The first stage proposes a small candidate list. A second-stage model spends mor
 
 ## 3. When and where to use it
 
+**Choose the situation.** Look up recorded facts directly when an identifier is known. A prediction model serves a different purpose when the answer is still unknown.
+
 Evaluate candidate recall before attributing a missing relevant result to reranking.
 
 <a id="lesson-36-2-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 36.2.1 / Steps 4–5 · Compare Candidate Generation and Re-Ranking</strong></p>
+<p class="lesson-band"><strong>Section 36.2.1 / Steps 4–5 · Work it out · Distinguish a missing candidate from a wrongly ordered candidate</strong></p>
 
 <a id="lesson-36-2-1-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. A high-scoring irrelevant near-match is a
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** If the relevant passage is absent from the initial shortlist, a reranker never sees it. Use this case to distinguish a missing candidate from a wrongly ordered candidate.
+
+**Worked reasoning.** Inspect the shortlist before changing how its entries are scored.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 36.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>candidates</code> | <code>[&#x27;A&#x27;, &#x27;R&#x27;]</code> |
 | Terminal · final line | <code>eligible</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -130,7 +147,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-36-2-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 36.2.1 / Steps 6–7 · Which correct answers cannot be recovered by re-ranking?</strong></p>
+<p class="lesson-band"><strong>Section 36.2.1 / Steps 6–7 · Model and app · Which correct answers cannot be recovered by re-ranking?</strong></p>
 
 <a id="lesson-36-2-1-step-6"></a>
 
@@ -173,6 +190,8 @@ The client displays **33.0%** and the contact decision. A negative count sent di
 
 <a id="quiz-36-2-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -199,7 +218,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-36-2-1)
 
-**Continue.** [36.3 · Retrieval Evaluation](../03-retrieval-evaluation/README.md#retrieval-evaluation). Define what counts as a relevant event before evaluating a search. An exact ID query supplies a simple one-answer check.
+**You’re ready to continue when you can distinguish a missing candidate from a wrongly ordered candidate** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [36.3 · Retrieval Evaluation](../03-retrieval-evaluation/README.md#retrieval-evaluation). There you will choose a retrieval measure that matches how many results a user will inspect.
 
 <!-- learning-navigation: start 36.2.1 bottom -->
 

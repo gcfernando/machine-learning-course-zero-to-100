@@ -1,5 +1,8 @@
 <!-- node-id: 1.1; role: topic -->
 # Python for machine learning
+
+**By the end of this unit, you can trace a running total through a list of call outcomes.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → 1.1 Python for Machine Learning
@@ -12,11 +15,15 @@
 
 Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
 
+**Build on the parent lesson.** [1 · Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) introduces how to separate the work Python does during training from the work it repeats for one incoming call.
+
+**Before you start.** A program is a saved sequence of instructions. An input is a value it reads; an output is a value it returns or displays. [Revisit 0 · Start Here and Choose a Learning Path](../../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Python for machine learning](#lesson-1-1-part-1) · [2. Work through the example](#lesson-1-1-part-2) · [3. Follow the prediction to the client](#lesson-1-1-part-3) · [Practice and answers](#lesson-1-1-practice)
+[1. Python for machine learning](#lesson-1-1-part-1) · [2. Work it out · Trace a running total through a list of call outcomes](#lesson-1-1-part-2) · [3. From the saved model to the browser](#lesson-1-1-part-3) · [Practice and answers](#lesson-1-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -41,7 +48,7 @@ Start after the [orientation](../../00-start-here-and-choose-a-learning-path/REA
 
 <a id="lesson-1-1-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 1.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 1.1 / Steps 1–3 · Python for machine learning</strong></p>
 
 <a id="lesson-1-1-step-1"></a>
 
@@ -59,11 +66,13 @@ A loop repeats a block of instructions. An accumulator is a variable that keeps 
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use a small known input when learning a command. Timing and testing on larger inputs answer different questions.
+
 Use a loop when you want to inspect each step. Use a single sum when the only question is the final total. A count of rows answers how many opportunities were recorded, a different question from how many led to subscription.
 
 <a id="lesson-1-1-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 1.1 / Steps 4–5 · Work through the shared example</strong></p>
+<p class="lesson-band"><strong>Topic 1.1 / Steps 4–5 · Work it out · Trace a running total through a list of call outcomes</strong></p>
 
 <a id="lesson-1-1-step-4"></a>
 
@@ -81,6 +90,10 @@ The first and fourth rows contain 1. The middle two contain 0. A running count o
 <a id="lesson-1-1-step-5"></a>
 
 ## 5. Show how to fix or correctly handle the problem
+
+**Try this before running code.** Start with zero and read the outcomes 1, 0, 0, 1. Use this case to trace a running total through a list of call outcomes.
+
+**Worked reasoning.** What does adding the second entry do? Adding zero leaves the total at one. Only the last entry raises it to two.
 
 Manually start at 0. After the first row the total is 1. Adding 0 twice leaves it at 1. Adding the last 1 takes it to 2. In programming.py follow the indented lines under `for outcome in targets`. Resetting the accumulator inside the loop would erase the earlier evidence.
 
@@ -127,6 +140,8 @@ Square brackets store an ordered list. A comma separates its entries. The first 
 
 Try changing only 6 to 8. Predict totals 2, 6 and 14, then run. If Python reports an indentation error, align both repeated actions four spaces after `for`. Keep the final print aligned with `for`.
 
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -135,9 +150,11 @@ Try changing only 6 to 8. Predict totals 2, 6 and 14, then run. If Python report
 | Line 2 · <code>total</code> | <code>0</code> |
 | Terminal · final line | <code>parcels 12</code> |
 
+</details>
+
 <a id="lesson-1-1-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 1.1 / Steps 6–7 · From the model to the application</strong></p>
+<p class="lesson-band"><strong>Topic 1.1 / Steps 6–7 · From the saved model to the browser</strong></p>
 
 <a id="lesson-1-1-step-6"></a>
 
@@ -165,6 +182,8 @@ The deployed app scores one call at a time. Clicking Estimate twice must not inc
 
 <a id="quiz-1-1"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -187,7 +206,9 @@ Carry the previous total into the next addition.
 
 [Chapter completion sources](../completion-sources.md)
 
-Next, [give each value a type and each field a name](01-language-fundamentals.md#language-fundamentals).
+**You’re ready to continue when you can trace a running total through a list of call outcomes** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [1.1.1 · Language Fundamentals](01-language-fundamentals.md#language-fundamentals). There you will represent an unknown count and a measured zero in Python and in a request.
 
 <!-- learning-navigation: start 1.1 bottom -->
 

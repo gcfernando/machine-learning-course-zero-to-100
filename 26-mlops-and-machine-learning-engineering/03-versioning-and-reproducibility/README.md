@@ -1,14 +1,21 @@
 <!-- node-id: 26.3; role: topic -->
 # Versioning and Reproducibility
+
+**By the end of this unit, you can identify the versions required to reproduce an experiment.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [26 MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) → 26.3 Versioning and Reproducibility
+
+**Build on the parent lesson.** [26 · MLOps and Machine Learning Engineering](../README.md#mlops-and-machine-learning-engineering) introduces how to identify the artifacts needed to reproduce or roll back a model release.
+
+**Before you start.** A release bundles or identifies the exact software, fitted model and configuration used for serving. A rollback restores a previously approved release. [Revisit 9.4.2 · Prevention](../../09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md#fit-every-learned-transformation-on-training-only).
 
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Versioning and Reproducibility](#lesson-26-3-part-1) · [2. Versioning and Reproducibility](#lesson-26-3-part-2) · [3. How do the schema version and artifact digest serve different purposes?](#lesson-26-3-part-3) · [Practice and answers](#lesson-26-3-practice)
+[1. Versioning and Reproducibility](#lesson-26-3-part-1) · [2. Work it out · Identify the versions required to reproduce an experiment](#lesson-26-3-part-2) · [3. Model and app · How do the schema version and artifact digest serve different purposes?](#lesson-26-3-part-3) · [Practice and answers](#lesson-26-3-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -33,15 +40,15 @@
 
 <a id="lesson-26-3-part-1"></a>
 
-<p class="lesson-band"><strong>Topic 26.3 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Topic 26.3 / Steps 1–3 · Versioning and Reproducibility</strong></p>
 
 <a id="lesson-26-3-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-Can two runs silently use different training files?
+A seed determines a sequence of random choices, not the contents of the CSV. Can two runs silently use different training files?
 
-Track the schema and artifact versions separately. In the worked program, start with <code>payload</code> at <code>&#x27;1,2&#x27;</code>. Follow that value to the result in step 5.
+Track the schema and artifact versions separately.
 
 <a id="lesson-26-3-step-2"></a>
 
@@ -55,11 +62,13 @@ Give each raw snapshot and configuration a fingerprint. When a byte changes, the
 
 ## 3. When and where to use it
 
+**Choose the situation.** Use release controls when a change can affect what callers receive. A successful training run alone does not establish a safe changeover.
+
 Version data and environment alongside source and seeds when another learner must reproduce a run.
 
 <a id="lesson-26-3-part-2"></a>
 
-<p class="lesson-band"><strong>Topic 26.3 / Steps 4–5 · Versioning and Reproducibility</strong></p>
+<p class="lesson-band"><strong>Topic 26.3 / Steps 4–5 · Work it out · Identify the versions required to reproduce an experiment</strong></p>
 
 <a id="lesson-26-3-step-4"></a>
 
@@ -84,12 +93,20 @@ Follow the input into the calculation. An exact digest detects byte changes. It 
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** A seed determines a sequence of random choices, not the contents of the CSV. Use this case to identify the versions required to reproduce an experiment.
+
+**Worked reasoning.** Record the input fingerprint, code, environment and settings as well.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 26.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
 |---|---|
 | Line 1 · <code>payload</code> | <code>&#x27;1,2&#x27;</code> |
 | Terminal · final line | <code>True</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -127,7 +144,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-26-3-part-3"></a>
 
-<p class="lesson-band"><strong>Topic 26.3 / Steps 6–7 · How do the schema version and artifact digest serve different purposes?</strong></p>
+<p class="lesson-band"><strong>Topic 26.3 / Steps 6–7 · Model and app · How do the schema version and artifact digest serve different purposes?</strong></p>
 
 <a id="lesson-26-3-step-6"></a>
 
@@ -170,6 +187,8 @@ The client displays **29.5%** and the contact decision. A negative count sent di
 
 <a id="quiz-26-3"></a>
 
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -196,7 +215,9 @@ Keep the other inputs fixed and work through the operation on the changed value.
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-26-3)
 
-**Continue.** [26.4 · ML Pipelines and Orchestration](../04-ml-pipelines-and-orchestration/README.md#ml-pipelines-and-orchestration). Put cleaning, fitting, calibration and policy selection in their declared order. Each stage has a distinct permitted set of customers.
+**You’re ready to continue when you can identify the versions required to reproduce an experiment** on the closing exercise and explain how you checked your answer.
+
+**Next unit.** [26.4 · ML Pipelines and Orchestration](../04-ml-pipelines-and-orchestration/README.md#ml-pipelines-and-orchestration). There you will trace a candidate through fitting, checking and promotion.
 
 <!-- learning-navigation: start 26.3 bottom -->
 

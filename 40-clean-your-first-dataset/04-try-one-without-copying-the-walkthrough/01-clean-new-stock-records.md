@@ -1,16 +1,23 @@
 <!-- node-id: 40.4.1; role: section -->
 # Clean new stock records
+
+**By the end of this unit, you can transfer a training-fitted cleaning rule to a fresh stock file.**
+
 <link rel="stylesheet" href="../../assets/lesson-pages.css">
 
 **Learning map.** [40 Clean Your First Dataset](../README.md#clean-your-first-dataset) → [40.4 Try One Without Copying the Walkthrough](README.md#try-one-without-copying-the-walkthrough) → 40.4.1 Clean New Stock Records
 
 **Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
 
+**Build on the parent lesson.** [40.4 · Try One Without Copying the Walkthrough](README.md#try-one-without-copying-the-walkthrough) introduces how to design a fresh input that checks a cleaning rule independently of the walkthrough.
+
+**Before you start.** Raw records are the values as delivered. A cleaning contract records what to accept, transform or quarantine and any replacements learned from training. [Revisit 7.1.1 · Identifying Missing Values](../../07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md#which-tokens-carry-missing-information).
+
 <!-- unit-reading-map -->
 
 **In this unit**
 
-[1. Clean new stock records](#lesson-40-4-1-part-1) · [2. Clean new stock records](#lesson-40-4-1-part-2) · [3. What distinguishes a repeated delivery of a stock record from another transaction on the same item?](#lesson-40-4-1-part-3) · [Practice and answers](#lesson-40-4-1-practice)
+[1. Clean new stock records](#lesson-40-4-1-part-1) · [2. Work it out · Transfer a training-fitted cleaning rule to a fresh stock file](#lesson-40-4-1-part-2) · [3. Model and app · What distinguishes a repeated delivery of a stock record from another transaction on the same item?](#lesson-40-4-1-part-3) · [Practice and answers](#lesson-40-4-1-practice)
 
 <!-- end-unit-reading-map -->
 
@@ -35,15 +42,15 @@
 
 <a id="lesson-40-4-1-part-1"></a>
 
-<p class="lesson-band"><strong>Section 40.4.1 / Steps 1–3 · Understand the idea</strong></p>
+<p class="lesson-band"><strong>Section 40.4.1 / Steps 1–3 · Clean new stock records</strong></p>
 
 <a id="lesson-40-4-1-step-1"></a>
 
 ## 1. Introduction: build intuition
 
-What distinguishes a repeated delivery of a stock record from another transaction on the same item?
+For accepted training counts 1, 4 and 8, the median is four. What distinguishes a repeated delivery of a stock record from another transaction on the same item?
 
-Transfer the difference between entity ID and event ID to stock records. In the worked program, start with <code>replacement</code> at <code>4</code>. Follow that value to the result in step 5.
+Transfer the difference between entity ID and event ID to stock records.
 
 <a id="lesson-40-4-1-step-2"></a>
 
@@ -59,11 +66,13 @@ One stock item can share a quantity with another and still be a separate record.
 
 ## 3. When and where to use it
 
+**Choose the situation.** Preserve a raw copy and an audit trail. Reuse learned quantities on later records unless intentionally training a new version.
+
 Preserve valid unusual stock quantities and record the reason for every imputation, rejection and flag.
 
 <a id="lesson-40-4-1-part-2"></a>
 
-<p class="lesson-band"><strong>Section 40.4.1 / Steps 4–5 · Clean new stock records</strong></p>
+<p class="lesson-band"><strong>Section 40.4.1 / Steps 4–5 · Work it out · Transfer a training-fitted cleaning rule to a fresh stock file</strong></p>
 
 <a id="lesson-40-4-1-step-4"></a>
 
@@ -92,6 +101,12 @@ Read each labeled card separately. The printed values describe the worked record
 
 ## 5. Show how to fix or correctly handle the problem
 
+**Try this before running code.** For accepted training counts 1, 4 and 8, the median is four. Use this case to transfer a training-fitted cleaning rule to a fresh stock file.
+
+**Worked reasoning.** A later blank becomes four. A later valid 80 stays 80 and can be flagged for inspection.
+
+<details markdown="1"><summary>Compare with the recorded program output</summary>
+
 **Follow the worked program for 40.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
 
 | Place in the worked program | Value from the executed example |
@@ -99,6 +114,8 @@ Read each labeled card separately. The printed values describe the worked record
 | Line 1 · <code>replacement</code> | <code>4</code> |
 | Line 2 · <code>later</code> | <code>{&#x27;stock_id&#x27;: &#x27;DEMO&#x27;, &#x27;warehouse&#x27;: &#x27;south&#x27;, &#x27;quantity&#x27;: 35}</code> |
 | Terminal · final line | <code>True 4</code> |
+
+</details>
 
 **Run the miniature calculation.**
 
@@ -148,7 +165,7 @@ To inspect the calculation in Python, run this snippet with `projects/pre-call` 
 
 <a id="lesson-40-4-1-part-3"></a>
 
-<p class="lesson-band"><strong>Section 40.4.1 / Steps 6–7 · What distinguishes a repeated delivery of a stock record from another transaction on the same item?</strong></p>
+<p class="lesson-band"><strong>Section 40.4.1 / Steps 6–7 · Model and app · What distinguishes a repeated delivery of a stock record from another transaction on the same item?</strong></p>
 
 <a id="lesson-40-4-1-step-6"></a>
 
@@ -190,6 +207,8 @@ The backend validates field names, types and units, fills and scales the count, 
 The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-40.4.1"></a>
+**Further practice.** This separate assessed quiz extends the example. The closing “Try it” exercise checks this unit’s stated goal.
+
 ## Practical quiz
 
 > [!TIP]
@@ -246,7 +265,9 @@ X1 and X2 both have 99 units at the north warehouse. Distinct IDs identify two r
 
 [Check the worked solutions after your attempt](../shared-project-answers.md#answer-40-4-1)
 
-**Finish.** Trace one unfamiliar record through validation, scoring and display, then compare your account with the project guide.
+**You’re ready to continue when you can transfer a training-fitted cleaning rule to a fresh stock file** on the closing exercise and explain how you checked your answer.
+
+**Finish the route.** [Course completion and capstone choices](../../docs/course-complete.md). Use a fresh file to demonstrate the same rule independently.
 
 <!-- learning-navigation: start 40.4.1 bottom -->
 
