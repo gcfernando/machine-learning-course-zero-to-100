@@ -1,0 +1,17 @@
+name: Lesson request
+description: Suggest an exercise, explanation or worked example.
+title: "[Lesson] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Chapter or lesson
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should the learner be able to do?
+      description: Describe the missing step and include any relevant sources.
+    validations:
+      required: true

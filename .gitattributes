@@ -1,0 +1,6 @@
+# Keep repository administration portable. Course archive bytes are fingerprinted separately.
+/*.md text eol=lf
+/.github/** text eol=lf
+/.editorconfig text eol=lf
+/.gitattributes text eol=lf
+/.gitignore text eol=lf

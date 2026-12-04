@@ -27975,8 +27975,8 @@
     {
       "path": "CHANGELOG.md",
       "category": "guide",
-      "before_sha256": "1d81a9b442cdf8d77fe99c1904852b2b8abd77f251f8bd10be1f6f5f1d3ee827",
-      "after_sha256": "e70d4ee6d7d807e6bd43f3925284cdee55d1352ba20c7624e49edce3e182db76",
+      "before_sha256": "1854972087910fa984416ae0a8d7d1718390fdca20c4f346e23bd9521995ef7f",
+      "after_sha256": "77f98469c5cb8a8f28ee7742b39b70fc1f58276c737afa6cfc382dfb414d99d7",
       "original_content_preserved": true,
       "cue_literal": "<!-- reader-cue: guide -->\n\n> [!NOTE]\n> 🟦 📌 **Reading guide.** Use the headings to locate the task, follow the linked files, and check the stated prerequisites before running an example.\n>\n> **Primary next action · After reading this page**\n> **[📚 Return to the Chapter 00–40 route](docs/course-route.md)**\n>\n> - [🏠 Course home](README.md)\n\n<!-- /reader-cue -->",
       "primary_action": {
@@ -27994,8 +27994,8 @@
     {
       "path": "CONTRIBUTING.md",
       "category": "guide",
-      "before_sha256": "f5869e31407b0dfe7159adc78b407b482f833f87cea6515ccf0cf0055fe68ac1",
-      "after_sha256": "f81d8c6c7dc1f2eda77220cd3e1c2faea0ba5d51da4f03c40bb154ce1836c9d1",
+      "before_sha256": "725d1abe23dc6c075e3c74eee9f36e3f21749e3420db3aae0d96efccb7a0eaf1",
+      "after_sha256": "58575542802ec6b9442d2fd31d82cfbed887f9f55ba31caf6c196148ca9e62f7",
       "original_content_preserved": true,
       "cue_literal": "<!-- reader-cue: guide -->\n\n> [!NOTE]\n> 🟦 📌 **Reading guide.** Use the headings to locate the task, follow the linked files, and check the stated prerequisites before running an example.\n>\n> **Primary next action · After reading this page**\n> **[📚 Return to the Chapter 00–40 route](docs/course-route.md)**\n>\n> - [🏠 Course home](README.md)\n\n<!-- /reader-cue -->",
       "primary_action": {

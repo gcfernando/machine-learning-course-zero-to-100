@@ -67,7 +67,7 @@ The [reading guide](docs/reading-guide.md) explains the page colors, navigation 
 | Look up a term | [Glossary](docs/glossary.md) |
 | Practise a skill | [Practice and retries](practice.md) |
 | Apply a model | [Model evaluation lab](projects/pre-call/model.md) · [Model operations lab](projects/operations/README.md) |
-| Review sources or contribute | [Sources](docs/sources.md) · [Report a correction](CONTRIBUTING.md) |
+| Review sources or contribute | [Sources](docs/sources.md) · [Report a correction](CONTRIBUTING.md) · [Repository guides and policies](documentation.md) |
 
 ## 🧪 Course evidence
 

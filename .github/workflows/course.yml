@@ -1,0 +1,75 @@
+name: Validate and release course
+
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Install course validation dependencies
+        run: python -m pip install Markdown==3.9 jsonschema==4.23.0
+      - name: Check repository metadata
+        run: python .github/scripts/check_repository.py
+      - name: Build and extract the course ZIP
+        shell: bash
+        run: |
+          args=()
+          if [[ "$GITHUB_REF_TYPE" == tag ]]; then
+            args+=(--tag "$GITHUB_REF_NAME")
+          fi
+          python .github/scripts/package_course.py "$RUNNER_TEMP/course.zip" "${args[@]}"
+          unzip -q "$RUNNER_TEMP/course.zip" -d "$RUNNER_TEMP/distribution"
+      - name: Check the distributed course
+        working-directory: ${{ runner.temp }}/distribution/machine-learning-course
+        run: |
+          python tools/check.py
+          python tools/check_structure.py
+          python tools/check_markdown_links.py
+          python tools/check_sequential_route.py
+      - name: Require editorial acceptance for publication
+        if: github.event_name == 'push' && github.ref_type == 'tag'
+        working-directory: ${{ runner.temp }}/distribution/machine-learning-course
+        run: python tools/check.py --release
+      - name: Stage the validated release
+        if: github.event_name == 'push' && github.ref_type == 'tag'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: course-release
+          path: ${{ runner.temp }}/course.zip
+          if-no-files-found: error
+          compression-level: 0
+
+  publish:
+    needs: validate
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: course-release
+      - name: Publish the checked ZIP for the tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          asset="machine-learning-course-${GITHUB_REF_NAME}.zip"
+          mv course.zip "$asset"
+          gh release create "$GITHUB_REF_NAME" "$asset" --repo "$GITHUB_REPOSITORY" \
+            --verify-tag --title "Machine Learning Zero to 100 $GITHUB_REF_NAME" --generate-notes
