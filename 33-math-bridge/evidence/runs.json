@@ -1,0 +1,54 @@
+[
+  {
+    "id": "33.4",
+    "path": "33-math-bridge/04-trigonometry-complex/examples/33.4.py",
+    "sha256": "1687ae7a5f62c311434d0468999d0b1996e90adbf16a809a6dec34bf1ac9fe84",
+    "command": [
+      "python",
+      "33-math-bridge/04-trigonometry-complex/examples/33.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.0 1.0 1.0\n5.0 (-4+3j)",
+    "stderr": ""
+  },
+  {
+    "id": "33.4.1",
+    "path": "33-math-bridge/04-trigonometry-complex/examples/33.4.1.py",
+    "sha256": "a4ed34a9eecb692cc8b564548412c4ba2ebc707d5e4dc7ce5e8b8fec342fcfb1",
+    "command": [
+      "python",
+      "33-math-bridge/04-trigonometry-complex/examples/33.4.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[0.0, 2.0, 0.0, -2.0, -0.0]\nperiod seconds 1.0",
+    "stderr": ""
+  },
+  {
+    "id": "33.5",
+    "path": "33-math-bridge/05-reasoning-proof/examples/33.5.py",
+    "sha256": "684596603edef6e7baaa3344bc47f5652d4367f4903b4719892567c5c2ef55d3",
+    "command": [
+      "python",
+      "33-math-bridge/05-reasoning-proof/examples/33.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[1, 3, 5]\nconverse counterexample True False",
+    "stderr": ""
+  },
+  {
+    "id": "33.5.1",
+    "path": "33-math-bridge/05-reasoning-proof/examples/33.5.1.py",
+    "sha256": "ba830dfeb1b549c8c43c96f79f84f8de4dbd119044fb222f3891a9e59b3c329f",
+    "command": [
+      "python",
+      "33-math-bridge/05-reasoning-proof/examples/33.5.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "1 1 1\n2 3 3\n5 15 15\n10 55 55\nduplicate columns True",
+    "stderr": ""
+  }
+]

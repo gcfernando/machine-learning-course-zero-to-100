@@ -1,0 +1,1817 @@
+{
+  "method": "Inspected 84 source images in 14 six-panel composites. Reopened the six affected composites after adding whitespace to 24 labels in Chapters 9 and 13. Sheet numbers map to the packaged contact index; hashes identify the exact PNG versions viewed.",
+  "count": 84,
+  "units": [
+    {
+      "id": "9.2.1",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/figures/9.2.1.png",
+      "image_sha256": "4f17957d67b7000b89b3dd573da3072c275d080b324dcaa804a5806106478b93",
+      "zero_based_sheet": 25,
+      "zero_based_panel": 0,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Split and fold counts are distinguishable; final spacing separates train/development/final counts and held-out pairs.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Total 100 observations",
+          "Train 60; develop 20; final 20",
+          "One error /20",
+          "Rate changes 5 percentage points"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "[60, 20, 20]\none final error changes rate by 5.0 percentage points",
+      "sheet": "evidence/visual-refresh/contact/authored-25.jpg",
+      "sheet_sha256": "4a9cc97a1195dcaeaa3099161c0ab58bf00aea66c6863fa76a8ba7ed9350dbdc"
+    },
+    {
+      "id": "9.2.2",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/figures/9.2.2.png",
+      "image_sha256": "58b5df6f6a5ab3b8d7f98e5bd7da793dc6ecc0019c37aa835c311dac553f14f5",
+      "zero_based_sheet": 25,
+      "zero_based_panel": 1,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Split and fold counts are distinguishable; final spacing separates train/development/final counts and held-out pairs.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "12 labels: 8 no, 4 yes",
+          "Stratified half split",
+          "Each half: 4 no, 2 yes",
+          "Check groups and time separately"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "Counter({0: 4, 1: 2})\nCounter({0: 4, 1: 2})",
+      "sheet": "evidence/visual-refresh/contact/authored-25.jpg",
+      "sheet_sha256": "4a9cc97a1195dcaeaa3099161c0ab58bf00aea66c6863fa76a8ba7ed9350dbdc"
+    },
+    {
+      "id": "9.3",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.png",
+      "image_sha256": "214e53b059c800d9b84c800567c280694d45093c6014ae3ef2d6a71f5cddd581",
+      "zero_based_sheet": 25,
+      "zero_based_panel": 2,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Split and fold counts are distinguishable; final spacing separates train/development/final counts and held-out pairs.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "6 development records",
+          "3 held-out pairs",
+          "Each record predicted once",
+          "Fit transforms inside each fold"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[2, 3, 4, 5] [0, 1]\n[0, 1, 4, 5] [2, 3]\n[0, 1, 2, 3] [4, 5]",
+      "sheet": "evidence/visual-refresh/contact/authored-25.jpg",
+      "sheet_sha256": "4a9cc97a1195dcaeaa3099161c0ab58bf00aea66c6863fa76a8ba7ed9350dbdc"
+    },
+    {
+      "id": "9.3.1",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.1.png",
+      "image_sha256": "c1e505911577875bca330962e4699b2da8b57ffd92c453525026d334361a90da",
+      "zero_based_sheet": 25,
+      "zero_based_panel": 3,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Split and fold counts are distinguishable; final spacing separates train/development/final counts and held-out pairs.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "12 balanced labels",
+          "3 stratified folds",
+          "8 fit; 4 validate",
+          "Each validation: 2 no, 2 yes"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "8 Counter({0: 2, 1: 2})\n8 Counter({0: 2, 1: 2})\n8 Counter({0: 2, 1: 2})",
+      "sheet": "evidence/visual-refresh/contact/authored-25.jpg",
+      "sheet_sha256": "4a9cc97a1195dcaeaa3099161c0ab58bf00aea66c6863fa76a8ba7ed9350dbdc"
+    },
+    {
+      "id": "9.3.2",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.2.png",
+      "image_sha256": "fb74544e45444f5c771876c2de8f2b0a7996acf8f8c6ad40e737f3f45d7f3ce5",
+      "zero_based_sheet": 25,
+      "zero_based_panel": 4,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Split and fold counts are distinguishable; final spacing separates train/development/final counts and held-out pairs.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Groups A, A, B, B, C, C",
+          "Hold complete customers",
+          "Train before validation",
+          "Purge unmatured outcome windows"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "groups 4 2\ngroups 4 2\ngroups 4 2\ntime [0] [2, 3]\ntime [0, 1, 2] [4, 5]",
+      "sheet": "evidence/visual-refresh/contact/authored-25.jpg",
+      "sheet_sha256": "4a9cc97a1195dcaeaa3099161c0ab58bf00aea66c6863fa76a8ba7ed9350dbdc"
+    },
+    {
+      "id": "9.3.3",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.3.png",
+      "image_sha256": "f5ab04fe964334ec72d9699971a8941d3dbcd4b728ba5a49ce917c30f555b628",
+      "zero_based_sheet": 25,
+      "zero_based_panel": 5,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Split and fold counts are distinguishable; final spacing separates train/development/final counts and held-out pairs.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Outer holdout untouched",
+          "Inner train/validation search",
+          "Choose candidate in inner loop",
+          "Judge on outer holdout"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "outer [0, 1, 2, 3]\ninner [6, 7] [4, 5]\ninner [4, 5] [6, 7]\nouter [4, 5, 6, 7]\ninner [2, 3] [0, 1]\ninner [0, 1] [2, 3]",
+      "sheet": "evidence/visual-refresh/contact/authored-25.jpg",
+      "sheet_sha256": "4a9cc97a1195dcaeaa3099161c0ab58bf00aea66c6863fa76a8ba7ed9350dbdc"
+    },
+    {
+      "id": "9.3.4",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.4.png",
+      "image_sha256": "92713c60cf8fe0b1186e5c6f014738d6d2a9629e5c9670e50bb835474083746e",
+      "zero_based_sheet": 26,
+      "zero_based_panel": 0,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels distinguish months, customers, dates, split-specific medians and target weights; 24% weighted error differs visibly from 40% raw.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Alternating rows share A, B, C",
+          "New region: hold South",
+          "Future cutoff day 5",
+          "Mature training days 1, 2"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "random shared ['A', 'B', 'C']\nmature train days [1, 2]\nfuture days [5, 6]",
+      "sheet": "evidence/visual-refresh/contact/authored-26.jpg",
+      "sheet_sha256": "57ce6653385cd32ebc6ccce8a3746332bb3df5c37785c3550ba3e962b839d747"
+    },
+    {
+      "id": "9.3.5",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.5.png",
+      "image_sha256": "85dbbcd813a653ac74994004dcd72ba5782a7cabcdb80ce4447175dafec36078",
+      "zero_based_sheet": 26,
+      "zero_based_panel": 1,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels distinguish months, customers, dates, split-specific medians and target weights; 24% weighted error differs visibly from 40% raw.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "January train A, B",
+          "February A already known",
+          "February C new",
+          "Choose target cohort before fitting"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "existing [('A', 2)]\nnew [('C', 2)]",
+      "sheet": "evidence/visual-refresh/contact/authored-26.jpg",
+      "sheet_sha256": "57ce6653385cd32ebc6ccce8a3746332bb3df5c37785c3550ba3e962b839d747"
+    },
+    {
+      "id": "9.3.6",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.6.png",
+      "image_sha256": "4771662e3f4d1b732f8d905fc6257565473bf8a60b609a18459c29088c11e572",
+      "zero_based_sheet": 26,
+      "zero_based_panel": 2,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels distinguish months, customers, dates, split-specific medians and target weights; 24% weighted error differs visibly from 40% raw.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "A error 1/5 = 20%",
+          "B error 3/5 = 60%",
+          "Target mix 90% A, 10% B",
+          "Weighted error 24%; raw 40%"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "sample 4 / 10 = 0.4\ngroup counts [5, 5] weighted denominator 1.0\npopulation 0.24",
+      "sheet": "evidence/visual-refresh/contact/authored-26.jpg",
+      "sheet_sha256": "57ce6653385cd32ebc6ccce8a3746332bb3df5c37785c3550ba3e962b839d747"
+    },
+    {
+      "id": "9.4",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.png",
+      "image_sha256": "1c60eafd4e135d2b622c34156d2a8a810169ebc1e73858eea93d5296bd5ac725",
+      "zero_based_sheet": 26,
+      "zero_based_panel": 3,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels distinguish months, customers, dates, split-specific medians and target weights; 24% weighted error differs visibly from 40% raw.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Outcome truth 0, 1, 1, 0",
+          "Copy outcome into feature",
+          "Perfect 4/4 is invalid",
+          "Audit feature provenance"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "INVALID demonstration correct 4 of 4",
+      "sheet": "evidence/visual-refresh/contact/authored-26.jpg",
+      "sheet_sha256": "57ce6653385cd32ebc6ccce8a3746332bb3df5c37785c3550ba3e962b839d747"
+    },
+    {
+      "id": "9.4.1",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.1.png",
+      "image_sha256": "229ca315ffb31b58606a3d073f945c424bbff972f6d0e4ddea0de92f9be68e10",
+      "zero_based_sheet": 26,
+      "zero_based_panel": 4,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels distinguish months, customers, dates, split-specific medians and target weights; 24% weighted error differs visibly from 40% raw.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Training lookup A 0, B 1",
+          "Same IDs: correct 2/2",
+          "New C 1, D 0: correct 1/2",
+          "Claims describe different populations"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "shared identities 2 of 2\nnew identities 1 of 2",
+      "sheet": "evidence/visual-refresh/contact/authored-26.jpg",
+      "sheet_sha256": "57ce6653385cd32ebc6ccce8a3746332bb3df5c37785c3550ba3e962b839d747"
+    },
+    {
+      "id": "9.4.2",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.2.png",
+      "image_sha256": "889e8fc6b23b5dacd0b569fa8c3d70a505de1495b47b80da001eda33fb95692d",
+      "zero_based_sheet": 26,
+      "zero_based_panel": 5,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels distinguish months, customers, dates, split-specific medians and target weights; 24% weighted error differs visibly from 40% raw.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Training 2, 4, blank",
+          "Fit median 3",
+          "Evaluation 100, blank",
+          "Apply -> 100, 3"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "training median [3.0]\n[100.0, 3.0]\nINVALID all-data median [4.0]",
+      "sheet": "evidence/visual-refresh/contact/authored-26.jpg",
+      "sheet_sha256": "57ce6653385cd32ebc6ccce8a3746332bb3df5c37785c3550ba3e962b839d747"
+    },
+    {
+      "id": "9.4.3",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.3.png",
+      "image_sha256": "1b38adcc697d56f647806123c8db620defa7f8484c626608945d4a9b6167d13b",
+      "zero_based_sheet": 27,
+      "zero_based_panel": 0,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Separated 96-case cohorts and future counts; blue inputs and green observed results are labeled separately in ensemble examples.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Train 96: fit model",
+          "Calibration 96: fit probability map",
+          "Policy 96: select actions",
+          "Final 96: frozen evaluation"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "train 96 0 95\ncalibration 96 96 191\npolicy 96 192 287\nfinal 96 288 383",
+      "sheet": "evidence/visual-refresh/contact/authored-27.jpg",
+      "sheet_sha256": "6335682c29451ae8327d0e2c506ebe17001d3137da984011a793881bf136bbea"
+    },
+    {
+      "id": "9.5",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/05-distribution/figures/9.5.png",
+      "image_sha256": "3df02e90a6079e6c2e3b733a55f4dd6ab7d8677d41c3d370ccd2ceafa2eed2b2",
+      "zero_based_sheet": 27,
+      "zero_based_panel": 1,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Separated 96-case cohorts and future counts; blue inputs and green observed results are labeled separately in ensemble examples.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Train counts 1, 2, 3, 4",
+          "Future 5, 6, 7, 8",
+          "All 4 outside train range",
+          "Investigate; collect outcome evidence"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "means 2.5 6.5\noutside training range 4 of 4",
+      "sheet": "evidence/visual-refresh/contact/authored-27.jpg",
+      "sheet_sha256": "6335682c29451ae8327d0e2c506ebe17001d3137da984011a793881bf136bbea"
+    },
+    {
+      "id": "11.1",
+      "image": "11-ensemble-learning/01-ensemble-principles/figures/11-1.png",
+      "image_sha256": "ed739a6709c49940dfaf69a7836174c00fa26e7732cb088733e85ebb741eee93",
+      "zero_based_sheet": 27,
+      "zero_based_panel": 2,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Separated 96-case cohorts and future counts; blue inputs and green observed results are labeled separately in ensemble examples.",
+      "current_figure_content": {
+        "input_name": "votes",
+        "input_repr": "[1, 0, 1]",
+        "observed_output": "1",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "1",
+      "sheet": "evidence/visual-refresh/contact/authored-27.jpg",
+      "sheet_sha256": "6335682c29451ae8327d0e2c506ebe17001d3137da984011a793881bf136bbea"
+    },
+    {
+      "id": "11.2",
+      "image": "11-ensemble-learning/02-bagging/figures/11-2.png",
+      "image_sha256": "689e6c537600cef9828c5cb66295b2441961a942cbaed09349a35a36128a0db9",
+      "zero_based_sheet": 27,
+      "zero_based_panel": 3,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Separated 96-case cohorts and future counts; blue inputs and green observed results are labeled separately in ensemble examples.",
+      "current_figure_content": {
+        "input_name": "minutes",
+        "input_repr": "[3, 5, 7]",
+        "observed_output": "5",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "5",
+      "sheet": "evidence/visual-refresh/contact/authored-27.jpg",
+      "sheet_sha256": "6335682c29451ae8327d0e2c506ebe17001d3137da984011a793881bf136bbea"
+    },
+    {
+      "id": "11.2.1",
+      "image": "11-ensemble-learning/02-bagging/figures/11-2-1.png",
+      "image_sha256": "718579b958e603bb48b107c4ae5f2f82b63cbff743141cc1ffd861dcd00041fd",
+      "zero_based_sheet": 27,
+      "zero_based_panel": 4,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Separated 96-case cohorts and future counts; blue inputs and green observed results are labeled separately in ensemble examples.",
+      "current_figure_content": {
+        "input_name": "draw",
+        "input_repr": "'AACD'",
+        "observed_output": "['B']",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "['B']",
+      "sheet": "evidence/visual-refresh/contact/authored-27.jpg",
+      "sheet_sha256": "6335682c29451ae8327d0e2c506ebe17001d3137da984011a793881bf136bbea"
+    },
+    {
+      "id": "11.2.2",
+      "image": "11-ensemble-learning/02-bagging/figures/11-2-2.png",
+      "image_sha256": "cf3c5b448aebae054866e011a235ed6ded0b192cbc41d4df867669d46fe6bc72",
+      "zero_based_sheet": 27,
+      "zero_based_panel": 5,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Separated 96-case cohorts and future counts; blue inputs and green observed results are labeled separately in ensemble examples.",
+      "current_figure_content": {
+        "input_name": "leaf_counts",
+        "input_repr": "[1, 3]",
+        "observed_output": "0.5",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.5",
+      "sheet": "evidence/visual-refresh/contact/authored-27.jpg",
+      "sheet_sha256": "6335682c29451ae8327d0e2c506ebe17001d3137da984011a793881bf136bbea"
+    },
+    {
+      "id": "11.3",
+      "image": "11-ensemble-learning/03-boosting/figures/11-3.png",
+      "image_sha256": "b7c4154b4d4b2536dc24e8eb61cd02b1d93a1c2b3eccc88129b29a164694434b",
+      "zero_based_sheet": 28,
+      "zero_based_panel": 0,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Ensemble case cards identify their parameters and present the program result without color-only encoding.",
+      "current_figure_content": {
+        "input_name": "observed",
+        "input_repr": "8",
+        "observed_output": "6.5",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "6.5",
+      "sheet": "evidence/visual-refresh/contact/authored-28.jpg",
+      "sheet_sha256": "5ce545fdd69005fa8563cc044610b1ae663fd95108c51b46f16537a06882a6ab"
+    },
+    {
+      "id": "11.3.1",
+      "image": "11-ensemble-learning/03-boosting/figures/11-3-1.png",
+      "image_sha256": "048fbbb08a2977b0edcfd3b80150a7585b053c42ed9d629a080838610d96c2f6",
+      "zero_based_sheet": 28,
+      "zero_based_panel": 1,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Ensemble case cards identify their parameters and present the program result without color-only encoding.",
+      "current_figure_content": {
+        "input_name": "miss_rate",
+        "input_repr": "0.25",
+        "observed_output": "0.549",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.549",
+      "sheet": "evidence/visual-refresh/contact/authored-28.jpg",
+      "sheet_sha256": "5ce545fdd69005fa8563cc044610b1ae663fd95108c51b46f16537a06882a6ab"
+    },
+    {
+      "id": "11.3.2",
+      "image": "11-ensemble-learning/03-boosting/figures/11-3-2.png",
+      "image_sha256": "05eddab458a3a39bf24d76f55630432979113335b70db6fa405b280764bb37ab",
+      "zero_based_sheet": 28,
+      "zero_based_panel": 2,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Ensemble case cards identify their parameters and present the program result without color-only encoding.",
+      "current_figure_content": {
+        "input_name": "residuals",
+        "input_repr": "[2, 6]",
+        "observed_output": "6.0",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "6.0",
+      "sheet": "evidence/visual-refresh/contact/authored-28.jpg",
+      "sheet_sha256": "5ce545fdd69005fa8563cc044610b1ae663fd95108c51b46f16537a06882a6ab"
+    },
+    {
+      "id": "11.3.3",
+      "image": "11-ensemble-learning/03-boosting/figures/11-3-3.png",
+      "image_sha256": "132faf10b1d0873b01750189599545f386c67362899291a282f750036d9eaf64",
+      "zero_based_sheet": 28,
+      "zero_based_panel": 3,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Ensemble case cards identify their parameters and present the program result without color-only encoding.",
+      "current_figure_content": {
+        "input_name": "weight",
+        "input_repr": "15",
+        "observed_output": "1",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "1",
+      "sheet": "evidence/visual-refresh/contact/authored-28.jpg",
+      "sheet_sha256": "5ce545fdd69005fa8563cc044610b1ae663fd95108c51b46f16537a06882a6ab"
+    },
+    {
+      "id": "11.4",
+      "image": "11-ensemble-learning/04-stacking-and-blending/figures/11-4.png",
+      "image_sha256": "ccb7a9cbe301634bb18170195b80b9bbdff77184ddfbdddcb70150e6633e02b1",
+      "zero_based_sheet": 28,
+      "zero_based_panel": 4,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Ensemble case cards identify their parameters and present the program result without color-only encoding.",
+      "current_figure_content": {
+        "input_name": "forecasts",
+        "input_repr": "[4, 8]",
+        "observed_output": "7.0",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "7.0",
+      "sheet": "evidence/visual-refresh/contact/authored-28.jpg",
+      "sheet_sha256": "5ce545fdd69005fa8563cc044610b1ae663fd95108c51b46f16537a06882a6ab"
+    },
+    {
+      "id": "11.4.1",
+      "image": "11-ensemble-learning/04-stacking-and-blending/figures/11-4-1.png",
+      "image_sha256": "9cd08641b36f31f187c74c5887bbcdd32a748108232d61a8a2456b7d60656a45",
+      "zero_based_sheet": 28,
+      "zero_based_panel": 5,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Ensemble case cards identify their parameters and present the program result without color-only encoding.",
+      "current_figure_content": {
+        "input_name": "targets",
+        "input_repr": "[2, 4, 6, 8]",
+        "observed_output": "[7, 7, 3, 3]",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "[7, 7, 3, 3]",
+      "sheet": "evidence/visual-refresh/contact/authored-28.jpg",
+      "sheet_sha256": "5ce545fdd69005fa8563cc044610b1ae663fd95108c51b46f16537a06882a6ab"
+    },
+    {
+      "id": "11.5",
+      "image": "11-ensemble-learning/05-practical-considerations/figures/11-5.png",
+      "image_sha256": "9ce10ae7aa39fd9efb355a514687f91a2956f3789a83ab4dbfe1bed3d40cd973",
+      "zero_based_sheet": 29,
+      "zero_based_panel": 0,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Input and output cards transition into clustering diagrams; long group lists wrap inside their boxes.",
+      "current_figure_content": {
+        "input_name": "members",
+        "input_repr": "4",
+        "observed_output": "16 False",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "16 False",
+      "sheet": "evidence/visual-refresh/contact/authored-29.jpg",
+      "sheet_sha256": "eeef0efbf8e538c2cc3dbff58a8db7d92401e71c2878149121b63efe93444ef4"
+    },
+    {
+      "id": "12.1",
+      "image": "12-unsupervised-learning/01-clustering/figures/12-1.png",
+      "image_sha256": "69536b937f85958b44ba2c82d1d908c9102b91f39f93ee126de9d69781a8dd39",
+      "zero_based_sheet": 29,
+      "zero_based_panel": 1,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Input and output cards transition into clustering diagrams; long group lists wrap inside their boxes.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: 3",
+          "Method: Look for groups without outcome labels",
+          "Checked result: 1.0"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[1.0, 9.0]\n1.0",
+      "sheet": "evidence/visual-refresh/contact/authored-29.jpg",
+      "sheet_sha256": "eeef0efbf8e538c2cc3dbff58a8db7d92401e71c2878149121b63efe93444ef4"
+    },
+    {
+      "id": "12.1.1",
+      "image": "12-unsupervised-learning/01-clustering/figures/12-1-1.png",
+      "image_sha256": "d78e4bab79579627eed6eb98448ededc552ef38a68c0c665ef393263fb7a755f",
+      "zero_based_sheet": 29,
+      "zero_based_panel": 2,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Input and output cards transition into clustering diagrams; long group lists wrap inside their boxes.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: [0,2,8,10]",
+          "Method: Trace a K-Means assignment and center update",
+          "Checked result: [1.0, 9.0]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[0, 0, 1, 1]\n[1.0, 9.0]\n4.0",
+      "sheet": "evidence/visual-refresh/contact/authored-29.jpg",
+      "sheet_sha256": "eeef0efbf8e538c2cc3dbff58a8db7d92401e71c2878149121b63efe93444ef4"
+    },
+    {
+      "id": "12.1.2",
+      "image": "12-unsupervised-learning/01-clustering/figures/12-1-2.png",
+      "image_sha256": "74db3ccb907ead877acc9128183904987b2c34b0e09743ce1b03a24051b0de3e",
+      "zero_based_sheet": 29,
+      "zero_based_panel": 3,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Input and output cards transition into clustering diagrams; long group lists wrap inside their boxes.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: \"complete\"",
+          "Method: Inspect how a hierarchy joins nearby groups",
+          "Checked result: [[0, 1], [2, 3], [4, 5]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[1, 1, 0, 0]\n[[0, 1], [2, 3], [4, 5]]\n[np.float64(1.0), np.float64(1.0), np.float64(8.0)]",
+      "sheet": "evidence/visual-refresh/contact/authored-29.jpg",
+      "sheet_sha256": "eeef0efbf8e538c2cc3dbff58a8db7d92401e71c2878149121b63efe93444ef4"
+    },
+    {
+      "id": "12.1.3",
+      "image": "12-unsupervised-learning/01-clustering/figures/12-1-3.png",
+      "image_sha256": "4dda5cff867a4df25dbe4a2542929a7fc46628731d3905b60cf30f14e3add225",
+      "zero_based_sheet": 29,
+      "zero_based_panel": 4,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Input and output cards transition into clustering diagrams; long group lists wrap inside their boxes.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: .25",
+          "Method: Keep density noise distinct from a new-data decision",
+          "Checked result: noise 1"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[0, 0, 0, 1, 1, 1, -1]\nnoise 1",
+      "sheet": "evidence/visual-refresh/contact/authored-29.jpg",
+      "sheet_sha256": "eeef0efbf8e538c2cc3dbff58a8db7d92401e71c2878149121b63efe93444ef4"
+    },
+    {
+      "id": "12.1.4",
+      "image": "12-unsupervised-learning/01-clustering/figures/12-1-4.png",
+      "image_sha256": "53b0b88fdfc8900ff43f0fc9088a30166f9771ecddec4e98db09707b56f79232",
+      "zero_based_sheet": 29,
+      "zero_based_panel": 5,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Input and output cards transition into clustering diagrams; long group lists wrap inside their boxes.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: 5",
+          "Method: Read soft assignments from a mixture",
+          "Checked result: [0.5, 0.5]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[1.0, 9.0]\n[0.5, 0.5]\n31.872",
+      "sheet": "evidence/visual-refresh/contact/authored-29.jpg",
+      "sheet_sha256": "eeef0efbf8e538c2cc3dbff58a8db7d92401e71c2878149121b63efe93444ef4"
+    },
+    {
+      "id": "12.1.5",
+      "image": "12-unsupervised-learning/01-clustering/figures/12-1-5.png",
+      "image_sha256": "b2ba57ae59e894d933c83a2d90e98127f7e1b327f1460ab583e1fdad81eafabd",
+      "zero_based_sheet": 30,
+      "zero_based_panel": 0,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Inputs, selection steps and scalar or vector results occupy separate labeled rows, including two dimensions of the decomposition.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: .5",
+          "Method: Choose a clustering geometry before interpreting it",
+          "Checked result: 4"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[1, 1, 1, 0, 0, 0]\n4",
+      "sheet": "evidence/visual-refresh/contact/authored-30.jpg",
+      "sheet_sha256": "1b73e141484fdef7a99a46b874617cb51d2b2b6315089ff5469f139ef3d80130"
+    },
+    {
+      "id": "12.1.6",
+      "image": "12-unsupervised-learning/01-clustering/figures/12-1-6.png",
+      "image_sha256": "a82cc09aaac7a8c11fd599362a8c4744d0c36ac4fd619c7591c0b797b17a80f0",
+      "zero_based_sheet": 30,
+      "zero_based_panel": 1,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Inputs, selection steps and scalar or vector results occupy separate labeled rows, including two dimensions of the decomposition.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: 2",
+          "Method: Measure separation and agreement without confusing them",
+          "Checked result: 0.8313"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "0.8313\n0.1667\n96.0\n1.0",
+      "sheet": "evidence/visual-refresh/contact/authored-30.jpg",
+      "sheet_sha256": "1b73e141484fdef7a99a46b874617cb51d2b2b6315089ff5469f139ef3d80130"
+    },
+    {
+      "id": "12.1.7",
+      "image": "12-unsupervised-learning/01-clustering/figures/12-1-7.png",
+      "image_sha256": "d8a41d21bb763851994fae685b32aa794ee88c05f32c40749311519d962dbb3c",
+      "zero_based_sheet": 30,
+      "zero_based_panel": 2,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Inputs, selection steps and scalar or vector results occupy separate labeled rows, including two dimensions of the decomposition.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: 5",
+          "Method: Hand-trace a responsibility and inspect stability",
+          "Checked result: [3.0022, 6.9978]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[[0.9994, 0.0006], [0.5, 0.5], [0.0006, 0.9994]]\n[3.0022, 6.9978]\n[0.5, 0.5] [2.0088, 2.0088]\n1.0\n1.0",
+      "sheet": "evidence/visual-refresh/contact/authored-30.jpg",
+      "sheet_sha256": "1b73e141484fdef7a99a46b874617cb51d2b2b6315089ff5469f139ef3d80130"
+    },
+    {
+      "id": "12.2",
+      "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2.png",
+      "image_sha256": "81938847193bd45fc1eccc038d95a18d830619392222f931528ee87c6e11cd1a",
+      "zero_based_sheet": 30,
+      "zero_based_panel": 3,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Inputs, selection steps and scalar or vector results occupy separate labeled rows, including two dimensions of the decomposition.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: [4,8]",
+          "Method: Separate compression from grouping",
+          "Checked result: [[4.0, 8.0]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "(1, 1)\n[[4.0, 8.0]]\n0.0",
+      "sheet": "evidence/visual-refresh/contact/authored-30.jpg",
+      "sheet_sha256": "1b73e141484fdef7a99a46b874617cb51d2b2b6315089ff5469f139ef3d80130"
+    },
+    {
+      "id": "12.2.1",
+      "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-1.png",
+      "image_sha256": "a8068cce57f42d847f850e23cd64cc9de3c8669de22484f80ff2346a121990d5",
+      "zero_based_sheet": 30,
+      "zero_based_panel": 4,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Inputs, selection steps and scalar or vector results occupy separate labeled rows, including two dimensions of the decomposition.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: (1,4)",
+          "Method: Inspect a fitted linear decomposition",
+          "Checked result: (4, 1) (4, 1)"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[0.9931]\n(4, 1) (4, 1)\n0.046618",
+      "sheet": "evidence/visual-refresh/contact/authored-30.jpg",
+      "sheet_sha256": "1b73e141484fdef7a99a46b874617cb51d2b2b6315089ff5469f139ef3d80130"
+    },
+    {
+      "id": "12.2.2",
+      "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-2.png",
+      "image_sha256": "f598ffadc27e03d985e2a3879dda3f6d936bd33e381266dcb3ee8df1fb17b60c",
+      "zero_based_sheet": 30,
+      "zero_based_panel": 5,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Inputs, selection steps and scalar or vector results occupy separate labeled rows, including two dimensions of the decomposition.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: 4",
+          "Method: Treat a neighborhood embedding as a visualization",
+          "Checked result: 0.1046"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "(20, 2)\n0.1046\nnew data transform False",
+      "sheet": "evidence/visual-refresh/contact/authored-30.jpg",
+      "sheet_sha256": "1b73e141484fdef7a99a46b874617cb51d2b2b6315089ff5469f139ef3d80130"
+    },
+    {
+      "id": "12.2.3",
+      "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-3.png",
+      "image_sha256": "dc162210f01d6289f3a5fdde16e2e3fc0a420fed814033114c32ca77f321b26b",
+      "zero_based_sheet": 31,
+      "zero_based_panel": 0,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Negative and decimal outputs remain legible for anomaly checks; comparisons use label order from the original case.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: .5",
+          "Method: Train a small reconstruction network",
+          "Checked result: [[0.5061, 1.0136]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[[0.5061, 1.0136]]\n0.000112",
+      "sheet": "evidence/visual-refresh/contact/authored-31.jpg",
+      "sheet_sha256": "fe728a2289cc5f63ab5dce56cd996bf0b1686904fe232ce39dd82cadc8fec1cd"
+    },
+    {
+      "id": "12.2.4",
+      "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-4.png",
+      "image_sha256": "2ee66b649637acd4d483996d9dcdc6602aa05ad2b9fde558c17ddaa2938414de",
+      "zero_based_sheet": 31,
+      "zero_based_panel": 1,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Negative and decimal outputs remain legible for anomaly checks; comparisons use label order from the original case.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: [3,0]",
+          "Method: Identify the labels used by discriminant analysis",
+          "Checked result: [1]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "(1, 1)\n[1]",
+      "sheet": "evidence/visual-refresh/contact/authored-31.jpg",
+      "sheet_sha256": "fe728a2289cc5f63ab5dce56cd996bf0b1686904fe232ce39dd82cadc8fec1cd"
+    },
+    {
+      "id": "12.2.5",
+      "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-5.png",
+      "image_sha256": "ec8eff2af1d0b48a9e5c41f198fb8d985cd1e467281f1c9656e2605dbd160773",
+      "zero_based_sheet": 31,
+      "zero_based_panel": 2,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Negative and decimal outputs remain legible for anomaly checks; comparisons use label order from the original case.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: [1,2,0,0,0]",
+          "Method: Compare a random projection with a fitted variance direction",
+          "Checked result: 0.7103 0.6823"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "2.2361\n0.7103 0.6823\n1.3703 0.3872",
+      "sheet": "evidence/visual-refresh/contact/authored-31.jpg",
+      "sheet_sha256": "fe728a2289cc5f63ab5dce56cd996bf0b1686904fe232ce39dd82cadc8fec1cd"
+    },
+    {
+      "id": "12.3",
+      "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3.png",
+      "image_sha256": "aae0c98dc1cae3947322ab162306dda48ac6284e2d0f64ea68ac2a5c688d1a69",
+      "zero_based_sheet": 31,
+      "zero_based_panel": 3,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Negative and decimal outputs remain legible for anomaly checks; comparisons use label order from the original case.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: 40",
+          "Method: Investigate an unusual observation before acting",
+          "Checked result: -0.0204"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "-0.0204\n-1",
+      "sheet": "evidence/visual-refresh/contact/authored-31.jpg",
+      "sheet_sha256": "fe728a2289cc5f63ab5dce56cd996bf0b1686904fe232ce39dd82cadc8fec1cd"
+    },
+    {
+      "id": "12.3.1",
+      "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3-1.png",
+      "image_sha256": "0974ecec921f3b7beac3ce6a76209f2f5d06d83533b05924f4f8980786303492",
+      "zero_based_sheet": 31,
+      "zero_based_panel": 4,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Negative and decimal outputs remain legible for anomaly checks; comparisons use label order from the original case.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: [4,4]",
+          "Method: Use a covariance-aware distance with its assumptions",
+          "Checked result: 122.7103"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "122.7103\n[0.5, 0.48]",
+      "sheet": "evidence/visual-refresh/contact/authored-31.jpg",
+      "sheet_sha256": "fe728a2289cc5f63ab5dce56cd996bf0b1686904fe232ce39dd82cadc8fec1cd"
+    },
+    {
+      "id": "12.3.2",
+      "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3-2.png",
+      "image_sha256": "57a9ea9ef701f4648958eeff2d69f7064030a92cb8500bb0a9dfb72fc3af906a",
+      "zero_based_sheet": 31,
+      "zero_based_panel": 5,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Negative and decimal outputs remain legible for anomaly checks; comparisons use label order from the original case.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: 40",
+          "Method: Compare anomaly models under a novelty contract",
+          "Checked result: IsolationForest -1"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "IsolationForest -1\nOneClassSVM -1\nLocalOutlierFactor -1",
+      "sheet": "evidence/visual-refresh/contact/authored-31.jpg",
+      "sheet_sha256": "fe728a2289cc5f63ab5dce56cd996bf0b1686904fe232ce39dd82cadc8fec1cd"
+    },
+    {
+      "id": "12.3.3",
+      "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3-3.png",
+      "image_sha256": "d829707da0df7c2679d220e83441bb7d1bf3815e5451611eb87181b2e36e4627",
+      "zero_based_sheet": 32,
+      "zero_based_panel": 0,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Budget and basket outputs remain visible; decimal inputs and endpoint labels in semi-supervised learning have helpful spacing.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: 2",
+          "Method: Report alert precision with its denominator",
+          "Checked result: 1 2 0.5"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "1 2 0.5\n0.5833\n0.4167",
+      "sheet": "evidence/visual-refresh/contact/authored-32.jpg",
+      "sheet_sha256": "a58659c9bf1c518fc799d47dcc44a9cd11e69cd4ff989fea1e3a6a0072e381ea"
+    },
+    {
+      "id": "12.3.4",
+      "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3-4.png",
+      "image_sha256": "5580154bd2f0ef96037fa7fc69a65ae00ba10e51bc8a2e2f55d9d32fb11f78bf",
+      "zero_based_sheet": 32,
+      "zero_based_panel": 1,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Budget and basket outputs remain visible; decimal inputs and endpoint labels in semi-supervised learning have helpful spacing.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: 2",
+          "Method: Compare novelty alerts under a fixed queue budget",
+          "Checked result: EllipticEnvelope [4, 1] 2 2 0"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "EllipticEnvelope [4, 1] 2 2 0\nIsolationForest [4, 1] 2 2 0",
+      "sheet": "evidence/visual-refresh/contact/authored-32.jpg",
+      "sheet_sha256": "a58659c9bf1c518fc799d47dcc44a9cd11e69cd4ff989fea1e3a6a0072e381ea"
+    },
+    {
+      "id": "12.4",
+      "image": "12-unsupervised-learning/04-association-rules/figures/12-4.png",
+      "image_sha256": "001f864bb1cf5cc74395b9709e080e0117ec08d7d35850613c1add9eb8ff80e3",
+      "zero_based_sheet": 32,
+      "zero_based_panel": 2,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Budget and basket outputs remain visible; decimal inputs and endpoint labels in semi-supervised learning have helpful spacing.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: \"bread\"",
+          "Method: Compute support, confidence and lift from baskets",
+          "Checked result: 2 4 0.5"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "2 4 0.5\n0.6667 1.3333",
+      "sheet": "evidence/visual-refresh/contact/authored-32.jpg",
+      "sheet_sha256": "a58659c9bf1c518fc799d47dcc44a9cd11e69cd4ff989fea1e3a6a0072e381ea"
+    },
+    {
+      "id": "12.5",
+      "image": "12-unsupervised-learning/05-density-estimation/figures/12-5.png",
+      "image_sha256": "df361473d11bb3e7fbce367d9009d9051bfde0e0910ef78c092b5fd1d3f07e33",
+      "zero_based_sheet": 32,
+      "zero_based_panel": 3,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Budget and basket outputs remain visible; decimal inputs and endpoint labels in semi-supervised learning have helpful spacing.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: .5",
+          "Method: Fit a density and keep its units",
+          "Checked result: 0.3256"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "-1.1221\n0.3256",
+      "sheet": "evidence/visual-refresh/contact/authored-32.jpg",
+      "sheet_sha256": "a58659c9bf1c518fc799d47dcc44a9cd11e69cd4ff989fea1e3a6a0072e381ea"
+    },
+    {
+      "id": "12.6",
+      "image": "12-unsupervised-learning/06-algorithm-summary/figures/12-6.png",
+      "image_sha256": "cdf3fbceb0c7e05b4fc9e92ffb88c60c925d43134258a65381a129b652d64337",
+      "zero_based_sheet": 32,
+      "zero_based_panel": 4,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Budget and basket outputs remain visible; decimal inputs and endpoint labels in semi-supervised learning have helpful spacing.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input or setting: \"group\"",
+          "Method: Select the unsupervised task before the algorithm",
+          "Checked result: [1, 1, 1, 0, 0, 0]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "group\n[1, 1, 1, 0, 0, 0]",
+      "sheet": "evidence/visual-refresh/contact/authored-32.jpg",
+      "sheet_sha256": "a58659c9bf1c518fc799d47dcc44a9cd11e69cd4ff989fea1e3a6a0072e381ea"
+    },
+    {
+      "id": "13.1",
+      "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.png",
+      "image_sha256": "c3b3abb26eca8bd1bde9377e6a7a25b800aeffab098c882b3f8bf6dc97f23589",
+      "zero_based_sheet": 32,
+      "zero_based_panel": 5,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Budget and basket outputs remain visible; decimal inputs and endpoint labels in semi-supervised learning have helpful spacing.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Inputs 0, .1, 9.9, 10",
+          "Endpoint labels 0 and 1",
+          "Nearby graph relations",
+          "Inferred labels 0, 0, 1, 1"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "[0, 0, 1, 1]\n[0, 1]",
+      "sheet": "evidence/visual-refresh/contact/authored-32.jpg",
+      "sheet_sha256": "a58659c9bf1c518fc799d47dcc44a9cd11e69cd4ff989fea1e3a6a0072e381ea"
+    },
+    {
+      "id": "13.1.1",
+      "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.1.png",
+      "image_sha256": "1e6afc3ed06fb032b158692adafd8db46957a64bf929b4cc01fd145553d4d3c7",
+      "zero_based_sheet": 33,
+      "zero_based_panel": 0,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels separate signed positions, decimal probabilities, confidence, reconstruction targets and predictions; long examples wrap within their panels.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Sorted points 0, .1, 9.9, 10",
+          "Neighbor gaps .1, 9.8, .1",
+          "Largest gap 9.8",
+          "Verify geometry against labels"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "[0.1, 9.8, 0.1]\nlargest gap index 1",
+      "sheet": "evidence/visual-refresh/contact/authored-33.jpg",
+      "sheet_sha256": "8b9e8a39a0484a9fe2ce44840925fecf1d5ac16b204726bf542d7a19ab3f072b"
+    },
+    {
+      "id": "13.1.2",
+      "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.2.png",
+      "image_sha256": "de442c271ab3637cd1dbd3d19d53bd25c04cffb2a3f87f4e97ee90e28c56ecee",
+      "zero_based_sheet": 33,
+      "zero_based_panel": 1,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels separate signed positions, decimal probabilities, confidence, reconstruction targets and predictions; long examples wrap within their panels.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Probabilities .95, .6, .9 maximum",
+          "Confidence threshold .9",
+          "Keep rows 0 and 2",
+          "Record pseudo-label provenance"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "[(0, 0), (2, 1)]",
+      "sheet": "evidence/visual-refresh/contact/authored-33.jpg",
+      "sheet_sha256": "8b9e8a39a0484a9fe2ce44840925fecf1d5ac16b204726bf542d7a19ab3f072b"
+    },
+    {
+      "id": "13.1.3",
+      "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.3.png",
+      "image_sha256": "104187bf3422b3c54931be1064b11147b417c39ff5d1060ede2354bf6deb253f",
+      "zero_based_sheet": 33,
+      "zero_based_panel": 2,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels separate signed positions, decimal probabilities, confidence, reconstruction targets and predictions; long examples wrap within their panels.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Weak view probability .95",
+          "Strong view probability .8",
+          "Squared difference .0225",
+          "Gate weak confidence >= .9"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "0.0225 True\n0.72",
+      "sheet": "evidence/visual-refresh/contact/authored-33.jpg",
+      "sheet_sha256": "8b9e8a39a0484a9fe2ce44840925fecf1d5ac16b204726bf542d7a19ab3f072b"
+    },
+    {
+      "id": "13.1.4",
+      "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.4.png",
+      "image_sha256": "401c8c669fd73f770b3af59274f308c3c623817075e8791850378b35f542be66",
+      "zero_based_sheet": 33,
+      "zero_based_panel": 3,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels separate signed positions, decimal probabilities, confidence, reconstruction targets and predictions; long examples wrap within their panels.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Human labels (0, 0), (1, 1)",
+          "Teacher pseudo (2, 1), (3, 1)",
+          "Baseline at 4 -> 4",
+          "Augmented at 4 -> 1.5"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "[1.0, 1.0]\n4.0 0.0\n1.5 2.5",
+      "sheet": "evidence/visual-refresh/contact/authored-33.jpg",
+      "sheet_sha256": "8b9e8a39a0484a9fe2ce44840925fecf1d5ac16b204726bf542d7a19ab3f072b"
+    },
+    {
+      "id": "13.2",
+      "image": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/figures/13.2.png",
+      "image_sha256": "88a1b5b072fec5d40fddc7267676e568d3decf448c2f5046c7f38cdd46d8fe32",
+      "zero_based_sheet": 33,
+      "zero_based_panel": 4,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels separate signed positions, decimal probabilities, confidence, reconstruction targets and predictions; long examples wrap within their panels.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Raw sequence pack, ship, deliver",
+          "Shift target one position",
+          "Pairs (pack, ship), (ship, deliver)",
+          "Input generates supervision"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "[('pack', 'ship'), ('ship', 'deliver')]",
+      "sheet": "evidence/visual-refresh/contact/authored-33.jpg",
+      "sheet_sha256": "8b9e8a39a0484a9fe2ce44840925fecf1d5ac16b204726bf542d7a19ab3f072b"
+    },
+    {
+      "id": "13.2.1",
+      "image": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/figures/13.2.1.png",
+      "image_sha256": "c05f529a4951e429aa5b90bcb67a7e4c8d76d6eef7febe72b0d4d33e3c09c194",
+      "zero_based_sheet": 33,
+      "zero_based_panel": 5,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Labels separate signed positions, decimal probabilities, confidence, reconstruction targets and predictions; long examples wrap within their panels.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Image [[1, 2], [3, 4]]",
+          "Hide cell [0, 1]",
+          "Input [[1, None], [3, 4]]",
+          "Reconstruction target 2"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "[[1, None], [3, 4]] 2",
+      "sheet": "evidence/visual-refresh/contact/authored-33.jpg",
+      "sheet_sha256": "8b9e8a39a0484a9fe2ce44840925fecf1d5ac16b204726bf542d7a19ab3f072b"
+    },
+    {
+      "id": "13.2.2",
+      "image": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/figures/13.2.2.png",
+      "image_sha256": "57182e9390106524024fd8fdb11e48deacb2ec1b3a04c33a49a2148305d558c3",
+      "zero_based_sheet": 34,
+      "zero_based_panel": 0,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Similarity, loss and client-weighting displays retain their decimal precision and units; stream values and their errors appear on separate rows.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Positive similarity 1",
+          "Negative similarity 0",
+          "Softmax probability .731059",
+          "InfoNCE loss .313262 nats"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "0.731059 0.313262",
+      "sheet": "evidence/visual-refresh/contact/authored-34.jpg",
+      "sheet_sha256": "f729f7e19ddb3a3e125d8c46d25d5179974b507b7fb1cfe5761a07228435e93a"
+    },
+    {
+      "id": "13.2.3",
+      "image": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/figures/13.2.3.png",
+      "image_sha256": "a6a060026dad8943bd0a85ca3a63a2f949f40af6e38427c032e6cf2438e90097",
+      "zero_based_sheet": 34,
+      "zero_based_panel": 1,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Similarity, loss and client-weighting displays retain their decimal precision and units; stream values and their errors appear on separate rows.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Frozen embedding coordinates",
+          "Labeled training outputs 0, 1, 1, 2",
+          "Linear head coefficients [1, 1]",
+          "New [2, 1] -> 3"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "[1.0, 1.0]\n3.0",
+      "sheet": "evidence/visual-refresh/contact/authored-34.jpg",
+      "sheet_sha256": "f729f7e19ddb3a3e125d8c46d25d5179974b507b7fb1cfe5761a07228435e93a"
+    },
+    {
+      "id": "13.3",
+      "image": "13-semi-supervised-and-self-supervised-learning/03-related-settings/figures/13.3.png",
+      "image_sha256": "7c76fb5321d7e6ab9ef8fd633c35d922e31d346bf8e3a10a8fa220913156b4f7",
+      "zero_based_sheet": 34,
+      "zero_based_panel": 2,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Similarity, loss and client-weighting displays retain their decimal precision and units; stream values and their errors appear on separate rows.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "A .9, B .51, C .2",
+          "Closest to .5 is B",
+          "Request expert label",
+          "Keep independent audit cases"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "B\nunlabeled",
+      "sheet": "evidence/visual-refresh/contact/authored-34.jpg",
+      "sheet_sha256": "f729f7e19ddb3a3e125d8c46d25d5179974b507b7fb1cfe5761a07228435e93a"
+    },
+    {
+      "id": "13.3.1",
+      "image": "13-semi-supervised-and-self-supervised-learning/03-related-settings/figures/13.3.1.png",
+      "image_sha256": "195225b13a8894a67825c6ca8db67f2e674ad78c9d2b7c391c431f14071f1fa8",
+      "zero_based_sheet": 34,
+      "zero_based_panel": 3,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Similarity, loss and client-weighting displays retain their decimal precision and units; stream values and their errors appear on separate rows.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Stream 0, 0, 10, 10",
+          "Predict before seeing each label",
+          "Errors 0, 0, 10, 6.666667",
+          "Update running mean after scoring"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "[0.0, 0.0, 10.0, 6.666667]\n4.166667",
+      "sheet": "evidence/visual-refresh/contact/authored-34.jpg",
+      "sheet_sha256": "f729f7e19ddb3a3e125d8c46d25d5179974b507b7fb1cfe5761a07228435e93a"
+    },
+    {
+      "id": "13.3.2",
+      "image": "13-semi-supervised-and-self-supervised-learning/03-related-settings/figures/13.3.2.png",
+      "image_sha256": "6c2362a10c912e6764f9ff0f976faa469baac947298f3dee569e3ed338a716ad",
+      "zero_based_sheet": 34,
+      "zero_based_panel": 4,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Similarity, loss and client-weighting displays retain their decimal precision and units; stream values and their errors appear on separate rows.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Client 1: 2 records mean 1",
+          "Client 2: 6 records mean 3",
+          "Sample-weighted mean 2.5",
+          "Equal-client mean 2"
+        ],
+        "layout": "vertical wrapped flow"
+      },
+      "checked_run_output": "2.5 2.0\nclient squared errors [2.25, 0.25]",
+      "sheet": "evidence/visual-refresh/contact/authored-34.jpg",
+      "sheet_sha256": "f729f7e19ddb3a3e125d8c46d25d5179974b507b7fb1cfe5761a07228435e93a"
+    },
+    {
+      "id": "13.3.3",
+      "image": "13-semi-supervised-and-self-supervised-learning/03-related-settings/figures/13.3.3.png",
+      "image_sha256": "ffe05503e4168dcfd9d40c444aeffaa2d827d1862587ece0fd06891a323b4067",
+      "zero_based_sheet": 34,
+      "zero_based_panel": 5,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Similarity, loss and client-weighting displays retain their decimal precision and units; stream values and their errors appear on separate rows.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Same allowed training rows",
+          "Difficulty from initial residual",
+          "Two updates, same rate",
+          "Compare on untouched evaluation"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[(1.0, 1.0), (2.0, 2.0)] 0.84 0.48\n[(2.0, 2.0), (1.0, 1.0)] 0.84 0.48",
+      "sheet": "evidence/visual-refresh/contact/authored-34.jpg",
+      "sheet_sha256": "f729f7e19ddb3a3e125d8c46d25d5179974b507b7fb1cfe5761a07228435e93a"
+    },
+    {
+      "id": "15.1",
+      "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1.png",
+      "image_sha256": "c2e26e84742254416933ec870127f26ea2de91e611adf4d9e560cb61520a4874",
+      "zero_based_sheet": 35,
+      "zero_based_panel": 0,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Probability and classification cases distinguish parameter names, inputs and observed output; full assessment titles wrap.",
+      "current_figure_content": {
+        "input_name": "labels",
+        "input_repr": "[0, 0, 0, 1]",
+        "observed_output": "0.25",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.25",
+      "sheet": "evidence/visual-refresh/contact/authored-35.jpg",
+      "sheet_sha256": "742b24029f851a4669149bb1e859e242866a4f4b9b51e84d658b0bfc6cca71f7"
+    },
+    {
+      "id": "15.1.1",
+      "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-1.png",
+      "image_sha256": "d84965e04cc6f7f64f070336ccb49e4bed053803261c5656941d061361adcffb",
+      "zero_based_sheet": 35,
+      "zero_based_panel": 1,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Probability and classification cases distinguish parameter names, inputs and observed output; full assessment titles wrap.",
+      "current_figure_content": {
+        "input_name": "counts",
+        "input_repr": "[3, 1, 2]",
+        "observed_output": "0.75 0.6",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.75 0.6",
+      "sheet": "evidence/visual-refresh/contact/authored-35.jpg",
+      "sheet_sha256": "742b24029f851a4669149bb1e859e242866a4f4b9b51e84d658b0bfc6cca71f7"
+    },
+    {
+      "id": "15.1.2",
+      "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-2.png",
+      "image_sha256": "f4ec8883fc0ab781c5d5b848017567e82f097c055c954bb3bb0fca6ba9497d57",
+      "zero_based_sheet": 35,
+      "zero_based_panel": 2,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Probability and classification cases distinguish parameter names, inputs and observed output; full assessment titles wrap.",
+      "current_figure_content": {
+        "input_name": "rank",
+        "input_repr": "2",
+        "observed_output": "0.5",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.5",
+      "sheet": "evidence/visual-refresh/contact/authored-35.jpg",
+      "sheet_sha256": "742b24029f851a4669149bb1e859e242866a4f4b9b51e84d658b0bfc6cca71f7"
+    },
+    {
+      "id": "15.1.3",
+      "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-3.png",
+      "image_sha256": "5b7b80a1577654e0bb15e2c9c3e6aaa06329a48be19df762d728bcab838c8a3b",
+      "zero_based_sheet": 35,
+      "zero_based_panel": 3,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Probability and classification cases distinguish parameter names, inputs and observed output; full assessment titles wrap.",
+      "current_figure_content": {
+        "input_name": "late",
+        "input_repr": "1",
+        "observed_output": "0.25 0.0",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.25 0.0",
+      "sheet": "evidence/visual-refresh/contact/authored-35.jpg",
+      "sheet_sha256": "742b24029f851a4669149bb1e859e242866a4f4b9b51e84d658b0bfc6cca71f7"
+    },
+    {
+      "id": "15.1.4",
+      "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-4.png",
+      "image_sha256": "7b947ddb3c054c5518caf36ed708b4cf5b2188c3a18e852bc12eb44ec4042efb",
+      "zero_based_sheet": 35,
+      "zero_based_panel": 4,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Probability and classification cases distinguish parameter names, inputs and observed output; full assessment titles wrap.",
+      "current_figure_content": {
+        "input_name": "threshold",
+        "input_repr": "0.5",
+        "observed_output": "[1, 2]",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "[1, 2]",
+      "sheet": "evidence/visual-refresh/contact/authored-35.jpg",
+      "sheet_sha256": "742b24029f851a4669149bb1e859e242866a4f4b9b51e84d658b0bfc6cca71f7"
+    },
+    {
+      "id": "15.1.5",
+      "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-5.png",
+      "image_sha256": "533cbc3166b904e2f1de71e794467a4332ba60c89970cd4a24a7f6bca771134e",
+      "zero_based_sheet": 35,
+      "zero_based_panel": 5,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Probability and classification cases distinguish parameter names, inputs and observed output; full assessment titles wrap.",
+      "current_figure_content": {
+        "input_name": "p",
+        "input_repr": "0.25",
+        "observed_output": "alert",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "alert",
+      "sheet": "evidence/visual-refresh/contact/authored-35.jpg",
+      "sheet_sha256": "742b24029f851a4669149bb1e859e242866a4f4b9b51e84d658b0bfc6cca71f7"
+    },
+    {
+      "id": "15.1.6",
+      "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-6.png",
+      "image_sha256": "037f7a51a115c7ad7ca02bf2145e1fc519eb64126cd4b6550b8c1f5e032cd174",
+      "zero_based_sheet": 36,
+      "zero_based_panel": 0,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Regression, rank and rating cases retain their signed or tuple values inside labeled output boxes.",
+      "current_figure_content": {
+        "input_name": "resolved_reviews",
+        "input_repr": "3",
+        "observed_output": "11 1 0.182",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "11 1 0.182",
+      "sheet": "evidence/visual-refresh/contact/authored-36.jpg",
+      "sheet_sha256": "d335239ed935d182ba484f2ebc672f268f89cbb77ecee27130ebaceadd04fe81"
+    },
+    {
+      "id": "15.2",
+      "image": "15-model-evaluation-selection-and-comparison/02-regression-metrics/figures/15-2.png",
+      "image_sha256": "4ee60ff04e86da93840cff279b93e4a3461e278b22c2e89bd90dc7cce23bd044",
+      "zero_based_sheet": 36,
+      "zero_based_panel": 1,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Regression, rank and rating cases retain their signed or tuple values inside labeled output boxes.",
+      "current_figure_content": {
+        "input_name": "errors",
+        "input_repr": "[-2, 2, 5]",
+        "observed_output": "3.0",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "3.0",
+      "sheet": "evidence/visual-refresh/contact/authored-36.jpg",
+      "sheet_sha256": "d335239ed935d182ba484f2ebc672f268f89cbb77ecee27130ebaceadd04fe81"
+    },
+    {
+      "id": "15.2.1",
+      "image": "15-model-evaluation-selection-and-comparison/02-regression-metrics/figures/15-2-1.png",
+      "image_sha256": "56773211ae033162891d48e19cb82dd18f0e450519bc518f5d2ca8d5d4c755f4",
+      "zero_based_sheet": 36,
+      "zero_based_panel": 2,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Regression, rank and rating cases retain their signed or tuple values inside labeled output boxes.",
+      "current_figure_content": {
+        "input_name": "pred",
+        "input_repr": "[3, 3, 3]",
+        "observed_output": "0.0",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.0",
+      "sheet": "evidence/visual-refresh/contact/authored-36.jpg",
+      "sheet_sha256": "d335239ed935d182ba484f2ebc672f268f89cbb77ecee27130ebaceadd04fe81"
+    },
+    {
+      "id": "15.3",
+      "image": "15-model-evaluation-selection-and-comparison/03-metrics-for-other-tasks/figures/15-3.png",
+      "image_sha256": "652dcc7463b94b9fefd5f88da935420c8cf10b075045f5a27c29d5b9861e1ca9",
+      "zero_based_sheet": 36,
+      "zero_based_panel": 3,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Regression, rank and rating cases retain their signed or tuple values inside labeled output boxes.",
+      "current_figure_content": {
+        "input_name": "retrieved",
+        "input_repr": "'ABC'",
+        "observed_output": "0.667",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.667",
+      "sheet": "evidence/visual-refresh/contact/authored-36.jpg",
+      "sheet_sha256": "d335239ed935d182ba484f2ebc672f268f89cbb77ecee27130ebaceadd04fe81"
+    },
+    {
+      "id": "15.3.1",
+      "image": "15-model-evaluation-selection-and-comparison/03-metrics-for-other-tasks/figures/15-3-1.png",
+      "image_sha256": "01b3b04343011f4147746e26faeab9366486a46cbd8e7c86bdcc3ade202e8257",
+      "zero_based_sheet": 36,
+      "zero_based_panel": 4,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Regression, rank and rating cases retain their signed or tuple values inside labeled output boxes.",
+      "current_figure_content": {
+        "input_name": "pred",
+        "input_repr": "[4, 1]",
+        "observed_output": "2.5",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "2.5",
+      "sheet": "evidence/visual-refresh/contact/authored-36.jpg",
+      "sheet_sha256": "d335239ed935d182ba484f2ebc672f268f89cbb77ecee27130ebaceadd04fe81"
+    },
+    {
+      "id": "15.4",
+      "image": "15-model-evaluation-selection-and-comparison/04-visualization-for-model-evaluation/figures/15-4.png",
+      "image_sha256": "74b02d1c03112a1cbcc407b133a19dbfbc582db355ce3a463dda101ba2891ef2",
+      "zero_based_sheet": 36,
+      "zero_based_panel": 5,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Regression, rank and rating cases retain their signed or tuple values inside labeled output boxes.",
+      "current_figure_content": {
+        "input_name": "late",
+        "input_repr": "6",
+        "observed_output": "(0.7, 0.6)",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "(0.7, 0.6)",
+      "sheet": "evidence/visual-refresh/contact/authored-36.jpg",
+      "sheet_sha256": "d335239ed935d182ba484f2ebc672f268f89cbb77ecee27130ebaceadd04fe81"
+    },
+    {
+      "id": "15.5",
+      "image": "15-model-evaluation-selection-and-comparison/05-error-analysis/figures/15-5.png",
+      "image_sha256": "69f5c6224287b13480f21a1902192a026e603fca65b04d8830d7245e8eea2f89",
+      "zero_based_sheet": 37,
+      "zero_based_panel": 0,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Discrete decisions retain their Boolean labels and the observed numeric cases retain precision; titles fit.",
+      "current_figure_content": {
+        "input_name": "n",
+        "input_repr": "4",
+        "observed_output": "0.5",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.5",
+      "sheet": "evidence/visual-refresh/contact/authored-37.jpg",
+      "sheet_sha256": "ba9ba9651e8147b882001dd3928006f78f0e08a98846d90603a05d1cc7439c12"
+    },
+    {
+      "id": "15.6",
+      "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6.png",
+      "image_sha256": "7d1fe43d8640e37df83c0f3df9459267492eabf6734590ea27479906d5a2011b",
+      "zero_based_sheet": 37,
+      "zero_based_panel": 1,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Discrete decisions retain their Boolean labels and the observed numeric cases retain precision; titles fit.",
+      "current_figure_content": {
+        "input_name": "candidate_error",
+        "input_repr": "4",
+        "observed_output": "1",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "1",
+      "sheet": "evidence/visual-refresh/contact/authored-37.jpg",
+      "sheet_sha256": "ba9ba9651e8147b882001dd3928006f78f0e08a98846d90603a05d1cc7439c12"
+    },
+    {
+      "id": "15.6.1",
+      "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6-1.png",
+      "image_sha256": "78293139bb6cdcf100ec7c0adc5fbd766bf66b345ff784bd1d2df43b0a1a2edd",
+      "zero_based_sheet": 37,
+      "zero_based_panel": 2,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Discrete decisions retain their Boolean labels and the observed numeric cases retain precision; titles fit.",
+      "current_figure_content": {
+        "input_name": "candidate",
+        "input_repr": "4.0",
+        "observed_output": "True",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "True",
+      "sheet": "evidence/visual-refresh/contact/authored-37.jpg",
+      "sheet_sha256": "ba9ba9651e8147b882001dd3928006f78f0e08a98846d90603a05d1cc7439c12"
+    },
+    {
+      "id": "15.6.2",
+      "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6-2.png",
+      "image_sha256": "1ebdde117f2fd2c4042062d63fb4b476a25054e79a209c6ea38d1aaa4db496cd",
+      "zero_based_sheet": 37,
+      "zero_based_panel": 3,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Discrete decisions retain their Boolean labels and the observed numeric cases retain precision; titles fit.",
+      "current_figure_content": {
+        "input_name": "differences",
+        "input_repr": "[1, -1, 3]",
+        "observed_output": "1",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "1",
+      "sheet": "evidence/visual-refresh/contact/authored-37.jpg",
+      "sheet_sha256": "ba9ba9651e8147b882001dd3928006f78f0e08a98846d90603a05d1cc7439c12"
+    },
+    {
+      "id": "15.6.3",
+      "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6-3.png",
+      "image_sha256": "b2bd075c55f67ed01378006e1e3ec7aba795b531f2e0b8e69ee9131e9d169961",
+      "zero_based_sheet": 37,
+      "zero_based_panel": 4,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Discrete decisions retain their Boolean labels and the observed numeric cases retain precision; titles fit.",
+      "current_figure_content": {
+        "input_name": "parameters",
+        "input_repr": "2",
+        "observed_output": "24",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "24",
+      "sheet": "evidence/visual-refresh/contact/authored-37.jpg",
+      "sheet_sha256": "ba9ba9651e8147b882001dd3928006f78f0e08a98846d90603a05d1cc7439c12"
+    },
+    {
+      "id": "15.6.4",
+      "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6-4.png",
+      "image_sha256": "e81f509682cc4364dc0dc386bb000011f3a10021c7075f7fe629dfa7fff36898",
+      "zero_based_sheet": 37,
+      "zero_based_panel": 5,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "Discrete decisions retain their Boolean labels and the observed numeric cases retain precision; titles fit.",
+      "current_figure_content": {
+        "input_name": "saved",
+        "input_repr": "[1, 3, 2]",
+        "observed_output": "True",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "True",
+      "sheet": "evidence/visual-refresh/contact/authored-37.jpg",
+      "sheet_sha256": "ba9ba9651e8147b882001dd3928006f78f0e08a98846d90603a05d1cc7439c12"
+    },
+    {
+      "id": "15.7",
+      "image": "15-model-evaluation-selection-and-comparison/07-robustness-and-reliability-testing/figures/15-7.png",
+      "image_sha256": "63c4da0e5a5e72be8a25f6dac3a7e36be13c3220e9330686c066addc53c77b65",
+      "zero_based_sheet": 38,
+      "zero_based_panel": 0,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "The online and ordered observations use labeled inputs/results; explanation diagrams place queries above the fitting step and result.",
+      "current_figure_content": {
+        "input_name": "risk_share",
+        "input_repr": "0.2",
+        "observed_output": "0.16",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "0.16",
+      "sheet": "evidence/visual-refresh/contact/authored-38.jpg",
+      "sheet_sha256": "6b7e0195c78fca98dcc1e30c8786fc6b833aaf0acf4697bc8e06b978562b0640"
+    },
+    {
+      "id": "15.8",
+      "image": "15-model-evaluation-selection-and-comparison/08-offline-vs-online-evaluation/figures/15-8.png",
+      "image_sha256": "4afee93f2f2a9eeaac50218ad1db973c4eb48a1a4807b23c9ee723b84770607a",
+      "zero_based_sheet": 38,
+      "zero_based_panel": 1,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "The online and ordered observations use labeled inputs/results; explanation diagrams place queries above the fitting step and result.",
+      "current_figure_content": {
+        "input_name": "exposed",
+        "input_repr": "98",
+        "observed_output": "2",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "2",
+      "sheet": "evidence/visual-refresh/contact/authored-38.jpg",
+      "sheet_sha256": "6b7e0195c78fca98dcc1e30c8786fc6b833aaf0acf4697bc8e06b978562b0640"
+    },
+    {
+      "id": "15.8.1",
+      "image": "15-model-evaluation-selection-and-comparison/08-offline-vs-online-evaluation/figures/15-8-1.png",
+      "image_sha256": "a0e3a6caa4789ccbe8784629bb94c03b58a83db150dc21056f32cc394a2401cc",
+      "zero_based_sheet": 38,
+      "zero_based_panel": 2,
+      "kind": "input-output",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "The online and ordered observations use labeled inputs/results; explanation diagrams place queries above the fitting step and result.",
+      "current_figure_content": {
+        "input_name": "known",
+        "input_repr": "3",
+        "observed_output": "3 2 15",
+        "layout": "complete wrapped input and output; no truncation"
+      },
+      "checked_run_output": "3 2 15",
+      "sheet": "evidence/visual-refresh/contact/authored-38.jpg",
+      "sheet_sha256": "6b7e0195c78fca98dcc1e30c8786fc6b833aaf0acf4697bc8e06b978562b0640"
+    },
+    {
+      "id": "16.1",
+      "image": "16-interpretability-and-explainable-ai-xai/01-foundations/figures/16-1.png",
+      "image_sha256": "b8637a1b0a0aa96dfcd6f36ec08fcfb7a541c86682375f5c261a457df170505c",
+      "zero_based_sheet": 38,
+      "zero_based_panel": 3,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "The online and ordered observations use labeled inputs/results; explanation diagrams place queries above the fitting step and result.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query: (2,1)",
+          "Fitting and representation: State what an explanation is allowed to explain",
+          "Checked result: 8"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[1, 4, 3]\n8",
+      "sheet": "evidence/visual-refresh/contact/authored-38.jpg",
+      "sheet_sha256": "6b7e0195c78fca98dcc1e30c8786fc6b833aaf0acf4697bc8e06b978562b0640"
+    },
+    {
+      "id": "16.2",
+      "image": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/figures/16-2.png",
+      "image_sha256": "91a51fc2ae5cbcaa3832fb722df180a76398b85a6644461eb5b0e10e321196ba",
+      "zero_based_sheet": 38,
+      "zero_based_panel": 4,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "The online and ordered observations use labeled inputs/results; explanation diagrams place queries above the fitting step and result.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query: 1",
+          "Fitting and representation: Read coefficients on the scale they were fitted",
+          "Checked result: 0.6931 2.0 0.6667"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "0.6931 2.0 0.6667",
+      "sheet": "evidence/visual-refresh/contact/authored-38.jpg",
+      "sheet_sha256": "6b7e0195c78fca98dcc1e30c8786fc6b833aaf0acf4697bc8e06b978562b0640"
+    },
+    {
+      "id": "16.3",
+      "image": "16-interpretability-and-explainable-ai-xai/03-global-methods/figures/16-3.png",
+      "image_sha256": "52b7f84a82539c33058030295cf79a7c708dc38bd2b55a7b3df638f56058c6c0",
+      "zero_based_sheet": 38,
+      "zero_based_panel": 5,
+      "kind": "flow",
+      "reviewer": "Course lead",
+      "status": "passed within stated worked-case scope",
+      "observation": "The online and ordered observations use labeled inputs/results; explanation diagrams place queries above the fitting step and result.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query: 3",
+          "Fitting and representation: Ask what a global perturbation changes",
+          "Checked result: observed relation x1=x2 False"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      },
+      "checked_run_output": "[3, 4, 5]\n4.0\nobserved relation x1=x2 False",
+      "sheet": "evidence/visual-refresh/contact/authored-38.jpg",
+      "sheet_sha256": "6b7e0195c78fca98dcc1e30c8786fc6b833aaf0acf4697bc8e06b978562b0640"
+    }
+  ]
+}

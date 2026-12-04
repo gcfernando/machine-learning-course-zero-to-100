@@ -1,0 +1,54 @@
+[
+  {
+    "id": "37.1",
+    "path": "37-audio-and-speech-ml/01-signals-representations/examples/37.1.py",
+    "sha256": "f197e2cba30eefd6cb02769b950a9537555fa3ff013dfef0a6d9c5e4853ebbfe",
+    "command": [
+      "python",
+      "37-audio-and-speech-ml/01-signals-representations/examples/37.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[0.0, 0.707107, 1.0, 0.707107, 0.0, -0.707107, -1.0, -0.707107]\nTrue\nduration 1.0",
+    "stderr": ""
+  },
+  {
+    "id": "37.1.1",
+    "path": "37-audio-and-speech-ml/01-signals-representations/examples/37.1.1.py",
+    "sha256": "a831bc0f55e861c842177568882557768a6931f89b53b3348bdd31f095b7f15d",
+    "command": [
+      "python",
+      "37-audio-and-speech-ml/01-signals-representations/examples/37.1.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "200.0 (101, 19)",
+    "stderr": ""
+  },
+  {
+    "id": "37.2",
+    "path": "37-audio-and-speech-ml/02-audio-tasks/examples/37.2.py",
+    "sha256": "0d58e2a61a92f3186ff0fe3fcd6c19231871c1f95261482ac6c51d8e50f9ad03",
+    "command": [
+      "python",
+      "37-audio-and-speech-ml/02-audio-tasks/examples/37.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "200.0 low\n400.0 high",
+    "stderr": ""
+  },
+  {
+    "id": "37.2.1",
+    "path": "37-audio-and-speech-ml/02-audio-tasks/examples/37.2.1.py",
+    "sha256": "d43d49ffda7a6adac9d85b1295377f2c3b7cf5fe7c5b9848a7dde6f754c09d26",
+    "command": [
+      "python",
+      "37-audio-and-speech-ml/02-audio-tasks/examples/37.2.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "1 4 0.25",
+    "stderr": ""
+  }
+]

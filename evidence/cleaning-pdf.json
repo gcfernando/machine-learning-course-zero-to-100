@@ -1,0 +1,16 @@
+{
+  "pages": 37,
+  "selectable_text": true,
+  "language": "en",
+  "links": 342,
+  "structure_tags": "unavailable in this export path",
+  "visual_samples": [
+    "cleaning-page-1.png",
+    "cleaning-page-2.png",
+    "cleaning-page-6.png",
+    "cleaning-page-11.png",
+    "cleaning-page-37.png"
+  ],
+  "all_page_visual_review": "pending",
+  "file": "exports/outliers-and-cleaning.pdf"
+}

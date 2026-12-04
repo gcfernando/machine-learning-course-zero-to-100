@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "scripts": {
+    "7.4.1.2": {
+      "sha256": "58314272ec8c71e22ab3b2cbbcb97bd3fc5b69662e298f18945d67ca3f68833b",
+      "stdout": "mean 261.25 z 1.732 flag False\nmedian 17.5 MAD 5.0 modified 132.539\nquartiles 13.75 265.0 fences -363.125 641.875\nIQR flag True\n"
+    },
+    "7.4.1.3": {
+      "sha256": "d10558821d63846e956c9dc2558cd294117e9a9e831cfe8685ce0c217666c5e2",
+      "stdout": "[1, -1]\n[np.float64(0.129), np.float64(-0.01)]\n"
+    },
+    "7.4.3-comparison": {
+      "sha256": "3d4375f58eb3908a9c286ee7b6cad72a042aee6f48cde99d9878cd2ab4ae8780",
+      "stdout": "retain mean 18.333 9.444\ncap mean 16.667 8.889\nmedian 15.0 9.0\nMAD 0.0 IQR 0.0\nZero spread: source review; no division\n"
+    }
+  },
+  "quiz_checks": [
+    "7.4.1.2 task and translated retry",
+    "7.4.1.3 task and retry",
+    "7.4.3 development comparison and zero-spread handling"
+  ]
+}

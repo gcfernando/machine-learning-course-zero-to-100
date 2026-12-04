@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "weighted_error": {
+    "group_denominators": [
+      5,
+      5
+    ],
+    "errors": [
+      1,
+      3
+    ],
+    "sample_error": 0.4,
+    "target_mix": [
+      0.9,
+      0.1
+    ],
+    "weighted_error": 0.24000000000000002,
+    "weighted_denominator": 1.0,
+    "assumptions": "representative sampling within each group and correct target mix"
+  },
+  "review": {
+    "total": 12,
+    "automated": 8,
+    "automated_errors": 1,
+    "resolved": 11,
+    "resolved_errors": 2,
+    "pending": 1,
+    "pending_ids": [
+      "C11"
+    ],
+    "tie_rule": "descending risk then ascending stable ID",
+    "capacity": 3
+  },
+  "selective": {
+    "known": 3,
+    "pending": 2,
+    "unobserved": 15,
+    "overall_miss_rate": null,
+    "independent_audit_ids": [
+      7,
+      17,
+      9,
+      0,
+      5
+    ],
+    "audit_size": 5,
+    "audit_errors": 1,
+    "audit_estimate": 0.2,
+    "scope": "simple random inspection of 5 of 20 synthetic parcels"
+  },
+  "metric_edges": {
+    "average_precision": 0.8333333333333333,
+    "trapezoidal_pr_area": 0.7916666666666666,
+    "constant_target_r2": "negative infinity",
+    "r2_force_finite": false
+  }
+}

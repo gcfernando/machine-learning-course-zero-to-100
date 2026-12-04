@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "8.1",
+    "role": "topic",
+    "parent": "8",
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/README.md",
+    "objective": "Turn category names into model inputs",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1.png",
+      "example_id": "features-8-1",
+      "fixture_id": "features-8-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-1",
+      "anchor": "quiz-8-1",
+      "solution_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/practice/8-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.1.1",
+    "role": "section",
+    "parent": "8.1",
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/01-give-an-unordered-category-its-own-column.md",
+    "objective": "Give an unordered category its own column",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-1.png",
+      "example_id": "features-8-1-1",
+      "fixture_id": "features-8-1-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-1-1",
+      "anchor": "quiz-8-1-1",
+      "solution_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-1.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/practice/8-1-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.1.2",
+    "role": "section",
+    "parent": "8.1",
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/02-encode-a-true-order-explicitly.md",
+    "objective": "Encode a true order explicitly",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-2.png",
+      "example_id": "features-8-1-2",
+      "fixture_id": "features-8-1-2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-1-2",
+      "anchor": "quiz-8-1-2",
+      "solution_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-2.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/practice/8-1-2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.1.3",
+    "role": "section",
+    "parent": "8.1",
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/03-keep-target-information-out-of-a-row-s-encoding.md",
+    "objective": "Keep target information out of a row\u2019s encoding",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-3.png",
+      "example_id": "features-8-1-3",
+      "fixture_id": "features-8-1-3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-1-3",
+      "anchor": "quiz-8-1-3",
+      "solution_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-3.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/practice/8-1-3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.1.4",
+    "role": "section",
+    "parent": "8.1",
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/04-control-a-growing-category-vocabulary.md",
+    "objective": "Control a growing category vocabulary",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-4.png",
+      "example_id": "features-8-1-4",
+      "fixture_id": "features-8-1-4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-1-4",
+      "anchor": "quiz-8-1-4",
+      "solution_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-4.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/practice/8-1-4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.2",
+    "role": "topic",
+    "parent": "8",
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/README.md",
+    "objective": "Choose a scale in the fitting partition",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2.png",
+      "example_id": "features-8-2",
+      "fixture_id": "features-8-2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-2",
+      "anchor": "quiz-8-2",
+      "solution_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/practice/8-2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.2.1",
+    "role": "section",
+    "parent": "8.2",
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/01-test-min-max-scaling-beyond-its-fitted-endpoints.md",
+    "objective": "Test min-max scaling beyond its fitted endpoints",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-1.png",
+      "example_id": "features-8-2-1",
+      "fixture_id": "features-8-2-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-2-1",
+      "anchor": "quiz-8-2-1",
+      "solution_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-1.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/practice/8-2-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.2.2",
+    "role": "section",
+    "parent": "8.2",
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/02-reuse-the-training-mean-and-spread.md",
+    "objective": "Reuse the training mean and spread",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-2.png",
+      "example_id": "features-8-2-2",
+      "fixture_id": "features-8-2-2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-2-2",
+      "anchor": "quiz-8-2-2",
+      "solution_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-2.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/practice/8-2-2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.2.3",
+    "role": "section",
+    "parent": "8.2",
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/03-state-the-logarithm-base-and-its-domain.md",
+    "objective": "State the logarithm base and its domain",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-3.png",
+      "example_id": "features-8-2-3",
+      "fixture_id": "features-8-2-3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-2-3",
+      "anchor": "quiz-8-2-3",
+      "solution_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-3.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/practice/8-2-3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.2.4",
+    "role": "section",
+    "parent": "8.2",
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/04-measure-robust-scaling-with-an-explicit-quartile-rule.md",
+    "objective": "Measure robust scaling with an explicit quartile rule",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-4.png",
+      "example_id": "features-8-2-4",
+      "fixture_id": "features-8-2-4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-2-4",
+      "anchor": "quiz-8-2-4",
+      "solution_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-4.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/practice/8-2-4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.2.5",
+    "role": "section",
+    "parent": "8.2",
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/05-fit-a-power-transform-inside-training.md",
+    "objective": "Fit a power transform inside training",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-5.png",
+      "example_id": "features-8-2-5",
+      "fixture_id": "features-8-2-5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-2-5",
+      "anchor": "quiz-8-2-5",
+      "solution_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-5.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/practice/8-2-5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.2.6",
+    "role": "section",
+    "parent": "8.2",
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/06-inspect-rank-mapping-and-boundary-behavior.md",
+    "objective": "Inspect rank mapping and boundary behavior",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-6.png",
+      "example_id": "features-8-2-6",
+      "fixture_id": "features-8-2-6-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-2-6",
+      "anchor": "quiz-8-2-6",
+      "solution_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-6.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/practice/8-2-6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.2.7",
+    "role": "section",
+    "parent": "8.2",
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/07-distinguish-column-scaling-from-row-normalization.md",
+    "objective": "Distinguish column scaling from row normalization",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-7.png",
+      "example_id": "features-8-2-7",
+      "fixture_id": "features-8-2-7-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-2-7",
+      "anchor": "quiz-8-2-7",
+      "solution_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-7.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/practice/8-2-7.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.3",
+    "role": "topic",
+    "parent": "8",
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/README.md",
+    "objective": "Build a feature that exists at prediction time",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3.png",
+      "example_id": "features-8-3",
+      "fixture_id": "features-8-3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-3",
+      "anchor": "quiz-8-3",
+      "solution_path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/03-feature-construction/practice/8-3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.3.1",
+    "role": "section",
+    "parent": "8.3",
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/01-declare-bin-edges-and-boundary-inclusion.md",
+    "objective": "Declare bin edges and boundary inclusion",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-1.png",
+      "example_id": "features-8-3-1",
+      "fixture_id": "features-8-3-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-3-1",
+      "anchor": "quiz-8-3-1",
+      "solution_path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-1.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/03-feature-construction/practice/8-3-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.3.2",
+    "role": "section",
+    "parent": "8.3",
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/02-inspect-polynomial-terms-and-interactions.md",
+    "objective": "Inspect polynomial terms and interactions",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-2.png",
+      "example_id": "features-8-3-2",
+      "fixture_id": "features-8-3-2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-3-2",
+      "anchor": "quiz-8-3-2",
+      "solution_path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-2.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/03-feature-construction/practice/8-3-2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.3.3",
+    "role": "section",
+    "parent": "8.3",
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/03-give-domain-features-units-and-a-cutoff.md",
+    "objective": "Give domain features units and a cutoff",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-3.png",
+      "example_id": "features-8-3-3",
+      "fixture_id": "features-8-3-3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-3-3",
+      "anchor": "quiz-8-3-3",
+      "solution_path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-3.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/03-feature-construction/practice/8-3-3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.3.4",
+    "role": "section",
+    "parent": "8.3",
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/04-bound-automated-feature-generation.md",
+    "objective": "Bound automated feature generation",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-4.png",
+      "example_id": "features-8-3-4",
+      "fixture_id": "features-8-3-4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-3-4",
+      "anchor": "quiz-8-3-4",
+      "solution_path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-4.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/03-feature-construction/practice/8-3-4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.3.5",
+    "role": "section",
+    "parent": "8.3",
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/05-check-spline-boundaries-and-historical-windows.md",
+    "objective": "Check spline boundaries and historical windows",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-5.png",
+      "example_id": "features-8-3-5",
+      "fixture_id": "features-8-3-5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-3-5",
+      "anchor": "quiz-8-3-5",
+      "solution_path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-5.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/03-feature-construction/practice/8-3-5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.4",
+    "role": "topic",
+    "parent": "8",
+    "path": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/README.md",
+    "objective": "Select a transformation for the task contract",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/figures/8-4.png",
+      "example_id": "features-8-4",
+      "fixture_id": "features-8-4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-4",
+      "anchor": "quiz-8-4",
+      "solution_path": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/solutions/8-4.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/practice/8-4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.5",
+    "role": "topic",
+    "parent": "8",
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/README.md",
+    "objective": "Keep a feature only for a stated reason",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5.png",
+      "example_id": "features-8-5",
+      "fixture_id": "features-8-5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-5",
+      "anchor": "quiz-8-5",
+      "solution_path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/05-feature-selection/practice/8-5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.5.1",
+    "role": "section",
+    "parent": "8.5",
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/01-match-a-filter-statistic-to-its-inputs.md",
+    "objective": "Match a filter statistic to its inputs",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-1.png",
+      "example_id": "features-8-5-1",
+      "fixture_id": "features-8-5-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-5-1",
+      "anchor": "quiz-8-5-1",
+      "solution_path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-1.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/05-feature-selection/practice/8-5-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.5.2",
+    "role": "section",
+    "parent": "8.5",
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/02-compare-feature-subsets-within-development.md",
+    "objective": "Compare feature subsets within development",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-2.png",
+      "example_id": "features-8-5-2",
+      "fixture_id": "features-8-5-2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-5-2",
+      "anchor": "quiz-8-5-2",
+      "solution_path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-2.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/05-feature-selection/practice/8-5-2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.5.3",
+    "role": "section",
+    "parent": "8.5",
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/03-inspect-selection-inside-model-fitting.md",
+    "objective": "Inspect selection inside model fitting",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-3.png",
+      "example_id": "features-8-5-3",
+      "fixture_id": "features-8-5-3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-5-3",
+      "anchor": "quiz-8-5-3",
+      "solution_path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-3.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/05-feature-selection/practice/8-5-3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.5.4",
+    "role": "section",
+    "parent": "8.5",
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/04-measure-importance-on-a-held-out-development-set.md",
+    "objective": "Measure importance on a held-out development set",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-4.png",
+      "example_id": "features-8-5-4",
+      "fixture_id": "features-8-5-4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-5-4",
+      "anchor": "quiz-8-5-4",
+      "solution_path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-4.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/05-feature-selection/practice/8-5-4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.5.5",
+    "role": "section",
+    "parent": "8.5",
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/05-read-a-feature-comparison-with-its-units.md",
+    "objective": "Read a feature comparison with its units",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-5.png",
+      "example_id": "features-8-5-5",
+      "fixture_id": "features-8-5-5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-5-5",
+      "anchor": "quiz-8-5-5",
+      "solution_path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-5.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/05-feature-selection/practice/8-5-5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.5.6",
+    "role": "section",
+    "parent": "8.5",
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/06-measure-how-a-selected-feature-changes-across-folds.md",
+    "objective": "Measure how a selected feature changes across folds",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-6.png",
+      "example_id": "features-8-5-6",
+      "fixture_id": "features-8-5-6-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-5-6",
+      "anchor": "quiz-8-5-6",
+      "solution_path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-6.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/05-feature-selection/practice/8-5-6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.6",
+    "role": "topic",
+    "parent": "8",
+    "path": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/README.md",
+    "objective": "Reduce dimensions without using future outcomes",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/figures/8-6.png",
+      "example_id": "features-8-6",
+      "fixture_id": "features-8-6-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-6",
+      "anchor": "quiz-8-6",
+      "solution_path": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/solutions/8-6.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/practice/8-6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.7",
+    "role": "topic",
+    "parent": "8",
+    "path": "08-feature-engineering-and-feature-selection/07-pipelines/README.md",
+    "objective": "Keep preprocessing and prediction together",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/07-pipelines/figures/8-7.png",
+      "example_id": "features-8-7",
+      "fixture_id": "features-8-7-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-7",
+      "anchor": "quiz-8-7",
+      "solution_path": "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/07-pipelines/practice/8-7.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  },
+  {
+    "id": "8.7.1",
+    "role": "section",
+    "parent": "8.7",
+    "path": "08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md",
+    "objective": "Trace feature names, unknowns and schema at inference",
+    "prerequisites": [
+      "1.1.1",
+      "1.2.1",
+      "4.5",
+      "40.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K15"
+    ],
+    "pair": {
+      "image": "08-feature-engineering-and-feature-selection/07-pipelines/figures/8-7-1.png",
+      "example_id": "features-8-7-1",
+      "fixture_id": "features-8-7-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-8-7-1",
+      "anchor": "quiz-8-7-1",
+      "solution_path": "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7-1.md",
+      "retry_path": "08-feature-engineering-and-feature-selection/07-pipelines/practice/8-7-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "08-feature-engineering-and-feature-selection/evidence/run.json",
+    "review_evidence": "08-feature-engineering-and-feature-selection/evidence/review.md"
+  }
+]

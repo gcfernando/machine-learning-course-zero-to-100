@@ -1,0 +1,29 @@
+[
+  {
+    "search": "grid",
+    "best_params": {
+      "ridge__alpha": 0.01
+    },
+    "training_cv_mae": 0.21600000000000036,
+    "development_mae": 0.02401930613640557,
+    "candidates": 3
+  },
+  {
+    "search": "random",
+    "best_params": {
+      "ridge__alpha": 0.014210736239935738
+    },
+    "training_cv_mae": 0.21599999999999983,
+    "development_mae": 0.0254890679205122,
+    "candidates": 3
+  },
+  {
+    "search": "halving",
+    "best_params": {
+      "ridge__alpha": 0.01
+    },
+    "training_cv_mae": 0.24714543288205637,
+    "development_mae": 0.02401930613640557,
+    "candidates": 5
+  }
+]

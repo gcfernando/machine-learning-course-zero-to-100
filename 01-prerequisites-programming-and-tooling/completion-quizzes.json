@@ -1,0 +1,177 @@
+[
+  {
+    "node": "1.1.2",
+    "changes": {
+      "[1, 2, 3, 4], dtype": "[2, 4, 6], dtype"
+    },
+    "expected_substring": "24 12",
+    "output": "[4, 8, 12]\n24 12\n100000000 100000001\nTrue\nprofile captured True\n[2, 4, 6, 8]\n",
+    "status": "passed",
+    "code_sha256": "9221a5e5ada0feef0c701514259d688a66cafbbd2b2a0fd288b18470e4b63cc4"
+  },
+  {
+    "node": "1.1.2",
+    "changes": {
+      "[1, 2, 3, 4], dtype": "[3, 5], dtype"
+    },
+    "expected_substring": "16 8",
+    "output": "[6, 10]\n16 8\n100000000 100000001\nTrue\nprofile captured True\n[2, 4, 6, 8]\n",
+    "status": "passed",
+    "code_sha256": "91ce82675bc88f396a9503cdda66a28a0240c1d6ef6e02700eb203bf6a6c28fd"
+  },
+  {
+    "node": "1.2.4",
+    "changes": {
+      "[3.0, 5.0, 7.0]": "[4.0, 7.0, 10.0]"
+    },
+    "expected_substring": "[13.0]",
+    "output": "[13.0]\n(3, 1)\n[0.0, 0.0, 0.0]\nbaseline 7.0\ntraining mean 7.0\n",
+    "status": "passed",
+    "code_sha256": "64d37049f66b9fc4cb049473831ccc6534f853f99973090f4dc3423b3e810a00"
+  },
+  {
+    "node": "1.2.4",
+    "changes": {
+      "[3.0, 5.0, 7.0]": "[6.0, 10.0, 14.0]",
+      "predict([[4.0]])": "predict([[5.0]])"
+    },
+    "expected_substring": "[22.0]",
+    "output": "[22.0]\n(3, 1)\n[0.0, 0.0, 0.0]\nbaseline 10.0\ntraining mean 10.0\n",
+    "status": "passed",
+    "code_sha256": "076405902597d18c25e0d1d454f0d5ea852d4a4b72fafe4d34e794dce56e019d"
+  },
+  {
+    "node": "1.2.5",
+    "changes": {
+      "arange(6": "arange(8",
+      "reshape(2, 3)": "reshape(2, 4)",
+      "[10, 20, 30]": "[10, 20, 30, 40]"
+    },
+    "expected_substring": "int64 64",
+    "output": "[[9, 1, 2, 3], [4, 5, 6, 7]] [0, 1, 2, 3]\n(2, 4) (4,) int64 64\n[[19, 21, 32, 43], [14, 25, 36, 47]]\nsparse bytes 108\nsame results True\npositive measured times True\n",
+    "status": "passed",
+    "code_sha256": "c94370e14b700a9063d04eb45b730bd31189e18d4f04afd12334281f283ea4be"
+  },
+  {
+    "node": "1.2.5",
+    "changes": {
+      "reshape(2, 3)": "reshape(3, 2)",
+      "[10, 20, 30]": "[10, 20]"
+    },
+    "expected_substring": "int64 48",
+    "output": "[[9, 1], [2, 3], [4, 5]] [0, 1]\n(3, 2) (2,) int64 48\n[[19, 21], [12, 23], [14, 25]]\nsparse bytes 88\nsame results True\npositive measured times True\n",
+    "status": "passed",
+    "code_sha256": "c42a09e55b9a1dff921a64ccd99f7bab55183c95d9b0912e4f4a6ed188f59f2b"
+  },
+  {
+    "node": "1.3.1",
+    "changes": {
+      "[2, 4, 6]": "[1, 3, 8]"
+    },
+    "expected_substring": "[1, 3, 8] 12",
+    "output": "[1, 3, 8] 12\ninterpreter identified True\nenvironment recorded True\n12\n",
+    "status": "passed",
+    "code_sha256": "e93330c090c483230543d34ac4821315752a927c6068bf316be7d6dece85069e"
+  },
+  {
+    "node": "1.3.1",
+    "changes": {
+      "[2, 4, 6]": "[0, 5]"
+    },
+    "expected_substring": "[0, 5] 5",
+    "output": "[0, 5] 5\ninterpreter identified True\nenvironment recorded True\n5\n",
+    "status": "passed",
+    "code_sha256": "b8124e56de08661ecd46803e99d957254de4a766bd6cac43952c8728b536099e"
+  },
+  {
+    "node": "1.3.4",
+    "changes": {
+      "np.arange(6, dtype=np.float32).reshape(2, 3)": "np.array([[1, 2], [3, 4]], dtype=np.float32)",
+      "np.ones((3, 4)": "np.ones((2, 1)",
+      "2 * 3 * 4": "2 * 2 * 1"
+    },
+    "expected_substring": "[[3.0], [7.0]]",
+    "output": "[[3.0], [7.0]]\n(2, 1) 8\nmultiplications 4\ninput bytes 24\n",
+    "status": "passed",
+    "code_sha256": "c0cce0e8f0590f714f79e651d5161f10595984e2fe34124d1ea1e6f7296b8491"
+  },
+  {
+    "node": "1.3.4",
+    "changes": {
+      "np.arange(6, dtype=np.float32).reshape(2, 3)": "np.array([[2, 5, 1]], dtype=np.float32)",
+      "np.ones((3, 4)": "np.ones((3, 1)",
+      "2 * 3 * 4": "1 * 3 * 1"
+    },
+    "expected_substring": "[[8.0]]",
+    "output": "[[8.0]]\n(1, 1) 4\nmultiplications 3\ninput bytes 24\n",
+    "status": "passed",
+    "code_sha256": "4d6ff43276e255276ff5ed0407ec709b7282ba27a06696a6d36d471c10e7bf5a"
+  },
+  {
+    "node": "array",
+    "changes": {
+      "[[2, 3], [4, 5]]": "[[1, 4], [4, 5]]"
+    },
+    "expected_substring": "[9.0, 14.0]",
+    "output": "[1.0, 4.0]\n[[11.0, 24.0], [14.0, 25.0]]\n[9.0, 14.0]\n[3.0, 4.0]\n[0, 7, 6]\n",
+    "status": "passed",
+    "code_sha256": "2c368cb97454eb8f8b3341c47f7a91a571c444f620b778395eadedbf2171fdcd"
+  },
+  {
+    "node": "array",
+    "changes": {
+      "[[2, 3], [4, 5]]": "[[3, 2], [4, 5]]"
+    },
+    "expected_substring": "[7.0, 14.0]",
+    "output": "[3.0, 4.0]\n[[13.0, 22.0], [14.0, 25.0]]\n[7.0, 14.0]\n[3.0, 4.0]\n[0, 7, 6]\n",
+    "status": "passed",
+    "code_sha256": "a75beea2220dd1ee448151dbb778cf2af72be4a5033249677d4960adea7aca12"
+  },
+  {
+    "node": "table",
+    "changes": {
+      "[2, None, 4]": "[2, None, 7]",
+      "[2, 0, 4]": "[2, 0, 7]"
+    },
+    "expected_substring": "'A': 9.0",
+    "output": "{'A': 9.0, 'B': 0.0}\n['both', 'both', 'both']\n(2, 2) (4, 2)\n{'van': ['A', 'B'], 'count': [9, 0]}\n",
+    "status": "passed",
+    "code_sha256": "8fed237ce5638597a3c88d0add5b6fe4d8e9fec5500fa3c7093b2b4da5651094"
+  },
+  {
+    "node": "table",
+    "changes": {
+      "[2, None, 4]": "[1, None, 3]",
+      "[2, 0, 4]": "[1, 0, 3]"
+    },
+    "expected_substring": "'A': 4.0",
+    "output": "{'A': 4.0, 'B': 0.0}\n['both', 'both', 'both']\n(2, 2) (4, 2)\n{'van': ['A', 'B'], 'count': [4, 0]}\n",
+    "status": "passed",
+    "code_sha256": "07a3222edbea601688b8daff26e6bdd082c1d6e90ce7af4a9c41e58220af1fac"
+  },
+  {
+    "node": "sql",
+    "changes": {
+      "(\"A\",2,4)": "(\"A\",2,5)"
+    },
+    "expected_substring": "('A', 2, 'north', 7)",
+    "output": "[('A', 1, 'north', 2), ('A', 2, 'north', 7), ('B', 1, 'south', 3)]\nParquet and Avro round trips match\n",
+    "status": "passed",
+    "code_sha256": "acbda495286ed2ba74ef057382b2685cd2085995fec7360b06cde78bac48e870"
+  },
+  {
+    "node": "sql",
+    "changes": {
+      "(\"A\",1,2),(\"A\",2,4)": "(\"A\",1,3),(\"A\",2,6)"
+    },
+    "expected_substring": "('A', 2, 'north', 9)",
+    "output": "[('A', 1, 'north', 3), ('A', 2, 'north', 9), ('B', 1, 'south', 3)]\nParquet and Avro round trips match\n",
+    "status": "passed",
+    "code_sha256": "d57f148795acd3af834769d79755f7c5fae4784bbb18035a6993fe8f87d934ed"
+  },
+  {
+    "node": "1.3.5",
+    "output": "['001', '002']\n7\nfive invalid exchanges rejected\n",
+    "status": "passed"
+  }
+]

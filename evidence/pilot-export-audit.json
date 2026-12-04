@@ -1,0 +1,22 @@
+[
+  {
+    "file": "exports/first-run.pdf",
+    "pages": 21,
+    "title": "Machine Learning Zero to 100 - First Run Pilot",
+    "selectable_text": true,
+    "text_outside_page": [],
+    "broken_internal_destinations": [],
+    "structure_tags": "pending",
+    "assistive_technology_test": "pending"
+  },
+  {
+    "file": "exports/outliers-and-cleaning.pdf",
+    "pages": 37,
+    "title": "Machine Learning Zero to 100 - Outliers and Cleaning Pilot",
+    "selectable_text": true,
+    "text_outside_page": [],
+    "broken_internal_destinations": [],
+    "structure_tags": "pending",
+    "assistive_technology_test": "pending"
+  }
+]

@@ -1,0 +1,4 @@
+Validated rows [('A', 'S1', 'North'), ('B', 'S1', 'North'), ('C', 'S9', None)]
+Diagnostic only, unchecked row count 5
+Rejected multiple lookup rows for one store; resolve from source
+Missing order key D Unknown order key S8

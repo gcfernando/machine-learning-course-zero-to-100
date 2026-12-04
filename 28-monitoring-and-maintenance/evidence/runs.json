@@ -1,0 +1,145 @@
+[
+  {
+    "id": "28.1",
+    "path": "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.py",
+    "sha256": "2fd02729cb378d000b837d2ac513be8d97901ab513815b60df4b318e5845e65a",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "label coverage 0.6666666666666666\npending 2",
+    "stderr": ""
+  },
+  {
+    "id": "28.1.1",
+    "path": "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.1.py",
+    "sha256": "5eae498c9be434e832377a5205881f15d779b2f2e9117b0e2490b17fa425f7aa",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[0.04, 0.04, 0.16, 0.16]\n0.1 on 4 labelled cases",
+    "stderr": ""
+  },
+  {
+    "id": "28.1.2",
+    "path": "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.2.py",
+    "sha256": "884a3f3eb53b85942f89c2cc7b3c2c827d327827e7bb97a11cf7f41c3b353b08",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "2.5 3.5 1.0",
+    "stderr": ""
+  },
+  {
+    "id": "28.1.3",
+    "path": "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.3.py",
+    "sha256": "34441d4f6c94b31a13566ad0066a5665c6aab06fc5f861bae9b06ca5f7446f97",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "3 4\nthroughput 2.0 requests per second over2seconds",
+    "stderr": ""
+  },
+  {
+    "id": "28.1.4",
+    "path": "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.4.py",
+    "sha256": "2c22387c28e3803f90ca83ced55935267ac74b14b8061f3593bf5d4b12d2f115",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/01-monitoring-signals/examples/28.1.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "11 4 2 ['unknown']\n12 5 1 ['unknown']",
+    "stderr": ""
+  },
+  {
+    "id": "28.2",
+    "path": "28-monitoring-and-maintenance/02-drift-methods/examples/28.2.py",
+    "sha256": "a8963234b0a161111ff1267135d96406868d2d440581579f03a87acb7e0665a8",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/02-drift-methods/examples/28.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.25 1.0\n1.0",
+    "stderr": ""
+  },
+  {
+    "id": "28.3",
+    "path": "28-monitoring-and-maintenance/03-alert-response/examples/28.3.py",
+    "sha256": "e4f2d0a3478bab70e2dde97d89c9bd77d3b1f1806253e05189855626a0c1bc1c",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/03-alert-response/examples/28.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "investigate; await valid outcome evidence",
+    "stderr": ""
+  },
+  {
+    "id": "28.3.1",
+    "path": "28-monitoring-and-maintenance/03-alert-response/examples/28.3.1.py",
+    "sha256": "bf92a9765a97576558ab2c3f1201e62cc5866b8eb11b615dabef5993bdd54d21",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/03-alert-response/examples/28.3.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0 0 5 await labels\n16 35 61 evaluate labelled subset; report coverage\n26 96 0 evaluate labelled subset; report coverage",
+    "stderr": ""
+  },
+  {
+    "id": "28.4",
+    "path": "28-monitoring-and-maintenance/04-maintenance/examples/28.4.py",
+    "sha256": "d19fe0b1c6fab17c8aea842537d80e88c6a2e59a068533776a1f86d5cac15990",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/04-maintenance/examples/28.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "True",
+    "stderr": ""
+  },
+  {
+    "id": "28.5",
+    "path": "28-monitoring-and-maintenance/05-visualization/examples/28.5.py",
+    "sha256": "3d266a3cc42f4dd2decab25a8753cbc1b4cd9524c59d4d24b07f7e3122de9ce4",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/05-visualization/examples/28.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0 0 6 0.0\n1 4 2 0.666667\n2 5 1 0.833333",
+    "stderr": ""
+  },
+  {
+    "id": "28.6",
+    "path": "28-monitoring-and-maintenance/06-tools/examples/28.6.py",
+    "sha256": "6ef15e68485aa08bd3344eea1832814b4abda10bd66b7374ccf107d409600180",
+    "command": [
+      "python",
+      "28-monitoring-and-maintenance/06-tools/examples/28.6.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "True",
+    "stderr": ""
+  }
+]

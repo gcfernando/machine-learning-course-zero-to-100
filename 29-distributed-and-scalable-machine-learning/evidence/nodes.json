@@ -1,0 +1,274 @@
+[
+  {
+    "id": "29.1",
+    "role": "topic",
+    "parent": "29",
+    "path": "29-distributed-and-scalable-machine-learning/01-data-processing/README.md",
+    "objective": "Process data in bounded chunks",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K40"
+    ],
+    "pair": {
+      "image": "29-distributed-and-scalable-machine-learning/01-data-processing/figures/29.1.png",
+      "example_id": "math-29.1",
+      "fixture_id": "math02-29.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-29.1",
+      "anchor": "quiz-29-1",
+      "solution_path": "29-distributed-and-scalable-machine-learning/01-data-processing/solutions/29.1.md",
+      "retry_path": "29-distributed-and-scalable-machine-learning/01-data-processing/practice/29.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "29-distributed-and-scalable-machine-learning/evidence/runs.json",
+    "review_evidence": "29-distributed-and-scalable-machine-learning/review.md"
+  },
+  {
+    "id": "29.2",
+    "role": "topic",
+    "parent": "29",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/README.md",
+    "objective": "Synchronize one declared training objective",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K40"
+    ],
+    "pair": {
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.png",
+      "example_id": "math-29.2",
+      "fixture_id": "math02-29.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-29.2",
+      "anchor": "quiz-29-2",
+      "solution_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/solutions/29.2.md",
+      "retry_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/practice/29.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "29-distributed-and-scalable-machine-learning/evidence/runs.json",
+    "review_evidence": "29-distributed-and-scalable-machine-learning/review.md"
+  },
+  {
+    "id": "29.2.1",
+    "role": "section",
+    "parent": "29.2",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/01-partition-data-parameters-or-pipeline-stages.md",
+    "objective": "Partition data,parameters or pipeline stages",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K40"
+    ],
+    "pair": {
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.1.png",
+      "example_id": "math-29.2.1",
+      "fixture_id": "math02-29.2.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-29.2.1",
+      "anchor": "quiz-29-2-1",
+      "solution_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/solutions/29.2.1.md",
+      "retry_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/practice/29.2.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "29-distributed-and-scalable-machine-learning/evidence/runs.json",
+    "review_evidence": "29-distributed-and-scalable-machine-learning/review.md"
+  },
+  {
+    "id": "29.2.2",
+    "role": "section",
+    "parent": "29.2",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/02-measure-communication-and-plan-failure-recovery.md",
+    "objective": "Measure communication and plan failure recovery",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K40"
+    ],
+    "pair": {
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.2.png",
+      "example_id": "math-29.2.2",
+      "fixture_id": "math02-29.2.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-29.2.2",
+      "anchor": "quiz-29-2-2",
+      "solution_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/solutions/29.2.2.md",
+      "retry_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/practice/29.2.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "29-distributed-and-scalable-machine-learning/evidence/runs.json",
+    "review_evidence": "29-distributed-and-scalable-machine-learning/review.md"
+  },
+  {
+    "id": "29.2.3",
+    "role": "section",
+    "parent": "29.2",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/03-distribute-trials-without-touching-final-evidence.md",
+    "objective": "Distribute trials without touching final evidence",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K40"
+    ],
+    "pair": {
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.3.png",
+      "example_id": "math-29.2.3",
+      "fixture_id": "math02-29.2.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-29.2.3",
+      "anchor": "quiz-29-2-3",
+      "solution_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/solutions/29.2.3.md",
+      "retry_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/practice/29.2.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "29-distributed-and-scalable-machine-learning/evidence/runs.json",
+    "review_evidence": "29-distributed-and-scalable-machine-learning/review.md"
+  },
+  {
+    "id": "29.2.4",
+    "role": "section",
+    "parent": "29.2",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/04-recover-a-complete-simulated-worker-checkpoint.md",
+    "objective": "Recover a complete simulated worker checkpoint",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K40"
+    ],
+    "pair": {
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.4.png",
+      "example_id": "math-29.2.4",
+      "fixture_id": "math02-29.2.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-29.2.4",
+      "anchor": "quiz-29-2-4",
+      "solution_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/solutions/29.2.4.md",
+      "retry_path": "29-distributed-and-scalable-machine-learning/02-distributed-training/practice/29.2.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "29-distributed-and-scalable-machine-learning/evidence/runs.json",
+    "review_evidence": "29-distributed-and-scalable-machine-learning/review.md"
+  },
+  {
+    "id": "29.3",
+    "role": "topic",
+    "parent": "29",
+    "path": "29-distributed-and-scalable-machine-learning/03-inference/README.md",
+    "objective": "Scale inference under a measured latency contract",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K40"
+    ],
+    "pair": {
+      "image": "29-distributed-and-scalable-machine-learning/03-inference/figures/29.3.png",
+      "example_id": "math-29.3",
+      "fixture_id": "math02-29.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-29.3",
+      "anchor": "quiz-29-3",
+      "solution_path": "29-distributed-and-scalable-machine-learning/03-inference/solutions/29.3.md",
+      "retry_path": "29-distributed-and-scalable-machine-learning/03-inference/practice/29.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "29-distributed-and-scalable-machine-learning/evidence/runs.json",
+    "review_evidence": "29-distributed-and-scalable-machine-learning/review.md"
+  },
+  {
+    "id": "29.4",
+    "role": "topic",
+    "parent": "29",
+    "path": "29-distributed-and-scalable-machine-learning/04-efficiency/README.md",
+    "objective": "Profile cost per useful result",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K40"
+    ],
+    "pair": {
+      "image": "29-distributed-and-scalable-machine-learning/04-efficiency/figures/29.4.png",
+      "example_id": "math-29.4",
+      "fixture_id": "math02-29.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-29.4",
+      "anchor": "quiz-29-4",
+      "solution_path": "29-distributed-and-scalable-machine-learning/04-efficiency/solutions/29.4.md",
+      "retry_path": "29-distributed-and-scalable-machine-learning/04-efficiency/practice/29.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "29-distributed-and-scalable-machine-learning/evidence/runs.json",
+    "review_evidence": "29-distributed-and-scalable-machine-learning/review.md"
+  }
+]

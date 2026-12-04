@@ -1,0 +1,175 @@
+{
+  "basis": "Production brief 3.2, section E.2. Extraction acceptance for the exact ZIP is recorded in the external verification receipt after publishing.",
+  "rubric": [
+    {
+      "id": "technical",
+      "weight": 20,
+      "percent": 75,
+      "rationale": "Cross-review inspected worked operations and documented mismatches and specialist limitations. Numerical boundary cases, fresh inputs, workflow contracts and train/evaluation boundaries have executable evidence. Full objective-level technical acceptance remains open.",
+      "evidence": [
+        "docs/advanced-release-review.md",
+        "docs/specialization-cross-review.md",
+        "docs/k01-k20-depth-review.md",
+        "docs/advanced-depth-review.md"
+      ]
+    },
+    {
+      "id": "beginner",
+      "weight": 18,
+      "percent": 75,
+      "rationale": "The earlier pilot passed and every chapter has a recorded walkthrough task. Independent human transfer across the full route is unobserved.",
+      "evidence": [
+        "evidence/pilot-retest.md",
+        "docs/accessibility-release-review.md",
+        "docs/beginner-route.md",
+        "tools/check_beginner_route.py"
+      ]
+    },
+    {
+      "id": "practice",
+      "weight": 17,
+      "percent": 100,
+      "rationale": "The clean Windows and Ubuntu course replays cover the required runnable examples and both capstones. All 538 paired figures have a recorded visual judgment tied to image, program and observed output. The triangular-sum mismatch was repaired and independently checked.",
+      "evidence": [
+        "tools/verification-plan.json",
+        "docs/setup-release-review.md",
+        "docs/visual-code-review.md",
+        "evidence/visual-code/full-reviewed.json"
+      ]
+    },
+    {
+      "id": "assessment",
+      "weight": 15,
+      "percent": 75,
+      "rationale": "Practical tasks, solutions and retries are registered. Executable fixtures and qualitative reviews establish different kinds of evidence. Full independent learner transfer is unobserved.",
+      "evidence": [
+        "docs/ch03-ch07-exercise-review.md",
+        "evidence/worked-case-replay.json"
+      ]
+    },
+    {
+      "id": "projects",
+      "weight": 12,
+      "percent": 100,
+      "rationale": "The evaluated baseline, fixed fitted model, data cleaning, HTTP failure and recovery, persistent ledger and delayed-label reconciliation are demonstrated on the declared local fixtures.",
+      "evidence": [
+        "projects/pre-call/evidence/model-report.json",
+        "projects/pre-call/evidence/service-report.json",
+        "projects/pre-call/evidence/ledger-report.json"
+      ]
+    },
+    {
+      "id": "traceability",
+      "weight": 10,
+      "percent": 75,
+      "rationale": "Each of the 1,406 requirements has a named destination and an editorial record. Records distinguish introductory or mismatched teaching and source-support limits. A file or reachable citation alone does not establish substantive coverage.",
+      "evidence": [
+        "docs/subject-inventory.md",
+        "docs/traceability-cross-review.md",
+        "evidence/scope-k01-k20-review.json",
+        "evidence/advanced-depth/objective-review.json"
+      ]
+    },
+    {
+      "id": "navigation",
+      "weight": 8,
+      "percent": 75,
+      "rationale": "Source links, heading anchors and static and interactive reading layouts were tested. The accessibility review distinguishes renderer tests from independent assistive-technology use.",
+      "evidence": [
+        "docs/accessibility-release-review.md",
+        "evidence/markdown-link-audit.json",
+        "evidence/accessibility/browser-accessibility-tree.json"
+      ]
+    }
+  ],
+  "critical_gates": [
+    {
+      "id": "pilot",
+      "status": "passed",
+      "evidence": [
+        "evidence/pilot-retest.md"
+      ]
+    },
+    {
+      "id": "required-scope-substantive-acceptance",
+      "status": "partial",
+      "evidence": [
+        "docs/subject-inventory.md",
+        "docs/traceability-cross-review.md",
+        "docs/k01-k20-depth-review.md",
+        "docs/advanced-depth-review.md"
+      ]
+    },
+    {
+      "id": "runnable-beginner-entry",
+      "status": "passed",
+      "evidence": [
+        "32-getting-started-from-zero/evidence/gap-audit.json"
+      ]
+    },
+    {
+      "id": "split-and-evaluation-integrity",
+      "status": "passed",
+      "evidence": [
+        "projects/pre-call/data/contract-report.json",
+        "projects/pre-call/evidence/audit-report.json"
+      ]
+    },
+    {
+      "id": "material-technical-errors",
+      "status": "partial",
+      "evidence": [
+        "docs/advanced-release-review.md",
+        "docs/traceability-cross-review.md",
+        "docs/k01-k20-depth-review.md",
+        "docs/advanced-depth-review.md"
+      ]
+    },
+    {
+      "id": "solutions-present",
+      "status": "passed",
+      "evidence": [
+        "course-manifest.json",
+        "tools/check_structure.py"
+      ]
+    },
+    {
+      "id": "core-and-capstones",
+      "status": "passed",
+      "evidence": [
+        "evidence/lesson-runs.json",
+        "projects/pre-call/evidence/ledger-report.json"
+      ]
+    },
+    {
+      "id": "visual-code-pair-agreement",
+      "status": "passed",
+      "evidence": [
+        "docs/visual-code-review.md",
+        "evidence/visual-code/full-reviewed.json",
+        "tools/check_visual_code_pairs.py"
+      ]
+    },
+    {
+      "id": "practical-quizzes-across-four-roles",
+      "status": "passed",
+      "evidence": [
+        "course-manifest.json",
+        "evidence/worked-case-replay.json",
+        "docs/ch03-ch07-exercise-review.md",
+        "docs/pilot-exercise-cross-review.md"
+      ]
+    },
+    {
+      "id": "research-and-review-traceability",
+      "status": "partial",
+      "evidence": [
+        "docs/original-notes.md",
+        "docs/traceability-cross-review.md",
+        "docs/k01-k20-depth-review.md",
+        "docs/advanced-depth-review.md"
+      ]
+    }
+  ],
+  "external_technical_gate": "Archive CRC, safe paths, fresh extraction, full replay and final workspace byte equality must pass for the distributed ZIP."
+}

@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "review_kind": "author execution and content audit",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "scope_ids": [
+    "32",
+    "32.1",
+    "32.1.1",
+    "32.2",
+    "32.2.1",
+    "32.3",
+    "32.3.1",
+    "32.3.2",
+    "32.4",
+    "32.4.1"
+  ],
+  "local_links": 86,
+  "runs": [
+    {
+      "command": [
+        "python",
+        "examples/hello.py"
+      ],
+      "sha256": "986add88d479fa65d7bca217c1319fef591f4ed707c6676e41e671b2b5d6e4f5",
+      "output": "I can run Python\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/compare.py"
+      ],
+      "sha256": "5734fb6ebd3930e62575204cf63604267058c794b361bc9e615ee158dff8664b",
+      "output": "3\nTrue\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/one_order.py"
+      ],
+      "sha256": "651744176784a576c4e75de913f8ace11306c1442713fae1582adbabaae74788",
+      "output": "Yes\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/count_training.py"
+      ],
+      "sha256": "a92f346c360bbb930abb6fd2f75322c55fb20b4ef59f4ea748cc17850eb581c4",
+      "output": "3\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/first_run.py"
+      ],
+      "sha256": "d345815faf23d803bec0685e2af5e2b2dad8b0fcc74b9847db434dee04146fb8",
+      "output": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/first_fitted_rule.py"
+      ],
+      "sha256": "e44a3b3f77e616c8fbb3e459430e078bd60288a7ff5a0eae493cdef6e415b227",
+      "output": "3 2\n4 3\n5 2\nChosen threshold: 4\nEvaluation correct: 2 of 3\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/topic-32.1.py"
+      ],
+      "sha256": "bdaec9d8caf2ae9be941e262fe0666143cd222cb1f861bb0d0a1e20cae2668de",
+      "output": "examples/hello.py\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/topic-32.2.py"
+      ],
+      "sha256": "4202259d447da59cb49605c2ccc97d6cfcee0ff0cc8aa950da90df03755e9793",
+      "output": "Python ran this file\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/topic-32.3.py"
+      ],
+      "sha256": "d8025b4b383fa7c6cb6d7b01bf087746445a28346ce0f6fa2764736980260f56",
+      "output": "True\n",
+      "status": "passed"
+    }
+  ],
+  "quiz_checks": [
+    "32.3.1 fresh and retry confusion counts",
+    "32.3.2 fresh and retry candidate scores",
+    "32.4 plan arithmetic",
+    "32.4.1 mean/drawing arithmetic"
+  ],
+  "failure_recovery": {
+    "failed_exit": 2,
+    "recovered_output": "I can run Python"
+  },
+  "limits": [
+    "No new human beginner test",
+    "No new editor/File Explorer installation test",
+    "PDF accessibility remains separate"
+  ]
+}

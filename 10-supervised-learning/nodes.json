@@ -1,0 +1,640 @@
+[
+  {
+    "id": "10.1",
+    "role": "topic",
+    "parent": "10",
+    "path": "10-supervised-learning/01-baselines/README.md",
+    "objective": "Regression baseline",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/01-baselines/figures/10.1.png",
+      "example_id": "supervised-10.1",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-1",
+      "anchor": "quiz-10-1",
+      "solution_path": "10-supervised-learning/01-baselines/solutions/10.1.md",
+      "retry_path": "10-supervised-learning/01-baselines/practice/10.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.2",
+    "role": "topic",
+    "parent": "10",
+    "path": "10-supervised-learning/02-linear-models-for-regression/README.md",
+    "objective": "A fitted line on measured inputs",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/02-linear-models-for-regression/figures/10.2.png",
+      "example_id": "supervised-10.2",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-2",
+      "anchor": "quiz-10-2",
+      "solution_path": "10-supervised-learning/02-linear-models-for-regression/solutions/10.2.md",
+      "retry_path": "10-supervised-learning/02-linear-models-for-regression/practice/10.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.2.1",
+    "role": "section",
+    "parent": "10.2",
+    "path": "10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md",
+    "objective": "Fit linear regression with a stable solver",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/02-linear-models-for-regression/figures/10.2.1.png",
+      "example_id": "supervised-10.2.1",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-2-1",
+      "anchor": "quiz-10-2-1",
+      "solution_path": "10-supervised-learning/02-linear-models-for-regression/solutions/10.2.1.md",
+      "retry_path": "10-supervised-learning/02-linear-models-for-regression/practice/10.2.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.2.2",
+    "role": "section",
+    "parent": "10.2",
+    "path": "10-supervised-learning/02-linear-models-for-regression/02-expand-a-polynomial-feature-inside-the-pipeline.md",
+    "objective": "Expand a polynomial feature inside the pipeline",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/02-linear-models-for-regression/figures/10.2.2.png",
+      "example_id": "supervised-10.2.2",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-2-2",
+      "anchor": "quiz-10-2-2",
+      "solution_path": "10-supervised-learning/02-linear-models-for-regression/solutions/10.2.2.md",
+      "retry_path": "10-supervised-learning/02-linear-models-for-regression/practice/10.2.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.2.3",
+    "role": "section",
+    "parent": "10.2",
+    "path": "10-supervised-learning/02-linear-models-for-regression/03-shrink-a-coefficient-using-training-fold-evidence.md",
+    "objective": "Shrink a coefficient using training-fold evidence",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/02-linear-models-for-regression/figures/10.2.3.png",
+      "example_id": "supervised-10.2.3",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-2-3",
+      "anchor": "quiz-10-2-3",
+      "solution_path": "10-supervised-learning/02-linear-models-for-regression/solutions/10.2.3.md",
+      "retry_path": "10-supervised-learning/02-linear-models-for-regression/practice/10.2.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.2.4",
+    "role": "section",
+    "parent": "10.2",
+    "path": "10-supervised-learning/02-linear-models-for-regression/04-reduce-sensitivity-to-one-large-residual.md",
+    "objective": "Reduce sensitivity to one large residual",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/02-linear-models-for-regression/figures/10.2.4.png",
+      "example_id": "supervised-10.2.4",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-2-4",
+      "anchor": "quiz-10-2-4",
+      "solution_path": "10-supervised-learning/02-linear-models-for-regression/solutions/10.2.4.md",
+      "retry_path": "10-supervised-learning/02-linear-models-for-regression/practice/10.2.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.2.5",
+    "role": "section",
+    "parent": "10.2",
+    "path": "10-supervised-learning/02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md",
+    "objective": "Distinguish count responses from multiple outputs",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/02-linear-models-for-regression/figures/10.2.5.png",
+      "example_id": "supervised-10.2.5",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-2-5",
+      "anchor": "quiz-10-2-5",
+      "solution_path": "10-supervised-learning/02-linear-models-for-regression/solutions/10.2.5.md",
+      "retry_path": "10-supervised-learning/02-linear-models-for-regression/practice/10.2.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.2.6",
+    "role": "section",
+    "parent": "10.2",
+    "path": "10-supervised-learning/02-linear-models-for-regression/06-return-a-transformed-target-to-currency-units.md",
+    "objective": "Return a transformed target to currency units",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/02-linear-models-for-regression/figures/10.2.6.png",
+      "example_id": "supervised-10.2.6",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-2-6",
+      "anchor": "quiz-10-2-6",
+      "solution_path": "10-supervised-learning/02-linear-models-for-regression/solutions/10.2.6.md",
+      "retry_path": "10-supervised-learning/02-linear-models-for-regression/practice/10.2.6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.2.7",
+    "role": "section",
+    "parent": "10.2",
+    "path": "10-supervised-learning/02-linear-models-for-regression/07-combine-occurrence-and-positive-count-size.md",
+    "objective": "Combine occurrence and positive count size",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/02-linear-models-for-regression/figures/10.2.7.png",
+      "example_id": "supervised-10.2.7",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-2-7",
+      "anchor": "quiz-10-2-7",
+      "solution_path": "10-supervised-learning/02-linear-models-for-regression/solutions/10.2.7.md",
+      "retry_path": "10-supervised-learning/02-linear-models-for-regression/practice/10.2.7.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.3",
+    "role": "topic",
+    "parent": "10",
+    "path": "10-supervised-learning/03-linear-models-for-classification/README.md",
+    "objective": "Predict an event before choosing an action",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/03-linear-models-for-classification/figures/10.3.png",
+      "example_id": "supervised-10.3",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-3",
+      "anchor": "quiz-10-3",
+      "solution_path": "10-supervised-learning/03-linear-models-for-classification/solutions/10.3.md",
+      "retry_path": "10-supervised-learning/03-linear-models-for-classification/practice/10.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.3.1",
+    "role": "section",
+    "parent": "10.3",
+    "path": "10-supervised-learning/03-linear-models-for-classification/01-trace-logistic-probability-and-its-cutoff.md",
+    "objective": "Trace logistic probability and its cutoff",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/03-linear-models-for-classification/figures/10.3.1.png",
+      "example_id": "supervised-10.3.1",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-3-1",
+      "anchor": "quiz-10-3-1",
+      "solution_path": "10-supervised-learning/03-linear-models-for-classification/solutions/10.3.1.md",
+      "retry_path": "10-supervised-learning/03-linear-models-for-classification/practice/10.3.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.3.2",
+    "role": "section",
+    "parent": "10.3",
+    "path": "10-supervised-learning/03-linear-models-for-classification/02-compare-a-margin-score-with-a-probability.md",
+    "objective": "Compare a margin score with a probability",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/03-linear-models-for-classification/figures/10.3.2.png",
+      "example_id": "supervised-10.3.2",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-3-2",
+      "anchor": "quiz-10-3-2",
+      "solution_path": "10-supervised-learning/03-linear-models-for-classification/solutions/10.3.2.md",
+      "retry_path": "10-supervised-learning/03-linear-models-for-classification/practice/10.3.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.4",
+    "role": "topic",
+    "parent": "10",
+    "path": "10-supervised-learning/04-instance-based-learning/README.md",
+    "objective": "Use stored examples as the prediction rule",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/04-instance-based-learning/figures/10.4.png",
+      "example_id": "supervised-10.4",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-4",
+      "anchor": "quiz-10-4",
+      "solution_path": "10-supervised-learning/04-instance-based-learning/solutions/10.4.md",
+      "retry_path": "10-supervised-learning/04-instance-based-learning/practice/10.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.4.1",
+    "role": "section",
+    "parent": "10.4",
+    "path": "10-supervised-learning/04-instance-based-learning/01-inspect-the-nearest-neighbors-before-trusting-a-prediction.md",
+    "objective": "Inspect the nearest neighbors before trusting a prediction",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/04-instance-based-learning/figures/10.4.1.png",
+      "example_id": "supervised-10.4.1",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-4-1",
+      "anchor": "quiz-10-4-1",
+      "solution_path": "10-supervised-learning/04-instance-based-learning/solutions/10.4.1.md",
+      "retry_path": "10-supervised-learning/04-instance-based-learning/practice/10.4.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.5",
+    "role": "topic",
+    "parent": "10",
+    "path": "10-supervised-learning/05-probabilistic-models/README.md",
+    "objective": "Use a probability model for the observed features",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/05-probabilistic-models/figures/10.5.png",
+      "example_id": "supervised-10.5",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-5",
+      "anchor": "quiz-10-5",
+      "solution_path": "10-supervised-learning/05-probabilistic-models/solutions/10.5.md",
+      "retry_path": "10-supervised-learning/05-probabilistic-models/practice/10.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.5.1",
+    "role": "section",
+    "parent": "10.5",
+    "path": "10-supervised-learning/05-probabilistic-models/01-inspect-the-conditional-independence-assumption.md",
+    "objective": "Inspect the conditional-independence assumption",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/05-probabilistic-models/figures/10.5.1.png",
+      "example_id": "supervised-10.5.1",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-5-1",
+      "anchor": "quiz-10-5-1",
+      "solution_path": "10-supervised-learning/05-probabilistic-models/solutions/10.5.1.md",
+      "retry_path": "10-supervised-learning/05-probabilistic-models/practice/10.5.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.5.2",
+    "role": "section",
+    "parent": "10.5",
+    "path": "10-supervised-learning/05-probabilistic-models/02-compare-a-shared-covariance-with-separate-class-covariance.md",
+    "objective": "Compare a shared covariance with separate class covariance",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/05-probabilistic-models/figures/10.5.2.png",
+      "example_id": "supervised-10.5.2",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-5-2",
+      "anchor": "quiz-10-5-2",
+      "solution_path": "10-supervised-learning/05-probabilistic-models/solutions/10.5.2.md",
+      "retry_path": "10-supervised-learning/05-probabilistic-models/practice/10.5.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.6",
+    "role": "topic",
+    "parent": "10",
+    "path": "10-supervised-learning/06-support-vector-machines-svm/README.md",
+    "objective": "Fit a margin on a scaled feature",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/06-support-vector-machines-svm/figures/10.6.png",
+      "example_id": "supervised-10.6",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-6",
+      "anchor": "quiz-10-6",
+      "solution_path": "10-supervised-learning/06-support-vector-machines-svm/solutions/10.6.md",
+      "retry_path": "10-supervised-learning/06-support-vector-machines-svm/practice/10.6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.7",
+    "role": "topic",
+    "parent": "10",
+    "path": "10-supervised-learning/07-decision-trees/README.md",
+    "objective": "Read a root split and its leaves",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/07-decision-trees/figures/10.7.png",
+      "example_id": "supervised-10.7",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-7",
+      "anchor": "quiz-10-7",
+      "solution_path": "10-supervised-learning/07-decision-trees/solutions/10.7.md",
+      "retry_path": "10-supervised-learning/07-decision-trees/practice/10.7.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.8",
+    "role": "topic",
+    "parent": "10",
+    "path": "10-supervised-learning/08-multi-class-and-multi-label-strategies/README.md",
+    "objective": "Choose whether labels can occur together",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/08-multi-class-and-multi-label-strategies/figures/10.8.png",
+      "example_id": "supervised-10.8",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-8",
+      "anchor": "quiz-10-8",
+      "solution_path": "10-supervised-learning/08-multi-class-and-multi-label-strategies/solutions/10.8.md",
+      "retry_path": "10-supervised-learning/08-multi-class-and-multi-label-strategies/practice/10.8.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.8.1",
+    "role": "section",
+    "parent": "10.8",
+    "path": "10-supervised-learning/08-multi-class-and-multi-label-strategies/01-declare-the-shape-and-cost-of-structured-answers.md",
+    "objective": "Declare the shape and cost of structured answers",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/08-multi-class-and-multi-label-strategies/figures/10.8.1.png",
+      "example_id": "supervised-10.8.1",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-8-1",
+      "anchor": "quiz-10-8-1",
+      "solution_path": "10-supervised-learning/08-multi-class-and-multi-label-strategies/solutions/10.8.1.md",
+      "retry_path": "10-supervised-learning/08-multi-class-and-multi-label-strategies/practice/10.8.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  },
+  {
+    "id": "10.9",
+    "role": "topic",
+    "parent": "10",
+    "path": "10-supervised-learning/09-algorithm-selection-guide/README.md",
+    "objective": "Choose from evidence and constraints",
+    "prerequisites": [
+      "9.1",
+      "1.2.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "10-supervised-learning/09-algorithm-selection-guide/figures/10.9.png",
+      "example_id": "supervised-10.9",
+      "fixture_id": "supervised-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-10-9",
+      "anchor": "quiz-10-9",
+      "solution_path": "10-supervised-learning/09-algorithm-selection-guide/solutions/10.9.md",
+      "retry_path": "10-supervised-learning/09-algorithm-selection-guide/practice/10.9.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "10-supervised-learning/runs.json",
+    "review_evidence": "10-supervised-learning/review.md"
+  }
+]

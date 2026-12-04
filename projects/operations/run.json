@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "source_sha256": "2ea8b64fffd1adf82af663dd246467a3ec83682fa80c122bd61e29909ec7e873",
+  "schema_equivalence": {
+    "review": false,
+    "model_version": "approved-1",
+    "canonical_metres": 1.0
+  },
+  "recovery_version": "approved-1",
+  "ledger": [
+    {
+      "id": "P0",
+      "status": "scored",
+      "result": {
+        "review": false,
+        "model_version": "approved-1",
+        "canonical_metres": 0.0
+      }
+    },
+    {
+      "id": "P1",
+      "status": "scored",
+      "result": {
+        "review": false,
+        "model_version": "approved-1",
+        "canonical_metres": 1.0
+      }
+    },
+    {
+      "id": "P2",
+      "status": "scored",
+      "result": {
+        "review": true,
+        "model_version": "approved-1",
+        "canonical_metres": 2.0
+      }
+    },
+    {
+      "id": "P3",
+      "status": "scored",
+      "result": {
+        "review": true,
+        "model_version": "approved-1",
+        "canonical_metres": 3.0
+      }
+    },
+    {
+      "id": "P4",
+      "status": "scored",
+      "result": {
+        "review": true,
+        "model_version": "approved-1",
+        "canonical_metres": 4.0
+      }
+    },
+    {
+      "id": "P5",
+      "status": "scored",
+      "result": {
+        "review": true,
+        "model_version": "approved-1",
+        "canonical_metres": 5.0
+      }
+    },
+    {
+      "id": "R0",
+      "status": "rejected",
+      "result": {
+        "reason": "length must be a finite nonnegative number"
+      }
+    },
+    {
+      "id": "R1",
+      "status": "rejected",
+      "result": {
+        "reason": "unknown length schema; restore metres-v1 adapter"
+      }
+    }
+  ],
+  "first_report": {
+    "as_of": "2026-01-11",
+    "predictions": 6,
+    "labelled": 4,
+    "pending": [
+      "P4",
+      "P5"
+    ],
+    "coverage": 0.6666666666666666,
+    "errors": 0,
+    "observed_error_rate": 0.0,
+    "audit": [
+      {
+        "id": "P0",
+        "reason": "duplicate"
+      },
+      {
+        "id": "missing",
+        "reason": "unmatched"
+      },
+      {
+        "id": "P4",
+        "reason": "not_yet_available"
+      }
+    ]
+  },
+  "second_report": {
+    "as_of": "2026-01-12",
+    "predictions": 6,
+    "labelled": 5,
+    "pending": [
+      "P5"
+    ],
+    "coverage": 0.8333333333333334,
+    "errors": 1,
+    "observed_error_rate": 0.2,
+    "audit": [
+      {
+        "id": "P0",
+        "reason": "duplicate"
+      },
+      {
+        "id": "missing",
+        "reason": "unmatched"
+      }
+    ]
+  },
+  "timing": {
+    "calls": 1000,
+    "elapsed_seconds": 0.0005154999998921994,
+    "scope": "in-process, single thread, local machine"
+  },
+  "checks": [
+    "schema_equivalence",
+    "unknown_schema_rejected",
+    "missing_field_rejected",
+    "adapter_recovery",
+    "committed_partial_run",
+    "persistent_reopen",
+    "idempotent_replay",
+    "conflicting_replay_rejected",
+    "six_predictions_two_rejects",
+    "duplicate_label",
+    "unmatched_label",
+    "late_label",
+    "version_rollback"
+  ]
+}

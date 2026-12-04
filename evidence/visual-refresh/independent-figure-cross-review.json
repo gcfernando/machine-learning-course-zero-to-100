@@ -1,0 +1,20 @@
+{
+  "role": "Python Expert independent cross-review",
+  "units": [
+    {
+      "id": "7.4.1.3",
+      "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.3.png",
+      "image_sha256": "410bf9697baa80aa433b13753a8f619886f33949cd2e0c081eb5c51de09adc5b",
+      "judgment": "Opened the actual full-size current PNG after repair. Positive0.129 and negative-0.01 extend from the explicit0 reference in opposite directions; labels no longer intersect bars; displayed-.05.. .15 scale/rounded score units are clear.",
+      "status": "passed within stated worked-case scope"
+    },
+    {
+      "id": "33.1.st01",
+      "image": "33-math-bridge/01-arithmetic/change.png",
+      "image_sha256": "593de516d12a52557269e89ebd7ca5ad03612c7b0e964c16bb894c0ea34225fa",
+      "judgment": "Opened actual full-size current PNG after repair. All five signed ticks are equally spaced and correctly ordered; lost-two/no-change/gained-two callouts correspond to-2,0,+2. The diagram again teaches a coordinate number line.",
+      "status": "passed within stated worked-case scope"
+    }
+  ],
+  "limits": "Two specifically found/repaired raster issues viewed directly; this receipt makes no claim to independent visual inspection of all538 figures."
+}

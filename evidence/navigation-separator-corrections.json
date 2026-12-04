@@ -1,0 +1,17 @@
+{
+  "method": "Replace only the identified mojibake navigation separator outside code; preserve link labels, targets and surrounding bytes.",
+  "files": {
+    "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/03-visualization-libraries.md": {
+      "replacements": [
+        {
+          "before": "[Home](../../README.md) Ã‚· [Chapter](../README.md) Ã‚· [Topic](README.md)\r\n",
+          "after": "[Home](../../README.md) · [Chapter](../README.md) · [Topic](README.md)\r\n"
+        },
+        {
+          "before": "[Worked answer](solutions/1-2-3.md) Ã‚· [Fresh retry](practice/1-2-3.md)\r\n",
+          "after": "[Worked answer](solutions/1-2-3.md) · [Fresh retry](practice/1-2-3.md)\r\n"
+        }
+      ]
+    }
+  }
+}

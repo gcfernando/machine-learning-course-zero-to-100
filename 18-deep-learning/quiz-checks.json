@@ -1,0 +1,7 @@
+{
+  "forward_and_activations": "passed",
+  "autograd_and_loss_interfaces": "passed",
+  "normalization_dropout_accumulation": "passed",
+  "convolution_recurrence_attention": "passed",
+  "representation_graph_transfer": "passed"
+}

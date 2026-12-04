@@ -1,0 +1,61 @@
+{
+  "environment": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "seed": 7,
+  "source": "original synthetic tones-v1",
+  "sample_rate": 2000,
+  "seconds": 1,
+  "representations": {
+    "stft": [
+      101,
+      19
+    ],
+    "log_mel": [
+      8,
+      19
+    ],
+    "mfcc": [
+      4,
+      19
+    ]
+  },
+  "split": {
+    "train_groups": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "final_groups": [
+      4,
+      5
+    ],
+    "train_rows": 8,
+    "final_rows": 4
+  },
+  "clean": {
+    "correct": 4,
+    "total": 4,
+    "predictions": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "noisy": {
+    "std": 0.5,
+    "correct": 4,
+    "total": 4,
+    "predictions": [
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "resampled": {
+    "rate": 1000,
+    "samples": 1000,
+    "peak": 200.0
+  }
+}

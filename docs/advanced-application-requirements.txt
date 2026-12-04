@@ -1,0 +1,10 @@
+# Direct CPU lab dependencies. Tested on Windows and Ubuntu x86_64, Python 3.12.
+# Install platform wheels in a separate advanced-applications virtual environment.
+# The observed Windows transitive environment is advanced-application-windows-lock.txt.
+numpy==2.2.3
+scipy==1.15.1
+scikit-learn==1.6.1
+onnx==1.17.0
+onnxruntime==1.20.1
+skl2onnx==1.18.0
+pocketsphinx==5.0.4

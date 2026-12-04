@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "curriculum_version",
+    "brief_version",
+    "release_status",
+    "nodes",
+    "sha256",
+    "smoke_outputs"
+  ],
+  "properties": {
+    "curriculum_version": {
+      "const": "3.1"
+    },
+    "brief_version": {
+      "const": "3.2"
+    },
+    "release_status": {
+      "enum": [
+        "pending",
+        "passed"
+      ]
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "parent",
+          "role",
+          "path",
+          "delivery"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[0-9]+(\\.(st)?[0-9]+)*$"
+          },
+          "role": {
+            "enum": [
+              "chapter",
+              "topic",
+              "section",
+              "subtopic",
+              "subsection"
+            ]
+          },
+          "parent": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "path": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "delivery": {
+            "enum": [
+              "draft",
+              "pending",
+              "verified"
+            ]
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "role": {
+                  "enum": [
+                    "topic",
+                    "section",
+                    "subtopic",
+                    "subsection"
+                  ]
+                },
+                "path": {
+                  "type": "string"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "quiz",
+                "pair",
+                "anchor",
+                "objective"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "sha256": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "smoke_outputs": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  }
+}

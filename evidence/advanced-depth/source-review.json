@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "advanced depth agent",
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/1.6/modules/linear_model.html",
+      "consulted": "Lasso/Ridge/ElasticNet objective definitions",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://scikit-learn.org/1.6/modules/grid_search.html",
+      "consulted": "Grid, randomized and successive-halving search; nested evaluation",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://arxiv.org/html/1711.05101v3",
+      "consulted": "Section 2 coupled versus decoupled weight decay",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://arxiv.org/html/1603.06560v4",
+      "consulted": "Algorithm 1 Hyperband bracket counts and resource assignment",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://arxiv.org/html/1711.09846v2",
+      "consulted": "Exploit/explore process and weight/hyperparameter copying",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://arxiv.org/html/1808.05377v3",
+      "consulted": "Search space, strategy and performance-estimation distinctions",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://hmmlearn.readthedocs.io/en/stable/tutorial.html",
+      "consulted": "HMM initial, transition, emission and inference tasks",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://arxiv.org/html/1011.4088v1",
+      "consulted": "Conditional path normalization and partition function",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://arxiv.org/html/1505.05770v6",
+      "consulted": "Section 3.1 change of variables, equation 5",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://arxiv.org/html/2210.02747v2",
+      "consulted": "Conditional paths, vector fields and flow-matching objectives",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.11239",
+      "consulted": "Abstract and linked method context for denoising objectives",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://arxiv.org/html/1406.2661v1",
+      "consulted": "Discriminator objective and non-saturating generator direction",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/blob/v2.6.0/torch/nn/modules/dropout.py",
+      "consulted": "Dropout class docstring; training scaling and evaluation identity",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/blob/v2.6.0/torch/nn/modules/loss.py",
+      "consulted": "Pinned CrossEntropyLoss smoothing docstring also read locally in neural-build-deps/torch/nn/modules/loss.py",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    },
+    {
+      "url": "https://github.com/mitre/advmlthreatmatrix/blob/master/pages/adversarial-ml-101.md",
+      "consulted": "Inference-time attack categories; terminology repair",
+      "scope": "Selected relevant documentation/method passages; no claim of full-paper replication"
+    }
+  ],
+  "failed_routes": [
+    "https://pytorch.org/docs/2.6/generated/torch.nn.Dropout.html",
+    "https://pytorch.org/docs/2.6/generated/torch.nn.CrossEntropyLoss.html"
+  ],
+  "fallback": "Pinned official PyTorch v2.6.0 source and installed docstrings"
+}

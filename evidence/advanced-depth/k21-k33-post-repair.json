@@ -1,0 +1,1706 @@
+{
+  "original_mismatches": 141,
+  "resolutions": {
+    "bounded worked alternative established": 50,
+    "no adequate replacement established in this review": 91
+  },
+  "inventory_rows_updated": 85,
+  "records": [
+    {
+      "group": "K21",
+      "requirement": "Elastic Net.",
+      "original_target": "../14-model-training-and-optimization/03-regularization-techniques/01-compare-coupled-and-decoupled-adaptive-decay.md#compare-coupled-and-decoupled-adaptive-decay",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#penalties",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K21",
+      "requirement": "Successive halving.",
+      "original_target": "../14-model-training-and-optimization/04-hyperparameter-optimization/01-choose-a-candidate-under-a-fixed-metric.md#choose-a-candidate-under-a-fixed-metric",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#halving",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K21",
+      "requirement": "Hyperband.",
+      "original_target": "../14-model-training-and-optimization/04-hyperparameter-optimization/01-choose-a-candidate-under-a-fixed-metric.md#choose-a-candidate-under-a-fixed-metric",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#halving",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K21",
+      "requirement": "Population-based training.",
+      "original_target": "../14-model-training-and-optimization/04-hyperparameter-optimization/03-audit-an-automated-selection-result.md#audit-an-automated-selection-result",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#population",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K21",
+      "requirement": "Multi-fidelity optimization.",
+      "original_target": "../14-model-training-and-optimization/04-hyperparameter-optimization/03-audit-an-automated-selection-result.md#audit-an-automated-selection-result",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#halving",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K22",
+      "requirement": "Accuracy.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "Balanced accuracy.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "Specificity.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "F-scores.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "ROC-AUC.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/02-threshold-independent-metrics.md#threshold-independent-metrics",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "MCC.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "Cohen's kappa.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md#confusion-matrix-based-metrics",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "Log loss.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/03-probability-calibration.md#probability-calibration",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "Brier score.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/03-probability-calibration.md#probability-calibration",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "MSE.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/02-regression-metrics/01-check-regression-metric-edge-cases.md#check-regression-metric-edge-cases",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "RMSE.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/02-regression-metrics/01-check-regression-metric-edge-cases.md#check-regression-metric-edge-cases",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "Adjusted R².",
+      "original_target": "../15-model-evaluation-selection-and-comparison/02-regression-metrics/01-check-regression-metric-edge-cases.md#check-regression-metric-edge-cases",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "Residual analysis.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/05-error-analysis/README.md#error-analysis",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md",
+      "rationale": "Explicit binary/single-output metric formulas, declared undefined-value conventions, changed-input and cross-implementation checks; independent human interpretation remains separate."
+    },
+    {
+      "group": "K22",
+      "requirement": "Confidence intervals.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/02-statistical-comparison.md#statistical-comparison",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "03-probability-and-statistics/03-inferential-statistics/04-sampling-distributions-intervals-and-resampling.md",
+      "rationale": "Enumerates repeated-sample interval coverage and tests a new interval radius. This is a bounded confidence-procedure interpretation, with no claimed 95-percent guarantee."
+    },
+    {
+      "group": "K22",
+      "requirement": "Stress testing.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/07-robustness-and-reliability-testing/README.md#robustness-and-reliability-testing",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K23",
+      "requirement": "Hidden Markov Models.",
+      "original_target": "../20-natural-language-processing-nlp/03-classical-methods/README.md#build-a-classical-text-baseline-before-adding-scale",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#hmm",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K23",
+      "requirement": "Conditional Random Fields.",
+      "original_target": "../20-natural-language-processing-nlp/03-classical-methods/README.md#build-a-classical-text-baseline-before-adding-scale",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#crf",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K23",
+      "requirement": "Monte Carlo methods.",
+      "original_target": "../03-probability-and-statistics/04-bayesian-statistics/README.md#update-an-uncertain-success-rate",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "03-probability-and-statistics/labs/README.md#inspect-a-bayesian-sampler",
+      "rationale": "Metropolis sampling of an explicit Beta(4,2) target checks two initial chains against its analytic mean. The changed step-size task diagnoses high acceptance with poor exploration."
+    },
+    {
+      "group": "K23",
+      "requirement": "Variational inference.",
+      "original_target": "../34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/02-model-based-approaches.md#model-based-approaches",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/foundation-depth-workshop.md#foundation-variational",
+      "rationale": "Fits a mean-field Gaussian by optimizing its exact KL objective. Independent changed-correlation checks compare fitted variances with 1-rho squared."
+    },
+    {
+      "group": "K23",
+      "requirement": "Bayesian neural networks.",
+      "original_target": "../34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/02-model-based-approaches.md#model-based-approaches",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K23",
+      "requirement": "Uncertainty calibration.",
+      "original_target": "../15-model-evaluation-selection-and-comparison/01-classification-metrics/03-probability-calibration.md#probability-calibration",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K24",
+      "requirement": "Accumulated local effects.",
+      "original_target": "../16-interpretability-and-explainable-ai-xai/03-global-methods/README.md#ask-what-a-global-perturbation-changes",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K25",
+      "requirement": "Federated learning privacy considerations.",
+      "original_target": "../17-responsible-ai-fairness-privacy-and-security/03-privacy/README.md#state-the-privacy-mechanism-and-threat-model",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "17-responsible-ai-fairness-privacy-and-security/federated-privacy.md",
+      "rationale": "Actual clipped client gradients, Laplace sensitivity and sequential composition accountant; task changes budget and distinguishes public replay noise from private randomness."
+    },
+    {
+      "group": "K26",
+      "requirement": "Residual connections.",
+      "original_target": "../18-deep-learning/04-convolutional-neural-networks-cnns/README.md#slide-one-shared-filter-across-a-signal",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K26",
+      "requirement": "GPU acceleration.",
+      "original_target": "../18-deep-learning/03-training-deep-networks/04-accumulate-the-same-gradient-under-a-declared-reduction.md#accumulate-the-same-gradient-under-a-declared-reduction",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K26",
+      "requirement": "Mixed-precision training.",
+      "original_target": "../18-deep-learning/03-training-deep-networks/04-accumulate-the-same-gradient-under-a-declared-reduction.md#accumulate-the-same-gradient-under-a-declared-reduction",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K26",
+      "requirement": "LSTM.",
+      "original_target": "../18-deep-learning/05-sequence-models/01-inspect-a-gated-recurrent-unit-s-shape.md#inspect-a-gated-recurrent-units-shape",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K26",
+      "requirement": "Vision Transformers.",
+      "original_target": "../21-computer-vision-cv/03-vision-tasks/01-classify-a-small-image-before-scaling-architectures.md#classify-a-small-image-before-scaling-architectures",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K26",
+      "requirement": "State-space models.",
+      "original_target": "../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md#update-a-hidden-level-with-a-kalman-filter",
+      "rationale": "A scalar latent state is predicted and filtered under explicit process and measurement noise. Changed readings/noise and an independent precision-form check passed."
+    },
+    {
+      "group": "K26",
+      "requirement": "Mixture-of-Experts architectures.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md#architecture-and-pre-training",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K26",
+      "requirement": "Knowledge distillation.",
+      "original_target": "../18-deep-learning/08-transfer-learning-and-fine-tuning/README.md#freeze-a-feature-extractor-deliberately",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/operations-design-workshop.md#reduce-a-teacher-prune-a-weight-and-compile-a-callable",
+      "rationale": "Fits a two-parameter regression student to a declared teacher function and checks fresh outputs. This is a bounded regression distillation operation, with no native large-model distillation claim."
+    },
+    {
+      "group": "K26",
+      "requirement": "Quantization-aware training.",
+      "original_target": "../27-model-deployment-and-serving/05-model-optimization-for-inference/README.md#model-optimization-for-inference",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K26",
+      "requirement": "Efficient architectures.",
+      "original_target": "../27-model-deployment-and-serving/05-model-optimization-for-inference/README.md#model-optimization-for-inference",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K26",
+      "requirement": "Scaling laws.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md#architecture-and-pre-training",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K27",
+      "requirement": "Stationarity.",
+      "original_target": "../19-time-series-analysis-and-forecasting/01-time-series-fundamentals/README.md#time-series-fundamentals",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md",
+      "rationale": "The companion computes a trend/seasonal decomposition, explicit lag-two ACF and OLS PACF, and level/trend/seasonal updates. Changed-input and independent residualization/boundary checks passed. Each original method gap is kept in the original review."
+    },
+    {
+      "group": "K27",
+      "requirement": "Autocorrelation.",
+      "original_target": "../19-time-series-analysis-and-forecasting/01-time-series-fundamentals/README.md#time-series-fundamentals",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md",
+      "rationale": "The companion computes a trend/seasonal decomposition, explicit lag-two ACF and OLS PACF, and level/trend/seasonal updates. Changed-input and independent residualization/boundary checks passed. Each original method gap is kept in the original review."
+    },
+    {
+      "group": "K27",
+      "requirement": "Partial autocorrelation.",
+      "original_target": "../19-time-series-analysis-and-forecasting/01-time-series-fundamentals/README.md#time-series-fundamentals",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md",
+      "rationale": "The companion computes a trend/seasonal decomposition, explicit lag-two ACF and OLS PACF, and level/trend/seasonal updates. Changed-input and independent residualization/boundary checks passed. Each original method gap is kept in the original review."
+    },
+    {
+      "group": "K27",
+      "requirement": "Decomposition.",
+      "original_target": "../19-time-series-analysis-and-forecasting/01-time-series-fundamentals/README.md#time-series-fundamentals",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md",
+      "rationale": "The companion computes a trend/seasonal decomposition, explicit lag-two ACF and OLS PACF, and level/trend/seasonal updates. Changed-input and independent residualization/boundary checks passed. Each original method gap is kept in the original review."
+    },
+    {
+      "group": "K27",
+      "requirement": "Smoothing.",
+      "original_target": "../19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md#statistical-forecasting-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md",
+      "rationale": "The companion computes a trend/seasonal decomposition, explicit lag-two ACF and OLS PACF, and level/trend/seasonal updates. Changed-input and independent residualization/boundary checks passed. Each original method gap is kept in the original review."
+    },
+    {
+      "group": "K27",
+      "requirement": "Exponential smoothing.",
+      "original_target": "../19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md#statistical-forecasting-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md",
+      "rationale": "The companion computes a trend/seasonal decomposition, explicit lag-two ACF and OLS PACF, and level/trend/seasonal updates. Changed-input and independent residualization/boundary checks passed. Each original method gap is kept in the original review."
+    },
+    {
+      "group": "K27",
+      "requirement": "Holt–Winters.",
+      "original_target": "../19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md#statistical-forecasting-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md",
+      "rationale": "The companion computes a trend/seasonal decomposition, explicit lag-two ACF and OLS PACF, and level/trend/seasonal updates. Changed-input and independent residualization/boundary checks passed. Each original method gap is kept in the original review."
+    },
+    {
+      "group": "K27",
+      "requirement": "ARIMA.",
+      "original_target": "../19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md#statistical-forecasting-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md",
+      "rationale": "The supplied ARIMA/SARIMAX special case, scalar Kalman model or fitted VAR is checked with changed inputs; family-wide method mastery is outside this evidence."
+    },
+    {
+      "group": "K27",
+      "requirement": "ARIMAX.",
+      "original_target": "../19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md#statistical-forecasting-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md#predict-with-arimax-errors",
+      "rationale": "Fits regression after an AR(1) transformation and forecasts known exogenous scenarios. An independent coefficient-two synthetic case passed."
+    },
+    {
+      "group": "K27",
+      "requirement": "SARIMAX.",
+      "original_target": "../19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md#statistical-forecasting-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md",
+      "rationale": "The supplied ARIMA/SARIMAX special case, scalar Kalman model or fitted VAR is checked with changed inputs; family-wide method mastery is outside this evidence."
+    },
+    {
+      "group": "K27",
+      "requirement": "State-space models.",
+      "original_target": "../19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md#statistical-forecasting-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md",
+      "rationale": "The supplied ARIMA/SARIMAX special case, scalar Kalman model or fitted VAR is checked with changed inputs; family-wide method mastery is outside this evidence."
+    },
+    {
+      "group": "K27",
+      "requirement": "Kalman filters.",
+      "original_target": "../19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md#statistical-forecasting-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md",
+      "rationale": "The supplied ARIMA/SARIMAX special case, scalar Kalman model or fitted VAR is checked with changed inputs; family-wide method mastery is outside this evidence."
+    },
+    {
+      "group": "K27",
+      "requirement": "Vector autoregression.",
+      "original_target": "../19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md#statistical-forecasting-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md",
+      "rationale": "The supplied ARIMA/SARIMAX special case, scalar Kalman model or fitted VAR is checked with changed inputs; family-wide method mastery is outside this evidence."
+    },
+    {
+      "group": "K27",
+      "requirement": "Recurrent forecasting.",
+      "original_target": "../19-time-series-analysis-and-forecasting/04-deep-learning-for-time-series/README.md#deep-learning-for-time-series",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K27",
+      "requirement": "Transformer-based forecasting.",
+      "original_target": "../19-time-series-analysis-and-forecasting/04-deep-learning-for-time-series/README.md#deep-learning-for-time-series",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K27",
+      "requirement": "Time series foundation models.",
+      "original_target": "../19-time-series-analysis-and-forecasting/04-deep-learning-for-time-series/README.md#deep-learning-for-time-series",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K27",
+      "requirement": "Hierarchical forecasting.",
+      "original_target": "../19-time-series-analysis-and-forecasting/06-time-series-anomaly-detection-and-other-tasks/README.md#time-series-anomaly-detection-and-other-tasks",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K27",
+      "requirement": "Multivariate forecasting.",
+      "original_target": "../19-time-series-analysis-and-forecasting/06-time-series-anomaly-detection-and-other-tasks/README.md#time-series-anomaly-detection-and-other-tasks",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md",
+      "rationale": "The supplied ARIMA/SARIMAX special case, scalar Kalman model or fitted VAR is checked with changed inputs; family-wide method mastery is outside this evidence."
+    },
+    {
+      "group": "K27",
+      "requirement": "Time series classification.",
+      "original_target": "../19-time-series-analysis-and-forecasting/06-time-series-anomaly-detection-and-other-tasks/README.md#time-series-anomaly-detection-and-other-tasks",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Partially Observable Markov Decision Processes.",
+      "original_target": "../24-reinforcement-learning/02-mathematical-framework/README.md#mathematical-framework",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Policy iteration.",
+      "original_target": "../24-reinforcement-learning/03-dynamic-programming-known-model/README.md#dynamic-programming-known-model",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Temporal-difference learning.",
+      "original_target": "../24-reinforcement-learning/04-model-free-methods/README.md#model-free-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "24-reinforcement-learning/04-model-free-methods/01-value-based-methods.md",
+      "rationale": "The displayed Q-learning update bootstraps from a successor value and applies a learning rate. It supplies a bounded TD-update special case; the former destination only averaged complete returns."
+    },
+    {
+      "group": "K32",
+      "requirement": "SARSA.",
+      "original_target": "../24-reinforcement-learning/04-model-free-methods/01-value-based-methods.md#value-based-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Deep Q-Networks.",
+      "original_target": "../24-reinforcement-learning/04-model-free-methods/01-value-based-methods.md#value-based-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "PPO.",
+      "original_target": "../24-reinforcement-learning/04-model-free-methods/03-actor-critic-methods.md#actorcritic-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "SAC.",
+      "original_target": "../24-reinforcement-learning/04-model-free-methods/03-actor-critic-methods.md#actorcritic-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "TD3.",
+      "original_target": "../24-reinforcement-learning/04-model-free-methods/03-actor-critic-methods.md#actorcritic-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Monte Carlo Tree Search.",
+      "original_target": "../24-reinforcement-learning/05-model-based-methods/README.md#model-based-methods",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Imitation learning.",
+      "original_target": "../24-reinforcement-learning/06-advanced-topics-optional/README.md#advanced-topics-optional",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Inverse reinforcement learning.",
+      "original_target": "../24-reinforcement-learning/06-advanced-topics-optional/README.md#advanced-topics-optional",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Multi-agent reinforcement learning.",
+      "original_target": "../24-reinforcement-learning/06-advanced-topics-optional/README.md#advanced-topics-optional",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Reward modeling.",
+      "original_target": "../24-reinforcement-learning/06-advanced-topics-optional/README.md#advanced-topics-optional",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Safe reinforcement learning.",
+      "original_target": "../24-reinforcement-learning/06-advanced-topics-optional/README.md#advanced-topics-optional",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K32",
+      "requirement": "Sim-to-real transfer.",
+      "original_target": "../24-reinforcement-learning/07-applications-and-tools/README.md#applications-and-tools",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Normalizing flows.",
+      "original_target": "../23-generative-ai-and-foundation-models/06-other-generative-model-families/README.md#other-generative-model-families",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#normalizing-flow",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K33",
+      "requirement": "Score-based generative models.",
+      "original_target": "../23-generative-ai-and-foundation-models/06-other-generative-model-families/README.md#other-generative-model-families",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#flow-score",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K33",
+      "requirement": "Flow matching.",
+      "original_target": "../23-generative-ai-and-foundation-models/06-other-generative-model-families/README.md#other-generative-model-families",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#flow-score",
+      "rationale": "The exact worked operation and changed-input task are checked; original full-family implementations and independent human learning outcomes are outside this evidence."
+    },
+    {
+      "group": "K33",
+      "requirement": "Conditional generation.",
+      "original_target": "../23-generative-ai-and-foundation-models/01-generative-modeling-foundations/README.md#generative-modeling-foundations",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Token embeddings.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md#architecture-and-pre-training",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Positional representations.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md#architecture-and-pre-training",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Multi-head attention.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md#architecture-and-pre-training",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Transformer blocks.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md#architecture-and-pre-training",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Pretraining objectives.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md#architecture-and-pre-training",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Training data preparation.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md#architecture-and-pre-training",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Scaling laws.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md#architecture-and-pre-training",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Instruction tuning.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/02-post-training-and-alignment.md#post-training-and-alignment",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Supervised fine-tuning.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/02-post-training-and-alignment.md#post-training-and-alignment",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Reinforcement Learning from Human Feedback.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/02-post-training-and-alignment.md#post-training-and-alignment",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Reinforcement Learning from AI Feedback.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/02-post-training-and-alignment.md#post-training-and-alignment",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Direct Preference Optimization.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/02-post-training-and-alignment.md#post-training-and-alignment",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Reasoning-oriented training approaches.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/02-post-training-and-alignment.md#post-training-and-alignment",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Top-k sampling.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/03-inference-and-decoding.md#inference-and-decoding",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Top-p sampling.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/03-inference-and-decoding.md#inference-and-decoding",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "KV caching.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/03-inference-and-decoding.md#inference-and-decoding",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Efficient attention.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/03-inference-and-decoding.md#inference-and-decoding",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Inference-time computation.",
+      "original_target": "../23-generative-ai-and-foundation-models/02-large-language-models-llms/03-inference-and-decoding.md#inference-and-decoding",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Full fine-tuning.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/02-fine-tuning.md#fine-tuning",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Adapters.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/02-fine-tuning.md#fine-tuning",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "QLoRA.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/02-fine-tuning.md#fine-tuning",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Distillation.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/02-fine-tuning.md#fine-tuning",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/operations-design-workshop.md#reduce-a-teacher-prune-a-weight-and-compile-a-callable",
+      "rationale": "Actual fitting of a compressed linear student to teacher outputs, with equality on held-out inputs and a changed-function review."
+    },
+    {
+      "group": "K33",
+      "requirement": "Quantization.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/02-fine-tuning.md#fine-tuning",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "21-computer-vision-cv/06-deployment/README.md",
+      "rationale": "A scale/zero-point map quantizes and dequantizes values with a declared error bound. This is an affine quantization bridge, with no claim of quantizing an entire language model."
+    },
+    {
+      "group": "K33",
+      "requirement": "Model selection.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/02-fine-tuning.md#fine-tuning",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/advanced-depth-workshop.md#search-spaces",
+      "rationale": "Runs a declared candidate grid, budget filter, development selection and logged reproducible configuration, preserving final-test boundaries."
+    },
+    {
+      "group": "K33",
+      "requirement": "Fine-tuning evaluation.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/02-fine-tuning.md#fine-tuning",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Document ingestion.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/03-retrieval-augmented-generation-rag.md#retrieval-augmented-generation-rag",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Document parsing.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/03-retrieval-augmented-generation-rag.md#retrieval-augmented-generation-rag",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Chunking.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/03-retrieval-augmented-generation-rag.md#retrieval-augmented-generation-rag",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Metadata.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/03-retrieval-augmented-generation-rag.md#retrieval-augmented-generation-rag",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Embedding models.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/03-retrieval-augmented-generation-rag.md#retrieval-augmented-generation-rag",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Hybrid retrieval.",
+      "original_target": "../36-search-and-information-retrieval/02-dense-and-hybrid-retrieval/01-compare-candidate-generation-and-re-ranking.md#compare-candidate-generation-and-re-ranking",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Context construction.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/03-retrieval-augmented-generation-rag.md#retrieval-augmented-generation-rag",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Query transformation.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/03-retrieval-augmented-generation-rag.md#retrieval-augmented-generation-rag",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Advanced retrieval architectures.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/03-retrieval-augmented-generation-rag.md#retrieval-augmented-generation-rag",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Planning and execution.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/04-agents-and-tool-use.md#agents-and-tool-use",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Workflow-based systems.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/04-agents-and-tool-use.md#agents-and-tool-use",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Agentic architectures.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/04-agents-and-tool-use.md#agents-and-tool-use",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Memory management.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/04-agents-and-tool-use.md#agents-and-tool-use",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Context management.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/04-agents-and-tool-use.md#agents-and-tool-use",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Human-in-the-loop workflows.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/04-agents-and-tool-use.md#agents-and-tool-use",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Multi-agent systems.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/04-agents-and-tool-use.md#agents-and-tool-use",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Reliability.",
+      "original_target": "../23-generative-ai-and-foundation-models/03-adapting-foundation-models/05-verify-grounded-answers-and-tool-trajectories.md#verify-grounded-answers-and-tool-trajectories",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "27-model-deployment-and-serving/transport-contract.md",
+      "rationale": "Actual transport boundary checks reject invalid/unauthorized input and exercise deadlines/recovery. The bounded service contract is explicit."
+    },
+    {
+      "group": "K33",
+      "requirement": "Observability.",
+      "original_target": "../23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Sandboxing.",
+      "original_target": "../23-generative-ai-and-foundation-models/08-risks-and-responsible-use/README.md#risks-and-responsible-use",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Vision-language models.",
+      "original_target": "../23-generative-ai-and-foundation-models/04-multimodal-foundation-models/README.md#multimodal-foundation-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Audio-language models.",
+      "original_target": "../23-generative-ai-and-foundation-models/04-multimodal-foundation-models/README.md#multimodal-foundation-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Image generation.",
+      "original_target": "../23-generative-ai-and-foundation-models/06-other-generative-model-families/README.md#other-generative-model-families",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Audio generation.",
+      "original_target": "../23-generative-ai-and-foundation-models/04-multimodal-foundation-models/README.md#multimodal-foundation-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Video generation.",
+      "original_target": "../23-generative-ai-and-foundation-models/04-multimodal-foundation-models/README.md#multimodal-foundation-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Multimodal embeddings.",
+      "original_target": "../23-generative-ai-and-foundation-models/04-multimodal-foundation-models/README.md#multimodal-foundation-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Cross-modal retrieval.",
+      "original_target": "../23-generative-ai-and-foundation-models/04-multimodal-foundation-models/README.md#multimodal-foundation-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Multimodal evaluation.",
+      "original_target": "../23-generative-ai-and-foundation-models/04-multimodal-foundation-models/README.md#multimodal-foundation-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Model serving.",
+      "original_target": "../23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "27-model-deployment-and-serving/transport-contract.md",
+      "rationale": "Actual local FastAPI and gRPC calls exercise validated inputs, model responses and failure recovery under the documented local contract."
+    },
+    {
+      "group": "K33",
+      "requirement": "Prompt versioning.",
+      "original_target": "../23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Evaluation datasets.",
+      "original_target": "../23-generative-ai-and-foundation-models/05-evaluating-generative-models/README.md#evaluating-generative-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Automated evaluation.",
+      "original_target": "../23-generative-ai-and-foundation-models/05-evaluating-generative-models/README.md#evaluating-generative-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Human evaluation.",
+      "original_target": "../23-generative-ai-and-foundation-models/05-evaluating-generative-models/README.md#evaluating-generative-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "LLM-as-a-judge limitations.",
+      "original_target": "../23-generative-ai-and-foundation-models/05-evaluating-generative-models/README.md#evaluating-generative-models",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Red teaming.",
+      "original_target": "../23-generative-ai-and-foundation-models/08-risks-and-responsible-use/README.md#risks-and-responsible-use",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Monitoring.",
+      "original_target": "../23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Cost optimization.",
+      "original_target": "../23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Latency optimization.",
+      "original_target": "../23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    },
+    {
+      "group": "K33",
+      "requirement": "Batching.",
+      "original_target": "../23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "bounded worked alternative established",
+      "target": "docs/operations-design-workshop.md#batch-stream-and-invoke-a-short-lived-handler",
+      "rationale": "Groups explicit arrivals under size and wait limits and tests a changed batch size. The text identifies timeout-event and platform limits."
+    },
+    {
+      "group": "K33",
+      "requirement": "Model routing.",
+      "original_target": "../23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/README.md#llm-engineering-and-operations-llmops",
+      "original_disposition": "mismatch at the original destination",
+      "resolution": "no adequate replacement established in this review",
+      "target": null,
+      "rationale": "The inspected original operation and task do not teach this objective. A search of existing learner material did not establish a substantially adequate alternative with its own worked task and source support; keep content production/source review open."
+    }
+  ],
+  "inventory_changes": [
+    {
+      "group": "K21",
+      "requirement": "L1 regularization.",
+      "target": "docs/advanced-depth-workshop.md#penalties"
+    },
+    {
+      "group": "K21",
+      "requirement": "L2 regularization.",
+      "target": "docs/advanced-depth-workshop.md#penalties"
+    },
+    {
+      "group": "K21",
+      "requirement": "Elastic Net.",
+      "target": "docs/advanced-depth-workshop.md#penalties"
+    },
+    {
+      "group": "K21",
+      "requirement": "Weight decay.",
+      "target": "docs/advanced-depth-workshop.md#penalties"
+    },
+    {
+      "group": "K21",
+      "requirement": "Early stopping.",
+      "target": "docs/advanced-depth-workshop.md#training-changes"
+    },
+    {
+      "group": "K21",
+      "requirement": "Dropout.",
+      "target": "docs/advanced-depth-workshop.md#training-changes"
+    },
+    {
+      "group": "K21",
+      "requirement": "Data augmentation.",
+      "target": "docs/advanced-depth-workshop.md#training-changes"
+    },
+    {
+      "group": "K21",
+      "requirement": "Label smoothing.",
+      "target": "docs/advanced-depth-workshop.md#training-changes"
+    },
+    {
+      "group": "K21",
+      "requirement": "Noise injection.",
+      "target": "docs/advanced-depth-workshop.md#training-changes"
+    },
+    {
+      "group": "K21",
+      "requirement": "Model pruning.",
+      "target": "docs/advanced-depth-workshop.md#training-changes"
+    },
+    {
+      "group": "K21",
+      "requirement": "Capacity control.",
+      "target": "docs/advanced-depth-workshop.md#training-changes"
+    },
+    {
+      "group": "K21",
+      "requirement": "Hyperparameter search spaces.",
+      "target": "docs/advanced-depth-workshop.md#search-spaces"
+    },
+    {
+      "group": "K21",
+      "requirement": "Grid search.",
+      "target": "docs/advanced-depth-workshop.md#search-spaces"
+    },
+    {
+      "group": "K21",
+      "requirement": "Random search.",
+      "target": "docs/advanced-depth-workshop.md#search-spaces"
+    },
+    {
+      "group": "K21",
+      "requirement": "Bayesian optimization.",
+      "target": "docs/advanced-depth-workshop.md#bayesian-search"
+    },
+    {
+      "group": "K21",
+      "requirement": "Successive halving.",
+      "target": "docs/advanced-depth-workshop.md#halving"
+    },
+    {
+      "group": "K21",
+      "requirement": "Hyperband.",
+      "target": "docs/advanced-depth-workshop.md#halving"
+    },
+    {
+      "group": "K21",
+      "requirement": "Population-based training.",
+      "target": "docs/advanced-depth-workshop.md#population"
+    },
+    {
+      "group": "K21",
+      "requirement": "Multi-fidelity optimization.",
+      "target": "docs/advanced-depth-workshop.md#halving"
+    },
+    {
+      "group": "K21",
+      "requirement": "Automated Machine Learning.",
+      "target": "docs/advanced-depth-workshop.md#architecture"
+    },
+    {
+      "group": "K21",
+      "requirement": "Neural Architecture Search.",
+      "target": "docs/advanced-depth-workshop.md#architecture"
+    },
+    {
+      "group": "K21",
+      "requirement": "Resource-aware optimization.",
+      "target": "docs/advanced-depth-workshop.md#search-spaces"
+    },
+    {
+      "group": "K21",
+      "requirement": "Reproducible experiment tracking.",
+      "target": "docs/advanced-depth-workshop.md#search-spaces"
+    },
+    {
+      "group": "K21",
+      "requirement": "Validation overfitting.",
+      "target": "docs/advanced-depth-workshop.md#search-spaces"
+    },
+    {
+      "group": "K22",
+      "requirement": "Classification metrics.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Regression metrics.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Confusion matrices.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "ROC curves.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Precision–Recall curves.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Accuracy.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Balanced accuracy.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Precision.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Recall.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Specificity.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "F-scores.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "ROC-AUC.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "PR-AUC.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "MCC.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Cohen's kappa.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Log loss.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Brier score.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "MAE.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "MSE.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "RMSE.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "R².",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Adjusted R².",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Percentage-error metrics.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Residual analysis.",
+      "target": "15-model-evaluation-selection-and-comparison/metric-contract-lab.md"
+    },
+    {
+      "group": "K22",
+      "requirement": "Confidence intervals.",
+      "target": "03-probability-and-statistics/03-inferential-statistics/04-sampling-distributions-intervals-and-resampling.md"
+    },
+    {
+      "group": "K23",
+      "requirement": "Probabilistic graphical models.",
+      "target": "docs/advanced-depth-workshop.md#hmm"
+    },
+    {
+      "group": "K23",
+      "requirement": "Hidden Markov Models.",
+      "target": "docs/advanced-depth-workshop.md#hmm"
+    },
+    {
+      "group": "K23",
+      "requirement": "Conditional Random Fields.",
+      "target": "docs/advanced-depth-workshop.md#crf"
+    },
+    {
+      "group": "K23",
+      "requirement": "Monte Carlo methods.",
+      "target": "03-probability-and-statistics/labs/README.md#inspect-a-bayesian-sampler"
+    },
+    {
+      "group": "K23",
+      "requirement": "Variational inference.",
+      "target": "docs/foundation-depth-workshop.md#foundation-variational"
+    },
+    {
+      "group": "K25",
+      "requirement": "Federated learning privacy considerations.",
+      "target": "17-responsible-ai-fairness-privacy-and-security/federated-privacy.md"
+    },
+    {
+      "group": "K26",
+      "requirement": "Dropout.",
+      "target": "docs/advanced-depth-workshop.md#training-changes"
+    },
+    {
+      "group": "K26",
+      "requirement": "State-space models.",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md#update-a-hidden-level-with-a-kalman-filter"
+    },
+    {
+      "group": "K26",
+      "requirement": "Knowledge distillation.",
+      "target": "docs/operations-design-workshop.md#reduce-a-teacher-prune-a-weight-and-compile-a-callable"
+    },
+    {
+      "group": "K27",
+      "requirement": "Stationarity.",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "Autocorrelation.",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "Partial autocorrelation.",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "Decomposition.",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "Smoothing.",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "Exponential smoothing.",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "Holt–Winters.",
+      "target": "19-time-series-analysis-and-forecasting/series-structure.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "ARIMA.",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "SARIMA.",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "ARIMAX.",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md#predict-with-arimax-errors"
+    },
+    {
+      "group": "K27",
+      "requirement": "SARIMAX.",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "State-space models.",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "Kalman filters.",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "Vector autoregression.",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md"
+    },
+    {
+      "group": "K27",
+      "requirement": "Multivariate forecasting.",
+      "target": "19-time-series-analysis-and-forecasting/forecast-origin-lab.md"
+    },
+    {
+      "group": "K32",
+      "requirement": "Temporal-difference learning.",
+      "target": "24-reinforcement-learning/04-model-free-methods/01-value-based-methods.md"
+    },
+    {
+      "group": "K33",
+      "requirement": "Generative Adversarial Networks.",
+      "target": "docs/advanced-depth-workshop.md#gan"
+    },
+    {
+      "group": "K33",
+      "requirement": "Normalizing flows.",
+      "target": "docs/advanced-depth-workshop.md#normalizing-flow"
+    },
+    {
+      "group": "K33",
+      "requirement": "Diffusion models.",
+      "target": "docs/advanced-depth-workshop.md#flow-score"
+    },
+    {
+      "group": "K33",
+      "requirement": "Score-based generative models.",
+      "target": "docs/advanced-depth-workshop.md#flow-score"
+    },
+    {
+      "group": "K33",
+      "requirement": "Flow matching.",
+      "target": "docs/advanced-depth-workshop.md#flow-score"
+    },
+    {
+      "group": "K33",
+      "requirement": "Distillation.",
+      "target": "docs/operations-design-workshop.md#reduce-a-teacher-prune-a-weight-and-compile-a-callable"
+    },
+    {
+      "group": "K33",
+      "requirement": "Quantization.",
+      "target": "21-computer-vision-cv/06-deployment/README.md"
+    },
+    {
+      "group": "K33",
+      "requirement": "Model selection.",
+      "target": "docs/advanced-depth-workshop.md#search-spaces"
+    },
+    {
+      "group": "K33",
+      "requirement": "Reliability.",
+      "target": "27-model-deployment-and-serving/transport-contract.md"
+    },
+    {
+      "group": "K33",
+      "requirement": "Model serving.",
+      "target": "27-model-deployment-and-serving/transport-contract.md"
+    },
+    {
+      "group": "K33",
+      "requirement": "Batching.",
+      "target": "docs/operations-design-workshop.md#batch-stream-and-invoke-a-short-lived-handler"
+    }
+  ]
+}

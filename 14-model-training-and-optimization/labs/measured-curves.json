@@ -1,0 +1,83 @@
+{
+  "seed": 23,
+  "training_n": 40,
+  "development_n": 30,
+  "alpha": 0.01,
+  "selection_metric": "development MSE",
+  "final_test": "reserved outside this lab",
+  "source_sha256": "292143e345f9609f02db9478022ae104d91e49e3f1795b225a4d1a897e4e639d",
+  "records": [
+    {
+      "degree": 1,
+      "training_n": 5,
+      "training_mse": 0.0066482741959966495,
+      "development_mse": 0.1270040235147925
+    },
+    {
+      "degree": 1,
+      "training_n": 10,
+      "training_mse": 0.012933681445234995,
+      "development_mse": 0.10140181965170895
+    },
+    {
+      "degree": 1,
+      "training_n": 20,
+      "training_mse": 0.06603912430813655,
+      "development_mse": 0.16320033177534937
+    },
+    {
+      "degree": 1,
+      "training_n": 40,
+      "training_mse": 0.1207724847851946,
+      "development_mse": 0.11476170343924354
+    },
+    {
+      "degree": 2,
+      "training_n": 5,
+      "training_mse": 0.00589372711682129,
+      "development_mse": 0.029417251157571992
+    },
+    {
+      "degree": 2,
+      "training_n": 10,
+      "training_mse": 0.008419351892560326,
+      "development_mse": 0.04346194575182217
+    },
+    {
+      "degree": 2,
+      "training_n": 20,
+      "training_mse": 0.024134603792303946,
+      "development_mse": 0.0228337984883878
+    },
+    {
+      "degree": 2,
+      "training_n": 40,
+      "training_mse": 0.031796109550029636,
+      "development_mse": 0.024997294429691175
+    },
+    {
+      "degree": 6,
+      "training_n": 5,
+      "training_mse": 0.0023550485199947853,
+      "development_mse": 0.3694523078212783
+    },
+    {
+      "degree": 6,
+      "training_n": 10,
+      "training_mse": 0.004064160999292029,
+      "development_mse": 1.2844289158728786
+    },
+    {
+      "degree": 6,
+      "training_n": 20,
+      "training_mse": 0.0171866765269953,
+      "development_mse": 0.3095242716335449
+    },
+    {
+      "degree": 6,
+      "training_n": 40,
+      "training_mse": 0.030409782928934564,
+      "development_mse": 0.02344243742818754
+    }
+  ]
+}

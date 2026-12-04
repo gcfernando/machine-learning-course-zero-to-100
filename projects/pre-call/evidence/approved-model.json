@@ -1,0 +1,20 @@
+{
+  "schema": "pre-call-v1",
+  "version": "pre-call-model-1",
+  "median": 3.0,
+  "mean": 2.625,
+  "scale": 1.653594569415369,
+  "categories": [
+    "email",
+    "phone"
+  ],
+  "coefficients": [
+    0.3743117226396991,
+    -0.0008770948134795742,
+    -0.000644111280137887
+  ],
+  "intercept": -0.9156344431931495,
+  "calibration_coefficient": -0.3616770100824625,
+  "calibration_intercept": -1.1724034111879014,
+  "threshold": 0.1
+}

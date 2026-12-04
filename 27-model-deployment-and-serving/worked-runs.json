@@ -1,0 +1,184 @@
+[
+  {
+    "id": "27.1",
+    "script": "27-model-deployment-and-serving/01-deployment-patterns/examples/27-1.py",
+    "sha256": "3113b664b159c7d24f524ff9c970bace41315f50da71721add46facb3cc88a1d",
+    "cases": [
+      {
+        "input": 8,
+        "observed": "7"
+      },
+      {
+        "input": 14,
+        "observed": "1"
+      },
+      {
+        "input": 15,
+        "observed": "0"
+      }
+    ]
+  },
+  {
+    "id": "27.1.1",
+    "script": "27-model-deployment-and-serving/01-deployment-patterns/examples/27-1-1.py",
+    "sha256": "a0ab642c53bb60b5b92ff83b46969d2ce8a11ff6418b47e72ba74dce54de8460",
+    "cases": [
+      {
+        "input": [
+          "p1",
+          "p2",
+          "p1"
+        ],
+        "observed": "2"
+      },
+      {
+        "input": [
+          "p2",
+          "p2"
+        ],
+        "observed": "1"
+      },
+      {
+        "input": [
+          "p1",
+          "p2",
+          "p3"
+        ],
+        "observed": "3"
+      }
+    ]
+  },
+  {
+    "id": "27.2",
+    "script": "27-model-deployment-and-serving/02-model-packaging-and-serialization/examples/27-2.py",
+    "sha256": "8285d4c27863763f35957d55f4087d84b442d791f827d4d495317196a71eb6d2",
+    "cases": [
+      {
+        "input": "weights-v1",
+        "observed": "True"
+      },
+      {
+        "input": "weights-v2",
+        "observed": "False"
+      },
+      {
+        "input": "weights-v1 ",
+        "observed": "False"
+      }
+    ]
+  },
+  {
+    "id": "27.3",
+    "script": "27-model-deployment-and-serving/03-serving-models-via-apis/examples/27-3.py",
+    "sha256": "0c9254a61b26da7e64bea6e8787d15b22615fff094a43bac712b37cdeae2838a",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "True"
+      },
+      {
+        "input": "3",
+        "observed": "False"
+      },
+      {
+        "input": -2,
+        "observed": "False"
+      }
+    ]
+  },
+  {
+    "id": "27.4",
+    "script": "27-model-deployment-and-serving/04-deployment-platforms/examples/27-4.py",
+    "sha256": "88f4e1e15a39946175df06c87ec1a1eefc8707a00f14d601cd672c60f1fe0a04",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "6 requests/s"
+      },
+      {
+        "input": 2,
+        "observed": "4 requests/s"
+      },
+      {
+        "input": 5,
+        "observed": "10 requests/s"
+      }
+    ]
+  },
+  {
+    "id": "27.5",
+    "script": "27-model-deployment-and-serving/05-model-optimization-for-inference/examples/27-5.py",
+    "sha256": "ff2d32e2e6c978ac6203142d70ae65074d5046cd418a852d3b185f5b13f36590",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "32 bytes"
+      },
+      {
+        "input": 1,
+        "observed": "8 bytes"
+      },
+      {
+        "input": 2,
+        "observed": "16 bytes"
+      }
+    ]
+  },
+  {
+    "id": "27.6",
+    "script": "27-model-deployment-and-serving/06-safe-rollout-strategies/examples/27-6.py",
+    "sha256": "46b82f114ffcea2035f0df962cb5bdbbaf207d722ad39537d846d648436c3894",
+    "cases": [
+      {
+        "input": 6,
+        "observed": "rollback"
+      },
+      {
+        "input": 5,
+        "observed": "continue monitoring"
+      },
+      {
+        "input": 0,
+        "observed": "continue monitoring"
+      }
+    ]
+  },
+  {
+    "id": "27.7",
+    "script": "27-model-deployment-and-serving/07-serving-concerns/examples/27-7.py",
+    "sha256": "0225a4a27245aae7d5f57810c464c7ee67c08c83f3791b2996ba39bb486ba88b",
+    "cases": [
+      {
+        "input": 60,
+        "observed": "40"
+      },
+      {
+        "input": 100,
+        "observed": "0"
+      },
+      {
+        "input": 130,
+        "observed": "0"
+      }
+    ]
+  },
+  {
+    "id": "27.7.1",
+    "script": "27-model-deployment-and-serving/07-serving-concerns/examples/27-7-1.py",
+    "sha256": "c6ead865d6f55224798c5b0a661577f47deeca88b33f8c5ed58a2a7b79d04278",
+    "cases": [
+      {
+        "input": 48,
+        "observed": "True"
+      },
+      {
+        "input": 49,
+        "observed": "False"
+      },
+      {
+        "input": 32,
+        "observed": "True"
+      }
+    ]
+  }
+]

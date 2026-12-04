@@ -1,0 +1,26 @@
+[
+  {
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/01-give-an-unordered-category-its-own-column.md",
+    "first_mismatch": 127,
+    "expected_near": "\"Red\",\"Blue\",\"Green\"]],handle_unknown=\"ignore\",sparse_output=False)encoder.fit([[\"Red\"],[\"Blue\"],[\"Green\"]])row=enc",
+    "rendered_near": "\"Red\",\"Blue\",\"Green\"]],handle_unknoencoder.fit([[\"Red\"],[\"Blue\"],[\"Green\"]])row=encoder.transform([[query]])[0]asse"
+  },
+  {
+    "path": "14-model-training-and-optimization/01-loss-functions/01-compare-regression-losses-on-the-same-residuals.md",
+    "first_mismatch": 116,
+    "expected_near": "*error**2,delta*(abs(error)-.5*delta))values=[float(np.mean(error**2)),float(np.mean(abs(error))),float(np.mean(hub",
+    "rendered_near": "*error**2,delta*(abs(error)-.5*deltvalues=[float(np.mean(error**2)),float(np.mean(abs(error))),float(np.mlabels=['M"
+  },
+  {
+    "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/01-publish-a-versioned-stability-report.md",
+    "first_mismatch": 485,
+    "expected_near": "i1,phi2],prediction=prediction,residual=residual,interpretation=\"modelbehavior;nocausalclaim\"))print(json.dumps(rep",
+    "rendered_near": "i1,phi2],prediction=prediction,resibehavior;nocausalclaim\"))print(json.dumps(reports,sort_keys=True))Runpython16-in"
+  },
+  {
+    "path": "37-audio-and-speech-ml/01-signals-representations/01-read-time-and-frequency-representations.md",
+    "first_mismatch": 209,
+    "expected_near": "0,noverlap=100,boundary=None,padded=False)dominant=freq[np.argmax(np.abs(spectrum).mean(axis=1))]print(dominant,spe",
+    "rendered_near": "0,noverlap=100,boundary=None,paddeddominant=freq[np.argmax(np.abs(spectrum).mean(axis=1))]print(dominant,spectrum.s"
+  }
+]

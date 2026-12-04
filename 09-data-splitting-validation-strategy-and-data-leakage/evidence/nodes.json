@@ -1,0 +1,546 @@
+[
+  {
+    "id": "9.1",
+    "role": "topic",
+    "parent": "9",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md",
+    "objective": "Give every split a declared job",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/figures/9.1.png",
+      "example_id": "math-9.1",
+      "fixture_id": "math02-9.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.1",
+      "anchor": "quiz-9-1",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/solutions/9.1.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/practice/9.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.2",
+    "role": "topic",
+    "parent": "9",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/README.md",
+    "objective": "Create a holdout from the intended population",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/figures/9.2.png",
+      "example_id": "math-9.2",
+      "fixture_id": "math02-9.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.2",
+      "anchor": "quiz-9-2",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/solutions/9.2.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/practice/9.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.2.1",
+    "role": "section",
+    "parent": "9.2",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/01-choose-split-sizes-for-evidence-precision.md",
+    "objective": "Choose split sizes for evidence precision",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/figures/9.2.1.png",
+      "example_id": "math-9.2.1",
+      "fixture_id": "math02-9.2.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.2.1",
+      "anchor": "quiz-9-2-1",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/solutions/9.2.1.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/practice/9.2.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.2.2",
+    "role": "section",
+    "parent": "9.2",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/02-stratify-when-class-proportions-matter.md",
+    "objective": "Stratify when class proportions matter",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/figures/9.2.2.png",
+      "example_id": "math-9.2.2",
+      "fixture_id": "math02-9.2.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.2.2",
+      "anchor": "quiz-9-2-2",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/solutions/9.2.2.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/practice/9.2.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.3",
+    "role": "topic",
+    "parent": "9",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/README.md",
+    "objective": "Rotate development folds while preserving the contract",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.png",
+      "example_id": "math-9.3",
+      "fixture_id": "math02-9.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.3",
+      "anchor": "quiz-9-3",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/solutions/9.3.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/practice/9.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.3.1",
+    "role": "section",
+    "parent": "9.3",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/01-compare-standard-cross-validation-schemes.md",
+    "objective": "Compare standard cross-validation schemes",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.1.png",
+      "example_id": "math-9.3.1",
+      "fixture_id": "math02-9.3.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.3.1",
+      "anchor": "quiz-9-3-1",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/solutions/9.3.1.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/practice/9.3.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.3.2",
+    "role": "section",
+    "parent": "9.3",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md",
+    "objective": "Respect group and time structure",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.2.png",
+      "example_id": "math-9.3.2",
+      "fixture_id": "math02-9.3.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.3.2",
+      "anchor": "quiz-9-3-2",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/solutions/9.3.2.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/practice/9.3.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.3.3",
+    "role": "section",
+    "parent": "9.3",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/03-keep-candidate-selection-inside-nested-validation.md",
+    "objective": "Keep candidate selection inside nested validation",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.3.png",
+      "example_id": "math-9.3.3",
+      "fixture_id": "math02-9.3.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.3.3",
+      "anchor": "quiz-9-3-3",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/solutions/9.3.3.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/practice/9.3.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.3.4",
+    "role": "section",
+    "parent": "9.3",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/04-choose-the-partition-for-your-deployment-claim.md",
+    "objective": "Choose the partition for your deployment claim",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.4.png",
+      "example_id": "math-9.3.4",
+      "fixture_id": "math02-9.3.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.3.4",
+      "anchor": "quiz-9-3-4",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/solutions/9.3.4.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/practice/9.3.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.3.5",
+    "role": "section",
+    "parent": "9.3",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/05-distinguish-future-existing-and-new-customers.md",
+    "objective": "Distinguish future existing and new customers",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.5.png",
+      "example_id": "math-9.3.5",
+      "fixture_id": "math02-9.3.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.3.5",
+      "anchor": "quiz-9-3-5",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/solutions/9.3.5.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/practice/9.3.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.3.6",
+    "role": "section",
+    "parent": "9.3",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/06-weight-evaluation-for-the-intended-population.md",
+    "objective": "Weight evaluation for the intended population",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.6.png",
+      "example_id": "math-9.3.6",
+      "fixture_id": "math02-9.3.6-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.3.6",
+      "anchor": "quiz-9-3-6",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/solutions/9.3.6.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/practice/9.3.6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.4",
+    "role": "topic",
+    "parent": "9",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/README.md",
+    "objective": "Recognize an unfair look at the answer",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.png",
+      "example_id": "math-9.4",
+      "fixture_id": "math02-9.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.4",
+      "anchor": "quiz-9-4",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/solutions/9.4.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/practice/9.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.4.1",
+    "role": "section",
+    "parent": "9.4",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/01-trace-leakage-through-data-and-identities.md",
+    "objective": "Trace leakage through data and identities",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.1.png",
+      "example_id": "math-9.4.1",
+      "fixture_id": "math02-9.4.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.4.1",
+      "anchor": "quiz-9-4-1",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/solutions/9.4.1.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/practice/9.4.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.4.2",
+    "role": "section",
+    "parent": "9.4",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md",
+    "objective": "Fit every learned transformation on training only",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.2.png",
+      "example_id": "math-9.4.2",
+      "fixture_id": "math02-9.4.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.4.2",
+      "anchor": "quiz-9-4-2",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/solutions/9.4.2.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/practice/9.4.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.4.3",
+    "role": "section",
+    "parent": "9.4",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/03-reserve-calibration-policy-and-final-cohorts.md",
+    "objective": "Reserve calibration, policy and final cohorts",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.3.png",
+      "example_id": "math-9.4.3",
+      "fixture_id": "math02-9.4.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.4.3",
+      "anchor": "quiz-9-4-3",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/solutions/9.4.3.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/practice/9.4.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  },
+  {
+    "id": "9.5",
+    "role": "topic",
+    "parent": "9",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/05-distribution/README.md",
+    "objective": "Evaluate the distribution you intend to serve",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K12"
+    ],
+    "pair": {
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/05-distribution/figures/9.5.png",
+      "example_id": "math-9.5",
+      "fixture_id": "math02-9.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-9.5",
+      "anchor": "quiz-9-5",
+      "solution_path": "09-data-splitting-validation-strategy-and-data-leakage/05-distribution/solutions/9.5.md",
+      "retry_path": "09-data-splitting-validation-strategy-and-data-leakage/05-distribution/practice/9.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "09-data-splitting-validation-strategy-and-data-leakage/evidence/runs.json",
+    "review_evidence": "09-data-splitting-validation-strategy-and-data-leakage/review.md"
+  }
+]

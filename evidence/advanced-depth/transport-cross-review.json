@@ -1,0 +1,27 @@
+{
+  "reviewer": "visualaudit agent, independent of companion author",
+  "date": "2026-12-03",
+  "status": "passed",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "method": "Read complete Markdown and Python, checked primary references, added gRPC post-error recovery assertion, then independently reran actual loopback services.",
+  "command": "../ops-tool-check-env/Scripts/python.exe 27-model-deployment-and-serving/transport-contract.py",
+  "returncode": 0,
+  "stdout": "PASS HTTP and gRPC agree on four orders; schema and credential errors and valid retry verified",
+  "hashes": {
+    "27-model-deployment-and-serving/transport-contract.md": "ffff5e24e9b6d6b3083f3c359099f9d6d81e3f8246dbf2ed0364c12a0a4cd1ef",
+    "27-model-deployment-and-serving/transport-contract.py": "776211fd7e28ba49ed41d073dcae5461f6d5ff1001cc9047e82d8c407668f0c2"
+  },
+  "observations": [
+    "Both transports execute 0->3,2->6,4->9,100->153.",
+    "Domain, identity and permission failures have distinct asserted status pairs.",
+    "HTTP strict string-type rejection is exercised.",
+    "Both HTTP and gRPC score four items successfully after failures.",
+    "Both server context managers close."
+  ],
+  "sources": [
+    "https://fastapi.tiangolo.com/tutorial/body/",
+    "https://grpc.io/docs/languages/python/basics/",
+    "https://grpc.io/docs/guides/auth/"
+  ],
+  "scope_limit": "Local loopback practice only, with temporary in-memory permissions and no TLS. Original-page depth findings remain separate."
+}

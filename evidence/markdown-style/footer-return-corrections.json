@@ -1,0 +1,313 @@
+{
+  "method": "Exact replacements of ambiguous legacy link-only footer returns; original surrounding bytes preserved. Original body hashes remain unchanged and corrected-body hashes are recorded separately.",
+  "files": {
+    "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md": {
+      "before_body_sha256": "1f8d366f176709e14c9f232c010e312f7306397d088eb4159f221bd897ad9098",
+      "after_body_sha256": "c526f741588299d4b74cc2aaf3ff44c8109e9c5284638a0b49208b79d85867b2",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.1.1 · Open and save a course project](../01-open-and-save.md#open-and-save-a-course-project)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.1.1",
+        "href": "../01-open-and-save.md#open-and-save-a-course-project"
+      }
+    },
+    "32-getting-started-from-zero/01-files-and-folders/practice/32-1.md": {
+      "before_body_sha256": "3b130a8dbfdea923dbcbbc7c0a2df66429b1c2751aa301dd06d85b1572e7b6d9",
+      "after_body_sha256": "fb9072070f0e6a55ec66991cd343b33d11a07bbc78885a55667c40d2f8b9cdee",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.1 · Find a saved program](../README.md#find-a-saved-program)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.1",
+        "href": "../README.md#find-a-saved-program"
+      }
+    },
+    "32-getting-started-from-zero/01-files-and-folders/solutions/32-1-1.md": {
+      "before_body_sha256": "194f3f272827cf5ccbdc315e0f58d445668a20719ad124f0fcb9d49010cd349b",
+      "after_body_sha256": "07d040fbadebcdd9913f72a7ebd11bc44614dd9bd58f04fee5f1080662d67491",
+      "replacements": [
+        {
+          "before": "[Return](../01-open-and-save.md)\r\n",
+          "after": "[Back to lesson 32.1.1 · Open and save a course project](../01-open-and-save.md#open-and-save-a-course-project)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.1.1",
+        "href": "../01-open-and-save.md#open-and-save-a-course-project"
+      }
+    },
+    "32-getting-started-from-zero/01-files-and-folders/solutions/32-1.md": {
+      "before_body_sha256": "9a59853b61b4002778a794a09c85539b83e8aa67f24fe3a9f30b019c73b64b1f",
+      "after_body_sha256": "a8958f6a368bcdced3daeb6f1235cd08981baf09d80ec21de0bfd276345b9d37",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.1 · Find a saved program](../README.md#find-a-saved-program)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.1",
+        "href": "../README.md#find-a-saved-program"
+      }
+    },
+    "32-getting-started-from-zero/02-python-setup/practice/32-2-1.md": {
+      "before_body_sha256": "6001c993a9ab01d6011d47ab817f72a64ccc4337693feb15e3828aaa195eca5d",
+      "after_body_sha256": "45d2120fadc58d1f95fe2e5e626b34672c32ea4d1ddd74adbf138363577e325b",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.2.1 · Verify the interpreter and run a script](../01-verify-and-run.md#verify-the-interpreter-and-run-a-script)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.2.1",
+        "href": "../01-verify-and-run.md#verify-the-interpreter-and-run-a-script"
+      }
+    },
+    "32-getting-started-from-zero/02-python-setup/practice/32-2.md": {
+      "before_body_sha256": "e94e0d6047cf535e52cfb3593821effa29ddca5004b871723a07850db0f831c8",
+      "after_body_sha256": "4266385542a713ab560cc07f0a13830c4236bc46059cf70f15564784139519ce",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.2 · Check that your interpreter runs](../README.md#check-that-your-interpreter-runs)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.2",
+        "href": "../README.md#check-that-your-interpreter-runs"
+      }
+    },
+    "32-getting-started-from-zero/02-python-setup/solutions/32-2-1.md": {
+      "before_body_sha256": "89a8b1115d44dc2773e5ae5f623f14eab192dc8104ef28987da82f18a283bf41",
+      "after_body_sha256": "ab1095f59e595cd3fa8e55cf86598b1561d9d5ae6090dab9030050640ff607a2",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.2.1 · Verify the interpreter and run a script](../01-verify-and-run.md#verify-the-interpreter-and-run-a-script)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.2.1",
+        "href": "../01-verify-and-run.md#verify-the-interpreter-and-run-a-script"
+      }
+    },
+    "32-getting-started-from-zero/02-python-setup/solutions/32-2.md": {
+      "before_body_sha256": "e71fea0b13e97b2a984aded26b772ef550be0998c1abc7d0863b0ab0c5e7730a",
+      "after_body_sha256": "b89cedb9ada5b3ef70642ff34c5336a31dae2df97f5c5b5cb10f8674ab5b95c4",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.2 · Check that your interpreter runs](../README.md#check-that-your-interpreter-runs)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.2",
+        "href": "../README.md#check-that-your-interpreter-runs"
+      }
+    },
+    "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md": {
+      "before_body_sha256": "d9d3facb20107f9207cd1b12946a453abc98932b8ce0e2ae3d58b243c5981e8c",
+      "after_body_sha256": "927986a5881faafdbefb246a7c542edf67d86338b0c08d7073b7b735bf46bd45",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.3.1 · Predict with a threshold rule](../01-threshold-rule.md#predict-with-a-threshold-rule)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.3.1",
+        "href": "../01-threshold-rule.md#predict-with-a-threshold-rule"
+      }
+    },
+    "32-getting-started-from-zero/03-first-prediction/practice/32-3-2.md": {
+      "before_body_sha256": "6d69b47bdb6550d680005e8b90bce0684504effed3e5ddafa3c21ddfdcd84bea",
+      "after_body_sha256": "61bb43ffabb81ebca81abf99c4cba59ed83f3016f63fbc191d2727532184c109",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.3.2 · Learn a rule from examples](../02-learn-a-rule.md#learn-a-rule-from-examples)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.3.2",
+        "href": "../02-learn-a-rule.md#learn-a-rule-from-examples"
+      }
+    },
+    "32-getting-started-from-zero/03-first-prediction/practice/32-3.md": {
+      "before_body_sha256": "793dc0194ec4715b7facab0d614911066b88786ebb507954504bd005c88aadd3",
+      "after_body_sha256": "893007b1e3d132a9bf033ed2364bc8c19259565a120f1fb78a9487a335cea4be",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.3 · Choose an action from an item count](../README.md#choose-an-action-from-an-item-count)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.3",
+        "href": "../README.md#choose-an-action-from-an-item-count"
+      }
+    },
+    "32-getting-started-from-zero/03-first-prediction/solutions/32-3-1.md": {
+      "before_body_sha256": "32488c634d21ff597b485056c8d72ab0c78965c04b3f2ce1c99fb8c2462cec72",
+      "after_body_sha256": "56dd8ab9fddcb5da1cb6f84fbd7106d409d322376827f2d3db522258de8e866d",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.3.1 · Predict with a threshold rule](../01-threshold-rule.md#predict-with-a-threshold-rule)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.3.1",
+        "href": "../01-threshold-rule.md#predict-with-a-threshold-rule"
+      }
+    },
+    "32-getting-started-from-zero/03-first-prediction/solutions/32-3-2.md": {
+      "before_body_sha256": "2b2938d523ab7e905212b86590d7b7d008240b35e5e3d11d74843d6a9370302d",
+      "after_body_sha256": "357a342fe50f8b66edadceb2cf25ac297b492c8997d5a23af184e023b3161852",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.3.2 · Learn a rule from examples](../02-learn-a-rule.md#learn-a-rule-from-examples)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.3.2",
+        "href": "../02-learn-a-rule.md#learn-a-rule-from-examples"
+      }
+    },
+    "32-getting-started-from-zero/03-first-prediction/solutions/32-3.md": {
+      "before_body_sha256": "0675ca572bf45a7678dcf987bbc7b68f868d2c7c84109e2d7c97da3f597f994b",
+      "after_body_sha256": "c45ba883ce428341c10f11b2d7511ab43c564a9615802e9554dbe6dfbb78e16c",
+      "replacements": [
+        {
+          "before": "[Return](../README.md)\r\n",
+          "after": "[Back to lesson 32.3 · Choose an action from an item count](../README.md#choose-an-action-from-an-item-count)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "32.3",
+        "href": "../README.md#choose-an-action-from-an-item-count"
+      }
+    },
+    "33-math-bridge/02-algebra-functions-and-graphs/practice/33-2-1.md": {
+      "before_body_sha256": "205178dd78cedfd32ff24c275c82e5a10c90abed80b1b72e047a7990a2ecd67d",
+      "after_body_sha256": "1adb97d28733363acac6a04bac9f5bcfc9afbf822ae096550ff8b779f51d074e",
+      "replacements": [
+        {
+          "before": "[Return to the lesson](../01-read-a-graph.md)\r\n",
+          "after": "[Back to lesson 33.2.1 · Read a graph and evaluate a function](../01-read-a-graph.md#read-a-graph-and-evaluate-a-function)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "33.2.1",
+        "href": "../01-read-a-graph.md#read-a-graph-and-evaluate-a-function"
+      }
+    },
+    "33-math-bridge/02-algebra-functions-and-graphs/practice/33-2.md": {
+      "before_body_sha256": "a49aa33fbb8e074ca94de9790fc4f87834690a65a2326f32b4d233ad7ca5e0ee",
+      "after_body_sha256": "9dd62468975365baa03ca767ad0a30f7d644553d7194df3ed1ad8b224ea541a2",
+      "replacements": [
+        {
+          "before": "[Return to the lesson](../README.md)\r\n",
+          "after": "[Back to lesson 33.2 · Use a rule with a changing input](../README.md#use-a-rule-with-a-changing-input)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "33.2",
+        "href": "../README.md#use-a-rule-with-a-changing-input"
+      }
+    },
+    "33-math-bridge/02-algebra-functions-and-graphs/solutions/33-2-1.md": {
+      "before_body_sha256": "ff0cf1c76f1a02df5d0e19adf87cbd0a6e623d1e3a8730f0018f04eb87f3f185",
+      "after_body_sha256": "ecdd805371d620194a2b8d5e7222c318404ba5464162de419c6f95796a55a3ce",
+      "replacements": [
+        {
+          "before": "[Return to the lesson](../01-read-a-graph.md)\r\n",
+          "after": "[Back to lesson 33.2.1 · Read a graph and evaluate a function](../01-read-a-graph.md#read-a-graph-and-evaluate-a-function)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "33.2.1",
+        "href": "../01-read-a-graph.md#read-a-graph-and-evaluate-a-function"
+      }
+    },
+    "33-math-bridge/02-algebra-functions-and-graphs/solutions/33-2.md": {
+      "before_body_sha256": "c8cf930c377a44b2d2f698cfa7e305ff51c232b8a82203d01d4d50f3c727c89f",
+      "after_body_sha256": "82274cdd96a17446b275a4ac7173eab6bd9991f703b86543b3a0f996ef47f375",
+      "replacements": [
+        {
+          "before": "[Return to the lesson](../README.md)\r\n",
+          "after": "[Back to lesson 33.2 · Use a rule with a changing input](../README.md#use-a-rule-with-a-changing-input)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "33.2",
+        "href": "../README.md#use-a-rule-with-a-changing-input"
+      }
+    },
+    "33-math-bridge/03-notation-and-language/practice/33-3-1.md": {
+      "before_body_sha256": "a81871ac7369c4853e6f164989d75c28efa86fd9feaf57636e11f10075569617",
+      "after_body_sha256": "b32ab75700707e812be6334d1305c6b8643b6bae0a47406157624cc0c7841e56",
+      "replacements": [
+        {
+          "before": "[Return to the lesson](../01-expand-symbols.md)\r\n",
+          "after": "[Back to lesson 33.3.1 · Read symbols and expand compact expressions](../01-expand-symbols.md#read-symbols-and-expand-compact-expressions)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "33.3.1",
+        "href": "../01-expand-symbols.md#read-symbols-and-expand-compact-expressions"
+      }
+    },
+    "33-math-bridge/03-notation-and-language/practice/33-3.md": {
+      "before_body_sha256": "4ee1404c9e167d947790ddeeebe01bb914b09e04fa21a5e5fedde766cf53b287",
+      "after_body_sha256": "69072b1c24aac3b174bcdb1a030394fd57bdc7078f903168289968f090ed7644",
+      "replacements": [
+        {
+          "before": "[Return to the lesson](../README.md)\r\n",
+          "after": "[Back to lesson 33.3 · Read a compact calculation](../README.md#read-a-compact-calculation)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "33.3",
+        "href": "../README.md#read-a-compact-calculation"
+      }
+    },
+    "33-math-bridge/03-notation-and-language/solutions/33-3-1.md": {
+      "before_body_sha256": "3349f4df8390b9a75d162a45d7459a9d0496737cb0c4fa8244766000953f4a84",
+      "after_body_sha256": "b131276c4296188f05e8ca7e234f3ed835aa56caa693a383de0d629913b5f4cc",
+      "replacements": [
+        {
+          "before": "[Return to the lesson](../01-expand-symbols.md)\r\n",
+          "after": "[Back to lesson 33.3.1 · Read symbols and expand compact expressions](../01-expand-symbols.md#read-symbols-and-expand-compact-expressions)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "33.3.1",
+        "href": "../01-expand-symbols.md#read-symbols-and-expand-compact-expressions"
+      }
+    },
+    "33-math-bridge/03-notation-and-language/solutions/33-3.md": {
+      "before_body_sha256": "114e44a6e04b623e39dd7f9d396ce5600b3e9bce34dc903092016a4640ee84b1",
+      "after_body_sha256": "169393ef888265270d154e649514fc36d2e5b236f0106680f2b2fd01d87d8c02",
+      "replacements": [
+        {
+          "before": "[Return to the lesson](../README.md)\r\n",
+          "after": "[Back to lesson 33.3 · Read a compact calculation](../README.md#read-a-compact-calculation)\r\n"
+        }
+      ],
+      "owning_target": {
+        "node_id": "33.3",
+        "href": "../README.md#read-a-compact-calculation"
+      }
+    }
+  }
+}

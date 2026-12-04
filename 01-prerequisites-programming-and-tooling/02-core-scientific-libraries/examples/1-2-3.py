@@ -1,0 +1,21 @@
+from pathlib import Path
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+output = Path("outputs")
+output.mkdir(exist_ok=True)
+figure, axes = plt.subplots(figsize=(5, 3.6), layout="constrained")
+bars = axes.bar(["A", "B"], [2, 5], width=0.56, color=["#146897", "#087864"])
+axes.bar_label(bars, padding=4, fontsize=14, fontweight="bold")
+axes.spines[["top", "right"]].set_visible(False)
+axes.set_axisbelow(True)
+axes.grid(axis="y", color="#dce4ec")
+axes.set_title("Parcels carried by each van", loc="left", fontweight="bold")
+axes.set_xlabel("Van")
+axes.set_ylabel("Parcels")
+axes.set_ylim(0, 6)
+figure.savefig(output / "van-parcels.png", dpi=150, bbox_inches="tight")
+plt.close(figure)
+print("A 2 parcels")
+print("B 5 parcels")
+print("outputs/van-parcels.png")

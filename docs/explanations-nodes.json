@@ -1,0 +1,226 @@
+[
+  {
+    "id": "16.1",
+    "role": "topic",
+    "parent": "16",
+    "path": "16-interpretability-and-explainable-ai-xai/01-foundations/README.md",
+    "objective": "State what an explanation is allowed to explain",
+    "prerequisites": [
+      "4.4.5",
+      "8.5.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K24"
+    ],
+    "pair": {
+      "image": "16-interpretability-and-explainable-ai-xai/01-foundations/figures/16-1.png",
+      "example_id": "explanations-16-1",
+      "fixture_id": "explanations-16-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-16-1",
+      "anchor": "quiz-16-1",
+      "solution_path": "16-interpretability-and-explainable-ai-xai/01-foundations/solutions/16-1.md",
+      "retry_path": "16-interpretability-and-explainable-ai-xai/01-foundations/practice/16-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "16-interpretability-and-explainable-ai-xai/evidence/run.json",
+    "review_evidence": "16-interpretability-and-explainable-ai-xai/evidence/review.md"
+  },
+  {
+    "id": "16.2",
+    "role": "topic",
+    "parent": "16",
+    "path": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/README.md",
+    "objective": "Read coefficients on the scale they were fitted",
+    "prerequisites": [
+      "4.4.5",
+      "8.5.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K24"
+    ],
+    "pair": {
+      "image": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/figures/16-2.png",
+      "example_id": "explanations-16-2",
+      "fixture_id": "explanations-16-2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-16-2",
+      "anchor": "quiz-16-2",
+      "solution_path": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/solutions/16-2.md",
+      "retry_path": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/practice/16-2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "16-interpretability-and-explainable-ai-xai/evidence/run.json",
+    "review_evidence": "16-interpretability-and-explainable-ai-xai/evidence/review.md"
+  },
+  {
+    "id": "16.3",
+    "role": "topic",
+    "parent": "16",
+    "path": "16-interpretability-and-explainable-ai-xai/03-global-methods/README.md",
+    "objective": "Ask what a global perturbation changes",
+    "prerequisites": [
+      "4.4.5",
+      "8.5.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K24"
+    ],
+    "pair": {
+      "image": "16-interpretability-and-explainable-ai-xai/03-global-methods/figures/16-3.png",
+      "example_id": "explanations-16-3",
+      "fixture_id": "explanations-16-3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-16-3",
+      "anchor": "quiz-16-3",
+      "solution_path": "16-interpretability-and-explainable-ai-xai/03-global-methods/solutions/16-3.md",
+      "retry_path": "16-interpretability-and-explainable-ai-xai/03-global-methods/practice/16-3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "16-interpretability-and-explainable-ai-xai/evidence/run.json",
+    "review_evidence": "16-interpretability-and-explainable-ai-xai/evidence/review.md"
+  },
+  {
+    "id": "16.4",
+    "role": "topic",
+    "parent": "16",
+    "path": "16-interpretability-and-explainable-ai-xai/04-local-methods/README.md",
+    "objective": "Compute a local attribution and its baseline",
+    "prerequisites": [
+      "4.4.5",
+      "8.5.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K24"
+    ],
+    "pair": {
+      "image": "16-interpretability-and-explainable-ai-xai/04-local-methods/figures/16-4.png",
+      "example_id": "explanations-16-4",
+      "fixture_id": "explanations-16-4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-16-4",
+      "anchor": "quiz-16-4",
+      "solution_path": "16-interpretability-and-explainable-ai-xai/04-local-methods/solutions/16-4.md",
+      "retry_path": "16-interpretability-and-explainable-ai-xai/04-local-methods/practice/16-4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "16-interpretability-and-explainable-ai-xai/evidence/run.json",
+    "review_evidence": "16-interpretability-and-explainable-ai-xai/evidence/review.md"
+  },
+  {
+    "id": "16.5",
+    "role": "topic",
+    "parent": "16",
+    "path": "16-interpretability-and-explainable-ai-xai/05-deep-learning/README.md",
+    "objective": "Check a gradient attribution against its output difference",
+    "prerequisites": [
+      "4.4.5",
+      "8.5.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K24"
+    ],
+    "pair": {
+      "image": "16-interpretability-and-explainable-ai-xai/05-deep-learning/figures/16-5.png",
+      "example_id": "explanations-16-5",
+      "fixture_id": "explanations-16-5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-16-5",
+      "anchor": "quiz-16-5",
+      "solution_path": "16-interpretability-and-explainable-ai-xai/05-deep-learning/solutions/16-5.md",
+      "retry_path": "16-interpretability-and-explainable-ai-xai/05-deep-learning/practice/16-5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "16-interpretability-and-explainable-ai-xai/evidence/run.json",
+    "review_evidence": "16-interpretability-and-explainable-ai-xai/evidence/review.md"
+  },
+  {
+    "id": "16.6",
+    "role": "topic",
+    "parent": "16",
+    "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/README.md",
+    "objective": "Test the limits before communicating an explanation",
+    "prerequisites": [
+      "4.4.5",
+      "8.5.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K24"
+    ],
+    "pair": {
+      "image": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/figures/16-6.png",
+      "example_id": "explanations-16-6",
+      "fixture_id": "explanations-16-6-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-16-6",
+      "anchor": "quiz-16-6",
+      "solution_path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6.md",
+      "retry_path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/practice/16-6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "16-interpretability-and-explainable-ai-xai/evidence/run.json",
+    "review_evidence": "16-interpretability-and-explainable-ai-xai/evidence/review.md"
+  },
+  {
+    "id": "16.6.1",
+    "role": "section",
+    "parent": "16.6",
+    "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/01-publish-a-versioned-stability-report.md",
+    "objective": "Publish a versioned stability report",
+    "prerequisites": [
+      "4.4.5",
+      "8.5.4"
+    ],
+    "status": "core",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K24"
+    ],
+    "pair": {
+      "image": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/figures/16-6-1.png",
+      "example_id": "explanations-16-6-1",
+      "fixture_id": "explanations-16-6-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-16-6-1",
+      "anchor": "quiz-16-6-1",
+      "solution_path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6-1.md",
+      "retry_path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/practice/16-6-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "16-interpretability-and-explainable-ai-xai/evidence/run.json",
+    "review_evidence": "16-interpretability-and-explainable-ai-xai/evidence/review.md"
+  }
+]

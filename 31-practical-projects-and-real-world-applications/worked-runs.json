@@ -1,0 +1,152 @@
+[
+  {
+    "id": "31.1",
+    "script": "31-practical-projects-and-real-world-applications/01-beginner-projects/examples/31-1.py",
+    "sha256": "51440732a26a6f6e68e3dc8cd3f4b19979df605cd556773c0f7276814b9422d6",
+    "cases": [
+      {
+        "input": [
+          2,
+          3,
+          4,
+          3
+        ],
+        "observed": "0.5"
+      },
+      {
+        "input": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "observed": "0.0"
+      },
+      {
+        "input": [
+          1,
+          1,
+          5,
+          5
+        ],
+        "observed": "2.0"
+      }
+    ]
+  },
+  {
+    "id": "31.2",
+    "script": "31-practical-projects-and-real-world-applications/02-intermediate-projects/examples/31-2.py",
+    "sha256": "c26cc7bf71f44145d3498626f8954e411d5bd6e3c072ac59e590999d12a43bd5",
+    "cases": [
+      {
+        "input": 9,
+        "observed": "True"
+      },
+      {
+        "input": 10,
+        "observed": "True"
+      },
+      {
+        "input": 12,
+        "observed": "False"
+      }
+    ]
+  },
+  {
+    "id": "31.3",
+    "script": "31-practical-projects-and-real-world-applications/03-advanced-production-projects/examples/31-3.py",
+    "sha256": "5d174b3f530715ed805edcaa2b1b8cf855691bc32696eddba96dc9fdb910b048",
+    "cases": [
+      {
+        "input": [
+          true,
+          true,
+          false
+        ],
+        "observed": "1"
+      },
+      {
+        "input": [
+          true,
+          true,
+          true
+        ],
+        "observed": "0"
+      },
+      {
+        "input": [
+          false,
+          true,
+          false
+        ],
+        "observed": "2"
+      }
+    ]
+  },
+  {
+    "id": "31.4",
+    "script": "31-practical-projects-and-real-world-applications/04-real-world-application-areas/examples/31-4.py",
+    "sha256": "2b7d3f6732123470a2a8baa1d5a469e59ea8c2d776c7764537f1f10d2d230005",
+    "cases": [
+      {
+        "input": 30,
+        "observed": "False"
+      },
+      {
+        "input": 40,
+        "observed": "True"
+      },
+      {
+        "input": 90,
+        "observed": "True"
+      }
+    ]
+  },
+  {
+    "id": "31.5",
+    "script": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/examples/31-5.py",
+    "sha256": "6c6c1fe0807499af1b695c05f62043b036461df17d7e24fff9b9d90ba8b95ca9",
+    "cases": [
+      {
+        "input": [
+          "question",
+          "run"
+        ],
+        "observed": "['split']"
+      },
+      {
+        "input": [
+          "question",
+          "split",
+          "run"
+        ],
+        "observed": "[]"
+      },
+      {
+        "input": [
+          "split"
+        ],
+        "observed": "['question', 'run']"
+      }
+    ]
+  },
+  {
+    "id": "31.5.1",
+    "script": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/examples/31-5-1.py",
+    "sha256": "929f399f8ffe6314acc3729c46823349eb903f27760f5f8e95564952a8e15d77",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "True 0.8"
+      },
+      {
+        "input": 3,
+        "observed": "False 0.6"
+      },
+      {
+        "input": 5,
+        "observed": "False 1.0"
+      }
+    ]
+  }
+]

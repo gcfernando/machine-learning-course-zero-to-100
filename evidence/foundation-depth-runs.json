@@ -1,0 +1,107 @@
+{
+  "document": "docs/foundation-depth-workshop.md",
+  "source_sha256": "9aead58d22802b165c6823f25dfa749bac8c36d62b9679b784fa42a83f5e6879",
+  "interpreter": "C:\\Program Files\\Python312\\python.exe",
+  "results": [
+    {
+      "case": "gram-schmidt",
+      "passed": true,
+      "stdout": "basis dimension 2 perpendicular True\n",
+      "stderr": "",
+      "expected": "basis dimension 2 perpendicular True",
+      "changed_input_solution_checked": true,
+      "code_sha256": "58b71efadca600d33638a8136534f8cd98d4c45ba3c103ddebe5ad246276e5fc"
+    },
+    {
+      "case": "factors",
+      "passed": true,
+      "stdout": "LU QR Cholesky reconstruction True\nsolution [1.25, 1.5]\n",
+      "stderr": "",
+      "expected": "LU QR Cholesky reconstruction True\nsolution [1.25, 1.5]",
+      "changed_input_solution_checked": true,
+      "code_sha256": "16e576ce5453f8dd5dfd50baa0e01697718b75dab0781d52c4226ed4cd28d9ad"
+    },
+    {
+      "case": "spectral",
+      "passed": true,
+      "stdout": "rank 1 minimum norm [1.0, 1.0]\nsemidefinite True definite False\n",
+      "stderr": "",
+      "expected": "rank 1 minimum norm [1.0, 1.0]\nsemidefinite True definite False",
+      "changed_input_solution_checked": true,
+      "code_sha256": "8e5609ccd3cac27300bcd248c84a25a1cb53e290f0dccd9b6a68bb610de28d5c"
+    },
+    {
+      "case": "derivatives",
+      "passed": true,
+      "stdout": "Jacobian [[1.0, 1.0], [3.0, 2.0]]\ngradient [30.0, 20.0] directional 20.0\n",
+      "stderr": "",
+      "expected": "Jacobian [[1.0, 1.0], [3.0, 2.0]]\ngradient [30.0, 20.0] directional 20.0",
+      "changed_input_solution_checked": true,
+      "code_sha256": "28af787293c11a46a65563f9dba02335dc88442e33c45e2bf1cb49e076abaedd"
+    },
+    {
+      "case": "kkt",
+      "passed": true,
+      "stdout": "x 1.0 multiplier 4.0 duality gap 0.0\n",
+      "stderr": "",
+      "expected": "x 1.0 multiplier 4.0 duality gap 0.0",
+      "changed_input_solution_checked": true,
+      "code_sha256": "e44264fde9ade5b101d8ee65b75ae8cc952cbcd77a8893f2a62da660cbe4c809"
+    },
+    {
+      "case": "optimizers",
+      "passed": true,
+      "stdout": "Newton and coordinate [2.0, -1.0]\nBFGS residual small True proximal [2.0, 0.0]\n",
+      "stderr": "",
+      "expected": "Newton and coordinate [2.0, -1.0]\nBFGS residual small True proximal [2.0, 0.0]",
+      "changed_input_solution_checked": true,
+      "code_sha256": "ba4d0dd26c743a5d51543475445b5eaa00f0dd5a2e481c30d84571f537ddd2ae"
+    },
+    {
+      "case": "information",
+      "passed": true,
+      "stdout": "MI copy constant 1.0 0.0\nentropy cross KL 1.0 1.207519 0.207519\n",
+      "stderr": "",
+      "expected": "MI copy constant 1.0 0.0\nentropy cross KL 1.0 1.207519 0.207519",
+      "changed_input_solution_checked": true,
+      "code_sha256": "8f78d0129aa907287072bdfd0e2bf8a967e412f8a1e49225569b7fc9985901ee"
+    },
+    {
+      "case": "credible",
+      "passed": true,
+      "stdout": "posterior mean 0.666667\ncentral posterior mass 0.95\n",
+      "stderr": "",
+      "expected": "posterior mean 0.666667\ncentral posterior mass 0.95",
+      "changed_input_solution_checked": true,
+      "code_sha256": "4f36fae0b1e0d8fba7cdc9442e4e37fea864fb0e66142271d2d76cf83b4833ad"
+    },
+    {
+      "case": "variational",
+      "passed": true,
+      "stdout": "mean near zero True variances [0.36, 0.36]\nKL nats 0.510826\n",
+      "stderr": "",
+      "expected": "mean near zero True variances [0.36, 0.36]\nKL nats 0.510826",
+      "changed_input_solution_checked": true,
+      "code_sha256": "f8e010f748ffb36ec9d14633e592f9197c1e9093ea37368b4021c79e88da8d2c"
+    },
+    {
+      "case": "smoothing",
+      "passed": true,
+      "stdout": "noise MSE raw filtered 4.0 0.0\nstep response [10.0, 10.0, 15.0, 20.0]\n",
+      "stderr": "",
+      "expected": "noise MSE raw filtered 4.0 0.0\nstep response [10.0, 10.0, 15.0, 20.0]",
+      "changed_input_solution_checked": true,
+      "code_sha256": "284cc4f7299840444cae93633171446049cf8599b8201611fe94e0fca0c309f0"
+    },
+    {
+      "case": "accumulation",
+      "passed": true,
+      "stdout": "same full and accumulated update True\ngradient weight [-18.666667, 1.866667]\n",
+      "stderr": "",
+      "expected": "same full and accumulated update True\ngradient weight [-18.666667, 1.866667]",
+      "changed_input_solution_checked": true,
+      "code_sha256": "852cadafbf186d91c7813ee97b3a28f522a6944086bb212f3887c4918aae05a5"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,199 @@
+[
+  {
+    "id": "38.1",
+    "script": "38-research-and-experimental-practice/01-read-and-plan/examples/38-1.py",
+    "sha256": "94f7b1d5361153996eb73d258c37ec3100650565a023202067e10118fb7a428a",
+    "cases": [
+      {
+        "input": 0.72,
+        "observed": "True"
+      },
+      {
+        "input": 0.65,
+        "observed": "False"
+      },
+      {
+        "input": 0.76,
+        "observed": "False"
+      }
+    ]
+  },
+  {
+    "id": "38.1.1",
+    "script": "38-research-and-experimental-practice/01-read-and-plan/examples/38-1-1.py",
+    "sha256": "d4522de5e93ac40cbdab8c31e6422fed354fc0a871927040bf1fa1cd1e198dca",
+    "cases": [
+      {
+        "input": [
+          "c",
+          "d"
+        ],
+        "observed": "[]"
+      },
+      {
+        "input": [
+          "b",
+          "c"
+        ],
+        "observed": "['b']"
+      },
+      {
+        "input": [
+          "a",
+          "b"
+        ],
+        "observed": "['a', 'b']"
+      }
+    ]
+  },
+  {
+    "id": "38.2",
+    "script": "38-research-and-experimental-practice/02-execute-and-report/examples/38-2.py",
+    "sha256": "8c8e3e86c793334883467efc9f2bbe877aed8bde7959a7636e276af76bbd9adf",
+    "cases": [
+      {
+        "input": [
+          0.72,
+          0.68,
+          0.74
+        ],
+        "observed": "[0.02, -0.02, 0.04]"
+      },
+      {
+        "input": [
+          0.7,
+          0.7,
+          0.7
+        ],
+        "observed": "[0.0, 0.0, 0.0]"
+      },
+      {
+        "input": [
+          0.66,
+          0.68,
+          0.69
+        ],
+        "observed": "[-0.04, -0.02, -0.01]"
+      }
+    ]
+  },
+  {
+    "id": "38.2.1",
+    "script": "38-research-and-experimental-practice/02-execute-and-report/examples/38-2-1.py",
+    "sha256": "466a8c9782bb9bb4ca8e71d1007c61e4603522d2ef620642dd614a64c0204caa",
+    "cases": [
+      {
+        "input": 1.3,
+        "observed": "0.3"
+      },
+      {
+        "input": 1.0,
+        "observed": "0.0"
+      },
+      {
+        "input": 0.8,
+        "observed": "-0.2"
+      }
+    ]
+  },
+  {
+    "id": "38.3",
+    "script": "38-research-and-experimental-practice/03-advanced-electives/examples/38-3.py",
+    "sha256": "5d77dff7528d76a3596338b4e13f2b5579a895e1a8f2d90c50a65c0ea3cf64ce",
+    "cases": [
+      {
+        "input": [
+          "north"
+        ],
+        "observed": "['north']"
+      },
+      {
+        "input": [
+          "west"
+        ],
+        "observed": "[]"
+      },
+      {
+        "input": [
+          "east",
+          "west"
+        ],
+        "observed": "['east']"
+      }
+    ]
+  },
+  {
+    "id": "38.3.1",
+    "script": "38-research-and-experimental-practice/03-advanced-electives/examples/38-3-1.py",
+    "sha256": "1e1395bcb2b4f356cca8e9fd00cac4ba96de8f0507161c42014ff963a192970d",
+    "cases": [
+      {
+        "input": 200,
+        "observed": "200 metres"
+      },
+      {
+        "input": 1000,
+        "observed": "0 metres"
+      },
+      {
+        "input": 2500,
+        "observed": "1500 metres"
+      }
+    ]
+  },
+  {
+    "id": "38.3.2",
+    "script": "38-research-and-experimental-practice/03-advanced-electives/examples/38-3-2.py",
+    "sha256": "8711277d11ad4c5edc8c19a762e6cfc371d4e0afe9cabb7ef3c9437bdfe09775",
+    "cases": [
+      {
+        "input": [
+          5,
+          5,
+          5
+        ],
+        "observed": "residual 0 boundary error 10"
+      },
+      {
+        "input": [
+          0,
+          5,
+          10
+        ],
+        "observed": "residual 0 boundary error 0"
+      },
+      {
+        "input": [
+          0,
+          8,
+          10
+        ],
+        "observed": "residual -6 boundary error 0"
+      }
+    ]
+  },
+  {
+    "id": "38.3.3",
+    "script": "38-research-and-experimental-practice/03-advanced-electives/examples/38-3-3.py",
+    "sha256": "2538ebfb772fc55bc78d777d1816344f5b8b4b0e73a372f98a1869c600253dff",
+    "cases": [
+      {
+        "input": [
+          "A",
+          "B"
+        ],
+        "observed": "B"
+      },
+      {
+        "input": [
+          "C"
+        ],
+        "observed": "C"
+      },
+      {
+        "input": [],
+        "observed": "abstain"
+      }
+    ]
+  }
+]

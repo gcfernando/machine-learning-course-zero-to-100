@@ -1,0 +1,255 @@
+[
+  {
+    "id": "34.1",
+    "script": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/examples/34-1.py",
+    "sha256": "e5c03d812cdd5c77ebe565e78c2d8e6a9c86110564c41c2dc7f5ea5aabac214b",
+    "cases": [
+      {
+        "input": 0.6,
+        "observed": "review"
+      },
+      {
+        "input": 0.95,
+        "observed": "automatic"
+      },
+      {
+        "input": 0.1,
+        "observed": "automatic"
+      }
+    ]
+  },
+  {
+    "id": "34.1.1",
+    "script": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/examples/34-1-1.py",
+    "sha256": "600be6b32b909b259264d49422880dc9a83e81fb512c059aa4abdc578d9567f3",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "1.0 0.25"
+      },
+      {
+        "input": 3,
+        "observed": "0.75 0.333"
+      },
+      {
+        "input": 2,
+        "observed": "0.5 0.0"
+      }
+    ]
+  },
+  {
+    "id": "34.2",
+    "script": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/examples/34-2.py",
+    "sha256": "ec996eaa06caacd6a31b8b49c298e8c9152e3de1a550417efe1cc31af3b2cb11",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "5"
+      },
+      {
+        "input": 0,
+        "observed": "1"
+      },
+      {
+        "input": 8,
+        "observed": "9"
+      }
+    ]
+  },
+  {
+    "id": "34.2.1",
+    "script": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/examples/34-2-1.py",
+    "sha256": "919c6886740422d89603552713818891974bec7a7f4e169516c65e88fcd48efb",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "mean slope 2.0 predictive variance at 2 3.0"
+      },
+      {
+        "input": 2,
+        "observed": "mean slope 1.0 predictive variance at 2 3.0"
+      },
+      {
+        "input": -2,
+        "observed": "mean slope -1.0 predictive variance at 2 3.0"
+      }
+    ]
+  },
+  {
+    "id": "34.2.2",
+    "script": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/examples/34-2-2.py",
+    "sha256": "c6a5396925694df82bba75e6fa2848720c7dd4cc465593d56bd0eda9df0c9cc9",
+    "cases": [
+      {
+        "input": 1,
+        "observed": "0.607"
+      },
+      {
+        "input": 0,
+        "observed": "1.0"
+      },
+      {
+        "input": 3,
+        "observed": "0.011"
+      }
+    ]
+  },
+  {
+    "id": "34.2.3",
+    "script": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/examples/34-2-3.py",
+    "sha256": "3a835db37b7d8e5a7984027a466d1bb3da2eed51cb45532d3e4a6cdd8e4c982e",
+    "cases": [
+      {
+        "input": 2,
+        "observed": "12.0"
+      },
+      {
+        "input": 20,
+        "observed": "15.0"
+      },
+      {
+        "input": 0,
+        "observed": "10.0"
+      }
+    ]
+  },
+  {
+    "id": "34.3",
+    "script": "34-probabilistic-ml-and-uncertainty/03-probabilistic-graphical-models/examples/34-3.py",
+    "sha256": "0e6d168e11b1c4f7e55ef176a02dfe1f4b379601ac6b4bf274f6c054c3fd0e10",
+    "cases": [
+      {
+        "input": 0.2,
+        "observed": "0.18"
+      },
+      {
+        "input": 0.5,
+        "observed": "0.45"
+      },
+      {
+        "input": 0.0,
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "34.3.1",
+    "script": "34-probabilistic-ml-and-uncertainty/03-probabilistic-graphical-models/examples/34-3-1.py",
+    "sha256": "f3f68053760d68c60cf190087bd3211459ac5cdd1a9dd56434978208a24f28df",
+    "cases": [
+      {
+        "input": 0.2,
+        "observed": "0.692"
+      },
+      {
+        "input": 0.5,
+        "observed": "0.9"
+      },
+      {
+        "input": 0.1,
+        "observed": "0.5"
+      }
+    ]
+  },
+  {
+    "id": "34.4",
+    "script": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/examples/34-4.py",
+    "sha256": "10c52d3aa6a278afbe69cc04d843de1be32a61748d6eb4ec3a05d3f45d1b4b20",
+    "cases": [
+      {
+        "input": 2,
+        "observed": "8 12 4"
+      },
+      {
+        "input": 0,
+        "observed": "10 10 0"
+      },
+      {
+        "input": 4,
+        "observed": "6 14 8"
+      }
+    ]
+  },
+  {
+    "id": "34.4.1",
+    "script": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/examples/34-4-1.py",
+    "sha256": "9aa54f99e52f70dbf18c5190de8152729612abfc5f192b83f244fb0259c1a00f",
+    "cases": [
+      {
+        "input": 0.4,
+        "observed": "2"
+      },
+      {
+        "input": 0.2,
+        "observed": "4"
+      },
+      {
+        "input": 0.1,
+        "observed": "inf"
+      }
+    ]
+  },
+  {
+    "id": "34.4.2",
+    "script": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/examples/34-4-2.py",
+    "sha256": "2076444f2e862c0069639d65193dc9e59c0c9f87becabdf28f1c4306860a8918",
+    "cases": [
+      {
+        "input": [
+          1,
+          2,
+          3
+        ],
+        "observed": "0.667"
+      },
+      {
+        "input": [
+          2,
+          2,
+          2
+        ],
+        "observed": "0"
+      },
+      {
+        "input": [
+          0,
+          2,
+          4
+        ],
+        "observed": "2.667"
+      }
+    ]
+  },
+  {
+    "id": "34.4.3",
+    "script": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/examples/34-4-3.py",
+    "sha256": "2e7202746176e33ba6ace679e83d692ad4cb10f6e3f299b153433a8060085e8b",
+    "cases": [
+      {
+        "input": [
+          0.55,
+          0.35,
+          0.1
+        ],
+        "observed": "[0, 1]"
+      },
+      {
+        "input": [
+          0.8,
+          0.15,
+          0.05
+        ],
+        "observed": "[0]"
+      },
+      {
+        "input": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "observed": "[]"
+      }
+    ]
+  }
+]

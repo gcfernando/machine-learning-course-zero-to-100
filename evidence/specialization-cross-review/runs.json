@@ -1,0 +1,1265 @@
+{
+  "cases": [
+    {
+      "id": "30.1",
+      "input": [
+        "a",
+        "a",
+        "b"
+      ],
+      "observed": "3 rows; 2 entities",
+      "status": "passed"
+    },
+    {
+      "id": "30.1",
+      "input": [
+        "b",
+        "c",
+        "d"
+      ],
+      "observed": "3 rows; 3 entities",
+      "status": "passed"
+    },
+    {
+      "id": "30.1",
+      "input": [
+        "a",
+        "a",
+        "a"
+      ],
+      "observed": "3 rows; 1 entities",
+      "status": "passed"
+    },
+    {
+      "id": "30.1.1",
+      "input": "a,b",
+      "observed": "True",
+      "status": "passed"
+    },
+    {
+      "id": "30.1.1",
+      "input": "a,b ",
+      "observed": "False",
+      "status": "passed"
+    },
+    {
+      "id": "30.1.1",
+      "input": "a,c",
+      "observed": "False",
+      "status": "passed"
+    },
+    {
+      "id": "30.2",
+      "input": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "observed": "0.75",
+      "status": "passed"
+    },
+    {
+      "id": "30.2",
+      "input": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "observed": "0.25",
+      "status": "passed"
+    },
+    {
+      "id": "30.2",
+      "input": [
+        0,
+        0
+      ],
+      "observed": "1.0",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.1",
+      "input": [
+        "T1",
+        "T3"
+      ],
+      "observed": "['T1']",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.1",
+      "input": [
+        "T2"
+      ],
+      "observed": "['T2']",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.1",
+      "input": [
+        "T4"
+      ],
+      "observed": "[]",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.2",
+      "input": [
+        3,
+        1
+      ],
+      "observed": "0.75",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.2",
+      "input": [
+        1,
+        3
+      ],
+      "observed": "0.25",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.2",
+      "input": [
+        0,
+        0
+      ],
+      "observed": "undefined",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.3",
+      "input": [
+        "prior_contacts",
+        "duration"
+      ],
+      "observed": "['prior_contacts']",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.3",
+      "input": [
+        "channel"
+      ],
+      "observed": "['channel']",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.3",
+      "input": [
+        "duration"
+      ],
+      "observed": "[]",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.4",
+      "input": 3,
+      "observed": "0.75",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.4",
+      "input": 2,
+      "observed": "0.5",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.4",
+      "input": 4,
+      "observed": "1.0",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.5",
+      "input": 1.4,
+      "observed": "14.0 mm",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.5",
+      "input": 4.7,
+      "observed": "47.0 mm",
+      "status": "passed"
+    },
+    {
+      "id": "30.2.5",
+      "input": 5.9,
+      "observed": "59.0 mm",
+      "status": "passed"
+    },
+    {
+      "id": "30.3",
+      "input": [
+        -2,
+        4
+      ],
+      "observed": "3.0",
+      "status": "passed"
+    },
+    {
+      "id": "30.3",
+      "input": [
+        -1,
+        1
+      ],
+      "observed": "1.0",
+      "status": "passed"
+    },
+    {
+      "id": "30.3",
+      "input": [
+        0,
+        0
+      ],
+      "observed": "0.0",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.1",
+      "input": 3,
+      "observed": "36 thousands",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.1",
+      "input": 0,
+      "observed": "30 thousands",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.1",
+      "input": 7,
+      "observed": "44 thousands",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.2",
+      "input": [
+        190,
+        220
+      ],
+      "observed": "5.0 thousands",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.2",
+      "input": [
+        200,
+        200
+      ],
+      "observed": "10.0 thousands",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.2",
+      "input": [
+        180,
+        240
+      ],
+      "observed": "20.0 thousands",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.3",
+      "input": 2.5,
+      "observed": "250000 dollars",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.3",
+      "input": 1.2,
+      "observed": "120000 dollars",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.3",
+      "input": 0.75,
+      "observed": "75000 dollars",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.4",
+      "input": [
+        6,
+        7
+      ],
+      "observed": "1 rating steps",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.4",
+      "input": [
+        4,
+        7
+      ],
+      "observed": "3 rating steps",
+      "status": "passed"
+    },
+    {
+      "id": "30.3.4",
+      "input": [
+        7,
+        7
+      ],
+      "observed": "0 rating steps",
+      "status": "passed"
+    },
+    {
+      "id": "30.4",
+      "input": 255,
+      "observed": "1.0",
+      "status": "passed"
+    },
+    {
+      "id": "30.4",
+      "input": 0,
+      "observed": "0.0",
+      "status": "passed"
+    },
+    {
+      "id": "30.4",
+      "input": 128,
+      "observed": "0.502",
+      "status": "passed"
+    },
+    {
+      "id": "30.4.1",
+      "input": 28,
+      "observed": "784 features",
+      "status": "passed"
+    },
+    {
+      "id": "30.4.1",
+      "input": 2,
+      "observed": "4 features",
+      "status": "passed"
+    },
+    {
+      "id": "30.4.1",
+      "input": 14,
+      "observed": "196 features",
+      "status": "passed"
+    },
+    {
+      "id": "30.4.2",
+      "input": [
+        8,
+        2,
+        0
+      ],
+      "observed": "0.8",
+      "status": "passed"
+    },
+    {
+      "id": "30.4.2",
+      "input": [
+        4,
+        5,
+        1
+      ],
+      "observed": "0.4",
+      "status": "passed"
+    },
+    {
+      "id": "30.4.2",
+      "input": [
+        6,
+        0,
+        0
+      ],
+      "observed": "1.0",
+      "status": "passed"
+    },
+    {
+      "id": "30.5",
+      "input": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "observed": "[2, 2]",
+      "status": "passed"
+    },
+    {
+      "id": "30.5",
+      "input": [
+        1,
+        1,
+        1
+      ],
+      "observed": "[3]",
+      "status": "passed"
+    },
+    {
+      "id": "30.5",
+      "input": [
+        0,
+        0,
+        1
+      ],
+      "observed": "[1, 2]",
+      "status": "passed"
+    },
+    {
+      "id": "30.5.1",
+      "input": 100,
+      "observed": "1.414",
+      "status": "passed"
+    },
+    {
+      "id": "30.5.1",
+      "input": 20,
+      "observed": "1.02",
+      "status": "passed"
+    },
+    {
+      "id": "30.5.1",
+      "input": 0,
+      "observed": "1.0",
+      "status": "passed"
+    },
+    {
+      "id": "30.6",
+      "input": [
+        7,
+        5,
+        1,
+        1
+      ],
+      "observed": "True",
+      "status": "passed"
+    },
+    {
+      "id": "30.6",
+      "input": [
+        7,
+        6,
+        0,
+        0
+      ],
+      "observed": "False",
+      "status": "passed"
+    },
+    {
+      "id": "30.6",
+      "input": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "observed": "True",
+      "status": "passed"
+    },
+    {
+      "id": "30.6.1",
+      "input": "1,000+",
+      "observed": "1000 True",
+      "status": "passed"
+    },
+    {
+      "id": "30.6.1",
+      "input": "50+",
+      "observed": "50 True",
+      "status": "passed"
+    },
+    {
+      "id": "30.6.1",
+      "input": "100",
+      "observed": "100 False",
+      "status": "passed"
+    },
+    {
+      "id": "30.7",
+      "input": "speech",
+      "observed": "speaker",
+      "status": "passed"
+    },
+    {
+      "id": "30.7",
+      "input": "forecast",
+      "observed": "time",
+      "status": "passed"
+    },
+    {
+      "id": "30.7",
+      "input": "retrieval",
+      "observed": "query family",
+      "status": "passed"
+    },
+    {
+      "id": "34.1",
+      "input": 0.6,
+      "observed": "review",
+      "status": "passed"
+    },
+    {
+      "id": "34.1",
+      "input": 0.95,
+      "observed": "automatic",
+      "status": "passed"
+    },
+    {
+      "id": "34.1",
+      "input": 0.1,
+      "observed": "automatic",
+      "status": "passed"
+    },
+    {
+      "id": "34.1.1",
+      "input": 4,
+      "observed": "1.0 0.25",
+      "status": "passed"
+    },
+    {
+      "id": "34.1.1",
+      "input": 3,
+      "observed": "0.75 0.333",
+      "status": "passed"
+    },
+    {
+      "id": "34.1.1",
+      "input": 2,
+      "observed": "0.5 0.0",
+      "status": "passed"
+    },
+    {
+      "id": "34.2",
+      "input": 4,
+      "observed": "5",
+      "status": "passed"
+    },
+    {
+      "id": "34.2",
+      "input": 0,
+      "observed": "1",
+      "status": "passed"
+    },
+    {
+      "id": "34.2",
+      "input": 8,
+      "observed": "9",
+      "status": "passed"
+    },
+    {
+      "id": "34.2.1",
+      "input": 4,
+      "observed": "mean slope 2.0 predictive variance at 2 3.0",
+      "status": "passed"
+    },
+    {
+      "id": "34.2.1",
+      "input": 2,
+      "observed": "mean slope 1.0 predictive variance at 2 3.0",
+      "status": "passed"
+    },
+    {
+      "id": "34.2.1",
+      "input": -2,
+      "observed": "mean slope -1.0 predictive variance at 2 3.0",
+      "status": "passed"
+    },
+    {
+      "id": "34.2.2",
+      "input": 1,
+      "observed": "0.607",
+      "status": "passed"
+    },
+    {
+      "id": "34.2.2",
+      "input": 0,
+      "observed": "1.0",
+      "status": "passed"
+    },
+    {
+      "id": "34.2.2",
+      "input": 3,
+      "observed": "0.011",
+      "status": "passed"
+    },
+    {
+      "id": "34.2.3",
+      "input": 2,
+      "observed": "12.0",
+      "status": "passed"
+    },
+    {
+      "id": "34.2.3",
+      "input": 20,
+      "observed": "15.0",
+      "status": "passed"
+    },
+    {
+      "id": "34.2.3",
+      "input": 0,
+      "observed": "10.0",
+      "status": "passed"
+    },
+    {
+      "id": "34.3",
+      "input": 0.2,
+      "observed": "0.18",
+      "status": "passed"
+    },
+    {
+      "id": "34.3",
+      "input": 0.5,
+      "observed": "0.45",
+      "status": "passed"
+    },
+    {
+      "id": "34.3",
+      "input": 0.0,
+      "observed": "0.0",
+      "status": "passed"
+    },
+    {
+      "id": "34.3.1",
+      "input": 0.2,
+      "observed": "0.692",
+      "status": "passed"
+    },
+    {
+      "id": "34.3.1",
+      "input": 0.5,
+      "observed": "0.9",
+      "status": "passed"
+    },
+    {
+      "id": "34.3.1",
+      "input": 0.1,
+      "observed": "0.5",
+      "status": "passed"
+    },
+    {
+      "id": "34.4",
+      "input": 2,
+      "observed": "8 12 4",
+      "status": "passed"
+    },
+    {
+      "id": "34.4",
+      "input": 0,
+      "observed": "10 10 0",
+      "status": "passed"
+    },
+    {
+      "id": "34.4",
+      "input": 4,
+      "observed": "6 14 8",
+      "status": "passed"
+    },
+    {
+      "id": "34.4.1",
+      "input": 0.4,
+      "observed": "2",
+      "status": "passed"
+    },
+    {
+      "id": "34.4.1",
+      "input": 0.2,
+      "observed": "4",
+      "status": "passed"
+    },
+    {
+      "id": "34.4.1",
+      "input": 0.1,
+      "observed": "inf",
+      "status": "passed"
+    },
+    {
+      "id": "34.4.2",
+      "input": [
+        1,
+        2,
+        3
+      ],
+      "observed": "0.667",
+      "status": "passed"
+    },
+    {
+      "id": "34.4.2",
+      "input": [
+        2,
+        2,
+        2
+      ],
+      "observed": "0",
+      "status": "passed"
+    },
+    {
+      "id": "34.4.2",
+      "input": [
+        0,
+        2,
+        4
+      ],
+      "observed": "2.667",
+      "status": "passed"
+    },
+    {
+      "id": "34.4.3",
+      "input": [
+        0.55,
+        0.35,
+        0.1
+      ],
+      "observed": "[0, 1]",
+      "status": "passed"
+    },
+    {
+      "id": "34.4.3",
+      "input": [
+        0.8,
+        0.15,
+        0.05
+      ],
+      "observed": "[0]",
+      "status": "passed"
+    },
+    {
+      "id": "34.4.3",
+      "input": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "observed": "[]",
+      "status": "passed"
+    },
+    {
+      "id": "35.1",
+      "input": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "observed": "3 failures among 5",
+      "status": "passed"
+    },
+    {
+      "id": "35.1",
+      "input": [
+        0,
+        0
+      ],
+      "observed": "0 failures among 2",
+      "status": "passed"
+    },
+    {
+      "id": "35.1",
+      "input": [
+        1,
+        1,
+        1
+      ],
+      "observed": "3 failures among 3",
+      "status": "passed"
+    },
+    {
+      "id": "35.1.1",
+      "input": 3,
+      "observed": "2",
+      "status": "passed"
+    },
+    {
+      "id": "35.1.1",
+      "input": 2,
+      "observed": "1",
+      "status": "passed"
+    },
+    {
+      "id": "35.1.1",
+      "input": 4,
+      "observed": "2",
+      "status": "passed"
+    },
+    {
+      "id": "35.2",
+      "input": 3,
+      "observed": "0.533",
+      "status": "passed"
+    },
+    {
+      "id": "35.2",
+      "input": 2,
+      "observed": "0.4",
+      "status": "passed"
+    },
+    {
+      "id": "35.2",
+      "input": 4,
+      "observed": "0.6",
+      "status": "passed"
+    },
+    {
+      "id": "35.2.1",
+      "input": 0.693147,
+      "observed": "2.0",
+      "status": "passed"
+    },
+    {
+      "id": "35.2.1",
+      "input": -0.693147,
+      "observed": "0.5",
+      "status": "passed"
+    },
+    {
+      "id": "35.2.1",
+      "input": 0,
+      "observed": "1.0",
+      "status": "passed"
+    },
+    {
+      "id": "35.3",
+      "input": 1,
+      "observed": "concordant",
+      "status": "passed"
+    },
+    {
+      "id": "35.3",
+      "input": 0,
+      "observed": "unknown",
+      "status": "passed"
+    },
+    {
+      "id": "35.3",
+      "input": 1,
+      "observed": "concordant",
+      "status": "passed"
+    },
+    {
+      "id": "35.3.1",
+      "input": 0.8,
+      "observed": "0.05",
+      "status": "passed"
+    },
+    {
+      "id": "35.3.1",
+      "input": 0.4,
+      "observed": "0.45",
+      "status": "passed"
+    },
+    {
+      "id": "35.3.1",
+      "input": 1.0,
+      "observed": "0.0",
+      "status": "passed"
+    },
+    {
+      "id": "38.1",
+      "input": 0.72,
+      "observed": "True",
+      "status": "passed"
+    },
+    {
+      "id": "38.1",
+      "input": 0.65,
+      "observed": "False",
+      "status": "passed"
+    },
+    {
+      "id": "38.1",
+      "input": 0.76,
+      "observed": "False",
+      "status": "passed"
+    },
+    {
+      "id": "38.1.1",
+      "input": [
+        "c",
+        "d"
+      ],
+      "observed": "[]",
+      "status": "passed"
+    },
+    {
+      "id": "38.1.1",
+      "input": [
+        "b",
+        "c"
+      ],
+      "observed": "['b']",
+      "status": "passed"
+    },
+    {
+      "id": "38.1.1",
+      "input": [
+        "a",
+        "b"
+      ],
+      "observed": "['a', 'b']",
+      "status": "passed"
+    },
+    {
+      "id": "38.2",
+      "input": [
+        0.72,
+        0.68,
+        0.74
+      ],
+      "observed": "[0.02, -0.02, 0.04]",
+      "status": "passed"
+    },
+    {
+      "id": "38.2",
+      "input": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "observed": "[0.0, 0.0, 0.0]",
+      "status": "passed"
+    },
+    {
+      "id": "38.2",
+      "input": [
+        0.66,
+        0.68,
+        0.69
+      ],
+      "observed": "[-0.04, -0.02, -0.01]",
+      "status": "passed"
+    },
+    {
+      "id": "38.2.1",
+      "input": 1.3,
+      "observed": "0.3",
+      "status": "passed"
+    },
+    {
+      "id": "38.2.1",
+      "input": 1.0,
+      "observed": "0.0",
+      "status": "passed"
+    },
+    {
+      "id": "38.2.1",
+      "input": 0.8,
+      "observed": "-0.2",
+      "status": "passed"
+    },
+    {
+      "id": "38.3",
+      "input": [
+        "north"
+      ],
+      "observed": "['north']",
+      "status": "passed"
+    },
+    {
+      "id": "38.3",
+      "input": [
+        "west"
+      ],
+      "observed": "[]",
+      "status": "passed"
+    },
+    {
+      "id": "38.3",
+      "input": [
+        "east",
+        "west"
+      ],
+      "observed": "['east']",
+      "status": "passed"
+    },
+    {
+      "id": "38.3.1",
+      "input": 200,
+      "observed": "200 metres",
+      "status": "passed"
+    },
+    {
+      "id": "38.3.1",
+      "input": 1000,
+      "observed": "0 metres",
+      "status": "passed"
+    },
+    {
+      "id": "38.3.1",
+      "input": 2500,
+      "observed": "1500 metres",
+      "status": "passed"
+    },
+    {
+      "id": "38.3.2",
+      "input": [
+        5,
+        5,
+        5
+      ],
+      "observed": "residual 0 boundary error 10",
+      "status": "passed"
+    },
+    {
+      "id": "38.3.2",
+      "input": [
+        0,
+        5,
+        10
+      ],
+      "observed": "residual 0 boundary error 0",
+      "status": "passed"
+    },
+    {
+      "id": "38.3.2",
+      "input": [
+        0,
+        8,
+        10
+      ],
+      "observed": "residual -6 boundary error 0",
+      "status": "passed"
+    },
+    {
+      "id": "38.3.3",
+      "input": [
+        "A",
+        "B"
+      ],
+      "observed": "B",
+      "status": "passed"
+    },
+    {
+      "id": "38.3.3",
+      "input": [
+        "C"
+      ],
+      "observed": "C",
+      "status": "passed"
+    },
+    {
+      "id": "38.3.3",
+      "input": [],
+      "observed": "abstain",
+      "status": "passed"
+    },
+    {
+      "id": "39.1",
+      "input": 5,
+      "observed": "['metrics', 'split']",
+      "status": "passed"
+    },
+    {
+      "id": "39.1",
+      "input": 2,
+      "observed": "[]",
+      "status": "passed"
+    },
+    {
+      "id": "39.1",
+      "input": 9,
+      "observed": "['metrics', 'serving', 'split']",
+      "status": "passed"
+    },
+    {
+      "id": "39.1.1",
+      "input": [
+        "prediction",
+        "run"
+      ],
+      "observed": "['transfer']",
+      "status": "passed"
+    },
+    {
+      "id": "39.1.1",
+      "input": [
+        "prediction",
+        "run",
+        "transfer"
+      ],
+      "observed": "[]",
+      "status": "passed"
+    },
+    {
+      "id": "39.1.1",
+      "input": [],
+      "observed": "['prediction', 'run', 'transfer']",
+      "status": "passed"
+    },
+    {
+      "id": "39.2",
+      "input": 0.5,
+      "observed": "[0, 1, 1]",
+      "status": "passed"
+    },
+    {
+      "id": "39.2",
+      "input": 0.6,
+      "observed": "[0, 0, 1]",
+      "status": "passed"
+    },
+    {
+      "id": "39.2",
+      "input": 0.2,
+      "observed": "[1, 1, 1]",
+      "status": "passed"
+    },
+    {
+      "id": "39.2.1",
+      "input": 4,
+      "observed": "A 7 B 9",
+      "status": "passed"
+    },
+    {
+      "id": "39.2.1",
+      "input": 1,
+      "observed": "A 4 B 3",
+      "status": "passed"
+    },
+    {
+      "id": "39.2.1",
+      "input": 8,
+      "observed": "A 11 B 17",
+      "status": "passed"
+    },
+    {
+      "id": "39.3",
+      "input": [
+        1,
+        0
+      ],
+      "observed": "hold",
+      "status": "passed"
+    },
+    {
+      "id": "39.3",
+      "input": [
+        1,
+        1
+      ],
+      "observed": "ready for review",
+      "status": "passed"
+    },
+    {
+      "id": "39.3",
+      "input": [
+        0,
+        0
+      ],
+      "observed": "hold",
+      "status": "passed"
+    },
+    {
+      "id": "39.3.1",
+      "input": 13,
+      "observed": "5 minutes saved",
+      "status": "passed"
+    },
+    {
+      "id": "39.3.1",
+      "input": 18,
+      "observed": "0 minutes saved",
+      "status": "passed"
+    },
+    {
+      "id": "39.3.1",
+      "input": 21,
+      "observed": "-3 minutes saved",
+      "status": "passed"
+    },
+    {
+      "id": "39.3.2",
+      "input": 4,
+      "observed": "2 of 4",
+      "status": "passed"
+    },
+    {
+      "id": "39.3.2",
+      "input": 2,
+      "observed": "1 of 4",
+      "status": "passed"
+    },
+    {
+      "id": "39.3.2",
+      "input": 8,
+      "observed": "3 of 4",
+      "status": "passed"
+    },
+    {
+      "id": "39.4",
+      "input": 1,
+      "observed": "2 uncovered days",
+      "status": "passed"
+    },
+    {
+      "id": "39.4",
+      "input": 3,
+      "observed": "0 uncovered days",
+      "status": "passed"
+    },
+    {
+      "id": "39.4",
+      "input": 7,
+      "observed": "0 uncovered days",
+      "status": "passed"
+    },
+    {
+      "id": "39.4.1",
+      "input": [
+        2,
+        4,
+        3
+      ],
+      "observed": "[1, 1, 1]",
+      "status": "passed"
+    },
+    {
+      "id": "39.4.1",
+      "input": [
+        3,
+        5,
+        4
+      ],
+      "observed": "[0, 0, 0]",
+      "status": "passed"
+    },
+    {
+      "id": "39.4.1",
+      "input": [
+        5,
+        4,
+        7
+      ],
+      "observed": "[-2, 1, -3]",
+      "status": "passed"
+    },
+    {
+      "script": "30-practice-datasets/iris.py",
+      "stdout": "feature names ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']\nclass order ['setosa', 'versicolor', 'virginica'] train/test rows 105 45\nDummyClassifier accuracy 0.333\n[[15  0  0]\n [15  0  0]\n [15  0  0]]\nPipeline accuracy 0.911\n[[15  0  0]\n [ 0 14  1]\n [ 0  3 12]]\n",
+      "status": "passed"
+    },
+    {
+      "script": "34-probabilistic-ml-and-uncertainty/uncertainty.py",
+      "stdout": "small n 2 posterior mean/sd 12.0 0.816 absolute error (pool, separate, hierarchical) 3 3 1.0\nlarge n 20 posterior mean/sd 15.0 0.408 absolute error (pool, separate, hierarchical) 0 0 1.0\nnew n 0 posterior mean/sd 10.0 1.0 absolute error (pool, separate, hierarchical) 7 undefined 1.0\nGP latent predictions [ 0.802 -0.   ] standard deviations [0.283 1.   ]\nevaluation covered 3 of 4 width 4\nshifted covered 0 of 4 width 4\nlabel-set coverage 1 of 3 set sizes [2, 1, 0]\n",
+      "status": "passed"
+    },
+    {
+      "script": "35-survival-and-time-to-event-analysis/fleet.py",
+      "stdout": "day | at risk | KM survival | Cox survival (plan=1)\n1 8 0.875 0.862\n2 7 0.75 0.723\n4 5 0.6 0.575\n5 4 0.45 0.427\n7 2 0.225 0.235\n8 1 0.0 0.054\nhazard ratio 1.473\n",
+      "status": "passed"
+    },
+    {
+      "script": "38-research-and-experimental-practice/ablation.py",
+      "stdout": "seed 0 base and expanded MSE [1.3095 1.3201]\nseed 1 base and expanded MSE [0.9823 1.0386]\nseed 2 base and expanded MSE [1.3052 1.3322]\nseed 3 base and expanded MSE [1.1373 1.1361]\nseed 4 base and expanded MSE [1.0222 1.0142]\nseed 5 base and expanded MSE [0.9051 0.9046]\nseed 6 base and expanded MSE [1.0055 1.082 ]\nseed 7 base and expanded MSE [1.1649 1.1634]\nmean paired change 0.0199\nseeds harmed 4 of 8\npositive control MSE at seed 7 10.185\npositive control MSE at seed 7 1.1634\n",
+      "status": "passed"
+    }
+  ],
+  "missing_links": [],
+  "edge_checks": [
+    "discordant",
+    "tied prediction",
+    "zero coverage"
+  ],
+  "reviewer": "independent math agent"
+}

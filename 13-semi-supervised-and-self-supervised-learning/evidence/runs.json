@@ -1,0 +1,171 @@
+[
+  {
+    "id": "13.1",
+    "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.py",
+    "sha256": "5d070883b045ab0e1fe105914658a5030e3b2e995a19352ee0009c450366b7cf",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[0, 0, 1, 1]\n[0, 1]",
+    "stderr": ""
+  },
+  {
+    "id": "13.1.1",
+    "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.1.py",
+    "sha256": "33409c23faac5050f79b793d1fc0eb6269bd2945bbe281b42faae9ffb22b7dd1",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[0.1, 9.8, 0.1]\nlargest gap index 1",
+    "stderr": ""
+  },
+  {
+    "id": "13.1.2",
+    "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.2.py",
+    "sha256": "d3f417aadcdc3c7b33fa629f8472aabec5b93c382e62fa57fb2318cd88730e95",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[(0, 0), (2, 1)]",
+    "stderr": ""
+  },
+  {
+    "id": "13.1.3",
+    "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.3.py",
+    "sha256": "32ed7301f133015c319222f17aaf14b7be74076c2f99c16623a226d336a2117f",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.0225 True\n0.72",
+    "stderr": ""
+  },
+  {
+    "id": "13.1.4",
+    "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.4.py",
+    "sha256": "1af5434537d0d9e6c2fd44d4f8de0ba895b096ac62401c2d6c2576ffa6cca303",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/examples/13.1.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[1.0, 1.0]\n4.0 0.0\n1.5 2.5",
+    "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"
+  },
+  {
+    "id": "13.2",
+    "path": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/examples/13.2.py",
+    "sha256": "54206deb7bba2ef504caf8c8952e8124cb6fbd29c6b1ed03c73318984163cb36",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/02-self-supervised/examples/13.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[('pack', 'ship'), ('ship', 'deliver')]",
+    "stderr": ""
+  },
+  {
+    "id": "13.2.1",
+    "path": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/examples/13.2.1.py",
+    "sha256": "54db3423f21f2e2cad787b767932dbbe11886e7467a3320f88bd8b87b1f63c83",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/02-self-supervised/examples/13.2.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[[1, None], [3, 4]] 2",
+    "stderr": ""
+  },
+  {
+    "id": "13.2.2",
+    "path": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/examples/13.2.2.py",
+    "sha256": "bdbe1f3980fbb58a6be21b54c0938cf3501f30fc31c2e56a25a3c7329391771a",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/02-self-supervised/examples/13.2.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.731059 0.313262",
+    "stderr": ""
+  },
+  {
+    "id": "13.2.3",
+    "path": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/examples/13.2.3.py",
+    "sha256": "b7f075cd234e0f8682b504512718ed48e8db4f639fb5b51e8361bae93aec7162",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/02-self-supervised/examples/13.2.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[1.0, 1.0]\n3.0",
+    "stderr": ""
+  },
+  {
+    "id": "13.3",
+    "path": "13-semi-supervised-and-self-supervised-learning/03-related-settings/examples/13.3.py",
+    "sha256": "57cc77a7f23fad4bd2877b894af99c8bc73365727b58b601e4a6f1fd5608ddcb",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/03-related-settings/examples/13.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "B\nunlabeled",
+    "stderr": ""
+  },
+  {
+    "id": "13.3.1",
+    "path": "13-semi-supervised-and-self-supervised-learning/03-related-settings/examples/13.3.1.py",
+    "sha256": "996845af2c168957844ede036b689afaa0a88efdc17a2c990a27a2202869b5eb",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/03-related-settings/examples/13.3.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[0.0, 0.0, 10.0, 6.666667]\n4.166667",
+    "stderr": ""
+  },
+  {
+    "id": "13.3.2",
+    "path": "13-semi-supervised-and-self-supervised-learning/03-related-settings/examples/13.3.2.py",
+    "sha256": "cc8eca31873d77d15585cb568372ed6fdf857255ffc0ad17751b269c0b23d368",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/03-related-settings/examples/13.3.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "2.5 2.0\nclient squared errors [2.25, 0.25]",
+    "stderr": ""
+  },
+  {
+    "id": "13.3.3",
+    "path": "13-semi-supervised-and-self-supervised-learning/03-related-settings/examples/13.3.3.py",
+    "sha256": "97f7b8636d89a9b8c167945a1ee771010ff72974ab076b3c85ef020fbdca5f34",
+    "command": [
+      "python",
+      "13-semi-supervised-and-self-supervised-learning/03-related-settings/examples/13.3.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[(1.0, 1.0), (2.0, 2.0)] 0.84 0.48\n[(2.0, 2.0), (1.0, 1.0)] 0.84 0.48",
+    "stderr": ""
+  }
+]

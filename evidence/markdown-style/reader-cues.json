@@ -1,0 +1,13 @@
+{
+  "method": "Purpose-specific GFM callouts; Unicode icons supplement explicit text labels. Existing headings and all source body content remain byte-equivalent after removing the exact bounded insertion. No HTML conversion.",
+  "wrappers": {
+    "practice": "<!-- reader-cue: practice -->\n\n> [!TIP]\n> 🧪 **Practice first.** Predict the changed result and explain your steps before opening the answer. Use the fresh case to check that you can repeat the reasoning.\n\n<!-- /reader-cue -->",
+    "solution": "<!-- reader-cue: solution -->\n\n> [!NOTE]\n> ✅ **Compare, then retry.** Compare the assumptions, steps and result with your attempt. Close the answer and try the fresh case before moving on.\n\n<!-- /reader-cue -->",
+    "sources": "<!-- reader-cue: sources -->\n\n> [!NOTE]\n> 📚 **Source record.** Use each reference with its stated claim, version and review limits. A linked source and a tested local example provide different kinds of evidence.\n\n<!-- /reader-cue -->",
+    "review": "<!-- reader-cue: review -->\n\n> [!IMPORTANT]\n> 🔍 **Review evidence.** Read completed checks together with their stated limits. Follow the linked evidence before treating a requirement as accepted.\n\n<!-- /reader-cue -->",
+    "workshop": "<!-- reader-cue: workshop -->\n\n> [!TIP]\n> 🧪 **Work the example.** Read the assumptions, predict the output, then run the code. Attempt the changed case before opening its solution.\n\n<!-- /reader-cue -->",
+    "navigation": "<!-- reader-cue: navigation -->\n\n> [!NOTE]\n> 🧭 **Find your next step.** Use the lesson links to study the topic and the review links to inspect its evidence. Coverage counts and depth judgments answer different questions.\n\n<!-- /reader-cue -->",
+    "glossary": "<!-- reader-cue: glossary -->\n\n> [!TIP]\n> 📖 **Connect the terms.** Read a definition with its assumptions and example. Return to the linked lesson when you need the calculation or a practical task.\n\n<!-- /reader-cue -->",
+    "guide": "<!-- reader-cue: guide -->\n\n> [!NOTE]\n> 📌 **Reading guide.** Use the headings to locate the task, follow the linked files, and check the stated prerequisites before running an example.\n\n<!-- /reader-cue -->"
+  }
+}

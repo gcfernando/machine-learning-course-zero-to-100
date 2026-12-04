@@ -1,0 +1,74 @@
+{
+  "00-start-here-and-choose-a-learning-path/evidence/review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../../docs/course-route.md)** · [🧭 How to navigate](../../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "d38022959267a08db9c20bfce9bca3de624e3012bee846ae14a535c2c501c691"
+  },
+  "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/evidence/review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../../../docs/course-route.md)** · [🧭 How to navigate](../../../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "5486228e58da9b95c4aa1034b54d04f1ee002e62bf8bf4f5257deb27959d57af"
+  },
+  "04-machine-learning-fundamentals/evidence/review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../../docs/course-route.md)** · [🧭 How to navigate](../../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "365e1d47d4917e56f1fbe210be2bce5a6853c164397c9611f7c51a2dbb5ac689"
+  },
+  "08-feature-engineering-and-feature-selection/evidence/review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../../docs/course-route.md)** · [🧭 How to navigate](../../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "ff08d6ea7074495736100c2c23aded78276a4e0690846db8c1eb706d557bc75c"
+  },
+  "12-unsupervised-learning/evidence/review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../../docs/course-route.md)** · [🧭 How to navigate](../../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "3b4608b3ddf0a2386e905384f3587e2b84216b86da094e9b739780800e65c263"
+  },
+  "16-interpretability-and-explainable-ai-xai/evidence/review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../../docs/course-route.md)** · [🧭 How to navigate](../../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "ea2ef8c6676f337d8b4c0db7292660c7d0085b88164eac80223a879bbbc8ed28"
+  },
+  "20-natural-language-processing-nlp/evidence/review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../../docs/course-route.md)** · [🧭 How to navigate](../../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "5dd8400b361230bb26857e0f77078cdcdafcefdf9a664c88e3e570b94e240b62"
+  },
+  "32-getting-started-from-zero/evidence/gap-audit.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../../docs/course-route.md)** · [🧭 How to navigate](../../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "a1d4340644cea5be90086253b015327930af08e3a2b687543f00829c6a83c7b0"
+  },
+  "40-clean-your-first-dataset/evidence/gap-audit.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../../docs/course-route.md)** · [🧭 How to navigate](../../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "7c0db6f5c4161322077dedc3e70cea8c011656913d3addb19afaccd6b3afb8cd"
+  },
+  "docs/original-notes.md": {
+    "insertion": "\n<!-- page-design: reference -->\n\n> [!NOTE]\n> **🟦 Source reference · Use this document to look up the supplied curriculum or its source map. The course route lists the lessons in study order.**\n>\n> **[📚 Chapter 00–40 route](course-route.md)** · [🧭 How to navigate](reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "cd50219a43c589e6a5717d8a2907bfc29d8ef53760cefbc61ca3addfae2e7546"
+  },
+  "docs/reference/curriculum.md": {
+    "insertion": "\n<!-- page-design: reference -->\n\n> [!NOTE]\n> **🟦 Source reference · Use this document to look up the supplied curriculum or its source map. The course route lists the lessons in study order.**\n>\n> **[📚 Chapter 00–40 route](../course-route.md)** · [🧭 How to navigate](../reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "c9493821079e18bb14b179a425f909ef0d63c134b81e55b74a4cb10e359b20ea"
+  },
+  "docs/reference/production-brief.md": {
+    "insertion": "\n<!-- page-design: reference -->\n\n> [!NOTE]\n> **🟦 Source reference · Use this document to look up the supplied curriculum or its source map. The course route lists the lessons in study order.**\n>\n> **[📚 Chapter 00–40 route](../course-route.md)** · [🧭 How to navigate](../reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "0855fb1f0d005797f8cf339d5e74ed96ba1435c382cb7265a3506b96d64c32cc"
+  },
+  "evidence/cleaning-review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../docs/course-route.md)** · [🧭 How to navigate](../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "039ee2db0a17732373a2e5a43c78d5cfdfd8f8a22ff4115d390303c6250e6f64"
+  },
+  "evidence/first-run-review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../docs/course-route.md)** · [🧭 How to navigate](../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "a0b240182b7d975614190813f1cd89bdf99674f72078f295a63c2060c0cac998"
+  },
+  "evidence/math-language-review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../docs/course-route.md)** · [🧭 How to navigate](../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "ddf01e41cc67e460fb6171a5b26dc1d355f012b7d4ca66708c740afb4acd58ec"
+  },
+  "evidence/pilot-retest.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../docs/course-route.md)** · [🧭 How to navigate](../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "dc93908c6151215e0b08050949603360394beb75dd8fd7f2eb135996cdcaca77"
+  },
+  "evidence/pilot-review.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Review record · Read this evidence with its stated scope and date. The current course controls are described in the reading guide.**\n>\n> **[📚 Chapter 00–40 route](../docs/course-route.md)** · [🧭 How to navigate](../docs/reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "d2793b066d371bf1d0bc93ac1cdfca14bfb659ae27eb071d3cd9eaa6a0637cab"
+  },
+  "docs/checkpoint-07-visual-guide.md": {
+    "insertion": "\n<!-- page-design: review -->\n\n> [!IMPORTANT]\n> **🟪 Historical guide · Checkpoint 07 used a different route. For this edition, start at Chapter 00.**\n>\n> **[📚 Chapter 00–40 route](course-route.md)** · [🧭 How to navigate](reading-guide.md)\n\n<!-- /page-design -->\n\n",
+    "body_sha256": "033e852e15023f4f6a6b37592cc9ebd1dc178cab89396baedf9cc618e3a0199b"
+  }
+}

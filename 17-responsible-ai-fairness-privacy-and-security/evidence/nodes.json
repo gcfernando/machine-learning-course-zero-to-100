@@ -1,0 +1,342 @@
+[
+  {
+    "id": "17.1",
+    "role": "topic",
+    "parent": "17",
+    "path": "17-responsible-ai-fairness-privacy-and-security/01-governance/README.md",
+    "objective": "Record who is accountable and how decisions can be challenged",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/01-governance/figures/17.1.png",
+      "example_id": "math-17.1",
+      "fixture_id": "math02-17.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.1",
+      "anchor": "quiz-17-1",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/01-governance/solutions/17.1.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/01-governance/practice/17.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  },
+  {
+    "id": "17.2",
+    "role": "topic",
+    "parent": "17",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/README.md",
+    "objective": "Compare harms using an explicit decision policy",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.png",
+      "example_id": "math-17.2",
+      "fixture_id": "math02-17.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.2",
+      "anchor": "quiz-17-2",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/solutions/17.2.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/practice/17.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  },
+  {
+    "id": "17.2.1",
+    "role": "section",
+    "parent": "17.2",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/01-locate-bias-through-the-full-data-lifecycle.md",
+    "objective": "Locate bias through the full data lifecycle",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.1.png",
+      "example_id": "math-17.2.1",
+      "fixture_id": "math02-17.2.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.2.1",
+      "anchor": "quiz-17-2-1",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/solutions/17.2.1.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/practice/17.2.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  },
+  {
+    "id": "17.2.2",
+    "role": "section",
+    "parent": "17.2",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/02-name-the-denominator-in-each-fairness-definition.md",
+    "objective": "Name the denominator in each fairness definition",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.2.png",
+      "example_id": "math-17.2.2",
+      "fixture_id": "math02-17.2.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.2.2",
+      "anchor": "quiz-17-2-2",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/solutions/17.2.2.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/practice/17.2.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  },
+  {
+    "id": "17.2.3",
+    "role": "section",
+    "parent": "17.2",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/03-mitigate-a-stated-harm-and-verify-side-effects.md",
+    "objective": "Mitigate a stated harm and verify side effects",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.3.png",
+      "example_id": "math-17.2.3",
+      "fixture_id": "math02-17.2.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.2.3",
+      "anchor": "quiz-17-2-3",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/solutions/17.2.3.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/practice/17.2.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  },
+  {
+    "id": "17.2.4",
+    "role": "section",
+    "parent": "17.2",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/04-audit-intersections-and-uncertainty.md",
+    "objective": "Audit intersections and uncertainty",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.4.png",
+      "example_id": "math-17.2.4",
+      "fixture_id": "math02-17.2.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.2.4",
+      "anchor": "quiz-17-2-4",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/solutions/17.2.4.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/practice/17.2.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  },
+  {
+    "id": "17.2.5",
+    "role": "section",
+    "parent": "17.2",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/05-combine-fairness-evidence-with-recourse.md",
+    "objective": "Combine fairness evidence with recourse",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.5.png",
+      "example_id": "math-17.2.5",
+      "fixture_id": "math02-17.2.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.2.5",
+      "anchor": "quiz-17-2-5",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/solutions/17.2.5.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/practice/17.2.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  },
+  {
+    "id": "17.3",
+    "role": "topic",
+    "parent": "17",
+    "path": "17-responsible-ai-fairness-privacy-and-security/03-privacy/README.md",
+    "objective": "State the privacy mechanism and threat model",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/03-privacy/figures/17.3.png",
+      "example_id": "math-17.3",
+      "fixture_id": "math02-17.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.3",
+      "anchor": "quiz-17-3",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/03-privacy/solutions/17.3.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/03-privacy/practice/17.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  },
+  {
+    "id": "17.4",
+    "role": "topic",
+    "parent": "17",
+    "path": "17-responsible-ai-fairness-privacy-and-security/04-security/README.md",
+    "objective": "Enforce security at the tool and artifact boundary",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/04-security/figures/17.4.png",
+      "example_id": "math-17.4",
+      "fixture_id": "math02-17.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.4",
+      "anchor": "quiz-17-4",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/04-security/solutions/17.4.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/04-security/practice/17.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  },
+  {
+    "id": "17.5",
+    "role": "topic",
+    "parent": "17",
+    "path": "17-responsible-ai-fairness-privacy-and-security/05-safety/README.md",
+    "objective": "Plan abstention, robustness and resource evidence",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K25"
+    ],
+    "pair": {
+      "image": "17-responsible-ai-fairness-privacy-and-security/05-safety/figures/17.5.png",
+      "example_id": "math-17.5",
+      "fixture_id": "math02-17.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-17.5",
+      "anchor": "quiz-17-5",
+      "solution_path": "17-responsible-ai-fairness-privacy-and-security/05-safety/solutions/17.5.md",
+      "retry_path": "17-responsible-ai-fairness-privacy-and-security/05-safety/practice/17.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "17-responsible-ai-fairness-privacy-and-security/evidence/runs.json",
+    "review_evidence": "17-responsible-ai-fairness-privacy-and-security/review.md"
+  }
+]

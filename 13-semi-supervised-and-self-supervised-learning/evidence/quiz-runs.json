@@ -1,0 +1,257 @@
+[
+  {
+    "id": "13.1",
+    "case": "[0.3, 9.7]",
+    "observed": [
+      0,
+      1
+    ],
+    "expected": [
+      0,
+      1
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.1",
+    "case": "[0.4, 9.6]",
+    "observed": [
+      0,
+      1
+    ],
+    "expected": [
+      0,
+      1
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.1.1",
+    "case": "[0, 0.2, 0.3, 10]",
+    "observed": 2,
+    "expected": 2,
+    "status": "passed"
+  },
+  {
+    "id": "13.1.1",
+    "case": "[0, 4, 6, 10]",
+    "observed": 0,
+    "expected": 0,
+    "status": "passed"
+  },
+  {
+    "id": "13.1.2",
+    "case": "0.96",
+    "observed": [],
+    "status": "passed"
+  },
+  {
+    "id": "13.1.2",
+    "case": "0.8",
+    "observed": [
+      0,
+      2
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.1.3",
+    "case": "0.9",
+    "observed": [
+      0.0024999999999999935,
+      1
+    ],
+    "expected": [
+      0.0025,
+      1
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.1.3",
+    "case": "0.8",
+    "observed": [
+      0.04000000000000003,
+      0
+    ],
+    "expected": [
+      0.04,
+      0
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.1.4",
+    "case": "5",
+    "observed": [
+      4.999999999999999,
+      1.7999999999999996
+    ],
+    "expected": [
+      5.0,
+      1.8
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.1.4",
+    "case": "6",
+    "observed": [
+      5.999999999999998,
+      2.0999999999999996
+    ],
+    "expected": [
+      6.0,
+      2.1
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.2",
+    "case": "['pack', 'ship', 'deliver', 'receive']",
+    "observed": 3,
+    "expected": 3,
+    "status": "passed"
+  },
+  {
+    "id": "13.2",
+    "case": "['wash', 'dry', 'fold']",
+    "observed": 2,
+    "expected": 2,
+    "status": "passed"
+  },
+  {
+    "id": "13.2.1",
+    "case": "(1, 0)",
+    "observed": 3,
+    "expected": 3,
+    "status": "passed"
+  },
+  {
+    "id": "13.2.1",
+    "case": "(1, 1)",
+    "observed": 4,
+    "expected": 4,
+    "status": "passed"
+  },
+  {
+    "id": "13.2.2",
+    "case": "0",
+    "observed": [
+      0.5,
+      0.6931471805599453
+    ],
+    "expected": [
+      0.5,
+      0.6931471805599453
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.2.2",
+    "case": "2",
+    "observed": [
+      0.8807970779778824,
+      0.12692801104297252
+    ],
+    "expected": [
+      0.880797,
+      0.126928
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.2.3",
+    "case": "[1, 2]",
+    "observed": 3.0,
+    "expected": 3,
+    "status": "passed"
+  },
+  {
+    "id": "13.2.3",
+    "case": "[2, 2]",
+    "observed": 4.0,
+    "expected": 4,
+    "status": "passed"
+  },
+  {
+    "id": "13.3",
+    "case": "{'A': 0.9, 'B': 0.8, 'C': 0.49}",
+    "observed": "C",
+    "expected": "C",
+    "status": "passed"
+  },
+  {
+    "id": "13.3",
+    "case": "{'A': 0.5, 'B': 0.8, 'C': 0.2}",
+    "observed": "A",
+    "expected": "A",
+    "status": "passed"
+  },
+  {
+    "id": "13.3.1",
+    "case": "[0.0, 10.0, 10.0, 10.0]",
+    "observed": 4.583333333333333,
+    "expected": 4.583333333333333,
+    "status": "passed"
+  },
+  {
+    "id": "13.3.1",
+    "case": "[10.0, 10.0]",
+    "observed": 5.0,
+    "expected": 5,
+    "status": "passed"
+  },
+  {
+    "id": "13.3.2",
+    "case": "[(2, 1), (6, 5)]",
+    "observed": [
+      4.0,
+      3.0
+    ],
+    "expected": [
+      4,
+      3
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.3.2",
+    "case": "[(2, 1), (2, 3)]",
+    "observed": [
+      2.0,
+      2.0
+    ],
+    "expected": [
+      2,
+      2
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.3.3",
+    "case": "same optimum",
+    "observed": [
+      0.8400000000000001,
+      0.8400000000000001
+    ],
+    "expected": [
+      0.84,
+      0.84
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "13.3.3",
+    "case": "noisy target",
+    "observed": [
+      1.24,
+      1.1600000000000001
+    ],
+    "expected": [
+      1.24,
+      1.16
+    ],
+    "status": "passed"
+  }
+]

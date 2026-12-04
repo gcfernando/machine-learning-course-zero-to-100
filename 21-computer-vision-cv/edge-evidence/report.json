@@ -1,0 +1,85 @@
+{
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "versions": {
+      "numpy": "2.2.3",
+      "scipy": "1.15.1",
+      "scikit-learn": "1.6.1",
+      "onnx": "1.17.0",
+      "onnxruntime": "1.20.1",
+      "skl2onnx": "1.18.0"
+    }
+  },
+  "source": "original synthetic4x4bars",
+  "split": {
+    "train_groups": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "final_groups": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "train_images": 32,
+    "final_images": 8
+  },
+  "schema": "synthetic-bars-v1",
+  "onnx_opset": 17,
+  "artifact_bytes": 803,
+  "artifact_sha256": "17e0a188b875322761896bb151a64798e374ac9ee3fc9a08621b1ca68d1b4d93",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "max_probability_error": 6.294850762866844e-08,
+  "tolerance": 1e-05,
+  "correct": 8,
+  "total": 8,
+  "trusted_load_ms": 12.340299999777926,
+  "rejected_inputs": 4,
+  "checksum_rejected": true,
+  "schema_rejected": true,
+  "approved_recovery": true,
+  "benchmarks": {
+    "sklearn_single": {
+      "batch_size": 1,
+      "repeats": 200,
+      "median_ms": 0.444450000031793,
+      "p95_ms": 0.8278849994439947,
+      "quantile": "NumPylinear",
+      "includes": "inference call including validation for ONNX;excludes image preprocessing andtransport"
+    },
+    "onnx_single": {
+      "batch_size": 1,
+      "repeats": 200,
+      "median_ms": 0.028499999643827323,
+      "p95_ms": 0.04200500056867895,
+      "quantile": "NumPylinear",
+      "includes": "inference call including validation for ONNX;excludes image preprocessing andtransport"
+    },
+    "onnx_batch": {
+      "batch_size": 8,
+      "repeats": 200,
+      "median_ms": 0.04020000051241368,
+      "p95_ms": 0.055284999234572724,
+      "quantile": "NumPylinear",
+      "includes": "inference call including validation for ONNX;excludes image preprocessing andtransport"
+    }
+  },
+  "source_sha256": "25434407561dab76fb469e25630b440ca45030472fa5c1686f06d93165f1ccde"
+}

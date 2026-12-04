@@ -1,0 +1,197 @@
+[
+  {
+    "id": "5.1",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.py",
+    "sha256": "faf27a606e82b6be433a51c161d86b0ddd0ed944a4879bc0415fcc5835dbd908",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "['B', 'C']",
+    "stderr": ""
+  },
+  {
+    "id": "5.1.1",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.1.py",
+    "sha256": "fe3173d521d26332d052014aac84e17947a03809b5c861f7fdfbae1435110e8d",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "['B', 'C']\nwork items 2",
+    "stderr": ""
+  },
+  {
+    "id": "5.1.2",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.2.py",
+    "sha256": "756829d38788bbef5cc29af9f31a97908af50fd4342902cc75682bb4dc0d6563",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[('A', 0), ('B', 1), ('C', 0)]",
+    "stderr": ""
+  },
+  {
+    "id": "5.1.3",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.3.py",
+    "sha256": "6941274211f3a82351a3badba025e3af277d07e065ebbe47f57ee3cb4b9388d6",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "1 1\ncost units 10",
+    "stderr": ""
+  },
+  {
+    "id": "5.1.4",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.4.py",
+    "sha256": "f87a944c37c03e10ac29bd22aede5e55d6acdf6df42a694743ab8cd1ee672e00",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[120]\nserial capacity 20.0",
+    "stderr": ""
+  },
+  {
+    "id": "5.1.5",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.5.py",
+    "sha256": "3c1660bd0198bc55fe122663849af1eae62bc5c3b6fbb290cd8cfd91f8b171b3",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/01-problem-definition/examples/5.1.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "['prior_contacts']\noutcome ends 17 label arrives 20",
+    "stderr": ""
+  },
+  {
+    "id": "5.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.py",
+    "sha256": "cc5f4b40e437cf3852a3ea99325eadbcb4b69410c5b85d80e4ab0e4f8a1897ab",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "2 2",
+    "stderr": ""
+  },
+  {
+    "id": "5.2.1",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.1.py",
+    "sha256": "aa2fe1038f8fa4ab77aa66791ee38daf3eef47441381d62d455af39b3f0757c6",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[2, 4]",
+    "stderr": ""
+  },
+  {
+    "id": "5.2.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.2.py",
+    "sha256": "b5acb310f2caa4611b930fb0c2bd0b2aa037370239a205f1e9e41e77bcb2a403",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "synthetic-v1 1\nTrue\nFalse",
+    "stderr": ""
+  },
+  {
+    "id": "5.2.3",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.3.py",
+    "sha256": "e2b39d227b98b4fd7fcdc22fe969e88654e47d102cb0a37e6244fa60c5b7431f",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "3 of 4\n0.5",
+    "stderr": ""
+  },
+  {
+    "id": "5.2.4",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.4.py",
+    "sha256": "5b3a3c98eea9586e0b87daf6ed33e1f8537b8f3410fc83cd7f15a03908329a4c",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "raw 4\nmissing 1\ninvalid 1\nrepeated IDs 1",
+    "stderr": ""
+  },
+  {
+    "id": "5.2.5",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.5.py",
+    "sha256": "7ba2c8fb1ea7c5ee6d71e181c4fcf482392eb869f26d46d2fdca55ef00c60074",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "['items', 'order_id']",
+    "stderr": ""
+  },
+  {
+    "id": "5.2.6",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.6.py",
+    "sha256": "f597cd40146b2a1f3c83e81db0cd20e9d4d267e7f20f1b7324a4af766ed8eb1c",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.6.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "p2 110\nunique ingested 1",
+    "stderr": ""
+  },
+  {
+    "id": "5.2.7",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.7.py",
+    "sha256": "c69eb67b9d4e3682369462b936e2062d748f52dfb38893efada3ea7b3c9b2df8",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.7.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[1]\n0 v1",
+    "stderr": ""
+  },
+  {
+    "id": "5.2.8",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.8.py",
+    "sha256": "652df4f8a96009d0232645a64ba68e5691a7edb249834ebfcb9046e5cae84930",
+    "command": [
+      "python",
+      "05-problem-framing-and-data-collection/02-data-collection/examples/5.2.8.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "3 1\n5\nRejected ambiguous lookup",
+    "stderr": ""
+  }
+]

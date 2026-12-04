@@ -1,0 +1,8 @@
+{
+  "regression_losses": "passed",
+  "probability_and_ranking": "passed",
+  "updates_schedules_clipping": "passed",
+  "regularization_and_checkpoint": "passed",
+  "search_budgets_and_selection": "passed",
+  "gradient_tolerance": "passed"
+}

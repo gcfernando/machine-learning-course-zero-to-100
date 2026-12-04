@@ -1,0 +1,152 @@
+[
+  {
+    "id": "7.1",
+    "example": "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1.py",
+    "sha256": "bd768dc221d40461fc137b728f90c47c86c87364b22d47e855a36007719c8b38",
+    "output": "2 2.0"
+  },
+  {
+    "id": "7.1.1",
+    "example": "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-1.py",
+    "sha256": "e6689645b71098af11545dd9bc62d156ab0bbc25ab789a4baad5537278a304b9",
+    "output": "[None, 0, None, 4]\n2"
+  },
+  {
+    "id": "7.1.2",
+    "example": "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-2.py",
+    "sha256": "114f9ef6ac7b0802631ae3993e1efbb267e7b84c4b8433a5cd6aab4a68b03d96",
+    "output": "day 0.0\nnight 0.5"
+  },
+  {
+    "id": "7.1.3",
+    "example": "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3.py",
+    "sha256": "daf2597d7831e71c06075ec69e37fd78e526e19ea50b9ca745ce931a10d2710b",
+    "output": "[4, 100]"
+  },
+  {
+    "id": "7.1.3.1",
+    "example": "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3-1.py",
+    "sha256": "464071bfcf7ef89f2e795804d774ec777a873aa267a5136b1eb93c1453ad9b45",
+    "output": "[(4, 2)] 1"
+  },
+  {
+    "id": "7.1.3.2",
+    "example": "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3-2.py",
+    "sha256": "09c07dd2a8e8d0b3cb6adf4a1bc2b76c07e4f51b1a8c5cc2890ade6e5cce1e18",
+    "output": "online 10\nretrospective 13.0"
+  },
+  {
+    "id": "7.1.3.3",
+    "example": "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3-3.py",
+    "sha256": "1668d5d55d775d8f370ba693e7e88d2500f115bf6ac2f49f24e183cc422bcab0",
+    "output": "(4, 9) 9"
+  },
+  {
+    "id": "7.1.3.4",
+    "example": "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3-4.py",
+    "sha256": "9dbb315c6779e639916fffbcd2b355ae6ded881c51b512dce346bbe442457cbf",
+    "output": "4 0\n4 1\n0 0"
+  },
+  {
+    "id": "7.2",
+    "example": "07-data-cleaning-and-preprocessing/02-removing-duplicates/examples/7-2.py",
+    "sha256": "49302807cc7a26f0a86a1f3690936003e42f4febed72e2d9eea3713bae360370",
+    "output": "[('A', 4), ('B', 4)]"
+  },
+  {
+    "id": "7.2.1",
+    "example": "07-data-cleaning-and-preprocessing/02-removing-duplicates/examples/7-2-1.py",
+    "sha256": "4bdd6065957d07782837cf26372f429a15a683f9e7c6d66300ce0075a2be63a8",
+    "output": "[('P1', 2), ('P2', 2)]\nTrue"
+  },
+  {
+    "id": "7.2.2",
+    "example": "07-data-cleaning-and-preprocessing/02-removing-duplicates/examples/7-2-2.py",
+    "sha256": "7b477ef997282aa47a7596f7f77c0bfedf978fdd9789b6024548b9b0aa2db0cb",
+    "output": "['north dock', 'north dock', 'north docks']"
+  },
+  {
+    "id": "7.3",
+    "example": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3.py",
+    "sha256": "b470f498e3e8e777c6a672fc3f09ef33fc05a70a5a02c391351ca15f14a37b1f",
+    "output": "[2, 0.75]"
+  },
+  {
+    "id": "7.3.1",
+    "example": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3-1.py",
+    "sha256": "25f39ebd8df3f62d2ab9915a52133e494f35203581e982580d2c804b3b26f6fa",
+    "output": "2025-04-03\n2025-03-04"
+  },
+  {
+    "id": "7.3.1.1",
+    "example": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3-1-1.py",
+    "sha256": "19bac2241416db8a14eae02ba8afbdf950f504921b1d1718700ad1ab10a7a546",
+    "output": "00123 NA 1.25\n123"
+  },
+  {
+    "id": "7.3.2",
+    "example": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3-2.py",
+    "sha256": "6209bd9c077265fbf951ba99f42e2c075fb0f642dee749cfea37419fe5ad376e",
+    "output": "STD standard\nstandard standard\nstandrd review"
+  },
+  {
+    "id": "7.3.3",
+    "example": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3-3.py",
+    "sha256": "4d14245fd9c18483f4cb7b001d23eb0dd644aa5802a0a0c8aa1b2719a8607f2f",
+    "output": "A accept\nB end_before_start"
+  },
+  {
+    "id": "7.5",
+    "example": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5.py",
+    "sha256": "6bbf02622812f295e57f7f73a3a8168220d13f1de89cec791191fd84cc3425b8",
+    "output": "001 0 True"
+  },
+  {
+    "id": "7.5.1",
+    "example": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-1.py",
+    "sha256": "1629ca4e25cce35912e684128bb3e26c0160a9482738d4b9814e5269065182a8",
+    "output": "['not', 'late']\n1"
+  },
+  {
+    "id": "7.5.2",
+    "example": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-2.py",
+    "sha256": "d8b6e752d8b8788e2c904af52ce47ed6de6f050a0b0cd40b341c0af6ee922332",
+    "output": "'Y' True\n'N' False\n'' None"
+  },
+  {
+    "id": "7.5.3",
+    "example": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-3.py",
+    "sha256": "9372c82c2506a222262ff5298b26d600d003379b4e53f591e871a79de0bf7751",
+    "output": "1.0"
+  },
+  {
+    "id": "7.5.4",
+    "example": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-4.py",
+    "sha256": "597cd401df8571f49436c033826a0ee3abedf5ae28cbab9463819a249f748254",
+    "output": "False\nTrue"
+  },
+  {
+    "id": "7.5.5",
+    "example": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-5.py",
+    "sha256": "54248980b7cb4223d58fa4965ef97cd7f5c311c33ce0f10123bf036070040969",
+    "output": "2 3\nTrue"
+  },
+  {
+    "id": "7.5.6",
+    "example": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-6.py",
+    "sha256": "2afa528fb10c1b0cc0a12163ca94b0e9568c762ca7315845fd808e4e996fd569",
+    "output": "A True\nB False\nFalse"
+  },
+  {
+    "id": "7.6",
+    "example": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/examples/7-6.py",
+    "sha256": "b272abf4f3197622fadcc7bd51d7e769d566054a7d74fd06d2ed77c90620f828",
+    "output": "0.1 0.5"
+  },
+  {
+    "id": "7.6.1",
+    "example": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/examples/7-6-1.py",
+    "sha256": "1c22210b0dc10add8bff8c6598d5e0190b31e795a99d08cc8ea0b20aa71c98c2",
+    "output": "0.1\n0.5"
+  }
+]

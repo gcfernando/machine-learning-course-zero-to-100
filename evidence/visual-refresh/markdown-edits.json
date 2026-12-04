@@ -1,0 +1,298 @@
+{
+  "files": {
+    "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md": {
+      "replacements": [
+        {
+          "before": "Look first at order C. Its bar reaches three items, so it qualifies for Yes.",
+          "after": "![Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.](../figures/orders.png)\n\nLook first at order C. Its bar reaches three items, so it qualifies for Yes."
+        }
+      ],
+      "reason": "Show the input bar chart referenced in the following paragraph; the paired decision diagram still precedes it."
+    },
+    "20-natural-language-processing-nlp/06-evaluation/README.md": {
+      "replacements": [
+        {
+          "before": "![Input query — (0,3,\"PER\"). Fitting and representation — Score complete entity spans separately from tokens. Checked result — 0.75.](figures/20-6.png)",
+          "after": "![Input query (0, 3, \"PER\") predicts only part of the gold entity. Exact entity precision, recall and F1 are 0.0; token accuracy is 0.75.](figures/20-6.png)"
+        },
+        {
+          "before": "![Gold person span covers characters zero through eight, while the prediction stops at three and misses Lane.](figures/entity-boundary.png)",
+          "after": "![The gold person span starts at index 0 and stops before index 8. The prediction stops before index 3 and misses Lane.](figures/entity-boundary.png)"
+        }
+      ],
+      "reason": "Correctly distinguish exact entity scores from token accuracy in the image alternative; numeric program and all exercise text remain unchanged. Clarify the actual half-open character offsets of the supplementary span diagram; no code, task or scoring change."
+    },
+    "00-start-here-and-choose-a-learning-path/05-visuals-and-python/README.md": {
+      "replacements": [
+        {
+          "before": "![Each cross is one meter reading. The crosses at 10 through 18 are close together. The final cross at 40 is separated by twenty-two units.](figures/example.png)\n\nEach cross is one meter reading. The crosses at 10 through 18 are close together. The final cross at 40 is separated by twenty-two units.",
+          "after": "![Each dot marks one meter reading. The dots from 10 through 18 are close together. The next dot, at 40, is twenty-two units beyond 18.](figures/example.png)\n\nEach dot marks one meter reading. The dots from 10 through 18 are close together. The next dot, at 40, is twenty-two units beyond 18."
+        },
+        {
+          "before": "one cross per reading, a labeled horizontal scale and the same units throughout. Read the crosses",
+          "after": "one dot per reading, a labeled horizontal scale and the same units throughout. Read the dots"
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "07-data-cleaning-and-preprocessing/04-handling-outliers/README.md": {
+      "replacements": [
+        {
+          "before": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each cross represents one reading. The horizontal axis starts at zero units. The marks share one scale.",
+          "after": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each dot represents one reading. The horizontal axis starts at zero units. The marks share one scale."
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "07-data-cleaning-and-preprocessing/04-handling-outliers/01-detection-methods.md": {
+      "replacements": [
+        {
+          "before": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.1.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each cross represents one reading. The horizontal axis starts at zero units. The marks share one scale.",
+          "after": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.1.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each dot represents one reading. The horizontal axis starts at zero units. The marks share one scale."
+        },
+        {
+          "before": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.1.1.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each cross represents one reading. The horizontal axis starts at zero units. The marks share one scale.",
+          "after": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.1.1.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each dot represents one reading. The horizontal axis starts at zero units. The marks share one scale."
+        },
+        {
+          "before": "![For the sample 10, 15, 20, 1000, z-score has no flag, modified z-score and IQR each flag 1000.](figures/7.4.1.2.png)\n\nLook first at the labels that identify each policy or later reading, then the numerical vertical scale. The displayed values reproduce the script below, rounded to three decimals for decision scores.",
+          "after": "![For the sample 10, 15, 20, 1000, z-score has no flag, modified z-score and IQR each flag 1000.](figures/7.4.1.2.png)\n\nRead each rule and its result. The ordinary z-score flags no reading. The modified z-score and the IQR rule both flag 1000."
+        },
+        {
+          "before": "![Later 14 has positive score 0.129. Later 40 has negative score -0.010 and receives the review flag.](figures/7.4.1.3.png)\n\nLook first at the labels that identify each policy or later reading, then the numerical vertical scale. The displayed values reproduce the script below, rounded to three decimals for decision scores.",
+          "after": "![Later 14 has positive score 0.129. Later 40 has negative score -0.010 and receives the review flag.](figures/7.4.1.3.png)\n\nFind zero on the horizontal score axis. The later reading of 14 scores 0.129, to the right of zero. The reading of 40 scores −0.01, to the left. The plot displays the program’s decision scores rounded to three decimal places."
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "07-data-cleaning-and-preprocessing/04-handling-outliers/02-handling-strategies.md": {
+      "replacements": [
+        {
+          "before": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.2.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each cross represents one reading. The horizontal axis starts at zero units. The marks share one scale.",
+          "after": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.2.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each dot represents one reading. The horizontal axis starts at zero units. The marks share one scale."
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "07-data-cleaning-and-preprocessing/04-handling-outliers/03-choose-a-response.md": {
+      "replacements": [
+        {
+          "before": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.3.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each cross represents one reading. The horizontal axis starts at zero units. The marks share one scale.",
+          "after": "![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](figures/7.4.3.png)\n\nLook first at the marks from 10 to 18, then follow the empty gap to 40. Each dot represents one reading. The horizontal axis starts at zero units. The marks share one scale."
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/README.md": {
+      "replacements": [
+        {
+          "before": "![After reading 2 items the total is 2. After 4 more it is 6. After 6 more it is 12 parcels.](figures/batch.png)\n\nLook first at the left bar. Each label names the next input read. The bar height measures the total so far, in parcels. These are three orders in one batch.",
+          "after": "![After reading 2 items the total is 2. After 4 more it is 6. After 6 more it is 12 parcels.](figures/batch.png)\n\nStart with the top bar. Its label names the first input. Read down the chart and compare the bar lengths to see the running total rise from 2 to 6 to 12 parcels across the three orders."
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md": {
+      "replacements": [
+        {
+          "before": "![Positions zero, one and two hold respectively 2, 4 and 6 items.](figures/fundamentals.png)\n\nRead the position labels first. The bar heights are items in each order. Filtering this list at four preserves positions one and two in their original order.",
+          "after": "![Positions zero, one and two hold respectively 2, 4 and 6 items.](figures/fundamentals.png)\n\nRead the position labels first. The bar lengths show the number of items in each order. Filtering this list at four preserves positions one and two in their original order."
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md": {
+      "replacements": [
+        {
+          "before": "![Thresholds 3, 4 and 5 give 2, 3 and 2 correct training guesses out of 4.](../figures/training.png)\n\nLook first at the middle bar. Three correct guesses is the largest count, so choose threshold 4. The vertical scale counts correct predictions with denominator four. The horizontal labels name the candidate thresholds.",
+          "after": "![Thresholds 3, 4 and 5 give 2, 3 and 2 correct training guesses out of 4.](../figures/training.png)\n\nRead the three threshold labels from top to bottom. The middle bar, threshold 4, shows three correct predictions out of four. Each other threshold gives two correct predictions."
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "33-math-bridge/02-algebra-functions-and-graphs/README.md": {
+      "replacements": [
+        {
+          "before": "![Two parcels pass through the rule three plus two times input, producing seven minutes.](rule-machine.png)\n\nStart at the left box. Follow the arrow through the calculation and read seven minutes at the right. A project can compare this estimate with actual packing times later. The numbers here describe a proposed synthetic rule.",
+          "after": "![Two parcels pass through the rule three plus two times input, producing seven minutes.](rule-machine.png)\n\nStart at the top box with two parcels. Follow the arrows through the calculation to the result of seven minutes. A project can compare this estimate with actual packing times later. The numbers here describe a proposed synthetic rule."
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/03-visualization-libraries.md": {
+      "replacements": [
+        {
+          "before": "![Horizontal labels = van A, van B; Bar heights = 2 parcels, 5 parcels; Vertical baseline = zero parcels; Saved plot = outputs/van-parcels.png.](figures/1-2-3.png)\n\nRead the boxes from top to bottom. Saved plot = outputs/van-parcels.png is the result to check. The labels above preserve the input names and units.",
+          "after": "![Horizontal bars show Van A with 2 parcels and Van B with 5, both measured from zero.](figures/1-2-3.png)\n\nRead the van names from top to bottom and compare the bar lengths. The plot below shows the same two counts with vertical bars, as saved by the Python example."
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "33-math-bridge/01-arithmetic/01-compare-units.md": {
+      "replacements": [
+        {
+          "before": "Read the filled marks first.",
+          "after": "Read the count beside each bar first."
+        },
+        {
+          "before": "![Orders that finished on time. On time       ■ ■ ■. Late               □](share.png)",
+          "after": "![Three orders finished on time and one was late. The two bars show counts from zero.](share.png)"
+        }
+      ],
+      "reason": "Match the reading directions and alternative text to the actual marks, units and orientation of the refreshed figure."
+    },
+    "40-clean-your-first-dataset/01-read-the-raw-order-files/README.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/01-read-the-raw-order-files/01-see-what-each-row-represents.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        },
+        {
+          "before": "![See what each row represents. A003 recorded count absent equals 0; A003 missing flag equals 1.](figures/40.1.1.png)",
+          "after": "![A003 has a blank, not recorded item count and missing flag: 1. A blank is distinct from an observed zero.](figures/40.1.1.png)"
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/02-clean-the-training-file/README.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/02-clean-the-training-file/01-agree-on-rules-for-text-counts-and-duplicates.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/02-clean-the-training-file/02-learn-a-replacement-for-a-blank-count.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/README.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        },
+        {
+          "before": "![Use the same rules on later orders. B001 items high flag equals 100; B002 filled items equals 4.](figures/40.3.png)",
+          "after": "![B001 retains item count: 100 with Boolean high-count flag: True. B002 receives the saved replacement count: 4.](figures/40.3.png)"
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/02-run-and-check-one-complete-cleaning-job.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/03-check-what-an-importer-changes.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/README.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "04-machine-learning-fundamentals/02-learning-paradigms/README.md": {
+      "replacements": [
+        {
+          "before": "![Known outcomes — 2. Unlabeled records — 2. Hidden-word target — the.](figures/4-2.png)\n\n Read the top box first, then follow the arrows. Known outcomes — 2. Unlabeled records — 2. Hidden-word target — the. The boxes summarize the declared example; their size has no numerical scale.",
+          "after": "![Known outcomes — 2. Unlabeled records — 2. Hidden-word target — the.](figures/4-2.png)\n\n Compare the three learning settings. Known outcomes — 2. Unlabeled records — 2. Hidden-word target — the. The boxes summarize the declared example; their size has no numerical scale."
+        }
+      ],
+      "reason": "Match the reading directions and dimensional calculation to the corrected source figure."
+    },
+    "04-machine-learning-fundamentals/03-supervised-task-types/README.md": {
+      "replacements": [
+        {
+          "before": "![Duration — error 3 minutes. Classification — late. Multilabel — fragile + refrigerated.](figures/4-3.png)\n\n Read the top box first, then follow the arrows. Duration — error 3 minutes. Classification — late. Multilabel — fragile + refrigerated. The boxes summarize the declared example; their size has no numerical scale.",
+          "after": "![Duration — error 3 minutes. Classification — late. Multilabel — fragile + refrigerated.](figures/4-3.png)\n\n Compare the three kinds of prediction. Duration — error 3 minutes. Classification — late. Multilabel — fragile + refrigerated. The boxes summarize the declared example; their size has no numerical scale."
+        }
+      ],
+      "reason": "Match the reading directions and dimensional calculation to the corrected source figure."
+    },
+    "04-machine-learning-fundamentals/04-core-concepts/03-limits-and-principles.md": {
+      "replacements": [
+        {
+          "before": "![Two points — 4 possible binary labelings. One observed label leaves 2 possible completions. Six directions × 10 bins → 1,000,000 cells.](figures/4-4-3.png)\n\n Read the top box first, then follow the arrows. Two points — 4 possible binary labelings. One observed label leaves 2 possible completions. Six directions × 10 bins → 1,000,000 cells. The boxes summarize the declared example; their size has no numerical scale.",
+          "after": "![Two points — 4 possible binary labelings. One observed label leaves 2 possible completions. Ten bins in each of six dimensions give 10⁶ = 1,000,000 cells.](figures/4-4-3.png)\n\n Read the top box first, then follow the arrows. Two points — 4 possible binary labelings. One observed label leaves 2 possible completions. Ten bins in each of six dimensions give 10⁶ = 1,000,000 cells. The boxes summarize the declared example; their size has no numerical scale."
+        }
+      ],
+      "reason": "Match the reading directions and dimensional calculation to the corrected source figure."
+    },
+    "04-machine-learning-fundamentals/04-core-concepts/04-parametric-and-non-parametric.md": {
+      "replacements": [
+        {
+          "before": "![Query 4 → nearest stored input 3 → 6 minutes. Fixed line at query 4 → 8 minutes. Red-tag probability of late → 0.571.](figures/4-4-4.png)\n\n Read the top box first, then follow the arrows. Query 4 → nearest stored input 3 → 6 minutes. Fixed line at query 4 → 8 minutes. Red-tag probability of late → 0.571. The boxes summarize the declared example; their size has no numerical scale.",
+          "after": "![Query 4 → nearest stored input 3 → 6 minutes. Fixed line at query 4 → 8 minutes. Red-tag probability of late → 0.571.](figures/4-4-4.png)\n\n Compare the three model outputs at the values shown. Query 4 → nearest stored input 3 → 6 minutes. Fixed line at query 4 → 8 minutes. Red-tag probability of late → 0.571. The boxes summarize the declared example; their size has no numerical scale."
+        }
+      ],
+      "reason": "Match the reading directions and dimensional calculation to the corrected source figure."
+    },
+    "docs/beginner-route.md": {
+      "replacements": [
+        {
+          "before": "1. [32.1.1 Open and save a course project](../32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project)",
+          "after": "**File-saving diagram for Lesson 1**\n\n![Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.](../32-getting-started-from-zero/figures/files.png)\n\nFind the examples folder and save hello.py there. The diagram shows folder containment and a later run command, not an operating-system screenshot.\n\n1. [32.1.1 Open and save a course project](../32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project)"
+        }
+      ],
+      "reason": "Connect the retained file-saving diagram next to Phase1 and its first lesson in the existing guide. The generated default order, lesson controls and first lesson content remain unchanged."
+    }
+  },
+  "method": "Exact changes connecting visuals to the text that explains them."
+}

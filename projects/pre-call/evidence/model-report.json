@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "scope": "four-cohort model supporting activity",
+  "plan": {
+    "classifier": "logistic regression",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "calibration": "logistic score calibration C=1.0",
+    "thresholds": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "true_positive_gain": 5,
+    "false_positive_cost": 2,
+    "false_negative_cost": 1,
+    "tie_rule": "first threshold in ascending order",
+    "bootstrap_seed": 3921,
+    "bootstrap_repetitions": 2000
+  },
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.2.3",
+    "sklearn": "1.6.1"
+  },
+  "source_sha256": "a82a92984b374b9cebde8fb7061406392dcca8a87f018929764c5cb963411aa3",
+  "input_sha256": "4a88ede9769f434202bfc105cba1174ee5875681d85548249005af60aed31381",
+  "fitting_rows": 96,
+  "calibration_rows": 96,
+  "policy_rows": 96,
+  "final_rows": 96,
+  "replacement": 3.0,
+  "threshold": 0.1,
+  "policy_utility_totals": [
+    4.0,
+    4.0,
+    -8.0,
+    -28.0,
+    -28.0,
+    -28.0,
+    -28.0,
+    -28.0,
+    -28.0
+  ],
+  "baseline_threshold": 0.1,
+  "baseline_probability": 0.2916666666666667,
+  "model": {
+    "calls": 96,
+    "positives": 29,
+    "confusion": {
+      "tn": 0,
+      "fp": 67,
+      "fn": 0,
+      "tp": 29
+    },
+    "roc_auc": 0.40735975295934124,
+    "average_precision": 0.26941707717569785,
+    "brier": 0.21515881873644224,
+    "utility_total": 11.0,
+    "utility_per_call": 0.11458333333333333
+  },
+  "baseline": {
+    "calls": 96,
+    "positives": 29,
+    "confusion": {
+      "tn": 0,
+      "fp": 67,
+      "fn": 0,
+      "tp": 29
+    },
+    "roc_auc": 0.5,
+    "average_precision": 0.3020833333333333,
+    "brier": 0.2109375,
+    "utility_total": 11.0,
+    "utility_per_call": 0.11458333333333333
+  },
+  "grouped_bootstrap": {
+    "groups": 48,
+    "estimand": "mean utility difference per call",
+    "interval_95_percentile": [
+      0.0,
+      0.0
+    ],
+    "observed": 0.0
+  },
+  "checks": [
+    "training_only_preprocessing",
+    "separate_score_calibration",
+    "policy_only_threshold",
+    "unseen_category_width",
+    "customer_bootstrap"
+  ]
+}

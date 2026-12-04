@@ -1,0 +1,285 @@
+{
+  "status": "passed",
+  "artifact_sha256": "eada3a499be91ec06fdf390cb7f5a9d42dd41ff26e3a1b6c3141844eb31d172f",
+  "source_sha256": "5a7a1add7824edf79ba250dc08dd0e039caa6cdc48e05966ed1271cc86605326",
+  "service_sha256": "727d28332898c3cc56228687baeee59b110fd52822e1bda96168fc783bebb13b",
+  "checks": [
+    "health",
+    "18_http_parity_cases",
+    "invalid_fields",
+    "malformed_json",
+    "unknown_route",
+    "candidate_digest_rejection",
+    "incompatible_schema_rejection",
+    "approved_reload",
+    "rollback_parity",
+    "40_concurrent_requests"
+  ],
+  "http_cases": [
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": null,
+        "channel": "phone"
+      },
+      "output": {
+        "probability_subscribed": 0.29489906679966865,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 4.975100000592647
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": null,
+        "channel": "email"
+      },
+      "output": {
+        "probability_subscribed": 0.29491658858375774,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 4.930400000375812
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": null,
+        "channel": "unknown"
+      },
+      "output": {
+        "probability_subscribed": 0.2948506288508253,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": true
+      },
+      "elapsed_ms": 4.014799999822571
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 0,
+        "channel": "phone"
+      },
+      "output": {
+        "probability_subscribed": 0.3483959382668736,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 4.334000000199012
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 0,
+        "channel": "email"
+      },
+      "output": {
+        "probability_subscribed": 0.34841506798386157,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 4.204799999570241
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 0,
+        "channel": "unknown"
+      },
+      "output": {
+        "probability_subscribed": 0.3483430543839976,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": true
+      },
+      "elapsed_ms": 4.582599999594095
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 1,
+        "channel": "phone"
+      },
+      "output": {
+        "probability_subscribed": 0.3300480776032151,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 3.9022000000841217
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 1,
+        "channel": "email"
+      },
+      "output": {
+        "probability_subscribed": 0.3300667101918393,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 3.509000000121887
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 1,
+        "channel": "unknown"
+      },
+      "output": {
+        "probability_subscribed": 0.3299965683257886,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": true
+      },
+      "elapsed_ms": 4.020500000478933
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 3,
+        "channel": "phone"
+      },
+      "output": {
+        "probability_subscribed": 0.29489906679966865,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 3.9630000001125154
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 3,
+        "channel": "email"
+      },
+      "output": {
+        "probability_subscribed": 0.29491658858375774,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 3.8678999999319785
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 3,
+        "channel": "unknown"
+      },
+      "output": {
+        "probability_subscribed": 0.2948506288508253,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": true
+      },
+      "elapsed_ms": 3.748799999812036
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 6,
+        "channel": "phone"
+      },
+      "output": {
+        "probability_subscribed": 0.24650908832775703,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 4.48580000011134
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 6,
+        "channel": "email"
+      },
+      "output": {
+        "probability_subscribed": 0.24652474020242285,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 3.724500000316766
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 6,
+        "channel": "unknown"
+      },
+      "output": {
+        "probability_subscribed": 0.2464658202984808,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": true
+      },
+      "elapsed_ms": 3.6776999995709048
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 9,
+        "channel": "phone"
+      },
+      "output": {
+        "probability_subscribed": 0.2037647760675965,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 3.4302000003663125
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 9,
+        "channel": "email"
+      },
+      "output": {
+        "probability_subscribed": 0.20377844792340946,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": false
+      },
+      "elapsed_ms": 3.734200000508281
+    },
+    {
+      "input": {
+        "schema": "pre-call-v1",
+        "prior_contacts": 9,
+        "channel": "unknown"
+      },
+      "output": {
+        "probability_subscribed": 0.20372698211323828,
+        "contact": true,
+        "version": "pre-call-model-1",
+        "unknown_channel": true
+      },
+      "elapsed_ms": 4.376500000034866
+    }
+  ],
+  "timing": {
+    "requests": 40,
+    "workers": 4,
+    "units": "milliseconds",
+    "median": 5.352649999622372,
+    "p95": 14.546899999913876,
+    "maximum": 16.136100000039733,
+    "scope": "loopback HTTP on build machine"
+  },
+  "acceptance": {
+    "predeclared_local_smoke_timeout_ms": 5000,
+    "all_within_timeout": true
+  }
+}

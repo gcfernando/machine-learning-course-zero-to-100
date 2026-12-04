@@ -1,0 +1,47 @@
+{
+  "method": "Explicit prose changes clarifying the sequential main route and optional prerequisite route. Code, exercises and data are preserved.",
+  "files": {
+    "00-start-here-and-choose-a-learning-path/README.md": [
+      {
+        "before": "When ready, [open and save your first course file](../32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md).",
+        "after": "When ready, use **Next** to begin Chapter 01. If you need extra file-saving practice, the [optional first-file lesson](../32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md) is available."
+      }
+    ],
+    "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md": [
+      {
+        "before": "Start with the exact beginner sequence below. A **prerequisite** is something you need to be able to do before a lesson.",
+        "after": "The main route follows Chapters 00–40 through the **Next** controls. The optional beginner sequence below shows a second way to group lessons by preparation. A **prerequisite** is something you need to be able to do before a lesson."
+      },
+      {
+        "before": "The complete six-phase route below preserves the curriculum's section order.",
+        "after": "The optional six-phase route below groups the curriculum sections by preparation."
+      },
+      {
+        "before": "Some later pages are still pending in this developing course. Check their status in the chapter directory.",
+        "after": "All numbered chapter headings have worked pages. The [course index](../../docs/course-route.md) lists the main Chapter 00–40 order, and the chapter directory links to review evidence."
+      },
+      {
+        "before": "## Six phases in teaching order",
+        "after": "## Optional beginner route · Six phases in teaching order"
+      },
+      {
+        "before": "![The arrows show learning order from saving a file through Python setup to meaningful quantities. Follow them even though chapter numbers change.]",
+        "after": "![The optional beginner path goes from saving a file through Python setup to meaningful quantities, crossing chapter numbers.]"
+      },
+      {
+        "before": "The arrows show learning order from saving a file through Python setup to meaningful quantities. Follow them even though chapter numbers change.",
+        "after": "The arrows illustrate the optional beginner path from saving a file through Python setup to meaningful quantities. Follow **Next** to continue the main route in chapter order."
+      }
+    ],
+    "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md": [
+      {
+        "before": "Follow one real route.",
+        "after": "Use these Chapter 32 links as an example of a chapter, topic and section."
+      },
+      {
+        "before": "The beginner sequence starts with Chapter 32 because its file skills make the later material usable.",
+        "after": "The optional beginner path starts with Chapter 32 because its file skills make the later material usable. The main route starts at Chapter 00, and its **Next** controls follow Chapters 00–40 in order."
+      }
+    ]
+  }
+}

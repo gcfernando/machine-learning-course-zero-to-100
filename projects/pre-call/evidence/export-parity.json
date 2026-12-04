@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "artifact_sha256": "eada3a499be91ec06fdf390cb7f5a9d42dd41ff26e3a1b6c3141844eb31d172f",
+  "tolerance": 1e-12,
+  "cases": [
+    {
+      "prior_contacts": null,
+      "channel": "phone",
+      "probability": 0.29489906679966865
+    },
+    {
+      "prior_contacts": null,
+      "channel": "email",
+      "probability": 0.2949165885837578
+    },
+    {
+      "prior_contacts": null,
+      "channel": "unknown",
+      "probability": 0.29485062885082536
+    },
+    {
+      "prior_contacts": 0,
+      "channel": "phone",
+      "probability": 0.3483959382668736
+    },
+    {
+      "prior_contacts": 0,
+      "channel": "email",
+      "probability": 0.3484150679838615
+    },
+    {
+      "prior_contacts": 0,
+      "channel": "unknown",
+      "probability": 0.3483430543839976
+    },
+    {
+      "prior_contacts": 1,
+      "channel": "phone",
+      "probability": 0.3300480776032151
+    },
+    {
+      "prior_contacts": 1,
+      "channel": "email",
+      "probability": 0.3300667101918393
+    },
+    {
+      "prior_contacts": 1,
+      "channel": "unknown",
+      "probability": 0.3299965683257886
+    },
+    {
+      "prior_contacts": 3,
+      "channel": "phone",
+      "probability": 0.29489906679966865
+    },
+    {
+      "prior_contacts": 3,
+      "channel": "email",
+      "probability": 0.2949165885837578
+    },
+    {
+      "prior_contacts": 3,
+      "channel": "unknown",
+      "probability": 0.29485062885082536
+    },
+    {
+      "prior_contacts": 6,
+      "channel": "phone",
+      "probability": 0.24650908832775706
+    },
+    {
+      "prior_contacts": 6,
+      "channel": "email",
+      "probability": 0.24652474020242288
+    },
+    {
+      "prior_contacts": 6,
+      "channel": "unknown",
+      "probability": 0.24646582029848085
+    },
+    {
+      "prior_contacts": 9,
+      "channel": "phone",
+      "probability": 0.2037647760675965
+    },
+    {
+      "prior_contacts": 9,
+      "channel": "email",
+      "probability": 0.20377844792340946
+    },
+    {
+      "prior_contacts": 9,
+      "channel": "unknown",
+      "probability": 0.20372698211323828
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "classification_pairs": 256,
+  "tied_score_vectors": 81,
+  "regression_cases": 5,
+  "invalid_cases": 7,
+  "valid_recovery": true,
+  "script_sha256": "e9ddd07571d3b975e5dec2875dd3abd5df49b4d235b08eab872f94c0b303f4d5",
+  "checker_sha256": "17d3e3f5741aa173ea45d646087401475490623df615042b6265b461a0992bc2"
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "20.1",
+    "worked": {
+      "code": "import unicodedata,re\nquery = \"Cafe\\u0301 parcel 12!\"\nnormalized=unicodedata.normalize(\"NFC\",query).lower()\ntokens=re.findall(r\"\\w+\",normalized)\nprint(normalized.encode(\"unicode_escape\").decode(\"ascii\"))\nprint([t.encode(\"unicode_escape\").decode(\"ascii\") for t in tokens])\nprint(len(query),len(normalized))\nassert unicodedata.normalize(\"NFC\",normalized)==normalized",
+      "output": "caf\\xe9 parcel 12!\n['caf\\\\xe9', 'parcel', '12']\n16 15",
+      "path": "20-natural-language-processing-nlp/01-text-preprocessing/examples/20-1.py",
+      "input": "\"Cafe\\u0301 parcel 12!\""
+    },
+    "quiz": {
+      "code": "import unicodedata,re\nquery = \"Not late, parcel 2.\"\nnormalized=unicodedata.normalize(\"NFC\",query).lower()\ntokens=re.findall(r\"\\w+\",normalized)\nprint(normalized.encode(\"unicode_escape\").decode(\"ascii\"))\nprint([t.encode(\"unicode_escape\").decode(\"ascii\") for t in tokens])\nprint(len(query),len(normalized))\nassert unicodedata.normalize(\"NFC\",normalized)==normalized",
+      "output": "not late, parcel 2.\n['not', 'late', 'parcel', '2']\n19 19",
+      "path": "20-natural-language-processing-nlp/01-text-preprocessing/solutions/20-1-quiz.py",
+      "input": "\"Not late, parcel 2.\""
+    },
+    "retry": {
+      "code": "import unicodedata,re\nquery = \"CAFE parcel 3?\"\nnormalized=unicodedata.normalize(\"NFC\",query).lower()\ntokens=re.findall(r\"\\w+\",normalized)\nprint(normalized.encode(\"unicode_escape\").decode(\"ascii\"))\nprint([t.encode(\"unicode_escape\").decode(\"ascii\") for t in tokens])\nprint(len(query),len(normalized))\nassert unicodedata.normalize(\"NFC\",normalized)==normalized",
+      "output": "cafe parcel 3?\n['cafe', 'parcel', '3']\n14 14",
+      "path": "20-natural-language-processing-nlp/01-text-preprocessing/solutions/20-1-retry.py",
+      "input": "\"CAFE parcel 3?\""
+    }
+  },
+  {
+    "id": "20.2",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.feature_extraction.text import CountVectorizer,TfidfVectorizer\nquery = \"red parcel\"\ntraining=[\"red parcel\",\"blue parcel\"]\ncounts=CountVectorizer().fit(training)\nweights=TfidfVectorizer().fit(training)\nprint(counts.get_feature_names_out().tolist())\nprint(counts.transform([query]).toarray().tolist())\nprint(np.round(weights.transform([query]).toarray(),4).tolist())\nassert \"green\" not in counts.vocabulary_",
+      "output": "['blue', 'parcel', 'red']\n[[0, 1, 1]]\n[[0.0, 0.5797, 0.8148]]",
+      "path": "20-natural-language-processing-nlp/02-text-representation/examples/20-2.py",
+      "input": "\"red parcel\""
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.feature_extraction.text import CountVectorizer,TfidfVectorizer\nquery = \"green parcel\"\ntraining=[\"red parcel\",\"blue parcel\"]\ncounts=CountVectorizer().fit(training)\nweights=TfidfVectorizer().fit(training)\nprint(counts.get_feature_names_out().tolist())\nprint(counts.transform([query]).toarray().tolist())\nprint(np.round(weights.transform([query]).toarray(),4).tolist())\nassert \"green\" not in counts.vocabulary_",
+      "output": "['blue', 'parcel', 'red']\n[[0, 1, 0]]\n[[0.0, 1.0, 0.0]]",
+      "path": "20-natural-language-processing-nlp/02-text-representation/solutions/20-2-quiz.py",
+      "input": "\"green parcel\""
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.feature_extraction.text import CountVectorizer,TfidfVectorizer\nquery = \"blue red parcel\"\ntraining=[\"red parcel\",\"blue parcel\"]\ncounts=CountVectorizer().fit(training)\nweights=TfidfVectorizer().fit(training)\nprint(counts.get_feature_names_out().tolist())\nprint(counts.transform([query]).toarray().tolist())\nprint(np.round(weights.transform([query]).toarray(),4).tolist())\nassert \"green\" not in counts.vocabulary_",
+      "output": "['blue', 'parcel', 'red']\n[[1, 1, 1]]\n[[0.6317, 0.4494, 0.6317]]",
+      "path": "20-natural-language-processing-nlp/02-text-representation/solutions/20-2-retry.py",
+      "input": "\"blue red parcel\""
+    }
+  },
+  {
+    "id": "20.3",
+    "worked": {
+      "code": "from sklearn.pipeline import make_pipeline\nfrom sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.naive_bayes import MultinomialNB\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.svm import LinearSVC\nquery = \"late parcel\"\ntraining=[\"late parcel delay\",\"delivery very late\",\"on time parcel\",\"arrived early today\"]\nlabels=[1,1,0,0]\nfor classifier in [MultinomialNB(),LogisticRegression(random_state=0),LinearSVC(random_state=0)]:\n    model=make_pipeline(TfidfVectorizer(),classifier).fit(training,labels)\n    print(type(classifier).__name__,int(model.predict([query])[0]))",
+      "output": "MultinomialNB 1\nLogisticRegression 1\nLinearSVC 1",
+      "path": "20-natural-language-processing-nlp/03-classical-methods/examples/20-3.py",
+      "input": "\"late parcel\""
+    },
+    "quiz": {
+      "code": "from sklearn.pipeline import make_pipeline\nfrom sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.naive_bayes import MultinomialNB\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.svm import LinearSVC\nquery = \"arrived early\"\ntraining=[\"late parcel delay\",\"delivery very late\",\"on time parcel\",\"arrived early today\"]\nlabels=[1,1,0,0]\nfor classifier in [MultinomialNB(),LogisticRegression(random_state=0),LinearSVC(random_state=0)]:\n    model=make_pipeline(TfidfVectorizer(),classifier).fit(training,labels)\n    print(type(classifier).__name__,int(model.predict([query])[0]))",
+      "output": "MultinomialNB 0\nLogisticRegression 0\nLinearSVC 0",
+      "path": "20-natural-language-processing-nlp/03-classical-methods/solutions/20-3-quiz.py",
+      "input": "\"arrived early\""
+    },
+    "retry": {
+      "code": "from sklearn.pipeline import make_pipeline\nfrom sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.naive_bayes import MultinomialNB\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.svm import LinearSVC\nquery = \"not late\"\ntraining=[\"late parcel delay\",\"delivery very late\",\"on time parcel\",\"arrived early today\"]\nlabels=[1,1,0,0]\nfor classifier in [MultinomialNB(),LogisticRegression(random_state=0),LinearSVC(random_state=0)]:\n    model=make_pipeline(TfidfVectorizer(),classifier).fit(training,labels)\n    print(type(classifier).__name__,int(model.predict([query])[0]))",
+      "output": "MultinomialNB 1\nLogisticRegression 1\nLinearSVC 1",
+      "path": "20-natural-language-processing-nlp/03-classical-methods/solutions/20-3-retry.py",
+      "input": "\"not late\""
+    }
+  },
+  {
+    "id": "20.4",
+    "worked": {
+      "code": "import numpy as np\nquery = 1\nvectors=np.array([[1.,0.],[0.,1.],[1.,1.]])\nlogits=vectors@vectors[query]/np.sqrt(2)\nfull=np.exp(logits-logits.max());full/=full.sum()\nmasked=np.where(np.arange(3)<=query,logits,-np.inf)\ncausal=np.exp(masked-np.max(masked));causal/=causal.sum()\nprint(np.round(full,4).tolist())\nprint(np.round(causal,4).tolist())\nprint(np.round(causal@vectors,4).tolist())\nassert np.isclose(causal.sum(),1) and np.all(causal[query+1:]==0)",
+      "output": "[0.1978, 0.4011, 0.4011]\n[0.3302, 0.6698, 0.0]\n[0.3302, 0.6698]",
+      "path": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/examples/20-4.py",
+      "input": "1"
+    },
+    "quiz": {
+      "code": "import numpy as np\nquery = 0\nvectors=np.array([[1.,0.],[0.,1.],[1.,1.]])\nlogits=vectors@vectors[query]/np.sqrt(2)\nfull=np.exp(logits-logits.max());full/=full.sum()\nmasked=np.where(np.arange(3)<=query,logits,-np.inf)\ncausal=np.exp(masked-np.max(masked));causal/=causal.sum()\nprint(np.round(full,4).tolist())\nprint(np.round(causal,4).tolist())\nprint(np.round(causal@vectors,4).tolist())\nassert np.isclose(causal.sum(),1) and np.all(causal[query+1:]==0)",
+      "output": "[0.4011, 0.1978, 0.4011]\n[1.0, 0.0, 0.0]\n[1.0, 0.0]",
+      "path": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/solutions/20-4-quiz.py",
+      "input": "0"
+    },
+    "retry": {
+      "code": "import numpy as np\nquery = 2\nvectors=np.array([[1.,0.],[0.,1.],[1.,1.]])\nlogits=vectors@vectors[query]/np.sqrt(2)\nfull=np.exp(logits-logits.max());full/=full.sum()\nmasked=np.where(np.arange(3)<=query,logits,-np.inf)\ncausal=np.exp(masked-np.max(masked));causal/=causal.sum()\nprint(np.round(full,4).tolist())\nprint(np.round(causal,4).tolist())\nprint(np.round(causal@vectors,4).tolist())\nassert np.isclose(causal.sum(),1) and np.all(causal[query+1:]==0)",
+      "output": "[0.2483, 0.2483, 0.5035]\n[0.2483, 0.2483, 0.5035]\n[0.7517, 0.7517]",
+      "path": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/solutions/20-4-retry.py",
+      "input": "2"
+    }
+  },
+  {
+    "id": "20.5",
+    "worked": {
+      "code": "import re\nquery = \"Ada Lane met Acme\"\npattern=re.compile(r\"([A-Z][a-z]+ [A-Z][a-z]+) met ([A-Z][a-z]+)\")\nmatch=pattern.search(query)\nif not match:\n    print([])\nelse:\n    entities=[(match.start(1),match.end(1),\"PER\"),(match.start(2),match.end(2),\"ORG\")]\n    print(entities)\n    print([query[a:b] for a,b,kind in entities])\n    assert all(0<=a<b<=len(query) for a,b,kind in entities)",
+      "output": "[(0, 8, 'PER'), (13, 17, 'ORG')]\n['Ada Lane', 'Acme']",
+      "path": "20-natural-language-processing-nlp/05-core-tasks/examples/20-5.py",
+      "input": "\"Ada Lane met Acme\""
+    },
+    "quiz": {
+      "code": "import re\nquery = \"Noah Reed met Beta\"\npattern=re.compile(r\"([A-Z][a-z]+ [A-Z][a-z]+) met ([A-Z][a-z]+)\")\nmatch=pattern.search(query)\nif not match:\n    print([])\nelse:\n    entities=[(match.start(1),match.end(1),\"PER\"),(match.start(2),match.end(2),\"ORG\")]\n    print(entities)\n    print([query[a:b] for a,b,kind in entities])\n    assert all(0<=a<b<=len(query) for a,b,kind in entities)",
+      "output": "[(0, 9, 'PER'), (14, 18, 'ORG')]\n['Noah Reed', 'Beta']",
+      "path": "20-natural-language-processing-nlp/05-core-tasks/solutions/20-5-quiz.py",
+      "input": "\"Noah Reed met Beta\""
+    },
+    "retry": {
+      "code": "import re\nquery = \"ada lane met acme\"\npattern=re.compile(r\"([A-Z][a-z]+ [A-Z][a-z]+) met ([A-Z][a-z]+)\")\nmatch=pattern.search(query)\nif not match:\n    print([])\nelse:\n    entities=[(match.start(1),match.end(1),\"PER\"),(match.start(2),match.end(2),\"ORG\")]\n    print(entities)\n    print([query[a:b] for a,b,kind in entities])\n    assert all(0<=a<b<=len(query) for a,b,kind in entities)",
+      "output": "[]",
+      "path": "20-natural-language-processing-nlp/05-core-tasks/solutions/20-5-retry.py",
+      "input": "\"ada lane met acme\""
+    }
+  },
+  {
+    "id": "20.6",
+    "worked": {
+      "code": "query = (0,3,\"PER\")\ngold={(0,8,\"PER\")}\npredicted={query}\ntp=len(gold&predicted)\nprecision=tp/len(predicted) if predicted else None\nrecall=tp/len(gold) if gold else None\nf1=2*precision*recall/(precision+recall) if precision is not None and recall is not None and precision+recall else 0.0\nprint(tp,len(predicted)-tp,len(gold)-tp)\nprint(precision,recall,f1)\ntokens=[(0,3),(4,8),(9,12),(13,17)]\nactual=[\"B-PER\",\"I-PER\",\"O\",\"O\"]\na,b,kind=query\nlabels=[(\"B-\"+kind if start==a else \"I-\"+kind) if a<=start and end<=b else \"O\" for start,end in tokens]\nprint(sum(x==y for x,y in zip(actual,labels))/len(tokens))",
+      "output": "0 1 1\n0.0 0.0 0.0\n0.75",
+      "path": "20-natural-language-processing-nlp/06-evaluation/examples/20-6.py",
+      "input": "(0,3,\"PER\")"
+    },
+    "quiz": {
+      "code": "query = (0,8,\"PER\")\ngold={(0,8,\"PER\")}\npredicted={query}\ntp=len(gold&predicted)\nprecision=tp/len(predicted) if predicted else None\nrecall=tp/len(gold) if gold else None\nf1=2*precision*recall/(precision+recall) if precision is not None and recall is not None and precision+recall else 0.0\nprint(tp,len(predicted)-tp,len(gold)-tp)\nprint(precision,recall,f1)\ntokens=[(0,3),(4,8),(9,12),(13,17)]\nactual=[\"B-PER\",\"I-PER\",\"O\",\"O\"]\na,b,kind=query\nlabels=[(\"B-\"+kind if start==a else \"I-\"+kind) if a<=start and end<=b else \"O\" for start,end in tokens]\nprint(sum(x==y for x,y in zip(actual,labels))/len(tokens))",
+      "output": "1 0 0\n1.0 1.0 1.0\n1.0",
+      "path": "20-natural-language-processing-nlp/06-evaluation/solutions/20-6-quiz.py",
+      "input": "(0,8,\"PER\")"
+    },
+    "retry": {
+      "code": "query = (0,8,\"ORG\")\ngold={(0,8,\"PER\")}\npredicted={query}\ntp=len(gold&predicted)\nprecision=tp/len(predicted) if predicted else None\nrecall=tp/len(gold) if gold else None\nf1=2*precision*recall/(precision+recall) if precision is not None and recall is not None and precision+recall else 0.0\nprint(tp,len(predicted)-tp,len(gold)-tp)\nprint(precision,recall,f1)\ntokens=[(0,3),(4,8),(9,12),(13,17)]\nactual=[\"B-PER\",\"I-PER\",\"O\",\"O\"]\na,b,kind=query\nlabels=[(\"B-\"+kind if start==a else \"I-\"+kind) if a<=start and end<=b else \"O\" for start,end in tokens]\nprint(sum(x==y for x,y in zip(actual,labels))/len(tokens))",
+      "output": "0 1 1\n0.0 0.0 0.0\n0.5",
+      "path": "20-natural-language-processing-nlp/06-evaluation/solutions/20-6-retry.py",
+      "input": "(0,8,\"ORG\")"
+    }
+  },
+  {
+    "id": "20.6.1",
+    "worked": {
+      "code": "query = 5\ntrain_sources={\"train-en-a\",\"train-sv-b\"}\nevaluation=[(\"eval-en-c\",\"en\",4,1),(\"eval-en-d\",\"en\",9,0),(\"eval-sv-e\",\"sv\",3,1),(\"eval-sv-f\",\"sv\",12,0)]\nassert train_sources.isdisjoint(row[0] for row in evaluation)\nfor language in [\"en\",\"sv\"]:\n    rows=[r for r in evaluation if r[1]==language]\n    print(language,sum(r[3] for r in rows),len(rows))\nshort=[r for r in evaluation if r[2]<=query]\nprint(\"short\",sum(r[3] for r in short),len(short))\nsubword_offsets=[(0,3),(4,6),(6,8)]\nprint(min(a for a,b in subword_offsets),max(b for a,b in subword_offsets))",
+      "output": "en 1 2\nsv 1 2\nshort 2 2\n0 8",
+      "path": "20-natural-language-processing-nlp/06-evaluation/examples/20-6-1.py",
+      "input": "5"
+    },
+    "quiz": {
+      "code": "query = 10\ntrain_sources={\"train-en-a\",\"train-sv-b\"}\nevaluation=[(\"eval-en-c\",\"en\",4,1),(\"eval-en-d\",\"en\",9,0),(\"eval-sv-e\",\"sv\",3,1),(\"eval-sv-f\",\"sv\",12,0)]\nassert train_sources.isdisjoint(row[0] for row in evaluation)\nfor language in [\"en\",\"sv\"]:\n    rows=[r for r in evaluation if r[1]==language]\n    print(language,sum(r[3] for r in rows),len(rows))\nshort=[r for r in evaluation if r[2]<=query]\nprint(\"short\",sum(r[3] for r in short),len(short))\nsubword_offsets=[(0,3),(4,6),(6,8)]\nprint(min(a for a,b in subword_offsets),max(b for a,b in subword_offsets))",
+      "output": "en 1 2\nsv 1 2\nshort 2 3\n0 8",
+      "path": "20-natural-language-processing-nlp/06-evaluation/solutions/20-6-1-quiz.py",
+      "input": "10"
+    },
+    "retry": {
+      "code": "query = 3\ntrain_sources={\"train-en-a\",\"train-sv-b\"}\nevaluation=[(\"eval-en-c\",\"en\",4,1),(\"eval-en-d\",\"en\",9,0),(\"eval-sv-e\",\"sv\",3,1),(\"eval-sv-f\",\"sv\",12,0)]\nassert train_sources.isdisjoint(row[0] for row in evaluation)\nfor language in [\"en\",\"sv\"]:\n    rows=[r for r in evaluation if r[1]==language]\n    print(language,sum(r[3] for r in rows),len(rows))\nshort=[r for r in evaluation if r[2]<=query]\nprint(\"short\",sum(r[3] for r in short),len(short))\nsubword_offsets=[(0,3),(4,6),(6,8)]\nprint(min(a for a,b in subword_offsets),max(b for a,b in subword_offsets))",
+      "output": "en 1 2\nsv 1 2\nshort 1 1\n0 8",
+      "path": "20-natural-language-processing-nlp/06-evaluation/solutions/20-6-1-retry.py",
+      "input": "3"
+    }
+  },
+  {
+    "id": "20.7",
+    "worked": {
+      "code": "import numpy as np\nquery = 440\nsample_rate=16000\ntime=np.arange(1600)/sample_rate\nwave=np.sin(2*np.pi*query*time)\nspectrum=np.abs(np.fft.rfft(wave))\nfrequencies=np.fft.rfftfreq(len(wave),1/sample_rate)\npeak=float(frequencies[np.argmax(spectrum)])\nprint(len(wave),len(wave)/sample_rate)\nprint(peak,sample_rate/2)\nassert 0<query<sample_rate/2 and abs(peak-query)<=10",
+      "output": "1600 0.1\n440.0 8000.0",
+      "path": "20-natural-language-processing-nlp/07-speech-and-audio/examples/20-7.py",
+      "input": "440"
+    },
+    "quiz": {
+      "code": "import numpy as np\nquery = 880\nsample_rate=16000\ntime=np.arange(1600)/sample_rate\nwave=np.sin(2*np.pi*query*time)\nspectrum=np.abs(np.fft.rfft(wave))\nfrequencies=np.fft.rfftfreq(len(wave),1/sample_rate)\npeak=float(frequencies[np.argmax(spectrum)])\nprint(len(wave),len(wave)/sample_rate)\nprint(peak,sample_rate/2)\nassert 0<query<sample_rate/2 and abs(peak-query)<=10",
+      "output": "1600 0.1\n880.0 8000.0",
+      "path": "20-natural-language-processing-nlp/07-speech-and-audio/solutions/20-7-quiz.py",
+      "input": "880"
+    },
+    "retry": {
+      "code": "import numpy as np\nquery = 220\nsample_rate=16000\ntime=np.arange(1600)/sample_rate\nwave=np.sin(2*np.pi*query*time)\nspectrum=np.abs(np.fft.rfft(wave))\nfrequencies=np.fft.rfftfreq(len(wave),1/sample_rate)\npeak=float(frequencies[np.argmax(spectrum)])\nprint(len(wave),len(wave)/sample_rate)\nprint(peak,sample_rate/2)\nassert 0<query<sample_rate/2 and abs(peak-query)<=10",
+      "output": "1600 0.1\n220.0 8000.0",
+      "path": "20-natural-language-processing-nlp/07-speech-and-audio/solutions/20-7-retry.py",
+      "input": "220"
+    }
+  },
+  {
+    "id": "20.8",
+    "worked": {
+      "code": "from importlib.metadata import version,PackageNotFoundError\nquery = \"scikit-learn\"\ntry:\n    installed=version(query)\nexcept PackageNotFoundError:\n    installed=None\nprint(query,installed)\nprint(\"available\",installed is not None)",
+      "output": "scikit-learn 1.6.1\navailable True",
+      "path": "20-natural-language-processing-nlp/08-libraries/examples/20-8.py",
+      "input": "\"scikit-learn\""
+    },
+    "quiz": {
+      "code": "from importlib.metadata import version,PackageNotFoundError\nquery = \"numpy\"\ntry:\n    installed=version(query)\nexcept PackageNotFoundError:\n    installed=None\nprint(query,installed)\nprint(\"available\",installed is not None)",
+      "output": "numpy 2.2.3\navailable True",
+      "path": "20-natural-language-processing-nlp/08-libraries/solutions/20-8-quiz.py",
+      "input": "\"numpy\""
+    },
+    "retry": {
+      "code": "from importlib.metadata import version,PackageNotFoundError\nquery = \"course-example-package-does-not-exist\"\ntry:\n    installed=version(query)\nexcept PackageNotFoundError:\n    installed=None\nprint(query,installed)\nprint(\"available\",installed is not None)",
+      "output": "course-example-package-does-not-exist None\navailable False",
+      "path": "20-natural-language-processing-nlp/08-libraries/solutions/20-8-retry.py",
+      "input": "\"course-example-package-does-not-exist\""
+    }
+  }
+]

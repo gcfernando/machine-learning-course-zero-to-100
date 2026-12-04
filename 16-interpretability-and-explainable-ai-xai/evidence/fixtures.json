@@ -1,0 +1,149 @@
+[
+  {
+    "id": "16.1",
+    "worked": {
+      "code": "query = (2,1)\nitems,express=query\ncontributions=[1,2*items,3*express]\nprint(contributions)\nprint(sum(contributions))\nassert express in [0,1]",
+      "output": "[1, 4, 3]\n8",
+      "path": "16-interpretability-and-explainable-ai-xai/01-foundations/examples/16-1.py",
+      "input": "(2,1)"
+    },
+    "quiz": {
+      "code": "query = (3,0)\nitems,express=query\ncontributions=[1,2*items,3*express]\nprint(contributions)\nprint(sum(contributions))\nassert express in [0,1]",
+      "output": "[1, 6, 0]\n7",
+      "path": "16-interpretability-and-explainable-ai-xai/01-foundations/solutions/16-1-quiz.py",
+      "input": "(3,0)"
+    },
+    "retry": {
+      "code": "query = (1,1)\nitems,express=query\ncontributions=[1,2*items,3*express]\nprint(contributions)\nprint(sum(contributions))\nassert express in [0,1]",
+      "output": "[1, 2, 3]\n6",
+      "path": "16-interpretability-and-explainable-ai-xai/01-foundations/solutions/16-1-retry.py",
+      "input": "(1,1)"
+    }
+  },
+  {
+    "id": "16.2",
+    "worked": {
+      "code": "import math\nquery = 1\ncoefficient=math.log(2)\nlog_odds=coefficient*query\nodds=math.exp(log_odds)\nprobability=odds/(1+odds)\nprint(round(log_odds,4),round(odds,4),round(probability,4))\nassert 0<probability<1",
+      "output": "0.6931 2.0 0.6667",
+      "path": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/examples/16-2.py",
+      "input": "1"
+    },
+    "quiz": {
+      "code": "import math\nquery = 2\ncoefficient=math.log(2)\nlog_odds=coefficient*query\nodds=math.exp(log_odds)\nprobability=odds/(1+odds)\nprint(round(log_odds,4),round(odds,4),round(probability,4))\nassert 0<probability<1",
+      "output": "1.3863 4.0 0.8",
+      "path": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/solutions/16-2-quiz.py",
+      "input": "2"
+    },
+    "retry": {
+      "code": "import math\nquery = -1\ncoefficient=math.log(2)\nlog_odds=coefficient*query\nodds=math.exp(log_odds)\nprobability=odds/(1+odds)\nprint(round(log_odds,4),round(odds,4),round(probability,4))\nassert 0<probability<1",
+      "output": "-0.6931 0.5 0.3333",
+      "path": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/solutions/16-2-retry.py",
+      "input": "-1"
+    }
+  },
+  {
+    "id": "16.3",
+    "worked": {
+      "code": "query = 3\nreference=[(0,0),(1,1),(2,2)]\npredictions=[query+x2 for x1,x2 in reference]\nprint(predictions)\nprint(sum(predictions)/len(predictions))\nprint(\"observed relation x1=x2\",all(query==x2 for x1,x2 in reference))",
+      "output": "[3, 4, 5]\n4.0\nobserved relation x1=x2 False",
+      "path": "16-interpretability-and-explainable-ai-xai/03-global-methods/examples/16-3.py",
+      "input": "3"
+    },
+    "quiz": {
+      "code": "query = 1\nreference=[(0,0),(1,1),(2,2)]\npredictions=[query+x2 for x1,x2 in reference]\nprint(predictions)\nprint(sum(predictions)/len(predictions))\nprint(\"observed relation x1=x2\",all(query==x2 for x1,x2 in reference))",
+      "output": "[1, 2, 3]\n2.0\nobserved relation x1=x2 False",
+      "path": "16-interpretability-and-explainable-ai-xai/03-global-methods/solutions/16-3-quiz.py",
+      "input": "1"
+    },
+    "retry": {
+      "code": "query = 0\nreference=[(0,0),(1,1),(2,2)]\npredictions=[query+x2 for x1,x2 in reference]\nprint(predictions)\nprint(sum(predictions)/len(predictions))\nprint(\"observed relation x1=x2\",all(query==x2 for x1,x2 in reference))",
+      "output": "[0, 1, 2]\n1.0\nobserved relation x1=x2 False",
+      "path": "16-interpretability-and-explainable-ai-xai/03-global-methods/solutions/16-3-retry.py",
+      "input": "0"
+    }
+  },
+  {
+    "id": "16.4",
+    "worked": {
+      "code": "query = [2,3]\nx1,x2=query\nf=lambda a,b:a*b+a\nbaseline=f(0,0)\nphi1=.5*((f(x1,0)-baseline)+(f(x1,x2)-f(0,x2)))\nphi2=.5*((f(0,x2)-baseline)+(f(x1,x2)-f(x1,0)))\nprint(baseline,phi1,phi2,f(x1,x2))\nassert abs(baseline+phi1+phi2-f(x1,x2))<1e-12",
+      "output": "0 5.0 3.0 8",
+      "path": "16-interpretability-and-explainable-ai-xai/04-local-methods/examples/16-4.py",
+      "input": "[2,3]"
+    },
+    "quiz": {
+      "code": "query = [3,2]\nx1,x2=query\nf=lambda a,b:a*b+a\nbaseline=f(0,0)\nphi1=.5*((f(x1,0)-baseline)+(f(x1,x2)-f(0,x2)))\nphi2=.5*((f(0,x2)-baseline)+(f(x1,x2)-f(x1,0)))\nprint(baseline,phi1,phi2,f(x1,x2))\nassert abs(baseline+phi1+phi2-f(x1,x2))<1e-12",
+      "output": "0 6.0 3.0 9",
+      "path": "16-interpretability-and-explainable-ai-xai/04-local-methods/solutions/16-4-quiz.py",
+      "input": "[3,2]"
+    },
+    "retry": {
+      "code": "query = [1,4]\nx1,x2=query\nf=lambda a,b:a*b+a\nbaseline=f(0,0)\nphi1=.5*((f(x1,0)-baseline)+(f(x1,x2)-f(0,x2)))\nphi2=.5*((f(0,x2)-baseline)+(f(x1,x2)-f(x1,0)))\nprint(baseline,phi1,phi2,f(x1,x2))\nassert abs(baseline+phi1+phi2-f(x1,x2))<1e-12",
+      "output": "0 3.0 2.0 5",
+      "path": "16-interpretability-and-explainable-ai-xai/04-local-methods/solutions/16-4-retry.py",
+      "input": "[1,4]"
+    }
+  },
+  {
+    "id": "16.5",
+    "worked": {
+      "code": "import numpy as np\nquery = [2,3]\nx=np.asarray(query,dtype=float)\nalphas=(np.arange(100)+.5)/100\npath=alphas[:,None]*x\naverage_gradient=np.column_stack([path[:,1]+1,path[:,0]]).mean(axis=0)\nattribution=x*average_gradient\noutput=x[0]*x[1]+x[0]\nprint(np.round(attribution,4).tolist())\nprint(round(float(attribution.sum()),4),float(output))\nassert np.isclose(attribution.sum(),output,atol=1e-12)",
+      "output": "[5.0, 3.0]\n8.0 8.0",
+      "path": "16-interpretability-and-explainable-ai-xai/05-deep-learning/examples/16-5.py",
+      "input": "[2,3]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nquery = [3,2]\nx=np.asarray(query,dtype=float)\nalphas=(np.arange(100)+.5)/100\npath=alphas[:,None]*x\naverage_gradient=np.column_stack([path[:,1]+1,path[:,0]]).mean(axis=0)\nattribution=x*average_gradient\noutput=x[0]*x[1]+x[0]\nprint(np.round(attribution,4).tolist())\nprint(round(float(attribution.sum()),4),float(output))\nassert np.isclose(attribution.sum(),output,atol=1e-12)",
+      "output": "[6.0, 3.0]\n9.0 9.0",
+      "path": "16-interpretability-and-explainable-ai-xai/05-deep-learning/solutions/16-5-quiz.py",
+      "input": "[3,2]"
+    },
+    "retry": {
+      "code": "import numpy as np\nquery = [1,4]\nx=np.asarray(query,dtype=float)\nalphas=(np.arange(100)+.5)/100\npath=alphas[:,None]*x\naverage_gradient=np.column_stack([path[:,1]+1,path[:,0]]).mean(axis=0)\nattribution=x*average_gradient\noutput=x[0]*x[1]+x[0]\nprint(np.round(attribution,4).tolist())\nprint(round(float(attribution.sum()),4),float(output))\nassert np.isclose(attribution.sum(),output,atol=1e-12)",
+      "output": "[3.0, 2.0]\n5.0 5.0",
+      "path": "16-interpretability-and-explainable-ai-xai/05-deep-learning/solutions/16-5-retry.py",
+      "input": "[1,4]"
+    }
+  },
+  {
+    "id": "16.6",
+    "worked": {
+      "code": "from sklearn.tree import DecisionTreeRegressor\nquery = [2,2]\nX=[[0,0],[1,1],[2,2],[3,3]];y=[0,2,4,6]\nfor seed in [0,1,2]:\n    model=DecisionTreeRegressor(max_depth=1,random_state=seed).fit(X,y)\n    print(seed,model.feature_importances_.tolist(),model.predict([query]).tolist())",
+      "output": "0 [0.0, 1.0] [5.0]\n1 [0.0, 1.0] [5.0]\n2 [1.0, 0.0] [5.0]",
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/examples/16-6.py",
+      "input": "[2,2]"
+    },
+    "quiz": {
+      "code": "from sklearn.tree import DecisionTreeRegressor\nquery = [1,1]\nX=[[0,0],[1,1],[2,2],[3,3]];y=[0,2,4,6]\nfor seed in [0,1,2]:\n    model=DecisionTreeRegressor(max_depth=1,random_state=seed).fit(X,y)\n    print(seed,model.feature_importances_.tolist(),model.predict([query]).tolist())",
+      "output": "0 [0.0, 1.0] [1.0]\n1 [0.0, 1.0] [1.0]\n2 [1.0, 0.0] [1.0]",
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6-quiz.py",
+      "input": "[1,1]"
+    },
+    "retry": {
+      "code": "from sklearn.tree import DecisionTreeRegressor\nquery = [3,3]\nX=[[0,0],[1,1],[2,2],[3,3]];y=[0,2,4,6]\nfor seed in [0,1,2]:\n    model=DecisionTreeRegressor(max_depth=1,random_state=seed).fit(X,y)\n    print(seed,model.feature_importances_.tolist(),model.predict([query]).tolist())",
+      "output": "0 [0.0, 1.0] [5.0]\n1 [0.0, 1.0] [5.0]\n2 [1.0, 0.0] [5.0]",
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6-retry.py",
+      "input": "[3,3]"
+    }
+  },
+  {
+    "id": "16.6.1",
+    "worked": {
+      "code": "import json\nquery = [2,3]\nf=lambda a,b:a*b+a\nreports=[]\nfor background in [(0,0),(1,1)]:\n    x1,x2=query;b1,b2=background\n    base=f(b1,b2);prediction=f(x1,x2)\n    phi1=.5*((f(x1,b2)-base)+(prediction-f(b1,x2)))\n    phi2=.5*((f(b1,x2)-base)+(prediction-f(x1,b2)))\n    residual=prediction-base-phi1-phi2\n    assert abs(residual)<1e-12\n    reports.append(dict(model=\"interaction-v1\",method=\"two-feature-point-Shapley\",input=query,background=background,scale=\"score points\",base=base,contributions=[phi1,phi2],prediction=prediction,residual=residual,interpretation=\"model behavior; no causal claim\"))\nprint(json.dumps(reports,sort_keys=True))",
+      "output": "[{\"background\": [0, 0], \"base\": 0, \"contributions\": [5.0, 3.0], \"input\": [2, 3], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 8, \"residual\": 0.0, \"scale\": \"score points\"}, {\"background\": [1, 1], \"base\": 2, \"contributions\": [3.0, 3.0], \"input\": [2, 3], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 8, \"residual\": 0.0, \"scale\": \"score points\"}]",
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/examples/16-6-1.py",
+      "input": "[2,3]"
+    },
+    "quiz": {
+      "code": "import json\nquery = [3,2]\nf=lambda a,b:a*b+a\nreports=[]\nfor background in [(0,0),(1,1)]:\n    x1,x2=query;b1,b2=background\n    base=f(b1,b2);prediction=f(x1,x2)\n    phi1=.5*((f(x1,b2)-base)+(prediction-f(b1,x2)))\n    phi2=.5*((f(b1,x2)-base)+(prediction-f(x1,b2)))\n    residual=prediction-base-phi1-phi2\n    assert abs(residual)<1e-12\n    reports.append(dict(model=\"interaction-v1\",method=\"two-feature-point-Shapley\",input=query,background=background,scale=\"score points\",base=base,contributions=[phi1,phi2],prediction=prediction,residual=residual,interpretation=\"model behavior; no causal claim\"))\nprint(json.dumps(reports,sort_keys=True))",
+      "output": "[{\"background\": [0, 0], \"base\": 0, \"contributions\": [6.0, 3.0], \"input\": [3, 2], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 9, \"residual\": 0.0, \"scale\": \"score points\"}, {\"background\": [1, 1], \"base\": 2, \"contributions\": [5.0, 2.0], \"input\": [3, 2], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 9, \"residual\": 0.0, \"scale\": \"score points\"}]",
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6-1-quiz.py",
+      "input": "[3,2]"
+    },
+    "retry": {
+      "code": "import json\nquery = [1,4]\nf=lambda a,b:a*b+a\nreports=[]\nfor background in [(0,0),(1,1)]:\n    x1,x2=query;b1,b2=background\n    base=f(b1,b2);prediction=f(x1,x2)\n    phi1=.5*((f(x1,b2)-base)+(prediction-f(b1,x2)))\n    phi2=.5*((f(b1,x2)-base)+(prediction-f(x1,b2)))\n    residual=prediction-base-phi1-phi2\n    assert abs(residual)<1e-12\n    reports.append(dict(model=\"interaction-v1\",method=\"two-feature-point-Shapley\",input=query,background=background,scale=\"score points\",base=base,contributions=[phi1,phi2],prediction=prediction,residual=residual,interpretation=\"model behavior; no causal claim\"))\nprint(json.dumps(reports,sort_keys=True))",
+      "output": "[{\"background\": [0, 0], \"base\": 0, \"contributions\": [3.0, 2.0], \"input\": [1, 4], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 5, \"residual\": 0.0, \"scale\": \"score points\"}, {\"background\": [1, 1], \"base\": 2, \"contributions\": [0.0, 3.0], \"input\": [1, 4], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 5, \"residual\": 0.0, \"scale\": \"score points\"}]",
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6-1-retry.py",
+      "input": "[1,4]"
+    }
+  }
+]

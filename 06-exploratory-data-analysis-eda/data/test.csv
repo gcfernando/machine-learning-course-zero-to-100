@@ -1,0 +1,5 @@
+order_id,customer_id,submitted,items,distance_km,channel,late,label_available,note
+t0,tC0,2026-01-27,1,5,web,0,2026-02-01,reserved
+t1,tC1,2026-01-28,2,6,web,1,2026-02-02,reserved
+t2,tC2,2026-01-29,3,7,web,0,2026-02-03,reserved
+t3,tC3,2026-01-30,4,8,web,1,2026-02-04,reserved

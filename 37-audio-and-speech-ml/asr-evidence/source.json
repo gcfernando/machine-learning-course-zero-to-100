@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/cmusphinx/pocketsphinx",
+  "commit": "f20ff1b7a5db64c5e892a798479e20df86e79a35",
+  "audio_path": "test/data/goforward.raw",
+  "format": "signed16-bit little-endian mono PCM,16000Hz",
+  "reference": "go forward ten meters",
+  "license": "repository BSD-style;retained exact notice in POCKETSPHINX-LICENSE.txt",
+  "audio_sha256": "f15c60ec54059d8b66e410d0064945a0b0a04ea56e1ddca1958e493c0cf70e71",
+  "reference_evidence": "https://github.com/cmusphinx/pocketsphinx/blob/f20ff1b7a5db64c5e892a798479e20df86e79a35/cython/test/jsgf_test.py"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1.2",
+    "command": [
+      "C:\\Program Files\\Python312\\python.exe",
+      "Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\02-core-scientific-libraries\\examples\\1-2.py"
+    ],
+    "source_sha256": "c4447a242783a3ec4b5fee6a0115986baa96b2f5cd5a447a5f0f15e4993a46a6",
+    "output": "2\n7",
+    "status": "passed"
+  },
+  {
+    "id": "1.2.1",
+    "command": [
+      "C:\\Program Files\\Python312\\python.exe",
+      "Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\02-core-scientific-libraries\\examples\\1-2-1.py"
+    ],
+    "source_sha256": "ddf8c303016cb8447ed0b53b09bef521ef508cd30780ae0f82f9f7f3935f4246",
+    "output": "(2, 2)\n4\n[[3, 4], [5, 6]]",
+    "status": "passed"
+  },
+  {
+    "id": "1.2.2",
+    "command": [
+      "C:\\Program Files\\Python312\\python.exe",
+      "Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\02-core-scientific-libraries\\examples\\1-2-2.py"
+    ],
+    "source_sha256": "b0ba19ae3b18e8ff0f83176ced01bc3d9e056cf6092348226e79b707a3acf393",
+    "output": "(3, 2)\n['B', 'C']\n9",
+    "status": "passed"
+  },
+  {
+    "id": "1.2.3",
+    "command": [
+      "C:\\Program Files\\Python312\\python.exe",
+      "Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\02-core-scientific-libraries\\examples\\1-2-3.py"
+    ],
+    "source_sha256": "28651dc94cf2ca50ac83102f529e5f1bcbb30ac33c7f4643ef05c0226b07bb74",
+    "output": "A 2 parcels\nB 5 parcels\noutputs/van-parcels.png",
+    "status": "passed"
+  },
+  {
+    "id": "1.3",
+    "command": [
+      "C:\\Program Files\\Python312\\python.exe",
+      "Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\03-supporting-tools\\examples\\1-3.py"
+    ],
+    "source_sha256": "f1309517ab0ac0337580cef38122e34639736dd3565d790cee8bedb1ef775d23",
+    "output": "{\"parcels\": 2, \"van\": \"A\"}\n2",
+    "status": "passed"
+  },
+  {
+    "id": "1.3.2",
+    "command": [
+      "C:\\Program Files\\Python312\\python.exe",
+      "Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\03-supporting-tools\\examples\\1-3-2.py"
+    ],
+    "source_sha256": "d2ba5ebc3d9c4445a07e05045a1b933ee3c2733a3bc8c975c9483cda9621f707",
+    "output": " M count.txt\n?? notes.txt",
+    "status": "passed"
+  },
+  {
+    "id": "1.3.3",
+    "command": [
+      "C:\\Program Files\\Python312\\python.exe",
+      "Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\03-supporting-tools\\examples\\1-3-3.py"
+    ],
+    "source_sha256": "c11816e1ae74aec8b62ac7c8feb44b00766de18ee2da856bced1c8697191ddb5",
+    "output": "[('A', 5), ('B', 4)]",
+    "status": "passed"
+  },
+  {
+    "id": "1.3.5",
+    "command": [
+      "C:\\Program Files\\Python312\\python.exe",
+      "Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\03-supporting-tools\\examples\\1-3-5.py"
+    ],
+    "source_sha256": "43b39992ef76385335b9e206c2a75cb200336e6cbfbb1b6c1951f80c663c0168",
+    "output": "['001', '002']\n7",
+    "status": "passed"
+  }
+]

@@ -1,0 +1,277 @@
+[
+  {
+    "id": "11.1",
+    "script": "11-ensemble-learning/01-ensemble-principles/examples/11-1.py",
+    "sha256": "34e2661354dd7b4c0e83032f00037ced6bf77e592f71a05493aeee7ca80135a3",
+    "cases": [
+      {
+        "input": [
+          1,
+          0,
+          1
+        ],
+        "observed": "1"
+      },
+      {
+        "input": [
+          0,
+          0,
+          1
+        ],
+        "observed": "0"
+      },
+      {
+        "input": [
+          0,
+          1,
+          1
+        ],
+        "observed": "1"
+      }
+    ]
+  },
+  {
+    "id": "11.2",
+    "script": "11-ensemble-learning/02-bagging/examples/11-2.py",
+    "sha256": "3fedeb57c21aa53f9a839bd6751aa52b2befc06eaffc6caa2876664205c698ef",
+    "cases": [
+      {
+        "input": [
+          3,
+          5,
+          7
+        ],
+        "observed": "5"
+      },
+      {
+        "input": [
+          1,
+          5,
+          9
+        ],
+        "observed": "5"
+      },
+      {
+        "input": [
+          4,
+          4,
+          4
+        ],
+        "observed": "4"
+      }
+    ]
+  },
+  {
+    "id": "11.2.1",
+    "script": "11-ensemble-learning/02-bagging/examples/11-2-1.py",
+    "sha256": "bd56a6caf07baaeac4a35563dec408aaef15e73af2633a16ddb20fa2b1bd2ff0",
+    "cases": [
+      {
+        "input": "AACD",
+        "observed": "['B']"
+      },
+      {
+        "input": "BBBB",
+        "observed": "['A', 'C', 'D']"
+      },
+      {
+        "input": "ABCD",
+        "observed": "[]"
+      }
+    ]
+  },
+  {
+    "id": "11.2.2",
+    "script": "11-ensemble-learning/02-bagging/examples/11-2-2.py",
+    "sha256": "d5683e6dc7c06ce81a44b072e89b979af720d9f82ae8fb55d092c1eb20681f68",
+    "cases": [
+      {
+        "input": [
+          1,
+          3
+        ],
+        "observed": "0.5"
+      },
+      {
+        "input": [
+          0,
+          2
+        ],
+        "observed": "0.25"
+      },
+      {
+        "input": [
+          4,
+          4
+        ],
+        "observed": "1.0"
+      }
+    ]
+  },
+  {
+    "id": "11.3",
+    "script": "11-ensemble-learning/03-boosting/examples/11-3.py",
+    "sha256": "22b493ea76403c0b3321ed941f385a9fc7bb23b8543c29973d8b81ca0a517744",
+    "cases": [
+      {
+        "input": 8,
+        "observed": "6.5"
+      },
+      {
+        "input": 3,
+        "observed": "4.0"
+      },
+      {
+        "input": 5,
+        "observed": "5.0"
+      }
+    ]
+  },
+  {
+    "id": "11.3.1",
+    "script": "11-ensemble-learning/03-boosting/examples/11-3-1.py",
+    "sha256": "bfa8f0c7c1dc2e58b41887d7fe05445c34c71457a19884ebe0530f8fe98c89c6",
+    "cases": [
+      {
+        "input": 0.25,
+        "observed": "0.549"
+      },
+      {
+        "input": 0.1,
+        "observed": "1.099"
+      },
+      {
+        "input": 0.5,
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "11.3.2",
+    "script": "11-ensemble-learning/03-boosting/examples/11-3-2.py",
+    "sha256": "22c5b4a9e415135256b7055950b2306463b07af695eb4c09d9d10795e71dc045",
+    "cases": [
+      {
+        "input": [
+          2,
+          6
+        ],
+        "observed": "6.0"
+      },
+      {
+        "input": [
+          -2,
+          2
+        ],
+        "observed": "5.0"
+      },
+      {
+        "input": [
+          4,
+          12
+        ],
+        "observed": "7.0"
+      }
+    ]
+  },
+  {
+    "id": "11.3.3",
+    "script": "11-ensemble-learning/03-boosting/examples/11-3-3.py",
+    "sha256": "eb35534b7c977271f033943bdb0dd456c087fbf65eb04d75c719c150ab3cefa5",
+    "cases": [
+      {
+        "input": 15,
+        "observed": "1"
+      },
+      {
+        "input": 8,
+        "observed": "0"
+      },
+      {
+        "input": 23,
+        "observed": "2"
+      }
+    ]
+  },
+  {
+    "id": "11.4",
+    "script": "11-ensemble-learning/04-stacking-and-blending/examples/11-4.py",
+    "sha256": "96249305e42299d5bb33334403af83e4dd2bfd22883f5f4d9520bc6641c85339",
+    "cases": [
+      {
+        "input": [
+          4,
+          8
+        ],
+        "observed": "7.0"
+      },
+      {
+        "input": [
+          8,
+          4
+        ],
+        "observed": "5.0"
+      },
+      {
+        "input": [
+          6,
+          6
+        ],
+        "observed": "6.0"
+      }
+    ]
+  },
+  {
+    "id": "11.4.1",
+    "script": "11-ensemble-learning/04-stacking-and-blending/examples/11-4-1.py",
+    "sha256": "49fce157064e3f46d3c8d84f96d89096c6ad8f6865178f9b614394e129ba28c6",
+    "cases": [
+      {
+        "input": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "observed": "[7, 7, 3, 3]"
+      },
+      {
+        "input": [
+          0,
+          2,
+          8,
+          10
+        ],
+        "observed": "[9, 9, 1, 1]"
+      },
+      {
+        "input": [
+          3,
+          3,
+          7,
+          7
+        ],
+        "observed": "[7, 7, 3, 3]"
+      }
+    ]
+  },
+  {
+    "id": "11.5",
+    "script": "11-ensemble-learning/05-practical-considerations/examples/11-5.py",
+    "sha256": "3cf700dac867b88537affd02a439088f225705236597a05bda926972ecf1d7ea",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "16 False"
+      },
+      {
+        "input": 3,
+        "observed": "12 True"
+      },
+      {
+        "input": 2,
+        "observed": "8 True"
+      }
+    ]
+  }
+]

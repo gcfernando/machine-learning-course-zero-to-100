@@ -1,0 +1,28 @@
+{
+  "model_sha256": "eada3a499be91ec06fdf390cb7f5a9d42dd41ff26e3a1b6c3141844eb31d172f",
+  "total_requests": 99,
+  "unique_predictions": 96,
+  "snapshots": [
+    {
+      "as_of": "2025-04-16",
+      "predicted": 5,
+      "labelled": 0,
+      "pending": 5,
+      "brier": null
+    },
+    {
+      "as_of": "2025-05-02",
+      "predicted": 96,
+      "labelled": 35,
+      "pending": 61,
+      "brier": 0.2228219470397154
+    },
+    {
+      "as_of": "2025-05-12",
+      "predicted": 96,
+      "labelled": 96,
+      "pending": 0,
+      "brier": 0.21515881873644227
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "method": "PCA",
+    "training_shape": [
+      500,
+      20
+    ],
+    "query_shape": [
+      100,
+      20
+    ],
+    "components": 5,
+    "fit_seconds": 0.003915100000085658,
+    "transform_seconds": 0.00040410000019619474,
+    "status": "passed"
+  },
+  {
+    "method": "GaussianRandomProjection",
+    "training_shape": [
+      500,
+      20
+    ],
+    "query_shape": [
+      100,
+      20
+    ],
+    "components": 5,
+    "fit_seconds": 0.0008758999993006,
+    "transform_seconds": 0.00020960000074410345,
+    "status": "passed"
+  }
+]

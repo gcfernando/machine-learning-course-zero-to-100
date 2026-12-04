@@ -1,0 +1,464 @@
+[
+  {
+    "id": "12.1",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.cluster import KMeans\nquery = 3\nmodel=KMeans(n_clusters=2,n_init=10,random_state=0).fit([[0],[1],[2],[8],[9],[10]])\ncenters=model.cluster_centers_.ravel()\nassigned=model.predict([[query]])[0]\nprint(np.round(np.sort(centers),3).tolist())\nprint(round(float(centers[assigned]),3))\nassert len(set(model.labels_))==2",
+      "output": "[1.0, 9.0]\n1.0",
+      "path": "12-unsupervised-learning/01-clustering/examples/12-1.py",
+      "input": "3"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.cluster import KMeans\nquery = 7\nmodel=KMeans(n_clusters=2,n_init=10,random_state=0).fit([[0],[1],[2],[8],[9],[10]])\ncenters=model.cluster_centers_.ravel()\nassigned=model.predict([[query]])[0]\nprint(np.round(np.sort(centers),3).tolist())\nprint(round(float(centers[assigned]),3))\nassert len(set(model.labels_))==2",
+      "output": "[1.0, 9.0]\n9.0",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-quiz.py",
+      "input": "7"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.cluster import KMeans\nquery = 5\nmodel=KMeans(n_clusters=2,n_init=10,random_state=0).fit([[0],[1],[2],[8],[9],[10]])\ncenters=model.cluster_centers_.ravel()\nassigned=model.predict([[query]])[0]\nprint(np.round(np.sort(centers),3).tolist())\nprint(round(float(centers[assigned]),3))\nassert len(set(model.labels_))==2",
+      "output": "[1.0, 9.0]\n9.0",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-retry.py",
+      "input": "5"
+    }
+  },
+  {
+    "id": "12.1.1",
+    "worked": {
+      "code": "import numpy as np\nquery = [0,2,8,10]\npoints=np.asarray(query,dtype=float)\ncenters=np.array([0.,10.])\nassigned=np.argmin((points[:,None]-centers[None,:])**2,axis=1)\nupdated=np.array([points[assigned==i].mean() for i in [0,1]])\nprint(assigned.tolist())\nprint(updated.tolist())\nprint(float(np.sum((points-updated[assigned])**2)))\nassert np.all(np.isfinite(updated))",
+      "output": "[0, 0, 1, 1]\n[1.0, 9.0]\n4.0",
+      "path": "12-unsupervised-learning/01-clustering/examples/12-1-1.py",
+      "input": "[0,2,8,10]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nquery = [0,4,8,10]\npoints=np.asarray(query,dtype=float)\ncenters=np.array([0.,10.])\nassigned=np.argmin((points[:,None]-centers[None,:])**2,axis=1)\nupdated=np.array([points[assigned==i].mean() for i in [0,1]])\nprint(assigned.tolist())\nprint(updated.tolist())\nprint(float(np.sum((points-updated[assigned])**2)))\nassert np.all(np.isfinite(updated))",
+      "output": "[0, 0, 1, 1]\n[2.0, 9.0]\n10.0",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-1-quiz.py",
+      "input": "[0,4,8,10]"
+    },
+    "retry": {
+      "code": "import numpy as np\nquery = [0,2,6,10]\npoints=np.asarray(query,dtype=float)\ncenters=np.array([0.,10.])\nassigned=np.argmin((points[:,None]-centers[None,:])**2,axis=1)\nupdated=np.array([points[assigned==i].mean() for i in [0,1]])\nprint(assigned.tolist())\nprint(updated.tolist())\nprint(float(np.sum((points-updated[assigned])**2)))\nassert np.all(np.isfinite(updated))",
+      "output": "[0, 0, 1, 1]\n[1.0, 8.0]\n10.0",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-1-retry.py",
+      "input": "[0,2,6,10]"
+    }
+  },
+  {
+    "id": "12.1.2",
+    "worked": {
+      "code": "from sklearn.cluster import AgglomerativeClustering\nquery = \"complete\"\nmodel=AgglomerativeClustering(n_clusters=2,linkage=query,compute_distances=True).fit([[0],[1],[7],[8]])\nprint(model.labels_.tolist())\nprint(model.children_.tolist())\nprint([round(x,3) for x in model.distances_])\nassert len(set(model.labels_))==2",
+      "output": "[1, 1, 0, 0]\n[[0, 1], [2, 3], [4, 5]]\n[np.float64(1.0), np.float64(1.0), np.float64(8.0)]",
+      "path": "12-unsupervised-learning/01-clustering/examples/12-1-2.py",
+      "input": "\"complete\""
+    },
+    "quiz": {
+      "code": "from sklearn.cluster import AgglomerativeClustering\nquery = \"single\"\nmodel=AgglomerativeClustering(n_clusters=2,linkage=query,compute_distances=True).fit([[0],[1],[7],[8]])\nprint(model.labels_.tolist())\nprint(model.children_.tolist())\nprint([round(x,3) for x in model.distances_])\nassert len(set(model.labels_))==2",
+      "output": "[1, 1, 0, 0]\n[[0, 1], [2, 3], [4, 5]]\n[np.float64(1.0), np.float64(1.0), np.float64(6.0)]",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-2-quiz.py",
+      "input": "\"single\""
+    },
+    "retry": {
+      "code": "from sklearn.cluster import AgglomerativeClustering\nquery = \"average\"\nmodel=AgglomerativeClustering(n_clusters=2,linkage=query,compute_distances=True).fit([[0],[1],[7],[8]])\nprint(model.labels_.tolist())\nprint(model.children_.tolist())\nprint([round(x,3) for x in model.distances_])\nassert len(set(model.labels_))==2",
+      "output": "[1, 1, 0, 0]\n[[0, 1], [2, 3], [4, 5]]\n[np.float64(1.0), np.float64(1.0), np.float64(7.0)]",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-2-retry.py",
+      "input": "\"average\""
+    }
+  },
+  {
+    "id": "12.1.3",
+    "worked": {
+      "code": "from sklearn.cluster import DBSCAN\nquery = .25\npoints=[[0],[.1],[.2],[3],[3.1],[3.2],[9]]\nlabels=DBSCAN(eps=query,min_samples=3).fit_predict(points)\nprint(labels.tolist())\nprint(\"noise\",int((labels==-1).sum()))\nassert len(labels)==len(points)",
+      "output": "[0, 0, 0, 1, 1, 1, -1]\nnoise 1",
+      "path": "12-unsupervised-learning/01-clustering/examples/12-1-3.py",
+      "input": ".25"
+    },
+    "quiz": {
+      "code": "from sklearn.cluster import DBSCAN\nquery = .15\npoints=[[0],[.1],[.2],[3],[3.1],[3.2],[9]]\nlabels=DBSCAN(eps=query,min_samples=3).fit_predict(points)\nprint(labels.tolist())\nprint(\"noise\",int((labels==-1).sum()))\nassert len(labels)==len(points)",
+      "output": "[0, 0, 0, 1, 1, 1, -1]\nnoise 1",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-3-quiz.py",
+      "input": ".15"
+    },
+    "retry": {
+      "code": "from sklearn.cluster import DBSCAN\nquery = .05\npoints=[[0],[.1],[.2],[3],[3.1],[3.2],[9]]\nlabels=DBSCAN(eps=query,min_samples=3).fit_predict(points)\nprint(labels.tolist())\nprint(\"noise\",int((labels==-1).sum()))\nassert len(labels)==len(points)",
+      "output": "[-1, -1, -1, -1, -1, -1, -1]\nnoise 7",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-3-retry.py",
+      "input": ".05"
+    }
+  },
+  {
+    "id": "12.1.4",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.mixture import GaussianMixture\nquery = 5\nmodel=GaussianMixture(n_components=2,random_state=7,n_init=5,reg_covar=.01).fit([[0],[1],[2],[8],[9],[10]])\nprob=model.predict_proba([[query]])[0]\norder=np.argsort(model.means_.ravel())\nprint(np.round(model.means_.ravel()[order],3).tolist())\nprint(np.round(prob[order],4).tolist())\nprint(round(float(model.bic(np.array([[0],[1],[2],[8],[9],[10]]))),3))\nassert np.isclose(prob.sum(),1)",
+      "output": "[1.0, 9.0]\n[0.5, 0.5]\n31.872",
+      "path": "12-unsupervised-learning/01-clustering/examples/12-1-4.py",
+      "input": "5"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.mixture import GaussianMixture\nquery = 3\nmodel=GaussianMixture(n_components=2,random_state=7,n_init=5,reg_covar=.01).fit([[0],[1],[2],[8],[9],[10]])\nprob=model.predict_proba([[query]])[0]\norder=np.argsort(model.means_.ravel())\nprint(np.round(model.means_.ravel()[order],3).tolist())\nprint(np.round(prob[order],4).tolist())\nprint(round(float(model.bic(np.array([[0],[1],[2],[8],[9],[10]]))),3))\nassert np.isclose(prob.sum(),1)",
+      "output": "[1.0, 9.0]\n[1.0, 0.0]\n31.872",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-4-quiz.py",
+      "input": "3"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.mixture import GaussianMixture\nquery = 7\nmodel=GaussianMixture(n_components=2,random_state=7,n_init=5,reg_covar=.01).fit([[0],[1],[2],[8],[9],[10]])\nprob=model.predict_proba([[query]])[0]\norder=np.argsort(model.means_.ravel())\nprint(np.round(model.means_.ravel()[order],3).tolist())\nprint(np.round(prob[order],4).tolist())\nprint(round(float(model.bic(np.array([[0],[1],[2],[8],[9],[10]]))),3))\nassert np.isclose(prob.sum(),1)",
+      "output": "[1.0, 9.0]\n[0.0, 1.0]\n31.872",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-4-retry.py",
+      "input": "7"
+    }
+  },
+  {
+    "id": "12.1.5",
+    "worked": {
+      "code": "from sklearn.cluster import Birch\nquery = .5\nmodel=Birch(threshold=query,n_clusters=2).fit([[0],[1],[2],[8],[9],[10]])\nprint(model.labels_.tolist())\nprint(len(model.subcluster_centers_))\nassert len(model.labels_)==6",
+      "output": "[1, 1, 1, 0, 0, 0]\n4",
+      "path": "12-unsupervised-learning/01-clustering/examples/12-1-5.py",
+      "input": ".5"
+    },
+    "quiz": {
+      "code": "from sklearn.cluster import Birch\nquery = 1.0\nmodel=Birch(threshold=query,n_clusters=2).fit([[0],[1],[2],[8],[9],[10]])\nprint(model.labels_.tolist())\nprint(len(model.subcluster_centers_))\nassert len(model.labels_)==6",
+      "output": "[1, 1, 1, 0, 0, 0]\n2",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-5-quiz.py",
+      "input": "1.0"
+    },
+    "retry": {
+      "code": "from sklearn.cluster import Birch\nquery = .1\nmodel=Birch(threshold=query,n_clusters=2).fit([[0],[1],[2],[8],[9],[10]])\nprint(model.labels_.tolist())\nprint(len(model.subcluster_centers_))\nassert len(model.labels_)==6",
+      "output": "[1, 1, 1, 0, 0, 0]\n6",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-5-retry.py",
+      "input": ".1"
+    }
+  },
+  {
+    "id": "12.1.6",
+    "worked": {
+      "code": "from sklearn.cluster import KMeans\nfrom sklearn.metrics import silhouette_score,davies_bouldin_score,calinski_harabasz_score,adjusted_rand_score\nquery = 2\nX=[[0],[1],[2],[8],[9],[10]]\nlabels=KMeans(n_clusters=query,n_init=10,random_state=0).fit_predict(X)\nprint(round(silhouette_score(X,labels),4))\nprint(round(davies_bouldin_score(X,labels),4))\nprint(round(calinski_harabasz_score(X,labels),4))\nprint(round(adjusted_rand_score([0,0,0,1,1,1],labels),4))",
+      "output": "0.8313\n0.1667\n96.0\n1.0",
+      "path": "12-unsupervised-learning/01-clustering/examples/12-1-6.py",
+      "input": "2"
+    },
+    "quiz": {
+      "code": "from sklearn.cluster import KMeans\nfrom sklearn.metrics import silhouette_score,davies_bouldin_score,calinski_harabasz_score,adjusted_rand_score\nquery = 3\nX=[[0],[1],[2],[8],[9],[10]]\nlabels=KMeans(n_clusters=query,n_init=10,random_state=0).fit_predict(X)\nprint(round(silhouette_score(X,labels),4))\nprint(round(davies_bouldin_score(X,labels),4))\nprint(round(calinski_harabasz_score(X,labels),4))\nprint(round(adjusted_rand_score([0,0,0,1,1,1],labels),4))",
+      "output": "0.4866\n0.268\n58.5\n0.7059",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-6-quiz.py",
+      "input": "3"
+    },
+    "retry": {
+      "code": "from sklearn.cluster import KMeans\nfrom sklearn.metrics import silhouette_score,davies_bouldin_score,calinski_harabasz_score,adjusted_rand_score\nquery = 4\nX=[[0],[1],[2],[8],[9],[10]]\nlabels=KMeans(n_clusters=query,n_init=10,random_state=0).fit_predict(X)\nprint(round(silhouette_score(X,labels),4))\nprint(round(davies_bouldin_score(X,labels),4))\nprint(round(calinski_harabasz_score(X,labels),4))\nprint(round(adjusted_rand_score([0,0,0,1,1,1],labels),4))",
+      "output": "0.1667\n0.3333\n66.0\n0.375",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-6-retry.py",
+      "input": "4"
+    }
+  },
+  {
+    "id": "12.1.7",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.cluster import KMeans\nfrom sklearn.metrics import adjusted_rand_score\nquery = 5\npoints=np.array([2.,query,8.])\nmeans=np.array([0.,10.])\nweights=np.exp(-((points[:,None]-means)**2)/(2*4))\nresponsibility=weights/weights.sum(axis=1,keepdims=True)\nupdated=(responsibility*points[:,None]).sum(axis=0)/responsibility.sum(axis=0)\nprint(np.round(responsibility,4).tolist())\nprint(np.round(updated,4).tolist())\nnew_weights=responsibility.sum(axis=0)/len(points)\nnew_variances=(responsibility*(points[:,None]-updated)**2).sum(axis=0)/responsibility.sum(axis=0)\nprint(np.round(new_weights,4).tolist(),np.round(new_variances,4).tolist())\na=KMeans(2,n_init=1,random_state=0).fit_predict(points[:,None])\nb=KMeans(2,n_init=1,random_state=1).fit_predict(points[:,None])\nprint(round(adjusted_rand_score(a,b),3))\nassert np.allclose(responsibility.sum(axis=1),1)\nbootstrap=KMeans(2,n_init=1,random_state=0).fit(points[[0,0,2],None])\nfull=KMeans(2,n_init=1,random_state=0).fit(points[:,None])\nprint(round(adjusted_rand_score(full.predict(points[:,None]),bootstrap.predict(points[:,None])),3))",
+      "output": "[[0.9994, 0.0006], [0.5, 0.5], [0.0006, 0.9994]]\n[3.0022, 6.9978]\n[0.5, 0.5] [2.0088, 2.0088]\n1.0\n1.0",
+      "path": "12-unsupervised-learning/01-clustering/examples/12-1-7.py",
+      "input": "5"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.cluster import KMeans\nfrom sklearn.metrics import adjusted_rand_score\nquery = 4\npoints=np.array([2.,query,8.])\nmeans=np.array([0.,10.])\nweights=np.exp(-((points[:,None]-means)**2)/(2*4))\nresponsibility=weights/weights.sum(axis=1,keepdims=True)\nupdated=(responsibility*points[:,None]).sum(axis=0)/responsibility.sum(axis=0)\nprint(np.round(responsibility,4).tolist())\nprint(np.round(updated,4).tolist())\nnew_weights=responsibility.sum(axis=0)/len(points)\nnew_variances=(responsibility*(points[:,None]-updated)**2).sum(axis=0)/responsibility.sum(axis=0)\nprint(np.round(new_weights,4).tolist(),np.round(new_variances,4).tolist())\na=KMeans(2,n_init=1,random_state=0).fit_predict(points[:,None])\nb=KMeans(2,n_init=1,random_state=1).fit_predict(points[:,None])\nprint(round(adjusted_rand_score(a,b),3))\nassert np.allclose(responsibility.sum(axis=1),1)\nbootstrap=KMeans(2,n_init=1,random_state=0).fit(points[[0,0,2],None])\nfull=KMeans(2,n_init=1,random_state=0).fit(points[:,None])\nprint(round(adjusted_rand_score(full.predict(points[:,None]),bootstrap.predict(points[:,None])),3))",
+      "output": "[[0.9994, 0.0006], [0.9241, 0.0759], [0.0006, 0.9994]]\n[2.9623, 7.7149]\n[0.6414, 0.3586] [1.0055, 1.0654]\n1.0\n1.0",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-7-quiz.py",
+      "input": "4"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.cluster import KMeans\nfrom sklearn.metrics import adjusted_rand_score\nquery = 6\npoints=np.array([2.,query,8.])\nmeans=np.array([0.,10.])\nweights=np.exp(-((points[:,None]-means)**2)/(2*4))\nresponsibility=weights/weights.sum(axis=1,keepdims=True)\nupdated=(responsibility*points[:,None]).sum(axis=0)/responsibility.sum(axis=0)\nprint(np.round(responsibility,4).tolist())\nprint(np.round(updated,4).tolist())\nnew_weights=responsibility.sum(axis=0)/len(points)\nnew_variances=(responsibility*(points[:,None]-updated)**2).sum(axis=0)/responsibility.sum(axis=0)\nprint(np.round(new_weights,4).tolist(),np.round(new_variances,4).tolist())\na=KMeans(2,n_init=1,random_state=0).fit_predict(points[:,None])\nb=KMeans(2,n_init=1,random_state=1).fit_predict(points[:,None])\nprint(round(adjusted_rand_score(a,b),3))\nassert np.allclose(responsibility.sum(axis=1),1)\nbootstrap=KMeans(2,n_init=1,random_state=0).fit(points[[0,0,2],None])\nfull=KMeans(2,n_init=1,random_state=0).fit(points[:,None])\nprint(round(adjusted_rand_score(full.predict(points[:,None]),bootstrap.predict(points[:,None])),3))",
+      "output": "[[0.9994, 0.0006], [0.0759, 0.9241], [0.0006, 0.9994]]\n[2.2851, 7.0377]\n[0.3586, 0.6414] [1.0654, 1.0055]\n1.0\n1.0",
+      "path": "12-unsupervised-learning/01-clustering/solutions/12-1-7-retry.py",
+      "input": "6"
+    }
+  },
+  {
+    "id": "12.2",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.decomposition import PCA\nquery = [4,8]\nmodel=PCA(1).fit([[1,2],[2,4],[3,6]])\ncompressed=model.transform([query])\nrestored=model.inverse_transform(compressed)\nprint(compressed.shape)\nprint(np.round(restored,4).tolist())\nprint(round(float(np.mean((np.array([query])-restored)**2)),6))",
+      "output": "(1, 1)\n[[4.0, 8.0]]\n0.0",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2.py",
+      "input": "[4,8]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.decomposition import PCA\nquery = [5,10]\nmodel=PCA(1).fit([[1,2],[2,4],[3,6]])\ncompressed=model.transform([query])\nrestored=model.inverse_transform(compressed)\nprint(compressed.shape)\nprint(np.round(restored,4).tolist())\nprint(round(float(np.mean((np.array([query])-restored)**2)),6))",
+      "output": "(1, 1)\n[[5.0, 10.0]]\n0.0",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-quiz.py",
+      "input": "[5,10]"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.decomposition import PCA\nquery = [4,9]\nmodel=PCA(1).fit([[1,2],[2,4],[3,6]])\ncompressed=model.transform([query])\nrestored=model.inverse_transform(compressed)\nprint(compressed.shape)\nprint(np.round(restored,4).tolist())\nprint(round(float(np.mean((np.array([query])-restored)**2)),6))",
+      "output": "(1, 1)\n[[4.4, 8.8]]\n0.1",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-retry.py",
+      "input": "[4,9]"
+    }
+  },
+  {
+    "id": "12.2.1",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.decomposition import PCA,TruncatedSVD\nquery = (1,4)\nX=np.array([[0,0],[1,1],[2,4],[3,9]],dtype=float)\npca=PCA(n_components=query[0]).fit(X[:query[1]])\nsvd=TruncatedSVD(n_components=1,random_state=0).fit(X)\nprint(np.round(pca.explained_variance_ratio_,4).tolist())\nprint(pca.transform(X).shape,svd.transform(X).shape)\nprint(round(float(np.mean((X-pca.inverse_transform(pca.transform(X)))**2)),6))",
+      "output": "[0.9931]\n(4, 1) (4, 1)\n0.046618",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-1.py",
+      "input": "(1,4)"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.decomposition import PCA,TruncatedSVD\nquery = (2,4)\nX=np.array([[0,0],[1,1],[2,4],[3,9]],dtype=float)\npca=PCA(n_components=query[0]).fit(X[:query[1]])\nsvd=TruncatedSVD(n_components=1,random_state=0).fit(X)\nprint(np.round(pca.explained_variance_ratio_,4).tolist())\nprint(pca.transform(X).shape,svd.transform(X).shape)\nprint(round(float(np.mean((X-pca.inverse_transform(pca.transform(X)))**2)),6))",
+      "output": "[0.9931, 0.0069]\n(4, 2) (4, 1)\n0.0",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-1-quiz.py",
+      "input": "(2,4)"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.decomposition import PCA,TruncatedSVD\nquery = (1,3)\nX=np.array([[0,0],[1,1],[2,4],[3,9]],dtype=float)\npca=PCA(n_components=query[0]).fit(X[:query[1]])\nsvd=TruncatedSVD(n_components=1,random_state=0).fit(X)\nprint(np.round(pca.explained_variance_ratio_,4).tolist())\nprint(pca.transform(X).shape,svd.transform(X).shape)\nprint(round(float(np.mean((X-pca.inverse_transform(pca.transform(X)))**2)),6))",
+      "output": "[0.9881]\n(4, 1) (4, 1)\n0.226833",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-1-retry.py",
+      "input": "(1,3)"
+    }
+  },
+  {
+    "id": "12.2.2",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.manifold import TSNE\nquery = 4\nrng=np.random.default_rng(7)\nX=np.vstack([rng.normal(0,.1,(10,3)),rng.normal(2,.1,(10,3))])\nmodel=TSNE(n_components=2,perplexity=query,random_state=0,max_iter=500,init=\"pca\",learning_rate=\"auto\")\nembedding=model.fit_transform(X)\nprint(embedding.shape)\nprint(round(float(model.kl_divergence_),4))\nprint(\"new data transform\",hasattr(model,\"transform\"))\nassert np.isfinite(embedding).all()",
+      "output": "(20, 2)\n0.1046\nnew data transform False",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-2.py",
+      "input": "4"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.manifold import TSNE\nquery = 6\nrng=np.random.default_rng(7)\nX=np.vstack([rng.normal(0,.1,(10,3)),rng.normal(2,.1,(10,3))])\nmodel=TSNE(n_components=2,perplexity=query,random_state=0,max_iter=500,init=\"pca\",learning_rate=\"auto\")\nembedding=model.fit_transform(X)\nprint(embedding.shape)\nprint(round(float(model.kl_divergence_),4))\nprint(\"new data transform\",hasattr(model,\"transform\"))\nassert np.isfinite(embedding).all()",
+      "output": "(20, 2)\n0.0622\nnew data transform False",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-2-quiz.py",
+      "input": "6"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.manifold import TSNE\nquery = 8\nrng=np.random.default_rng(7)\nX=np.vstack([rng.normal(0,.1,(10,3)),rng.normal(2,.1,(10,3))])\nmodel=TSNE(n_components=2,perplexity=query,random_state=0,max_iter=500,init=\"pca\",learning_rate=\"auto\")\nembedding=model.fit_transform(X)\nprint(embedding.shape)\nprint(round(float(model.kl_divergence_),4))\nprint(\"new data transform\",hasattr(model,\"transform\"))\nassert np.isfinite(embedding).all()",
+      "output": "(20, 2)\n0.0726\nnew data transform False",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-2-retry.py",
+      "input": "8"
+    }
+  },
+  {
+    "id": "12.2.3",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.neural_network import MLPRegressor\nquery = .5\nx=np.linspace(-1,1,20)\nX=np.column_stack([x,2*x])\nnetwork=MLPRegressor(hidden_layer_sizes=(1,),activation=\"tanh\",solver=\"lbfgs\",random_state=0,max_iter=2000,tol=1e-8).fit(X,X)\nraw=np.array([[query,2*query]])\nreconstructed=network.predict(raw)\nprint(np.round(reconstructed,4).tolist())\nprint(round(float(np.mean((raw-reconstructed)**2)),6))\nassert reconstructed.shape==raw.shape and np.isfinite(reconstructed).all()",
+      "output": "[[0.5061, 1.0136]]\n0.000112",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-3.py",
+      "input": ".5"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.neural_network import MLPRegressor\nquery = .75\nx=np.linspace(-1,1,20)\nX=np.column_stack([x,2*x])\nnetwork=MLPRegressor(hidden_layer_sizes=(1,),activation=\"tanh\",solver=\"lbfgs\",random_state=0,max_iter=2000,tol=1e-8).fit(X,X)\nraw=np.array([[query,2*query]])\nreconstructed=network.predict(raw)\nprint(np.round(reconstructed,4).tolist())\nprint(round(float(np.mean((raw-reconstructed)**2)),6))\nassert reconstructed.shape==raw.shape and np.isfinite(reconstructed).all()",
+      "output": "[[0.7515, 1.5048]]\n1.3e-05",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-3-quiz.py",
+      "input": ".75"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.neural_network import MLPRegressor\nquery = 2.0\nx=np.linspace(-1,1,20)\nX=np.column_stack([x,2*x])\nnetwork=MLPRegressor(hidden_layer_sizes=(1,),activation=\"tanh\",solver=\"lbfgs\",random_state=0,max_iter=2000,tol=1e-8).fit(X,X)\nraw=np.array([[query,2*query]])\nreconstructed=network.predict(raw)\nprint(np.round(reconstructed,4).tolist())\nprint(round(float(np.mean((raw-reconstructed)**2)),6))\nassert reconstructed.shape==raw.shape and np.isfinite(reconstructed).all()",
+      "output": "[[1.8045, 3.6122]]\n0.09432",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-3-retry.py",
+      "input": "2.0"
+    }
+  },
+  {
+    "id": "12.2.4",
+    "worked": {
+      "code": "from sklearn.discriminant_analysis import LinearDiscriminantAnalysis\nquery = [3,0]\nX=[[0,0],[0,1],[1,0],[1,2],[3,0],[3,1],[4,0],[4,2]]\ny=[0,0,0,0,1,1,1,1]\nmodel=LinearDiscriminantAnalysis(n_components=1).fit(X,y)\nprint(model.transform([query]).shape)\nprint(model.predict([query]).tolist())\nassert len(set(y))-1==1",
+      "output": "(1, 1)\n[1]",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-4.py",
+      "input": "[3,0]"
+    },
+    "quiz": {
+      "code": "from sklearn.discriminant_analysis import LinearDiscriminantAnalysis\nquery = [0,1]\nX=[[0,0],[0,1],[1,0],[1,2],[3,0],[3,1],[4,0],[4,2]]\ny=[0,0,0,0,1,1,1,1]\nmodel=LinearDiscriminantAnalysis(n_components=1).fit(X,y)\nprint(model.transform([query]).shape)\nprint(model.predict([query]).tolist())\nassert len(set(y))-1==1",
+      "output": "(1, 1)\n[0]",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-4-quiz.py",
+      "input": "[0,1]"
+    },
+    "retry": {
+      "code": "from sklearn.discriminant_analysis import LinearDiscriminantAnalysis\nquery = [2,1]\nX=[[0,0],[0,1],[1,0],[1,2],[3,0],[3,1],[4,0],[4,2]]\ny=[0,0,0,0,1,1,1,1]\nmodel=LinearDiscriminantAnalysis(n_components=1).fit(X,y)\nprint(model.transform([query]).shape)\nprint(model.predict([query]).tolist())\nassert len(set(y))-1==1",
+      "output": "(1, 1)\n[0]",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-4-retry.py",
+      "input": "[2,1]"
+    }
+  },
+  {
+    "id": "12.2.5",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.random_projection import GaussianRandomProjection\nfrom sklearn.decomposition import PCA\nquery = [1,2,0,0,0]\nrng=np.random.default_rng(7)\ntraining=rng.normal(size=(20,5))\nrandom=GaussianRandomProjection(n_components=3,random_state=7).fit(training)\npca=PCA(3).fit(training)\npair=np.array([[0,0,0,0,0],query])\nraw_distance=np.linalg.norm(pair[1]-pair[0])\nprint(round(float(raw_distance),4))\nfor model in [random,pca]:\n    transformed=model.transform(pair)\n    distance=np.linalg.norm(transformed[1]-transformed[0])\n    print(round(float(distance),4),round(float(abs(distance/raw_distance-1)),4))",
+      "output": "2.2361\n0.7103 0.6823\n1.3703 0.3872",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-5.py",
+      "input": "[1,2,0,0,0]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.random_projection import GaussianRandomProjection\nfrom sklearn.decomposition import PCA\nquery = [2,1,1,0,0]\nrng=np.random.default_rng(7)\ntraining=rng.normal(size=(20,5))\nrandom=GaussianRandomProjection(n_components=3,random_state=7).fit(training)\npca=PCA(3).fit(training)\npair=np.array([[0,0,0,0,0],query])\nraw_distance=np.linalg.norm(pair[1]-pair[0])\nprint(round(float(raw_distance),4))\nfor model in [random,pca]:\n    transformed=model.transform(pair)\n    distance=np.linalg.norm(transformed[1]-transformed[0])\n    print(round(float(distance),4),round(float(abs(distance/raw_distance-1)),4))",
+      "output": "2.4495\n2.0493 0.1634\n1.5008 0.3873",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-5-quiz.py",
+      "input": "[2,1,1,0,0]"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.random_projection import GaussianRandomProjection\nfrom sklearn.decomposition import PCA\nquery = [0,0,1,2,1]\nrng=np.random.default_rng(7)\ntraining=rng.normal(size=(20,5))\nrandom=GaussianRandomProjection(n_components=3,random_state=7).fit(training)\npca=PCA(3).fit(training)\npair=np.array([[0,0,0,0,0],query])\nraw_distance=np.linalg.norm(pair[1]-pair[0])\nprint(round(float(raw_distance),4))\nfor model in [random,pca]:\n    transformed=model.transform(pair)\n    distance=np.linalg.norm(transformed[1]-transformed[0])\n    print(round(float(distance),4),round(float(abs(distance/raw_distance-1)),4))",
+      "output": "2.4495\n0.5315 0.783\n2.1448 0.1244",
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-5-retry.py",
+      "input": "[0,0,1,2,1]"
+    }
+  },
+  {
+    "id": "12.3",
+    "worked": {
+      "code": "from sklearn.ensemble import IsolationForest\nquery = 40\nmodel=IsolationForest(random_state=7,contamination=.2).fit([[10],[12],[14],[16],[18]])\nprint(round(float(model.decision_function([[query]])[0]),4))\nprint(int(model.predict([[query]])[0]))",
+      "output": "-0.0204\n-1",
+      "path": "12-unsupervised-learning/03-anomaly-detection/examples/12-3.py",
+      "input": "40"
+    },
+    "quiz": {
+      "code": "from sklearn.ensemble import IsolationForest\nquery = 14\nmodel=IsolationForest(random_state=7,contamination=.2).fit([[10],[12],[14],[16],[18]])\nprint(round(float(model.decision_function([[query]])[0]),4))\nprint(int(model.predict([[query]])[0]))",
+      "output": "0.1183\n1",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-quiz.py",
+      "input": "14"
+    },
+    "retry": {
+      "code": "from sklearn.ensemble import IsolationForest\nquery = 25\nmodel=IsolationForest(random_state=7,contamination=.2).fit([[10],[12],[14],[16],[18]])\nprint(round(float(model.decision_function([[query]])[0]),4))\nprint(int(model.predict([[query]])[0]))",
+      "output": "-0.0204\n-1",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-retry.py",
+      "input": "25"
+    }
+  },
+  {
+    "id": "12.3.1",
+    "worked": {
+      "code": "from sklearn.covariance import EmpiricalCovariance\nquery = [4,4]\ntraining=[[0,0],[0,1],[1,0],[1,1],[.5,.4]]\nmodel=EmpiricalCovariance().fit(training)\nprint(round(float(model.mahalanobis([query])[0]),4))\nprint(model.location_.round(3).tolist())\nassert model.covariance_.shape==(2,2)",
+      "output": "122.7103\n[0.5, 0.48]",
+      "path": "12-unsupervised-learning/03-anomaly-detection/examples/12-3-1.py",
+      "input": "[4,4]"
+    },
+    "quiz": {
+      "code": "from sklearn.covariance import EmpiricalCovariance\nquery = [.5,.5]\ntraining=[[0,0],[0,1],[1,0],[1,1],[.5,.4]]\nmodel=EmpiricalCovariance().fit(training)\nprint(round(float(model.mahalanobis([query])[0]),4))\nprint(model.location_.round(3).tolist())\nassert model.covariance_.shape==(2,2)",
+      "output": "0.002\n[0.5, 0.48]",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-1-quiz.py",
+      "input": "[.5,.5]"
+    },
+    "retry": {
+      "code": "from sklearn.covariance import EmpiricalCovariance\nquery = [2,0]\ntraining=[[0,0],[0,1],[1,0],[1,1],[.5,.4]]\nmodel=EmpiricalCovariance().fit(training)\nprint(round(float(model.mahalanobis([query])[0]),4))\nprint(model.location_.round(3).tolist())\nassert model.covariance_.shape==(2,2)",
+      "output": "12.3929\n[0.5, 0.48]",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-1-retry.py",
+      "input": "[2,0]"
+    }
+  },
+  {
+    "id": "12.3.2",
+    "worked": {
+      "code": "from sklearn.ensemble import IsolationForest\nfrom sklearn.svm import OneClassSVM\nfrom sklearn.neighbors import LocalOutlierFactor\nquery = 40\ntraining=[[10],[12],[14],[16],[18],[13],[15],[11]]\nmodels=[IsolationForest(random_state=0,contamination=.1),OneClassSVM(gamma=.05,nu=.1),LocalOutlierFactor(n_neighbors=3,novelty=True,contamination=.1)]\nfor model in models:\n    model.fit(training)\n    print(type(model).__name__,int(model.predict([[query]])[0]))",
+      "output": "IsolationForest -1\nOneClassSVM -1\nLocalOutlierFactor -1",
+      "path": "12-unsupervised-learning/03-anomaly-detection/examples/12-3-2.py",
+      "input": "40"
+    },
+    "quiz": {
+      "code": "from sklearn.ensemble import IsolationForest\nfrom sklearn.svm import OneClassSVM\nfrom sklearn.neighbors import LocalOutlierFactor\nquery = 14\ntraining=[[10],[12],[14],[16],[18],[13],[15],[11]]\nmodels=[IsolationForest(random_state=0,contamination=.1),OneClassSVM(gamma=.05,nu=.1),LocalOutlierFactor(n_neighbors=3,novelty=True,contamination=.1)]\nfor model in models:\n    model.fit(training)\n    print(type(model).__name__,int(model.predict([[query]])[0]))",
+      "output": "IsolationForest 1\nOneClassSVM -1\nLocalOutlierFactor 1",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-2-quiz.py",
+      "input": "14"
+    },
+    "retry": {
+      "code": "from sklearn.ensemble import IsolationForest\nfrom sklearn.svm import OneClassSVM\nfrom sklearn.neighbors import LocalOutlierFactor\nquery = 22\ntraining=[[10],[12],[14],[16],[18],[13],[15],[11]]\nmodels=[IsolationForest(random_state=0,contamination=.1),OneClassSVM(gamma=.05,nu=.1),LocalOutlierFactor(n_neighbors=3,novelty=True,contamination=.1)]\nfor model in models:\n    model.fit(training)\n    print(type(model).__name__,int(model.predict([[query]])[0]))",
+      "output": "IsolationForest -1\nOneClassSVM -1\nLocalOutlierFactor -1",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-2-retry.py",
+      "input": "22"
+    }
+  },
+  {
+    "id": "12.3.3",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.metrics import average_precision_score,precision_recall_curve,auc\nquery = 2\nscores=np.array([.9,.8,.6,.1]);labels=np.array([0,1,1,0])\nordered=np.argsort(-scores,kind=\"stable\")[:query]\nprint(int(labels[ordered].sum()),len(ordered),round(float(labels[ordered].mean()),4))\nprecision,recall,_=precision_recall_curve(labels,scores)\nprint(round(average_precision_score(labels,scores),4))\nprint(round(auc(recall,precision),4))",
+      "output": "1 2 0.5\n0.5833\n0.4167",
+      "path": "12-unsupervised-learning/03-anomaly-detection/examples/12-3-3.py",
+      "input": "2"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.metrics import average_precision_score,precision_recall_curve,auc\nquery = 3\nscores=np.array([.9,.8,.6,.1]);labels=np.array([0,1,1,0])\nordered=np.argsort(-scores,kind=\"stable\")[:query]\nprint(int(labels[ordered].sum()),len(ordered),round(float(labels[ordered].mean()),4))\nprecision,recall,_=precision_recall_curve(labels,scores)\nprint(round(average_precision_score(labels,scores),4))\nprint(round(auc(recall,precision),4))",
+      "output": "2 3 0.6667\n0.5833\n0.4167",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-3-quiz.py",
+      "input": "3"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.metrics import average_precision_score,precision_recall_curve,auc\nquery = 1\nscores=np.array([.9,.8,.6,.1]);labels=np.array([0,1,1,0])\nordered=np.argsort(-scores,kind=\"stable\")[:query]\nprint(int(labels[ordered].sum()),len(ordered),round(float(labels[ordered].mean()),4))\nprecision,recall,_=precision_recall_curve(labels,scores)\nprint(round(average_precision_score(labels,scores),4))\nprint(round(auc(recall,precision),4))",
+      "output": "0 1 0.0\n0.5833\n0.4167",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-3-retry.py",
+      "input": "1"
+    }
+  },
+  {
+    "id": "12.3.4",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.covariance import EllipticEnvelope\nfrom sklearn.ensemble import IsolationForest\nquery = 2\nrng=np.random.default_rng(7)\ntraining=rng.normal(size=(50,2))\nlater=np.array([[0,0],[6,6],[1,1],[-.2,.3],[-7,5]])\nlabels=[0,1,None,0,1]\nmodels=[EllipticEnvelope(contamination=.1,random_state=0),IsolationForest(contamination=.1,random_state=0)]\nfor model in models:\n    model.fit(training)\n    scores=-model.score_samples(later)\n    ordered=sorted(range(len(later)),key=lambda i:(-scores[i],i))[:query]\n    known=[labels[i] for i in ordered if labels[i] is not None]\n    print(type(model).__name__,ordered,len(known),sum(known),len(ordered)-len(known))\n    assert len(ordered)<=query",
+      "output": "EllipticEnvelope [4, 1] 2 2 0\nIsolationForest [4, 1] 2 2 0",
+      "path": "12-unsupervised-learning/03-anomaly-detection/examples/12-3-4.py",
+      "input": "2"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.covariance import EllipticEnvelope\nfrom sklearn.ensemble import IsolationForest\nquery = 3\nrng=np.random.default_rng(7)\ntraining=rng.normal(size=(50,2))\nlater=np.array([[0,0],[6,6],[1,1],[-.2,.3],[-7,5]])\nlabels=[0,1,None,0,1]\nmodels=[EllipticEnvelope(contamination=.1,random_state=0),IsolationForest(contamination=.1,random_state=0)]\nfor model in models:\n    model.fit(training)\n    scores=-model.score_samples(later)\n    ordered=sorted(range(len(later)),key=lambda i:(-scores[i],i))[:query]\n    known=[labels[i] for i in ordered if labels[i] is not None]\n    print(type(model).__name__,ordered,len(known),sum(known),len(ordered)-len(known))\n    assert len(ordered)<=query",
+      "output": "EllipticEnvelope [4, 1, 2] 2 2 1\nIsolationForest [4, 1, 2] 2 2 1",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-4-quiz.py",
+      "input": "3"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.covariance import EllipticEnvelope\nfrom sklearn.ensemble import IsolationForest\nquery = 1\nrng=np.random.default_rng(7)\ntraining=rng.normal(size=(50,2))\nlater=np.array([[0,0],[6,6],[1,1],[-.2,.3],[-7,5]])\nlabels=[0,1,None,0,1]\nmodels=[EllipticEnvelope(contamination=.1,random_state=0),IsolationForest(contamination=.1,random_state=0)]\nfor model in models:\n    model.fit(training)\n    scores=-model.score_samples(later)\n    ordered=sorted(range(len(later)),key=lambda i:(-scores[i],i))[:query]\n    known=[labels[i] for i in ordered if labels[i] is not None]\n    print(type(model).__name__,ordered,len(known),sum(known),len(ordered)-len(known))\n    assert len(ordered)<=query",
+      "output": "EllipticEnvelope [4] 1 1 0\nIsolationForest [4] 1 1 0",
+      "path": "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-4-retry.py",
+      "input": "1"
+    }
+  },
+  {
+    "id": "12.4",
+    "worked": {
+      "code": "query = \"bread\"\nbaskets=[{\"bread\",\"milk\"},{\"bread\",\"milk\"},{\"bread\"},{\"eggs\"}]\nantecedent=sum(query in b for b in baskets)\nconsequent=sum(\"milk\" in b for b in baskets)\njoint=sum(query in b and \"milk\" in b for b in baskets)\nsupport=joint/len(baskets)\nconfidence=joint/antecedent if antecedent else None\nlift=confidence/(consequent/len(baskets)) if confidence is not None and consequent else None\nprint(joint,len(baskets),round(support,4))\nprint(round(confidence,4) if confidence is not None else None,round(lift,4) if lift is not None else None)\nassert joint<=antecedent and joint<=consequent",
+      "output": "2 4 0.5\n0.6667 1.3333",
+      "path": "12-unsupervised-learning/04-association-rules/examples/12-4.py",
+      "input": "\"bread\""
+    },
+    "quiz": {
+      "code": "query = \"eggs\"\nbaskets=[{\"bread\",\"milk\"},{\"bread\",\"milk\"},{\"bread\"},{\"eggs\"}]\nantecedent=sum(query in b for b in baskets)\nconsequent=sum(\"milk\" in b for b in baskets)\njoint=sum(query in b and \"milk\" in b for b in baskets)\nsupport=joint/len(baskets)\nconfidence=joint/antecedent if antecedent else None\nlift=confidence/(consequent/len(baskets)) if confidence is not None and consequent else None\nprint(joint,len(baskets),round(support,4))\nprint(round(confidence,4) if confidence is not None else None,round(lift,4) if lift is not None else None)\nassert joint<=antecedent and joint<=consequent",
+      "output": "0 4 0.0\n0.0 0.0",
+      "path": "12-unsupervised-learning/04-association-rules/solutions/12-4-quiz.py",
+      "input": "\"eggs\""
+    },
+    "retry": {
+      "code": "query = \"unknown\"\nbaskets=[{\"bread\",\"milk\"},{\"bread\",\"milk\"},{\"bread\"},{\"eggs\"}]\nantecedent=sum(query in b for b in baskets)\nconsequent=sum(\"milk\" in b for b in baskets)\njoint=sum(query in b and \"milk\" in b for b in baskets)\nsupport=joint/len(baskets)\nconfidence=joint/antecedent if antecedent else None\nlift=confidence/(consequent/len(baskets)) if confidence is not None and consequent else None\nprint(joint,len(baskets),round(support,4))\nprint(round(confidence,4) if confidence is not None else None,round(lift,4) if lift is not None else None)\nassert joint<=antecedent and joint<=consequent",
+      "output": "0 4 0.0\nNone None",
+      "path": "12-unsupervised-learning/04-association-rules/solutions/12-4-retry.py",
+      "input": "\"unknown\""
+    }
+  },
+  {
+    "id": "12.5",
+    "worked": {
+      "code": "import math\nfrom sklearn.neighbors import KernelDensity\nquery = .5\nmodel=KernelDensity(kernel=\"gaussian\",bandwidth=.5).fit([[0],[1],[2]])\nlog_density=float(model.score_samples([[query]])[0])\nprint(round(log_density,4))\nprint(round(math.exp(log_density),4))\nassert math.isfinite(log_density) and math.exp(log_density)>0",
+      "output": "-1.1221\n0.3256",
+      "path": "12-unsupervised-learning/05-density-estimation/examples/12-5.py",
+      "input": ".5"
+    },
+    "quiz": {
+      "code": "import math\nfrom sklearn.neighbors import KernelDensity\nquery = 1.0\nmodel=KernelDensity(kernel=\"gaussian\",bandwidth=.5).fit([[0],[1],[2]])\nlog_density=float(model.score_samples([[query]])[0])\nprint(round(log_density,4))\nprint(round(math.exp(log_density),4))\nassert math.isfinite(log_density) and math.exp(log_density)>0",
+      "output": "-1.0849\n0.3379",
+      "path": "12-unsupervised-learning/05-density-estimation/solutions/12-5-quiz.py",
+      "input": "1.0"
+    },
+    "retry": {
+      "code": "import math\nfrom sklearn.neighbors import KernelDensity\nquery = 5.0\nmodel=KernelDensity(kernel=\"gaussian\",bandwidth=.5).fit([[0],[1],[2]])\nlog_density=float(model.score_samples([[query]])[0])\nprint(round(log_density,4))\nprint(round(math.exp(log_density),4))\nassert math.isfinite(log_density) and math.exp(log_density)>0",
+      "output": "-19.3244\n0.0",
+      "path": "12-unsupervised-learning/05-density-estimation/solutions/12-5-retry.py",
+      "input": "5.0"
+    }
+  },
+  {
+    "id": "12.6",
+    "worked": {
+      "code": "from sklearn.cluster import KMeans\nfrom sklearn.decomposition import PCA\nfrom sklearn.ensemble import IsolationForest\nquery = \"group\"\nX=[[0,0],[.1,.2],[.2,.1],[3,3],[3.1,3.2],[3.2,3.1]]\nif query==\"group\":\n    result=KMeans(2,n_init=10,random_state=0).fit_predict(X).tolist()\nelif query==\"compress\":\n    result=PCA(1).fit_transform(X).round(3).tolist()\nelif query==\"screen\":\n    result=IsolationForest(contamination=.2,random_state=0).fit_predict(X).tolist()\nelse:\n    raise ValueError(\"choose group, compress or screen\")\nprint(query)\nprint(result)\nassert len(result)==len(X)",
+      "output": "group\n[1, 1, 1, 0, 0, 0]",
+      "path": "12-unsupervised-learning/06-algorithm-summary/examples/12-6.py",
+      "input": "\"group\""
+    },
+    "quiz": {
+      "code": "from sklearn.cluster import KMeans\nfrom sklearn.decomposition import PCA\nfrom sklearn.ensemble import IsolationForest\nquery = \"compress\"\nX=[[0,0],[.1,.2],[.2,.1],[3,3],[3.1,3.2],[3.2,3.1]]\nif query==\"group\":\n    result=KMeans(2,n_init=10,random_state=0).fit_predict(X).tolist()\nelif query==\"compress\":\n    result=PCA(1).fit_transform(X).round(3).tolist()\nelif query==\"screen\":\n    result=IsolationForest(contamination=.2,random_state=0).fit_predict(X).tolist()\nelse:\n    raise ValueError(\"choose group, compress or screen\")\nprint(query)\nprint(result)\nassert len(result)==len(X)",
+      "output": "compress\n[[-2.263], [-2.051], [-2.051], [1.98], [2.192], [2.192]]",
+      "path": "12-unsupervised-learning/06-algorithm-summary/solutions/12-6-quiz.py",
+      "input": "\"compress\""
+    },
+    "retry": {
+      "code": "from sklearn.cluster import KMeans\nfrom sklearn.decomposition import PCA\nfrom sklearn.ensemble import IsolationForest\nquery = \"screen\"\nX=[[0,0],[.1,.2],[.2,.1],[3,3],[3.1,3.2],[3.2,3.1]]\nif query==\"group\":\n    result=KMeans(2,n_init=10,random_state=0).fit_predict(X).tolist()\nelif query==\"compress\":\n    result=PCA(1).fit_transform(X).round(3).tolist()\nelif query==\"screen\":\n    result=IsolationForest(contamination=.2,random_state=0).fit_predict(X).tolist()\nelse:\n    raise ValueError(\"choose group, compress or screen\")\nprint(query)\nprint(result)\nassert len(result)==len(X)",
+      "output": "screen\n[-1, 1, 1, 1, 1, 1]",
+      "path": "12-unsupervised-learning/06-algorithm-summary/solutions/12-6-retry.py",
+      "input": "\"screen\""
+    }
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "path": "01-prerequisites-programming-and-tooling/03-supporting-tools/02-version-control.md",
+    "reason": "mojibake"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/02-understanding-missingness-mechanisms.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/03-handling-strategies.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/README.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/02-removing-duplicates/01-exact-duplicates.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/02-removing-duplicates/02-near-duplicates.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/02-removing-duplicates/README.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/01-standardizing-formats.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/02-fixing-typos-and-spelling-variations.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/03-validating-data.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/README.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/01-text-data-cleaning.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/02-boolean-data.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/03-date-and-time-data.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/04-large-numbers.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/05-image-audio-and-video-data.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/06-prepare-spatial-and-graph-records.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/README.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/01-check-probabilities-after-resampling.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/README.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "docs/audit-additions.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "docs/original-notes.md",
+    "reason": "heading_jump"
+  },
+  {
+    "path": "README.md",
+    "reason": "labeled status callout; prose retained"
+  },
+  {
+    "path": "docs/chapters.md",
+    "reason": "labeled coverage callout; prose retained"
+  }
+]

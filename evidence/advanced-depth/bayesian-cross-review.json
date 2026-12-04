@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "records": [
+    {
+      "case": "credible",
+      "new_mean": 0.25,
+      "checked_mass": 0.8000000000000002
+    },
+    {
+      "case": "variational",
+      "correlation": -0.4,
+      "variances": [
+        0.8399999912549614,
+        0.8399999912549614
+      ],
+      "kl": 0.0871766935723889
+    },
+    {
+      "case": "variational",
+      "correlation": 0.0,
+      "variances": [
+        0.9999999969537539,
+        0.9999999969537539
+      ],
+      "kl": 4.639807843452336e-18
+    },
+    {
+      "case": "variational",
+      "correlation": 0.6,
+      "variances": [
+        0.6400000016451834,
+        0.6399999981982858
+      ],
+      "kl": 0.22314355131421001
+    }
+  ]
+}

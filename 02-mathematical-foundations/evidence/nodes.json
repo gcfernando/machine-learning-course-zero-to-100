@@ -1,0 +1,682 @@
+[
+  {
+    "id": "2.1",
+    "role": "topic",
+    "parent": "2",
+    "path": "02-mathematical-foundations/01-linear-algebra/README.md",
+    "objective": "Linear algebra: calculate with ordered measurements",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K4"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.png",
+      "example_id": "math-2.1",
+      "fixture_id": "math02-2.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.1",
+      "anchor": "quiz-2-1",
+      "solution_path": "02-mathematical-foundations/01-linear-algebra/solutions/2.1.md",
+      "retry_path": "02-mathematical-foundations/01-linear-algebra/practice/2.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.1.1",
+    "role": "section",
+    "parent": "2.1",
+    "path": "02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md",
+    "objective": "Vectors and matrices",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K4"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.1.png",
+      "example_id": "math-2.1.1",
+      "fixture_id": "math02-2.1.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.1.1",
+      "anchor": "quiz-2-1-1",
+      "solution_path": "02-mathematical-foundations/01-linear-algebra/solutions/2.1.1.md",
+      "retry_path": "02-mathematical-foundations/01-linear-algebra/practice/2.1.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.1.2",
+    "role": "section",
+    "parent": "2.1",
+    "path": "02-mathematical-foundations/01-linear-algebra/02-vector-spaces-and-projections.md",
+    "objective": "Vector spaces and projections",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K4"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.2.png",
+      "example_id": "math-2.1.2",
+      "fixture_id": "math02-2.1.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.1.2",
+      "anchor": "quiz-2-1-2",
+      "solution_path": "02-mathematical-foundations/01-linear-algebra/solutions/2.1.2.md",
+      "retry_path": "02-mathematical-foundations/01-linear-algebra/practice/2.1.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.1.3",
+    "role": "section",
+    "parent": "2.1",
+    "path": "02-mathematical-foundations/01-linear-algebra/03-decompose-a-matrix-into-simpler-maps.md",
+    "objective": "Decompose a matrix into simpler maps",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K4"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.3.png",
+      "example_id": "math-2.1.3",
+      "fixture_id": "math02-2.1.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.1.3",
+      "anchor": "quiz-2-1-3",
+      "solution_path": "02-mathematical-foundations/01-linear-algebra/solutions/2.1.3.md",
+      "retry_path": "02-mathematical-foundations/01-linear-algebra/practice/2.1.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.1.4",
+    "role": "section",
+    "parent": "2.1",
+    "path": "02-mathematical-foundations/01-linear-algebra/04-solve-a-small-prediction-system.md",
+    "objective": "Solve a small prediction system",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K4"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.4.png",
+      "example_id": "math-2.1.4",
+      "fixture_id": "math02-2.1.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.1.4",
+      "anchor": "quiz-2-1-4",
+      "solution_path": "02-mathematical-foundations/01-linear-algebra/solutions/2.1.4.md",
+      "retry_path": "02-mathematical-foundations/01-linear-algebra/practice/2.1.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.2",
+    "role": "topic",
+    "parent": "2",
+    "path": "02-mathematical-foundations/02-calculus/README.md",
+    "objective": "Calculus: measure how a small change matters",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K5"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.png",
+      "example_id": "math-2.2",
+      "fixture_id": "math02-2.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.2",
+      "anchor": "quiz-2-2",
+      "solution_path": "02-mathematical-foundations/02-calculus/solutions/2.2.md",
+      "retry_path": "02-mathematical-foundations/02-calculus/practice/2.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.2.1",
+    "role": "section",
+    "parent": "2.2",
+    "path": "02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md",
+    "objective": "Derivatives from nearby values",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K5"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.1.png",
+      "example_id": "math-2.2.1",
+      "fixture_id": "math02-2.2.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.2.1",
+      "anchor": "quiz-2-2-1",
+      "solution_path": "02-mathematical-foundations/02-calculus/solutions/2.2.1.md",
+      "retry_path": "02-mathematical-foundations/02-calculus/practice/2.2.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.2.2",
+    "role": "section",
+    "parent": "2.2",
+    "path": "02-mathematical-foundations/02-calculus/02-gradients-and-second-order-changes.md",
+    "objective": "Gradients and second-order changes",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K5"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.2.png",
+      "example_id": "math-2.2.2",
+      "fixture_id": "math02-2.2.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.2.2",
+      "anchor": "quiz-2-2-2",
+      "solution_path": "02-mathematical-foundations/02-calculus/solutions/2.2.2.md",
+      "retry_path": "02-mathematical-foundations/02-calculus/practice/2.2.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.2.3",
+    "role": "section",
+    "parent": "2.2",
+    "path": "02-mathematical-foundations/02-calculus/03-integrals-as-accumulated-amounts.md",
+    "objective": "Integrals as accumulated amounts",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K5"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.3.png",
+      "example_id": "math-2.2.3",
+      "fixture_id": "math02-2.2.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.2.3",
+      "anchor": "quiz-2-2-3",
+      "solution_path": "02-mathematical-foundations/02-calculus/solutions/2.2.3.md",
+      "retry_path": "02-mathematical-foundations/02-calculus/practice/2.2.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.2.4",
+    "role": "section",
+    "parent": "2.2",
+    "path": "02-mathematical-foundations/02-calculus/04-matrix-calculus-and-automatic-differentiation.md",
+    "objective": "Matrix calculus and automatic differentiation",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K5"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.4.png",
+      "example_id": "math-2.2.4",
+      "fixture_id": "math02-2.2.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.2.4",
+      "anchor": "quiz-2-2-4",
+      "solution_path": "02-mathematical-foundations/02-calculus/solutions/2.2.4.md",
+      "retry_path": "02-mathematical-foundations/02-calculus/practice/2.2.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.2.5",
+    "role": "section",
+    "parent": "2.2",
+    "path": "02-mathematical-foundations/02-calculus/05-verify-a-derivative-numerically.md",
+    "objective": "Verify a derivative numerically",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K5"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.5.png",
+      "example_id": "math-2.2.5",
+      "fixture_id": "math02-2.2.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.2.5",
+      "anchor": "quiz-2-2-5",
+      "solution_path": "02-mathematical-foundations/02-calculus/solutions/2.2.5.md",
+      "retry_path": "02-mathematical-foundations/02-calculus/practice/2.2.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.3",
+    "role": "topic",
+    "parent": "2",
+    "path": "02-mathematical-foundations/03-optimization/README.md",
+    "objective": "Optimization: choose a setting by a declared objective",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K6"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.png",
+      "example_id": "math-2.3",
+      "fixture_id": "math02-2.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.3",
+      "anchor": "quiz-2-3",
+      "solution_path": "02-mathematical-foundations/03-optimization/solutions/2.3.md",
+      "retry_path": "02-mathematical-foundations/03-optimization/practice/2.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.3.1",
+    "role": "section",
+    "parent": "2.3",
+    "path": "02-mathematical-foundations/03-optimization/01-minima-convexity-and-existence.md",
+    "objective": "Minima, convexity and existence",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K6"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.1.png",
+      "example_id": "math-2.3.1",
+      "fixture_id": "math02-2.3.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.3.1",
+      "anchor": "quiz-2-3-1",
+      "solution_path": "02-mathematical-foundations/03-optimization/solutions/2.3.1.md",
+      "retry_path": "02-mathematical-foundations/03-optimization/practice/2.3.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.3.2",
+    "role": "section",
+    "parent": "2.3",
+    "path": "02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md",
+    "objective": "Gradient steps and learning rates",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K6"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.2.png",
+      "example_id": "math-2.3.2",
+      "fixture_id": "math02-2.3.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.3.2",
+      "anchor": "quiz-2-3-2",
+      "solution_path": "02-mathematical-foundations/03-optimization/solutions/2.3.2.md",
+      "retry_path": "02-mathematical-foundations/03-optimization/practice/2.3.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.3.3",
+    "role": "section",
+    "parent": "2.3",
+    "path": "02-mathematical-foundations/03-optimization/03-constraints-and-multipliers.md",
+    "objective": "Constraints and multipliers",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K6"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.3.png",
+      "example_id": "math-2.3.3",
+      "fixture_id": "math02-2.3.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.3.3",
+      "anchor": "quiz-2-3-3",
+      "solution_path": "02-mathematical-foundations/03-optimization/solutions/2.3.3.md",
+      "retry_path": "02-mathematical-foundations/03-optimization/practice/2.3.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.3.4",
+    "role": "section",
+    "parent": "2.3",
+    "path": "02-mathematical-foundations/03-optimization/04-coordinate-and-proximal-updates-when-to-stop.md",
+    "objective": "Coordinate and proximal updates; when to stop",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K6"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.4.png",
+      "example_id": "math-2.3.4",
+      "fixture_id": "math02-2.3.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.3.4",
+      "anchor": "quiz-2-3-4",
+      "solution_path": "02-mathematical-foundations/03-optimization/solutions/2.3.4.md",
+      "retry_path": "02-mathematical-foundations/03-optimization/practice/2.3.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.4",
+    "role": "topic",
+    "parent": "2",
+    "path": "02-mathematical-foundations/04-information-theory/README.md",
+    "objective": "Information as surprise and uncertainty",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K7"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/04-information-theory/figures/2.4.png",
+      "example_id": "math-2.4",
+      "fixture_id": "math02-2.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.4",
+      "anchor": "quiz-2-4",
+      "solution_path": "02-mathematical-foundations/04-information-theory/solutions/2.4.md",
+      "retry_path": "02-mathematical-foundations/04-information-theory/practice/2.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.4.1",
+    "role": "section",
+    "parent": "2.4",
+    "path": "02-mathematical-foundations/04-information-theory/01-read-information-from-a-joint-table.md",
+    "objective": "Read information from a joint table",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K7"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/04-information-theory/figures/2.4.1.png",
+      "example_id": "math-2.4.1",
+      "fixture_id": "math02-2.4.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.4.1",
+      "anchor": "quiz-2-4-1",
+      "solution_path": "02-mathematical-foundations/04-information-theory/solutions/2.4.1.md",
+      "retry_path": "02-mathematical-foundations/04-information-theory/practice/2.4.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.5",
+    "role": "topic",
+    "parent": "2",
+    "path": "02-mathematical-foundations/05-numerical-computing/README.md",
+    "objective": "Numerical computing: recognize finite precision",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K6"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/05-numerical-computing/figures/2.5.png",
+      "example_id": "math-2.5",
+      "fixture_id": "math02-2.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.5",
+      "anchor": "quiz-2-5",
+      "solution_path": "02-mathematical-foundations/05-numerical-computing/solutions/2.5.md",
+      "retry_path": "02-mathematical-foundations/05-numerical-computing/practice/2.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  },
+  {
+    "id": "2.5.1",
+    "role": "section",
+    "parent": "2.5",
+    "path": "02-mathematical-foundations/05-numerical-computing/01-check-stability-against-a-reference.md",
+    "objective": "Check stability against a reference",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K6"
+    ],
+    "pair": {
+      "image": "02-mathematical-foundations/05-numerical-computing/figures/2.5.1.png",
+      "example_id": "math-2.5.1",
+      "fixture_id": "math02-2.5.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-2.5.1",
+      "anchor": "quiz-2-5-1",
+      "solution_path": "02-mathematical-foundations/05-numerical-computing/solutions/2.5.1.md",
+      "retry_path": "02-mathematical-foundations/05-numerical-computing/practice/2.5.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "02-mathematical-foundations/evidence/runs.json",
+    "review_evidence": "02-mathematical-foundations/review.md"
+  }
+]

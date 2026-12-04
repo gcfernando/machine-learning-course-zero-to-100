@@ -1,0 +1,444 @@
+[
+  {
+    "id": "21.1",
+    "role": "topic",
+    "parent": "21",
+    "path": "21-computer-vision-cv/01-image-fundamentals/README.md",
+    "objective": "Read pixels and channels before choosing features",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/01-image-fundamentals/figures/21.1.png",
+      "example_id": "math-21.1",
+      "fixture_id": "math02-21.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.1",
+      "anchor": "quiz-21-1",
+      "solution_path": "21-computer-vision-cv/01-image-fundamentals/solutions/21.1.md",
+      "retry_path": "21-computer-vision-cv/01-image-fundamentals/practice/21.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.2",
+    "role": "topic",
+    "parent": "21",
+    "path": "21-computer-vision-cv/02-preprocessing/README.md",
+    "objective": "Transform images and annotations together",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/02-preprocessing/figures/21.2.png",
+      "example_id": "math-21.2",
+      "fixture_id": "math02-21.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.2",
+      "anchor": "quiz-21-2",
+      "solution_path": "21-computer-vision-cv/02-preprocessing/solutions/21.2.md",
+      "retry_path": "21-computer-vision-cv/02-preprocessing/practice/21.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.2.1",
+    "role": "section",
+    "parent": "21.2",
+    "path": "21-computer-vision-cv/02-preprocessing/01-choose-color-only-when-its-signal-matters.md",
+    "objective": "Choose color only when its signal matters",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/02-preprocessing/figures/21.2.1.png",
+      "example_id": "math-21.2.1",
+      "fixture_id": "math02-21.2.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.2.1",
+      "anchor": "quiz-21-2-1",
+      "solution_path": "21-computer-vision-cv/02-preprocessing/solutions/21.2.1.md",
+      "retry_path": "21-computer-vision-cv/02-preprocessing/practice/21.2.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.3",
+    "role": "topic",
+    "parent": "21",
+    "path": "21-computer-vision-cv/03-vision-tasks/README.md",
+    "objective": "Choose outputs for the vision question",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.png",
+      "example_id": "math-21.3",
+      "fixture_id": "math02-21.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.3",
+      "anchor": "quiz-21-3",
+      "solution_path": "21-computer-vision-cv/03-vision-tasks/solutions/21.3.md",
+      "retry_path": "21-computer-vision-cv/03-vision-tasks/practice/21.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.3.1",
+    "role": "section",
+    "parent": "21.3",
+    "path": "21-computer-vision-cv/03-vision-tasks/01-classify-a-small-image-before-scaling-architectures.md",
+    "objective": "Classify a small image before scaling architectures",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.1.png",
+      "example_id": "math-21.3.1",
+      "fixture_id": "math02-21.3.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.3.1",
+      "anchor": "quiz-21-3-1",
+      "solution_path": "21-computer-vision-cv/03-vision-tasks/solutions/21.3.1.md",
+      "retry_path": "21-computer-vision-cv/03-vision-tasks/practice/21.3.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.3.2",
+    "role": "section",
+    "parent": "21.3",
+    "path": "21-computer-vision-cv/03-vision-tasks/02-evaluate-boxes-with-the-same-coordinate-convention.md",
+    "objective": "Evaluate boxes with the same coordinate convention",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.2.png",
+      "example_id": "math-21.3.2",
+      "fixture_id": "math02-21.3.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.3.2",
+      "anchor": "quiz-21-3-2",
+      "solution_path": "21-computer-vision-cv/03-vision-tasks/solutions/21.3.2.md",
+      "retry_path": "21-computer-vision-cv/03-vision-tasks/practice/21.3.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.3.3",
+    "role": "section",
+    "parent": "21.3",
+    "path": "21-computer-vision-cv/03-vision-tasks/03-separate-pixel-classes-and-object-instances.md",
+    "objective": "Separate pixel classes and object instances",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.3.png",
+      "example_id": "math-21.3.3",
+      "fixture_id": "math02-21.3.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.3.3",
+      "anchor": "quiz-21-3-3",
+      "solution_path": "21-computer-vision-cv/03-vision-tasks/solutions/21.3.3.md",
+      "retry_path": "21-computer-vision-cv/03-vision-tasks/practice/21.3.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.3.4",
+    "role": "section",
+    "parent": "21.3",
+    "path": "21-computer-vision-cv/03-vision-tasks/04-match-other-vision-outputs-to-their-error-units.md",
+    "objective": "Match other vision outputs to their error units",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.4.png",
+      "example_id": "math-21.3.4",
+      "fixture_id": "math02-21.3.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.3.4",
+      "anchor": "quiz-21-3-4",
+      "solution_path": "21-computer-vision-cv/03-vision-tasks/solutions/21.3.4.md",
+      "retry_path": "21-computer-vision-cv/03-vision-tasks/practice/21.3.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.3.5",
+    "role": "section",
+    "parent": "21.3",
+    "path": "21-computer-vision-cv/03-vision-tasks/05-audit-region-metrics-and-scene-boundaries.md",
+    "objective": "Audit region metrics and scene boundaries",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.5.png",
+      "example_id": "math-21.3.5",
+      "fixture_id": "math02-21.3.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.3.5",
+      "anchor": "quiz-21-3-5",
+      "solution_path": "21-computer-vision-cv/03-vision-tasks/solutions/21.3.5.md",
+      "retry_path": "21-computer-vision-cv/03-vision-tasks/practice/21.3.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.4",
+    "role": "topic",
+    "parent": "21",
+    "path": "21-computer-vision-cv/04-video/README.md",
+    "objective": "Sample video with a temporal question",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/04-video/figures/21.4.png",
+      "example_id": "math-21.4",
+      "fixture_id": "math02-21.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.4",
+      "anchor": "quiz-21-4",
+      "solution_path": "21-computer-vision-cv/04-video/solutions/21.4.md",
+      "retry_path": "21-computer-vision-cv/04-video/practice/21.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.4.1",
+    "role": "section",
+    "parent": "21.4",
+    "path": "21-computer-vision-cv/04-video/01-distinguish-object-motion-from-camera-motion.md",
+    "objective": "Distinguish object motion from camera motion",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/04-video/figures/21.4.1.png",
+      "example_id": "math-21.4.1",
+      "fixture_id": "math02-21.4.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.4.1",
+      "anchor": "quiz-21-4-1",
+      "solution_path": "21-computer-vision-cv/04-video/solutions/21.4.1.md",
+      "retry_path": "21-computer-vision-cv/04-video/practice/21.4.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.5",
+    "role": "topic",
+    "parent": "21",
+    "path": "21-computer-vision-cv/05-multimodal/README.md",
+    "objective": "Inspect image-text similarity and grounding",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/05-multimodal/figures/21.5.png",
+      "example_id": "math-21.5",
+      "fixture_id": "math02-21.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.5",
+      "anchor": "quiz-21-5",
+      "solution_path": "21-computer-vision-cv/05-multimodal/solutions/21.5.md",
+      "retry_path": "21-computer-vision-cv/05-multimodal/practice/21.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  },
+  {
+    "id": "21.6",
+    "role": "topic",
+    "parent": "21",
+    "path": "21-computer-vision-cv/06-deployment/README.md",
+    "objective": "Preserve preprocessing through deployment",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K29"
+    ],
+    "pair": {
+      "image": "21-computer-vision-cv/06-deployment/figures/21.6.png",
+      "example_id": "math-21.6",
+      "fixture_id": "math02-21.6-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-21.6",
+      "anchor": "quiz-21-6",
+      "solution_path": "21-computer-vision-cv/06-deployment/solutions/21.6.md",
+      "retry_path": "21-computer-vision-cv/06-deployment/practice/21.6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "21-computer-vision-cv/evidence/runs.json",
+    "review_evidence": "21-computer-vision-cv/review.md"
+  }
+]

@@ -1,0 +1,4 @@
+stock_id,warehouse,quantity,reason
+X3,north,-1,negative_count
+X4,south,2.5,invalid_count
+X5,south,many,invalid_count

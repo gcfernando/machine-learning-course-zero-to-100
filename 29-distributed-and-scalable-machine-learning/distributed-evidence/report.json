@@ -1,0 +1,49 @@
+{
+  "environment": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "processes": [
+    {
+      "rank": 0,
+      "pid": 26132,
+      "rows": 40
+    },
+    {
+      "rank": 1,
+      "pid": 19384,
+      "rows": 40
+    }
+  ],
+  "restarted_worker_pids": [
+    14280,
+    4620
+  ],
+  "training_rows": 80,
+  "steps": 50,
+  "learning_rate": 0.1,
+  "serial_weights": [
+    2.9999409970572395,
+    1.9999779616004245
+  ],
+  "parallel_weights": [
+    2.9999409970572395,
+    1.9999779616004245
+  ],
+  "resumed_weights": [
+    2.9999409970572395,
+    1.9999779616004245
+  ],
+  "max_serial_parallel_difference": 0.0,
+  "mse": 3.89272235629906e-09,
+  "serial_seconds": 0.001060200000210898,
+  "spawn_train_shutdown_seconds": 0.32884650000050897,
+  "gradient_payload_float64_bytes_per_step": 32,
+  "payload_scope": "numeric gradient arrays only,excludes pipe serialization/control messages",
+  "worker_crash_detected": true,
+  "corrupt_checkpoint_rejected": true,
+  "uneven_worker_rows": [
+    40,
+    39
+  ],
+  "uneven_update_matches_serial": true,
+  "data_sha256": "6996bd00ad400e3a4e2a2294bc0bf36b551c5ebe214eda7928f6dd2309ce9816",
+  "source_sha256": "43f7f43f4e09332c28ffb110c9badc7d1d4096fa885c5b025972594511508c9b"
+}

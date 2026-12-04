@@ -1,0 +1,86 @@
+[
+  {
+    "id": "32.1",
+    "title": "Locate the saved program",
+    "labels": [
+      "Course folder contains examples/",
+      "examples/ contains hello.py",
+      "Folder: examples | file: hello.py",
+      "Printed path: examples/hello.py"
+    ],
+    "alt": "Locate examples/hello.py: examples is the folder and hello.py is the file; the program prints that path.",
+    "image": "32-getting-started-from-zero/figures/32-1.png",
+    "page": "32-getting-started-from-zero/01-files-and-folders/README.md",
+    "inline_code_sha256": "aff7b316b595c242ba43832fb7b74d2ebd8eccf91f0591c774e30e3c1ab30e67"
+  },
+  {
+    "id": "32.1.1",
+    "title": "Save a Python file and check its extension",
+    "labels": [
+      "Open the examples folder",
+      "Save hello.py with the .py extension",
+      "Saved instruction: print(\"I can run Python\")",
+      "After setup, output: I can run Python"
+    ],
+    "alt": "Save examples/hello.py with the .py extension. Its saved instruction prints I can run Python after setup.",
+    "image": "32-getting-started-from-zero/figures/32-1-1.png",
+    "page": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+    "inline_code_sha256": "a8120afdc497b2b305129cfa9994c65e8afce6d7f0795cba523806d20e2ce343"
+  },
+  {
+    "id": "32.2",
+    "title": "Run the saved greeting from the course folder",
+    "labels": [
+      "Interpreter command: python",
+      "Program path: examples/topic-32.2.py",
+      "Saved text: Python ran this file",
+      "Terminal output: Python ran this file"
+    ],
+    "alt": "Run python examples/topic-32.2.py from the course folder to display Python ran this file.",
+    "image": "32-getting-started-from-zero/figures/32-2.png",
+    "page": "32-getting-started-from-zero/02-python-setup/README.md",
+    "inline_code_sha256": "781769d1bc3a89523f695d2b76316caf43fcc48180eb0bb1b2af333a1f1a442c"
+  },
+  {
+    "id": "32.2.1",
+    "title": "Use the environment interpreter explicitly",
+    "labels": [
+      "Windows: .venv/Scripts/python.exe",
+      "Program path: examples/hello.py",
+      "Wrong path helloo.py: file error",
+      "Correct hello.py output: I can run Python"
+    ],
+    "alt": "The environment interpreter runs examples/hello.py and prints I can run Python. A misspelled helloo.py path fails and must be corrected.",
+    "image": "32-getting-started-from-zero/figures/32-2-1.png",
+    "page": "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+    "inline_code_sha256": "a8120afdc497b2b305129cfa9994c65e8afce6d7f0795cba523806d20e2ce343"
+  },
+  {
+    "id": "32.3",
+    "title": "Compare a known item count with the cutoff",
+    "labels": [
+      "Input available now: items = 3",
+      "Declared cutoff: 3 items",
+      "Comparison: 3 >= 3",
+      "Printed result: True"
+    ],
+    "alt": "Input items is 3. The declared cutoff is 3. The comparison 3 >= 3 prints True.",
+    "image": "32-getting-started-from-zero/figures/32-3.png",
+    "page": "32-getting-started-from-zero/03-first-prediction/README.md",
+    "inline_code_sha256": "a89a3e1e0f1dd2b1fe35b39fe4e263dfef1d274e6661ff174a43a01d3b69cb04"
+  },
+  {
+    "id": "32.3.1",
+    "title": "Turn one order count into a prediction",
+    "labels": [
+      "Input available now: items = 4",
+      "Start prediction at No",
+      "4 >= 3 is True: set prediction to Yes",
+      "Printed prediction: Yes"
+    ],
+    "alt": "For the worked order with 4 items and cutoff 3, the decision sets prediction to Yes and prints Yes.",
+    "image": "32-getting-started-from-zero/figures/32-3-1.png",
+    "page": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+    "inline_code_sha256": "d6ec0ae16be016d7a8d6f5bf025230abbd59614da7c8791befd98e46a7aa1edd"
+  }
+]

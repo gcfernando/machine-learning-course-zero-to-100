@@ -1,0 +1,1 @@
+print("examples/hello.py")

@@ -1,0 +1,207 @@
+[
+  {
+    "id": "0.1",
+    "role": "topic",
+    "parent": "0",
+    "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+    "objective": "Find the page that teaches your next skill",
+    "prerequisites": [],
+    "status": "core",
+    "estimated_minutes": 20,
+    "source_coverage": [
+      "curriculum-0"
+    ],
+    "pair": {
+      "image": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/figures/example.png",
+      "example_id": "orientation-0.1",
+      "fixture_id": "orientation-0.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-0.1",
+      "anchor": "quiz-0-1",
+      "solution_path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/solutions/answer.md",
+      "retry_path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/practice/retry.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "00-start-here-and-choose-a-learning-path/evidence/run.json",
+    "review_evidence": "00-start-here-and-choose-a-learning-path/evidence/review.md"
+  },
+  {
+    "id": "0.2",
+    "role": "topic",
+    "parent": "0",
+    "path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+    "objective": "Choose the next required step",
+    "prerequisites": [],
+    "status": "core",
+    "estimated_minutes": 20,
+    "source_coverage": [
+      "curriculum-0"
+    ],
+    "pair": {
+      "image": "00-start-here-and-choose-a-learning-path/02-exact-default-path/figures/example.png",
+      "example_id": "orientation-0.2",
+      "fixture_id": "orientation-0.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-0.2",
+      "anchor": "quiz-0-2",
+      "solution_path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/solutions/answer.md",
+      "retry_path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/practice/retry.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "00-start-here-and-choose-a-learning-path/evidence/run.json",
+    "review_evidence": "00-start-here-and-choose-a-learning-path/evidence/review.md"
+  },
+  {
+    "id": "0.3",
+    "role": "topic",
+    "parent": "0",
+    "path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+    "objective": "Pick a specialization after its bridge",
+    "prerequisites": [],
+    "status": "core",
+    "estimated_minutes": 20,
+    "source_coverage": [
+      "curriculum-0"
+    ],
+    "pair": {
+      "image": "00-start-here-and-choose-a-learning-path/03-specialization-paths/figures/example.png",
+      "example_id": "orientation-0.3",
+      "fixture_id": "orientation-0.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-0.3",
+      "anchor": "quiz-0-3",
+      "solution_path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/solutions/answer.md",
+      "retry_path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/practice/retry.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "00-start-here-and-choose-a-learning-path/evidence/run.json",
+    "review_evidence": "00-start-here-and-choose-a-learning-path/evidence/review.md"
+  },
+  {
+    "id": "0.4",
+    "role": "topic",
+    "parent": "0",
+    "path": "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/README.md",
+    "objective": "Keep evidence from each checkpoint",
+    "prerequisites": [],
+    "status": "core",
+    "estimated_minutes": 20,
+    "source_coverage": [
+      "curriculum-0"
+    ],
+    "pair": {
+      "image": "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/figures/example.png",
+      "example_id": "orientation-0.4",
+      "fixture_id": "orientation-0.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-0.4",
+      "anchor": "quiz-0-4",
+      "solution_path": "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/solutions/answer.md",
+      "retry_path": "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/practice/retry.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "00-start-here-and-choose-a-learning-path/evidence/run.json",
+    "review_evidence": "00-start-here-and-choose-a-learning-path/evidence/review.md"
+  },
+  {
+    "id": "0.5",
+    "role": "topic",
+    "parent": "0",
+    "path": "00-start-here-and-choose-a-learning-path/05-visuals-and-python/README.md",
+    "objective": "Match a picture with its calculation",
+    "prerequisites": [],
+    "status": "core",
+    "estimated_minutes": 20,
+    "source_coverage": [
+      "K2",
+      "K3"
+    ],
+    "pair": {
+      "image": "00-start-here-and-choose-a-learning-path/05-visuals-and-python/figures/example.png",
+      "example_id": "orientation-0.5",
+      "fixture_id": "orientation-0.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-0.5",
+      "anchor": "quiz-0-5",
+      "solution_path": "00-start-here-and-choose-a-learning-path/05-visuals-and-python/solutions/answer.md",
+      "retry_path": "00-start-here-and-choose-a-learning-path/05-visuals-and-python/practice/retry.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "00-start-here-and-choose-a-learning-path/evidence/run.json",
+    "review_evidence": "00-start-here-and-choose-a-learning-path/evidence/review.md"
+  },
+  {
+    "id": "0.6",
+    "role": "topic",
+    "parent": "0",
+    "path": "00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md",
+    "objective": "Build a skill with a small example",
+    "prerequisites": [],
+    "status": "core",
+    "estimated_minutes": 20,
+    "source_coverage": [
+      "K2",
+      "K3"
+    ],
+    "pair": {
+      "image": "00-start-here-and-choose-a-learning-path/06-learn-from-zero/figures/example.png",
+      "example_id": "orientation-0.6",
+      "fixture_id": "orientation-0.6-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-0.6",
+      "anchor": "quiz-0-6",
+      "solution_path": "00-start-here-and-choose-a-learning-path/06-learn-from-zero/solutions/answer.md",
+      "retry_path": "00-start-here-and-choose-a-learning-path/06-learn-from-zero/practice/retry.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "00-start-here-and-choose-a-learning-path/evidence/run.json",
+    "review_evidence": "00-start-here-and-choose-a-learning-path/evidence/review.md"
+  },
+  {
+    "id": "0.7",
+    "role": "topic",
+    "parent": "0",
+    "path": "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+    "objective": "Check a lesson before trusting its result",
+    "prerequisites": [],
+    "status": "core",
+    "estimated_minutes": 20,
+    "source_coverage": [
+      "curriculum-0"
+    ],
+    "pair": {
+      "image": "00-start-here-and-choose-a-learning-path/07-production-and-review/figures/example.png",
+      "example_id": "orientation-0.7",
+      "fixture_id": "orientation-0.7-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-0.7",
+      "anchor": "quiz-0-7",
+      "solution_path": "00-start-here-and-choose-a-learning-path/07-production-and-review/solutions/answer.md",
+      "retry_path": "00-start-here-and-choose-a-learning-path/07-production-and-review/practice/retry.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "00-start-here-and-choose-a-learning-path/evidence/run.json",
+    "review_evidence": "00-start-here-and-choose-a-learning-path/evidence/review.md"
+  }
+]

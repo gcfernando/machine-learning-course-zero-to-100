@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "environment": "Ubuntu Linux guest under QEMU WHPX on Windows",
+  "system": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "course_archive_sha256": "f7e66e9833abfe6f9952bf9799eb78825ff26aa1cbc6cbb63295350c16231d40",
+  "console_sha256": "5bda5c719321e158b8b13cf23a59330bffa7fbacdd2360a4109f195b33897257",
+  "startup_profiles": [
+    "stdlib system",
+    "stdlib venv",
+    "review",
+    "tooling compatibilityruntime",
+    "neural"
+  ],
+  "commands": [
+    "$PY -m pip install --disable-pip-version-check --quiet -r requirements-review.txt -r 01-prerequisites-programming-and-tooling/requirements.txt -r 06-exploratory-data-analysis-eda/requirements.txt",
+    "$PY tools/check_setup.py --output /tmp/setup-linux-clean-venv.json",
+    "$PY tools/check_setup.py --profile review --output /tmp/setup-linux-review.json",
+    "$PY -m pip install --quiet --disable-pip-version-check \"polars[rtcompat]==1.36.1\"",
+    "$PY tools/check_setup.py --profile tooling --output /tmp/setup-linux-tooling.json",
+    "$PY check_cleaning.py",
+    "$PY 06-exploratory-data-analysis-eda/check_answers.py",
+    "$PY 06-exploratory-data-analysis-eda/check_split.py",
+    "$PY 10-supervised-learning/advanced_checks.py",
+    "$PY 14-model-training-and-optimization/check_answers.py",
+    "$PY 14-model-training-and-optimization/tune.py",
+    "$PY 10-supervised-learning/labs/count-diagnostics.py",
+    "$PY 14-model-training-and-optimization/labs/measured-curves.py",
+    "$PY projects/production-gate/gate.py",
+    "$PY projects/pre-call/contract.py",
+    "$PY projects/pre-call/evaluate.py",
+    "$PY projects/pre-call/check_portable_approval.py",
+    "$PY projects/pre-call/audit.py",
+    "$PY projects/operations/run.py",
+    "$PY projects/pre-call/check_service.py",
+    "$PY -m pip install --quiet --disable-pip-version-check torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu",
+    "$PY tools/check_setup.py --profile neural --output /tmp/setup-linux-neural.json",
+    "$PY 18-deep-learning/check_answers.py",
+    "$PY 18-deep-learning/training_run.py",
+    "$PY 22-recommender-systems/check_answers.py",
+    "$PY -m ipykernel install --prefix /opt/course-env --name python3 --display-name 'Course audit'"
+  ],
+  "notebook": "PASS Linux fresh Jupyter kernel, nine training-only notebook cells",
+  "warnings": [
+    "torch NNPACK unsupported hardware; CPU fallback exercises/training pass",
+    "ipykernel local TCP transport warning"
+  ],
+  "source": "read-only ISO course-v6.zip extracted into path with spaces",
+  "acceptance_marker": "COURSE_AUDIT_PASS"
+}

@@ -1,0 +1,5738 @@
+{
+  "numbered_nodes": [
+    {
+      "id": "0",
+      "role": "chapter",
+      "parent": null,
+      "title": "Start Here and Choose a Learning Path",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "0.1",
+      "role": "topic",
+      "parent": "0",
+      "title": "How the Course Is Organized",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "0.2",
+      "role": "topic",
+      "parent": "0",
+      "title": "Exact Default Path for Absolute Beginners",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "0.3",
+      "role": "topic",
+      "parent": "0",
+      "title": "Specialization Paths",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "0.4",
+      "role": "topic",
+      "parent": "0",
+      "title": "Connected Checkpoints and Projects",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "0.5",
+      "role": "topic",
+      "parent": "0",
+      "title": "Visuals and Python at Every Learning Level",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "0.6",
+      "role": "topic",
+      "parent": "0",
+      "title": "How to Teach Someone Who Has Never Studied Math",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "0.7",
+      "role": "topic",
+      "parent": "0",
+      "title": "Course Production and Review",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1",
+      "role": "chapter",
+      "parent": null,
+      "title": "Prerequisites: Programming and Tooling",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.1",
+      "role": "topic",
+      "parent": "1",
+      "title": "Python for Machine Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.1.1",
+      "role": "section",
+      "parent": "1.1",
+      "title": "Language Fundamentals",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.1.2",
+      "role": "section",
+      "parent": "1.1",
+      "title": "Writing Efficient Numerical Code",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.1.3",
+      "role": "section",
+      "parent": "1.1",
+      "title": "Trace, Debug and Test a Python Program",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.2",
+      "role": "topic",
+      "parent": "1",
+      "title": "Core Scientific Libraries",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.2.1",
+      "role": "section",
+      "parent": "1.2",
+      "title": "NumPy",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.2.2",
+      "role": "section",
+      "parent": "1.2",
+      "title": "pandas and Polars",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.2.3",
+      "role": "section",
+      "parent": "1.2",
+      "title": "Visualization Libraries",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.2.4",
+      "role": "section",
+      "parent": "1.2",
+      "title": "Machine Learning Libraries",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.2.5",
+      "role": "section",
+      "parent": "1.2",
+      "title": "Reason About Array and Table Operations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.3",
+      "role": "topic",
+      "parent": "1",
+      "title": "Supporting Tools",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.3.1",
+      "role": "section",
+      "parent": "1.3",
+      "title": "Development Environment",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.3.2",
+      "role": "section",
+      "parent": "1.3",
+      "title": "Version Control and Collaboration",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.3.3",
+      "role": "section",
+      "parent": "1.3",
+      "title": "Data Access",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.3.4",
+      "role": "section",
+      "parent": "1.3",
+      "title": "Compute Environments",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "1.3.5",
+      "role": "section",
+      "parent": "1.3",
+      "title": "Read, Exchange and Serialize Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2",
+      "role": "chapter",
+      "parent": null,
+      "title": "Mathematical Foundations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.1",
+      "role": "topic",
+      "parent": "2",
+      "title": "Linear Algebra",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.1.1",
+      "role": "section",
+      "parent": "2.1",
+      "title": "Vectors and Matrices",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.1.2",
+      "role": "section",
+      "parent": "2.1",
+      "title": "Vector Spaces",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.1.3",
+      "role": "section",
+      "parent": "2.1",
+      "title": "Matrix Decompositions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.1.4",
+      "role": "section",
+      "parent": "2.1",
+      "title": "Linear Algebra in ML",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.2",
+      "role": "topic",
+      "parent": "2",
+      "title": "Calculus",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.2.1",
+      "role": "section",
+      "parent": "2.2",
+      "title": "Single-Variable Calculus",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.2.2",
+      "role": "section",
+      "parent": "2.2",
+      "title": "Multivariable Calculus",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.2.3",
+      "role": "section",
+      "parent": "2.2",
+      "title": "Integral Calculus",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.2.4",
+      "role": "section",
+      "parent": "2.2",
+      "title": "Matrix Calculus",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.2.5",
+      "role": "section",
+      "parent": "2.2",
+      "title": "Verify a Derivative Numerically",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.3",
+      "role": "topic",
+      "parent": "2",
+      "title": "Optimization Foundations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.3.1",
+      "role": "section",
+      "parent": "2.3",
+      "title": "Optimization Problems",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.3.2",
+      "role": "section",
+      "parent": "2.3",
+      "title": "Gradient-Based Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.3.3",
+      "role": "section",
+      "parent": "2.3",
+      "title": "Constrained Optimization",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.3.4",
+      "role": "section",
+      "parent": "2.3",
+      "title": "Coordinate, Proximal and Stopping Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.4",
+      "role": "topic",
+      "parent": "2",
+      "title": "Information Theory",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.4.1",
+      "role": "section",
+      "parent": "2.4",
+      "title": "Compute Information From a Small Joint Table",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.5",
+      "role": "topic",
+      "parent": "2",
+      "title": "Numerical Computing",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "2.5.1",
+      "role": "section",
+      "parent": "2.5",
+      "title": "Check Stability With a Reference Calculation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3",
+      "role": "chapter",
+      "parent": null,
+      "title": "Probability and Statistics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.1",
+      "role": "topic",
+      "parent": "3",
+      "title": "Probability Theory",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.1.1",
+      "role": "section",
+      "parent": "3.1",
+      "title": "Fundamentals",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.1.2",
+      "role": "section",
+      "parent": "3.1",
+      "title": "Random Variables",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.1.3",
+      "role": "section",
+      "parent": "3.1",
+      "title": "Common Probability Distributions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.1.4",
+      "role": "section",
+      "parent": "3.1",
+      "title": "Limit Theorems",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.1.5",
+      "role": "section",
+      "parent": "3.1",
+      "title": "Conditional Expectation and Transformed Variables",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.2",
+      "role": "topic",
+      "parent": "3",
+      "title": "Descriptive Statistics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.3",
+      "role": "topic",
+      "parent": "3",
+      "title": "Inferential Statistics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.3.1",
+      "role": "section",
+      "parent": "3.3",
+      "title": "Sampling and Estimation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.3.2",
+      "role": "section",
+      "parent": "3.3",
+      "title": "Hypothesis Testing",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.3.3",
+      "role": "section",
+      "parent": "3.3",
+      "title": "Experimentation and A/B Testing",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.3.4",
+      "role": "section",
+      "parent": "3.3",
+      "title": "Sampling Distributions, Intervals and Resampling",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.3.5",
+      "role": "section",
+      "parent": "3.3",
+      "title": "Design a Randomized Experiment",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.3.6",
+      "role": "section",
+      "parent": "3.3",
+      "title": "Check That an A/B Test Ran as Planned",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.4",
+      "role": "topic",
+      "parent": "3",
+      "title": "Bayesian Statistics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.5",
+      "role": "topic",
+      "parent": "3",
+      "title": "Causal Inference (Optional / Advanced)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "3.5.1",
+      "role": "section",
+      "parent": "3.5",
+      "title": "Identification, Estimation and Sensitivity",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4",
+      "role": "chapter",
+      "parent": null,
+      "title": "Machine Learning Fundamentals",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.1",
+      "role": "topic",
+      "parent": "4",
+      "title": "What Is Machine Learning?",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.2",
+      "role": "topic",
+      "parent": "4",
+      "title": "Learning Paradigms",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.3",
+      "role": "topic",
+      "parent": "4",
+      "title": "Supervised Task Types",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.4",
+      "role": "topic",
+      "parent": "4",
+      "title": "Core Concepts of Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.4.1",
+      "role": "section",
+      "parent": "4.4",
+      "title": "Formal Setup",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.4.2",
+      "role": "section",
+      "parent": "4.4",
+      "title": "Generalization",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.4.3",
+      "role": "section",
+      "parent": "4.4",
+      "title": "Fundamental Limits and Principles",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.4.4",
+      "role": "section",
+      "parent": "4.4",
+      "title": "Parametric vs. Non-Parametric Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.4.5",
+      "role": "section",
+      "parent": "4.4",
+      "title": "Expected Risk, Decisions and Learning Theory",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.5",
+      "role": "topic",
+      "parent": "4",
+      "title": "The Machine Learning Lifecycle",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "4.5.1",
+      "role": "section",
+      "parent": "4.5",
+      "title": "Decide Whether ML Is Needed",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5",
+      "role": "chapter",
+      "parent": null,
+      "title": "Problem Framing and Data Collection",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.1",
+      "role": "topic",
+      "parent": "5",
+      "title": "Problem Definition",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.1.1",
+      "role": "section",
+      "parent": "5.1",
+      "title": "Understanding the Problem",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.1.2",
+      "role": "section",
+      "parent": "5.1",
+      "title": "Framing the ML Task",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.1.3",
+      "role": "section",
+      "parent": "5.1",
+      "title": "Success Metrics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.1.4",
+      "role": "section",
+      "parent": "5.1",
+      "title": "Constraints and Assumptions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.1.5",
+      "role": "section",
+      "parent": "5.1",
+      "title": "Draw the Prediction and Label Timeline",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.2",
+      "role": "topic",
+      "parent": "5",
+      "title": "Data Collection",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.2.1",
+      "role": "section",
+      "parent": "5.2",
+      "title": "Data Sources",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.2.2",
+      "role": "section",
+      "parent": "5.2",
+      "title": "Data Storage and Management",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.2.3",
+      "role": "section",
+      "parent": "5.2",
+      "title": "Data Labeling and Annotation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.2.4",
+      "role": "section",
+      "parent": "5.2",
+      "title": "Data Quality Dimensions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.2.5",
+      "role": "section",
+      "parent": "5.2",
+      "title": "Data Privacy, Security, and Governance",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.2.6",
+      "role": "section",
+      "parent": "5.2",
+      "title": "Build a Point-in-Time Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.2.7",
+      "role": "section",
+      "parent": "5.2",
+      "title": "Audit Labels and Annotation Quality",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "5.2.8",
+      "role": "section",
+      "parent": "5.2",
+      "title": "Join Tables Without Changing What a Row Means",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6",
+      "role": "chapter",
+      "parent": null,
+      "title": "Exploratory Data Analysis (EDA)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6.1",
+      "role": "topic",
+      "parent": "6",
+      "title": "Goals of EDA",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6.1.1",
+      "role": "section",
+      "parent": "6.1",
+      "title": "Profile Development Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6.2",
+      "role": "topic",
+      "parent": "6",
+      "title": "Understanding Data Types",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6.2.1",
+      "role": "section",
+      "parent": "6.2",
+      "title": "Statistical Data Types",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6.2.2",
+      "role": "section",
+      "parent": "6.2",
+      "title": "Data Types, Common Issues, and Preprocessing Techniques",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6.3",
+      "role": "topic",
+      "parent": "6",
+      "title": "Univariate Analysis",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6.4",
+      "role": "topic",
+      "parent": "6",
+      "title": "Bivariate and Multivariate Analysis",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6.5",
+      "role": "topic",
+      "parent": "6",
+      "title": "Specialized EDA",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "6.6",
+      "role": "topic",
+      "parent": "6",
+      "title": "EDA Tooling",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7",
+      "role": "chapter",
+      "parent": null,
+      "title": "Data Cleaning and Preprocessing",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.1",
+      "role": "topic",
+      "parent": "7",
+      "title": "Handling Missing Values",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.1.1",
+      "role": "section",
+      "parent": "7.1",
+      "title": "Identifying Missing Values",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.1.2",
+      "role": "section",
+      "parent": "7.1",
+      "title": "Understanding Missingness Mechanisms",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.1.3",
+      "role": "section",
+      "parent": "7.1",
+      "title": "Handling Strategies",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.1.3.1",
+      "role": "subsection",
+      "parent": "7.1.3",
+      "title": "Removal",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.1.3.2",
+      "role": "subsection",
+      "parent": "7.1.3",
+      "title": "Simple Imputation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.1.3.3",
+      "role": "subsection",
+      "parent": "7.1.3",
+      "title": "Advanced Imputation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.1.3.4",
+      "role": "subsection",
+      "parent": "7.1.3",
+      "title": "Missing-Indicator Features",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.2",
+      "role": "topic",
+      "parent": "7",
+      "title": "Removing Duplicates",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.2.1",
+      "role": "section",
+      "parent": "7.2",
+      "title": "Exact Duplicates",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.2.2",
+      "role": "section",
+      "parent": "7.2",
+      "title": "Near-Duplicates",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.3",
+      "role": "topic",
+      "parent": "7",
+      "title": "Fixing Inconsistent Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.3.1",
+      "role": "section",
+      "parent": "7.3",
+      "title": "Standardizing Formats",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.3.1.1",
+      "role": "subsection",
+      "parent": "7.3.1",
+      "title": "Import Values That Look Like Numbers or Dates",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.3.2",
+      "role": "section",
+      "parent": "7.3",
+      "title": "Fixing Typos and Spelling Variations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.3.3",
+      "role": "section",
+      "parent": "7.3",
+      "title": "Validating Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.4",
+      "role": "topic",
+      "parent": "7",
+      "title": "Handling Outliers",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.4.1",
+      "role": "section",
+      "parent": "7.4",
+      "title": "Detection Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.4.1.1",
+      "role": "subsection",
+      "parent": "7.4.1",
+      "title": "Visual Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.4.1.2",
+      "role": "subsection",
+      "parent": "7.4.1",
+      "title": "Statistical Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.4.1.3",
+      "role": "subsection",
+      "parent": "7.4.1",
+      "title": "Model-Based Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.4.2",
+      "role": "section",
+      "parent": "7.4",
+      "title": "Handling Strategies",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.4.3",
+      "role": "section",
+      "parent": "7.4",
+      "title": "Choose a Robust Response to an Extreme Value",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.5",
+      "role": "topic",
+      "parent": "7",
+      "title": "Cleaning Specific Data Types",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.5.1",
+      "role": "section",
+      "parent": "7.5",
+      "title": "Text Data Cleaning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.5.2",
+      "role": "section",
+      "parent": "7.5",
+      "title": "Boolean Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.5.3",
+      "role": "section",
+      "parent": "7.5",
+      "title": "Date and Time Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.5.4",
+      "role": "section",
+      "parent": "7.5",
+      "title": "Large Numbers",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.5.5",
+      "role": "section",
+      "parent": "7.5",
+      "title": "Image, Audio, and Video Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.5.6",
+      "role": "section",
+      "parent": "7.5",
+      "title": "Prepare Spatial and Graph Records",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.6",
+      "role": "topic",
+      "parent": "7",
+      "title": "Handling Imbalanced Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "7.6.1",
+      "role": "section",
+      "parent": "7.6",
+      "title": "Check Probabilities After Resampling",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8",
+      "role": "chapter",
+      "parent": null,
+      "title": "Feature Engineering and Feature Selection",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.1",
+      "role": "topic",
+      "parent": "8",
+      "title": "Encoding Categorical Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.1.1",
+      "role": "section",
+      "parent": "8.1",
+      "title": "One-Hot Encoding (Unordered / Nominal Categories)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.1.2",
+      "role": "section",
+      "parent": "8.1",
+      "title": "Ordinal Encoding (Ordered Categories)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.1.3",
+      "role": "section",
+      "parent": "8.1",
+      "title": "Target Encoding (High-Cardinality Categories)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.1.4",
+      "role": "section",
+      "parent": "8.1",
+      "title": "Other Encodings",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.2",
+      "role": "topic",
+      "parent": "8",
+      "title": "Feature Scaling and Transformation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.2.1",
+      "role": "section",
+      "parent": "8.2",
+      "title": "Min-Max Scaling (Normalization)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.2.2",
+      "role": "section",
+      "parent": "8.2",
+      "title": "Z-Score Standardization (Standardization)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.2.3",
+      "role": "section",
+      "parent": "8.2",
+      "title": "Log Transformation (Log Scaling)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.2.4",
+      "role": "section",
+      "parent": "8.2",
+      "title": "Robust Scaling (Median and IQR Scaling)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.2.5",
+      "role": "section",
+      "parent": "8.2",
+      "title": "Power Transformations (Box-Cox and Yeo-Johnson)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.2.6",
+      "role": "section",
+      "parent": "8.2",
+      "title": "Quantile Transformation (Rank Scaling)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.2.7",
+      "role": "section",
+      "parent": "8.2",
+      "title": "Other Scalers",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.3",
+      "role": "topic",
+      "parent": "8",
+      "title": "Feature Construction",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.3.1",
+      "role": "section",
+      "parent": "8.3",
+      "title": "Binning (Discretization)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.3.2",
+      "role": "section",
+      "parent": "8.3",
+      "title": "Polynomial Features (Feature Expansion)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.3.3",
+      "role": "section",
+      "parent": "8.3",
+      "title": "Domain-Driven Features",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.3.4",
+      "role": "section",
+      "parent": "8.3",
+      "title": "Automated Feature Engineering",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.3.5",
+      "role": "section",
+      "parent": "8.3",
+      "title": "Construct Spline and Point-in-Time Features",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.4",
+      "role": "topic",
+      "parent": "8",
+      "title": "Choosing a Transformation Technique",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.5",
+      "role": "topic",
+      "parent": "8",
+      "title": "Feature Selection",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.5.1",
+      "role": "section",
+      "parent": "8.5",
+      "title": "Filter Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.5.2",
+      "role": "section",
+      "parent": "8.5",
+      "title": "Wrapper Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.5.3",
+      "role": "section",
+      "parent": "8.5",
+      "title": "Embedded Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.5.4",
+      "role": "section",
+      "parent": "8.5",
+      "title": "Model-Agnostic Importance",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.5.5",
+      "role": "section",
+      "parent": "8.5",
+      "title": "Visualization for Feature Engineering and Selection",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.5.6",
+      "role": "section",
+      "parent": "8.5",
+      "title": "Measure Feature Stability Across Development Folds",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.6",
+      "role": "topic",
+      "parent": "8",
+      "title": "Dimensionality Reduction as Feature Engineering",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.7",
+      "role": "topic",
+      "parent": "8",
+      "title": "Preprocessing Pipelines",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "8.7.1",
+      "role": "section",
+      "parent": "8.7",
+      "title": "Verify a Fitted Transformation at Inference",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9",
+      "role": "chapter",
+      "parent": null,
+      "title": "Data Splitting, Validation Strategy, and Data Leakage",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.1",
+      "role": "topic",
+      "parent": "9",
+      "title": "Purpose of Each Split",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.2",
+      "role": "topic",
+      "parent": "9",
+      "title": "Hold-Out Splitting",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.2.1",
+      "role": "section",
+      "parent": "9.2",
+      "title": "Common Split Ratios",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.2.2",
+      "role": "section",
+      "parent": "9.2",
+      "title": "Stratified Sampling",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.3",
+      "role": "topic",
+      "parent": "9",
+      "title": "Cross-Validation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.3.1",
+      "role": "section",
+      "parent": "9.3",
+      "title": "Standard Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.3.2",
+      "role": "section",
+      "parent": "9.3",
+      "title": "Structure-Aware Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.3.3",
+      "role": "section",
+      "parent": "9.3",
+      "title": "Nested Cross-Validation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.3.4",
+      "role": "section",
+      "parent": "9.3",
+      "title": "Choose Grouped, Temporal or Spatial Validation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.3.5",
+      "role": "section",
+      "parent": "9.3",
+      "title": "Compare Existing and New Customers Over Time",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.3.6",
+      "role": "section",
+      "parent": "9.3",
+      "title": "Use an Evaluation Sample That Represents the Intended Population",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.4",
+      "role": "topic",
+      "parent": "9",
+      "title": "Data Leakage",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.4.1",
+      "role": "section",
+      "parent": "9.4",
+      "title": "Types of Leakage",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.4.2",
+      "role": "section",
+      "parent": "9.4",
+      "title": "Prevention",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.4.3",
+      "role": "section",
+      "parent": "9.4",
+      "title": "Allocate Data for Selection and Final Evaluation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "9.5",
+      "role": "topic",
+      "parent": "9",
+      "title": "Distribution Considerations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10",
+      "role": "chapter",
+      "parent": null,
+      "title": "Supervised Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.1",
+      "role": "topic",
+      "parent": "10",
+      "title": "Baselines",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.2",
+      "role": "topic",
+      "parent": "10",
+      "title": "Linear Models for Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.2.1",
+      "role": "section",
+      "parent": "10.2",
+      "title": "Linear Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.2.2",
+      "role": "section",
+      "parent": "10.2",
+      "title": "Polynomial Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.2.3",
+      "role": "section",
+      "parent": "10.2",
+      "title": "Regularized Linear Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.2.4",
+      "role": "section",
+      "parent": "10.2",
+      "title": "Robust and Generalized Linear Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.2.5",
+      "role": "section",
+      "parent": "10.2",
+      "title": "Count, Multi-Output and Uncertainty-Aware Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.2.6",
+      "role": "section",
+      "parent": "10.2",
+      "title": "Transform a Target and Return to Its Original Units",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.2.7",
+      "role": "section",
+      "parent": "10.2",
+      "title": "Model Counts With Many Zeros",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.3",
+      "role": "topic",
+      "parent": "10",
+      "title": "Linear Models for Classification",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.3.1",
+      "role": "section",
+      "parent": "10.3",
+      "title": "Logistic Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.3.2",
+      "role": "section",
+      "parent": "10.3",
+      "title": "Other Linear Classifiers",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.4",
+      "role": "topic",
+      "parent": "10",
+      "title": "Instance-Based Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.4.1",
+      "role": "section",
+      "parent": "10.4",
+      "title": "K-Nearest Neighbors (KNN)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.5",
+      "role": "topic",
+      "parent": "10",
+      "title": "Probabilistic Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.5.1",
+      "role": "section",
+      "parent": "10.5",
+      "title": "Naive Bayes",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.5.2",
+      "role": "section",
+      "parent": "10.5",
+      "title": "Discriminant Analysis",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.6",
+      "role": "topic",
+      "parent": "10",
+      "title": "Support Vector Machines (SVM)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.7",
+      "role": "topic",
+      "parent": "10",
+      "title": "Decision Trees",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.8",
+      "role": "topic",
+      "parent": "10",
+      "title": "Multi-Class and Multi-Label Strategies",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.8.1",
+      "role": "section",
+      "parent": "10.8",
+      "title": "Choose a Structured Prediction Formulation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "10.9",
+      "role": "topic",
+      "parent": "10",
+      "title": "Algorithm Selection Guide (Classical Supervised Learning)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11",
+      "role": "chapter",
+      "parent": null,
+      "title": "Ensemble Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.1",
+      "role": "topic",
+      "parent": "11",
+      "title": "Ensemble Principles",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.2",
+      "role": "topic",
+      "parent": "11",
+      "title": "Bagging",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.2.1",
+      "role": "section",
+      "parent": "11.2",
+      "title": "Bootstrap Aggregating",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.2.2",
+      "role": "section",
+      "parent": "11.2",
+      "title": "Random Forest",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.3",
+      "role": "topic",
+      "parent": "11",
+      "title": "Boosting",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.3.1",
+      "role": "section",
+      "parent": "11.3",
+      "title": "AdaBoost",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.3.2",
+      "role": "section",
+      "parent": "11.3",
+      "title": "Gradient Boosting Machines (GBM)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.3.3",
+      "role": "section",
+      "parent": "11.3",
+      "title": "Modern Gradient Boosting Libraries",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.4",
+      "role": "topic",
+      "parent": "11",
+      "title": "Stacking and Blending",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.4.1",
+      "role": "section",
+      "parent": "11.4",
+      "title": "Build and Verify an Out-of-Fold Stack",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "11.5",
+      "role": "topic",
+      "parent": "11",
+      "title": "Practical Considerations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12",
+      "role": "chapter",
+      "parent": null,
+      "title": "Unsupervised Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.1",
+      "role": "topic",
+      "parent": "12",
+      "title": "Clustering",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.1.1",
+      "role": "section",
+      "parent": "12.1",
+      "title": "Partition-Based Clustering",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.1.2",
+      "role": "section",
+      "parent": "12.1",
+      "title": "Hierarchical Clustering",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.1.3",
+      "role": "section",
+      "parent": "12.1",
+      "title": "Density-Based Clustering",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.1.4",
+      "role": "section",
+      "parent": "12.1",
+      "title": "Probabilistic Clustering",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.1.5",
+      "role": "section",
+      "parent": "12.1",
+      "title": "Other Clustering Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.1.6",
+      "role": "section",
+      "parent": "12.1",
+      "title": "Evaluating Clusters",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.1.7",
+      "role": "section",
+      "parent": "12.1",
+      "title": "Inspect Soft Assignments and Clustering Stability",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.2",
+      "role": "topic",
+      "parent": "12",
+      "title": "Dimensionality Reduction",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.2.1",
+      "role": "section",
+      "parent": "12.2",
+      "title": "Linear Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.2.2",
+      "role": "section",
+      "parent": "12.2",
+      "title": "Manifold Learning and Visualization",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.2.3",
+      "role": "section",
+      "parent": "12.2",
+      "title": "Neural Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.2.4",
+      "role": "section",
+      "parent": "12.2",
+      "title": "Supervised Dimensionality Reduction",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.2.5",
+      "role": "section",
+      "parent": "12.2",
+      "title": "Compare Random Projections With PCA",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.3",
+      "role": "topic",
+      "parent": "12",
+      "title": "Anomaly and Outlier Detection",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.3.1",
+      "role": "section",
+      "parent": "12.3",
+      "title": "Statistical Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.3.2",
+      "role": "section",
+      "parent": "12.3",
+      "title": "Machine Learning Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.3.3",
+      "role": "section",
+      "parent": "12.3",
+      "title": "Evaluating Anomaly Detectors",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.3.4",
+      "role": "section",
+      "parent": "12.3",
+      "title": "Evaluate Novelty Detection Under an Alert Budget",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.4",
+      "role": "topic",
+      "parent": "12",
+      "title": "Association Rule Mining",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.5",
+      "role": "topic",
+      "parent": "12",
+      "title": "Density Estimation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "12.6",
+      "role": "topic",
+      "parent": "12",
+      "title": "Unsupervised Algorithm Summary",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13",
+      "role": "chapter",
+      "parent": null,
+      "title": "Semi-Supervised and Self-Supervised Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.1",
+      "role": "topic",
+      "parent": "13",
+      "title": "Semi-Supervised Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.1.1",
+      "role": "section",
+      "parent": "13.1",
+      "title": "Underlying Assumptions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.1.2",
+      "role": "section",
+      "parent": "13.1",
+      "title": "Classical Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.1.3",
+      "role": "section",
+      "parent": "13.1",
+      "title": "Modern Deep Semi-Supervised Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.1.4",
+      "role": "section",
+      "parent": "13.1",
+      "title": "Semi-Supervised Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.2",
+      "role": "topic",
+      "parent": "13",
+      "title": "Self-Supervised Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.2.1",
+      "role": "section",
+      "parent": "13.2",
+      "title": "Pretext Tasks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.2.2",
+      "role": "section",
+      "parent": "13.2",
+      "title": "Contrastive and Non-Contrastive Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.2.3",
+      "role": "section",
+      "parent": "13.2",
+      "title": "Using Self-Supervised Representations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.3",
+      "role": "topic",
+      "parent": "13",
+      "title": "Related Learning Settings",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.3.1",
+      "role": "section",
+      "parent": "13.3",
+      "title": "Online, Incremental and Continual Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.3.2",
+      "role": "section",
+      "parent": "13.3",
+      "title": "Meta-Learning, Domain Generalization and Federated Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "13.3.3",
+      "role": "section",
+      "parent": "13.3",
+      "title": "Teach a Model in Order of Difficulty",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14",
+      "role": "chapter",
+      "parent": null,
+      "title": "Model Training and Optimization",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.1",
+      "role": "topic",
+      "parent": "14",
+      "title": "Loss Functions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.1.1",
+      "role": "section",
+      "parent": "14.1",
+      "title": "Regression Losses",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.1.2",
+      "role": "section",
+      "parent": "14.1",
+      "title": "Classification Losses",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.1.3",
+      "role": "section",
+      "parent": "14.1",
+      "title": "Other Losses",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.2",
+      "role": "topic",
+      "parent": "14",
+      "title": "Optimization Algorithms",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.2.1",
+      "role": "section",
+      "parent": "14.2",
+      "title": "Gradient Descent Variants",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.2.2",
+      "role": "section",
+      "parent": "14.2",
+      "title": "Momentum and Adaptive Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.2.3",
+      "role": "section",
+      "parent": "14.2",
+      "title": "Learning Rate Strategies",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.2.4",
+      "role": "section",
+      "parent": "14.2",
+      "title": "Training Challenges",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.3",
+      "role": "topic",
+      "parent": "14",
+      "title": "Regularization Techniques",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.3.1",
+      "role": "section",
+      "parent": "14.3",
+      "title": "Parameter-Norm Penalties",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.3.2",
+      "role": "section",
+      "parent": "14.3",
+      "title": "Training-Procedure Regularization",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.3.3",
+      "role": "section",
+      "parent": "14.3",
+      "title": "Model-Specific Regularization",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.4",
+      "role": "topic",
+      "parent": "14",
+      "title": "Hyperparameter Optimization",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.4.1",
+      "role": "section",
+      "parent": "14.4",
+      "title": "Search Strategies",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.4.2",
+      "role": "section",
+      "parent": "14.4",
+      "title": "Practice",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.4.3",
+      "role": "section",
+      "parent": "14.4",
+      "title": "Automated Machine Learning (AutoML)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.5",
+      "role": "topic",
+      "parent": "14",
+      "title": "Training Workflow and Diagnostics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "14.5.1",
+      "role": "section",
+      "parent": "14.5",
+      "title": "Instrument Optimization and Tuning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15",
+      "role": "chapter",
+      "parent": null,
+      "title": "Model Evaluation, Selection, and Comparison",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.1",
+      "role": "topic",
+      "parent": "15",
+      "title": "Classification Metrics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.1.1",
+      "role": "section",
+      "parent": "15.1",
+      "title": "Confusion-Matrix-Based Metrics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.1.2",
+      "role": "section",
+      "parent": "15.1",
+      "title": "Threshold-Independent Metrics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.1.3",
+      "role": "section",
+      "parent": "15.1",
+      "title": "Probability Calibration",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.1.4",
+      "role": "section",
+      "parent": "15.1",
+      "title": "Decision Thresholds",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.1.5",
+      "role": "section",
+      "parent": "15.1",
+      "title": "Measure Calibration and Choose a Decision",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.1.6",
+      "role": "section",
+      "parent": "15.1",
+      "title": "Evaluate a Policy That Sends Some Cases to People",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.2",
+      "role": "topic",
+      "parent": "15",
+      "title": "Regression Metrics",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.2.1",
+      "role": "section",
+      "parent": "15.2",
+      "title": "Check Regression Metric Edge Cases",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.3",
+      "role": "topic",
+      "parent": "15",
+      "title": "Metrics for Other Tasks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.3.1",
+      "role": "section",
+      "parent": "15.3",
+      "title": "Measure Mistakes on Ordered Ratings",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.4",
+      "role": "topic",
+      "parent": "15",
+      "title": "Visualization for Model Evaluation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.5",
+      "role": "topic",
+      "parent": "15",
+      "title": "Error Analysis",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.6",
+      "role": "topic",
+      "parent": "15",
+      "title": "Model Selection and Comparison",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.6.1",
+      "role": "section",
+      "parent": "15.6",
+      "title": "Selection Principles",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.6.2",
+      "role": "section",
+      "parent": "15.6",
+      "title": "Statistical Comparison",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.6.3",
+      "role": "section",
+      "parent": "15.6",
+      "title": "Information Criteria (Statistical Models)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.6.4",
+      "role": "section",
+      "parent": "15.6",
+      "title": "Compare Paired Results and Practical Effects",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.7",
+      "role": "topic",
+      "parent": "15",
+      "title": "Robustness and Reliability Testing",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.8",
+      "role": "topic",
+      "parent": "15",
+      "title": "Offline vs. Online Evaluation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "15.8.1",
+      "role": "section",
+      "parent": "15.8",
+      "title": "Check Which Outcomes You Can Observe",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "16",
+      "role": "chapter",
+      "parent": null,
+      "title": "Interpretability and Explainable AI (XAI)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "16.1",
+      "role": "topic",
+      "parent": "16",
+      "title": "Foundations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "16.2",
+      "role": "topic",
+      "parent": "16",
+      "title": "Intrinsically Interpretable Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "16.3",
+      "role": "topic",
+      "parent": "16",
+      "title": "Global Model-Agnostic Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "16.4",
+      "role": "topic",
+      "parent": "16",
+      "title": "Local Explanation Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "16.5",
+      "role": "topic",
+      "parent": "16",
+      "title": "Deep Learning Interpretability",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "16.6",
+      "role": "topic",
+      "parent": "16",
+      "title": "Limitations and Good Practice",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "16.6.1",
+      "role": "section",
+      "parent": "16.6",
+      "title": "Test Explanation Stability",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17",
+      "role": "chapter",
+      "parent": null,
+      "title": "Responsible AI: Fairness, Privacy, and Security",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.1",
+      "role": "topic",
+      "parent": "17",
+      "title": "Ethics and Governance",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.2",
+      "role": "topic",
+      "parent": "17",
+      "title": "Fairness and Bias",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.2.1",
+      "role": "section",
+      "parent": "17.2",
+      "title": "Sources of Bias",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.2.2",
+      "role": "section",
+      "parent": "17.2",
+      "title": "Fairness Definitions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.2.3",
+      "role": "section",
+      "parent": "17.2",
+      "title": "Mitigation Strategies",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.2.4",
+      "role": "section",
+      "parent": "17.2",
+      "title": "Fairness Auditing",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.2.5",
+      "role": "section",
+      "parent": "17.2",
+      "title": "Audit Fairness and Document Recourse",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.3",
+      "role": "topic",
+      "parent": "17",
+      "title": "Privacy",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.4",
+      "role": "topic",
+      "parent": "17",
+      "title": "Security of ML Systems",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "17.5",
+      "role": "topic",
+      "parent": "17",
+      "title": "Safety and Robustness",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18",
+      "role": "chapter",
+      "parent": null,
+      "title": "Deep Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.1",
+      "role": "topic",
+      "parent": "18",
+      "title": "Neural Network Fundamentals",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.1.1",
+      "role": "section",
+      "parent": "18.1",
+      "title": "From Perceptrons to Multilayer Networks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.1.2",
+      "role": "section",
+      "parent": "18.1",
+      "title": "Activation Functions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.1.3",
+      "role": "section",
+      "parent": "18.1",
+      "title": "Forward Propagation and Backpropagation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.1.4",
+      "role": "section",
+      "parent": "18.1",
+      "title": "Output Layers and Losses",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.1.5",
+      "role": "section",
+      "parent": "18.1",
+      "title": "Trace One Forward and Backward Step",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.2",
+      "role": "topic",
+      "parent": "18",
+      "title": "Deep Learning Frameworks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.3",
+      "role": "topic",
+      "parent": "18",
+      "title": "Training Deep Networks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.3.1",
+      "role": "section",
+      "parent": "18.3",
+      "title": "Initialization",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.3.2",
+      "role": "section",
+      "parent": "18.3",
+      "title": "Normalization Layers",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.3.3",
+      "role": "section",
+      "parent": "18.3",
+      "title": "Regularization in Deep Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.3.4",
+      "role": "section",
+      "parent": "18.3",
+      "title": "Efficient Training",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.3.5",
+      "role": "section",
+      "parent": "18.3",
+      "title": "Debugging Neural Networks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.3.6",
+      "role": "section",
+      "parent": "18.3",
+      "title": "Debug, Checkpoint and Reload a Training Run",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.4",
+      "role": "topic",
+      "parent": "18",
+      "title": "Convolutional Neural Networks (CNNs)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.5",
+      "role": "topic",
+      "parent": "18",
+      "title": "Sequence Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.5.1",
+      "role": "section",
+      "parent": "18.5",
+      "title": "Recurrent Neural Networks (RNNs)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.5.2",
+      "role": "section",
+      "parent": "18.5",
+      "title": "Attention and Transformers",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.6",
+      "role": "topic",
+      "parent": "18",
+      "title": "Autoencoders and Representation Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.7",
+      "role": "topic",
+      "parent": "18",
+      "title": "Graph Neural Networks (GNNs) (Specialized)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.7.1",
+      "role": "section",
+      "parent": "18.7",
+      "title": "Validate Message Passing and Graph Splits",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.8",
+      "role": "topic",
+      "parent": "18",
+      "title": "Transfer Learning and Fine-Tuning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "18.9",
+      "role": "topic",
+      "parent": "18",
+      "title": "Deep Learning for Tabular Data (Specialized)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19",
+      "role": "chapter",
+      "parent": null,
+      "title": "Time Series Analysis and Forecasting",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19.1",
+      "role": "topic",
+      "parent": "19",
+      "title": "Time Series Fundamentals",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19.2",
+      "role": "topic",
+      "parent": "19",
+      "title": "Statistical Forecasting Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19.2.1",
+      "role": "section",
+      "parent": "19.2",
+      "title": "Build AR, MA, ARMA and Intermittent-Demand Baselines",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19.3",
+      "role": "topic",
+      "parent": "19",
+      "title": "Machine Learning for Forecasting",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19.3.1",
+      "role": "section",
+      "parent": "19.3",
+      "title": "Backtest With a Fixed Forecast Origin",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19.4",
+      "role": "topic",
+      "parent": "19",
+      "title": "Deep Learning for Time Series",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19.5",
+      "role": "topic",
+      "parent": "19",
+      "title": "Evaluation for Time Series",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19.6",
+      "role": "topic",
+      "parent": "19",
+      "title": "Time Series Anomaly Detection and Other Tasks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "19.7",
+      "role": "topic",
+      "parent": "19",
+      "title": "Tools",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20",
+      "role": "chapter",
+      "parent": null,
+      "title": "Natural Language Processing (NLP)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20.1",
+      "role": "topic",
+      "parent": "20",
+      "title": "Text Preprocessing",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20.2",
+      "role": "topic",
+      "parent": "20",
+      "title": "Text Representation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20.3",
+      "role": "topic",
+      "parent": "20",
+      "title": "Classical NLP Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20.4",
+      "role": "topic",
+      "parent": "20",
+      "title": "Neural and Transformer-Based NLP",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20.5",
+      "role": "topic",
+      "parent": "20",
+      "title": "Core NLP Tasks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20.6",
+      "role": "topic",
+      "parent": "20",
+      "title": "NLP Evaluation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20.6.1",
+      "role": "section",
+      "parent": "20.6",
+      "title": "Evaluate Multilingual and Document-Level NLP",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20.7",
+      "role": "topic",
+      "parent": "20",
+      "title": "Speech and Audio Processing (Optional)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "20.8",
+      "role": "topic",
+      "parent": "20",
+      "title": "NLP Libraries",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21",
+      "role": "chapter",
+      "parent": null,
+      "title": "Computer Vision (CV)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.1",
+      "role": "topic",
+      "parent": "21",
+      "title": "Image Fundamentals",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.2",
+      "role": "topic",
+      "parent": "21",
+      "title": "Image Preprocessing and Augmentation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.2.1",
+      "role": "section",
+      "parent": "21.2",
+      "title": "Choose Grayscale or Color",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.3",
+      "role": "topic",
+      "parent": "21",
+      "title": "Core Vision Tasks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.3.1",
+      "role": "section",
+      "parent": "21.3",
+      "title": "Image Classification",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.3.2",
+      "role": "section",
+      "parent": "21.3",
+      "title": "Object Detection",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.3.3",
+      "role": "section",
+      "parent": "21.3",
+      "title": "Segmentation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.3.4",
+      "role": "section",
+      "parent": "21.3",
+      "title": "Other Vision Tasks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.3.5",
+      "role": "section",
+      "parent": "21.3",
+      "title": "Verify Region Metrics and Data Boundaries",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.4",
+      "role": "topic",
+      "parent": "21",
+      "title": "Video Understanding",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.4.1",
+      "role": "section",
+      "parent": "21.4",
+      "title": "Analyze Motion in Video",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.5",
+      "role": "topic",
+      "parent": "21",
+      "title": "Multimodal Vision",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "21.6",
+      "role": "topic",
+      "parent": "21",
+      "title": "Deploying Vision Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "22",
+      "role": "chapter",
+      "parent": null,
+      "title": "Recommender Systems",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "22.1",
+      "role": "topic",
+      "parent": "22",
+      "title": "Fundamentals",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "22.2",
+      "role": "topic",
+      "parent": "22",
+      "title": "Classical Approaches",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "22.3",
+      "role": "topic",
+      "parent": "22",
+      "title": "Deep Learning for Recommendations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "22.4",
+      "role": "topic",
+      "parent": "22",
+      "title": "Candidate Retrieval and Vector Search",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "22.5",
+      "role": "topic",
+      "parent": "22",
+      "title": "Learning to Rank",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "22.6",
+      "role": "topic",
+      "parent": "22",
+      "title": "Evaluation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "22.6.1",
+      "role": "section",
+      "parent": "22.6",
+      "title": "Evaluate an Exposure-Aware Ranking Policy",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "22.7",
+      "role": "topic",
+      "parent": "22",
+      "title": "Advanced Topics (Optional)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23",
+      "role": "chapter",
+      "parent": null,
+      "title": "Generative AI and Foundation Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.1",
+      "role": "topic",
+      "parent": "23",
+      "title": "Generative Modeling Foundations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.2",
+      "role": "topic",
+      "parent": "23",
+      "title": "Large Language Models (LLMs)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.2.1",
+      "role": "section",
+      "parent": "23.2",
+      "title": "Architecture and Pre-Training",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.2.2",
+      "role": "section",
+      "parent": "23.2",
+      "title": "Post-Training and Alignment",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.2.3",
+      "role": "section",
+      "parent": "23.2",
+      "title": "Inference and Decoding",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.3",
+      "role": "topic",
+      "parent": "23",
+      "title": "Adapting Foundation Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.3.1",
+      "role": "section",
+      "parent": "23.3",
+      "title": "Prompt Engineering",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.3.2",
+      "role": "section",
+      "parent": "23.3",
+      "title": "Fine-Tuning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.3.3",
+      "role": "section",
+      "parent": "23.3",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.3.4",
+      "role": "section",
+      "parent": "23.3",
+      "title": "Agents and Tool Use",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.3.5",
+      "role": "section",
+      "parent": "23.3",
+      "title": "Verify Grounded Answers and Tool Trajectories",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.3.6",
+      "role": "section",
+      "parent": "23.3",
+      "title": "Connect a Lesson Tool Through Model Context Protocol",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.4",
+      "role": "topic",
+      "parent": "23",
+      "title": "Multimodal Foundation Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.5",
+      "role": "topic",
+      "parent": "23",
+      "title": "Evaluating Generative Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.6",
+      "role": "topic",
+      "parent": "23",
+      "title": "Other Generative Model Families",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.6.1",
+      "role": "section",
+      "parent": "23.6",
+      "title": "Introduce Energy-Based Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.7",
+      "role": "topic",
+      "parent": "23",
+      "title": "LLM Engineering and Operations (LLMOps)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "23.8",
+      "role": "topic",
+      "parent": "23",
+      "title": "Risks and Responsible Use",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24",
+      "role": "chapter",
+      "parent": null,
+      "title": "Reinforcement Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.1",
+      "role": "topic",
+      "parent": "24",
+      "title": "Key Concepts",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.2",
+      "role": "topic",
+      "parent": "24",
+      "title": "Mathematical Framework",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.3",
+      "role": "topic",
+      "parent": "24",
+      "title": "Dynamic Programming (Known Model)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.4",
+      "role": "topic",
+      "parent": "24",
+      "title": "Model-Free Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.4.1",
+      "role": "section",
+      "parent": "24.4",
+      "title": "Value-Based Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.4.2",
+      "role": "section",
+      "parent": "24.4",
+      "title": "Policy-Based Methods (Policy Optimization)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.4.3",
+      "role": "section",
+      "parent": "24.4",
+      "title": "Actor–Critic Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.4.4",
+      "role": "section",
+      "parent": "24.4",
+      "title": "Verify a Tabular RL Experiment",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.5",
+      "role": "topic",
+      "parent": "24",
+      "title": "Model-Based Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.6",
+      "role": "topic",
+      "parent": "24",
+      "title": "Advanced Topics (Optional)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.6.1",
+      "role": "section",
+      "parent": "24.6",
+      "title": "Evaluate a Policy From Logged Data",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "24.7",
+      "role": "topic",
+      "parent": "24",
+      "title": "Applications and Tools",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "25",
+      "role": "chapter",
+      "parent": null,
+      "title": "Machine Learning System Design",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "25.1",
+      "role": "topic",
+      "parent": "25",
+      "title": "System Design Process",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "25.2",
+      "role": "topic",
+      "parent": "25",
+      "title": "Architectural Patterns",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "25.3",
+      "role": "topic",
+      "parent": "25",
+      "title": "Data Infrastructure",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "25.4",
+      "role": "topic",
+      "parent": "25",
+      "title": "Non-Functional Requirements",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "25.4.1",
+      "role": "section",
+      "parent": "25.4",
+      "title": "Calculate Capacity, Backpressure and Service Objectives",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "25.5",
+      "role": "topic",
+      "parent": "25",
+      "title": "Classic System Design Case Studies",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26",
+      "role": "chapter",
+      "parent": null,
+      "title": "MLOps and Machine Learning Engineering",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.1",
+      "role": "topic",
+      "parent": "26",
+      "title": "MLOps Foundations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.2",
+      "role": "topic",
+      "parent": "26",
+      "title": "Software Engineering for ML",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.2.1",
+      "role": "section",
+      "parent": "26.2",
+      "title": "Move a Notebook Into Tested Software",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.3",
+      "role": "topic",
+      "parent": "26",
+      "title": "Versioning and Reproducibility",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.4",
+      "role": "topic",
+      "parent": "26",
+      "title": "ML Pipelines and Orchestration",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.4.1",
+      "role": "section",
+      "parent": "26.4",
+      "title": "Evolve a Data Contract Safely",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.5",
+      "role": "topic",
+      "parent": "26",
+      "title": "CI/CD for Machine Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.5.1",
+      "role": "section",
+      "parent": "26.5",
+      "title": "Promote, Recover and Reproduce a Model Release",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.6",
+      "role": "topic",
+      "parent": "26",
+      "title": "Containers and Infrastructure",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "26.7",
+      "role": "topic",
+      "parent": "26",
+      "title": "Governance and Documentation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27",
+      "role": "chapter",
+      "parent": null,
+      "title": "Model Deployment and Serving",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27.1",
+      "role": "topic",
+      "parent": "27",
+      "title": "Deployment Patterns",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27.1.1",
+      "role": "section",
+      "parent": "27.1",
+      "title": "Reconcile a Batch Run and a Safe Retry",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27.2",
+      "role": "topic",
+      "parent": "27",
+      "title": "Model Packaging and Serialization",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27.3",
+      "role": "topic",
+      "parent": "27",
+      "title": "Serving Models via APIs",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27.4",
+      "role": "topic",
+      "parent": "27",
+      "title": "Deployment Platforms",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27.5",
+      "role": "topic",
+      "parent": "27",
+      "title": "Model Optimization for Inference",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27.6",
+      "role": "topic",
+      "parent": "27",
+      "title": "Safe Rollout Strategies",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27.7",
+      "role": "topic",
+      "parent": "27",
+      "title": "Serving Concerns",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "27.7.1",
+      "role": "section",
+      "parent": "27.7",
+      "title": "Test Serving Failure Modes and Edge Deployment",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28",
+      "role": "chapter",
+      "parent": null,
+      "title": "Monitoring and Maintenance",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.1",
+      "role": "topic",
+      "parent": "28",
+      "title": "What to Monitor",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.1.1",
+      "role": "section",
+      "parent": "28.1",
+      "title": "Model Performance Monitoring",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.1.2",
+      "role": "section",
+      "parent": "28.1",
+      "title": "Data and Prediction Monitoring",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.1.3",
+      "role": "section",
+      "parent": "28.1",
+      "title": "Operational Monitoring",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.1.4",
+      "role": "section",
+      "parent": "28.1",
+      "title": "Match Batch Predictions to Later Outcomes",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.2",
+      "role": "topic",
+      "parent": "28",
+      "title": "Drift Detection Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.3",
+      "role": "topic",
+      "parent": "28",
+      "title": "Alerting and Response",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.3.1",
+      "role": "section",
+      "parent": "28.3",
+      "title": "Triage Drift With Delayed Labels",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.4",
+      "role": "topic",
+      "parent": "28",
+      "title": "Model Maintenance and Retraining",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.5",
+      "role": "topic",
+      "parent": "28",
+      "title": "Visualization for Monitoring",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "28.6",
+      "role": "topic",
+      "parent": "28",
+      "title": "Monitoring Tools",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "29",
+      "role": "chapter",
+      "parent": null,
+      "title": "Distributed and Scalable Machine Learning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "29.1",
+      "role": "topic",
+      "parent": "29",
+      "title": "Scaling Data Processing",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "29.2",
+      "role": "topic",
+      "parent": "29",
+      "title": "Distributed Training",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "29.2.1",
+      "role": "section",
+      "parent": "29.2",
+      "title": "Parallelism Strategies",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "29.2.2",
+      "role": "section",
+      "parent": "29.2",
+      "title": "Infrastructure and Communication",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "29.2.3",
+      "role": "section",
+      "parent": "29.2",
+      "title": "Distributed Classical ML",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "29.2.4",
+      "role": "section",
+      "parent": "29.2",
+      "title": "Measure Scaling and Recover a Checkpoint",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "29.3",
+      "role": "topic",
+      "parent": "29",
+      "title": "Scaling Inference",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "29.4",
+      "role": "topic",
+      "parent": "29",
+      "title": "Efficiency and Cost",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30",
+      "role": "chapter",
+      "parent": null,
+      "title": "Practice Datasets",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.1",
+      "role": "topic",
+      "parent": "30",
+      "title": "How to Use These Datasets",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.1.1",
+      "role": "section",
+      "parent": "30.1",
+      "title": "Specify and Verify a Dataset Card",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.2",
+      "role": "topic",
+      "parent": "30",
+      "title": "Tabular Classification Datasets",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.2.1",
+      "role": "section",
+      "parent": "30.2",
+      "title": "Titanic Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.2.2",
+      "role": "section",
+      "parent": "30.2",
+      "title": "UCI Adult Income Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.2.3",
+      "role": "section",
+      "parent": "30.2",
+      "title": "Bank Marketing Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.2.4",
+      "role": "section",
+      "parent": "30.2",
+      "title": "Heart Disease Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.2.5",
+      "role": "section",
+      "parent": "30.2",
+      "title": "Iris Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.3",
+      "role": "topic",
+      "parent": "30",
+      "title": "Tabular Regression Datasets",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.3.1",
+      "role": "section",
+      "parent": "30.3",
+      "title": "Salary and Experience Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.3.2",
+      "role": "section",
+      "parent": "30.3",
+      "title": "House Prices Dataset (Ames, Iowa)",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.3.3",
+      "role": "section",
+      "parent": "30.3",
+      "title": "Boston Housing Dataset (Deprecated) → California Housing",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.3.4",
+      "role": "section",
+      "parent": "30.3",
+      "title": "Wine Quality Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.4",
+      "role": "topic",
+      "parent": "30",
+      "title": "Image Datasets",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.4.1",
+      "role": "section",
+      "parent": "30.4",
+      "title": "MNIST Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.4.2",
+      "role": "section",
+      "parent": "30.4",
+      "title": "Fashion-MNIST",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.5",
+      "role": "topic",
+      "parent": "30",
+      "title": "Unsupervised Learning Datasets",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.5.1",
+      "role": "section",
+      "parent": "30.5",
+      "title": "Customer Segmentation Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.6",
+      "role": "topic",
+      "parent": "30",
+      "title": "Data Cleaning Practice Datasets",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.6.1",
+      "role": "section",
+      "parent": "30.6",
+      "title": "Google Play Store Apps Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "30.7",
+      "role": "topic",
+      "parent": "30",
+      "title": "Additional Datasets by Domain",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "31",
+      "role": "chapter",
+      "parent": null,
+      "title": "Practical Projects and Real-World Applications",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "31.1",
+      "role": "topic",
+      "parent": "31",
+      "title": "Beginner Projects",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "31.2",
+      "role": "topic",
+      "parent": "31",
+      "title": "Intermediate Projects",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "31.3",
+      "role": "topic",
+      "parent": "31",
+      "title": "Advanced / Production Projects",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "31.4",
+      "role": "topic",
+      "parent": "31",
+      "title": "Real-World Application Areas",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "31.5",
+      "role": "topic",
+      "parent": "31",
+      "title": "Building a Portfolio and Professional Practice",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "31.5.1",
+      "role": "section",
+      "parent": "31.5",
+      "title": "Document Portfolio Evidence",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32",
+      "role": "chapter",
+      "parent": null,
+      "title": "Getting Started From Zero",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32.1",
+      "role": "topic",
+      "parent": "32",
+      "title": "Files, Folders and the Working Directory",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32.1.1",
+      "role": "section",
+      "parent": "32.1",
+      "title": "Open and Save a Course Project",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32.2",
+      "role": "topic",
+      "parent": "32",
+      "title": "Python and Editor Setup",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32.2.1",
+      "role": "section",
+      "parent": "32.2",
+      "title": "Verify the Interpreter and Run a Script",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32.3",
+      "role": "topic",
+      "parent": "32",
+      "title": "First Prediction Exercise",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32.3.1",
+      "role": "section",
+      "parent": "32.3",
+      "title": "Predict With a Threshold Rule",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32.3.2",
+      "role": "section",
+      "parent": "32.3",
+      "title": "Learn a Rule From Examples",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32.4",
+      "role": "topic",
+      "parent": "32",
+      "title": "Entry Diagnostics and Study Planning",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "32.4.1",
+      "role": "section",
+      "parent": "32.4",
+      "title": "Choose a Starting Lesson",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33",
+      "role": "chapter",
+      "parent": null,
+      "title": "Elementary Mathematics for ML",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.1",
+      "role": "topic",
+      "parent": "33",
+      "title": "Arithmetic, Measurement and Rates",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.1.1",
+      "role": "section",
+      "parent": "33.1",
+      "title": "Compare Numbers With Meaningful Units",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.2",
+      "role": "topic",
+      "parent": "33",
+      "title": "Algebra, Functions and Graphs",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.2.1",
+      "role": "section",
+      "parent": "33.2",
+      "title": "Read a Graph and Evaluate a Function",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.3",
+      "role": "topic",
+      "parent": "33",
+      "title": "Notation and Mathematical Language",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.3.1",
+      "role": "section",
+      "parent": "33.3",
+      "title": "Read Symbols and Expand Compact Expressions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.4",
+      "role": "topic",
+      "parent": "33",
+      "title": "Trigonometry and Complex Numbers",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.4.1",
+      "role": "section",
+      "parent": "33.4",
+      "title": "Read a Periodic Signal",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.5",
+      "role": "topic",
+      "parent": "33",
+      "title": "Reasoning and Proof",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "33.5.1",
+      "role": "section",
+      "parent": "33.5",
+      "title": "Check a Claim and State Its Assumptions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34",
+      "role": "chapter",
+      "parent": null,
+      "title": "Probabilistic ML and Uncertainty",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.1",
+      "role": "topic",
+      "parent": "34",
+      "title": "Uncertainty and Decisions",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.1.1",
+      "role": "section",
+      "parent": "34.1",
+      "title": "Distinguish Probability, Intervals and Abstention",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.2",
+      "role": "topic",
+      "parent": "34",
+      "title": "Probabilistic Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.2.1",
+      "role": "section",
+      "parent": "34.2",
+      "title": "Bayesian Linear Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.2.2",
+      "role": "section",
+      "parent": "34.2",
+      "title": "Gaussian Process Regression",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.2.3",
+      "role": "section",
+      "parent": "34.2",
+      "title": "Share Information Across Groups With Partial Pooling",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.3",
+      "role": "topic",
+      "parent": "34",
+      "title": "Probabilistic Graphical Models",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.3.1",
+      "role": "section",
+      "parent": "34.3",
+      "title": "Factorization and Inference",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.4",
+      "role": "topic",
+      "parent": "34",
+      "title": "Predictive Uncertainty Methods",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.4.1",
+      "role": "section",
+      "parent": "34.4",
+      "title": "Split Conformal Prediction",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.4.2",
+      "role": "section",
+      "parent": "34.4",
+      "title": "Model-Based Approaches",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "34.4.3",
+      "role": "section",
+      "parent": "34.4",
+      "title": "Return a Set of Plausible Classes",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "35",
+      "role": "chapter",
+      "parent": null,
+      "title": "Survival and Time-to-Event Analysis",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "35.1",
+      "role": "topic",
+      "parent": "35",
+      "title": "Time-to-Event Data and Observation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "35.1.1",
+      "role": "section",
+      "parent": "35.1",
+      "title": "Define the Risk Set and Observation Window",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "35.2",
+      "role": "topic",
+      "parent": "35",
+      "title": "Estimation and Modeling",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "35.2.1",
+      "role": "section",
+      "parent": "35.2",
+      "title": "Estimate Survival and Fit a Cox Model",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "35.3",
+      "role": "topic",
+      "parent": "35",
+      "title": "Evaluation Under Censoring",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "35.3.1",
+      "role": "section",
+      "parent": "35.3",
+      "title": "Compare Models at a Declared Horizon",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "36",
+      "role": "chapter",
+      "parent": null,
+      "title": "Search and Information Retrieval",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "36.1",
+      "role": "topic",
+      "parent": "36",
+      "title": "Lexical Retrieval",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "36.1.1",
+      "role": "section",
+      "parent": "36.1",
+      "title": "Build an Inverted Index and a BM25 Baseline",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "36.2",
+      "role": "topic",
+      "parent": "36",
+      "title": "Dense and Hybrid Retrieval",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "36.2.1",
+      "role": "section",
+      "parent": "36.2",
+      "title": "Compare Candidate Generation and Re-Ranking",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "36.3",
+      "role": "topic",
+      "parent": "36",
+      "title": "Retrieval Evaluation",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "36.3.1",
+      "role": "section",
+      "parent": "36.3",
+      "title": "Separate Relevance, Index Recall and Downstream Quality",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "37",
+      "role": "chapter",
+      "parent": null,
+      "title": "Audio and Speech ML",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "37.1",
+      "role": "topic",
+      "parent": "37",
+      "title": "Audio Signals and Representations",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "37.1.1",
+      "role": "section",
+      "parent": "37.1",
+      "title": "From Waveform to Spectrogram",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "37.2",
+      "role": "topic",
+      "parent": "37",
+      "title": "Audio and Speech Tasks",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "37.2.1",
+      "role": "section",
+      "parent": "37.2",
+      "title": "Classify, Transcribe and Evaluate",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "38",
+      "role": "chapter",
+      "parent": null,
+      "title": "Research and Experimental Practice",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "38.1",
+      "role": "topic",
+      "parent": "38",
+      "title": "Read and Plan",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "38.1.1",
+      "role": "section",
+      "parent": "38.1",
+      "title": "Turn a Claim Into a Replication Protocol",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "38.2",
+      "role": "topic",
+      "parent": "38",
+      "title": "Execute and Report",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "38.2.1",
+      "role": "section",
+      "parent": "38.2",
+      "title": "Run an Ablation and Write a Negative-Results Report",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "38.3",
+      "role": "topic",
+      "parent": "38",
+      "title": "Advanced Electives",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "38.3.1",
+      "role": "section",
+      "parent": "38.3",
+      "title": "Geospatial ML",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "38.3.2",
+      "role": "section",
+      "parent": "38.3",
+      "title": "Scientific ML",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "38.3.3",
+      "role": "section",
+      "parent": "38.3",
+      "title": "Neuro-Symbolic ML",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39",
+      "role": "chapter",
+      "parent": null,
+      "title": "Mastery Assessments and Capstones",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39.1",
+      "role": "topic",
+      "parent": "39",
+      "title": "Readiness and Spaced Review",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39.1.1",
+      "role": "section",
+      "parent": "39.1",
+      "title": "Show Progress at Each Stage",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39.2",
+      "role": "topic",
+      "parent": "39",
+      "title": "Reference Lessons",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39.2.1",
+      "role": "section",
+      "parent": "39.2",
+      "title": "Demonstrate Intuition, Manual Work, Code and Transfer",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39.3",
+      "role": "topic",
+      "parent": "39",
+      "title": "Required Capstones",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39.3.1",
+      "role": "section",
+      "parent": "39.3",
+      "title": "Classical ML and Decision-Making",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39.3.2",
+      "role": "section",
+      "parent": "39.3",
+      "title": "Local Production and Monitoring",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39.4",
+      "role": "topic",
+      "parent": "39",
+      "title": "Specialization Projects",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "39.4.1",
+      "role": "section",
+      "parent": "39.4",
+      "title": "Demonstrate Transfer in a Chosen Domain",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40",
+      "role": "chapter",
+      "parent": null,
+      "title": "Clean Your First Dataset",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.1",
+      "role": "topic",
+      "parent": "40",
+      "title": "Read the Raw Order Files",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.1.1",
+      "role": "section",
+      "parent": "40.1",
+      "title": "See What Each Row Represents",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.2",
+      "role": "topic",
+      "parent": "40",
+      "title": "Clean the Training File",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.2.1",
+      "role": "section",
+      "parent": "40.2",
+      "title": "Agree on Rules for Text, Counts, and Duplicates",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.2.2",
+      "role": "section",
+      "parent": "40.2",
+      "title": "Learn a Replacement for a Blank Count",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.3",
+      "role": "topic",
+      "parent": "40",
+      "title": "Use the Same Rules on Later Orders",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.3.1",
+      "role": "section",
+      "parent": "40.3",
+      "title": "Apply the Saved Contract Without Fitting Again",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.3.2",
+      "role": "section",
+      "parent": "40.3",
+      "title": "Run and Check One Complete Cleaning Job",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.3.3",
+      "role": "section",
+      "parent": "40.3",
+      "title": "Check What an Importer Changes",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.4",
+      "role": "topic",
+      "parent": "40",
+      "title": "Try One Without Copying the Walkthrough",
+      "source": "curriculum-3.1"
+    },
+    {
+      "id": "40.4.1",
+      "role": "section",
+      "parent": "40.4",
+      "title": "Clean New Stock Records",
+      "source": "curriculum-3.1"
+    }
+  ],
+  "coverage": [
+    {
+      "id": "K1",
+      "title": "Introduction to Artificial Intelligence and Machine Learning",
+      "requirements": [
+        "Artificial Intelligence.",
+        "Machine Learning.",
+        "Deep Learning.",
+        "Data Science.",
+        "Generative AI.",
+        "Relationships and differences between these disciplines.",
+        "Rule-based systems.",
+        "Traditional programming versus Machine Learning.",
+        "Predictive versus generative modeling.",
+        "Machine Learning use cases.",
+        "Limitations of Machine Learning.",
+        "When to use Machine Learning.",
+        "When not to use Machine Learning.",
+        "Features, labels, datasets, models, and predictions.",
+        "Types of learning problems.",
+        "Learning paradigms.",
+        "Machine Learning lifecycle.",
+        "Roles within the Machine Learning ecosystem."
+      ],
+      "home": "Curriculum home: Chapters 32 and 4."
+    },
+    {
+      "id": "K2",
+      "title": "Computer Science, Programming, and Development Foundations",
+      "requirements": [
+        "Computer and operating system fundamentals.",
+        "Files and directories.",
+        "Command-line and terminal fundamentals.",
+        "Installing and configuring Python.",
+        "Running Python programs.",
+        "Visual Studio Code.",
+        "Jupyter Notebook.",
+        "Git and GitHub.",
+        "Virtual environments.",
+        "Package installation.",
+        "Dependency management.",
+        "Python syntax.",
+        "Variables.",
+        "Data types.",
+        "Operators.",
+        "Strings.",
+        "Lists, tuples, dictionaries, and sets.",
+        "Conditions.",
+        "Loops.",
+        "Functions.",
+        "Scope.",
+        "Modules and packages.",
+        "Object-oriented programming.",
+        "Functional programming concepts.",
+        "Iterators and generators.",
+        "Context managers.",
+        "Exception handling.",
+        "Logging.",
+        "Debugging.",
+        "Type hints.",
+        "Testing.",
+        "Profiling.",
+        "Data structures and algorithms relevant to Machine Learning.",
+        "Time and space complexity.",
+        "Memory management.",
+        "Vectorization.",
+        "Broadcasting.",
+        "Parallelism and concurrency.",
+        "SQL.",
+        "Relational and non-relational databases.",
+        "APIs.",
+        "Data access.",
+        "File formats.",
+        "Serialization.",
+        "CPU, GPU, TPU, and accelerator fundamentals.",
+        "Reproducible development environments.",
+        "NumPy.",
+        "pandas.",
+        "Polars.",
+        "SciPy.",
+        "Matplotlib.",
+        "Seaborn.",
+        "Plotly.",
+        "scikit-learn.",
+        "statsmodels.",
+        "PyTorch.",
+        "TensorFlow and Keras.",
+        "JAX.",
+        "XGBoost.",
+        "LightGBM.",
+        "CatBoost.",
+        "Hugging Face libraries."
+      ],
+      "home": "Curriculum home: Chapters 32 and 1."
+    },
+    {
+      "id": "K3",
+      "title": "Basic Mathematical Foundations",
+      "requirements": [
+        "Arithmetic.",
+        "Fractions.",
+        "Percentages.",
+        "Ratios and proportions.",
+        "Algebra.",
+        "Equations.",
+        "Inequalities.",
+        "Functions.",
+        "Graphs.",
+        "Coordinate systems.",
+        "Exponents.",
+        "Roots.",
+        "Logarithms.",
+        "Summation notation.",
+        "Product notation.",
+        "Sets.",
+        "Mathematical logic.",
+        "Sequences.",
+        "Series.",
+        "Mathematical notation used in Machine Learning."
+      ],
+      "home": "Curriculum home: Chapter 33."
+    },
+    {
+      "id": "K4",
+      "title": "Linear Algebra",
+      "requirements": [
+        "Scalars.",
+        "Vectors.",
+        "Matrices.",
+        "Tensors.",
+        "Vector operations.",
+        "Matrix operations.",
+        "Dot products.",
+        "Inner products.",
+        "Norms.",
+        "Distance metrics.",
+        "Linear combinations.",
+        "Vector spaces.",
+        "Basis.",
+        "Dimension.",
+        "Rank.",
+        "Null space.",
+        "Linear independence.",
+        "Orthogonality.",
+        "Projections.",
+        "Gram–Schmidt process.",
+        "Systems of linear equations.",
+        "Matrix inverses.",
+        "Pseudoinverses.",
+        "Determinants.",
+        "Traces.",
+        "Eigenvalues.",
+        "Eigenvectors.",
+        "Positive-definite and positive-semidefinite matrices.",
+        "Matrix decompositions.",
+        "Singular Value Decomposition.",
+        "LU decomposition.",
+        "QR decomposition.",
+        "Cholesky decomposition.",
+        "Low-rank approximations.",
+        "Sparse matrices.",
+        "Numerical stability.",
+        "Applications to Machine Learning."
+      ],
+      "home": "Curriculum home: §2.1."
+    },
+    {
+      "id": "K5",
+      "title": "Calculus",
+      "requirements": [
+        "Limits.",
+        "Continuity.",
+        "Differentiation.",
+        "Derivative rules.",
+        "Partial derivatives.",
+        "Integration.",
+        "Chain rule.",
+        "Gradients.",
+        "Directional derivatives.",
+        "Jacobians.",
+        "Hessians.",
+        "Multivariable calculus.",
+        "Matrix calculus.",
+        "Taylor approximations.",
+        "Automatic differentiation.",
+        "Mathematical foundations of backpropagation."
+      ],
+      "home": "Curriculum home: §2.2."
+    },
+    {
+      "id": "K6",
+      "title": "Optimization and Numerical Computing",
+      "requirements": [
+        "Objective functions.",
+        "Decision variables.",
+        "Constraints.",
+        "Convex optimization.",
+        "Non-convex optimization.",
+        "Local and global optima.",
+        "Saddle points.",
+        "Gradient-based optimization.",
+        "First-order methods.",
+        "Second-order methods.",
+        "Newton's method.",
+        "Quasi-Newton methods.",
+        "Coordinate descent.",
+        "Proximal methods.",
+        "Constrained optimization.",
+        "Lagrange multipliers.",
+        "KKT conditions.",
+        "Duality.",
+        "Convergence.",
+        "Conditioning.",
+        "Floating-point arithmetic.",
+        "Numerical precision.",
+        "Overflow and underflow.",
+        "Stable numerical operations.",
+        "Log-sum-exp.",
+        "Stable softmax.",
+        "Ill-conditioned problems.",
+        "Numerical approximation."
+      ],
+      "home": "Curriculum home: §§2.3–2.5 and 14.2."
+    },
+    {
+      "id": "K7",
+      "title": "Information Theory",
+      "requirements": [
+        "Information content.",
+        "Entropy.",
+        "Joint and conditional entropy.",
+        "Cross-entropy.",
+        "KL divergence.",
+        "Jensen–Shannon divergence.",
+        "Mutual information.",
+        "Information gain.",
+        "Applications in classification.",
+        "Applications in representation learning.",
+        "Applications in generative modeling."
+      ],
+      "home": "Curriculum home: §2.4."
+    },
+    {
+      "id": "K8",
+      "title": "Probability and Statistics",
+      "requirements": [
+        "Probability fundamentals.",
+        "Sample spaces and events.",
+        "Conditional probability.",
+        "Independence.",
+        "Bayes' theorem.",
+        "Random variables.",
+        "Discrete and continuous distributions.",
+        "PMF.",
+        "PDF.",
+        "CDF.",
+        "Joint, marginal, and conditional distributions.",
+        "Expectation.",
+        "Variance.",
+        "Standard deviation.",
+        "Covariance.",
+        "Correlation.",
+        "Descriptive statistics.",
+        "Measures of central tendency.",
+        "Measures of dispersion.",
+        "Percentiles and quantiles.",
+        "Skewness and kurtosis.",
+        "Sampling methods.",
+        "Sampling bias.",
+        "Sampling distributions.",
+        "Law of large numbers.",
+        "Central limit theorem.",
+        "Statistical estimation.",
+        "Maximum Likelihood Estimation.",
+        "Maximum A Posteriori estimation.",
+        "Confidence intervals.",
+        "Credible intervals.",
+        "Hypothesis testing.",
+        "P-values.",
+        "Statistical significance.",
+        "Effect size.",
+        "Statistical power.",
+        "Multiple testing.",
+        "Bootstrap methods.",
+        "Permutation methods.",
+        "Bayesian statistics.",
+        "Monte Carlo methods.",
+        "Markov Chain Monte Carlo.",
+        "Variational inference.",
+        "Probabilistic graphical models.",
+        "Experimental design.",
+        "A/B testing.",
+        "Causal inference.",
+        "Confounding.",
+        "Selection bias.",
+        "Treatment effects.",
+        "Observational versus randomized studies."
+      ],
+      "home": "Curriculum home: Chapters 3 and 34."
+    },
+    {
+      "id": "K9",
+      "title": "Core Machine Learning Principles and Statistical Learning Theory",
+      "requirements": [
+        "Features.",
+        "Targets.",
+        "Samples.",
+        "Representations.",
+        "Parameters.",
+        "Hyperparameters.",
+        "Hypothesis spaces.",
+        "Objective functions.",
+        "Loss functions.",
+        "Empirical risk minimization.",
+        "Expected risk.",
+        "Generalization.",
+        "Underfitting.",
+        "Overfitting.",
+        "Bias–variance trade-off.",
+        "Model capacity.",
+        "Model complexity.",
+        "Inductive bias.",
+        "Curse of dimensionality.",
+        "No Free Lunch theorems.",
+        "Parametric and non-parametric methods.",
+        "Generative and discriminative models.",
+        "Decision theory.",
+        "Bayesian decision rules.",
+        "Statistical consistency.",
+        "Identifiability.",
+        "Sample complexity.",
+        "PAC learning.",
+        "VC dimension.",
+        "Generalization bounds.",
+        "Double descent.",
+        "Aleatoric uncertainty.",
+        "Epistemic uncertainty.",
+        "Data distribution assumptions.",
+        "Distribution shift.",
+        "Out-of-distribution generalization."
+      ],
+      "home": "Curriculum home: §4.4."
+    },
+    {
+      "id": "K10",
+      "title": "Problem Framing and Machine Learning Lifecycle",
+      "requirements": [
+        "Business problem understanding.",
+        "Domain knowledge.",
+        "Problem definition.",
+        "Machine Learning objectives.",
+        "Prediction targets.",
+        "Prediction-time information availability.",
+        "Selecting appropriate Machine Learning tasks.",
+        "Success metrics.",
+        "Business KPIs.",
+        "Baselines.",
+        "Constraints.",
+        "Assumptions.",
+        "Feasibility analysis.",
+        "Cost-sensitive decisions.",
+        "Data requirements.",
+        "CRISP-DM and relevant lifecycle frameworks.",
+        "Experimentation.",
+        "Deployment.",
+        "Feedback loops.",
+        "Continuous improvement.",
+        "Model retirement."
+      ],
+      "home": "Curriculum home: §4.5 and Chapters 5 and 28."
+    },
+    {
+      "id": "K11",
+      "title": "Data Collection, Data Engineering, and Data Understanding",
+      "requirements": [
+        "Structured data.",
+        "Semi-structured data.",
+        "Unstructured data.",
+        "Numerical data.",
+        "Categorical data.",
+        "Ordinal data.",
+        "Boolean data.",
+        "Text data.",
+        "Temporal data.",
+        "Geospatial data.",
+        "Image data.",
+        "Audio data.",
+        "Video data.",
+        "Graph data.",
+        "Multimodal data.",
+        "Databases.",
+        "APIs.",
+        "Files.",
+        "Sensors.",
+        "Logs.",
+        "Streaming sources.",
+        "Data ingestion.",
+        "ETL and ELT.",
+        "Batch processing.",
+        "Streaming processing.",
+        "Data warehouses.",
+        "Data lakes.",
+        "Lakehouses.",
+        "Data schemas.",
+        "Data contracts.",
+        "Metadata.",
+        "Data lineage.",
+        "Data versioning.",
+        "Data quality.",
+        "Data validation.",
+        "Data governance.",
+        "Data labeling and annotation.",
+        "Annotation quality.",
+        "Label noise.",
+        "Weak supervision.",
+        "Synthetic data.",
+        "Sampling strategies.",
+        "Dataset representativeness.",
+        "Data access and security.",
+        "Point-in-time correctness.",
+        "Training dataset construction."
+      ],
+      "home": "Curriculum home: §5.2 and Chapters 6, 25 and 26."
+    },
+    {
+      "id": "K12",
+      "title": "Data Splitting, Validation, and Leakage Prevention",
+      "requirements": [
+        "Training datasets.",
+        "Validation datasets.",
+        "Test datasets.",
+        "Holdout validation.",
+        "Random splitting.",
+        "Stratified splitting.",
+        "Group-based splitting.",
+        "Temporal splitting.",
+        "Spatial splitting.",
+        "K-fold cross-validation.",
+        "Repeated cross-validation.",
+        "Nested cross-validation.",
+        "Leave-one-out validation.",
+        "Rolling windows.",
+        "Expanding windows.",
+        "Purged and embargoed validation where appropriate.",
+        "Data leakage.",
+        "Target leakage.",
+        "Temporal leakage.",
+        "Group and entity leakage.",
+        "Preprocessing leakage.",
+        "Duplicate leakage.",
+        "Data contamination.",
+        "Benchmark contamination.",
+        "Leakage-safe feature engineering.",
+        "Out-of-fold predictions.",
+        "Reproducibility.",
+        "Representative evaluation datasets."
+      ],
+      "home": "Curriculum home: Chapter 9."
+    },
+    {
+      "id": "K13",
+      "title": "Exploratory Data Analysis",
+      "requirements": [
+        "Data profiling.",
+        "Descriptive statistics.",
+        "Univariate analysis.",
+        "Bivariate analysis.",
+        "Multivariate analysis.",
+        "Distribution analysis.",
+        "Correlation analysis.",
+        "Multicollinearity.",
+        "Missing-value analysis.",
+        "Outlier analysis.",
+        "Target analysis.",
+        "Class distributions.",
+        "Data visualization.",
+        "Temporal patterns.",
+        "Geospatial patterns.",
+        "High-dimensional data visualization.",
+        "Automated EDA.",
+        "Data quality investigation.",
+        "Hypothesis generation."
+      ],
+      "home": "Curriculum home: Chapter 6."
+    },
+    {
+      "id": "K14",
+      "title": "Data Cleaning and Preprocessing",
+      "requirements": [
+        "Missing data mechanisms: MCAR, MAR, and MNAR.",
+        "Missing-value detection.",
+        "Deletion strategies.",
+        "Simple imputation.",
+        "Advanced imputation.",
+        "Missingness indicators.",
+        "Duplicate handling.",
+        "Near-duplicate handling.",
+        "Entity resolution.",
+        "Inconsistent data.",
+        "Invalid values.",
+        "Formatting problems.",
+        "Data type conversion.",
+        "Unit conversion.",
+        "Outlier detection.",
+        "Outlier treatment.",
+        "Statistical anomaly detection.",
+        "Model-based anomaly detection.",
+        "Noise reduction.",
+        "Categorical data preprocessing.",
+        "Boolean data preprocessing.",
+        "Text data preprocessing.",
+        "Date and time preprocessing.",
+        "Numerical precision.",
+        "Large numerical values.",
+        "Image preprocessing.",
+        "Audio preprocessing.",
+        "Video preprocessing.",
+        "Geospatial preprocessing.",
+        "Graph preprocessing.",
+        "Class imbalance.",
+        "Under-sampling.",
+        "Over-sampling.",
+        "SMOTE and its variants.",
+        "Class weighting.",
+        "Cost-sensitive learning.",
+        "Data augmentation.",
+        "Leakage-safe preprocessing."
+      ],
+      "home": "Curriculum home: Chapter 7."
+    },
+    {
+      "id": "K15",
+      "title": "Feature Engineering, Transformation, and Selection",
+      "requirements": [
+        "Feature construction.",
+        "Feature extraction.",
+        "Feature representation.",
+        "Feature scaling.",
+        "Min-max scaling.",
+        "Standardization.",
+        "Robust scaling.",
+        "Unit-vector normalization.",
+        "Logarithmic transformations.",
+        "Power transformations.",
+        "Box–Cox transformations.",
+        "Yeo–Johnson transformations.",
+        "Quantile transformations.",
+        "Binning.",
+        "Discretization.",
+        "Polynomial features.",
+        "Interaction features.",
+        "Spline features.",
+        "Categorical encoding.",
+        "One-hot encoding.",
+        "Ordinal encoding.",
+        "Frequency encoding.",
+        "Target encoding.",
+        "Hashing.",
+        "Learned embeddings.",
+        "Temporal features.",
+        "Lag features.",
+        "Rolling-window features.",
+        "Cyclical encoding.",
+        "Geospatial features.",
+        "Text features.",
+        "Domain-specific features.",
+        "Feature selection.",
+        "Filter methods.",
+        "Wrapper methods.",
+        "Embedded methods.",
+        "Mutual information.",
+        "Statistical tests.",
+        "Recursive feature elimination.",
+        "Regularization-based selection.",
+        "Feature importance.",
+        "Dimensionality reduction.",
+        "Feature stability.",
+        "Automated feature engineering.",
+        "Feature stores.",
+        "Preprocessing pipelines."
+      ],
+      "home": "Curriculum home: Chapter 8."
+    },
+    {
+      "id": "K16",
+      "title": "Supervised Learning",
+      "requirements": [
+        "Simple linear regression.",
+        "Multiple linear regression.",
+        "Multivariate regression.",
+        "Polynomial regression.",
+        "Ordinary Least Squares.",
+        "Ridge regression.",
+        "Lasso regression.",
+        "Elastic Net.",
+        "Robust regression.",
+        "Huber regression.",
+        "Quantile regression.",
+        "Generalized Linear Models.",
+        "Poisson regression.",
+        "Negative binomial regression.",
+        "Gamma regression.",
+        "Support Vector Regression.",
+        "K-Nearest Neighbors regression.",
+        "Decision Tree regression.",
+        "Gaussian Process regression.",
+        "Bayesian regression.",
+        "Ensemble regression.",
+        "Non-parametric regression.",
+        "Regression assumptions.",
+        "Regression diagnostics.",
+        "Logistic regression.",
+        "Softmax regression.",
+        "K-Nearest Neighbors.",
+        "Naive Bayes and its variants.",
+        "Linear Discriminant Analysis.",
+        "Quadratic Discriminant Analysis.",
+        "Support Vector Machines.",
+        "Kernel methods.",
+        "Decision Trees.",
+        "Random Forest.",
+        "Extra Trees.",
+        "Gradient boosting.",
+        "Probabilistic classification.",
+        "Binary classification.",
+        "Multiclass classification.",
+        "Multilabel classification.",
+        "Hierarchical classification.",
+        "Ordinal classification.",
+        "Cost-sensitive classification.",
+        "Imbalanced classification.",
+        "Classification thresholds.",
+        "Probability calibration.",
+        "Learning to rank.",
+        "Survival analysis.",
+        "Time-to-event prediction.",
+        "Multi-task learning.",
+        "Multi-output learning.",
+        "Structured prediction.",
+        "Metric learning."
+      ],
+      "home": "Curriculum home: Chapters 10, 22, 34 and 35."
+    },
+    {
+      "id": "K17",
+      "title": "Ensemble Learning",
+      "requirements": [
+        "Ensemble principles.",
+        "Model diversity.",
+        "Bias and variance in ensembles.",
+        "Bootstrap aggregation.",
+        "Bagging.",
+        "Random Forest.",
+        "Extra Trees.",
+        "Boosting.",
+        "AdaBoost.",
+        "Gradient Boosting.",
+        "Histogram-based Gradient Boosting.",
+        "XGBoost.",
+        "LightGBM.",
+        "CatBoost.",
+        "Voting.",
+        "Averaging.",
+        "Stacking.",
+        "Blending.",
+        "Out-of-fold predictions.",
+        "Model combination.",
+        "Ensemble limitations.",
+        "Deployment trade-offs."
+      ],
+      "home": "Curriculum home: Chapter 11."
+    },
+    {
+      "id": "K18",
+      "title": "Unsupervised Learning",
+      "requirements": [
+        "K-Means.",
+        "K-Means++.",
+        "Mini-Batch K-Means.",
+        "K-Medoids.",
+        "Hierarchical clustering.",
+        "DBSCAN.",
+        "HDBSCAN.",
+        "OPTICS.",
+        "Mean Shift.",
+        "Gaussian Mixture Models.",
+        "Spectral clustering.",
+        "BIRCH.",
+        "Fuzzy clustering.",
+        "Affinity propagation.",
+        "Cluster evaluation.",
+        "Cluster stability.",
+        "Principal Component Analysis.",
+        "Kernel PCA.",
+        "Incremental PCA.",
+        "Sparse PCA.",
+        "Independent Component Analysis.",
+        "Singular Value Decomposition.",
+        "Non-negative Matrix Factorization.",
+        "Factor analysis.",
+        "Random projections.",
+        "Multidimensional scaling.",
+        "Isomap.",
+        "Locally Linear Embedding.",
+        "t-SNE.",
+        "UMAP.",
+        "Autoencoder-based representations.",
+        "Statistical methods.",
+        "Z-score.",
+        "Modified Z-score.",
+        "IQR-based methods.",
+        "Isolation Forest.",
+        "Local Outlier Factor.",
+        "One-Class SVM.",
+        "Robust covariance estimation.",
+        "Reconstruction-based methods.",
+        "Density-based methods.",
+        "Time series anomaly detection.",
+        "Support.",
+        "Confidence.",
+        "Lift.",
+        "Apriori.",
+        "FP-Growth.",
+        "Eclat.",
+        "Frequent itemset mining.",
+        "Parametric density estimation.",
+        "Kernel Density Estimation.",
+        "Mixture models.",
+        "Expectation-Maximization.",
+        "Latent variable modeling."
+      ],
+      "home": "Curriculum home: Chapter 12."
+    },
+    {
+      "id": "K19",
+      "title": "Additional Learning Paradigms and Strategies",
+      "requirements": [
+        "Semi-supervised learning.",
+        "Self-supervised learning.",
+        "Weakly supervised learning.",
+        "Active learning.",
+        "Transfer learning.",
+        "Multi-task learning.",
+        "Few-shot learning.",
+        "One-shot learning.",
+        "Zero-shot learning.",
+        "Meta-learning.",
+        "Online learning.",
+        "Incremental learning.",
+        "Continual learning.",
+        "Lifelong learning.",
+        "Federated learning.",
+        "Distributed learning.",
+        "Curriculum learning.",
+        "Domain adaptation.",
+        "Domain generalization.",
+        "Positive-unlabeled learning.",
+        "Multiple-instance learning.",
+        "Contrastive learning.",
+        "Representation learning."
+      ],
+      "home": "Curriculum home: Chapter 13 and §§4.2, 18.8."
+    },
+    {
+      "id": "K20",
+      "title": "Model Training, Loss Functions, and Optimization",
+      "requirements": [
+        "Training objectives.",
+        "Empirical risk.",
+        "Batch training.",
+        "Stochastic training.",
+        "Mini-batch training.",
+        "Gradient descent.",
+        "Momentum.",
+        "Nesterov momentum.",
+        "AdaGrad.",
+        "RMSProp.",
+        "Adam.",
+        "AdamW.",
+        "Newton and quasi-Newton methods.",
+        "Learning-rate schedules.",
+        "Warmup.",
+        "Gradient clipping.",
+        "Gradient accumulation.",
+        "Optimization diagnostics.",
+        "Convergence criteria.",
+        "Mean Squared Error.",
+        "Mean Absolute Error.",
+        "Huber loss.",
+        "Log loss.",
+        "Binary cross-entropy.",
+        "Categorical cross-entropy.",
+        "Hinge loss.",
+        "Focal loss.",
+        "Quantile loss.",
+        "Ranking losses.",
+        "Contrastive loss.",
+        "Triplet loss.",
+        "Reconstruction loss.",
+        "Divergence-based objectives.",
+        "Domain-specific losses."
+      ],
+      "home": "Curriculum home: Chapter 14."
+    },
+    {
+      "id": "K21",
+      "title": "Regularization and Hyperparameter Optimization",
+      "requirements": [
+        "L1 regularization.",
+        "L2 regularization.",
+        "Elastic Net.",
+        "Weight decay.",
+        "Early stopping.",
+        "Dropout.",
+        "Data augmentation.",
+        "Label smoothing.",
+        "Noise injection.",
+        "Model pruning.",
+        "Capacity control.",
+        "Hyperparameter search spaces.",
+        "Grid search.",
+        "Random search.",
+        "Bayesian optimization.",
+        "Successive halving.",
+        "Hyperband.",
+        "Population-based training.",
+        "Multi-fidelity optimization.",
+        "Automated Machine Learning.",
+        "Neural Architecture Search.",
+        "Resource-aware optimization.",
+        "Reproducible experiment tracking.",
+        "Validation overfitting."
+      ],
+      "home": "Curriculum home: Chapter 14 and §27.5."
+    },
+    {
+      "id": "K22",
+      "title": "Model Evaluation, Selection, and Comparison",
+      "requirements": [
+        "Classification metrics.",
+        "Regression metrics.",
+        "Ranking metrics.",
+        "Clustering metrics.",
+        "Forecasting metrics.",
+        "Anomaly detection metrics.",
+        "Generative model metrics.",
+        "Confusion matrices.",
+        "ROC curves.",
+        "Precision–Recall curves.",
+        "Accuracy.",
+        "Balanced accuracy.",
+        "Precision.",
+        "Recall.",
+        "Specificity.",
+        "F-scores.",
+        "ROC-AUC.",
+        "PR-AUC.",
+        "MCC.",
+        "Cohen's kappa.",
+        "Log loss.",
+        "Brier score.",
+        "MAE.",
+        "MSE.",
+        "RMSE.",
+        "R².",
+        "Adjusted R².",
+        "Percentage-error metrics.",
+        "Probability calibration.",
+        "Threshold optimization.",
+        "Learning curves.",
+        "Validation curves.",
+        "Residual analysis.",
+        "Error analysis.",
+        "Slice-based evaluation.",
+        "Subgroup evaluation.",
+        "Confidence intervals.",
+        "Statistical model comparison.",
+        "Offline evaluation.",
+        "Online evaluation.",
+        "A/B testing.",
+        "Shadow evaluation.",
+        "Business impact.",
+        "Robustness testing.",
+        "Stress testing.",
+        "Out-of-distribution evaluation.",
+        "Fairness evaluation.",
+        "Uncertainty estimation."
+      ],
+      "home": "Curriculum home: Chapter 15 and §34.1."
+    },
+    {
+      "id": "K23",
+      "title": "Uncertainty Quantification and Probabilistic Machine Learning",
+      "requirements": [
+        "Aleatoric uncertainty.",
+        "Epistemic uncertainty.",
+        "Predictive distributions.",
+        "Bayesian inference.",
+        "Bayesian regression.",
+        "Gaussian Processes.",
+        "Probabilistic graphical models.",
+        "Hidden Markov Models.",
+        "Conditional Random Fields.",
+        "Monte Carlo methods.",
+        "Variational inference.",
+        "Bayesian neural networks.",
+        "Deep ensembles.",
+        "Prediction intervals.",
+        "Credible intervals.",
+        "Conformal prediction.",
+        "Uncertainty calibration.",
+        "Selective prediction.",
+        "Abstention and rejection options.",
+        "Decision-making under uncertainty."
+      ],
+      "home": "Curriculum home: Chapter 34 and §3.4."
+    },
+    {
+      "id": "K24",
+      "title": "Explainable and Interpretable Machine Learning",
+      "requirements": [
+        "Intrinsic interpretability.",
+        "Post-hoc explainability.",
+        "Global explanations.",
+        "Local explanations.",
+        "Model-specific methods.",
+        "Model-agnostic methods.",
+        "Feature importance.",
+        "Permutation importance.",
+        "Partial dependence.",
+        "Individual conditional expectation.",
+        "Accumulated local effects.",
+        "SHAP.",
+        "LIME.",
+        "Counterfactual explanations.",
+        "Saliency maps.",
+        "Integrated gradients.",
+        "Grad-CAM.",
+        "Concept-based explanations.",
+        "Mechanistic interpretability.",
+        "Explanation reliability.",
+        "Explanation limitations.",
+        "Correlation versus causation in explanations."
+      ],
+      "home": "Curriculum home: Chapter 16."
+    },
+    {
+      "id": "K25",
+      "title": "Responsible, Trustworthy, and Secure AI",
+      "requirements": [
+        "Ethical Machine Learning.",
+        "Fairness.",
+        "Discrimination.",
+        "Sources of bias.",
+        "Dataset bias.",
+        "Fairness metrics.",
+        "Fairness mitigation.",
+        "Transparency.",
+        "Accountability.",
+        "Human oversight.",
+        "Data privacy.",
+        "Anonymization.",
+        "Pseudonymization.",
+        "Differential privacy.",
+        "Federated learning privacy considerations.",
+        "Secure ML pipelines.",
+        "Adversarial examples.",
+        "Data poisoning.",
+        "Model extraction.",
+        "Model inversion.",
+        "Membership inference.",
+        "Model supply-chain security.",
+        "Prompt injection.",
+        "Data exfiltration.",
+        "AI safety.",
+        "Risk management.",
+        "Model governance.",
+        "Model cards.",
+        "Dataset documentation.",
+        "Auditing.",
+        "Regulatory awareness.",
+        "Environmental sustainability.",
+        "Computational sustainability."
+      ],
+      "home": "Curriculum home: Chapter 17."
+    },
+    {
+      "id": "K26",
+      "title": "Deep Learning",
+      "requirements": [
+        "Artificial neurons.",
+        "Perceptrons.",
+        "Multilayer perceptrons.",
+        "Feedforward networks.",
+        "Activation functions.",
+        "Forward propagation.",
+        "Backpropagation.",
+        "Computational graphs.",
+        "Automatic differentiation.",
+        "Weight initialization.",
+        "Vanishing gradients.",
+        "Exploding gradients.",
+        "Normalization layers.",
+        "Residual connections.",
+        "Dropout.",
+        "Deep network optimization.",
+        "Tensors.",
+        "Dataset abstractions.",
+        "Data loaders.",
+        "Custom training loops.",
+        "Loss computation.",
+        "Optimizers.",
+        "GPU acceleration.",
+        "Mixed-precision training.",
+        "Gradient accumulation.",
+        "Checkpointing.",
+        "Neural network debugging.",
+        "Experiment reproducibility.",
+        "Distributed training.",
+        "Convolutional Neural Networks.",
+        "Recurrent Neural Networks.",
+        "LSTM.",
+        "GRU.",
+        "Encoder–decoder networks.",
+        "Sequence-to-sequence models.",
+        "Attention mechanisms.",
+        "Transformers.",
+        "Autoencoders.",
+        "Variational Autoencoders.",
+        "Graph Neural Networks.",
+        "Vision Transformers.",
+        "State-space models.",
+        "Mixture-of-Experts architectures.",
+        "Neural architectures for tabular data.",
+        "Transfer learning.",
+        "Fine-tuning.",
+        "Representation learning.",
+        "Self-supervised pretraining.",
+        "Knowledge distillation.",
+        "Quantization-aware training.",
+        "Neural network compression.",
+        "Efficient architectures.",
+        "Scaling laws.",
+        "Multimodal learning."
+      ],
+      "home": "Curriculum home: Chapter 18."
+    },
+    {
+      "id": "K27",
+      "title": "Time Series Analysis and Forecasting",
+      "requirements": [
+        "Time series fundamentals.",
+        "Trends.",
+        "Seasonality.",
+        "Stationarity.",
+        "Autocorrelation.",
+        "Partial autocorrelation.",
+        "Decomposition.",
+        "Smoothing.",
+        "Exponential smoothing.",
+        "Holt–Winters.",
+        "AR.",
+        "MA.",
+        "ARMA.",
+        "ARIMA.",
+        "SARIMA.",
+        "ARIMAX.",
+        "SARIMAX.",
+        "State-space models.",
+        "Kalman filters.",
+        "Vector autoregression.",
+        "Forecasting with classical Machine Learning.",
+        "Lag features.",
+        "Rolling statistics.",
+        "Deep forecasting models.",
+        "Temporal Convolutional Networks.",
+        "Recurrent forecasting.",
+        "Transformer-based forecasting.",
+        "Time series foundation models.",
+        "Probabilistic forecasting.",
+        "Prediction intervals.",
+        "Hierarchical forecasting.",
+        "Intermittent demand.",
+        "Multivariate forecasting.",
+        "Time series classification.",
+        "Time series anomaly detection.",
+        "Backtesting.",
+        "Forecasting evaluation.",
+        "Temporal data leakage."
+      ],
+      "home": "Curriculum home: Chapter 19."
+    },
+    {
+      "id": "K28",
+      "title": "Natural Language Processing",
+      "requirements": [
+        "Text representation.",
+        "Unicode.",
+        "Text normalization.",
+        "Tokenization.",
+        "Stemming.",
+        "Lemmatization.",
+        "Stop-word handling.",
+        "Bag-of-words.",
+        "N-grams.",
+        "TF-IDF.",
+        "Classical language models.",
+        "Word2Vec.",
+        "GloVe.",
+        "FastText.",
+        "Contextual embeddings.",
+        "Sequence models.",
+        "Attention.",
+        "Transformer architectures.",
+        "Encoder-only models.",
+        "Decoder-only models.",
+        "Encoder–decoder models.",
+        "Language modeling.",
+        "Text classification.",
+        "Sentiment analysis.",
+        "Named entity recognition.",
+        "Information extraction.",
+        "Question answering.",
+        "Machine translation.",
+        "Summarization.",
+        "Semantic search.",
+        "Information retrieval.",
+        "Text generation.",
+        "NLP evaluation.",
+        "Multilingual NLP."
+      ],
+      "home": "Curriculum home: Chapter 20."
+    },
+    {
+      "id": "K29",
+      "title": "Computer Vision",
+      "requirements": [
+        "Image representation.",
+        "Pixel values.",
+        "Color spaces.",
+        "Image transformations.",
+        "Image filtering.",
+        "Classical image features.",
+        "Image preprocessing.",
+        "Image augmentation.",
+        "Convolution.",
+        "CNN architectures.",
+        "Transfer learning.",
+        "Image classification.",
+        "Object detection.",
+        "Object localization.",
+        "Semantic segmentation.",
+        "Instance segmentation.",
+        "Panoptic segmentation.",
+        "Pose estimation.",
+        "Object tracking.",
+        "Optical flow.",
+        "OCR.",
+        "Vision Transformers.",
+        "Image embeddings.",
+        "Visual similarity search.",
+        "Video understanding.",
+        "3D vision.",
+        "Point clouds.",
+        "Vision-language models.",
+        "Computer Vision evaluation.",
+        "Edge deployment.",
+        "Inference optimization."
+      ],
+      "home": "Curriculum home: Chapter 21."
+    },
+    {
+      "id": "K30",
+      "title": "Audio and Speech Machine Learning",
+      "requirements": [
+        "Audio representation.",
+        "Sampling.",
+        "Frequency.",
+        "Fourier transforms.",
+        "Spectrograms.",
+        "Mel spectrograms.",
+        "Audio preprocessing.",
+        "Audio feature extraction.",
+        "Audio augmentation.",
+        "Audio classification.",
+        "Speech recognition.",
+        "Text-to-speech.",
+        "Speaker recognition.",
+        "Audio embeddings.",
+        "Audio generation.",
+        "Audio-language models.",
+        "Audio evaluation."
+      ],
+      "home": "Curriculum home: Chapter 37 and §33.4."
+    },
+    {
+      "id": "K31",
+      "title": "Recommender Systems, Search, and Ranking",
+      "requirements": [
+        "Content-based filtering.",
+        "Collaborative filtering.",
+        "User-based methods.",
+        "Item-based methods.",
+        "Matrix factorization.",
+        "Explicit feedback.",
+        "Implicit feedback.",
+        "Hybrid systems.",
+        "Cold-start problems.",
+        "Candidate generation.",
+        "Retrieval.",
+        "Ranking.",
+        "Re-ranking.",
+        "Learning to rank.",
+        "Pointwise approaches.",
+        "Pairwise approaches.",
+        "Listwise approaches.",
+        "Two-tower models.",
+        "Embeddings.",
+        "Approximate Nearest Neighbor search.",
+        "Vector indexes.",
+        "Vector databases.",
+        "Session-based recommendations.",
+        "Sequential recommendations.",
+        "Context-aware recommendations.",
+        "Recommendation diversity.",
+        "Novelty.",
+        "Serendipity.",
+        "Feedback loops.",
+        "Exposure bias.",
+        "Offline evaluation.",
+        "Online evaluation.",
+        "Industrial recommendation architectures."
+      ],
+      "home": "Curriculum home: Chapters 22 and 36."
+    },
+    {
+      "id": "K32",
+      "title": "Reinforcement Learning",
+      "requirements": [
+        "Agents.",
+        "Environments.",
+        "States.",
+        "Observations.",
+        "Actions.",
+        "Rewards.",
+        "Returns.",
+        "Policies.",
+        "Value functions.",
+        "Q-functions.",
+        "Exploration and exploitation.",
+        "Multi-armed bandits.",
+        "Contextual bandits.",
+        "Markov Decision Processes.",
+        "Partially Observable Markov Decision Processes.",
+        "Bellman equations.",
+        "Dynamic programming.",
+        "Policy iteration.",
+        "Value iteration.",
+        "Monte Carlo methods.",
+        "Temporal-difference learning.",
+        "SARSA.",
+        "Q-Learning.",
+        "Deep Q-Networks.",
+        "Policy gradients.",
+        "REINFORCE.",
+        "Actor–Critic methods.",
+        "PPO.",
+        "SAC.",
+        "TD3.",
+        "Model-based reinforcement learning.",
+        "Model-free reinforcement learning.",
+        "Planning and search.",
+        "Monte Carlo Tree Search.",
+        "World models.",
+        "Offline reinforcement learning.",
+        "Off-policy evaluation.",
+        "Imitation learning.",
+        "Inverse reinforcement learning.",
+        "Multi-agent reinforcement learning.",
+        "Reward modeling.",
+        "Safe reinforcement learning.",
+        "Sim-to-real transfer.",
+        "Evaluation.",
+        "Reproducibility."
+      ],
+      "home": "Curriculum home: Chapter 24."
+    },
+    {
+      "id": "K33",
+      "title": "Generative AI and Foundation Models",
+      "requirements": [
+        "Generative versus discriminative modeling.",
+        "Autoregressive models.",
+        "Variational Autoencoders.",
+        "Generative Adversarial Networks.",
+        "Normalizing flows.",
+        "Diffusion models.",
+        "Score-based generative models.",
+        "Energy-based models.",
+        "Flow matching.",
+        "Conditional generation.",
+        "Tokenizers.",
+        "Vocabularies.",
+        "Token embeddings.",
+        "Positional representations.",
+        "Self-attention.",
+        "Multi-head attention.",
+        "Causal masking.",
+        "Transformer blocks.",
+        "Language model architectures.",
+        "Pretraining objectives.",
+        "Training data preparation.",
+        "Scaling laws.",
+        "Instruction tuning.",
+        "Supervised fine-tuning.",
+        "Preference optimization.",
+        "Reinforcement Learning from Human Feedback.",
+        "Reinforcement Learning from AI Feedback.",
+        "Direct Preference Optimization.",
+        "Reasoning-oriented training approaches.",
+        "Decoding strategies.",
+        "Temperature.",
+        "Top-k sampling.",
+        "Top-p sampling.",
+        "Context windows.",
+        "KV caching.",
+        "Efficient attention.",
+        "Inference-time computation.",
+        "Prompting.",
+        "In-context learning.",
+        "Full fine-tuning.",
+        "Parameter-efficient fine-tuning.",
+        "Adapters.",
+        "LoRA.",
+        "QLoRA.",
+        "Distillation.",
+        "Quantization.",
+        "Model selection.",
+        "Fine-tuning evaluation.",
+        "Document ingestion.",
+        "Document parsing.",
+        "Chunking.",
+        "Metadata.",
+        "Embedding models.",
+        "Vector search.",
+        "Sparse retrieval.",
+        "Dense retrieval.",
+        "Hybrid retrieval.",
+        "Re-ranking.",
+        "Context construction.",
+        "Query transformation.",
+        "Retrieval evaluation.",
+        "Grounded generation.",
+        "Citation verification.",
+        "Advanced retrieval architectures.",
+        "RAG failure modes.",
+        "Tool calling.",
+        "Structured outputs.",
+        "Planning and execution.",
+        "Workflow-based systems.",
+        "Agentic architectures.",
+        "Memory management.",
+        "Context management.",
+        "External tool integration.",
+        "Model Context Protocol and related integration approaches.",
+        "Human-in-the-loop workflows.",
+        "Multi-agent systems.",
+        "Agent evaluation.",
+        "Reliability.",
+        "Observability.",
+        "Permission boundaries.",
+        "Sandboxing.",
+        "Prompt injection defense.",
+        "Vision-language models.",
+        "Audio-language models.",
+        "Image generation.",
+        "Audio generation.",
+        "Video generation.",
+        "Multimodal embeddings.",
+        "Cross-modal retrieval.",
+        "Multimodal evaluation.",
+        "Model serving.",
+        "Prompt versioning.",
+        "Evaluation datasets.",
+        "Automated evaluation.",
+        "Human evaluation.",
+        "LLM-as-a-judge limitations.",
+        "Hallucination detection and mitigation.",
+        "Groundedness.",
+        "Safety evaluation.",
+        "Red teaming.",
+        "Monitoring.",
+        "Cost optimization.",
+        "Latency optimization.",
+        "Caching.",
+        "Batching.",
+        "Model routing.",
+        "LLMOps."
+      ],
+      "home": "Curriculum home: Chapter 23 and §§18.5, 36.3."
+    },
+    {
+      "id": "K34",
+      "title": "Additional Specialized Machine Learning Domains",
+      "requirements": [
+        "Bayesian Machine Learning.",
+        "Probabilistic Machine Learning.",
+        "Graph Machine Learning.",
+        "Geospatial Machine Learning.",
+        "Spatial statistics.",
+        "Survival analysis.",
+        "Causal Machine Learning.",
+        "Uplift modeling.",
+        "Scientific Machine Learning.",
+        "Physics-informed neural networks.",
+        "Optimization and decision-making systems.",
+        "Learning under uncertainty.",
+        "Edge AI.",
+        "Embedded Machine Learning.",
+        "TinyML.",
+        "Robotics.",
+        "Autonomous systems.",
+        "Industrial IoT.",
+        "Predictive maintenance.",
+        "Fraud detection.",
+        "High-dimensional learning.",
+        "Sparse learning.",
+        "Rare-event modeling.",
+        "Human-in-the-loop learning.",
+        "Neuro-symbolic AI.",
+        "Automated Machine Learning.",
+        "Emerging research areas."
+      ],
+      "home": "Curriculum home: Chapters 35 and 38 and §§18.7, 24.6, 27.7, 31.4."
+    },
+    {
+      "id": "K35",
+      "title": "Machine Learning System Design",
+      "requirements": [
+        "Requirements gathering.",
+        "Problem decomposition.",
+        "System boundaries.",
+        "Functional requirements.",
+        "Non-functional requirements.",
+        "Scalability.",
+        "Reliability.",
+        "Availability.",
+        "Latency.",
+        "Throughput.",
+        "Cost.",
+        "Security.",
+        "Maintainability.",
+        "Data architecture.",
+        "Training architecture.",
+        "Inference architecture.",
+        "Feature pipelines.",
+        "Feature stores.",
+        "Model registries.",
+        "Batch inference.",
+        "Online inference.",
+        "Streaming inference.",
+        "Edge inference.",
+        "Distributed systems.",
+        "Event-driven architectures.",
+        "Feedback loops.",
+        "Training-serving skew.",
+        "Data consistency.",
+        "Fault tolerance.",
+        "Caching.",
+        "Queues.",
+        "Backpressure.",
+        "Service-level objectives.",
+        "Capacity planning.",
+        "Disaster recovery.",
+        "Multi-model systems.",
+        "Build-versus-buy decisions."
+      ],
+      "home": "Curriculum home: Chapter 25."
+    },
+    {
+      "id": "K36",
+      "title": "Machine Learning Engineering and Software Engineering",
+      "requirements": [
+        "Production-quality Python.",
+        "Project organization.",
+        "Modular architecture.",
+        "Clean code.",
+        "Configuration management.",
+        "Dependency management.",
+        "Appropriate design patterns.",
+        "API design.",
+        "Data validation.",
+        "Error handling.",
+        "Logging.",
+        "Unit testing.",
+        "Integration testing.",
+        "End-to-end testing.",
+        "Model-specific testing.",
+        "Data pipeline testing.",
+        "Reproducibility.",
+        "Experiment management.",
+        "Code reviews.",
+        "Documentation.",
+        "Performance profiling.",
+        "Memory optimization.",
+        "Hardware-aware optimization.",
+        "Technical debt.",
+        "Software supply-chain security.",
+        "Maintainable training and inference code."
+      ],
+      "home": "Curriculum home: §26.2 and Chapter 27."
+    },
+    {
+      "id": "K37",
+      "title": "MLOps and Production Machine Learning",
+      "requirements": [
+        "MLOps principles.",
+        "Machine Learning lifecycle management.",
+        "Experiment tracking.",
+        "Data versioning.",
+        "Model versioning.",
+        "Artifact management.",
+        "Model registries.",
+        "Reproducible training.",
+        "Pipeline orchestration.",
+        "Workflow scheduling.",
+        "Automated validation.",
+        "Continuous Integration.",
+        "Continuous Delivery.",
+        "Continuous Deployment.",
+        "Continuous Training.",
+        "Infrastructure as Code.",
+        "Containers.",
+        "Docker.",
+        "Kubernetes fundamentals.",
+        "Cloud infrastructure.",
+        "Managed Machine Learning platforms.",
+        "Secrets management.",
+        "Environment management.",
+        "Model promotion.",
+        "Governance.",
+        "Audit trails.",
+        "Rollback strategies.",
+        "Disaster recovery.",
+        "Operational ownership.",
+        "MLflow.",
+        "DVC.",
+        "Airflow.",
+        "Dagster.",
+        "Kubeflow.",
+        "Prefect.",
+        "Relevant cloud platforms."
+      ],
+      "home": "Curriculum home: Chapter 26."
+    },
+    {
+      "id": "K38",
+      "title": "Model Deployment and Serving",
+      "requirements": [
+        "Model serialization.",
+        "Safe model loading.",
+        "Model packaging.",
+        "REST APIs.",
+        "gRPC APIs.",
+        "FastAPI and appropriate serving tools.",
+        "Batch serving.",
+        "Real-time serving.",
+        "Streaming serving.",
+        "Serverless inference.",
+        "Edge deployment.",
+        "ONNX.",
+        "Model runtime environments.",
+        "Dynamic batching.",
+        "GPU serving.",
+        "Hardware acceleration.",
+        "Model quantization.",
+        "Knowledge distillation.",
+        "Pruning.",
+        "Model compilation.",
+        "Autoscaling.",
+        "Load balancing.",
+        "Request validation.",
+        "Authentication.",
+        "Authorization.",
+        "Rate limiting.",
+        "Health checks.",
+        "Timeouts.",
+        "Retries.",
+        "Canary deployments.",
+        "Blue-green deployments.",
+        "Shadow deployments.",
+        "Champion–challenger approaches.",
+        "Rollback.",
+        "Graceful degradation."
+      ],
+      "home": "Curriculum home: Chapter 27."
+    },
+    {
+      "id": "K39",
+      "title": "Monitoring, Maintenance, and Model Reliability",
+      "requirements": [
+        "Data drift.",
+        "Covariate shift.",
+        "Concept drift.",
+        "Label shift.",
+        "Prediction drift.",
+        "Performance degradation.",
+        "Data quality monitoring.",
+        "Feature monitoring.",
+        "Model performance monitoring.",
+        "Calibration monitoring.",
+        "Infrastructure monitoring.",
+        "Latency monitoring.",
+        "Throughput monitoring.",
+        "Cost monitoring.",
+        "Fairness monitoring.",
+        "Delayed ground truth.",
+        "Data distribution comparisons.",
+        "Drift detection methods.",
+        "Alerting.",
+        "Incident response.",
+        "Root-cause analysis.",
+        "Retraining strategies.",
+        "Continual evaluation.",
+        "Feedback loops.",
+        "Model degradation.",
+        "Model retirement.",
+        "Operational dashboards.",
+        "Observability.",
+        "Reliability engineering."
+      ],
+      "home": "Curriculum home: Chapter 28."
+    },
+    {
+      "id": "K40",
+      "title": "Distributed and Scalable Machine Learning",
+      "requirements": [
+        "Large-scale data processing.",
+        "Distributed storage.",
+        "Data partitioning.",
+        "Distributed feature engineering.",
+        "Spark and relevant distributed computing frameworks.",
+        "Out-of-core learning.",
+        "Incremental training.",
+        "Distributed training.",
+        "Data parallelism.",
+        "Model parallelism.",
+        "Tensor parallelism.",
+        "Pipeline parallelism.",
+        "Expert parallelism.",
+        "Collective communication.",
+        "Gradient synchronization.",
+        "Fully sharded data parallelism.",
+        "ZeRO-style optimization.",
+        "Distributed checkpointing.",
+        "Mixed precision.",
+        "Memory optimization.",
+        "Efficient inference.",
+        "Distributed serving.",
+        "Workload scheduling.",
+        "Fault tolerance.",
+        "Compute cost optimization.",
+        "Hardware utilization.",
+        "Performance benchmarking."
+      ],
+      "home": "Curriculum home: Chapter 29."
+    },
+    {
+      "id": "K41",
+      "title": "Research Skills and Advanced Professional Development",
+      "requirements": [
+        "Reading academic research papers.",
+        "Understanding mathematical notation.",
+        "Literature reviews.",
+        "Evaluating research claims.",
+        "Reproducing experiments.",
+        "Implementing published algorithms.",
+        "Experimental design.",
+        "Ablation studies.",
+        "Baseline selection.",
+        "Benchmark selection.",
+        "Benchmark contamination.",
+        "Statistical significance.",
+        "Reproducibility.",
+        "Research documentation.",
+        "Technical report writing.",
+        "Communicating findings.",
+        "Identifying limitations.",
+        "Research ethics.",
+        "Understanding emerging Machine Learning methods.",
+        "Continuous professional learning."
+      ],
+      "home": "Curriculum home: Chapter 38 and §31.5."
+    }
+  ]
+}

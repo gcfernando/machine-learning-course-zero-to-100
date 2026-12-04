@@ -1,0 +1,11 @@
+{
+  "environment": "Fresh Python 3.12.10 venv with standard library only",
+  "first_run": "passed: 4 of 5",
+  "first_fitted_rule": "passed: scores 2/3/2, threshold 4, evaluation 2 of 3",
+  "recovery": {
+    "failed_command": "python examples/helloo.py",
+    "failed_exit": 2,
+    "corrected_command": "python examples/hello.py",
+    "corrected_output": "I can run Python"
+  }
+}

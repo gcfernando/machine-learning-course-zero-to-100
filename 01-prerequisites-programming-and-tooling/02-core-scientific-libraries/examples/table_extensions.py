@@ -1,0 +1,16 @@
+import pandas as pd
+import polars as pl
+raw = pd.DataFrame({"van": [" a ", "B", "a"], "day": ["2026-01-01", "2026-01-01", "2026-01-02"], "count": [2, None, 4]})
+raw["van"] = raw["van"].str.strip().str.upper()
+raw["day"] = pd.to_datetime(raw["day"], format="%Y-%m-%d")
+raw["missing"] = raw["count"].isna()
+raw["count"] = raw["count"].fillna(0)
+print(raw.groupby("van", sort=True)["count"].sum().to_dict())
+lookup = pd.DataFrame({"van": ["A", "B"], "zone": ["north", "south"]})
+joined = raw.merge(lookup, on="van", how="left", validate="many_to_one", indicator=True)
+print(joined["_merge"].astype(str).tolist())
+wide = raw.pivot(index="van", columns="day", values="count")
+print(wide.shape, wide.melt(ignore_index=False).shape)
+lazy = pl.DataFrame({"van": ["A", "B", "A"], "count": [2, 0, 4]}).lazy()
+result = lazy.group_by("van").agg(pl.col("count").sum()).sort("van").collect()
+print(result.to_dict(as_series=False))

@@ -1,0 +1,2913 @@
+{
+  "status": "passed",
+  "method": "Actual Chromium keyboard-activated anchor navigation through an in-memory Python-Markdown reader on a loopback-only ephemeral HTTP server.",
+  "limits": "Custom reader, viewport/font/layout/image/body-contrast and actual link checks; no hosted-renderer, human beginner, screen-reader or complete accessibility-conformance claim.",
+  "cases": [
+    {
+      "width": 390,
+      "theme": "light",
+      "transitions": [
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Jump to practical quiz",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "quiz-32-1-1"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "🔍 Open full-size figure",
+          "target": [
+            "32-getting-started-from-zero/figures/32-1-1.png",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Fresh retry",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "↩ Back to lesson 32.1.1 · Open and save a course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — Course start",
+          "target": [
+            "README.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.1.1 Open and save a course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.1.1 Compare numbers with meaningful units →",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.2.1 Verify the interpreter and run a script",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.1.1 Compare numbers with meaningful units →",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.1 Predict with a threshold rule →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 33.1.1 Compare numbers with meaningful units",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.1 Predict with a threshold rule →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.2 Learn a rule from examples →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.3.1 Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.2 Learn a rule from examples →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.4.1 Choose a starting lesson →",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.3.2 Learn a rule from examples",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.4.1 Choose a starting lesson →",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.2.1 Read a graph and evaluate a function →",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.4.1 Choose a starting lesson",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.2.1 Read a graph and evaluate a function →",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Resume Phase 2 · Beginner route",
+          "target": [
+            "docs/beginner-route.md",
+            "phase-2-read-a-table-formula-and-program"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "33.2 Use a rule with a changing input",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+            "use-a-rule-with-a-changing-input"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Return to beginner lesson — 33.2.1 Read a graph and evaluate a function",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Resume Phase 2 · Beginner route",
+          "target": [
+            "docs/beginner-route.md",
+            "phase-2-read-a-table-formula-and-program"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Start Phase 2 — 33.2.1 Read a graph and evaluate a function",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        }
+      ],
+      "pages": [
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Lesson 1 saves print(\"I can run Python\") in the editor. Lesson 2 runs the saved file and displays I can run Python in the terminal.",
+              "source": "docs/figures/first-run.png",
+              "naturalWidth": 1080,
+              "naturalHeight": 441,
+              "renderedWidth": 349.96875,
+              "renderedHeight": 142.90625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "e49e84de5748ccbf39e63548c5e599b83bb93d7ea8afff06ba0c2b6ebffb0ada"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Save examples/hello.py with the .py extension. Its saved instruction prints I can run Python after setup.",
+              "source": "../figures/32-1-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 870,
+              "renderedWidth": 350,
+              "renderedHeight": 362.5
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "40f6c9b7e703efdee25072526c83cc0d66f39db1dc607178b86e0f01ca270c64"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "9389f04ca905dc704eed2e85462cd8424a5927e2e31506384104643744d90d54"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The environment interpreter runs examples/hello.py and prints I can run Python. A misspelled helloo.py path fails and must be corrected.",
+              "source": "../figures/32-2-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 860,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 358.328125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "9a177b32e78de00032490768b44c4a81a19decf1dd2ef7d019a985a07ce3d2f8"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Order A takes two minutes and B takes four minutes.",
+              "source": "minutes.png",
+              "naturalWidth": 840,
+              "naturalHeight": 652,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 271.65625
+            },
+            {
+              "loaded": true,
+              "alt": "Three orders finished on time and one was late. The two bars show counts from zero.",
+              "source": "share.png",
+              "naturalWidth": 840,
+              "naturalHeight": 602,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 250.828125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/01-arithmetic/01-compare-units.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "10d36b504d227225a15383db8bca5e93844bad24614ef5a25803b67c6393fe12"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "For the worked order with 4 items and cutoff 3, the decision sets prediction to Yes and prints Yes.",
+              "source": "../figures/32-3-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 810,
+              "renderedWidth": 350,
+              "renderedHeight": 337.5
+            },
+            {
+              "loaded": true,
+              "alt": "Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.",
+              "source": "../figures/orders.png",
+              "naturalWidth": 1360,
+              "naturalHeight": 928,
+              "renderedWidth": 349.96875,
+              "renderedHeight": 238.8125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "acdd74ee9781aa56ee1bea2b43f9671aa013239012349c1e74b210c01c7b18ea"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Thresholds 3, 4 and 5 give 2, 3 and 2 correct training guesses out of 4.",
+              "source": "../figures/training.png",
+              "naturalWidth": 840,
+              "naturalHeight": 716,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 298.328125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "cbf1445ac912fce610a08dd11516f74642b236a4604310789a114db6b9dacb33"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Box A took three minutes. Box B took five minutes. Each square represents one minute.",
+              "source": "boxes.png",
+              "naturalWidth": 840,
+              "naturalHeight": 642,
+              "renderedWidth": 350,
+              "renderedHeight": 267.5
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "dd7352d4f0c6d28ffdf0e52aec6596c5cf765187330dfdfaf89f21149a7a0654"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The packing-rule graph has points (0,3), (1,5), (2,7) and (3,9), with parcel count horizontally and minutes vertically.",
+              "source": "packing-rule.png",
+              "naturalWidth": 840,
+              "naturalHeight": 852,
+              "renderedWidth": 350,
+              "renderedHeight": 355
+            },
+            {
+              "loaded": true,
+              "alt": "On the linear axis 1 and 10 lie close together compared with 100. On the log axis 1, 10 and 100 are equally spaced.",
+              "source": "scales.png",
+              "naturalWidth": 1017,
+              "naturalHeight": 702,
+              "renderedWidth": 349.96875,
+              "renderedHeight": 241.578125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "8daa223f4c777728b6f305b67ddc0f5e8c0d99ded68314745ea277b0786aa117"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.",
+              "source": "../32-getting-started-from-zero/figures/files.png",
+              "naturalWidth": 1280,
+              "naturalHeight": 960,
+              "renderedWidth": 350,
+              "renderedHeight": 262.5
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/beginner-route.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "0975d0a30ab10bc4087021246b09ee3a4537e0edba5531e322db870781644aff"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Two parcels pass through the rule three plus two times input, producing seven minutes.",
+              "source": "rule-machine.png",
+              "naturalWidth": 840,
+              "naturalHeight": 634,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 264.15625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "0368ad1ced1ccc5949d93c020da4e339df794f5907238c400ef4e3d32e77cd9a"
+        }
+      ],
+      "primary_controls": [
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project",
+          "top": 314.40625,
+          "bottom": 388.1875,
+          "width": 279.796875,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/02-python-setup/01-verify-and-run.md#verify-the-interpreter-and-run-a-script",
+          "top": 211.21875,
+          "bottom": 258.609375,
+          "width": 299.859375,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "↩ Back to lesson 32.1.1 · Open and save a course project",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project",
+          "top": 268,
+          "bottom": 315.390625,
+          "width": 294.296875,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "Return to beginner lesson — 33.2.1 Read a graph and evaluate a function",
+          "href": "http://127.0.0.1:54295/33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function",
+          "top": 184.828125,
+          "bottom": 258.609375,
+          "width": 267.609375,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        }
+      ],
+      "opened_figure": {
+        "path": "32-getting-started-from-zero/figures/32-1-1.png",
+        "natural_width": 840,
+        "source_sha256": "b8f117a1e1a7f93f7dd68a63beb897c7aca7624beff530c06ebde72f08fe92d1"
+      },
+      "status": "passed"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "transitions": [
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Jump to practical quiz",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "quiz-32-1-1"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "🔍 Open full-size figure",
+          "target": [
+            "32-getting-started-from-zero/figures/32-1-1.png",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Fresh retry",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "↩ Back to lesson 32.1.1 · Open and save a course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — Course start",
+          "target": [
+            "README.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.1.1 Open and save a course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.1.1 Compare numbers with meaningful units →",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.2.1 Verify the interpreter and run a script",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.1.1 Compare numbers with meaningful units →",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.1 Predict with a threshold rule →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 33.1.1 Compare numbers with meaningful units",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.1 Predict with a threshold rule →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.2 Learn a rule from examples →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.3.1 Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.2 Learn a rule from examples →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.4.1 Choose a starting lesson →",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.3.2 Learn a rule from examples",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.4.1 Choose a starting lesson →",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.2.1 Read a graph and evaluate a function →",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.4.1 Choose a starting lesson",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.2.1 Read a graph and evaluate a function →",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Resume Phase 2 · Beginner route",
+          "target": [
+            "docs/beginner-route.md",
+            "phase-2-read-a-table-formula-and-program"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "33.2 Use a rule with a changing input",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+            "use-a-rule-with-a-changing-input"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Return to beginner lesson — 33.2.1 Read a graph and evaluate a function",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Resume Phase 2 · Beginner route",
+          "target": [
+            "docs/beginner-route.md",
+            "phase-2-read-a-table-formula-and-program"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Start Phase 2 — 33.2.1 Read a graph and evaluate a function",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        }
+      ],
+      "pages": [
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Lesson 1 saves print(\"I can run Python\") in the editor. Lesson 2 runs the saved file and displays I can run Python in the terminal.",
+              "source": "docs/figures/first-run.png",
+              "naturalWidth": 1080,
+              "naturalHeight": 441,
+              "renderedWidth": 349.96875,
+              "renderedHeight": 142.90625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "e49e84de5748ccbf39e63548c5e599b83bb93d7ea8afff06ba0c2b6ebffb0ada"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Save examples/hello.py with the .py extension. Its saved instruction prints I can run Python after setup.",
+              "source": "../figures/32-1-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 870,
+              "renderedWidth": 350,
+              "renderedHeight": 362.5
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "40f6c9b7e703efdee25072526c83cc0d66f39db1dc607178b86e0f01ca270c64"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "9389f04ca905dc704eed2e85462cd8424a5927e2e31506384104643744d90d54"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The environment interpreter runs examples/hello.py and prints I can run Python. A misspelled helloo.py path fails and must be corrected.",
+              "source": "../figures/32-2-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 860,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 358.328125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "9a177b32e78de00032490768b44c4a81a19decf1dd2ef7d019a985a07ce3d2f8"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Order A takes two minutes and B takes four minutes.",
+              "source": "minutes.png",
+              "naturalWidth": 840,
+              "naturalHeight": 652,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 271.65625
+            },
+            {
+              "loaded": true,
+              "alt": "Three orders finished on time and one was late. The two bars show counts from zero.",
+              "source": "share.png",
+              "naturalWidth": 840,
+              "naturalHeight": 602,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 250.828125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/01-arithmetic/01-compare-units.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "10d36b504d227225a15383db8bca5e93844bad24614ef5a25803b67c6393fe12"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "For the worked order with 4 items and cutoff 3, the decision sets prediction to Yes and prints Yes.",
+              "source": "../figures/32-3-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 810,
+              "renderedWidth": 350,
+              "renderedHeight": 337.5
+            },
+            {
+              "loaded": true,
+              "alt": "Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.",
+              "source": "../figures/orders.png",
+              "naturalWidth": 1360,
+              "naturalHeight": 928,
+              "renderedWidth": 349.96875,
+              "renderedHeight": 238.8125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "acdd74ee9781aa56ee1bea2b43f9671aa013239012349c1e74b210c01c7b18ea"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Thresholds 3, 4 and 5 give 2, 3 and 2 correct training guesses out of 4.",
+              "source": "../figures/training.png",
+              "naturalWidth": 840,
+              "naturalHeight": 716,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 298.328125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "cbf1445ac912fce610a08dd11516f74642b236a4604310789a114db6b9dacb33"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Box A took three minutes. Box B took five minutes. Each square represents one minute.",
+              "source": "boxes.png",
+              "naturalWidth": 840,
+              "naturalHeight": 642,
+              "renderedWidth": 350,
+              "renderedHeight": 267.5
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "dd7352d4f0c6d28ffdf0e52aec6596c5cf765187330dfdfaf89f21149a7a0654"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The packing-rule graph has points (0,3), (1,5), (2,7) and (3,9), with parcel count horizontally and minutes vertically.",
+              "source": "packing-rule.png",
+              "naturalWidth": 840,
+              "naturalHeight": 852,
+              "renderedWidth": 350,
+              "renderedHeight": 355
+            },
+            {
+              "loaded": true,
+              "alt": "On the linear axis 1 and 10 lie close together compared with 100. On the log axis 1, 10 and 100 are equally spaced.",
+              "source": "scales.png",
+              "naturalWidth": 1017,
+              "naturalHeight": 702,
+              "renderedWidth": 349.96875,
+              "renderedHeight": 241.578125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "8daa223f4c777728b6f305b67ddc0f5e8c0d99ded68314745ea277b0786aa117"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.",
+              "source": "../32-getting-started-from-zero/figures/files.png",
+              "naturalWidth": 1280,
+              "naturalHeight": 960,
+              "renderedWidth": 350,
+              "renderedHeight": 262.5
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/beginner-route.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "0975d0a30ab10bc4087021246b09ee3a4537e0edba5531e322db870781644aff"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Two parcels pass through the rule three plus two times input, producing seven minutes.",
+              "source": "rule-machine.png",
+              "naturalWidth": 840,
+              "naturalHeight": 634,
+              "renderedWidth": 349.984375,
+              "renderedHeight": 264.15625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "0368ad1ced1ccc5949d93c020da4e339df794f5907238c400ef4e3d32e77cd9a"
+        }
+      ],
+      "primary_controls": [
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project",
+          "top": 314.40625,
+          "bottom": 388.1875,
+          "width": 279.796875,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/02-python-setup/01-verify-and-run.md#verify-the-interpreter-and-run-a-script",
+          "top": 211.21875,
+          "bottom": 258.609375,
+          "width": 299.859375,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "↩ Back to lesson 32.1.1 · Open and save a course project",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project",
+          "top": 268,
+          "bottom": 315.390625,
+          "width": 294.296875,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "Return to beginner lesson — 33.2.1 Read a graph and evaluate a function",
+          "href": "http://127.0.0.1:54295/33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function",
+          "top": 184.828125,
+          "bottom": 258.609375,
+          "width": 267.609375,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        }
+      ],
+      "opened_figure": {
+        "path": "32-getting-started-from-zero/figures/32-1-1.png",
+        "natural_width": 840,
+        "source_sha256": "b8f117a1e1a7f93f7dd68a63beb897c7aca7624beff530c06ebde72f08fe92d1"
+      },
+      "status": "passed"
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "transitions": [
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Jump to practical quiz",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "quiz-32-1-1"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "🔍 Open full-size figure",
+          "target": [
+            "32-getting-started-from-zero/figures/32-1-1.png",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Fresh retry",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "↩ Back to lesson 32.1.1 · Open and save a course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — Course start",
+          "target": [
+            "README.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.1.1 Open and save a course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.1.1 Compare numbers with meaningful units →",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.2.1 Verify the interpreter and run a script",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.1.1 Compare numbers with meaningful units →",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.1 Predict with a threshold rule →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 33.1.1 Compare numbers with meaningful units",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.1 Predict with a threshold rule →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.2 Learn a rule from examples →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.3.1 Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.2 Learn a rule from examples →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.4.1 Choose a starting lesson →",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.3.2 Learn a rule from examples",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.4.1 Choose a starting lesson →",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.2.1 Read a graph and evaluate a function →",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.4.1 Choose a starting lesson",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.2.1 Read a graph and evaluate a function →",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Resume Phase 2 · Beginner route",
+          "target": [
+            "docs/beginner-route.md",
+            "phase-2-read-a-table-formula-and-program"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "33.2 Use a rule with a changing input",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+            "use-a-rule-with-a-changing-input"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Return to beginner lesson — 33.2.1 Read a graph and evaluate a function",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Resume Phase 2 · Beginner route",
+          "target": [
+            "docs/beginner-route.md",
+            "phase-2-read-a-table-formula-and-program"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Start Phase 2 — 33.2.1 Read a graph and evaluate a function",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        }
+      ],
+      "pages": [
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Lesson 1 saves print(\"I can run Python\") in the editor. Lesson 2 runs the saved file and displays I can run Python in the terminal.",
+              "source": "docs/figures/first-run.png",
+              "naturalWidth": 1080,
+              "naturalHeight": 441,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 251.328125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "e49e84de5748ccbf39e63548c5e599b83bb93d7ea8afff06ba0c2b6ebffb0ada"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Save examples/hello.py with the .py extension. Its saved instruction prints I can run Python after setup.",
+              "source": "../figures/32-1-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 870,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 637.46875
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "40f6c9b7e703efdee25072526c83cc0d66f39db1dc607178b86e0f01ca270c64"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "9389f04ca905dc704eed2e85462cd8424a5927e2e31506384104643744d90d54"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The environment interpreter runs examples/hello.py and prints I can run Python. A misspelled helloo.py path fails and must be corrected.",
+              "source": "../figures/32-2-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 860,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 630.140625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "9a177b32e78de00032490768b44c4a81a19decf1dd2ef7d019a985a07ce3d2f8"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Order A takes two minutes and B takes four minutes.",
+              "source": "minutes.png",
+              "naturalWidth": 840,
+              "naturalHeight": 652,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 477.734375
+            },
+            {
+              "loaded": true,
+              "alt": "Three orders finished on time and one was late. The two bars show counts from zero.",
+              "source": "share.png",
+              "naturalWidth": 840,
+              "naturalHeight": 602,
+              "renderedWidth": 615.46875,
+              "renderedHeight": 441.09375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/01-arithmetic/01-compare-units.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "10d36b504d227225a15383db8bca5e93844bad24614ef5a25803b67c6393fe12"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "For the worked order with 4 items and cutoff 3, the decision sets prediction to Yes and prints Yes.",
+              "source": "../figures/32-3-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 810,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 593.515625
+            },
+            {
+              "loaded": true,
+              "alt": "Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.",
+              "source": "../figures/orders.png",
+              "naturalWidth": 1360,
+              "naturalHeight": 928,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 419.984375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "acdd74ee9781aa56ee1bea2b43f9671aa013239012349c1e74b210c01c7b18ea"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Thresholds 3, 4 and 5 give 2, 3 and 2 correct training guesses out of 4.",
+              "source": "../figures/training.png",
+              "naturalWidth": 840,
+              "naturalHeight": 716,
+              "renderedWidth": 615.46875,
+              "renderedHeight": 524.625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "cbf1445ac912fce610a08dd11516f74642b236a4604310789a114db6b9dacb33"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Box A took three minutes. Box B took five minutes. Each square represents one minute.",
+              "source": "boxes.png",
+              "naturalWidth": 840,
+              "naturalHeight": 642,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 470.40625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "dd7352d4f0c6d28ffdf0e52aec6596c5cf765187330dfdfaf89f21149a7a0654"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The packing-rule graph has points (0,3), (1,5), (2,7) and (3,9), with parcel count horizontally and minutes vertically.",
+              "source": "packing-rule.png",
+              "naturalWidth": 840,
+              "naturalHeight": 852,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 624.28125
+            },
+            {
+              "loaded": true,
+              "alt": "On the linear axis 1 and 10 lie close together compared with 100. On the log axis 1, 10 and 100 are equally spaced.",
+              "source": "scales.png",
+              "naturalWidth": 1017,
+              "naturalHeight": 702,
+              "renderedWidth": 615.46875,
+              "renderedHeight": 424.84375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "8daa223f4c777728b6f305b67ddc0f5e8c0d99ded68314745ea277b0786aa117"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.",
+              "source": "../32-getting-started-from-zero/figures/files.png",
+              "naturalWidth": 1280,
+              "naturalHeight": 960,
+              "renderedWidth": 615.5,
+              "renderedHeight": 461.625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/beginner-route.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "0975d0a30ab10bc4087021246b09ee3a4537e0edba5531e322db870781644aff"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Two parcels pass through the rule three plus two times input, producing seven minutes.",
+              "source": "rule-machine.png",
+              "naturalWidth": 840,
+              "naturalHeight": 634,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 464.546875
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "0368ad1ced1ccc5949d93c020da4e339df794f5907238c400ef4e3d32e77cd9a"
+        }
+      ],
+      "primary_controls": [
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project",
+          "top": 250.40625,
+          "bottom": 297.796875,
+          "width": 557.96875,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/02-python-setup/01-verify-and-run.md#verify-the-interpreter-and-run-a-script",
+          "top": 141.21875,
+          "bottom": 188.609375,
+          "width": 578.4375,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "↩ Back to lesson 32.1.1 · Open and save a course project",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project",
+          "top": 238,
+          "bottom": 285.390625,
+          "width": 529.546875,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "Return to beginner lesson — 33.2.1 Read a graph and evaluate a function",
+          "href": "http://127.0.0.1:54295/33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function",
+          "top": 141.21875,
+          "bottom": 188.609375,
+          "width": 562.515625,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        }
+      ],
+      "opened_figure": {
+        "path": "32-getting-started-from-zero/figures/32-1-1.png",
+        "natural_width": 840,
+        "source_sha256": "b8f117a1e1a7f93f7dd68a63beb897c7aca7624beff530c06ebde72f08fe92d1"
+      },
+      "status": "passed"
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "transitions": [
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Jump to practical quiz",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "quiz-32-1-1"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "🔍 Open full-size figure",
+          "target": [
+            "32-getting-started-from-zero/figures/32-1-1.png",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Fresh retry",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "↩ Back to lesson 32.1.1 · Open and save a course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — Course start",
+          "target": [
+            "README.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.1.1 Open and save a course project",
+          "target": [
+            "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+            "open-and-save-a-course-project"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.1.1 Compare numbers with meaningful units →",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.2.1 Verify the interpreter and run a script",
+          "target": [
+            "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+            "verify-the-interpreter-and-run-a-script"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.1.1 Compare numbers with meaningful units →",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.1 Predict with a threshold rule →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 33.1.1 Compare numbers with meaningful units",
+          "target": [
+            "33-math-bridge/01-arithmetic/01-compare-units.md",
+            "compare-numbers-with-meaningful-units"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.1 Predict with a threshold rule →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.2 Learn a rule from examples →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.3.1 Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.3.2 Learn a rule from examples →",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.4.1 Choose a starting lesson →",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.3.2 Learn a rule from examples",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+            "learn-a-rule-from-examples"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 32.4.1 Choose a starting lesson →",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.2.1 Read a graph and evaluate a function →",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous — 32.4.1 Choose a starting lesson",
+          "target": [
+            "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+            "choose-a-starting-lesson"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next — 33.2.1 Read a graph and evaluate a function →",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Resume Phase 2 · Beginner route",
+          "target": [
+            "docs/beginner-route.md",
+            "phase-2-read-a-table-formula-and-program"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "33.2 Use a rule with a changing input",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+            "use-a-rule-with-a-changing-input"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Return to beginner lesson — 33.2.1 Read a graph and evaluate a function",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Resume Phase 2 · Beginner route",
+          "target": [
+            "docs/beginner-route.md",
+            "phase-2-read-a-table-formula-and-program"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Start Phase 2 — 33.2.1 Read a graph and evaluate a function",
+          "target": [
+            "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+            "read-a-graph-and-evaluate-a-function"
+          ],
+          "keyboard_activated": true
+        }
+      ],
+      "pages": [
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Lesson 1 saves print(\"I can run Python\") in the editor. Lesson 2 runs the saved file and displays I can run Python in the terminal.",
+              "source": "docs/figures/first-run.png",
+              "naturalWidth": 1080,
+              "naturalHeight": 441,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 251.328125
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "e49e84de5748ccbf39e63548c5e599b83bb93d7ea8afff06ba0c2b6ebffb0ada"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Save examples/hello.py with the .py extension. Its saved instruction prints I can run Python after setup.",
+              "source": "../figures/32-1-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 870,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 637.46875
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "40f6c9b7e703efdee25072526c83cc0d66f39db1dc607178b86e0f01ca270c64"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "9389f04ca905dc704eed2e85462cd8424a5927e2e31506384104643744d90d54"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The environment interpreter runs examples/hello.py and prints I can run Python. A misspelled helloo.py path fails and must be corrected.",
+              "source": "../figures/32-2-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 860,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 630.140625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "9a177b32e78de00032490768b44c4a81a19decf1dd2ef7d019a985a07ce3d2f8"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Order A takes two minutes and B takes four minutes.",
+              "source": "minutes.png",
+              "naturalWidth": 840,
+              "naturalHeight": 652,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 477.734375
+            },
+            {
+              "loaded": true,
+              "alt": "Three orders finished on time and one was late. The two bars show counts from zero.",
+              "source": "share.png",
+              "naturalWidth": 840,
+              "naturalHeight": 602,
+              "renderedWidth": 615.46875,
+              "renderedHeight": 441.09375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/01-arithmetic/01-compare-units.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "10d36b504d227225a15383db8bca5e93844bad24614ef5a25803b67c6393fe12"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "For the worked order with 4 items and cutoff 3, the decision sets prediction to Yes and prints Yes.",
+              "source": "../figures/32-3-1.png",
+              "naturalWidth": 840,
+              "naturalHeight": 810,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 593.515625
+            },
+            {
+              "loaded": true,
+              "alt": "Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.",
+              "source": "../figures/orders.png",
+              "naturalWidth": 1360,
+              "naturalHeight": 928,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 419.984375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "acdd74ee9781aa56ee1bea2b43f9671aa013239012349c1e74b210c01c7b18ea"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Thresholds 3, 4 and 5 give 2, 3 and 2 correct training guesses out of 4.",
+              "source": "../figures/training.png",
+              "naturalWidth": 840,
+              "naturalHeight": 716,
+              "renderedWidth": 615.46875,
+              "renderedHeight": 524.625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "cbf1445ac912fce610a08dd11516f74642b236a4604310789a114db6b9dacb33"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Box A took three minutes. Box B took five minutes. Each square represents one minute.",
+              "source": "boxes.png",
+              "naturalWidth": 840,
+              "naturalHeight": 642,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 470.40625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "dd7352d4f0c6d28ffdf0e52aec6596c5cf765187330dfdfaf89f21149a7a0654"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The packing-rule graph has points (0,3), (1,5), (2,7) and (3,9), with parcel count horizontally and minutes vertically.",
+              "source": "packing-rule.png",
+              "naturalWidth": 840,
+              "naturalHeight": 852,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 624.28125
+            },
+            {
+              "loaded": true,
+              "alt": "On the linear axis 1 and 10 lie close together compared with 100. On the log axis 1, 10 and 100 are equally spaced.",
+              "source": "scales.png",
+              "naturalWidth": 1017,
+              "naturalHeight": 702,
+              "renderedWidth": 615.46875,
+              "renderedHeight": 424.84375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "8daa223f4c777728b6f305b67ddc0f5e8c0d99ded68314745ea277b0786aa117"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.",
+              "source": "../32-getting-started-from-zero/figures/files.png",
+              "naturalWidth": 1280,
+              "naturalHeight": 960,
+              "renderedWidth": 615.5,
+              "renderedHeight": 461.625
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/beginner-route.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "0975d0a30ab10bc4087021246b09ee3a4537e0edba5531e322db870781644aff"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Two parcels pass through the rule three plus two times input, producing seven minutes.",
+              "source": "rule-machine.png",
+              "naturalWidth": 840,
+              "naturalHeight": 634,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 464.546875
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "0368ad1ced1ccc5949d93c020da4e339df794f5907238c400ef4e3d32e77cd9a"
+        }
+      ],
+      "primary_controls": [
+        {
+          "label": "Start here — Lesson 1 · Open and save your course project",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project",
+          "top": 250.40625,
+          "bottom": 297.796875,
+          "width": 557.96875,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "Next — 32.2.1 Verify the interpreter and run a script →",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/02-python-setup/01-verify-and-run.md#verify-the-interpreter-and-run-a-script",
+          "top": 141.21875,
+          "bottom": 188.609375,
+          "width": 578.4375,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "↩ Back to lesson 32.1.1 · Open and save a course project",
+          "href": "http://127.0.0.1:54295/32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project",
+          "top": 238,
+          "bottom": 285.390625,
+          "width": 529.546875,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        },
+        {
+          "label": "Return to beginner lesson — 33.2.1 Read a graph and evaluate a function",
+          "href": "http://127.0.0.1:54295/33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function",
+          "top": 141.21875,
+          "bottom": 188.609375,
+          "width": 562.515625,
+          "viewportHeight": 900,
+          "fontWeight": "700"
+        }
+      ],
+      "opened_figure": {
+        "path": "32-getting-started-from-zero/figures/32-1-1.png",
+        "natural_width": 840,
+        "source_sha256": "b8f117a1e1a7f93f7dd68a63beb897c7aca7624beff530c06ebde72f08fe92d1"
+      },
+      "status": "passed"
+    }
+  ],
+  "sources": {
+    "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md": "cbf1445ac912fce610a08dd11516f74642b236a4604310789a114db6b9dacb33",
+    "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md": "dd7352d4f0c6d28ffdf0e52aec6596c5cf765187330dfdfaf89f21149a7a0654",
+    "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md": "acdd74ee9781aa56ee1bea2b43f9671aa013239012349c1e74b210c01c7b18ea",
+    "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md": "9a177b32e78de00032490768b44c4a81a19decf1dd2ef7d019a985a07ce3d2f8",
+    "33-math-bridge/02-algebra-functions-and-graphs/README.md": "0368ad1ced1ccc5949d93c020da4e339df794f5907238c400ef4e3d32e77cd9a",
+    "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md": "8daa223f4c777728b6f305b67ddc0f5e8c0d99ded68314745ea277b0786aa117",
+    "33-math-bridge/01-arithmetic/01-compare-units.md": "10d36b504d227225a15383db8bca5e93844bad24614ef5a25803b67c6393fe12",
+    "README.md": "e49e84de5748ccbf39e63548c5e599b83bb93d7ea8afff06ba0c2b6ebffb0ada",
+    "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md": "40f6c9b7e703efdee25072526c83cc0d66f39db1dc607178b86e0f01ca270c64",
+    "32-getting-started-from-zero/01-files-and-folders/practice/32-1-1.md": "9389f04ca905dc704eed2e85462cd8424a5927e2e31506384104643744d90d54",
+    "docs/beginner-route.md": "0975d0a30ab10bc4087021246b09ee3a4537e0edba5531e322db870781644aff"
+  },
+  "versions": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "markdown": "3.9",
+    "playwright": "1.65.3",
+    "browser": "157.0.8103.51"
+  },
+  "summary": {
+    "viewport_theme_cases": 4,
+    "measured_pages": 44,
+    "actual_link_activations": 120,
+    "first_seven_ids": [
+      "32.1.1",
+      "32.2.1",
+      "33.1.1",
+      "32.3.1",
+      "32.3.2",
+      "32.4.1",
+      "33.2.1"
+    ],
+    "cross_chapter_transitions": true,
+    "previous_and_resume_links": true,
+    "prerequisite_return": true,
+    "first_retry_returns_to_exact_lesson": true,
+    "explicit_primary_controls": true,
+    "top_quiz_jump": true,
+    "exact_phase_resume": true,
+    "full_size_figure_and_return": true
+  }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "22.1",
+    "role": "topic",
+    "parent": "22",
+    "path": "22-recommender-systems/01-fundamentals/README.md",
+    "objective": "Distinguish a missing interaction from a rejection",
+    "prerequisites": [
+      "9.3.2",
+      "15.1.1",
+      "18.5.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "22-recommender-systems/01-fundamentals/figures/22.1.png",
+      "example_id": "ranking-22.1",
+      "fixture_id": "ranking-exposure-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-22.1",
+      "anchor": "quiz-22-1",
+      "solution_path": "22-recommender-systems/01-fundamentals/solutions/22.1.md",
+      "retry_path": "22-recommender-systems/01-fundamentals/practice/22.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "22-recommender-systems/runs.json",
+    "review_evidence": "22-recommender-systems/review.md"
+  },
+  {
+    "id": "22.2",
+    "role": "topic",
+    "parent": "22",
+    "path": "22-recommender-systems/02-classical-approaches/README.md",
+    "objective": "Compare a popularity score and content similarity",
+    "prerequisites": [
+      "9.3.2",
+      "15.1.1",
+      "18.5.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "22-recommender-systems/02-classical-approaches/figures/22.2.png",
+      "example_id": "ranking-22.2",
+      "fixture_id": "ranking-exposure-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-22.2",
+      "anchor": "quiz-22-2",
+      "solution_path": "22-recommender-systems/02-classical-approaches/solutions/22.2.md",
+      "retry_path": "22-recommender-systems/02-classical-approaches/practice/22.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "22-recommender-systems/runs.json",
+    "review_evidence": "22-recommender-systems/review.md"
+  },
+  {
+    "id": "22.3",
+    "role": "topic",
+    "parent": "22",
+    "path": "22-recommender-systems/03-deep-learning-for-recommendations/README.md",
+    "objective": "Inspect a two-tower retrieval score",
+    "prerequisites": [
+      "9.3.2",
+      "15.1.1",
+      "18.5.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "22-recommender-systems/03-deep-learning-for-recommendations/figures/22.3.png",
+      "example_id": "ranking-22.3",
+      "fixture_id": "ranking-exposure-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-22.3",
+      "anchor": "quiz-22-3",
+      "solution_path": "22-recommender-systems/03-deep-learning-for-recommendations/solutions/22.3.md",
+      "retry_path": "22-recommender-systems/03-deep-learning-for-recommendations/practice/22.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "22-recommender-systems/runs.json",
+    "review_evidence": "22-recommender-systems/review.md"
+  },
+  {
+    "id": "22.4",
+    "role": "topic",
+    "parent": "22",
+    "path": "22-recommender-systems/04-candidate-retrieval-and-vector-search/README.md",
+    "objective": "Measure what candidate generation leaves out",
+    "prerequisites": [
+      "9.3.2",
+      "15.1.1",
+      "18.5.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "22-recommender-systems/04-candidate-retrieval-and-vector-search/figures/22.4.png",
+      "example_id": "ranking-22.4",
+      "fixture_id": "ranking-exposure-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-22.4",
+      "anchor": "quiz-22-4",
+      "solution_path": "22-recommender-systems/04-candidate-retrieval-and-vector-search/solutions/22.4.md",
+      "retry_path": "22-recommender-systems/04-candidate-retrieval-and-vector-search/practice/22.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "22-recommender-systems/runs.json",
+    "review_evidence": "22-recommender-systems/review.md"
+  },
+  {
+    "id": "22.5",
+    "role": "topic",
+    "parent": "22",
+    "path": "22-recommender-systems/05-learning-to-rank/README.md",
+    "objective": "State whether the objective scores items or orders",
+    "prerequisites": [
+      "9.3.2",
+      "15.1.1",
+      "18.5.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "22-recommender-systems/05-learning-to-rank/figures/22.5.png",
+      "example_id": "ranking-22.5",
+      "fixture_id": "ranking-exposure-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-22.5",
+      "anchor": "quiz-22-5",
+      "solution_path": "22-recommender-systems/05-learning-to-rank/solutions/22.5.md",
+      "retry_path": "22-recommender-systems/05-learning-to-rank/practice/22.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "22-recommender-systems/runs.json",
+    "review_evidence": "22-recommender-systems/review.md"
+  },
+  {
+    "id": "22.6",
+    "role": "topic",
+    "parent": "22",
+    "path": "22-recommender-systems/06-evaluation/README.md",
+    "objective": "Read a ranking metric with its denominator",
+    "prerequisites": [
+      "9.3.2",
+      "15.1.1",
+      "18.5.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "22-recommender-systems/06-evaluation/figures/22.6.png",
+      "example_id": "ranking-22.6",
+      "fixture_id": "ranking-exposure-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-22.6",
+      "anchor": "quiz-22-6",
+      "solution_path": "22-recommender-systems/06-evaluation/solutions/22.6.md",
+      "retry_path": "22-recommender-systems/06-evaluation/practice/22.6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "22-recommender-systems/runs.json",
+    "review_evidence": "22-recommender-systems/review.md"
+  },
+  {
+    "id": "22.6.1",
+    "role": "section",
+    "parent": "22.6",
+    "path": "22-recommender-systems/06-evaluation/01-audit-an-exposure-aware-popularity-policy.md",
+    "objective": "Audit an exposure-aware popularity policy",
+    "prerequisites": [
+      "9.3.2",
+      "15.1.1",
+      "18.5.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "22-recommender-systems/06-evaluation/figures/22.6.1.png",
+      "example_id": "ranking-22.6.1",
+      "fixture_id": "ranking-exposure-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-22.6.1",
+      "anchor": "quiz-22-6-1",
+      "solution_path": "22-recommender-systems/06-evaluation/solutions/22.6.1.md",
+      "retry_path": "22-recommender-systems/06-evaluation/practice/22.6.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "22-recommender-systems/runs.json",
+    "review_evidence": "22-recommender-systems/review.md"
+  },
+  {
+    "id": "22.7",
+    "role": "topic",
+    "parent": "22",
+    "path": "22-recommender-systems/07-advanced-topics-optional/README.md",
+    "objective": "Declare an exploration probability",
+    "prerequisites": [
+      "9.3.2",
+      "15.1.1",
+      "18.5.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "22-recommender-systems/07-advanced-topics-optional/figures/22.7.png",
+      "example_id": "ranking-22.7",
+      "fixture_id": "ranking-exposure-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-22.7",
+      "anchor": "quiz-22-7",
+      "solution_path": "22-recommender-systems/07-advanced-topics-optional/solutions/22.7.md",
+      "retry_path": "22-recommender-systems/07-advanced-topics-optional/practice/22.7.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "22-recommender-systems/runs.json",
+    "review_evidence": "22-recommender-systems/review.md"
+  }
+]

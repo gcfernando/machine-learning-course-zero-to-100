@@ -1,0 +1,254 @@
+[
+  {
+    "id": "6.1",
+    "role": "topic",
+    "parent": "6",
+    "path": "06-exploratory-data-analysis-eda/01-goals-of-eda/README.md",
+    "objective": "Ask questions of the training records",
+    "prerequisites": [
+      "1.2.2",
+      "5.1.1",
+      "9.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "06-exploratory-data-analysis-eda/01-goals-of-eda/figures/6.1.png",
+      "example_id": "eda-6.1",
+      "fixture_id": "parcel-eda-training-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-6.1",
+      "anchor": "quiz-6-1",
+      "solution_path": "06-exploratory-data-analysis-eda/01-goals-of-eda/solutions/6.1.md",
+      "retry_path": "06-exploratory-data-analysis-eda/01-goals-of-eda/practice/6.1.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "6.1.1",
+    "role": "section",
+    "parent": "6.1",
+    "path": "06-exploratory-data-analysis-eda/01-goals-of-eda/01-profile-development-data.md",
+    "objective": "Profile a permitted fitting cohort",
+    "prerequisites": [
+      "1.2.2",
+      "5.1.1",
+      "9.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "06-exploratory-data-analysis-eda/01-goals-of-eda/figures/6.1.1.png",
+      "example_id": "eda-6.1.1",
+      "fixture_id": "parcel-eda-training-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-6.1.1",
+      "anchor": "quiz-6-1-1",
+      "solution_path": "06-exploratory-data-analysis-eda/01-goals-of-eda/solutions/6.1.1.md",
+      "retry_path": "06-exploratory-data-analysis-eda/01-goals-of-eda/practice/6.1.1.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "6.2",
+    "role": "topic",
+    "parent": "6",
+    "path": "06-exploratory-data-analysis-eda/02-understanding-data-types/README.md",
+    "objective": "Give each field a meaning before converting it",
+    "prerequisites": [
+      "1.2.2",
+      "5.1.1",
+      "9.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "06-exploratory-data-analysis-eda/02-understanding-data-types/figures/6.2.png",
+      "example_id": "eda-6.2",
+      "fixture_id": "parcel-eda-training-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-6.2",
+      "anchor": "quiz-6-2",
+      "solution_path": "06-exploratory-data-analysis-eda/02-understanding-data-types/solutions/6.2.md",
+      "retry_path": "06-exploratory-data-analysis-eda/02-understanding-data-types/practice/6.2.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "6.2.1",
+    "role": "section",
+    "parent": "6.2",
+    "path": "06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md",
+    "objective": "Choose a plot that matches the kind of value",
+    "prerequisites": [
+      "1.2.2",
+      "5.1.1",
+      "9.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "06-exploratory-data-analysis-eda/02-understanding-data-types/figures/6.2.1.png",
+      "example_id": "eda-6.2.1",
+      "fixture_id": "parcel-eda-training-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-6.2.1",
+      "anchor": "quiz-6-2-1",
+      "solution_path": "06-exploratory-data-analysis-eda/02-understanding-data-types/solutions/6.2.1.md",
+      "retry_path": "06-exploratory-data-analysis-eda/02-understanding-data-types/practice/6.2.1.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "6.2.2",
+    "role": "section",
+    "parent": "6.2",
+    "path": "06-exploratory-data-analysis-eda/02-understanding-data-types/02-issues-and-preprocessing.md",
+    "objective": "Match a data issue to a checked action",
+    "prerequisites": [
+      "1.2.2",
+      "5.1.1",
+      "9.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "06-exploratory-data-analysis-eda/02-understanding-data-types/figures/6.2.2.png",
+      "example_id": "eda-6.2.2",
+      "fixture_id": "parcel-eda-training-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-6.2.2",
+      "anchor": "quiz-6-2-2",
+      "solution_path": "06-exploratory-data-analysis-eda/02-understanding-data-types/solutions/6.2.2.md",
+      "retry_path": "06-exploratory-data-analysis-eda/02-understanding-data-types/practice/6.2.2.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "6.3",
+    "role": "topic",
+    "parent": "6",
+    "path": "06-exploratory-data-analysis-eda/03-univariate-analysis/README.md",
+    "objective": "Inspect one distribution at a time",
+    "prerequisites": [
+      "1.2.2",
+      "5.1.1",
+      "9.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "06-exploratory-data-analysis-eda/03-univariate-analysis/figures/6.3.png",
+      "example_id": "eda-6.3",
+      "fixture_id": "parcel-eda-training-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-6.3",
+      "anchor": "quiz-6-3",
+      "solution_path": "06-exploratory-data-analysis-eda/03-univariate-analysis/solutions/6.3.md",
+      "retry_path": "06-exploratory-data-analysis-eda/03-univariate-analysis/practice/6.3.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "6.4",
+    "role": "topic",
+    "parent": "6",
+    "path": "06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md",
+    "objective": "Describe association without claiming its cause",
+    "prerequisites": [
+      "1.2.2",
+      "5.1.1",
+      "9.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/figures/6.4.png",
+      "example_id": "eda-6.4",
+      "fixture_id": "parcel-eda-training-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-6.4",
+      "anchor": "quiz-6-4",
+      "solution_path": "06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/solutions/6.4.md",
+      "retry_path": "06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/practice/6.4.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "6.5",
+    "role": "topic",
+    "parent": "6",
+    "path": "06-exploratory-data-analysis-eda/05-specialized-eda/README.md",
+    "objective": "Respect order, space and representation",
+    "prerequisites": [
+      "1.2.2",
+      "5.1.1",
+      "9.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "06-exploratory-data-analysis-eda/05-specialized-eda/figures/6.5.png",
+      "example_id": "eda-6.5",
+      "fixture_id": "parcel-eda-training-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-6.5",
+      "anchor": "quiz-6-5",
+      "solution_path": "06-exploratory-data-analysis-eda/05-specialized-eda/solutions/6.5.md",
+      "retry_path": "06-exploratory-data-analysis-eda/05-specialized-eda/practice/6.5.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "6.6",
+    "role": "topic",
+    "parent": "6",
+    "path": "06-exploratory-data-analysis-eda/06-eda-tooling/README.md",
+    "objective": "Turn a profile into a reproducible question log",
+    "prerequisites": [
+      "1.2.2",
+      "5.1.1",
+      "9.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "06-exploratory-data-analysis-eda/06-eda-tooling/figures/6.6.png",
+      "example_id": "eda-6.6",
+      "fixture_id": "parcel-eda-training-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-6.6",
+      "anchor": "quiz-6-6",
+      "solution_path": "06-exploratory-data-analysis-eda/06-eda-tooling/solutions/6.6.md",
+      "retry_path": "06-exploratory-data-analysis-eda/06-eda-tooling/practice/6.6.md",
+      "verification_status": "pending"
+    }
+  }
+]

@@ -1,0 +1,798 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "runs": [
+    {
+      "node": "12.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/examples/12-1.py"
+      ],
+      "sha256": "0252eb1b38c27e0d7bd12fc7e4358bdb0f79725731e15720b6e341d6ba4a331c",
+      "output": "[1.0, 9.0]\n1.0",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-quiz.py"
+      ],
+      "sha256": "42ea8fc43444fe829e93f14a53ef10ade572251d371685f8e51c6f1fd232915d",
+      "output": "[1.0, 9.0]\n9.0",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-retry.py"
+      ],
+      "sha256": "494239995b6f02fc998dbd5abf290fd93b23d10c8fcf13d94bacdfe33b0fc606",
+      "output": "[1.0, 9.0]\n9.0",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/examples/12-1-1.py"
+      ],
+      "sha256": "d2b986e6e7e66221b0e917f5b4b6e24f8b8e54492e5e1d5df02019b60480cad8",
+      "output": "[0, 0, 1, 1]\n[1.0, 9.0]\n4.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-1-quiz.py"
+      ],
+      "sha256": "aadf029172781564adc4f653c1a928ee6f8da9a7c24fe54c822bad491e04d944",
+      "output": "[0, 0, 1, 1]\n[2.0, 9.0]\n10.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-1-retry.py"
+      ],
+      "sha256": "0d42ad3770576b5e801182b9e575f8de6f396956684655e1851e791df216f1d2",
+      "output": "[0, 0, 1, 1]\n[1.0, 8.0]\n10.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/examples/12-1-2.py"
+      ],
+      "sha256": "fb0da4ecfdeaa316943e93a5e96ee42403dfa93b45754cd5c06c8b1619bbac40",
+      "output": "[1, 1, 0, 0]\n[[0, 1], [2, 3], [4, 5]]\n[np.float64(1.0), np.float64(1.0), np.float64(8.0)]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-2-quiz.py"
+      ],
+      "sha256": "3e6f795657cffc2bbeea41ffb73a44aed4850f1ad6ee890b6f850032cd871383",
+      "output": "[1, 1, 0, 0]\n[[0, 1], [2, 3], [4, 5]]\n[np.float64(1.0), np.float64(1.0), np.float64(6.0)]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-2-retry.py"
+      ],
+      "sha256": "7c12f57bd8545a08b00d60bab0ed89e24bfdbb4a00044e91d5c6d895efcc3f55",
+      "output": "[1, 1, 0, 0]\n[[0, 1], [2, 3], [4, 5]]\n[np.float64(1.0), np.float64(1.0), np.float64(7.0)]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/examples/12-1-3.py"
+      ],
+      "sha256": "8d0a245a3a9df0d7900a1966c34c444dd95b2fbb377eb3355fcfef20e1629b9a",
+      "output": "[0, 0, 0, 1, 1, 1, -1]\nnoise 1",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-3-quiz.py"
+      ],
+      "sha256": "7313f00ec74f22dd08837d956ec2e0aaf68ef78f1e6198e30ff87b05c4536284",
+      "output": "[0, 0, 0, 1, 1, 1, -1]\nnoise 1",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-3-retry.py"
+      ],
+      "sha256": "a0935ab0e9ed2e4b9f26f55bc256400ed1690c6c8d290863d06a2c8e5d4e3493",
+      "output": "[-1, -1, -1, -1, -1, -1, -1]\nnoise 7",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/examples/12-1-4.py"
+      ],
+      "sha256": "4cc2210ca96f1382b9e71db5221c3cbbe6d98f8b7b2528fc4d21b36d522c5e64",
+      "output": "[1.0, 9.0]\n[0.5, 0.5]\n31.872",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-4-quiz.py"
+      ],
+      "sha256": "e03465fa868ae7167f812c97dce61e7f97419447099d081b83ca9047f1209ea1",
+      "output": "[1.0, 9.0]\n[1.0, 0.0]\n31.872",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-4-retry.py"
+      ],
+      "sha256": "49b9302e94749b28ce01920ac1e813637e4a7bd3539e9f91a59e38795e76628f",
+      "output": "[1.0, 9.0]\n[0.0, 1.0]\n31.872",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/examples/12-1-5.py"
+      ],
+      "sha256": "ded139234b3f1fb687b79c74ebdc6fbe8a110bc87d8b5cc25b83e52d87a68b9f",
+      "output": "[1, 1, 1, 0, 0, 0]\n4",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-5-quiz.py"
+      ],
+      "sha256": "a80c1d4847966c9c5be1c08a4c7d865b1e907053ab58241a88d7b85be2ca7382",
+      "output": "[1, 1, 1, 0, 0, 0]\n2",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-5-retry.py"
+      ],
+      "sha256": "ef0c7a4ec76a5613623a38279ce4e9b39f31b4316f97fcab7605c80c7555b4cc",
+      "output": "[1, 1, 1, 0, 0, 0]\n6",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.6",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/examples/12-1-6.py"
+      ],
+      "sha256": "2ee8e48ca364182c1949240ed49eef25ed18ae8e566510d9ab01aa711a4cf8db",
+      "output": "0.8313\n0.1667\n96.0\n1.0",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.6",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-6-quiz.py"
+      ],
+      "sha256": "8cd5d0017446910ed93c197a8191b9c66c51e0e0a980f9650082b3be5abdd57f",
+      "output": "0.4866\n0.268\n58.5\n0.7059",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.6",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-6-retry.py"
+      ],
+      "sha256": "aa1f5be2c6df734f0b71df9697182fabb9a82fee43e38311587e97101ee2fcce",
+      "output": "0.1667\n0.3333\n66.0\n0.375",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.7",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/examples/12-1-7.py"
+      ],
+      "sha256": "3e2e063096426eb142cd43a863c8a21be08bca555fbbc3e07addc391d7fd4976",
+      "output": "[[0.9994, 0.0006], [0.5, 0.5], [0.0006, 0.9994]]\n[3.0022, 6.9978]\n[0.5, 0.5] [2.0088, 2.0088]\n1.0\n1.0",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.7",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-7-quiz.py"
+      ],
+      "sha256": "9ed13d46b34363bfa0223027784c5caa8b9bb95f55dc128d123acd1ee59de425",
+      "output": "[[0.9994, 0.0006], [0.9241, 0.0759], [0.0006, 0.9994]]\n[2.9623, 7.7149]\n[0.6414, 0.3586] [1.0055, 1.0654]\n1.0\n1.0",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.1.7",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/01-clustering/solutions/12-1-7-retry.py"
+      ],
+      "sha256": "7c3aa0f4d0f8bf45e7ba4cef9d063d37ea9267d04a73faf8c85881c416b6f737",
+      "output": "[[0.9994, 0.0006], [0.0759, 0.9241], [0.0006, 0.9994]]\n[2.2851, 7.0377]\n[0.3586, 0.6414] [1.0654, 1.0055]\n1.0\n1.0",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2.py"
+      ],
+      "sha256": "760811b5b6aa92344ac7cb3391d6bcd7877136ffa85415cf57ba77c362cf94c4",
+      "output": "(1, 1)\n[[4.0, 8.0]]\n0.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-quiz.py"
+      ],
+      "sha256": "8f8843a9597cda664ad9333beade001615eec61acc70f3f32baf04fce0f8b85f",
+      "output": "(1, 1)\n[[5.0, 10.0]]\n0.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-retry.py"
+      ],
+      "sha256": "a323b10677a15ad6b3aa654565fee53fa6e23266aa654b664056829d36bf18f2",
+      "output": "(1, 1)\n[[4.4, 8.8]]\n0.1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-1.py"
+      ],
+      "sha256": "558cfefd76adacd793a56b8c67329bccc6a0e31e04493a4d89dd8a85b50c56c1",
+      "output": "[0.9931]\n(4, 1) (4, 1)\n0.046618",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-1-quiz.py"
+      ],
+      "sha256": "d0f55fbfb497e2dac7a6779fb4148b1f2f2b0d3a64a1595f5431fcbcf7cd487d",
+      "output": "[0.9931, 0.0069]\n(4, 2) (4, 1)\n0.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-1-retry.py"
+      ],
+      "sha256": "abb3e3376396c14f0584f421ce9f9aacc84420b27f5d8cbadd252c210ec75677",
+      "output": "[0.9881]\n(4, 1) (4, 1)\n0.226833",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-2.py"
+      ],
+      "sha256": "5c9e46c40b2c33f5565979dabd4dd5a0713cad569599fab4b8fc8f543b6d60bc",
+      "output": "(20, 2)\n0.1046\nnew data transform False",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-2-quiz.py"
+      ],
+      "sha256": "335949171a2e9fee7e3f8f3ae96299633ac715d6692dd193e714a13a0d7fd054",
+      "output": "(20, 2)\n0.0622\nnew data transform False",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-2-retry.py"
+      ],
+      "sha256": "19436404dbb53a420abb3cc26dbafb2f18d7ae776ef5b8127ec7b584ac5ac63e",
+      "output": "(20, 2)\n0.0726\nnew data transform False",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-3.py"
+      ],
+      "sha256": "3c65d4216a74354fa4f980de462394b5500e39b70a10e735bcdfd8865899c16f",
+      "output": "[[0.5061, 1.0136]]\n0.000112",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-3-quiz.py"
+      ],
+      "sha256": "69ab636369df563f2a135d51140d325701f248014ee8907ed07764ac594dd102",
+      "output": "[[0.7515, 1.5048]]\n1.3e-05",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-3-retry.py"
+      ],
+      "sha256": "684e82c5de1e42eab04d608dd25bff613359492686f10a9e0056b119f9e10243",
+      "output": "[[1.8045, 3.6122]]\n0.09432",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-4.py"
+      ],
+      "sha256": "63e691cbac67f09aabf014cc0f5c5ad9f3d9409d9695919aedbf4229cd0ccdbd",
+      "output": "(1, 1)\n[1]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-4-quiz.py"
+      ],
+      "sha256": "1cabf75344946dd7c9109292d80616c8843c9cb686ecd428bca27adbf3a2a544",
+      "output": "(1, 1)\n[0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-4-retry.py"
+      ],
+      "sha256": "2e1ae844a57817611d6f9d344818dfbefd4a146b67ec8a3fb5e57a4cea336e82",
+      "output": "(1, 1)\n[0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/examples/12-2-5.py"
+      ],
+      "sha256": "94177ee18904d8b38ea0a085c4a08b7da7f5aadcaca284f0a19681867c41bf4b",
+      "output": "2.2361\n0.7103 0.6823\n1.3703 0.3872",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-5-quiz.py"
+      ],
+      "sha256": "b7a8665ec40f8346b193eb21a71234a5ef398febc7f11bb25798bbcfab909816",
+      "output": "2.4495\n2.0493 0.1634\n1.5008 0.3873",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.2.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/02-dimensionality-reduction/solutions/12-2-5-retry.py"
+      ],
+      "sha256": "b1445658a0044e3642caff4cc2fea67102ed7d0c89642cb33a6591c142650c0c",
+      "output": "2.4495\n0.5315 0.783\n2.1448 0.1244",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/examples/12-3.py"
+      ],
+      "sha256": "e5264ef2d8e818a09b5c2caf1b2d60c8115086e7a2dba5af492c037247f37ff1",
+      "output": "-0.0204\n-1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-quiz.py"
+      ],
+      "sha256": "81c6afd60f8c5e3386d74b25839c19ccd5b83e2e427953846bbb31139e1d3b4d",
+      "output": "0.1183\n1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-retry.py"
+      ],
+      "sha256": "b3629d6f37e094545cb248c3066e4037b8330c3c71c33642658ce6802d7ddf96",
+      "output": "-0.0204\n-1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/examples/12-3-1.py"
+      ],
+      "sha256": "d89fc83cdd94fd5fc477cf8c0a354c259751c1a7cae5201ab78798d1095868d4",
+      "output": "122.7103\n[0.5, 0.48]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-1-quiz.py"
+      ],
+      "sha256": "723b4b89a9aeac88adae01940177517d30e6ece1e15c71ccf78f0388f70c917e",
+      "output": "0.002\n[0.5, 0.48]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-1-retry.py"
+      ],
+      "sha256": "62ae21c99456130ca0edfbd348b90766a7fadbd721f632eaa208e0f4c7fed055",
+      "output": "12.3929\n[0.5, 0.48]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/examples/12-3-2.py"
+      ],
+      "sha256": "9fd14fca4775efcb949870499a326648cc64856efc63e0af5aaaa4da79e94e03",
+      "output": "IsolationForest -1\nOneClassSVM -1\nLocalOutlierFactor -1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-2-quiz.py"
+      ],
+      "sha256": "a6b2bf2c3519eedab247a93816a9beafcf78f3edd61fb25c396bd5cbba1db996",
+      "output": "IsolationForest 1\nOneClassSVM -1\nLocalOutlierFactor 1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-2-retry.py"
+      ],
+      "sha256": "8c7b95be5de9a059551e0a40cad95946bcec47ae1a6d2befa33106ed415bdd00",
+      "output": "IsolationForest -1\nOneClassSVM -1\nLocalOutlierFactor -1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/examples/12-3-3.py"
+      ],
+      "sha256": "e002bb05707f65fbafc79b8b3260233502aaedde256d574e650f28aa9c713d80",
+      "output": "1 2 0.5\n0.5833\n0.4167",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-3-quiz.py"
+      ],
+      "sha256": "d741877fd3ad56ce3fca7f9532261d12d47f62cacd08ab95e65dea3dd5878cb1",
+      "output": "2 3 0.6667\n0.5833\n0.4167",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-3-retry.py"
+      ],
+      "sha256": "7ef3667313996a014452f955e1ff58dc31a09b89a4f26c106e8ca6f258262145",
+      "output": "0 1 0.0\n0.5833\n0.4167",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/examples/12-3-4.py"
+      ],
+      "sha256": "88805067d08418fc5f80196f3c7b39ae0c689c194afd8ba9c11774efff73238a",
+      "output": "EllipticEnvelope [4, 1] 2 2 0\nIsolationForest [4, 1] 2 2 0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-4-quiz.py"
+      ],
+      "sha256": "f7d4b77522b31603b09ea100b7019529b0a0fa8c680322934cee96afa820991a",
+      "output": "EllipticEnvelope [4, 1, 2] 2 2 1\nIsolationForest [4, 1, 2] 2 2 1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.3.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/03-anomaly-detection/solutions/12-3-4-retry.py"
+      ],
+      "sha256": "28bd2353d72be72176c8ce738e8a0b1427ea70f9af04d33b15ec252686170cbb",
+      "output": "EllipticEnvelope [4] 1 1 0\nIsolationForest [4] 1 1 0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/04-association-rules/examples/12-4.py"
+      ],
+      "sha256": "04220a011d6fc9f15ad1017102f27f6fa32a9d7f05cbfc5abf3888db70b894e4",
+      "output": "2 4 0.5\n0.6667 1.3333",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/04-association-rules/solutions/12-4-quiz.py"
+      ],
+      "sha256": "309d088831c6b5f2b2af86ba60347e78706e1aa11558b187fd7c50bbc3e32aaa",
+      "output": "0 4 0.0\n0.0 0.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/04-association-rules/solutions/12-4-retry.py"
+      ],
+      "sha256": "c9f6f56ad1132d69d57e22dbc451e0d33ed3c87d0a7545ebb9a456faa3dc0f57",
+      "output": "0 4 0.0\nNone None",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/05-density-estimation/examples/12-5.py"
+      ],
+      "sha256": "13822031461da17e1a5377a69cd0bac20251f5d0e4aac25e0d6c728aeec1c167",
+      "output": "-1.1221\n0.3256",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/05-density-estimation/solutions/12-5-quiz.py"
+      ],
+      "sha256": "1aa9e8915019e9885fa3c75409c036f70cd5ff69fb275881dc06ce8d88b5e27f",
+      "output": "-1.0849\n0.3379",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/05-density-estimation/solutions/12-5-retry.py"
+      ],
+      "sha256": "465c26fc11d651f58d64df7069b5bf5ce2516342e0c56a5d446b9b0342837e4c",
+      "output": "-19.3244\n0.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.6",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "12-unsupervised-learning/06-algorithm-summary/examples/12-6.py"
+      ],
+      "sha256": "dcfdfd5f1103605304e97c16d94fc00469c894e97c2382a9f9e0cad3db6d5a36",
+      "output": "group\n[1, 1, 1, 0, 0, 0]",
+      "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "status": "passed"
+    },
+    {
+      "node": "12.6",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "12-unsupervised-learning/06-algorithm-summary/solutions/12-6-quiz.py"
+      ],
+      "sha256": "bb5d3e2f80f0c1e0aaa6d9216879772b17762678f48a740f2980e0bcba38c855",
+      "output": "compress\n[[-2.263], [-2.051], [-2.051], [1.98], [2.192], [2.192]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "12.6",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "12-unsupervised-learning/06-algorithm-summary/solutions/12-6-retry.py"
+      ],
+      "sha256": "d4c436898929e9c05808e59604bcb3e647529a586dea85f836524e22dec30ff8",
+      "output": "screen\n[-1, 1, 1, 1, 1, 1]",
+      "stderr": "",
+      "status": "passed"
+    }
+  ]
+}

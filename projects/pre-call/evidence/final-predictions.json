@@ -1,0 +1,578 @@
+[
+  {
+    "call_id": "call-3-00-0",
+    "customer_id": "customer-3-00",
+    "probability": 0.29489906679966865,
+    "action": true
+  },
+  {
+    "call_id": "call-3-00-1",
+    "customer_id": "customer-3-00",
+    "probability": 0.29489906679966865,
+    "action": true
+  },
+  {
+    "call_id": "call-3-01-0",
+    "customer_id": "customer-3-01",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-01-1",
+    "customer_id": "customer-3-01",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-02-0",
+    "customer_id": "customer-3-02",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-02-1",
+    "customer_id": "customer-3-02",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-03-0",
+    "customer_id": "customer-3-03",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-03-1",
+    "customer_id": "customer-3-03",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-04-0",
+    "customer_id": "customer-3-04",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-04-1",
+    "customer_id": "customer-3-04",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-05-0",
+    "customer_id": "customer-3-05",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-05-1",
+    "customer_id": "customer-3-05",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-06-0",
+    "customer_id": "customer-3-06",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-06-1",
+    "customer_id": "customer-3-06",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-07-0",
+    "customer_id": "customer-3-07",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-07-1",
+    "customer_id": "customer-3-07",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-08-0",
+    "customer_id": "customer-3-08",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-08-1",
+    "customer_id": "customer-3-08",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-09-0",
+    "customer_id": "customer-3-09",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-09-1",
+    "customer_id": "customer-3-09",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-10-0",
+    "customer_id": "customer-3-10",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-10-1",
+    "customer_id": "customer-3-10",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-11-0",
+    "customer_id": "customer-3-11",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-11-1",
+    "customer_id": "customer-3-11",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-12-0",
+    "customer_id": "customer-3-12",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-12-1",
+    "customer_id": "customer-3-12",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-13-0",
+    "customer_id": "customer-3-13",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-13-1",
+    "customer_id": "customer-3-13",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-14-0",
+    "customer_id": "customer-3-14",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-14-1",
+    "customer_id": "customer-3-14",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-15-0",
+    "customer_id": "customer-3-15",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-15-1",
+    "customer_id": "customer-3-15",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-16-0",
+    "customer_id": "customer-3-16",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-16-1",
+    "customer_id": "customer-3-16",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-17-0",
+    "customer_id": "customer-3-17",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-17-1",
+    "customer_id": "customer-3-17",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-18-0",
+    "customer_id": "customer-3-18",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-18-1",
+    "customer_id": "customer-3-18",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-19-0",
+    "customer_id": "customer-3-19",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-19-1",
+    "customer_id": "customer-3-19",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-20-0",
+    "customer_id": "customer-3-20",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-20-1",
+    "customer_id": "customer-3-20",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-21-0",
+    "customer_id": "customer-3-21",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-21-1",
+    "customer_id": "customer-3-21",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-22-0",
+    "customer_id": "customer-3-22",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-22-1",
+    "customer_id": "customer-3-22",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-23-0",
+    "customer_id": "customer-3-23",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-23-1",
+    "customer_id": "customer-3-23",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-24-0",
+    "customer_id": "customer-3-24",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-24-1",
+    "customer_id": "customer-3-24",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-25-0",
+    "customer_id": "customer-3-25",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-25-1",
+    "customer_id": "customer-3-25",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-26-0",
+    "customer_id": "customer-3-26",
+    "probability": 0.29489906679966865,
+    "action": true
+  },
+  {
+    "call_id": "call-3-26-1",
+    "customer_id": "customer-3-26",
+    "probability": 0.29489906679966865,
+    "action": true
+  },
+  {
+    "call_id": "call-3-27-0",
+    "customer_id": "customer-3-27",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-27-1",
+    "customer_id": "customer-3-27",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-28-0",
+    "customer_id": "customer-3-28",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-28-1",
+    "customer_id": "customer-3-28",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-29-0",
+    "customer_id": "customer-3-29",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-29-1",
+    "customer_id": "customer-3-29",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-30-0",
+    "customer_id": "customer-3-30",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-30-1",
+    "customer_id": "customer-3-30",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-31-0",
+    "customer_id": "customer-3-31",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-31-1",
+    "customer_id": "customer-3-31",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-32-0",
+    "customer_id": "customer-3-32",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-32-1",
+    "customer_id": "customer-3-32",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-33-0",
+    "customer_id": "customer-3-33",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-33-1",
+    "customer_id": "customer-3-33",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-34-0",
+    "customer_id": "customer-3-34",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-34-1",
+    "customer_id": "customer-3-34",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-35-0",
+    "customer_id": "customer-3-35",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-35-1",
+    "customer_id": "customer-3-35",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-36-0",
+    "customer_id": "customer-3-36",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-36-1",
+    "customer_id": "customer-3-36",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-37-0",
+    "customer_id": "customer-3-37",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-37-1",
+    "customer_id": "customer-3-37",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-38-0",
+    "customer_id": "customer-3-38",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-38-1",
+    "customer_id": "customer-3-38",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-39-0",
+    "customer_id": "customer-3-39",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-39-1",
+    "customer_id": "customer-3-39",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-40-0",
+    "customer_id": "customer-3-40",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-40-1",
+    "customer_id": "customer-3-40",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-41-0",
+    "customer_id": "customer-3-41",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-41-1",
+    "customer_id": "customer-3-41",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-42-0",
+    "customer_id": "customer-3-42",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-42-1",
+    "customer_id": "customer-3-42",
+    "probability": 0.3483959382668736,
+    "action": true
+  },
+  {
+    "call_id": "call-3-43-0",
+    "customer_id": "customer-3-43",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-43-1",
+    "customer_id": "customer-3-43",
+    "probability": 0.3300667101918393,
+    "action": true
+  },
+  {
+    "call_id": "call-3-44-0",
+    "customer_id": "customer-3-44",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-44-1",
+    "customer_id": "customer-3-44",
+    "probability": 0.31220351648301164,
+    "action": true
+  },
+  {
+    "call_id": "call-3-45-0",
+    "customer_id": "customer-3-45",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-45-1",
+    "customer_id": "customer-3-45",
+    "probability": 0.2949165885837578,
+    "action": true
+  },
+  {
+    "call_id": "call-3-46-0",
+    "customer_id": "customer-3-46",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-46-1",
+    "customer_id": "customer-3-46",
+    "probability": 0.27816584615193285,
+    "action": true
+  },
+  {
+    "call_id": "call-3-47-0",
+    "customer_id": "customer-3-47",
+    "probability": 0.26204555462131457,
+    "action": true
+  },
+  {
+    "call_id": "call-3-47-1",
+    "customer_id": "customer-3-47",
+    "probability": 0.26204555462131457,
+    "action": true
+  }
+]

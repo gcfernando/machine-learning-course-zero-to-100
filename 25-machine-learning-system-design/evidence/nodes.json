@@ -1,0 +1,206 @@
+[
+  {
+    "id": "25.1",
+    "role": "topic",
+    "parent": "25",
+    "path": "25-machine-learning-system-design/01-design-process/README.md",
+    "objective": "Design the decision and its interfaces",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K35"
+    ],
+    "pair": {
+      "image": "25-machine-learning-system-design/01-design-process/figures/25.1.png",
+      "example_id": "math-25.1",
+      "fixture_id": "math02-25.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-25.1",
+      "anchor": "quiz-25-1",
+      "solution_path": "25-machine-learning-system-design/01-design-process/solutions/25.1.md",
+      "retry_path": "25-machine-learning-system-design/01-design-process/practice/25.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "25-machine-learning-system-design/evidence/runs.json",
+    "review_evidence": "25-machine-learning-system-design/review.md"
+  },
+  {
+    "id": "25.2",
+    "role": "topic",
+    "parent": "25",
+    "path": "25-machine-learning-system-design/02-patterns/README.md",
+    "objective": "Choose batch,online or streaming by the deadline",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K35"
+    ],
+    "pair": {
+      "image": "25-machine-learning-system-design/02-patterns/figures/25.2.png",
+      "example_id": "math-25.2",
+      "fixture_id": "math02-25.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-25.2",
+      "anchor": "quiz-25-2",
+      "solution_path": "25-machine-learning-system-design/02-patterns/solutions/25.2.md",
+      "retry_path": "25-machine-learning-system-design/02-patterns/practice/25.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "25-machine-learning-system-design/evidence/runs.json",
+    "review_evidence": "25-machine-learning-system-design/review.md"
+  },
+  {
+    "id": "25.3",
+    "role": "topic",
+    "parent": "25",
+    "path": "25-machine-learning-system-design/03-data-infrastructure/README.md",
+    "objective": "Keep online and historical features consistent",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K35"
+    ],
+    "pair": {
+      "image": "25-machine-learning-system-design/03-data-infrastructure/figures/25.3.png",
+      "example_id": "math-25.3",
+      "fixture_id": "math02-25.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-25.3",
+      "anchor": "quiz-25-3",
+      "solution_path": "25-machine-learning-system-design/03-data-infrastructure/solutions/25.3.md",
+      "retry_path": "25-machine-learning-system-design/03-data-infrastructure/practice/25.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "25-machine-learning-system-design/evidence/runs.json",
+    "review_evidence": "25-machine-learning-system-design/review.md"
+  },
+  {
+    "id": "25.4",
+    "role": "topic",
+    "parent": "25",
+    "path": "25-machine-learning-system-design/04-service-requirements/README.md",
+    "objective": "Specify reliability,cost and ownership",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K35"
+    ],
+    "pair": {
+      "image": "25-machine-learning-system-design/04-service-requirements/figures/25.4.png",
+      "example_id": "math-25.4",
+      "fixture_id": "math02-25.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-25.4",
+      "anchor": "quiz-25-4",
+      "solution_path": "25-machine-learning-system-design/04-service-requirements/solutions/25.4.md",
+      "retry_path": "25-machine-learning-system-design/04-service-requirements/practice/25.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "25-machine-learning-system-design/evidence/runs.json",
+    "review_evidence": "25-machine-learning-system-design/review.md"
+  },
+  {
+    "id": "25.4.1",
+    "role": "section",
+    "parent": "25.4",
+    "path": "25-machine-learning-system-design/04-service-requirements/01-calculate-capacity-and-bound-the-queue.md",
+    "objective": "Calculate capacity and bound the queue",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K35"
+    ],
+    "pair": {
+      "image": "25-machine-learning-system-design/04-service-requirements/figures/25.4.1.png",
+      "example_id": "math-25.4.1",
+      "fixture_id": "math02-25.4.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-25.4.1",
+      "anchor": "quiz-25-4-1",
+      "solution_path": "25-machine-learning-system-design/04-service-requirements/solutions/25.4.1.md",
+      "retry_path": "25-machine-learning-system-design/04-service-requirements/practice/25.4.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "25-machine-learning-system-design/evidence/runs.json",
+    "review_evidence": "25-machine-learning-system-design/review.md"
+  },
+  {
+    "id": "25.5",
+    "role": "topic",
+    "parent": "25",
+    "path": "25-machine-learning-system-design/05-case-studies/README.md",
+    "objective": "Apply one design method to different use cases",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K35"
+    ],
+    "pair": {
+      "image": "25-machine-learning-system-design/05-case-studies/figures/25.5.png",
+      "example_id": "math-25.5",
+      "fixture_id": "math02-25.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-25.5",
+      "anchor": "quiz-25-5",
+      "solution_path": "25-machine-learning-system-design/05-case-studies/solutions/25.5.md",
+      "retry_path": "25-machine-learning-system-design/05-case-studies/practice/25.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "25-machine-learning-system-design/evidence/runs.json",
+    "review_evidence": "25-machine-learning-system-design/review.md"
+  }
+]

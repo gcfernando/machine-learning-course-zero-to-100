@@ -1,0 +1,272 @@
+[
+  {
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1.png",
+    "labels": [
+      "Input query \u2014 \"Blue\"",
+      "Fitting and representation \u2014 Turn category names into model inputs",
+      "Checked result \u2014 [[0, 1, 0]]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/01-categorical-encoding/README.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-1.png",
+    "labels": [
+      "Input query \u2014 \"Green\"",
+      "Fitting and representation \u2014 Give an unordered category its own column",
+      "Checked result \u2014 [0, 0, 1]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/01-categorical-encoding/01-give-an-unordered-category-its-own-column.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-2.png",
+    "labels": [
+      "Input query \u2014 \"Medium\"",
+      "Fitting and representation \u2014 Encode a true order explicitly",
+      "Checked result \u2014 1"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/01-categorical-encoding/02-encode-a-true-order-explicitly.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-3.png",
+    "labels": [
+      "Input query \u2014 [0,0,1,1]",
+      "Fitting and representation \u2014 Keep target information out of a row\u2019s encoding",
+      "Checked result \u2014 [1.0, 1.0, 0.0, 0.0]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/01-categorical-encoding/03-keep-target-information-out-of-a-row-s-encoding.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-4.png",
+    "labels": [
+      "Input query \u2014 \"north\"",
+      "Fitting and representation \u2014 Control a growing category vocabulary",
+      "Checked result \u2014 2 0.5 north"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/01-categorical-encoding/04-control-a-growing-category-vocabulary.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2.png",
+    "labels": [
+      "Input query \u2014 60",
+      "Fitting and representation \u2014 Choose a scale in the fitting partition",
+      "Checked result \u2014 0.5"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/README.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-1.png",
+    "labels": [
+      "Input query \u2014 120",
+      "Fitting and representation \u2014 Test min-max scaling beyond its fitted endpoints",
+      "Checked result \u2014 1.25 1.0"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/01-test-min-max-scaling-beyond-its-fitted-endpoints.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-2.png",
+    "labels": [
+      "Input query \u2014 70",
+      "Fitting and representation \u2014 Reuse the training mean and spread",
+      "Checked result \u2014 2.0"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/02-reuse-the-training-mean-and-spread.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-3.png",
+    "labels": [
+      "Input query \u2014 100",
+      "Fitting and representation \u2014 State the logarithm base and its domain",
+      "Checked result \u2014 4.615"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/03-state-the-logarithm-base-and-its-domain.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-4.png",
+    "labels": [
+      "Input query \u2014 1000",
+      "Fitting and representation \u2014 Measure robust scaling with an explicit quartile rule",
+      "Checked result \u2014 3.9104"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/04-measure-robust-scaling-with-an-explicit-quartile-rule.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-5.png",
+    "labels": [
+      "Input query \u2014 -1",
+      "Fitting and representation \u2014 Fit a power transform inside training",
+      "Checked result \u2014 -0.7614"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/05-fit-a-power-transform-inside-training.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-6.png",
+    "labels": [
+      "Input query \u2014 25",
+      "Fitting and representation \u2014 Inspect rank mapping and boundary behavior",
+      "Checked result \u2014 0.625"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/06-inspect-rank-mapping-and-boundary-behavior.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-7.png",
+    "labels": [
+      "Input query \u2014 [3,4]",
+      "Fitting and representation \u2014 Distinguish column scaling from row normalization",
+      "Checked result \u2014 [[0.6, 0.8]]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/07-distinguish-column-scaling-from-row-normalization.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3.png",
+    "labels": [
+      "Input query \u2014 (3,6)",
+      "Fitting and representation \u2014 Build a feature that exists at prediction time",
+      "Checked result \u2014 2.0"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/03-feature-construction/README.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-1.png",
+    "labels": [
+      "Input query \u2014 12",
+      "Fitting and representation \u2014 Declare bin edges and boundary inclusion",
+      "Checked result \u2014 Child"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/03-feature-construction/01-declare-bin-edges-and-boundary-inclusion.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-2.png",
+    "labels": [
+      "Input query \u2014 [2,3]",
+      "Fitting and representation \u2014 Inspect polynomial terms and interactions",
+      "Checked result \u2014 [[2, 3, 4, 6, 9]]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/03-feature-construction/02-inspect-polynomial-terms-and-interactions.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-3.png",
+    "labels": [
+      "Input query \u2014 5",
+      "Fitting and representation \u2014 Give domain features units and a cutoff",
+      "Checked result \u2014 1 10.0"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/03-feature-construction/03-give-domain-features-units-and-a-cutoff.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-4.png",
+    "labels": [
+      "Input query \u2014 [2,4,6]",
+      "Fitting and representation \u2014 Bound automated feature generation",
+      "Checked result \u2014 {'count': 3, 'sum': 12, 'mean': 4.0}"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/03-feature-construction/04-bound-automated-feature-generation.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-5.png",
+    "labels": [
+      "Input query \u2014 3",
+      "Fitting and representation \u2014 Check spline boundaries and historical windows",
+      "Checked result \u2014 [3, 1, 0]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/03-feature-construction/05-check-spline-boundaries-and-historical-windows.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/figures/8-4.png",
+    "labels": [
+      "Input query \u2014 120",
+      "Fitting and representation \u2014 Select a transformation for the task contract",
+      "Checked result \u2014 1.0"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/README.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5.png",
+    "labels": [
+      "Input query \u2014 [4,1]",
+      "Fitting and representation \u2014 Keep a feature only for a stated reason",
+      "Checked result \u2014 [[4]]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/05-feature-selection/README.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-1.png",
+    "labels": [
+      "Input query \u2014 [3,0]",
+      "Fitting and representation \u2014 Match a filter statistic to its inputs",
+      "Checked result \u2014 [2.6667, 0.0] 0"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/05-feature-selection/01-match-a-filter-statistic-to-its-inputs.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-2.png",
+    "labels": [
+      "Input query \u2014 [10,0]",
+      "Fitting and representation \u2014 Compare feature subsets within development",
+      "Checked result \u2014 [True, False]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/05-feature-selection/02-compare-feature-subsets-within-development.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-3.png",
+    "labels": [
+      "Input query \u2014 [5,1]",
+      "Fitting and representation \u2014 Inspect selection inside model fitting",
+      "Checked result \u2014 [5.6446, 0.0]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/05-feature-selection/03-inspect-selection-inside-model-fitting.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-4.png",
+    "labels": [
+      "Input query \u2014 [12,0]",
+      "Fitting and representation \u2014 Measure importance on a held-out development set",
+      "Checked result \u2014 [6.4, 0.0]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/05-feature-selection/04-measure-importance-on-a-held-out-development-set.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-5.png",
+    "labels": [
+      "Input query \u2014 5.0",
+      "Fitting and representation \u2014 Read a feature comparison with its units",
+      "Checked result \u2014 {'items': 3.0, 'id': 0.2}"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/05-feature-selection/05-read-a-feature-comparison-with-its-units.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-6.png",
+    "labels": [
+      "Input query \u2014 [20,0]",
+      "Fitting and representation \u2014 Measure how a selected feature changes across folds",
+      "Checked result \u2014 [3, 0]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/05-feature-selection/06-measure-how-a-selected-feature-changes-across-folds.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/figures/8-6.png",
+    "labels": [
+      "Input query \u2014 [4,8]",
+      "Fitting and representation \u2014 Reduce dimensions without using future outcomes",
+      "Checked result \u2014 [[4.0, 8.0]]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/README.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/07-pipelines/figures/8-7.png",
+    "labels": [
+      "Input query \u2014 (3,\"express\")",
+      "Fitting and representation \u2014 Keep preprocessing and prediction together",
+      "Checked result \u2014 [[0.5227, 0.4773]]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/07-pipelines/README.md"
+  },
+  {
+    "path": "08-feature-engineering-and-feature-selection/07-pipelines/figures/8-7-1.png",
+    "labels": [
+      "Input query \u2014 (None,\"drone\")",
+      "Fitting and representation \u2014 Trace feature names, unknowns and schema at inference",
+      "Checked result \u2014 [[3.0, 0.0, 0.0]]"
+    ],
+    "source": "08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md"
+  }
+]

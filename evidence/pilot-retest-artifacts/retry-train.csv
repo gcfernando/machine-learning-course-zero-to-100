@@ -1,0 +1,7 @@
+stock_id,warehouse,quantity
+R1,north,2
+R2,south,7
+R2,south,7
+R3,north,11
+R4,south,
+R5,north,many

@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "code_cells": 9,
+  "environment": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "notebook_sha256": "a88313d655a53fac7fcde260f290ee652af25a8f6f8f7b39bcb7f1136faf072b",
+  "executed_copy_sha256": "d74e8d852b30dfac7ef18eef91f2919d4307f7a89d88aa5f7a6435471b08bd74",
+  "stdout_agrees_with_published_executed_notebook": true,
+  "rendered_figures": [
+    "06-exploratory-data-analysis-eda/01-goals-of-eda/figures/6.1.1.png",
+    "06-exploratory-data-analysis-eda/01-goals-of-eda/figures/6.1.png",
+    "06-exploratory-data-analysis-eda/02-understanding-data-types/figures/6.2.1.png",
+    "06-exploratory-data-analysis-eda/02-understanding-data-types/figures/6.2.2.png",
+    "06-exploratory-data-analysis-eda/02-understanding-data-types/figures/6.2.png",
+    "06-exploratory-data-analysis-eda/03-univariate-analysis/figures/6.3.png",
+    "06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/figures/6.4.png",
+    "06-exploratory-data-analysis-eda/05-specialized-eda/figures/6.5.png",
+    "06-exploratory-data-analysis-eda/06-eda-tooling/figures/6.6.png"
+  ]
+}

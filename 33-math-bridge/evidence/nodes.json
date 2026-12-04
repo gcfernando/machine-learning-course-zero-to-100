@@ -1,0 +1,138 @@
+[
+  {
+    "id": "33.4",
+    "role": "topic",
+    "parent": "33",
+    "path": "33-math-bridge/04-trigonometry-complex/README.md",
+    "objective": "Use angles and complex coordinates",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K3"
+    ],
+    "pair": {
+      "image": "33-math-bridge/04-trigonometry-complex/figures/33.4.png",
+      "example_id": "math-33.4",
+      "fixture_id": "math02-33.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-33.4",
+      "anchor": "quiz-33-4",
+      "solution_path": "33-math-bridge/04-trigonometry-complex/solutions/33.4.md",
+      "retry_path": "33-math-bridge/04-trigonometry-complex/practice/33.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "33-math-bridge/evidence/runs.json",
+    "review_evidence": "33-math-bridge/review.md"
+  },
+  {
+    "id": "33.4.1",
+    "role": "section",
+    "parent": "33.4",
+    "path": "33-math-bridge/04-trigonometry-complex/01-read-amplitude-frequency-and-phase.md",
+    "objective": "Read amplitude,frequency and phase",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K3"
+    ],
+    "pair": {
+      "image": "33-math-bridge/04-trigonometry-complex/figures/33.4.1.png",
+      "example_id": "math-33.4.1",
+      "fixture_id": "math02-33.4.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-33.4.1",
+      "anchor": "quiz-33-4-1",
+      "solution_path": "33-math-bridge/04-trigonometry-complex/solutions/33.4.1.md",
+      "retry_path": "33-math-bridge/04-trigonometry-complex/practice/33.4.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "33-math-bridge/evidence/runs.json",
+    "review_evidence": "33-math-bridge/review.md"
+  },
+  {
+    "id": "33.5",
+    "role": "topic",
+    "parent": "33",
+    "path": "33-math-bridge/05-reasoning-proof/README.md",
+    "objective": "Check the logic behind a claim",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K3"
+    ],
+    "pair": {
+      "image": "33-math-bridge/05-reasoning-proof/figures/33.5.png",
+      "example_id": "math-33.5",
+      "fixture_id": "math02-33.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-33.5",
+      "anchor": "quiz-33-5",
+      "solution_path": "33-math-bridge/05-reasoning-proof/solutions/33.5.md",
+      "retry_path": "33-math-bridge/05-reasoning-proof/practice/33.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "33-math-bridge/evidence/runs.json",
+    "review_evidence": "33-math-bridge/review.md"
+  },
+  {
+    "id": "33.5.1",
+    "role": "section",
+    "parent": "33.5",
+    "path": "33-math-bridge/05-reasoning-proof/01-state-assumptions-in-a-proof.md",
+    "objective": "State assumptions in a proof",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K3"
+    ],
+    "pair": {
+      "image": "33-math-bridge/05-reasoning-proof/figures/33.5.1.png",
+      "example_id": "math-33.5.1",
+      "fixture_id": "math02-33.5.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-33.5.1",
+      "anchor": "quiz-33-5-1",
+      "solution_path": "33-math-bridge/05-reasoning-proof/solutions/33.5.1.md",
+      "retry_path": "33-math-bridge/05-reasoning-proof/practice/33.5.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "33-math-bridge/evidence/runs.json",
+    "review_evidence": "33-math-bridge/review.md"
+  }
+]

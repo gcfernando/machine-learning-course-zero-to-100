@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "cases": 9,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "page_sha256": "162ae4d1e682007c0037d8fedbae24845668ebb9e932fecb1b5f2694bfd573af",
+  "method": "Actual execution of every supplied Python block and all its assertions. Framework/cloud products are documented orientation, not executed services.",
+  "records": [
+    {
+      "case": 1,
+      "status": "passed",
+      "code_sha256": "bfcbaba29aae9b968ee3a1aee22387904cf29daa4ca70eddc44b6dcaaa261d7a",
+      "stdout": "feasible build unique routed events 2\n"
+    },
+    {
+      "case": 2,
+      "status": "passed",
+      "code_sha256": "ba8cd729271d64855f51339e2b2bf73e7d81c96c90c7ea8bab8304373fe29224",
+      "stdout": "champion v2 v3 requires contract review\n"
+    },
+    {
+      "case": 3,
+      "status": "passed",
+      "code_sha256": "00b19559cdf4a7b2518a1aaff12e85cbf994b78fd26a9affaa5817edf6ddb163",
+      "stdout": "candidate trigger True failed-validation schedule []\n"
+    },
+    {
+      "case": 4,
+      "status": "passed",
+      "code_sha256": "50345e8acd24cd18781c323a0aba91960234a32009ca97a35f3cca99be896df6",
+      "stdout": "desired 3 additional ready replicas needed 2\n"
+    },
+    {
+      "case": 5,
+      "status": "passed",
+      "code_sha256": "9dcb88d6d5e2362bb4fe75d7d6cd8cc54aa70dbc6d8ea9b72ce097e5bc99f671",
+      "stdout": "required replicas 2 accepted 2 deferred 1 active green\n"
+    },
+    {
+      "case": 6,
+      "status": "passed",
+      "code_sha256": "c65b87d2a684a319abeb0251fa97f3fb44966257cbfe735bd248fb0483296eb9",
+      "stdout": "batches [[0, 1, 2], [20]] stream total 5 handler {'minutes': 6.0}\n"
+    },
+    {
+      "case": 7,
+      "status": "passed",
+      "code_sha256": "0aa63a5f4ef7813f23b12e4bb6332ce958d909b41b5a998e77b8299e75f320c8",
+      "stdout": "student 2.5 1.0 pruning output change 0.04\n"
+    },
+    {
+      "case": 8,
+      "status": "passed",
+      "code_sha256": "c1f2d8d6e1784c10e877eb5df45311c015552219015f5b8f267673954ffeae8f",
+      "stdout": "eligible benchmark new-site distinct evidence types 2\n"
+    },
+    {
+      "case": 9,
+      "status": "passed",
+      "code_sha256": "a623f3849eea6f395bf07919e8c96cd64f12b1540a22d369ccf76379971cea87",
+      "stdout": "normalized ranks [0.214811, 0.3974, 0.38779]\n"
+    }
+  ]
+}

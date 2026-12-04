@@ -1,0 +1,5172 @@
+{
+  "browser": "159.0.8154.6",
+  "method": "Chromium accessibility tree of a temporary Python-Markdown rendering; keyboard disclosure activation",
+  "pages": 573,
+  "numbered_headings": 577,
+  "summary": {
+    "headings": 1532,
+    "links": 5775,
+    "images": 548,
+    "column_headers": 30,
+    "disclosures": 551
+  },
+  "cases": [
+    {
+      "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+      "sha256": "2a32d83f5bd0215c7cc725154749bc95079478a251670558a40a3231d6c7b029",
+      "headings": 3,
+      "links": 16,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+      "sha256": "703bb428bcd1b213d9cab9cb52655c80a678f8f00c8e666ef18a3569c09e02e3",
+      "headings": 4,
+      "links": 14,
+      "images": 1,
+      "column_headers": 3,
+      "disclosures": 1
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+      "sha256": "3848b81225d0d5288773bba1cde9e55adf5fdfa4c741a1929620c47dbb407b60",
+      "headings": 3,
+      "links": 11,
+      "images": 1,
+      "column_headers": 2,
+      "disclosures": 1
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/README.md",
+      "sha256": "b9e0797e12636efd4a1d8d67794f5a015df2132a969853d0df46edf09cbac07d",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 2,
+      "disclosures": 1
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/05-visuals-and-python/README.md",
+      "sha256": "921946063910af32b5775651a117ae220695e31be962d1919792d25b096aa1d9",
+      "headings": 3,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/06-learn-from-zero/README.md",
+      "sha256": "0d58e2823612d3bf483bf3f1bb3f79cf235bec19e646a324590fb3168f81018a",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+      "sha256": "8a1d413b343bcaf43702b951052c965bdc86662a3e9eac624e9beaae6424ac1d",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/README.md",
+      "sha256": "5f387b08249b9d27526489c361b624b1ab995256076ccc5a1304054ef96fb6da",
+      "headings": 2,
+      "links": 15,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md",
+      "sha256": "2559b34992a8e7f475092bfbd71212311e85ce3697bba15751848e3d13cbdbb2",
+      "headings": 3,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/02-efficient-numerical-code.md",
+      "sha256": "1f5f5cce6168c855fd9330cb38f811c4d35563ad06272a647613ac17dfe53ba6",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/03-trace-debug-test.md",
+      "sha256": "f2468edf0e5af9a61ce78c82529553a005f55c563ac28a74faa8dd3eb942702e",
+      "headings": 5,
+      "links": 17,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/README.md",
+      "sha256": "7df221f3918f0835f0b818bdaa7b112ee20d181c8f3df86a843107fee95a1ce1",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md",
+      "sha256": "ddf20ae471591029c0549af51217745f07259a4c164248a24ebe794303f5a135",
+      "headings": 4,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md",
+      "sha256": "2e230684d92a6b85e822a16dc0bf4832889080026b3be90b68edeeb8f0f72c1d",
+      "headings": 4,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/03-visualization-libraries.md",
+      "sha256": "f2e9d6dd9e6e3736c415e992c3977826cf4151f0d9433851eacf02eabf3532ee",
+      "headings": 4,
+      "links": 12,
+      "images": 2,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md",
+      "sha256": "627398437ca08e114fa508a963bface749642400b204ef4d35d1ae43aa78c10e",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/05-array-and-table-operations.md",
+      "sha256": "608889a90729acb4661a21a4516244960487c04de3e150f25ff30afd71962647",
+      "headings": 3,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/README.md",
+      "sha256": "62f5ba01fdf5d59a2e665e12213795ff90084b386bd063d8d94f895f4b86685f",
+      "headings": 4,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/03-supporting-tools/01-development-environment.md",
+      "sha256": "6a6db3b29fe3e2c5761f4f9fc48a6cc45f112b614332ffb85b99dd435ee5c77e",
+      "headings": 3,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/03-supporting-tools/02-version-control.md",
+      "sha256": "8e892e78be32c5c12dc34df4fa8038674027f27d61cdbf612b859b03bd239973",
+      "headings": 4,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/03-supporting-tools/03-data-access.md",
+      "sha256": "a4e733287a20d60f16bd10cbe1eb702bbae216fa91a55f9e41187605b0891a43",
+      "headings": 4,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/03-supporting-tools/04-compute-environments.md",
+      "sha256": "537c69c9b4ff63a8ba704855c82e04a3db0039057966f96c7b7843464613ac02",
+      "headings": 3,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/03-supporting-tools/05-read-exchange-and-serialize.md",
+      "sha256": "67c6cdd3a3aa4f2250d54e362179448ca0794410e7776c8da3614c92fe7a3a0d",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/03-supporting-tools/README.md",
+      "sha256": "b6c7a53fb1ffdafad87173a036b071331e022d0def7867d4a3e2fb7e4e00e9f4",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/README.md",
+      "sha256": "0a4926df6954da813a45cbe18f6b74bb41beaa7dcbf53eb23b882cbfb6054d64",
+      "headings": 2,
+      "links": 14,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md",
+      "sha256": "8b10ab506ca35dda0f117ad6caf0d1c500539c24cb5c79a5ff62b55b91f4c1e2",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/01-linear-algebra/02-vector-spaces-and-projections.md",
+      "sha256": "9cce4d8d29b4f2b87250a216af1da8aadccc963c5f10b61f4474ea663da17752",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/01-linear-algebra/03-decompose-a-matrix-into-simpler-maps.md",
+      "sha256": "c5b63d431f80ade485a352ea057d04e3ffe01243644bc3e3a0feabfc527dc6f1",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/01-linear-algebra/04-solve-a-small-prediction-system.md",
+      "sha256": "433b8859bd4f4de71b4f91aa32c62946e4c8ca52b2ef7365cc1bbd138a519631",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/01-linear-algebra/README.md",
+      "sha256": "2f2572a2e89234e392e19e2cab1a4b552e5621a09c35e94960b89e6addffd3c4",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/02-calculus/01-derivatives-from-nearby-values.md",
+      "sha256": "dceaca7987a8e5be4c61ed0d1cf08e6ebae2c3cbd04db7b37528226cc1cef8d6",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/02-calculus/02-gradients-and-second-order-changes.md",
+      "sha256": "26bca3a5e0bdab962e4cee1aaccb57676a94c5f535d21fab4958a3aa93b6f8ec",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/02-calculus/03-integrals-as-accumulated-amounts.md",
+      "sha256": "ac6c0dad0c1e3922eabf3b6f6c12516ae79125cc2b591f0ed9e2a907a3720b9f",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/02-calculus/04-matrix-calculus-and-automatic-differentiation.md",
+      "sha256": "7cfec7ac19a967c387ab305a461171b0f98570cbba1afa682a12dcaa08599a55",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/02-calculus/05-verify-a-derivative-numerically.md",
+      "sha256": "acff0281ecde638b9decb8e99063f236f5163c08478a62f667c11495f554e0b1",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/02-calculus/README.md",
+      "sha256": "1cfe8f64abba6ec8d023b05ea6e7852141dc75a7a5fc72c92655c26b3803257e",
+      "headings": 4,
+      "links": 14,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/03-optimization/01-minima-convexity-and-existence.md",
+      "sha256": "c1b22048e9ceb6cf796b66c67a58ace28cd66c11dfb5a87663c5471ca1141f23",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/03-optimization/02-gradient-steps-and-learning-rates.md",
+      "sha256": "3e429043af6038e0e1a2c6b52bb0305de49fc068c4bcad6dac6d2b1238816bb0",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/03-optimization/03-constraints-and-multipliers.md",
+      "sha256": "b3cc5f25fc4ce1f105e399d3f1f96353adfda575191da05d8f8a199657fb622e",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/03-optimization/04-coordinate-and-proximal-updates-when-to-stop.md",
+      "sha256": "397fba4a000a9b09b727f3c9f51a59c110938f77e3f0dfd5dba3fcd37cb7e0c2",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/03-optimization/README.md",
+      "sha256": "43ab406b49ca6f37bd8ab13ad7b739aa844cccebe1b12661a9d17a1807f45b0f",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/04-information-theory/01-read-information-from-a-joint-table.md",
+      "sha256": "ab23bc1afe82903b2533e5d8cc1bb9081f950caf10d0e618255a193f5c7e80a4",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/04-information-theory/README.md",
+      "sha256": "3e31df287e0d3bfc1c12aa00191ce2203aaaa052b74dd1662b4ba2e9e16fd91d",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/05-numerical-computing/01-check-stability-against-a-reference.md",
+      "sha256": "4b111d2772af05a04e689c09392405eeb3d993169a8c820da6f5c0def72731e1",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/05-numerical-computing/README.md",
+      "sha256": "cc684528a6a68005b50babc364a9868fcdd7cc7466e2b1be2bc9c1e8e3a0d00e",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "02-mathematical-foundations/README.md",
+      "sha256": "f04f5c0e75fdc5b379aa6c286c7c4f1fa17b67a7141e941a94a2cfd47e21fe2d",
+      "headings": 1,
+      "links": 11,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "03-probability-and-statistics/01-probability-theory/01-fundamentals.md",
+      "sha256": "dccaa6213cd27a55f5af8c12885c6e0ccc4e80849adf656afac2299014d6fe3c",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/01-probability-theory/02-random-variables.md",
+      "sha256": "acc6ce7e3bcb98818f26da72976b8060fc3beef8bda48308a5be3226534c8530",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/01-probability-theory/03-common-probability-distributions.md",
+      "sha256": "ad290a7daad803719e39d26294abca4bfed34eb43637100d74fff38f5461eda5",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/01-probability-theory/04-limit-theorems.md",
+      "sha256": "fd1cd48bff280bde0661df069e20688904a57ffb4186a019f6007b5e742b6dbd",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/01-probability-theory/05-conditional-expectation-and-transformed-variables.md",
+      "sha256": "db25e25be71f1ca6a390a5eee75ddd7038b874d4c537dce7c9b9890cc86c2c9a",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/01-probability-theory/README.md",
+      "sha256": "fd3f35c6ce767759fa38a1e1875db1b0015601c0654f9412f4b8841b5a00709e",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/02-descriptive-statistics/README.md",
+      "sha256": "1be4df8c58f27034a1bc83da9c81105728e58677d6e5a3273eb2b8dcc43c8770",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/03-inferential-statistics/01-sampling-and-estimation.md",
+      "sha256": "9d7b054a34a56e12ff7ed2f0dfcdd394fcb0ef57d5044a93ac2b47a989d04e30",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/03-inferential-statistics/02-hypothesis-testing.md",
+      "sha256": "9a428e5120fa5d3a4d90e7130b5a348b8286ed7f9d172d46e9160e4c83fc5726",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/03-inferential-statistics/03-experimentation-and-a-b-testing.md",
+      "sha256": "ee132892c5e36bc4646689ae8dee0ee37970bf59bb354ea5ffdaa1503ca37e1d",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/03-inferential-statistics/04-sampling-distributions-intervals-and-resampling.md",
+      "sha256": "02d263219ee60411f492d06ab9d120e161a1004c09fa94c9ca9663c975b0965d",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/03-inferential-statistics/05-design-a-randomized-experiment.md",
+      "sha256": "d94b6b960364fc50e3959beae6b0d894148965a1eed59025a0090e2143971969",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/03-inferential-statistics/06-check-that-an-a-b-test-ran-as-planned.md",
+      "sha256": "df905a6d37413aa0ac185c1827d2fcce3b6803ef44bec226107d8e91023f9f94",
+      "headings": 2,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/03-inferential-statistics/README.md",
+      "sha256": "2acd5d986e78504f5e051ce679e17d950f1db2484582f5b2fd1d0590d53bebd3",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/04-bayesian-statistics/README.md",
+      "sha256": "62cb25ee940d588a06591848adaff971fd01237ecb5153e88663f6f83a67148e",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/05-causal-inference-optional-advanced/01-identification-estimation-and-sensitivity.md",
+      "sha256": "56adaabf9f97d9095d66554365d65e0c8a94fa3a73d4006fd13677b68e25bd08",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/05-causal-inference-optional-advanced/README.md",
+      "sha256": "a6340d06ac5bccc8621a4044e6dd8b77332d62ae209e5fd815a8e8dd3ec611d9",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "03-probability-and-statistics/README.md",
+      "sha256": "b1a549d2b37a7d6e89d89aaa26ec64a433ba7d039f32f61e02622b9c02340cd0",
+      "headings": 1,
+      "links": 21,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "04-machine-learning-fundamentals/01-what-is-machine-learning/README.md",
+      "sha256": "4ebf73b0ff30b0146a842e74d7121ad36dffc6670276d1953bc80b329c1d4ad4",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/02-learning-paradigms/README.md",
+      "sha256": "66cbc1a0b17be45937ee87c1d91b9067f623c7c0799b69206af19cc4ce259c97",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/03-supervised-task-types/README.md",
+      "sha256": "067187e5f4ae45b5beadf96e4932cd0055c14460641b05f475c4fd22ec8d5414",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/04-core-concepts/01-formal-setup.md",
+      "sha256": "1915da5991360807a34e6f6afdb203f31571267090bd64c80b3077f8d4ba5b0d",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/04-core-concepts/02-generalization.md",
+      "sha256": "83dbefffa5af45292a7780014e3e828a2c16ff23950f71b3c9a9bce796889b95",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/04-core-concepts/03-limits-and-principles.md",
+      "sha256": "6dfa05535f78ccae8ebfe5fe6e7fc58ff3797e3d97c2ab68d449390e6cac7663",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/04-core-concepts/04-parametric-and-non-parametric.md",
+      "sha256": "a2b502eacac0af9c95e5c65cda6abf60ef51e8c0bf7d1ff56bd0c98c21d7d2d7",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/04-core-concepts/05-risk-and-decisions.md",
+      "sha256": "c503afb4bfaf0f7d6df2ec6a5940e110ef4a9f0bedbc1a14000694ae6b94ba42",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/04-core-concepts/README.md",
+      "sha256": "896904091d730fa9e9b2d18840eb24b56f9292f65c6adedf7b2aa0e609e55039",
+      "headings": 4,
+      "links": 17,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/05-lifecycle/01-decide-if-ml-is-needed.md",
+      "sha256": "04ce03a548b0a00791928010e44a95e55631f91006e7c96923b4040166817f25",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/05-lifecycle/README.md",
+      "sha256": "69683dcd0ef0289b1d3db425327c6755d9261b5836a9b465d767849820f192ae",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 2,
+      "disclosures": 1
+    },
+    {
+      "path": "04-machine-learning-fundamentals/README.md",
+      "sha256": "a502bb44c52b399076d5ee8e547aa2e2ca70b9277b5fb8580e9b4ee24b696bf5",
+      "headings": 2,
+      "links": 10,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md",
+      "sha256": "58c525147b46cd7acf2e1f1016a521ed73312d9e2a76bcb8c439db41b2fd1325",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md",
+      "sha256": "39c58949487be32408c187281ffce964caaf60190a1adf2e1c499f3ae845d79d",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/03-connect-model-errors-to-decision-costs.md",
+      "sha256": "0250b02c33995b51555d18567d371c68e69de051a1f35d443967a4c11422ce20",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/04-make-constraints-measurable.md",
+      "sha256": "a62e35ea0f8c6bae7a93a3283c396f21f9514b2c8480b650772d2a5cd10b7370",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md",
+      "sha256": "b13582c92112bf6ef5089e9efb042d4c06b8c6e6a0fad3ee5052b6ab21b29f7c",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/README.md",
+      "sha256": "b1ad3c4d831b695964321816218c108549a52b3c3fc843d87aa6fb85eb1842d0",
+      "headings": 4,
+      "links": 14,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/02-data-collection/01-identify-source-formats-and-acquisition-limits.md",
+      "sha256": "bf8361e27b698ba91175f8f8bb00d74b08ebcf873f3893e53038c059e831c812",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/02-data-collection/02-keep-version-metadata-and-lineage.md",
+      "sha256": "11ba9697810e4828d5775146cef6b1535191c9502c513471133b102e927c3625",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/02-data-collection/03-write-annotation-rules-before-collecting-labels.md",
+      "sha256": "42eaf013e3c5574ce10f8fc05dd656a33bc1609b311d2295812a7c75b6708d57",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/02-data-collection/04-audit-quality-beyond-missing-cells.md",
+      "sha256": "52a78ae2e2ddef92d85721a6bcc2d02a4eb126ba141231a910cf758574d6e47d",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/02-data-collection/05-minimize-data-and-control-its-use.md",
+      "sha256": "7ae537489a0126371040ec5cef21ba08a02a2958024bf319f67f9f3055f7ac25",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/02-data-collection/06-build-a-dataset-as-it-existed-at-prediction-time.md",
+      "sha256": "c92517064fb2c2bf26fdbbbfae6bbd2d01dcb092d7e65222efe441eb1bb3ec17",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/02-data-collection/07-audit-label-validity-and-acquisition-coverage.md",
+      "sha256": "693e453b29a8d292bb5451ed5f461909dcd72ca9f17d1093fc0097cc2c5ed109",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/02-data-collection/08-join-tables-while-keeping-one-row-per-order.md",
+      "sha256": "2b18b3b95c58d2ab27a717e53d9cf40250b508b40444c68f5c3b820590504bfb",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/02-data-collection/README.md",
+      "sha256": "9183ff9a11139b2190ca95bad86ae6df4c8f20c503005a3c9361d9d4241a3da7",
+      "headings": 4,
+      "links": 17,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/README.md",
+      "sha256": "4ccf4eeaca183ebbf7885ee14c4934d64b34d5f7a0d1d502ee938901ef149d8d",
+      "headings": 1,
+      "links": 9,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/01-goals-of-eda/01-profile-development-data.md",
+      "sha256": "71c21924f481df206e370bd9dd0b20b9d232c2b8df482418d4fbeb08c7731c4d",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/01-goals-of-eda/README.md",
+      "sha256": "e0428b34a92503aa8ed713b81f4f81a345f837a5eacfbe4c03762421fb3850c5",
+      "headings": 4,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/02-understanding-data-types/01-statistical-data-types.md",
+      "sha256": "9a925f9ed84269f55a54e8d863f9a126e99a8a3dc94282ff09a9800a3b252388",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/02-understanding-data-types/02-issues-and-preprocessing.md",
+      "sha256": "ad1b0dec8331a02dd112aa12f2958013137e2c2cdee295721047f8535379033a",
+      "headings": 3,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/02-understanding-data-types/README.md",
+      "sha256": "34ccaf8314619a45f51ffe60bc575a1d4a5d3571e5a67112bfe4979115000c6c",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/03-univariate-analysis/README.md",
+      "sha256": "9751dbc05f75db613c4837bb33cd7106a4fc5455e06cc4445796237b6f4a60dd",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/README.md",
+      "sha256": "a232ab8264debe7f185f10ba05f8c5f684bbf62203fc43a5f24a3d5a63fd845e",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/05-specialized-eda/README.md",
+      "sha256": "495788aadb99833daca7acab4f63a14ea748a1899d1ad96481b62daab7d01a27",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/06-eda-tooling/README.md",
+      "sha256": "fd82ac96db332b77811fa323ab61b734ec21cfb9f16c8d04fc4857957cec156e",
+      "headings": 3,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/README.md",
+      "sha256": "494ce488bf1c4bad29fd6fc63835f717feb382902fb509ffb98fc84278ec7442",
+      "headings": 5,
+      "links": 14,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md",
+      "sha256": "dd0f323487d1b5ea016644dbc3f6785d11eb7fe2b19bdda5f57ccce14224dac5",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/02-understanding-missingness-mechanisms.md",
+      "sha256": "c890424a0c3c1542a46f1f402e7bf2a5cfa086b7076db53d146180a7d7c51e18",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/03-handling-strategies.md",
+      "sha256": "7a4027bb73c91d3821e760c8af4f26eb28fbb5bd631d1378f22b5976a43c2b62",
+      "headings": 10,
+      "links": 17,
+      "images": 5,
+      "column_headers": 0,
+      "disclosures": 5
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/README.md",
+      "sha256": "23e6958e72c26ec2eff4903aa83e0b584ab691d34073989358973b2873a83de5",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/02-removing-duplicates/01-exact-duplicates.md",
+      "sha256": "139021f5cfbe4f7ccf57e83a2bfe7dc9de396a69916ce0211d7c4f0e9a1c2eef",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/02-removing-duplicates/02-near-duplicates.md",
+      "sha256": "f77067883907e84e9a47c5e12c7cb00760635cf886f480273add8c3a1d012480",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/02-removing-duplicates/README.md",
+      "sha256": "cd0ef5115d9a85508d8435803d9724edddb70ddf254522f450a597545cae0642",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/01-standardizing-formats.md",
+      "sha256": "cfe67f45df96f23646f4adb9d1c2fd8881bd323544b474aec604a3720eeeeb8b",
+      "headings": 4,
+      "links": 9,
+      "images": 2,
+      "column_headers": 0,
+      "disclosures": 2
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/02-fixing-typos-and-spelling-variations.md",
+      "sha256": "f238c78d1170a03a34c77b79d474fe45c1614a84433d4cd880bb12a38fc94dbf",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/03-validating-data.md",
+      "sha256": "ca648c4fdc977ce23273074ba9badd480842cde8511e370ca624b355e1f08990",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/README.md",
+      "sha256": "01b09ec63fa7eaf646ea6a5147b43984ffc10a546d1ae1cc27accb70d5a73e2f",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/04-handling-outliers/01-detection-methods.md",
+      "sha256": "82c2cce50e980a3e3dacf693b5a100f873cbd43d96a7b44be1800bc3e17305a5",
+      "headings": 8,
+      "links": 29,
+      "images": 4,
+      "column_headers": 0,
+      "disclosures": 4
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/04-handling-outliers/02-handling-strategies.md",
+      "sha256": "b38c8f36ff7b9aab51e818d936edd6aa9d285301b3def82225c94f070921830f",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/04-handling-outliers/03-choose-a-response.md",
+      "sha256": "4798bad6aa140032b1e0746d1f392de6b115d22c691b70e00ca6a336dd140467",
+      "headings": 3,
+      "links": 6,
+      "images": 2,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/04-handling-outliers/README.md",
+      "sha256": "ee758634c30e57fdfdd4a315ece84e2de8905e29ec5c40767a6efd85af277bbb",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/01-text-data-cleaning.md",
+      "sha256": "61af1b1d377380f0684a0caa438fb41aabe0bebfc2867ccb4ff70889bb286e6c",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/02-boolean-data.md",
+      "sha256": "0e302cdee8008fd62aff4ecbca80947c977106b1a6511a6a089b211e973fc737",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/03-date-and-time-data.md",
+      "sha256": "0c0519067d5351ff2016a168cb805e3c53849d5dd19b3baffb25cdc608c8040b",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/04-large-numbers.md",
+      "sha256": "0a7e6ce05a1bc01add93e4a796a1f262e4350c958aaa408534c41a96ee7e66e5",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/05-image-audio-and-video-data.md",
+      "sha256": "0cdd9bacf1cc1a32df2e00cfb07fbfcf64bb6e3db7e204957a17c6a1110ca55f",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/06-prepare-spatial-and-graph-records.md",
+      "sha256": "b7658d496541a5e623fe30f6beccf602be4e02f5a42d5ae2026fe039e8a8bad1",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/README.md",
+      "sha256": "bf6b0460725c0bc186593a106534f640dd1f797d24e20be7ef648f1f7fb8299b",
+      "headings": 2,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/01-check-probabilities-after-resampling.md",
+      "sha256": "6c6fe997cd94cbc243dea9e7bb9a48effc58f0e2054a511f6b3f6b49b95dff34",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/README.md",
+      "sha256": "ecf8718e05cfec0909726cc044850a64e2d9c8cc7c520cbb8f7330ddb76639f6",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/README.md",
+      "sha256": "db6e89fd47afb8089fa2bf3e36966526a640adfd5590c81f62a50faab05507ed",
+      "headings": 1,
+      "links": 9,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/01-give-an-unordered-category-its-own-column.md",
+      "sha256": "7b1151932b5961c30da99dca41fd6fb3d99e398e648f5162ac6b199ca64031a5",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/02-encode-a-true-order-explicitly.md",
+      "sha256": "07ee87103e992e38aec652dc7feacc6b7e8f01fcececef09930dfa75387f34ed",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/03-keep-target-information-out-of-a-row-s-encoding.md",
+      "sha256": "249ceaf32218130d6664274eb3e7cb0d512d059d3703d65b181822a4801482b2",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/04-control-a-growing-category-vocabulary.md",
+      "sha256": "57da759e039f315e50e409bfa2111fcf79f46ec1ca0ccc8e78db329bcae4508a",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/README.md",
+      "sha256": "e72a8411638d7e79697c176dd9b482f6b94c870dd81b9bc0fa2b496ff887a94b",
+      "headings": 4,
+      "links": 16,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/01-test-min-max-scaling-beyond-its-fitted-endpoints.md",
+      "sha256": "ff6455415e921a8964570c62fbb1cdd858f6d85bfa84ff0c70c778d43b3dc0fb",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/02-reuse-the-training-mean-and-spread.md",
+      "sha256": "cc1c1413797ecc24846e06566f3253f4e9ada15ca14fc560690d440fb2f1ff6b",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/03-state-the-logarithm-base-and-its-domain.md",
+      "sha256": "bdc2c428c9a7356a9f7551a5e9df883ddbca3032afd58270e959c1de70861f6b",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/04-measure-robust-scaling-with-an-explicit-quartile-rule.md",
+      "sha256": "4cdc80661cc944bf9075fb75b67c46bf1a5220c44c11c610fed33bcd3fe46f2f",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/05-fit-a-power-transform-inside-training.md",
+      "sha256": "3afc8705b2da1cc067c31e90501c15751753c8df574e9755ec8f4edba7b52682",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/06-inspect-rank-mapping-and-boundary-behavior.md",
+      "sha256": "455d321a839694c358d3645cdaeb15a3ab04e0fde1a190d836d9e56b7adc5ce9",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/07-distinguish-column-scaling-from-row-normalization.md",
+      "sha256": "74f7599761220cf50163a4aeb6398b6cd8d536c0e55e8e1677cb66afd17ce883",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/README.md",
+      "sha256": "c9dc5079384f66fe7fa04b47e01261e4109c3ef87a59e367cf09f79d2868086b",
+      "headings": 4,
+      "links": 19,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/01-declare-bin-edges-and-boundary-inclusion.md",
+      "sha256": "b4f20dd5006a9c381a2a9ba9e585244949cdfe47f9907d43a2a90f144c2c7a04",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/02-inspect-polynomial-terms-and-interactions.md",
+      "sha256": "1708fa19ee80030fd4c5764a0d0fa9ba0ac3bdfddfce4297b14c65a9e34de8da",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/03-give-domain-features-units-and-a-cutoff.md",
+      "sha256": "89cdc986d300b15bc531c21f9280d525a0902ba2d0a80eeb5a9de1b55460f7e7",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/04-bound-automated-feature-generation.md",
+      "sha256": "ed9c6cde106bce2a6606b303cff24e191e7eacdbf02c8dfa10cfecfe2f1f0194",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/05-check-spline-boundaries-and-historical-windows.md",
+      "sha256": "880d480794b6e8ac07c765a7c5f05a4dd76186c57f085af1a7cf3c460a96eb34",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/README.md",
+      "sha256": "518f3f1d4471b834515d280f2a0a07df1ba90534d96359ba679ad6d3e9afd3e5",
+      "headings": 4,
+      "links": 17,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/README.md",
+      "sha256": "d71ebcaee4d65bd6eb03159534c4b3ea5d3d79d4d20094f6b26aedbc4dbc8243",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/01-match-a-filter-statistic-to-its-inputs.md",
+      "sha256": "264b19545a8f8c4e3d42ac8d684f9ea2e5a7f5eca0e6ec4550fd29e1365f8c9f",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/02-compare-feature-subsets-within-development.md",
+      "sha256": "07a0aab7f1cd482e1c2675ac58a7b695b86a2581ec3b83376fbeac95fc0d7d81",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/03-inspect-selection-inside-model-fitting.md",
+      "sha256": "31dea626f5597ce43e022b90a67e6fb11ac2ae6f38f1ed0a8d07297b076d49da",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/04-measure-importance-on-a-held-out-development-set.md",
+      "sha256": "4335250924436de9f50ead1063db198da9289411b30825bb61d95d8fb6dfc3e8",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/05-read-a-feature-comparison-with-its-units.md",
+      "sha256": "b222e350d1493ad7869ad3254b7824cc8b7a53bf8bb6d30fc33fcfa520814751",
+      "headings": 3,
+      "links": 12,
+      "images": 2,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/06-measure-how-a-selected-feature-changes-across-folds.md",
+      "sha256": "fdc722ab2d3db9fc80da70b5656a7a38bcc4f191720ed89a1cf7d5b5e2ed29c5",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/README.md",
+      "sha256": "3780930211e39334ea9a634388705ab7d30270b233f28f46b54d9fecd6c9892a",
+      "headings": 4,
+      "links": 18,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/README.md",
+      "sha256": "2605636351b2bb7dfce70742a0d401ff0e404550283322d2c37dd7f46da6ed11",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md",
+      "sha256": "31ffedb441157b287b6f1ffdc2c168a6eb5fdf41957fde997a76ebbd422ec80f",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/07-pipelines/README.md",
+      "sha256": "3a9c3ac1877641c0341ec2c2474c8aaefbb5bc2b397473b98d659178db829992",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/README.md",
+      "sha256": "12de24e423bd48b5d3a3979f0a7d671a6357843d1416288e4e41000b694af386",
+      "headings": 2,
+      "links": 12,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md",
+      "sha256": "521cd67845d62ef126f941b3c4782055cd268a1686c227119d9f9e07b120f524",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/01-choose-split-sizes-for-evidence-precision.md",
+      "sha256": "6125b535621160ae59aa8cc8e7d8d55eef5a29de87416339fa70fdb2b0fb6bd1",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/02-stratify-when-class-proportions-matter.md",
+      "sha256": "05cc14ad3fc4dd1bce22bc68e3da2f483ccd3439b9e496d6fca1539d5e85f86e",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/README.md",
+      "sha256": "c4b8b27caac15457fe5eef7c93736f19f1d9098383f14803be25629fb650afbe",
+      "headings": 4,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/01-compare-standard-cross-validation-schemes.md",
+      "sha256": "99b58f64b56bef56f70ee87faf823ff45b9c3b00c11bf05e4f16af1e82f33b0c",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/02-respect-group-and-time-structure.md",
+      "sha256": "ae20e0013be6c9fb77fdc2a79a6aed4e6c08c25a265d8c7a50783d09fe4fcefb",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/03-keep-candidate-selection-inside-nested-validation.md",
+      "sha256": "30da5cbbb12b5074dda91eef20aa02d2f312b3cbb30d3348cb8ad3296324b50a",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/04-choose-the-partition-for-your-deployment-claim.md",
+      "sha256": "304e492afa28141c6df08233884fd2f6f86a8671dbfa4361f14fab4894683e7d",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/05-distinguish-future-existing-and-new-customers.md",
+      "sha256": "7cc3776b183560acbbcd4a5443a34051aa43e0a66d5854fefba6ae325c657dc7",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/06-weight-evaluation-for-the-intended-population.md",
+      "sha256": "885677dac6406b9b65956c185649eb764928f8ec825764aa40ea0b85064893e0",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/README.md",
+      "sha256": "da92300db44c42828ead78e8f118c78a40f0fb537fda48719184ab130518b851",
+      "headings": 4,
+      "links": 15,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/01-trace-leakage-through-data-and-identities.md",
+      "sha256": "064c0ac6cb9d9d28dd9a5c0c6b9fdf384f8029ae6649118340ef7daea812ed97",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/02-fit-every-learned-transformation-on-training-only.md",
+      "sha256": "0271ed47d93798d6e8e7617373ca67c546e38f40a1b2933961b76b6e7560b1d2",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/03-reserve-calibration-policy-and-final-cohorts.md",
+      "sha256": "73992b23e2049f2785823805624341825e7e457691af5fa075aaf693582588d5",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/README.md",
+      "sha256": "580c109402361d644d8b0f43601b8caea1d66bfb0f31880bba9e55933201eaab",
+      "headings": 4,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/05-distribution/README.md",
+      "sha256": "0673b44f7748736f359241218d207951aa90e9b62e6a42185a5c58b3ff527630",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/README.md",
+      "sha256": "ed9cb882f2553f2caab7f7e09460654d477b966c6c15a2b797296e16a4eff303",
+      "headings": 1,
+      "links": 10,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "10-supervised-learning/01-baselines/README.md",
+      "sha256": "2156bc9b419c531bd1b579003f19a34be912c57bfd28888de5ff4218b1461094",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md",
+      "sha256": "7727d020c608d1d2866c19c0524559119cd9cdf0898825e5e09ebf351d44806e",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/02-expand-a-polynomial-feature-inside-the-pipeline.md",
+      "sha256": "a9962b4594bbbd0ed8e96c0b67bb6181bde125005a0f3a049eb5f3072908493d",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/03-shrink-a-coefficient-using-training-fold-evidence.md",
+      "sha256": "1e33886fbc058ceeb0104ee44a266e4fd517136739ceddf98e127a586ea7212f",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/04-reduce-sensitivity-to-one-large-residual.md",
+      "sha256": "6aa1fa2549ab9c296e79fffc6bd51781ad780bc5b57b3c7aa5d01fc436ed9d93",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md",
+      "sha256": "3578bcbd371bdb255e8d61f79ef019e1651706e3acdd9aab07194e2762739d78",
+      "headings": 3,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/06-return-a-transformed-target-to-currency-units.md",
+      "sha256": "fd7ba9d71e032351acd2f3a61fa6e8fc950eab9dc6d911a760936dda26712726",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/07-combine-occurrence-and-positive-count-size.md",
+      "sha256": "f326c0eda76d4b248bc799f191a3de7dd51916f971ba491da0091203bdd41430",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/README.md",
+      "sha256": "074485a1354002590392ab25092640954fc432b57ea9fb634c7177a6ce769ebb",
+      "headings": 4,
+      "links": 16,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/03-linear-models-for-classification/01-trace-logistic-probability-and-its-cutoff.md",
+      "sha256": "0a9833e03d8ecd799f5e3284a0a50289207f72fd94a5915d1c2ee4595e739652",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/03-linear-models-for-classification/02-compare-a-margin-score-with-a-probability.md",
+      "sha256": "d835a9a3e536dee138cb1a307c881d22c716df19f89919a8033975bbbae94d22",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/03-linear-models-for-classification/README.md",
+      "sha256": "79ebb73666ee9c4a202661e4a5a743b6d3923784a75e28917f576c9e8512ff4e",
+      "headings": 4,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/04-instance-based-learning/01-inspect-the-nearest-neighbors-before-trusting-a-prediction.md",
+      "sha256": "72866a3f29297744c04401a3ebc83275abe91e4134a1038b8d3ad01c5f71fcea",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/04-instance-based-learning/README.md",
+      "sha256": "12f36f0be7334eedfbfb95893313d1d75e503046efe0eaab21982779a0941b2a",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/05-probabilistic-models/01-inspect-the-conditional-independence-assumption.md",
+      "sha256": "6515ece4b860c15f7121662ae1cb149aefb75884fe51b0c8cd7ae09549eaab2e",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/05-probabilistic-models/02-compare-a-shared-covariance-with-separate-class-covariance.md",
+      "sha256": "774a20d20a1ece5ed55fd4caa9ab43f33bebce2062329c088897445bfec5f23b",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/05-probabilistic-models/README.md",
+      "sha256": "659a856ec8ee6186efa39830e6707b326d06d3344e512ac4d6c549bbc4d68424",
+      "headings": 4,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/06-support-vector-machines-svm/README.md",
+      "sha256": "8fe970d8c4a0385addfc92a8632105259646f022a6db01cf14f3679df5ee0e02",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/07-decision-trees/README.md",
+      "sha256": "562c3c69261d77be3e2e4668e1b08cde2e0f83b5602144f1266c641fa53deebf",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/08-multi-class-and-multi-label-strategies/01-declare-the-shape-and-cost-of-structured-answers.md",
+      "sha256": "98b3678b8e19ea07da919a50a4056dfb3f04be154d9ef50c5cb416007b613078",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/08-multi-class-and-multi-label-strategies/README.md",
+      "sha256": "9178b390755fddd571ef660ef84442757c594b80c8a0b29400824a3d18080b80",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/09-algorithm-selection-guide/README.md",
+      "sha256": "ced9144c092531b566bef9130c2e0dd81c94bd2fea44e060f9328940bb62ce2d",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "10-supervised-learning/README.md",
+      "sha256": "26aa69f66db95a9ae5dc8d8577f4c0091f372bbe914b23f54da5d3ca71c583d0",
+      "headings": 5,
+      "links": 15,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "11-ensemble-learning/01-ensemble-principles/README.md",
+      "sha256": "535391ada1b4b7674cfc5f4051d770086b3aa52dbb6cf8cffc9fc7889165cac7",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/02-bagging/01-bootstrap-aggregating.md",
+      "sha256": "80ec7b37f3cf2d3469670b1e3e90a35b5e093222f0a18d8306cc858ddd854bef",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/02-bagging/02-random-forest.md",
+      "sha256": "419b1702b2bb71c251ee1d1dbd41a5af72bc57b46d35e553dfbf1e881275535a",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/02-bagging/README.md",
+      "sha256": "81ec0e7e21767cff68b109ef1a3e809187cf9694fd8979837be9b7e97f90a6ec",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/03-boosting/01-adaboost.md",
+      "sha256": "f451ef05186a830c4beb627911f76b21a7ac7b60b26d379519ab19e223ede33c",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/03-boosting/02-gradient-boosting-machines-gbm.md",
+      "sha256": "ba5daee7d14646164f382ccfcd4fdb94753270d724597ed0f14f53b69ad2f443",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/03-boosting/03-modern-gradient-boosting-libraries.md",
+      "sha256": "334479e2cdee6aae8516ae6a9778d7ff4d5120b7279a6354ddcd2ad4154a0df9",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/03-boosting/README.md",
+      "sha256": "f48fe0731f101d2b7e676ba2306cbef69555ed1f64e9fde3f7586add1639b789",
+      "headings": 2,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/04-stacking-and-blending/01-build-and-verify-an-out-of-fold-stack.md",
+      "sha256": "aa81373dc0d12f4af171be2cd6735ab6c14c87ee270902d23b105aad6230b160",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/04-stacking-and-blending/README.md",
+      "sha256": "d95203205463321f7812ff30e5813f49695dad4d771c631ee5a6886e9a8dc4b5",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/05-practical-considerations/README.md",
+      "sha256": "5b81da72ddd34dbdec687ef514d17657a5ac3a680bfa61f774c0c57aee2d29ac",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "11-ensemble-learning/README.md",
+      "sha256": "51841fadb6c70d2ad16faaf8ac570017b80378bb7adbd0757aed440dd882fd0c",
+      "headings": 2,
+      "links": 16,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/01-trace-a-k-means-assignment-and-center-update.md",
+      "sha256": "e9068a5f6ef7e04dea4c1b20d15b5bae202e79aab462360279e20121afe76802",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/02-inspect-how-a-hierarchy-joins-nearby-groups.md",
+      "sha256": "66275a992a78c938e73e1ec367147aafb3a813558c52fbaeddcc8c0bfabf7011",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/03-keep-density-noise-distinct-from-a-new-data-decision.md",
+      "sha256": "363f370edf96abd345a4a0e5dc05a3133cdb5955972b6f95d84a2eebd85017c5",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/04-read-soft-assignments-from-a-mixture.md",
+      "sha256": "a3f2c8b0a18587858c1c183b0b6814a35b0046a39d0bb895d2de3ff8d84458a7",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/05-choose-a-clustering-geometry-before-interpreting-it.md",
+      "sha256": "304f9b68f4bfa03114cd5c622bb1b771853bcd6526d70012f626be42f4a1c445",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/06-measure-separation-and-agreement-without-confusing-them.md",
+      "sha256": "8fe1e3880bdf87aa09d6093b7434c7aa6b25216722c8b3bdd5c79e67a6e0eeed",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/07-hand-trace-a-responsibility-and-inspect-stability.md",
+      "sha256": "1369231159b1f560b8c76336ecb7fb172eca6d064a8b850d5e18677f8155fa29",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/README.md",
+      "sha256": "e0996cb472ca3af0036eb150e16ff74fba2e001d47f807fa5ddc3d850696c8ca",
+      "headings": 4,
+      "links": 19,
+      "images": 2,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/01-inspect-a-fitted-linear-decomposition.md",
+      "sha256": "cec0c2f37e1f496baaf2e60bdf0669d50783434b9f23927456fd6254fa95436c",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/02-treat-a-neighborhood-embedding-as-a-visualization.md",
+      "sha256": "7355bc810fb29c0cf2d12cb951155eca10f411d2378f8602c2439fb752db2826",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/03-train-a-small-reconstruction-network.md",
+      "sha256": "3166f99d766eeac9752a9c8915204a7314bf935d097822647d8c8c7b509571ab",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/04-identify-the-labels-used-by-discriminant-analysis.md",
+      "sha256": "40689da446ea0f7b83cac215a1ed06b03d54c0b059a2d1e9e7e0dde083b572cc",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/05-compare-a-random-projection-with-a-fitted-variance-direction.md",
+      "sha256": "7cd2f66da7efc87a23816c90cde474a04cb27ca33a6ed52de0754abb05ba148c",
+      "headings": 3,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/02-dimensionality-reduction/README.md",
+      "sha256": "84a432f6a9c2db27287a134b518d928d6c5ddb7d43d188ddc1ce368c089c20b7",
+      "headings": 4,
+      "links": 17,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/03-anomaly-detection/01-use-a-covariance-aware-distance-with-its-assumptions.md",
+      "sha256": "e5ee242edda00bc436c6157c7d672711075bfd797354450bfef3f865134b3a75",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/03-anomaly-detection/02-compare-anomaly-models-under-a-novelty-contract.md",
+      "sha256": "67e3d51d5c04c3a8de537a2bd775729139b48dbeec8c1da7a2cbba3507a0053f",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/03-anomaly-detection/03-report-alert-precision-with-its-denominator.md",
+      "sha256": "63bd9650e23a8e2d40949622c3989f575c547de56e509f8e53ca2e71c7783bbf",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/03-anomaly-detection/04-compare-novelty-alerts-under-a-fixed-queue-budget.md",
+      "sha256": "b8ef06cdffcad3343361bf221b1813ab09a8caa3cb87797ea181c43ccdb695ca",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/03-anomaly-detection/README.md",
+      "sha256": "d11fe4ec1a827d15d21b5596bdc988463dc352fdfc07f45d73cfb6d34624fcd0",
+      "headings": 4,
+      "links": 16,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/04-association-rules/README.md",
+      "sha256": "2ce072e4cd14a5430be8caa29ebe6f8d3f58d39e9c6ef75f1d6cac0004279e95",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/05-density-estimation/README.md",
+      "sha256": "2c7f25a7296d9995f390cb8f45c5a5143c5f73abeac7bd6d9a1f58b67bd4c8d1",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/06-algorithm-summary/README.md",
+      "sha256": "925b333c49e6b562a60e75b03383d277d38b598c4138de1c5f59f9f66245619f",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "12-unsupervised-learning/README.md",
+      "sha256": "6b0d1c38dc24c3b43c81e8d4c03683c24706a4546c2aecfe143b4d3ed7849464",
+      "headings": 2,
+      "links": 11,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/01-check-smoothness-and-cluster-assumptions.md",
+      "sha256": "747ca0b0bc13eabff378ed0c1721f742c84082e0db44c92281cb54727cf2fd03",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/02-compare-classical-label-sharing-methods.md",
+      "sha256": "8a7725c3e435d2698ff15cb95ae57cd2090d9d26aedd6be7fe8cff23497c69e5",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/03-use-consistency-without-inventing-target-evidence.md",
+      "sha256": "4e8db96ccb8f23c564bfa47a67a31b791a9d40656105bcbe25dfb0bca2e96b71",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/04-audit-continuous-pseudo-labels-in-regression.md",
+      "sha256": "6e4400e9cb0ad0eeebe577d02808cc8a22a1b12539fa3fb52c9daedd53d3c3fa",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/README.md",
+      "sha256": "4b992e2f552ac73c33b78ecf45bf0c32a9c48efa96038b1548a44b20950eab5e",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/01-choose-a-pretext-task-with-a-valid-target.md",
+      "sha256": "d5398f8ef2be4e1e0b9b726d4c4b1b619d81fb1e7f2687c22f6fee9dcaa5aab4",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/02-compare-representation-similarities.md",
+      "sha256": "8e1139c3015fbbbf972fd7a6728dc2d227d658ef05dd8c3cac18edfc53fc479a",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/03-freeze-representations-for-a-linear-probe.md",
+      "sha256": "4fcd2c2e66da07c52665cc57df8476316a95c7fed88c2c92bc5e8e6f374374fc",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/README.md",
+      "sha256": "b8379f494b4a7a71d18091faecac04c930ee28dbd8f8ab1c3f2ae56178a6ec04",
+      "headings": 4,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/03-related-settings/01-evaluate-before-each-incremental-update.md",
+      "sha256": "2e4fe70e970e36c7d7ee49171232f738ec2a8167946c09ced18ab88a978e8dee",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/03-related-settings/02-separate-tasks-domains-and-federated-clients.md",
+      "sha256": "51d41c0118f0883242989cc8f215f286ef4f9b14e50192ba8d6fedb856e54d00",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/03-related-settings/03-compare-training-orders-with-a-fixed-budget.md",
+      "sha256": "810f23f2d6a7a0ee8c0b6f964cce656e711bbcb9dff0b86574da6e9398899bcb",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/03-related-settings/README.md",
+      "sha256": "c4b142817a048c8bf628d21f8ed1358c3a939ff08fcdea3cd3ae2eb03a56954b",
+      "headings": 4,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/README.md",
+      "sha256": "7d9f5e26f17473668578673b02baff1bdec0b0f42e53f6434c700ee76d0ae439",
+      "headings": 1,
+      "links": 8,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "14-model-training-and-optimization/01-loss-functions/01-compare-regression-losses-on-the-same-residuals.md",
+      "sha256": "85e11b85c362032a65f7a263202cf56dfe3cf26991c2f9a1cd58e794a41cb810",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/01-loss-functions/02-read-a-probability-loss-before-thresholding.md",
+      "sha256": "5279a275d62a74c49d4a3a05d84ebf48a5c6cf563f6c5b7bfe8237e78cf07baa",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/01-loss-functions/03-keep-ranking-and-distance-objectives-distinct.md",
+      "sha256": "d6f7b80354b17c751a77c94db157ec231d23258e35f504df63182912c19acde8",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/01-loss-functions/README.md",
+      "sha256": "2b3e5cd56419151cd6a24ece8e9b5d3e7963eb007813d60380eb01f75ff25b5d",
+      "headings": 3,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/02-optimization-algorithms/01-compare-full-and-sequential-gradients.md",
+      "sha256": "ba74c0cb8f9a7ddbae3bb40ea91f9a0748a62f0dbdab58871d50d8cddd52e801",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/02-optimization-algorithms/02-track-a-remembered-gradient.md",
+      "sha256": "9e53a06de261d3ece1ab4bc003248a2f12704d3d0444d22322d41a645d9ed0b7",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/02-optimization-algorithms/03-declare-the-learning-rate-schedule.md",
+      "sha256": "c2ed573d4ba229dbdb98deacea99ff5669abc26f4166585622696261dfc730c8",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/02-optimization-algorithms/04-check-finite-values-and-clip-a-gradient-deliberately.md",
+      "sha256": "1c3c6a74757d31896ca3a2840f55d35c1edd14c0cdce4f06eead9e3bdabffc56",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/02-optimization-algorithms/README.md",
+      "sha256": "00737a26a5fd21b973781c0c4865a399133e029ee6c4bb77d93c2c0196c433e4",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/03-regularization-techniques/01-compare-coupled-and-decoupled-adaptive-decay.md",
+      "sha256": "f533237fd70da4a4ad450d4059d435e4302cb77f10bae611b142e43ff15c32d9",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/03-regularization-techniques/02-save-a-checkpoint-using-development-performance.md",
+      "sha256": "a362f5e86567e49a1229714b71a21fd8adcf3984bb3e743366d6eb34ff6a7cff",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/03-regularization-techniques/03-constrain-a-tree-before-comparing-errors.md",
+      "sha256": "fec9efb8c12f30b8cee51a7f745a70194a2f441f654609384a312d135d70d41c",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/03-regularization-techniques/README.md",
+      "sha256": "e14111fa5f7964720de33bb03cf83d6d5edab6e1b2f4edb2473b4e6aad285392",
+      "headings": 3,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/04-hyperparameter-optimization/01-choose-a-candidate-under-a-fixed-metric.md",
+      "sha256": "54fb256f350d2ccd8fd49266ec24a6b363a8a8d130a68da18da21885259480fe",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/04-hyperparameter-optimization/02-sample-a-scale-and-preserve-the-final-test.md",
+      "sha256": "416d87ee4e4e6fd9849a16aa48b1cfd820b11cea99a468c1e7443359f888b139",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/04-hyperparameter-optimization/03-audit-an-automated-selection-result.md",
+      "sha256": "79162282cfc21fbed0c6eb20d966a9627e0d78f0c9ac4db6b8bc686d930e282a",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/04-hyperparameter-optimization/README.md",
+      "sha256": "f52aa39802719f4dfff5617143fcf39bf246af4d66bd8977e9f6d337700a5fd9",
+      "headings": 3,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/05-training-workflow-and-diagnostics/01-check-a-gradient-and-its-update-before-tuning.md",
+      "sha256": "015ab39711190a1788c6e6dde18f8006b88c823674ae1d0f6c10dc217429a40f",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/05-training-workflow-and-diagnostics/README.md",
+      "sha256": "bec70f5f4a31cf850529c9de2dcc4f59ad10bd17d7de6d46c165a052dae5ee0e",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "14-model-training-and-optimization/README.md",
+      "sha256": "519b82b39e6df572c37eb776de308d8c2b4feb9bdee0c991f382c8870e0fcca0",
+      "headings": 5,
+      "links": 10,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md",
+      "sha256": "18c4c60371a869335c9b9570956dc711a9d5e71c2727f8ae2a12367930c7ce8e",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/02-threshold-independent-metrics.md",
+      "sha256": "daf1974146f135af914644dde2ecd518f6d9af7c929a99590db37a2e69b11889",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/03-probability-calibration.md",
+      "sha256": "915e1aa7e2916131eddb625ce4b63834e395c8349d56de34871a58557a7c80d7",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/04-decision-thresholds.md",
+      "sha256": "4ebf3b0898529db17f4e22935fa0f0b9f106279e566e42b1b8102fab0bb19bba",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/05-measure-calibration-and-choose-a-decision.md",
+      "sha256": "542c579acdd581d2811d15782ce866f378f78481f923662f0aeb5ba969e52166",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/06-evaluate-a-policy-that-sends-some-cases-to-people.md",
+      "sha256": "09ddf22e771ac77d07ebf6cc1b57df40169279aa96ad56aa037a593b2eb34d83",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md",
+      "sha256": "ac14da09917cf5b43a5a2472b893fd4fd29c5bd347dc342d6721205cfc77099a",
+      "headings": 2,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/02-regression-metrics/01-check-regression-metric-edge-cases.md",
+      "sha256": "c878c99becbcbba2469bbd9f510a71aeb02e594ae144ec592d309c33f89ae6ab",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/02-regression-metrics/README.md",
+      "sha256": "edb1f452535b1ccf17064e7cf60bd6589419b26b6f42d59e1a6cdadee512b130",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/03-metrics-for-other-tasks/01-measure-mistakes-on-ordered-ratings.md",
+      "sha256": "b771827105e690553259877372775ccfcf2ce892b68084f2aaf897eaa69785fe",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/03-metrics-for-other-tasks/README.md",
+      "sha256": "a771eb584ce4c576f1431242d2ab5e60f1ade1631b500c3731bf41e7083f4e16",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/04-visualization-for-model-evaluation/README.md",
+      "sha256": "2fe77560870fc57348582128e4115e849b9d61dbbd502dbbd79f41d081ef9de8",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/05-error-analysis/README.md",
+      "sha256": "8ece9787f41fe4bde0d613ce2fe79ad8f7f4a7ef662590d4c373fde97a27a595",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/01-selection-principles.md",
+      "sha256": "69758de10ce42c9c0027cfd676738a1e4ecb903d6162d16af86b1deaa9dafcc8",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/02-statistical-comparison.md",
+      "sha256": "83b86312d1eb776a9a3d16c33841ad674f0681aeb8e58bb8b1a37028ef0516c4",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/03-information-criteria-statistical-models.md",
+      "sha256": "f782debbe2d633378420d3bc36cb24a4a007611db0857b453cfbcb179a713956",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/04-compare-paired-results-and-practical-effects.md",
+      "sha256": "c92b2bdee85d196e9ecb01d0d3e36a5efdcd7707b3706f50e1816a69a3235a34",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/README.md",
+      "sha256": "7c3a0696ab02c2d3887dbbf7c198768c443e0b75090de8d9635761703a1abf62",
+      "headings": 2,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/07-robustness-and-reliability-testing/README.md",
+      "sha256": "4ae182687de0951ad58ad1c2d07457ed049815b0d8eeb54d52283effa6d61a7b",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/08-offline-vs-online-evaluation/01-check-which-outcomes-you-can-observe.md",
+      "sha256": "e6d2cded88e7bdc9081da162562c322e03e9a5db46e97d5755848a6a420e94e2",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/08-offline-vs-online-evaluation/README.md",
+      "sha256": "c8f67e6092473b661fea4af2490e39a12aa1bde6d691e26c7ffdf01ae3353435",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/README.md",
+      "sha256": "7b186ab8fa32142ac39ebd3c9b6e6c0c81a128432caddc7b3215c652f7404329",
+      "headings": 2,
+      "links": 26,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/01-foundations/README.md",
+      "sha256": "7bbac275507f3e3afce8728a28633a5fa865a420e4b2f5d603d19086d666a70d",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/README.md",
+      "sha256": "e7293fa3bc9aaae12b7ad1754b5023a777a3b58ef5611d453b8f4d6263c73dc5",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/03-global-methods/README.md",
+      "sha256": "100d2fad4bff3d8cf450bb68a56910976bea20d8ff3adae4834be92dbb619aa8",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/04-local-methods/README.md",
+      "sha256": "8f157fac40b9790308ee404a16b9a40af4b6caccb3c76bb267ae84c7b5052557",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/05-deep-learning/README.md",
+      "sha256": "5ba5bc31b716b0c13f5962b20f8b8b4753111f699dfee6963c697adda1c17765",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/01-publish-a-versioned-stability-report.md",
+      "sha256": "241db0e8dc64ab9ed492632274a28b6c3a187f6833848754ec843b65301a2c8f",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/README.md",
+      "sha256": "e8457220cf4fce922bf4f404ec91922b8efdeb43c2ce1d359eab53ff8821b046",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/README.md",
+      "sha256": "8f716992439100592b0a31585210ea441255a66e7f42c4b91b0f4ab70e8a19eb",
+      "headings": 2,
+      "links": 11,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/01-governance/README.md",
+      "sha256": "08f29e42392aeeca52929f006168f15469816461942f6c0372a5664c29db6a61",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/01-locate-bias-through-the-full-data-lifecycle.md",
+      "sha256": "00b1b664a057ca9dc2f82de8a1b0e10d24a86606a2d3e3b9ee620574acc466a2",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/02-name-the-denominator-in-each-fairness-definition.md",
+      "sha256": "58b6eaa0098d25d14d12bb52c2685a020ebdbb364df6b0d0661d9de4ee36ebca",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/03-mitigate-a-stated-harm-and-verify-side-effects.md",
+      "sha256": "08c594d8106c245efa0e6401bcf540148e7d0f849c2d825269afd9f72013b7ad",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/04-audit-intersections-and-uncertainty.md",
+      "sha256": "da9a4bca0bc4dbd3782486cca625c81d3b79921a8ee98cd7ac861f1b76e4252b",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/05-combine-fairness-evidence-with-recourse.md",
+      "sha256": "926b0443b18445f86093b894165260eaa7f41882ee61f837a9219a876b3f169d",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/README.md",
+      "sha256": "e483782b3d0fb11c186bd559efb1a30a2d414849cde0a7128dac19713bdec12b",
+      "headings": 4,
+      "links": 14,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/03-privacy/README.md",
+      "sha256": "8cfe417005a9fd6ce18dd3fb0e0b8965b7fc1b6fc2f4072a56a763494785cf19",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/04-security/README.md",
+      "sha256": "2039a92c19e130be1a819236ccf1d3e7a0d57f40a0aa9d5ac94f12552c61ac43",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/05-safety/README.md",
+      "sha256": "a674081c3be80ad7de98731c2a87959fbcf47915af9afb483e99ae50198e9194",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/README.md",
+      "sha256": "0986987c4d24d3c88bb3ef589c3e4c79934dceab27bb9e30e13886d2dac4b3b6",
+      "headings": 1,
+      "links": 10,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "18-deep-learning/01-neural-network-fundamentals/01-compose-two-layers-with-an-activation.md",
+      "sha256": "e22672fa01c42c37af87fe682b105f931240088fbb31ce6d55768be04c47c6e0",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/01-neural-network-fundamentals/02-compare-activations-at-a-stated-input.md",
+      "sha256": "9bd166d0b9f05798bb4dcb2fd363f6328e073b1f063fdfc7be460e99b269d812",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/01-neural-network-fundamentals/03-follow-a-gradient-through-a-computation-graph.md",
+      "sha256": "d26928bb57a871a82574a47664aec304052a6ed45724aa78b9a4f64bd31f18f0",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/01-neural-network-fundamentals/04-match-logits-and-targets-to-the-loss-interface.md",
+      "sha256": "866b47d15ca0d521edfbb9a49911823c8627ee5d4ae6ec2251ad7967fc394efa",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/01-neural-network-fundamentals/05-check-one-update-three-ways.md",
+      "sha256": "679520c9644d6375516ff285987f493ddb31f780bb46758005df6b8c64a89fee",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/01-neural-network-fundamentals/README.md",
+      "sha256": "2b9c3dcb9b9e138f57eb695211b720869838d46bcd033f7dc6f1ca6500f5fb7e",
+      "headings": 3,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/02-deep-learning-frameworks/README.md",
+      "sha256": "b176dc10078d874fad098dd3df2e29fcfb0ed0fbaf9fa505a85e014876ea30d2",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/03-training-deep-networks/01-set-initialization-scale-from-layer-widths.md",
+      "sha256": "2f2f1807e0a0b34af8ca0d240482a476dc51e0d744bd88cdfcd462a85ab49d20",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/03-training-deep-networks/02-name-the-dimensions-used-for-normalization.md",
+      "sha256": "28e02167fd51ca77dbcc5dc0404e52dd6f1b462d6eb472ade37ab627adabed02",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/03-training-deep-networks/03-distinguish-dropout-training-and-evaluation.md",
+      "sha256": "5e480e2dd7e64a6e4a7caccfc22124b766b94ceb65eb13197a10999f07ef8dcd",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/03-training-deep-networks/04-accumulate-the-same-gradient-under-a-declared-reduction.md",
+      "sha256": "c88a4ee0405e05da8708332c14d020a147eb224a7c59128b532c92ee4e44b342",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/03-training-deep-networks/05-check-a-tiny-batch-before-scaling-up.md",
+      "sha256": "bd0889c93899f59a6524d96548d5173ccd8fa24fb8e6dee333d1b7a243914b92",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/03-training-deep-networks/06-prove-a-saved-parameter-set-reloads-correctly.md",
+      "sha256": "337f90fdf93e5e544d28367e18ef8ad973d81e02c6e6a5dffc39e954d34ab28e",
+      "headings": 2,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/03-training-deep-networks/README.md",
+      "sha256": "a1a1519676822cc02db15f8c1c495c251c772d58dcc4d9a336530e23ceb818c6",
+      "headings": 3,
+      "links": 14,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/04-convolutional-neural-networks-cnns/README.md",
+      "sha256": "9cfa937c0eaafdd35713c09b546550adfebbe993daf8c48bd7f3a658133b9088",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/05-sequence-models/01-inspect-a-gated-recurrent-unit-s-shape.md",
+      "sha256": "7e0d3b9e5bcf6a6c9d15b74b96fd40459d4768ba692750d963080ae9ade6d285",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/05-sequence-models/02-mask-future-positions-before-attention.md",
+      "sha256": "2fe4702bebc8bfb4761ffe611ac513bf0aa723224f4bd29746cb34f738af7528",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/05-sequence-models/README.md",
+      "sha256": "1e3159dbe22c465171d0f7662b5cc82b052147e91a5dfe6790e31f86bc73c704",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/06-autoencoders-and-representation-learning/README.md",
+      "sha256": "71e343dc35d66ed27a1bab23337a141a984ad0699916ee42b43204f8428a3a73",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/07-graph-neural-networks-gnns-specialized/01-separate-graph-structure-from-hidden-labels.md",
+      "sha256": "db45fde0d8b490df407ae1affa6952c3b5644a7f7e28362d49c9ca15b84d27a9",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/07-graph-neural-networks-gnns-specialized/README.md",
+      "sha256": "9d715dd55a5d5b559bb18fc14ecf9a4a710a5ac34f08c47abff1a362250030a1",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/08-transfer-learning-and-fine-tuning/README.md",
+      "sha256": "c3dc17c51dbc19836dd0f74fe502ae12220292b60ed7bbca09ee8914421cfc16",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/09-deep-learning-for-tabular-data-specialized/README.md",
+      "sha256": "ae8d1a80822f058f315196d1856f8910325055b1c4070cc7461d694f08fd19a7",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "18-deep-learning/README.md",
+      "sha256": "468bd2fa96cf5b64c693fec1f4deeafa83a997ddc5657578f4afa1e7c2a36697",
+      "headings": 5,
+      "links": 13,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/01-time-series-fundamentals/README.md",
+      "sha256": "ae90bbcdcec97a0e3a985144de9cd17da999039b062f4bce95c3f20963b70638",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/01-build-ar-ma-arma-and-intermittent-demand-baselines.md",
+      "sha256": "deec97dc8e0e1cb7096f3913d5f00a20a403af1444a80efdb851f47c76ab20d7",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/README.md",
+      "sha256": "5fade536d40b789422197b3f344969ca15abea101a0ce3b5af6a7779c4e50c65",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/03-machine-learning-for-forecasting/01-backtest-with-a-fixed-forecast-origin.md",
+      "sha256": "ac38c92f3a3802646de74f2802e1794ec0521fba3a9d1ee09e44abbdfab500d5",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/03-machine-learning-for-forecasting/README.md",
+      "sha256": "95675cf28e59d2c806befefedc0e4ad759e4562959198dcf9fd1cea9bacd838a",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/04-deep-learning-for-time-series/README.md",
+      "sha256": "802bdc6c936b48fa4fbeeef7ffdc9405b92c6eff94487d8cbb3ddaae721d5b40",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/05-evaluation-for-time-series/README.md",
+      "sha256": "5fd4356ba89f2fe9beb204d29a2fa0c8955a58342bae92bf8921d47f1af32697",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/06-time-series-anomaly-detection-and-other-tasks/README.md",
+      "sha256": "1944f03ccda3f9ecceb5e7a103ecf066973d5e55b82a03cc04bed6ce4951ad96",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/07-tools/README.md",
+      "sha256": "56d83f9fdbd1f2d75970e6166d1c2d293a811509077ade3ce726fcb8431206d9",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/README.md",
+      "sha256": "e88c82c132dca155a752ace923c7c20079990ac3c5f25dce1accd55037aa5b32",
+      "headings": 2,
+      "links": 15,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "20-natural-language-processing-nlp/01-text-preprocessing/README.md",
+      "sha256": "fa10c5bc6344930f5f15562dc5b596fc89eb4d9cd04a634327652303cfabbba4",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "20-natural-language-processing-nlp/02-text-representation/README.md",
+      "sha256": "fc0047fbe2902d76ac6fd88925624ce937644169bd22e241a1d16bc98314c169",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "20-natural-language-processing-nlp/03-classical-methods/README.md",
+      "sha256": "8418ff81194ba2f6fe2218fbc1eb7bb25f1add57c9272862e0cb8745c287cf69",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/README.md",
+      "sha256": "dc86499f82c7a8ee226106061ff7881462bca4f068fec4b91252454c047eac25",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "20-natural-language-processing-nlp/05-core-tasks/README.md",
+      "sha256": "7e9edae9c4dc8df1b4e0955b4d4a674d1c19443ad5716e071e8d6d236d386519",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "20-natural-language-processing-nlp/06-evaluation/01-keep-documents-disjoint-and-align-subwords-to-characters.md",
+      "sha256": "374a5beea3ce217d909f2e250b7df34f25f3f91cb2e2b40700ffc259f3c3867b",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "20-natural-language-processing-nlp/06-evaluation/README.md",
+      "sha256": "1667b49f779e1d5ad6976bfe16fb67b93d0ec8e61b2fdbfe9fc6062591493228",
+      "headings": 4,
+      "links": 13,
+      "images": 2,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "20-natural-language-processing-nlp/07-speech-and-audio/README.md",
+      "sha256": "fc0f9d2e33d92b492704fd647004783c81cf6161826d3298361e2b0182358a2f",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "20-natural-language-processing-nlp/08-libraries/README.md",
+      "sha256": "60ff65a54cf7b126fbd2f10dd4b1caaa61780dafc00367c195f1c573d8cc52a2",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "20-natural-language-processing-nlp/README.md",
+      "sha256": "f5ca8b004d7b696584a02b382b77a7a101084cd9eea3d3d977d2a36850ab49b0",
+      "headings": 2,
+      "links": 13,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "21-computer-vision-cv/01-image-fundamentals/README.md",
+      "sha256": "3e16db9cb2ea1f5183745d6e5d8c3624258c762b67f2a57540b988ecde8c3cf2",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/02-preprocessing/01-choose-color-only-when-its-signal-matters.md",
+      "sha256": "57f12ca7237e22edbf4171321783903e4b085718915d31704cd8fa7300ccbd17",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/02-preprocessing/README.md",
+      "sha256": "ca848ee512fbd5c1de740183b776c111105a47035bfa9a02eccf1b8ca1d7296a",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/03-vision-tasks/01-classify-a-small-image-before-scaling-architectures.md",
+      "sha256": "17ecc53946e1f47a25d0ee95189e96beabfe432c16d8e5a95b56f71457589801",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/03-vision-tasks/02-evaluate-boxes-with-the-same-coordinate-convention.md",
+      "sha256": "318967b0cdd453494dc6ca0d9a59600c87b9c1b70943852edd71ce93634f61dc",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/03-vision-tasks/03-separate-pixel-classes-and-object-instances.md",
+      "sha256": "6890c1e34d154b0633e201212f5534bf3b4a23960c55c9e2a857b88e25b157e9",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/03-vision-tasks/04-match-other-vision-outputs-to-their-error-units.md",
+      "sha256": "5e60a5d5a3dc454f633e9086c653d2c0f6f554301375b08b5979d34577da99d7",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/03-vision-tasks/05-audit-region-metrics-and-scene-boundaries.md",
+      "sha256": "8f0b2f12112f5537f31b9dbdec063af0ab2fbede94b247c64786d9209d04c435",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/03-vision-tasks/README.md",
+      "sha256": "0bfc54a946ef42a6ad0b4511fc29cfa5f298b44fd4eab7c86ace786b4e4a2fe4",
+      "headings": 4,
+      "links": 14,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/04-video/01-distinguish-object-motion-from-camera-motion.md",
+      "sha256": "d235be9e6416c2a9774f7f76364428e110d1365bc6be7332f20f6353fed04fc5",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/04-video/README.md",
+      "sha256": "f57b1467a53751bd93dadd5f5c3451f62ff39758769ab27ec3bb2bb198daecba",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/05-multimodal/README.md",
+      "sha256": "df7952d3dbcc11445dacb0f249f937c22847fec10a09e45fe96bff5a5897b863",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/06-deployment/README.md",
+      "sha256": "7462eebdc4a64814b0ef56847257d9463e37080e9400b2908691481aa2ea19af",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "21-computer-vision-cv/README.md",
+      "sha256": "f2555c9d96433c4bedae373a7556ed598bce37f98ecd9a3ef49603f5a7e24599",
+      "headings": 2,
+      "links": 13,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "22-recommender-systems/01-fundamentals/README.md",
+      "sha256": "5253de293adf6b2cc51e73549d2a76fcb72a6d2bd7c0904e68145a6acc3a4894",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "22-recommender-systems/02-classical-approaches/README.md",
+      "sha256": "320c04fd7fc6a233e05b5eb903550db8daf7b1fa355e37dd9d3080a092b220b5",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "22-recommender-systems/03-deep-learning-for-recommendations/README.md",
+      "sha256": "71dce62e79c8d6ca1eafd22313402b031c4b77dfe2e813bdccf149de3dfc2572",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "22-recommender-systems/04-candidate-retrieval-and-vector-search/README.md",
+      "sha256": "aabe025c85d2af85c173beac6c39b4ca4bf5c7ecfe4419265adff433ffd20fb3",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "22-recommender-systems/05-learning-to-rank/README.md",
+      "sha256": "97e45d89311dec426182b3e2400e05c949db149494012f3ae40f5cde4a8d70f4",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "22-recommender-systems/06-evaluation/01-audit-an-exposure-aware-popularity-policy.md",
+      "sha256": "7b1bd03f90ae4a8d615a66a128723c709ac26fb11cd3b32fa7b08cd5026314e2",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "22-recommender-systems/06-evaluation/README.md",
+      "sha256": "7f21bf4753601eabda311f40cbded008336116ad868eae8ffbaa535e93971a65",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "22-recommender-systems/07-advanced-topics-optional/README.md",
+      "sha256": "4d8e5f64636b933980e412d9994976cb08c7f2ab04566dac6fe763e437eefbb9",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "22-recommender-systems/README.md",
+      "sha256": "26b3e711150e95d7f1685a08287c4d6ca68cbac8a2c9f1b2e7832d52bc5e3494",
+      "headings": 5,
+      "links": 12,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/01-generative-modeling-foundations/README.md",
+      "sha256": "c16a3ab6458815babf62623f48fc0f37c7dd713742509affe7155a6c61f24fa5",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md",
+      "sha256": "a7509ced6465cc6e5caba06a34127cf39cdc8d28e79e9574a316c988ca7ddc16",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/02-large-language-models-llms/02-post-training-and-alignment.md",
+      "sha256": "e86d66a493b30a453f1f214ec2bafebbb80f88785bc43ae757067aaab16a7f1f",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/02-large-language-models-llms/03-inference-and-decoding.md",
+      "sha256": "4befafe61179a4846524dd0558824061fd515a4aef2dde4b11c2a6c4d5548ec3",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/02-large-language-models-llms/README.md",
+      "sha256": "bf212ca588aa47c3da66f603681fb2582a6c1ad4ff70b66246623765aa881add",
+      "headings": 2,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/01-prompt-engineering.md",
+      "sha256": "8ac006b2ac21cbb2e31ea07da8dbac3a9d80b774959c6e141c8190fac9f46f0a",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/02-fine-tuning.md",
+      "sha256": "893b9ff3335a709b6a291af6079012315269c04a903c92c0ea2cb77e1f12b685",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/03-retrieval-augmented-generation-rag.md",
+      "sha256": "ad0f7abb7cd9371d19761165a1c3a1bda4d4f83750b6c5e40e8dcc1bc6b459a0",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/04-agents-and-tool-use.md",
+      "sha256": "38e024d583df7ee02072936676db5ab3074b849b4c01e2a27135d9876e26b969",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/05-verify-grounded-answers-and-tool-trajectories.md",
+      "sha256": "d429e96f1c5992bdb44d170967f4480bcdeda5e37c623cf8e46df15469711875",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/06-connect-a-lesson-tool-through-model-context-protocol.md",
+      "sha256": "be86b34a151a7e6630e884305e910d43da72c59c794773b0b7dd36e7104c2cca",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/README.md",
+      "sha256": "ff0f81fc29bd5548abf83390e7b3c37bd5fdc604702f35462bd77c9b32f5fd5e",
+      "headings": 2,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/04-multimodal-foundation-models/README.md",
+      "sha256": "f7ad74196360b02191662cd3cf11f1178295e876913319930cde105d7b5e5fc9",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/05-evaluating-generative-models/README.md",
+      "sha256": "ce8d6fcbc4d4b4b3542e581d1bd46d8ee090627603c91dccf3f7a85d1ada3d1d",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/06-other-generative-model-families/01-introduce-energy-based-models.md",
+      "sha256": "150455efc46c92f2992ae78313545889d598a6191f1a0f09012a96b2855425fb",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/06-other-generative-model-families/README.md",
+      "sha256": "76db0ecf5045e9ad0ee501e23c05cb105af01f6773a6ed9e808947ae926f7d7a",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/README.md",
+      "sha256": "b011e6222380232f49cd39a64afb551a2a4049869d7bf4d736d8491fa2cf1e4c",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/08-risks-and-responsible-use/README.md",
+      "sha256": "e2aeaeb919ecd8bd22343fbdf18830b384a22c61c6a15c7c5301d7f792ba2c4c",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/README.md",
+      "sha256": "c8d33fa00f1f5818805ae69c130a8ad2bd988e67f7ddf02156b8b281ab482e05",
+      "headings": 2,
+      "links": 24,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "24-reinforcement-learning/01-key-concepts/README.md",
+      "sha256": "568fb49dc21a7806b4161ac262b4b42e2b71fbd68ba89a4e75452ae002cb5c53",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/02-mathematical-framework/README.md",
+      "sha256": "de87817f7bcff5d234577be6d52cf4bc9bb29fb8baaaf05e989cdb759bb09c88",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/03-dynamic-programming-known-model/README.md",
+      "sha256": "c2522927928f97e2dd9700aa8df8bcf6a0a6f683aa08d4d43bee440d73c61483",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/04-model-free-methods/01-value-based-methods.md",
+      "sha256": "f0c1001040b760674657eecca838bfd086d3a3e549b1bbc66c50482e9d84d9e9",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/04-model-free-methods/02-policy-based-methods-policy-optimization.md",
+      "sha256": "2ba66027f6806f37969fb6b723d8c4039f637b3ee48540f1a99ae8de6118093f",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/04-model-free-methods/03-actor-critic-methods.md",
+      "sha256": "4f9578cd2711b7a730027c594f5d1dc4f6564934433928ed0480aec9bf4282f4",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/04-model-free-methods/04-verify-a-tabular-rl-experiment.md",
+      "sha256": "8e4e3dc9c8affd62ea14df45b159cf3be376d76a7de07adfc77af270fef0d38f",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/04-model-free-methods/README.md",
+      "sha256": "15d5645a801dc154f7e91d167c929dcb217d6466a98283e6d863928262f92611",
+      "headings": 2,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/05-model-based-methods/README.md",
+      "sha256": "99656010bc964f914f4004e1002043e6fc434c0a6081232d38799f6825960adb",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/06-advanced-topics-optional/01-evaluate-a-policy-from-logged-data.md",
+      "sha256": "4065faea61d77a46852f0979766098fc486dd3bc3df05306e45b2a5d53ded1e8",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/06-advanced-topics-optional/README.md",
+      "sha256": "31fe9eee176fc5d8624ce5d3566c3d24a89c58132ced1e24a843d4f4cb86101e",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/07-applications-and-tools/README.md",
+      "sha256": "ce826497b580e04e90f26c025dba6ce205ea172a37abd6ac7c122834823fceaa",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "24-reinforcement-learning/README.md",
+      "sha256": "eca6d2939b1e395546c0b2991a6dcf7456ed87986ba103d56e84c61110d67ff7",
+      "headings": 2,
+      "links": 16,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "25-machine-learning-system-design/01-design-process/README.md",
+      "sha256": "d1ccd71d91350d2c781a067f74cca147ff9e160fca67cab1a69affc5bff6bb42",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "25-machine-learning-system-design/02-patterns/README.md",
+      "sha256": "89e72bf755d846be471672c467c5fb8d4c30f875dfb4a03447525015ac0dde0e",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "25-machine-learning-system-design/03-data-infrastructure/README.md",
+      "sha256": "0d9d924e70f877552a423cbe612254d258811ea7ec8217e1ed08b22dbbbe0c86",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "25-machine-learning-system-design/04-service-requirements/01-calculate-capacity-and-bound-the-queue.md",
+      "sha256": "812d9783bb11083afd4784ea5a9639ec00d4a8dfa53a974816da9914b2fa2d70",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "25-machine-learning-system-design/04-service-requirements/README.md",
+      "sha256": "cacc3f8f26fb3bf74db2d6f38674798b4c38ea70758140f38c0669ab3d418165",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "25-machine-learning-system-design/05-case-studies/README.md",
+      "sha256": "34466feb32c197100b8d8a795864ec1dbd778c5b2eccbecff2a43b6f05f7234f",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "25-machine-learning-system-design/README.md",
+      "sha256": "dfa27184cc238bc9280f5ce087e6c62c6d660367ccefb0a67a2dcca49ac2c999",
+      "headings": 1,
+      "links": 13,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/01-mlops-foundations/README.md",
+      "sha256": "19db0db2d18d62575a2130ebd90ddab71a3e2d20aea429db148ef714337a0d11",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/02-software-engineering-for-ml/01-move-a-notebook-into-tested-software.md",
+      "sha256": "92212eef18c20763710f1544ddbc97c6a86c0d89b1002546ecf526e61386953b",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/02-software-engineering-for-ml/README.md",
+      "sha256": "1070b744dccf4e83b46d516ccd21bc9c51831226a9d2293eb6a6bc6d6618a233",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/03-versioning-and-reproducibility/README.md",
+      "sha256": "9b4e6d551f6b3477a055de01b05d3b7ef539b584b2b79317f3960f91497561ac",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/04-ml-pipelines-and-orchestration/01-evolve-a-data-contract-safely.md",
+      "sha256": "09b8f3a07a3dc555dde3a34e7325cbdaad78fc621786c7759b8a8b1ffd257501",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/04-ml-pipelines-and-orchestration/README.md",
+      "sha256": "be3a9dd839728ff3649c0e9385b4e381e1b978596c4d961fc78c753773099463",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/05-ci-cd-for-machine-learning/01-promote-recover-and-reproduce-a-model-release.md",
+      "sha256": "fc61545d90295c50333ace8b30eb8db2e2d96d374d139f2459b6d1a387ca1315",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/05-ci-cd-for-machine-learning/README.md",
+      "sha256": "58d3bda000b0bc98d436dc25f2239e77c2feca5abbed1931fd4b4dd7931a8184",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/06-containers-and-infrastructure/README.md",
+      "sha256": "ed493ef6df4440233523af31e92e1057053244190aa797aece601d20b40cfb80",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/07-governance-and-documentation/README.md",
+      "sha256": "57034c401a903e9d8b28ed4ea42ce17b9169295c3f24f96f86f91509298bc46d",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/README.md",
+      "sha256": "162acf55950f5cb2a9a33ce145888149081fac0cc05a8543b812f3f4a1f775d9",
+      "headings": 2,
+      "links": 16,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "27-model-deployment-and-serving/01-deployment-patterns/01-reconcile-a-batch-run-and-a-safe-retry.md",
+      "sha256": "943c224541c498f87193410f47bd7ec0d851a451efd4a9a242a3c5e419297321",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "27-model-deployment-and-serving/01-deployment-patterns/README.md",
+      "sha256": "ffdb1fe87433a662fa1da4d871cd6cded7ec772b035a81c820739a6998d8e79a",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "27-model-deployment-and-serving/02-model-packaging-and-serialization/README.md",
+      "sha256": "ca1614e83e956fbf836819fb8c9b225a592b1e13a67bf76dd2504effed47e1ef",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "27-model-deployment-and-serving/03-serving-models-via-apis/README.md",
+      "sha256": "5ad2439a54d5a790df3119098d78b7d07d907ff82231a7dfee46f882f8e8ccb7",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "27-model-deployment-and-serving/04-deployment-platforms/README.md",
+      "sha256": "67c9559bd932d89169e64c5a867cc7a10eb3d2fb7406f855217eb29601f23fc7",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "27-model-deployment-and-serving/05-model-optimization-for-inference/README.md",
+      "sha256": "a62a404625b33e0e4e635178ace88c6db54bc82697e2a3cf8d40fd156f41166e",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "27-model-deployment-and-serving/06-safe-rollout-strategies/README.md",
+      "sha256": "304fdd94d6de236d8e0b79de025f2b796c67e1649478fc97a18e66f7a6d2946c",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "27-model-deployment-and-serving/07-serving-concerns/01-test-serving-failure-modes-and-edge-deployment.md",
+      "sha256": "0165fcdd3b597c939b5f5abf22a237dc21bf33eab4e49468abe2fbc37418fb18",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "27-model-deployment-and-serving/07-serving-concerns/README.md",
+      "sha256": "13ef986ec1175350961081b2ed4e8c9d22e9ae364d3dc1a2946b1b259e36b887",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "27-model-deployment-and-serving/README.md",
+      "sha256": "647359ecf93573e76794927b93b5478236870bd6743de8ef15f194d0ddfd2020",
+      "headings": 2,
+      "links": 14,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "28-monitoring-and-maintenance/01-monitoring-signals/01-score-outcomes-only-when-they-are-available.md",
+      "sha256": "bd64971b9078920ecabd3c40f63ca6743b4b92523c5565d60508b592641bc8e6",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/01-monitoring-signals/02-distinguish-observable-shift-from-its-cause.md",
+      "sha256": "c450968ddf1d5029b4c8b875a7bd1819d73332af5d114259b1b2053602a1c621",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/01-monitoring-signals/03-monitor-request-reliability-and-resource-use.md",
+      "sha256": "96ac3ae5eef11924c1ce76242b9aa99bb8629f082fd75a5f23bd145f4ea569ad",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/01-monitoring-signals/04-match-late-outcomes-to-frozen-prediction-identities.md",
+      "sha256": "af990f51da57eab6d79b125ab4a2e2954f121550a367295080aa538a7e468dec",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/01-monitoring-signals/README.md",
+      "sha256": "98571032351decde2338550a71ae1b5966a8ea1600f31dd11dc6b94c82d283c6",
+      "headings": 4,
+      "links": 16,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/02-drift-methods/README.md",
+      "sha256": "dec72ef42e0364c2c3637ffbf84bc9bd4b5975f110917678a5f26b91aaec6b84",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/03-alert-response/01-triage-a-changed-cohort-while-labels-mature.md",
+      "sha256": "b32be99075f961474acb171e1062cf04ea007f9653a6ca4da688e28b3fda9ee8",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/03-alert-response/README.md",
+      "sha256": "f1f207fab702b480d619cbc4624734f575329577e5cc6c3896a5f211dfcc0810",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/04-maintenance/README.md",
+      "sha256": "dfb02abc15d76b13a56607eece2381501f9c6c01cf630beb75ae23885e68c865",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/05-visualization/README.md",
+      "sha256": "d14faeb9b621fd0446fb8518caafd76bbd04797500a94cdf22b14e3a5ad181a3",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/06-tools/README.md",
+      "sha256": "cead4bd16cc6c68af042a1c7372ecdc9f73ba6bf7c6f819470809c64df048f95",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "28-monitoring-and-maintenance/README.md",
+      "sha256": "b804c607d356dc0da43ccfde7323b4f99bee4d84bf72e451d63bdd744d7014cf",
+      "headings": 1,
+      "links": 14,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/01-data-processing/README.md",
+      "sha256": "68d682f0da2f013939d05c9ad731ecfd06299c8dafc555e4117021920d702f4c",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/01-partition-data-parameters-or-pipeline-stages.md",
+      "sha256": "2f0765c8822c09cf00ef936195fac32fac803af7f5d29fab487a35237c83f9ce",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/02-measure-communication-and-plan-failure-recovery.md",
+      "sha256": "771bb86a6d3a362585a13984218e5d7d437da4e8d47c3c5df272a5e8738a5d32",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/03-distribute-trials-without-touching-final-evidence.md",
+      "sha256": "62bdc32a8288ac7162005426479dfdbf904bd06afa6c980db1bd940a9dd5283a",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/04-recover-a-complete-simulated-worker-checkpoint.md",
+      "sha256": "3b4a929328dfaf78a61e75cb980afea3c4f6cf391fbbd0a2bcf398e143de40d2",
+      "headings": 3,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/README.md",
+      "sha256": "8111fdd152e3a86171b0ba4685ea29b10e27090516fbb410d794d7d24df11bf4",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/03-inference/README.md",
+      "sha256": "39345eccd6c39a2a110709e0483db930a278c1c3ef2880e68a2e37195cd5bf38",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/04-efficiency/README.md",
+      "sha256": "c611787665c0751f1eef74c2b52586e5e1b55aa515245a9c51dbde3d6c341d04",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/README.md",
+      "sha256": "91bca18681a7e2596d629b0f05f4966a20566f466d4b80a58ab93fe23c667827",
+      "headings": 2,
+      "links": 11,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "30-practice-datasets/01-how-to-use-these-datasets/01-specify-and-verify-a-dataset-card.md",
+      "sha256": "34ec498b3acc01b2cdb049784c7ede90683def4ea91b96364669b793bd946a64",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/01-how-to-use-these-datasets/README.md",
+      "sha256": "181f9d157614590ae06250aea28c6d660d6193e17473c5d68292567c58d1fb6b",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/02-tabular-classification-datasets/01-titanic-dataset.md",
+      "sha256": "0be3923a36b71ee3e5b0a054f22d3bab3a48c3f404d892dbf2d6500b162ae4ab",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/02-tabular-classification-datasets/02-uci-adult-income-dataset.md",
+      "sha256": "d2855ea17ca23eca9ee6ba4dcf9319f78b1320fb1a1f9987577dc08a2408c8ad",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/02-tabular-classification-datasets/03-bank-marketing-dataset.md",
+      "sha256": "c300c8a2eeba84ad104f886092550ea5e4cec28f5bb1393099c364e8e0bcc973",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/02-tabular-classification-datasets/04-heart-disease-dataset.md",
+      "sha256": "285a00048d144bd80695c15608f8d421553c719910e0569801f68c11c6293777",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/02-tabular-classification-datasets/05-iris-dataset.md",
+      "sha256": "45f413aeee324106e5d7c3641a541c0a24aa381d5f23101a448931a15c0d814d",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/02-tabular-classification-datasets/README.md",
+      "sha256": "8e072714bceaff562723cdc1245c9755590f35923345337da2afe792d79c0ef8",
+      "headings": 2,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/03-tabular-regression-datasets/01-salary-and-experience-dataset.md",
+      "sha256": "6fdaff29c3d9753e2e382fa76532a72d9718b7d2a6d8a3fc21ce2b06c138eb9b",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/03-tabular-regression-datasets/02-house-prices-dataset-ames-iowa.md",
+      "sha256": "56810de298825201951a4bdc8b538e25058fa5b31a0e935693133c7ea50960b5",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/03-tabular-regression-datasets/03-boston-housing-dataset-deprecated-california-housing.md",
+      "sha256": "e6918897c44534950f4a94bd9ad071d5e661cfdff4623160374c1dc0611af3a8",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/03-tabular-regression-datasets/04-wine-quality-dataset.md",
+      "sha256": "38f1cd7111e0d71812c561d85e208ec78ba80582fed7c58d7a24c4756ca32c4f",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/03-tabular-regression-datasets/README.md",
+      "sha256": "ef4728e94e22b0a2aa253dd55f0849bb6c5e09ffe4e675c5d7bb71edbe55f6c5",
+      "headings": 2,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/04-image-datasets/01-mnist-dataset.md",
+      "sha256": "ff390c74565754cd64685a7a0c055b8b4a2f0a7f8cc2bcfd3b7e8a9fb8ca29a0",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/04-image-datasets/02-fashion-mnist.md",
+      "sha256": "b67266199e7784ad57c2774b95d29cd56137e3152e9584ec6479703c9423813d",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/04-image-datasets/README.md",
+      "sha256": "211c88a600fa9adc68466159cf985ae2bd2312b0cf02b6584cc7e92752718ff7",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/05-unsupervised-learning-datasets/01-customer-segmentation-dataset.md",
+      "sha256": "af511d137d79336e050ee773a11c0c5c3a7ffee3d0cfeb16c1724a666a567f3b",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/05-unsupervised-learning-datasets/README.md",
+      "sha256": "d89ec1f54e33468d3021df62344854792ce081f25ac3307d85fab0a2378bde0b",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/06-data-cleaning-practice-datasets/01-google-play-store-apps-dataset.md",
+      "sha256": "d3fd41a2b7f514825d2f56709682b5d72952d12b43339939af8a8e265bf55f79",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/06-data-cleaning-practice-datasets/README.md",
+      "sha256": "417a6207a025f275eacb3d14ba49226488b7dd53e21187c41c6765d06316cbdc",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/07-additional-datasets-by-domain/README.md",
+      "sha256": "3f273bf5473238b21cf394f6429e2850b9752a4f0d9c9f77a3a4100d8e24317d",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "30-practice-datasets/README.md",
+      "sha256": "cdc8bc8cef5740a521d3e6d03c3644633175b69137c242af5b8c32de4989aadf",
+      "headings": 2,
+      "links": 31,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/01-beginner-projects/README.md",
+      "sha256": "5a2ce782d96c5390fc00009e51f7968791645e2821718824d585bbad068bd6c4",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/02-intermediate-projects/README.md",
+      "sha256": "e232229402b7177577d8c7893d5ce80d0bc5d4157ab0fc253680c114e006eb56",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/03-advanced-production-projects/README.md",
+      "sha256": "2e30c5bbc3f3f49ca7f27d33f76583850c6e999c090f41cae276fde4c2ac9351",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/04-real-world-application-areas/README.md",
+      "sha256": "9cd532225220506827a7a36d1db013538a98165da45df20830ba6245d4cda466",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md",
+      "sha256": "f6540d6822179946f9687f3750de44a54b3ef48495d1ba1092c9946a0dbd5572",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/README.md",
+      "sha256": "aa25f38997d52d5ac3e75ab9c8d96bb0980e54fde924f057f81ace1eccb5e9b6",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/README.md",
+      "sha256": "f0128fb1020d75c81f974c465353edf6a5e163d0133daa48727ba3f65e13fd57",
+      "headings": 2,
+      "links": 11,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+      "sha256": "61ae014990f47ce19e82c8fed2ef422b80332bbb81fa516697162604839a6af0",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "32-getting-started-from-zero/01-files-and-folders/README.md",
+      "sha256": "efdda91b9562b6cf2c5617287bb5da96d139af0d1ab5f9122c257101c577b1e0",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+      "sha256": "ebe4d965736ffb9c300c4e141e86f3fd155189e91942a99c7290afd3610235d2",
+      "headings": 2,
+      "links": 6,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "32-getting-started-from-zero/02-python-setup/README.md",
+      "sha256": "e52e7d2041903bbaa9354eac0757576166e64e577dc425a336ba878254afa0c3",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+      "sha256": "25c745a619968d6a5a46dd1aa031e6a44e59ab906153330c0d7de715f5f40d17",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 4,
+      "disclosures": 1
+    },
+    {
+      "path": "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+      "sha256": "04e190cad6cb8cc02f180bfcaef7d95a42e091f0fb77b0cac20da6bcfd1707de",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 2,
+      "disclosures": 1
+    },
+    {
+      "path": "32-getting-started-from-zero/03-first-prediction/README.md",
+      "sha256": "575eca13c3017c8d0bf56c90ea92895c7bd559b2a0ad024b2131b683ca601533",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md",
+      "sha256": "b3057e3f114e429777e4f322152b67844c089a391ab72f66b939a606a4b483e1",
+      "headings": 2,
+      "links": 5,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 3
+    },
+    {
+      "path": "32-getting-started-from-zero/04-entry-diagnostic/README.md",
+      "sha256": "4676d4dd9375792f84859d964581b8c843e8912e3856de1f265f6e99a1bcedad",
+      "headings": 2,
+      "links": 3,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 3
+    },
+    {
+      "path": "32-getting-started-from-zero/README.md",
+      "sha256": "64bd103aa8d8d41278a383a275442d242a7652a366c8dc8382cbcaedfd9cbbe9",
+      "headings": 1,
+      "links": 9,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "33-math-bridge/01-arithmetic/01-compare-units.md",
+      "sha256": "a24ce8c7d156d22c664f017150cfaeb4f54045aae3a2569db7fea40e0bb4bd6e",
+      "headings": 4,
+      "links": 5,
+      "images": 2,
+      "column_headers": 2,
+      "disclosures": 6
+    },
+    {
+      "path": "33-math-bridge/01-arithmetic/README.md",
+      "sha256": "8b130ec6b3af2606d221f9606d309290ed10451589437fd3dcbe4824f71cfd21",
+      "headings": 4,
+      "links": 5,
+      "images": 2,
+      "column_headers": 0,
+      "disclosures": 6
+    },
+    {
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+      "sha256": "b506ca71bfaf61ba296c7fa9ddbf01d1a8d55de363ccf37ec17855404bbc7dfb",
+      "headings": 2,
+      "links": 10,
+      "images": 2,
+      "column_headers": 2,
+      "disclosures": 1
+    },
+    {
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+      "sha256": "8c818905f18e15988d6be90a738fdc9baa28d74cf68bb3495c8713ea48732b67",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "33-math-bridge/03-notation-and-language/01-expand-symbols.md",
+      "sha256": "e4276c0e8a190f30d8eab90ba99e80e51e401e789327f07e2a17fda05c001b86",
+      "headings": 2,
+      "links": 10,
+      "images": 1,
+      "column_headers": 3,
+      "disclosures": 1
+    },
+    {
+      "path": "33-math-bridge/03-notation-and-language/README.md",
+      "sha256": "792ff03f151a7c4c39a40c77842f899c56fcccb0cab1910544b2df35bcf5b2f0",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "33-math-bridge/04-trigonometry-complex/01-read-amplitude-frequency-and-phase.md",
+      "sha256": "4141a6b8d6a67ba1c792c4a8f1e7810468028500cf283da1c86bd3bb2fcd9aa1",
+      "headings": 3,
+      "links": 9,
+      "images": 2,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "33-math-bridge/04-trigonometry-complex/README.md",
+      "sha256": "1027e9080e4eba64d285977524f25ac813bf537a74f8db8c132cb945f65e1eb4",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "33-math-bridge/05-reasoning-proof/01-state-assumptions-in-a-proof.md",
+      "sha256": "4f9af3c0e897577d3730cad23d017a4c7c7bd132b9b32ee42f461ea36b3d3d6c",
+      "headings": 3,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "33-math-bridge/05-reasoning-proof/README.md",
+      "sha256": "24e01f7df60f532c41ee9d9362d7bb6967a9feb2286aa54bb2979c7f13a640b6",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "33-math-bridge/README.md",
+      "sha256": "4bf10f3cc73a89929cb476c7b4cf43f205b2821d30947112d96f8894d4ee6b36",
+      "headings": 1,
+      "links": 10,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/01-distinguish-probability-intervals-and-abstention.md",
+      "sha256": "7b154687bf6e0020c85159cb5a196df2fc5713b9246047f5c47360dfeb3f9c37",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/README.md",
+      "sha256": "61aa08012abc81539f5126647aa46d4ed518ce21640b6265989af848812253ac",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/01-bayesian-linear-regression.md",
+      "sha256": "4cf4bac1b00fca4cb845495904a6d7bc148837f93c66de05fefc385a15298b2c",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/02-gaussian-process-regression.md",
+      "sha256": "d76e7bcc63a63389831b56728bcaadf6e1cb6d5f020e6375630186a1983a7e71",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/03-share-information-across-groups-with-partial-pooling.md",
+      "sha256": "b39da7b40ae5b72e4e73f54d4c545df45d7cf27e009ee24ed32104311fd62efd",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/README.md",
+      "sha256": "a0c63f663b3e563fe6917283f27931b5064be2ce53c57b0e644bacd996d44d53",
+      "headings": 2,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/03-probabilistic-graphical-models/01-factorization-and-inference.md",
+      "sha256": "3690a6ba955a68b1483b1b8bc6389bb01684748487322a68561f72c85e631590",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/03-probabilistic-graphical-models/README.md",
+      "sha256": "31510618bf9923819570681bbee7b692e65e13754164b5fc2084f9e436808c7f",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/01-split-conformal-prediction.md",
+      "sha256": "dcc6a2807d9a2565115db7c847ad7932df6dfd40cdd30ee321777c5f8dc5f978",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/02-model-based-approaches.md",
+      "sha256": "2bedea68a27f95882e4b7e54c449edf6fadb0fb4d9680664637cd67beb572756",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/03-return-a-set-of-plausible-classes.md",
+      "sha256": "d700b158bd124be3e1e938695c1099f8e4bbe9a32c3e13e5021b5edcf6e5b141",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/README.md",
+      "sha256": "41233bece17a23c65af5a055da67e606e224d000b9dfa96f4df04e65de24b1ce",
+      "headings": 2,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/README.md",
+      "sha256": "10a98b681929cdcf924b3e6e29d5058a9408157d77b3eb15315b8e2395d47d84",
+      "headings": 2,
+      "links": 17,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/01-define-the-risk-set-and-observation-window.md",
+      "sha256": "e3b969fdeaa7a17addff7ed436bafa717678c539323d361c3b7a90129e296eb5",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/README.md",
+      "sha256": "9cd6c55eee982a84fde2dedba0325d56110eb0cb061a96cdf6dfdf5bb0af982c",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/02-estimation-and-modeling/01-estimate-survival-and-fit-a-cox-model.md",
+      "sha256": "a0ac3f4cd7922fa800f16f9fb9b1141951aef534452dc90743f5669a7b3dd638",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/02-estimation-and-modeling/README.md",
+      "sha256": "2e6e90c03aec07964b1177596eb602f426f0922b8199574cbd9177aa01457a0b",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/03-evaluation-under-censoring/01-compare-models-at-a-declared-horizon.md",
+      "sha256": "f4f80f68e37990f259bfe6ea518eade8e230b71840b314611002f8ac36785b0c",
+      "headings": 3,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/03-evaluation-under-censoring/README.md",
+      "sha256": "98a7eb752f341e2476bdf06418b73c5dcf196bd2244f5552fafcdd7bb4666004",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/README.md",
+      "sha256": "106a1ee0099c4c5181ab7cd9e6a559560b4e2a044bfe3fe49d125a0a8ed77211",
+      "headings": 3,
+      "links": 11,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "36-search-and-information-retrieval/01-lexical-retrieval/01-build-an-inverted-index-and-a-bm25-baseline.md",
+      "sha256": "b3dbafe7987ae6c8f3434c613a5bef21ae5302ebd1dbccb3c50e60f980f8db65",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "36-search-and-information-retrieval/01-lexical-retrieval/README.md",
+      "sha256": "6266ac38f84b887d23fae71c2f491995af206a2956d96244755178ce563aa334",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "36-search-and-information-retrieval/02-dense-and-hybrid-retrieval/01-compare-candidate-generation-and-re-ranking.md",
+      "sha256": "a7ec81cf399d0a7e794fcc198818435fed22a100fdfa7a7450f8e89c6088b229",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "36-search-and-information-retrieval/02-dense-and-hybrid-retrieval/README.md",
+      "sha256": "c73744c01432253113ea4a5badf5d86c91c91e182dff6bdabfd8545e1637ea2c",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "36-search-and-information-retrieval/03-retrieval-evaluation/01-separate-relevance-index-recall-and-downstream-quality.md",
+      "sha256": "94ff7412ec10b39a9ef97b986beb63b28c444acb2996a79b3002548906e6d29c",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "36-search-and-information-retrieval/03-retrieval-evaluation/README.md",
+      "sha256": "cb37db82cb18aa2f5d7d0b0b7be48d0f95e4bc13df1414daa4c30c42f1cda3bd",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "36-search-and-information-retrieval/README.md",
+      "sha256": "b0c224903ffba217c498049d120ed24d6b10fb4696883c9e5fcd9e9b070785f1",
+      "headings": 2,
+      "links": 11,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "37-audio-and-speech-ml/01-signals-representations/01-read-time-and-frequency-representations.md",
+      "sha256": "ca1540b30a399bb8c92fbae85ab523dff06abe8ab4971ae27054fea93f80d804",
+      "headings": 3,
+      "links": 12,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "37-audio-and-speech-ml/01-signals-representations/README.md",
+      "sha256": "e1d696fd8939777a022d9a0e73e27117ff9861e4fc6c9cd7bca980e6973cd929",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "37-audio-and-speech-ml/02-audio-tasks/01-classify-grouped-recordings-and-score-a-transcript.md",
+      "sha256": "d7f8d77b3a0f5863886ec22a7bf05ef603d7cddd9856071c5c5884c13f5f3700",
+      "headings": 3,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "37-audio-and-speech-ml/02-audio-tasks/README.md",
+      "sha256": "3664445863226ebde477162825810fb1f6489e9e1e2596fbd2be247eafeac36f",
+      "headings": 4,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "37-audio-and-speech-ml/README.md",
+      "sha256": "255852a45aa5bebc0ecc4276c636b80272fc5e780b5373eef2f2b7bf82f5e170",
+      "headings": 2,
+      "links": 10,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "38-research-and-experimental-practice/01-read-and-plan/01-turn-a-claim-into-a-replication-protocol.md",
+      "sha256": "fff73643d920b237230a43eeb89d7c4aa8697f337644cbe8d4a74d6e210c3653",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "38-research-and-experimental-practice/01-read-and-plan/README.md",
+      "sha256": "4bf43c49ae0cb856d7fac646f4cbb6f44ddd9b265fc0554499ad588b99b4e1a5",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "38-research-and-experimental-practice/02-execute-and-report/01-run-an-ablation-and-write-a-negative-results-report.md",
+      "sha256": "ff9f2bd2f3fb5e41a910514ae97d1a10e84423367363620c9f1995528e511dc0",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "38-research-and-experimental-practice/02-execute-and-report/README.md",
+      "sha256": "cbb90d3447f9603989526de88a0e4e05708538b32ea49978d63dcfec446d2009",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "38-research-and-experimental-practice/03-advanced-electives/01-geospatial-ml.md",
+      "sha256": "e9c790e6f0c302df3c2245f9dc740a76e6286adff86e67fc26f40dc57af6e61a",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "38-research-and-experimental-practice/03-advanced-electives/02-scientific-ml.md",
+      "sha256": "05de2cb968f6eae4ec70456cf38f0705ee56934c9643fbbe1a61c9b9ecc3f740",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "38-research-and-experimental-practice/03-advanced-electives/03-neuro-symbolic-ml.md",
+      "sha256": "16fb162f170fc87b51932a43a71699991c778684401145433587e5c24214330a",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "38-research-and-experimental-practice/03-advanced-electives/README.md",
+      "sha256": "4de7480134dbbd2fd8df234edfdee51fc7d90b1df206ac83fefb76713dd39f67",
+      "headings": 2,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "38-research-and-experimental-practice/README.md",
+      "sha256": "b02731c7a88d871eff2ac3f9d6dec340afe24af0dd3cba08757dd7de1ea5d095",
+      "headings": 2,
+      "links": 13,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/01-show-progress-at-each-stage.md",
+      "sha256": "32607ff03eb99436e1c2ec6ee94e06cb5e640b382182e58c1c427ff2e7ec824d",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/README.md",
+      "sha256": "912e725dfacd2bdecdbf3e42bc8ade35b75468fc07f231b6a027356ed583315d",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/02-reference-lessons/01-demonstrate-intuition-manual-work-code-and-transfer.md",
+      "sha256": "a6253c6bae2821ee09135c85b7f7411146a4a9a0b101fcdf266c9052aa634a89",
+      "headings": 3,
+      "links": 13,
+      "images": 1,
+      "column_headers": 3,
+      "disclosures": 1
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/02-reference-lessons/README.md",
+      "sha256": "fdbd5c5b7a4a7e1bb811bdf8131517be4d734c921a2225ccfca7758f0f5bcf0b",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/03-required-capstones/01-classical-ml-and-decision-making.md",
+      "sha256": "20508ce097a91f5cce102c69c5a229c1d6f198667d87057dae4aa5fc21c930cf",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/03-required-capstones/02-local-production-and-monitoring.md",
+      "sha256": "96a0db0c49724bc14930e2a18bf66984fea60e40e9cc1bbd56831c4012ee482c",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/03-required-capstones/README.md",
+      "sha256": "f4f11966e56432dc4d988f0907dc7d19edaee34233e29afbf8c64bcedca49975",
+      "headings": 2,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/04-specialization-projects/01-demonstrate-transfer-in-a-chosen-domain.md",
+      "sha256": "6bc5bb5a38a25366c1556b8d90ef7c2e6d2b4f30267f9044c72174d4d6b2f3a0",
+      "headings": 2,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/04-specialization-projects/README.md",
+      "sha256": "d3384294f1ed440715581af6708dfab58804c70181658fc896c165b3bd7d2d2c",
+      "headings": 2,
+      "links": 8,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/README.md",
+      "sha256": "0e28f01877595c86a9d124cdb7895cc402131fc787d87f9432ff3965eb29aa3c",
+      "headings": 2,
+      "links": 12,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "40-clean-your-first-dataset/01-read-the-raw-order-files/01-see-what-each-row-represents.md",
+      "sha256": "06c00fe4f4f4c1fb1cbea5dd496760ccce04036f66697674f5b3c41a270d76e0",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/01-read-the-raw-order-files/README.md",
+      "sha256": "add8fe523a501638ccd1bd6be4a15c2a1f65dd3e7a6da53b813144d4d1684f4d",
+      "headings": 4,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/02-clean-the-training-file/01-agree-on-rules-for-text-counts-and-duplicates.md",
+      "sha256": "2dd604c2dcc647ac322ca1185a3339369f062811fec636d71fa4ca60cfd3cc97",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/02-clean-the-training-file/02-learn-a-replacement-for-a-blank-count.md",
+      "sha256": "0d5d6dbaf23fb86f821d75be0cf2f01e50e4b03df4032d546a89ae792a17d0c7",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/02-clean-the-training-file/README.md",
+      "sha256": "cc26a2a2581a2e1598e953fc9a58f30033089ffcf3f522ecd2d304e7028f9aa3",
+      "headings": 4,
+      "links": 9,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md",
+      "sha256": "4421268872e841f418da04ed9ab34ff12718545a24fd951c1eb969e565f20f86",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/02-run-and-check-one-complete-cleaning-job.md",
+      "sha256": "757b980fab34f7b83ff67eababe51161cc504e70ce2d14ead69eacc00f4246ee",
+      "headings": 4,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/03-check-what-an-importer-changes.md",
+      "sha256": "ba83cfa5ea62df61f24e62e40e85218fd7ec642ba6a1bbfd412e3817d426e6a0",
+      "headings": 3,
+      "links": 7,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/README.md",
+      "sha256": "819714d0a35e9362b8b85fadb623e06c0224063f2f01c122019c52993cd3e4ad",
+      "headings": 4,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+      "sha256": "b9cd475549befd8953797dd8351358e060dbf1a821026cf553cd32a4dc65a646",
+      "headings": 5,
+      "links": 10,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 2
+    },
+    {
+      "path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/README.md",
+      "sha256": "bf9004487c1db5e8584b8446ad6554b31b6d90fb91e1d199f612018e4b957446",
+      "headings": 5,
+      "links": 11,
+      "images": 1,
+      "column_headers": 0,
+      "disclosures": 1
+    },
+    {
+      "path": "40-clean-your-first-dataset/README.md",
+      "sha256": "c27e91190f0dff853a24bdba0d0d5978cf11391e6d0bfa33e5f858f4af1f8328",
+      "headings": 1,
+      "links": 7,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "README.md",
+      "sha256": "cd55723d6d0728355d57f04af4ac55787e04ea8f3b8a1d042a42efad226bb8ac",
+      "headings": 1,
+      "links": 36,
+      "images": 0,
+      "column_headers": 2,
+      "disclosures": 0
+    },
+    {
+      "path": "docs/beginner-route.md",
+      "sha256": "9aa4f200df6152bf439425daa13aa79ff6e2b7111e137155ce98eba73991db96",
+      "headings": 7,
+      "links": 169,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    },
+    {
+      "path": "docs/chapters.md",
+      "sha256": "0c7e6f61c7e87cc8aef9788deb148c5859e4b4043d2d3df2923c0f2ad64cfb58",
+      "headings": 1,
+      "links": 87,
+      "images": 0,
+      "column_headers": 3,
+      "disclosures": 0
+    },
+    {
+      "path": "docs/independent-session.md",
+      "sha256": "40a661c06f64b37a6a3630f0532b08c44d1df84996b6e6db1b04b0cb52250b05",
+      "headings": 2,
+      "links": 4,
+      "images": 0,
+      "column_headers": 0,
+      "disclosures": 0
+    }
+  ]
+}

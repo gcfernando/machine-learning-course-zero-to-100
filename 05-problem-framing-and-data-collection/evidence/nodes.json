@@ -1,0 +1,527 @@
+[
+  {
+    "id": "5.1",
+    "role": "topic",
+    "parent": "5",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/README.md",
+    "objective": "Define the decision before fitting a model",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.png",
+      "example_id": "math-5.1",
+      "fixture_id": "math02-5.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.1",
+      "anchor": "quiz-5-1",
+      "solution_path": "05-problem-framing-and-data-collection/01-problem-definition/solutions/5.1.md",
+      "retry_path": "05-problem-framing-and-data-collection/01-problem-definition/practice/5.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.1.1",
+    "role": "section",
+    "parent": "5.1",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md",
+    "objective": "Understand the use case and its baseline",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.1.png",
+      "example_id": "math-5.1.1",
+      "fixture_id": "math02-5.1.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.1.1",
+      "anchor": "quiz-5-1-1",
+      "solution_path": "05-problem-framing-and-data-collection/01-problem-definition/solutions/5.1.1.md",
+      "retry_path": "05-problem-framing-and-data-collection/01-problem-definition/practice/5.1.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.1.2",
+    "role": "section",
+    "parent": "5.1",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/02-choose-a-task-target-and-observation-unit.md",
+    "objective": "Choose a task, target and observation unit",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.2.png",
+      "example_id": "math-5.1.2",
+      "fixture_id": "math02-5.1.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.1.2",
+      "anchor": "quiz-5-1-2",
+      "solution_path": "05-problem-framing-and-data-collection/01-problem-definition/solutions/5.1.2.md",
+      "retry_path": "05-problem-framing-and-data-collection/01-problem-definition/practice/5.1.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.1.3",
+    "role": "section",
+    "parent": "5.1",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/03-connect-model-errors-to-decision-costs.md",
+    "objective": "Connect model errors to decision costs",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.3.png",
+      "example_id": "math-5.1.3",
+      "fixture_id": "math02-5.1.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.1.3",
+      "anchor": "quiz-5-1-3",
+      "solution_path": "05-problem-framing-and-data-collection/01-problem-definition/solutions/5.1.3.md",
+      "retry_path": "05-problem-framing-and-data-collection/01-problem-definition/practice/5.1.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.1.4",
+    "role": "section",
+    "parent": "5.1",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/04-make-constraints-measurable.md",
+    "objective": "Make constraints measurable",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.4.png",
+      "example_id": "math-5.1.4",
+      "fixture_id": "math02-5.1.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.1.4",
+      "anchor": "quiz-5-1-4",
+      "solution_path": "05-problem-framing-and-data-collection/01-problem-definition/solutions/5.1.4.md",
+      "retry_path": "05-problem-framing-and-data-collection/01-problem-definition/practice/5.1.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.1.5",
+    "role": "section",
+    "parent": "5.1",
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/05-draw-the-prediction-and-label-timeline.md",
+    "objective": "Draw the prediction and label timeline",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.5.png",
+      "example_id": "math-5.1.5",
+      "fixture_id": "math02-5.1.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.1.5",
+      "anchor": "quiz-5-1-5",
+      "solution_path": "05-problem-framing-and-data-collection/01-problem-definition/solutions/5.1.5.md",
+      "retry_path": "05-problem-framing-and-data-collection/01-problem-definition/practice/5.1.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.2",
+    "role": "topic",
+    "parent": "5",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/README.md",
+    "objective": "Collect data for a declared observation",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.png",
+      "example_id": "math-5.2",
+      "fixture_id": "math02-5.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.2",
+      "anchor": "quiz-5-2",
+      "solution_path": "05-problem-framing-and-data-collection/02-data-collection/solutions/5.2.md",
+      "retry_path": "05-problem-framing-and-data-collection/02-data-collection/practice/5.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.2.1",
+    "role": "section",
+    "parent": "5.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/01-identify-source-formats-and-acquisition-limits.md",
+    "objective": "Identify source formats and acquisition limits",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.1.png",
+      "example_id": "math-5.2.1",
+      "fixture_id": "math02-5.2.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.2.1",
+      "anchor": "quiz-5-2-1",
+      "solution_path": "05-problem-framing-and-data-collection/02-data-collection/solutions/5.2.1.md",
+      "retry_path": "05-problem-framing-and-data-collection/02-data-collection/practice/5.2.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.2.2",
+    "role": "section",
+    "parent": "5.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/02-keep-version-metadata-and-lineage.md",
+    "objective": "Keep version, metadata and lineage",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.2.png",
+      "example_id": "math-5.2.2",
+      "fixture_id": "math02-5.2.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.2.2",
+      "anchor": "quiz-5-2-2",
+      "solution_path": "05-problem-framing-and-data-collection/02-data-collection/solutions/5.2.2.md",
+      "retry_path": "05-problem-framing-and-data-collection/02-data-collection/practice/5.2.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.2.3",
+    "role": "section",
+    "parent": "5.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/03-write-annotation-rules-before-collecting-labels.md",
+    "objective": "Write annotation rules before collecting labels",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.3.png",
+      "example_id": "math-5.2.3",
+      "fixture_id": "math02-5.2.3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.2.3",
+      "anchor": "quiz-5-2-3",
+      "solution_path": "05-problem-framing-and-data-collection/02-data-collection/solutions/5.2.3.md",
+      "retry_path": "05-problem-framing-and-data-collection/02-data-collection/practice/5.2.3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.2.4",
+    "role": "section",
+    "parent": "5.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/04-audit-quality-beyond-missing-cells.md",
+    "objective": "Audit quality beyond missing cells",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.4.png",
+      "example_id": "math-5.2.4",
+      "fixture_id": "math02-5.2.4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.2.4",
+      "anchor": "quiz-5-2-4",
+      "solution_path": "05-problem-framing-and-data-collection/02-data-collection/solutions/5.2.4.md",
+      "retry_path": "05-problem-framing-and-data-collection/02-data-collection/practice/5.2.4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.2.5",
+    "role": "section",
+    "parent": "5.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/05-minimize-data-and-control-its-use.md",
+    "objective": "Minimize data and control its use",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.5.png",
+      "example_id": "math-5.2.5",
+      "fixture_id": "math02-5.2.5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.2.5",
+      "anchor": "quiz-5-2-5",
+      "solution_path": "05-problem-framing-and-data-collection/02-data-collection/solutions/5.2.5.md",
+      "retry_path": "05-problem-framing-and-data-collection/02-data-collection/practice/5.2.5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.2.6",
+    "role": "section",
+    "parent": "5.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/06-build-a-dataset-as-it-existed-at-prediction-time.md",
+    "objective": "Build a dataset as it existed at prediction time",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.6.png",
+      "example_id": "math-5.2.6",
+      "fixture_id": "math02-5.2.6-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.2.6",
+      "anchor": "quiz-5-2-6",
+      "solution_path": "05-problem-framing-and-data-collection/02-data-collection/solutions/5.2.6.md",
+      "retry_path": "05-problem-framing-and-data-collection/02-data-collection/practice/5.2.6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.2.7",
+    "role": "section",
+    "parent": "5.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/07-audit-label-validity-and-acquisition-coverage.md",
+    "objective": "Audit label validity and acquisition coverage",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.7.png",
+      "example_id": "math-5.2.7",
+      "fixture_id": "math02-5.2.7-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.2.7",
+      "anchor": "quiz-5-2-7",
+      "solution_path": "05-problem-framing-and-data-collection/02-data-collection/solutions/5.2.7.md",
+      "retry_path": "05-problem-framing-and-data-collection/02-data-collection/practice/5.2.7.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  },
+  {
+    "id": "5.2.8",
+    "role": "section",
+    "parent": "5.2",
+    "path": "05-problem-framing-and-data-collection/02-data-collection/08-join-tables-while-keeping-one-row-per-order.md",
+    "objective": "Join tables while keeping one row per order",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K10",
+      "K11"
+    ],
+    "pair": {
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.8.png",
+      "example_id": "math-5.2.8",
+      "fixture_id": "math02-5.2.8-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-5.2.8",
+      "anchor": "quiz-5-2-8",
+      "solution_path": "05-problem-framing-and-data-collection/02-data-collection/solutions/5.2.8.md",
+      "retry_path": "05-problem-framing-and-data-collection/02-data-collection/practice/5.2.8.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "05-problem-framing-and-data-collection/evidence/runs.json",
+    "review_evidence": "05-problem-framing-and-data-collection/review.md"
+  }
+]

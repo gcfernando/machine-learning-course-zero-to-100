@@ -1,0 +1,24 @@
+[
+  {
+    "call_id": "malformed-1",
+    "customer_id": "customer-0-00",
+    "prediction_time_utc": "yesterday",
+    "prior_contacts": "",
+    "channel": "phone",
+    "subscribed_within_7d": "1",
+    "label_available_at_utc": "2025-01-11T00:00:00+00:00",
+    "call_duration_seconds": "120",
+    "reason": "Invalid isoformat string: 'yesterday'"
+  },
+  {
+    "call_id": "malformed-2",
+    "customer_id": "customer-0-00",
+    "prediction_time_utc": "2025-01-01T00:00:00+00:00",
+    "prior_contacts": "-3",
+    "channel": "phone",
+    "subscribed_within_7d": "1",
+    "label_available_at_utc": "2025-01-11T00:00:00+00:00",
+    "call_duration_seconds": "120",
+    "reason": "negative_prior_contacts"
+  }
+]

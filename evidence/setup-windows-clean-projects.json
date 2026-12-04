@@ -1,0 +1,179 @@
+{
+  "os": "native Windows11",
+  "interpreter": "C:\\Gehan\\Temp\\platform-audit\\windows setup env\\Scripts\\python.exe",
+  "clean_environment": true,
+  "cases": [
+    {
+      "source_sha256": null,
+      "command": [
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": "",
+      "seconds": 0.936
+    },
+    {
+      "source_sha256": "05e2a68e0676efda9b05ff4bdf259355114f64aea135c243ed85fd1060a048a0",
+      "command": [
+        "check_cleaning.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS exact rows, duplicates, conflicts, frozen fit, repeats, stock transfer/retry, declared importer and import retry\n",
+      "stderr": "",
+      "seconds": 0.199
+    },
+    {
+      "source_sha256": "ecc99fcc19374b22f2472f8a53b7164571b7bc9aa7a05f9ab4e11c10adad54b0",
+      "command": [
+        "06-exploratory-data-analysis-eda/check_answers.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS EDA fresh inputs, uncertainty, types, summaries, association, text, image shape and immutable training\n",
+      "stderr": "",
+      "seconds": 1.619
+    },
+    {
+      "source_sha256": "9be6f2adc80f6e8d96ed6fac325b199cf3086390a9071864fc897064f1c4d243",
+      "command": [
+        "06-exploratory-data-analysis-eda/check_split.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS counts, identifiers, customer separation, chronology, training label maturity and immutable fixture hashes\n",
+      "stderr": "",
+      "seconds": 0.795
+    },
+    {
+      "source_sha256": "caca6c03e76fda8985d77a77c5121c0c6e26d4b80ff6a1d336dca2dc86f4b1d6",
+      "command": [
+        "10-supervised-learning/advanced_checks.py"
+      ],
+      "returncode": 0,
+      "stdout": "OLS and gradient coefficients [3.0, 2.0] [3.0, 2.0]\nnoisy OLS coefficient intervals [[2.604, 3.479], [1.898, 2.107]]\nridge training-selected alpha {'ridge__alpha': 0.01} development MAE 0.005\nlasso training-selected alpha {'lasso__alpha': 0.01} development MAE 0.0087\nelastic training-selected alpha {'elasticnet__alpha': 0.01} development MAE 0.0242\nOLS outlier-case development MAE 11.812\nHuber outlier-case development MAE 0.0\nRANSAC outlier-case development MAE 0.0\nmedian outlier-case development MAE 0.0\nPoisson development MAE 0.809\nGamma development MAE 0.956\nTweedie1.5 development MAE 0.881\nfixed-alpha NB development MAE 0.972\nmulti-output prediction [[8.0, 18.0]]\noriginal/log target SEK MAE 1.2305 0.0\nbaseline regression MAE 4.0\nbaseline classification accuracy 0.5\nLogisticRegression [0, 0, 1, 1]\nPerceptron [0, 0, 1, 1]\nLinearSVC [0, 0, 1, 1]\nLinearDiscriminantAnalysis [0, 0, 1, 1]\nQuadraticDiscriminantAnalysis [0, 0, 1, 1]\nMultinomialNB [1, 0]\nBernoulliNB [1, 0]\nComplementNB [1, 0]\nEuclidean/Manhattan 5.0 7\ntree squared_error leaves 4\ntree absolute_error leaves 4\nSVR development MAE 0.088\nordinal (3,) multilabel (3, 2) sequence (1, 3)\nPASS declared candidates, training-only selection, common development comparisons\n",
+      "stderr": "C:\\Gehan\\Temp\\platform-audit\\windows setup env\\Lib\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Gehan\\Temp\\platform-audit\\windows setup env\\Lib\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+      "seconds": 2.747
+    },
+    {
+      "source_sha256": "4844ed8e64b0e896c3d4772520452cc9044ae7f82863613d2dc96e39d2563dc9",
+      "command": [
+        "10-supervised-learning/labs/count-diagnostics.py"
+      ],
+      "returncode": 0,
+      "stdout": "Poisson training Pearson dispersion 2.378\nTraining-mean baseline development MAE 1.918\nPoisson development MAE 2.263\nNB alpha 0.5 development MAE 2.299\nPASS baseline and two prespecified count models share development rows\n",
+      "stderr": "",
+      "seconds": 2.988
+    },
+    {
+      "source_sha256": "6643a973b53c008d6669f1e18aa88bf96915480e1277ba314ffd1b799c2c1409",
+      "command": [
+        "14-model-training-and-optimization/check_answers.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS 6 independent optimization task/retry groups\n",
+      "stderr": "",
+      "seconds": 0.339
+    },
+    {
+      "source_sha256": "8d43b95d4e0a82c00213f33e806fe6e77122e65e736950347600a1b31ee01242",
+      "command": [
+        "14-model-training-and-optimization/tune.py"
+      ],
+      "returncode": 0,
+      "stdout": "grid {'ridge__alpha': 0.01} 0.02402\nrandom {'ridge__alpha': np.float64(0.014210736239935738)} 0.02549\nhalving {'ridge__alpha': 0.01} 0.02402\nPASS search fits use training only; development rows assess declared procedures\n",
+      "stderr": "",
+      "seconds": 2.126
+    },
+    {
+      "source_sha256": "0270ce4fa06e5fa994a05d837721c28dd857dbf0585eaa8e37bbd43fec2c1fbe",
+      "command": [
+        "14-model-training-and-optimization/labs/measured-curves.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS 12 measured candidate/size fits; preprocessing fitted on each training subset\nfull-size development errors [(1, 0.1148), (2, 0.025), (6, 0.0234)]\n",
+      "stderr": "",
+      "seconds": 2.72
+    },
+    {
+      "source_sha256": "ac1179c2ecc1d25e492a4529e16d06d57f8e301854ce41c9fc4fb856704642b4",
+      "command": [
+        "projects/production-gate/gate.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"scope\": \"ML_PROMPT D.1 small production technical gate\",\n  \"environment\": {\n    \"python\": \"3.12.10\",\n    \"sklearn\": \"1.6.1\",\n    \"numpy\": \"2.2.3\"\n  },\n  \"source_sha256\": \"ac1179c2ecc1d25e492a4529e16d06d57f8e301854ce41c9fc4fb856704642b4\",\n  \"artifact_sha256\": \"815fdd4f4747e02037ecbdae71b38a0e88b40a86a68be3aaf9fc538bc1f49ade\",\n  \"checks\": {\n    \"train_serve_reload_parity\": \"passed\",\n    \"invalid_input\": \"passed\",\n    \"artifact_mismatch_recovery\": \"passed\",\n    \"digest_rejection\": \"passed\"\n  },\n  \"observed_errors\": [\n    \"item_count must be a finite nonnegative number or null\",\n    \"item_count must be a finite nonnegative number or null\",\n    \"item_count must be a finite nonnegative number or null\",\n    \"request needs schema items-v1 and item_count only\",\n    \"artifact schema must be items-v1; reload approved artifact\",\n    \"artifact digest mismatch; restore approved bytes\"\n  ],\n  \"predictions\": {\n    \"2\": {\n      \"probability_late\": 0.18293777770000574,\n      \"review\": false,\n      \"version\": \"pilot-1\"\n    },\n    \"5\": {\n      \"probability_late\": 0.6778746364725204,\n      \"review\": true,\n      \"version\": \"pilot-1\"\n    }\n  },\n  \"load_check\": {\n    \"requests\": 1000,\n    \"elapsed_seconds\": 0.0007269999996424303,\n    \"transport\": \"in-process\"\n  }\n}\n",
+      "stderr": "",
+      "seconds": 1.905
+    },
+    {
+      "source_sha256": "7a5e1dd02c20ff910125423ccd09d81c4b76c3d32d3183a7ec39e0868c4edd68",
+      "command": [
+        "projects/pre-call/contract.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"generator\": \"pre-call-v1\",\n  \"source_sha256\": \"7a5e1dd02c20ff910125423ccd09d81c4b76c3d32d3183a7ec39e0868c4edd68\",\n  \"raw_sha256\": \"cce86ff8ef6fa1adde7e2cb144b513d8f3d38114c3e7e78239e3efa919838b43\",\n  \"raw\": 388,\n  \"accepted\": 384,\n  \"duplicate\": 2,\n  \"quarantined\": 2,\n  \"cohort_counts\": [\n    96,\n    96,\n    96,\n    96\n  ],\n  \"cohort_roles\": [\n    \"training\",\n    \"calibration\",\n    \"policy\",\n    \"final_test\"\n  ],\n  \"positive_counts\": [\n    28,\n    29,\n    28,\n    29\n  ],\n  \"checks\": [\n    \"group_disjoint\",\n    \"call_disjoint\",\n    \"strict_time_order\",\n    \"labels_mature_before_next_cohort\",\n    \"both_classes\",\n    \"forbidden_field_absent\"\n  ]\n}\n",
+      "stderr": "",
+      "seconds": 0.148
+    },
+    {
+      "source_sha256": "a82a92984b374b9cebde8fb7061406392dcca8a87f018929764c5cb963411aa3",
+      "command": [
+        "projects/pre-call/evaluate.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"scope\": \"four-cohort model supporting activity\",\n  \"plan\": {\n    \"classifier\": \"logistic regression\",\n    \"C\": 1.0,\n    \"solver\": \"lbfgs\",\n    \"max_iter\": 1000,\n    \"calibration\": \"logistic score calibration C=1.0\",\n    \"thresholds\": [\n      0.1,\n      0.2,\n      0.3,\n      0.4,\n      0.5,\n      0.6,\n      0.7,\n      0.8,\n      0.9\n    ],\n    \"true_positive_gain\": 5,\n    \"false_positive_cost\": 2,\n    \"false_negative_cost\": 1,\n    \"tie_rule\": \"first threshold in ascending order\",\n    \"bootstrap_seed\": 3921,\n    \"bootstrap_repetitions\": 2000\n  },\n  \"environment\": {\n    \"python\": \"3.12.10\",\n    \"numpy\": \"2.2.3\",\n    \"sklearn\": \"1.6.1\"\n  },\n  \"source_sha256\": \"a82a92984b374b9cebde8fb7061406392dcca8a87f018929764c5cb963411aa3\",\n  \"input_sha256\": \"4a88ede9769f434202bfc105cba1174ee5875681d85548249005af60aed31381\",\n  \"fitting_rows\": 96,\n  \"calibration_rows\": 96,\n  \"policy_rows\": 96,\n  \"final_rows\": 96,\n  \"replacement\": 3.0,\n  \"threshold\": 0.1,\n  \"policy_utility_totals\": [\n    4.0,\n    4.0,\n    -8.0,\n    -28.0,\n    -28.0,\n    -28.0,\n    -28.0,\n    -28.0,\n    -28.0\n  ],\n  \"baseline_threshold\": 0.1,\n  \"baseline_probability\": 0.2916666666666667,\n  \"model\": {\n    \"calls\": 96,\n    \"positives\": 29,\n    \"confusion\": {\n      \"tn\": 0,\n      \"fp\": 67,\n      \"fn\": 0,\n      \"tp\": 29\n    },\n    \"roc_auc\": 0.40735975295934124,\n    \"average_precision\": 0.26941707717569785,\n    \"brier\": 0.21515881873644224,\n    \"utility_total\": 11.0,\n    \"utility_per_call\": 0.11458333333333333\n  },\n  \"baseline\": {\n    \"calls\": 96,\n    \"positives\": 29,\n    \"confusion\": {\n      \"tn\": 0,\n      \"fp\": 67,\n      \"fn\": 0,\n      \"tp\": 29\n    },\n    \"roc_auc\": 0.5,\n    \"average_precision\": 0.3020833333333333,\n    \"brier\": 0.2109375,\n    \"utility_total\": 11.0,\n    \"utility_per_call\": 0.11458333333333333\n  },\n  \"grouped_bootstrap\": {\n    \"groups\": 48,\n    \"estimand\": \"mean utility difference per call\",\n    \"interval_95_percentile\": [\n      0.0,\n      0.0\n    ],\n    \"observed\": 0.0\n  },\n  \"checks\": [\n    \"training_only_preprocessing\",\n    \"separate_score_calibration\",\n    \"policy_only_threshold\",\n    \"unseen_category_width\",\n    \"customer_bootstrap\"\n  ]\n}\n",
+      "stderr": "",
+      "seconds": 2.151
+    },
+    {
+      "source_sha256": "71aa42d88aa511228c1088190b7f317df311047c86ae0df3422846720a52c915",
+      "command": [
+        "projects/pre-call/check_portable_approval.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS 7 refit/approval rejection cases; approved bytes preserved\n",
+      "stderr": "",
+      "seconds": 0.225
+    },
+    {
+      "source_sha256": "5dac68e1ccad749f29f12cd7d1de5843e8be0a00300014342660f3f4880d6b0d",
+      "command": [
+        "projects/pre-call/audit.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"weighted_error\": {\n    \"group_denominators\": [\n      5,\n      5\n    ],\n    \"errors\": [\n      1,\n      3\n    ],\n    \"sample_error\": 0.4,\n    \"target_mix\": [\n      0.9,\n      0.1\n    ],\n    \"weighted_error\": 0.24000000000000002,\n    \"weighted_denominator\": 1.0,\n    \"assumptions\": \"representative sampling within each group and correct target mix\"\n  },\n  \"review\": {\n    \"total\": 12,\n    \"automated\": 8,\n    \"automated_errors\": 1,\n    \"resolved\": 11,\n    \"resolved_errors\": 2,\n    \"pending\": 1,\n    \"pending_ids\": [\n      \"C11\"\n    ],\n    \"tie_rule\": \"descending risk then ascending stable ID\",\n    \"capacity\": 3\n  },\n  \"selective\": {\n    \"known\": 3,\n    \"pending\": 2,\n    \"unobserved\": 15,\n    \"overall_miss_rate\": null,\n    \"independent_audit_ids\": [\n      7,\n      17,\n      9,\n      0,\n      5\n    ],\n    \"audit_size\": 5,\n    \"audit_errors\": 1,\n    \"audit_estimate\": 0.2,\n    \"scope\": \"simple random inspection of 5 of 20 synthetic parcels\"\n  },\n  \"metric_edges\": {\n    \"average_precision\": 0.8333333333333333,\n    \"trapezoidal_pr_area\": 0.7916666666666666,\n    \"constant_target_r2\": \"negative infinity\",\n    \"r2_force_finite\": false\n  }\n}\n",
+      "stderr": "",
+      "seconds": 1.758
+    },
+    {
+      "source_sha256": "2ea8b64fffd1adf82af663dd246467a3ec83682fa80c122bd61e29909ec7e873",
+      "command": [
+        "projects/operations/run.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"source_sha256\": \"2ea8b64fffd1adf82af663dd246467a3ec83682fa80c122bd61e29909ec7e873\",\n  \"schema_equivalence\": {\n    \"review\": false,\n    \"model_version\": \"approved-1\",\n    \"canonical_metres\": 1.0\n  },\n  \"recovery_version\": \"approved-1\",\n  \"ledger\": [\n    {\n      \"id\": \"P0\",\n      \"status\": \"scored\",\n      \"result\": {\n        \"review\": false,\n        \"model_version\": \"approved-1\",\n        \"canonical_metres\": 0.0\n      }\n    },\n    {\n      \"id\": \"P1\",\n      \"status\": \"scored\",\n      \"result\": {\n        \"review\": false,\n        \"model_version\": \"approved-1\",\n        \"canonical_metres\": 1.0\n      }\n    },\n    {\n      \"id\": \"P2\",\n      \"status\": \"scored\",\n      \"result\": {\n        \"review\": true,\n        \"model_version\": \"approved-1\",\n        \"canonical_metres\": 2.0\n      }\n    },\n    {\n      \"id\": \"P3\",\n      \"status\": \"scored\",\n      \"result\": {\n        \"review\": true,\n        \"model_version\": \"approved-1\",\n        \"canonical_metres\": 3.0\n      }\n    },\n    {\n      \"id\": \"P4\",\n      \"status\": \"scored\",\n      \"result\": {\n        \"review\": true,\n        \"model_version\": \"approved-1\",\n        \"canonical_metres\": 4.0\n      }\n    },\n    {\n      \"id\": \"P5\",\n      \"status\": \"scored\",\n      \"result\": {\n        \"review\": true,\n        \"model_version\": \"approved-1\",\n        \"canonical_metres\": 5.0\n      }\n    },\n    {\n      \"id\": \"R0\",\n      \"status\": \"rejected\",\n      \"result\": {\n        \"reason\": \"length must be a finite nonnegative number\"\n      }\n    },\n    {\n      \"id\": \"R1\",\n      \"status\": \"rejected\",\n      \"result\": {\n        \"reason\": \"unknown length schema; restore metres-v1 adapter\"\n      }\n    }\n  ],\n  \"first_report\": {\n    \"as_of\": \"2026-01-11\",\n    \"predictions\": 6,\n    \"labelled\": 4,\n    \"pending\": [\n      \"P4\",\n      \"P5\"\n    ],\n    \"coverage\": 0.6666666666666666,\n    \"errors\": 0,\n    \"observed_error_rate\": 0.0,\n    \"audit\": [\n      {\n        \"id\": \"P0\",\n        \"reason\": \"duplicate\"\n      },\n      {\n        \"id\": \"missing\",\n        \"reason\": \"unmatched\"\n      },\n      {\n        \"id\": \"P4\",\n        \"reason\": \"not_yet_available\"\n      }\n    ]\n  },\n  \"second_report\": {\n    \"as_of\": \"2026-01-12\",\n    \"predictions\": 6,\n    \"labelled\": 5,\n    \"pending\": [\n      \"P5\"\n    ],\n    \"coverage\": 0.8333333333333334,\n    \"errors\": 1,\n    \"observed_error_rate\": 0.2,\n    \"audit\": [\n      {\n        \"id\": \"P0\",\n        \"reason\": \"duplicate\"\n      },\n      {\n        \"id\": \"missing\",\n        \"reason\": \"unmatched\"\n      }\n    ]\n  },\n  \"timing\": {\n    \"calls\": 1000,\n    \"elapsed_seconds\": 0.0005154999998921994,\n    \"scope\": \"in-process, single thread, local machine\"\n  },\n  \"checks\": [\n    \"schema_equivalence\",\n    \"unknown_schema_rejected\",\n    \"missing_field_rejected\",\n    \"adapter_recovery\",\n    \"committed_partial_run\",\n    \"persistent_reopen\",\n    \"idempotent_replay\",\n    \"conflicting_replay_rejected\",\n    \"six_predictions_two_rejects\",\n    \"duplicate_label\",\n    \"unmatched_label\",\n    \"late_label\",\n    \"version_rollback\"\n  ]\n}\n",
+      "stderr": "",
+      "seconds": 0.215
+    },
+    {
+      "source_sha256": "5a7a1add7824edf79ba250dc08dd0e039caa6cdc48e05966ed1271cc86605326",
+      "command": [
+        "projects/pre-call/check_service.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"artifact_sha256\": \"eada3a499be91ec06fdf390cb7f5a9d42dd41ff26e3a1b6c3141844eb31d172f\",\n  \"source_sha256\": \"5a7a1add7824edf79ba250dc08dd0e039caa6cdc48e05966ed1271cc86605326\",\n  \"service_sha256\": \"727d28332898c3cc56228687baeee59b110fd52822e1bda96168fc783bebb13b\",\n  \"checks\": [\n    \"health\",\n    \"18_http_parity_cases\",\n    \"invalid_fields\",\n    \"malformed_json\",\n    \"unknown_route\",\n    \"candidate_digest_rejection\",\n    \"incompatible_schema_rejection\",\n    \"approved_reload\",\n    \"rollback_parity\",\n    \"40_concurrent_requests\"\n  ],\n  \"timing\": {\n    \"requests\": 40,\n    \"workers\": 4,\n    \"units\": \"milliseconds\",\n    \"median\": 5.352649999622372,\n    \"p95\": 14.546899999913876,\n    \"maximum\": 16.136100000039733,\n    \"scope\": \"loopback HTTP on build machine\"\n  },\n  \"acceptance\": {\n    \"predeclared_local_smoke_timeout_ms\": 5000,\n    \"all_within_timeout\": true\n  }\n}\n",
+      "stderr": "",
+      "seconds": 0.995
+    },
+    {
+      "source_sha256": "f0b9ff08976eb9697f1c2d81a272de2487b77d27d9a8acb1a5067dd67371c2e2",
+      "command": [
+        "22-recommender-systems/check_answers.py"
+      ],
+      "returncode": 0,
+      "stdout": "PASS recommendation metrics, candidate boundaries and fresh task/retry checks\n",
+      "stderr": "",
+      "seconds": 0.231
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "profile": "stdlib",
+  "os": "Windows",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "python": "3.12.10",
+  "interpreter": "C:\\Gehan\\Temp\\platform-audit\\windows setup env\\Scripts\\python.exe",
+  "virtual_environment": true,
+  "course_root": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100",
+  "findings": [
+    {
+      "check": "required file",
+      "path": "README.md",
+      "passed": true
+    },
+    {
+      "check": "required file",
+      "path": "examples/first_run.py",
+      "passed": true
+    },
+    {
+      "check": "required file",
+      "path": "examples/first_fitted_rule.py",
+      "passed": true
+    },
+    {
+      "check": "required file",
+      "path": "data/cleaning/train-orders.csv",
+      "passed": true
+    },
+    {
+      "check": "copied standalone entrypoint",
+      "path": "first_run.py",
+      "passed": true,
+      "observed": {
+        "returncode": 0,
+        "stdout": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5",
+        "stderr": ""
+      }
+    },
+    {
+      "check": "copied standalone entrypoint",
+      "path": "first_fitted_rule.py",
+      "passed": true,
+      "observed": {
+        "returncode": 0,
+        "stdout": "3 2\n4 3\n5 2\nChosen threshold: 4\nEvaluation correct: 2 of 3",
+        "stderr": ""
+      }
+    },
+    {
+      "check": "wrong-folder failure and corrected entrypoint",
+      "passed": true,
+      "observed_wrong": {
+        "returncode": 2,
+        "stdout": "",
+        "stderr": "C:\\Program Files\\Python312\\python.exe: can't open file 'C:\\\\Users\\\\Gehan\\\\AppData\\\\Local\\\\Temp\\\\ml-setup-w9dbl2id\\\\examples\\\\first_run.py': [Errno 2] No such file or directory"
+      },
+      "observed_recovery": {
+        "returncode": 0,
+        "stdout": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5",
+        "stderr": ""
+      }
+    },
+    {
+      "check": "UTF-8 CSV/JSON, leading-zero identifiers and literal zero",
+      "passed": true
+    }
+  ],
+  "packages": []
+}

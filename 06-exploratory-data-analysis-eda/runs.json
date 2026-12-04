@@ -1,0 +1,56 @@
+[
+  {
+    "script": "06-exploratory-data-analysis-eda/01-goals-of-eda/examples/6.1.1.py",
+    "sha256": "d67b855f2df3cde4419b27d9edc83846b5c0f18f52052352e1a546761fe64ce8",
+    "output": "{'phone': {'sum': 4, 'count': 6}, 'web': {'sum': 0, 'count': 6}}\nWilson95 [[0.3, 0.903], [0.0, 0.39]]\n",
+    "status": "passed"
+  },
+  {
+    "script": "06-exploratory-data-analysis-eda/01-goals-of-eda/examples/6.1.py",
+    "sha256": "dbd87052cc7aab392bb4c24f0d61d29d0a714720fea8f7f4d7fd4e434a6fa122",
+    "output": "orders, blank distances, late [12, 1, 4]\n",
+    "status": "passed"
+  },
+  {
+    "script": "06-exploratory-data-analysis-eda/02-understanding-data-types/examples/6.2.1.py",
+    "sha256": "1f9b7febe53a39b2d8672960346fb92bdd6f949b0839e793bb70817df6a34fa8",
+    "output": "channel frequencies {'phone': 6, 'web': 6}\nitem range 1 20\n",
+    "status": "passed"
+  },
+  {
+    "script": "06-exploratory-data-analysis-eda/02-understanding-data-types/examples/6.2.2.py",
+    "sha256": "52d588ca892a6b20ab86c1a9a0a2f929585b9ed5299b3126d08cb384b013bad6",
+    "output": "missing by field {'items': 0, 'distance_km': 1, 'channel': 0, 'late': 0}\n",
+    "status": "passed"
+  },
+  {
+    "script": "06-exploratory-data-analysis-eda/02-understanding-data-types/examples/6.2.py",
+    "sha256": "e4a7b67d7863af04ab9e1355b1cd7fc7300ea4523572c90cfb677d6a84e0c869",
+    "output": "{'items': 'discrete count', 'distance_km': 'continuous measurement', 'channel': 'nominal category', 'late': 'binary outcome'}\nrows 12 unique order IDs 12\n",
+    "status": "passed"
+  },
+  {
+    "script": "06-exploratory-data-analysis-eda/03-univariate-analysis/examples/6.3.py",
+    "sha256": "9765e40ecdb49ab3db7a8b409a03194d6a15013ead02207b34ea7a737c75dfdc",
+    "output": "items total,mean,median 61 5.083 4.0\nunique item values 7\n",
+    "status": "passed"
+  },
+  {
+    "script": "06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/examples/6.4.py",
+    "sha256": "56462bb2d8218331c59394525a42b9eea67b2ee28d51758af66fe4371d7ff7b7",
+    "output": "paired rows 11\nPearson 0.729\nSpearman 0.991\npoint biserial 0.496\nCramer V 0.707\n",
+    "status": "passed"
+  },
+  {
+    "script": "06-exploratory-data-analysis-eda/05-specialized-eda/examples/6.5.py",
+    "sha256": "fcb94955df84d7cf798f4c2665affe4aeed7b38d0116c6472bc461a35dde72a1",
+    "output": "word frequencies {'fragile': 4, 'ordinary': 8, 'parcel': 12}\nnote lengths [2]\nPCA shape (11, 1)\n",
+    "status": "passed"
+  },
+  {
+    "script": "06-exploratory-data-analysis-eda/06-eda-tooling/examples/6.6.py",
+    "sha256": "ccb86ed15f0d9f73af71dd9c7320d99aa1eb23da25a871b29adc6909514ef230",
+    "output": "{'rows': 12, 'unique_orders': 12, 'missing_distance': 1, 'negative_items': 0}\n",
+    "status": "passed"
+  }
+]

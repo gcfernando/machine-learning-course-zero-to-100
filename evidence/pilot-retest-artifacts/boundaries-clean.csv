@@ -1,0 +1,5 @@
+stock_id,warehouse,quantity,quantity_filled,high
+X1,north,99,False,True
+X2,north,99,False,True
+X6,north,0,False,False
+X7,north,5,True,False

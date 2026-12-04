@@ -1,0 +1,102 @@
+[
+  {
+    "id": "17.1",
+    "case": "missing owner",
+    "status": "passed"
+  },
+  {
+    "id": "17.1",
+    "case": "blank appeal",
+    "status": "passed"
+  },
+  {
+    "id": "17.2",
+    "case": "2",
+    "status": "passed"
+  },
+  {
+    "id": "17.2",
+    "case": "3",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.1",
+    "case": "5",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.1",
+    "case": "20",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.2",
+    "case": "B2,1,2,3",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.2",
+    "case": "undefined PPV",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.3",
+    "case": "0.7",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.3",
+    "case": "0.2",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.4",
+    "case": "10",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.4",
+    "case": "2",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.5",
+    "case": "pending arrival",
+    "status": "passed"
+  },
+  {
+    "id": "17.2.5",
+    "case": "audit arrivals",
+    "status": "passed"
+  },
+  {
+    "id": "17.3",
+    "case": "0.6666666666666666",
+    "status": "passed"
+  },
+  {
+    "id": "17.3",
+    "case": "0.5",
+    "status": "passed"
+  },
+  {
+    "id": "17.4",
+    "case": "send_private_record",
+    "status": "passed"
+  },
+  {
+    "id": "17.4",
+    "case": "delete_record",
+    "status": "passed"
+  },
+  {
+    "id": "17.5",
+    "case": "50",
+    "status": "passed"
+  },
+  {
+    "id": "17.5",
+    "case": "100",
+    "status": "passed"
+  }
+]

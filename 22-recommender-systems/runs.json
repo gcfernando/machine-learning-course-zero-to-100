@@ -1,0 +1,58 @@
+[
+  {
+    "node": "22.1",
+    "script": "22-recommender-systems/01-fundamentals/examples/22.1.py",
+    "sha256": "06d512e77234b372599f085f6f0df0c7bd0bdb91184cef9b8e1b466aec963f0b",
+    "output": "[4.0, 2.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "22.2",
+    "script": "22-recommender-systems/02-classical-approaches/examples/22.2.py",
+    "sha256": "ed7e87927aff73737be4f4857baacd93852046e112c2e7c4b485429e0f95d231",
+    "output": "training popularity {'A': 2, 'B': 2, 'C': 1}\n[0.970143, 0.110432, 0.83205]\n",
+    "status": "passed"
+  },
+  {
+    "node": "22.3",
+    "script": "22-recommender-systems/03-deep-learning-for-recommendations/examples/22.3.py",
+    "sha256": "54da90bd7a2e0f93fbb8d72ab884e8b539390ac60a90e272770c0b49360862d1",
+    "output": "[0.8, 0.1, 0.6]\n",
+    "status": "passed"
+  },
+  {
+    "node": "22.4",
+    "script": "22-recommender-systems/04-candidate-retrieval-and-vector-search/examples/22.4.py",
+    "sha256": "aaa83bf8d2aaf2cdcf0e8df95840e37c274cf6bafa93fe3a5d156875e2a9da49",
+    "output": "omitted exact item ['E']\n[0.5]\n",
+    "status": "passed"
+  },
+  {
+    "node": "22.5",
+    "script": "22-recommender-systems/05-learning-to-rank/examples/22.5.py",
+    "sha256": "5487a223147679c8b53b64f462ed87a47156d7efe8cd9d12c6621baddf85294b",
+    "output": "[0.126928, 2.126928]\n",
+    "status": "passed"
+  },
+  {
+    "node": "22.6",
+    "script": "22-recommender-systems/06-evaluation/examples/22.6.py",
+    "sha256": "c736ad20bca6676eebdcd1d16fa7f18109c5b181b5d68aaa7587b321911b80b6",
+    "output": "[0.5, 0.5, 0.5, 0.386853]\n",
+    "status": "passed"
+  },
+  {
+    "node": "22.6.1",
+    "script": "22-recommender-systems/06-evaluation/examples/22.6.1.py",
+    "sha256": "42a3a16cfb2b1e015872640cf14cd013453a473aad3f8c8b7bed742d30584cb5",
+    "output": "frozen rankings {'U1': ['C', 'E'], 'U5': ['A', 'C'], 'U2': ['B', 'E']}\ncold-start user U5 hit 1 cold-start item E first False\n[0.666667]\n",
+    "status": "passed"
+  },
+  {
+    "node": "22.7",
+    "script": "22-recommender-systems/07-advanced-topics-optional/examples/22.7.py",
+    "sha256": "df22f74bae5e3f94d5ae73a62e1dc66f276ebb42fd132b0e2a8c812d4bc6a106",
+    "output": "[0.9, 0.1]\n",
+    "status": "passed"
+  }
+]

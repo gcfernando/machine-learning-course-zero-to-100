@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "cases": [
+    "material coefficient",
+    "category order",
+    "policy threshold",
+    "nonfinite parameter",
+    "unknown key",
+    "unknown bytes despite identical parsed parameters",
+    "changed recorded trust anchor"
+  ],
+  "approved_bytes_preserved": true
+}

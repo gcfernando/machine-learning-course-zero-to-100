@@ -1,0 +1,5 @@
+Later attempt before program self-check:
+T1 west 99: keep quantity 99 because whole nonnegative; high flag because >20; unknown warehouse encoding while preserving west in audit.
+T2 north blank: fill 5 from saved training rule; filled flag true. Two accepted, zero invalid/duplicates.
+Meter quiz: 14 <=30 ordinary; 42 >30 review. Pressure-test source confirms real extreme; retain 42 with review/context rather than replacing automatically.
+Retry attempt: recorded accepted training [2,7,11], median 7; blank becomes 7; remove one exact duplicate and quarantine invalid text. Four accepted + one duplicate + one invalid = six reports. Later new warehouse remains recorded in audit, encodes unknown; 88 retained with high flag; saved replacement remains 7.

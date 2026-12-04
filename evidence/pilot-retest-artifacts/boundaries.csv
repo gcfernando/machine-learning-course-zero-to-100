@@ -1,0 +1,8 @@
+stock_id,warehouse,quantity
+X1,north,99
+X2,north,99
+X3,north,-1
+X4,south,2.5
+X5,south,many
+X6,north,0
+X7,north,

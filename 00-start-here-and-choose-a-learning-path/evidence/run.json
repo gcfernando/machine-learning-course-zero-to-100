@@ -1,0 +1,258 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "runs": [
+    {
+      "node": "0.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/examples/worked.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "995498661d9759f301cb64f4cc688aca269e5053b4d9cc1df8ab1ffea61e3f08",
+      "output": "Chapter 32\nTopic 32.1\nSection 32.1.1",
+      "status": "passed"
+    },
+    {
+      "node": "0.1",
+      "purpose": "solution",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/solutions/check.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "021ad3cc2852f68479524ac86370c6a5d1146d6b97134d5f6b464d007bf2e1d0",
+      "output": "32.2.1\n32-getting-started-from-zero/02-python-setup/01-verify-and-run.md",
+      "status": "passed"
+    },
+    {
+      "node": "0.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/solutions/check-retry.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "34ab7a881af0a1175bd447a598ca6bbc3655fd509b364d79d0839c5ecd3d9f18",
+      "output": "32.3.2\n32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+      "status": "passed"
+    },
+    {
+      "node": "0.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/02-exact-default-path/examples/worked.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "86151e9581c5b8fe8a352f3cb886ef752b3cc5498209540d5e7effd121af7c15",
+      "output": "32.1.1 Save a file\n32.2.1 Run Python\n33.1.1 Compare units",
+      "status": "passed"
+    },
+    {
+      "node": "0.2",
+      "purpose": "solution",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/02-exact-default-path/solutions/check.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "92fd762aa2cbb3871c26132e74ee14ea65debcbba559d68aa0e1e786e9c988ba",
+      "output": "32.2.1\npython --version",
+      "status": "passed"
+    },
+    {
+      "node": "0.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/02-exact-default-path/solutions/check-retry.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "0d81c8293c676dccce900fdbafedea51a73ca48e70f11f69ac3df45a14574ac2",
+      "output": "32.3.2\nReserve evaluation rows until the rule is fixed",
+      "status": "passed"
+    },
+    {
+      "node": "0.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/03-specialization-paths/examples/worked.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "d0744b08296708459b7da100bfe3bb6d8ab6b50fd6fd3d96638ed3d7152c15a4",
+      "output": "First: Phase 4\nThen: 20.2 and Chapter 36\nProject: 23.3.3",
+      "status": "passed"
+    },
+    {
+      "node": "0.3",
+      "purpose": "solution",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/03-specialization-paths/solutions/check.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "015b5c04e927b0b2257b149e32b2e04358646bc1df784647bb82b65d234d9f3c",
+      "output": "Phase 5\n37 with 33.4",
+      "status": "passed"
+    },
+    {
+      "node": "0.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/03-specialization-paths/solutions/check-retry.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "19173b1c86c6dd1cd8041e3f66ffc4428d9260b26eec6e7da01b689e08238f3d",
+      "output": "25 through 29\nMeasure batch recovery",
+      "status": "passed"
+    },
+    {
+      "node": "0.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/examples/worked.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "b5ad19d18dec6434de96f02d17e0f75951fd81d994c5e880a9a2c154463cccdc",
+      "output": "7\nTrue",
+      "status": "passed"
+    },
+    {
+      "node": "0.4",
+      "purpose": "solution",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/solutions/check.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "01b7627f833ce6ea574a88bc4f0b69ba62d2b15a6f8d811c44442d30901218c7",
+      "output": "9\nTrue",
+      "status": "passed"
+    },
+    {
+      "node": "0.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/solutions/check-retry.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "d06916cd4b912a4c138a551cffd81cff2092b8804659d3f482e2b360a14dca9d",
+      "output": "7\nFalse",
+      "status": "passed"
+    },
+    {
+      "node": "0.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/05-visuals-and-python/examples/worked.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "22cf30180cf20de8bf63090309a333cbf9acd83bf9e1b44c091fb9414d53b60b",
+      "output": "2\n22",
+      "status": "passed"
+    },
+    {
+      "node": "0.5",
+      "purpose": "solution",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/05-visuals-and-python/solutions/check.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "f0a0402b21a25bda8550fa8328bb7c8b006280f56ae0009d6c69ecf59f3cd7fb",
+      "output": "2\n24",
+      "status": "passed"
+    },
+    {
+      "node": "0.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/05-visuals-and-python/solutions/check-retry.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "f715484cdb579d902f935fa26b99eaad5e38d9726f0b244fd3b6db409aa9e866",
+      "output": "2\n20",
+      "status": "passed"
+    },
+    {
+      "node": "0.6",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/06-learn-from-zero/examples/worked.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "a09acfbe95bc3a2723d03501dc91393cc060f80230b844b80d9f3856071c3a41",
+      "output": "5",
+      "status": "passed"
+    },
+    {
+      "node": "0.6",
+      "purpose": "solution",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/06-learn-from-zero/solutions/check.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "2a356164d8f2b3e66ce5d0642d144dbf6c4c905cb6bf30acf980e56f6ae174ec",
+      "output": "7",
+      "status": "passed"
+    },
+    {
+      "node": "0.6",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/06-learn-from-zero/solutions/check-retry.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "7b0d9e873a2ae4e326ea570ae8c8622bc2a7c9e2c96645aedd54ab64e847a75d",
+      "output": "6",
+      "status": "passed"
+    },
+    {
+      "node": "0.7",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/07-production-and-review/examples/worked.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "80a338b7ddd19cfc059e4302291699aae56748184ceb4b90c5546c802e448f46",
+      "output": "12\nTrue",
+      "status": "passed"
+    },
+    {
+      "node": "0.7",
+      "purpose": "solution",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/07-production-and-review/solutions/check.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "3a81977240ebfc7079eddfead51c655a1848dd6e7bc9479f369887c3f059c6e3",
+      "output": "11\n10\nTrue",
+      "status": "passed"
+    },
+    {
+      "node": "0.7",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "00-start-here-and-choose-a-learning-path/07-production-and-review/solutions/check-retry.py"
+      ],
+      "cwd": "course root",
+      "file_sha256": "3ac0e597e375813a655c698f42e996645018383ce72568f97541847f80c0cd51",
+      "output": "11\nTrue",
+      "status": "passed"
+    }
+  ]
+}

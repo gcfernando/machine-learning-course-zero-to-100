@@ -1,0 +1,163 @@
+[
+  {
+    "node": "18.1",
+    "script": "18-deep-learning/01-neural-network-fundamentals/examples/18.1.py",
+    "sha256": "9ff80da4641338779cc57b8260bec30df6c783ea07e27074210d469f68b9faf3",
+    "output": "[7.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.1.1",
+    "script": "18-deep-learning/01-neural-network-fundamentals/examples/18.1.1.py",
+    "sha256": "1fcace42c3cb36caca9a6951553a20685fcf3e82f3bb04e4e6b19ef8e8361adb",
+    "output": "hidden [[3.0, 1.0]]\n[4.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.1.2",
+    "script": "18-deep-learning/01-neural-network-fundamentals/examples/18.1.2.py",
+    "sha256": "ecfe446faec431659ac7bd78f70f8206a399b3ff857ddb42f8c701a9d33ffd3c",
+    "output": "[0.731059, 0.761594, 1.0, 0.841345, 0.731059]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.1.3",
+    "script": "18-deep-learning/01-neural-network-fundamentals/examples/18.1.3.py",
+    "sha256": "471b4a76e113fca843fed9c629b551f281934d6bda93bb6a9d0ef88e03a341ac",
+    "output": "[1.0, 6.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.1.4",
+    "script": "18-deep-learning/01-neural-network-fundamentals/examples/18.1.4.py",
+    "sha256": "d2dd4b58f6224695de2a5bbe1c6a77f04a9bf0cfeb2ea138ff7d33c3cac2b40b",
+    "output": "[0.693147, 0.693147]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.1.5",
+    "script": "18-deep-learning/01-neural-network-fundamentals/examples/18.1.5.py",
+    "sha256": "f870a9d2030f72cb2bd96e38b7f18ee718f8ebd0d0357afe42276afba197c4fa",
+    "output": "[1.0, 0.64]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.2",
+    "script": "18-deep-learning/02-deep-learning-frameworks/examples/18.2.py",
+    "sha256": "9af67cb8233e4a20742ae57b57e3e86cded848755cef402020ab2bc1ccb19855",
+    "output": "device cpu dtype torch.float32\n[8.0, 16.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.3",
+    "script": "18-deep-learning/03-training-deep-networks/examples/18.3.py",
+    "sha256": "d4fa950fc293e7c0131318b3f423e584e2f52ab31dfe2237eed1c75e7c46ed25",
+    "output": "[9.0, 5.76, 3.6864, 2.359296, 1.509949, 0.966368]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.3.1",
+    "script": "18-deep-learning/03-training-deep-networks/examples/18.3.1.py",
+    "sha256": "0b47dc709ad4b8d89fefe88cbdda33076625a0c375f047740816302f667dc6db",
+    "output": "[0.25, 0.5]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.3.2",
+    "script": "18-deep-learning/03-training-deep-networks/examples/18.3.2.py",
+    "sha256": "6fbbcb05f3146c7ceb9c4c750096d145a38533867f381874aaf99f73afb8b6e3",
+    "output": "[-0.999995, 0.999995]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.3.3",
+    "script": "18-deep-learning/03-training-deep-networks/examples/18.3.3.py",
+    "sha256": "fdaa03d85a89663cf6a761a0d83f07fb9a49b6e3ec1e35d70fbbc536bd472f6d",
+    "output": "[0.962, 1.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.3.4",
+    "script": "18-deep-learning/03-training-deep-networks/examples/18.3.4.py",
+    "sha256": "e8a5d45ddcb78c194c87f5b472643a3d8c539f4ded09832f20d5f3f45e6950d6",
+    "output": "[-10.0, -10.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.3.5",
+    "script": "18-deep-learning/03-training-deep-networks/examples/18.3.5.py",
+    "sha256": "3bd083d9076653a7e9e8c60b8bb95f801ac47a92d45de83839446a5c09f1fcd2",
+    "output": "[5.05133, 0.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.3.6",
+    "script": "18-deep-learning/03-training-deep-networks/examples/18.3.6.py",
+    "sha256": "0a1b91f550866eb47f5d8cf581d807813dc0cbc528d76014a93e5cbcb644e410",
+    "output": "[7.0, 7.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.4",
+    "script": "18-deep-learning/04-convolutional-neural-networks-cnns/examples/18.4.py",
+    "sha256": "ebe8c822113820ef52549c4bab3fd54be16dda91ea8ef7739d9133748c736d7f",
+    "output": "[-2.0, -2.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.5",
+    "script": "18-deep-learning/05-sequence-models/examples/18.5.py",
+    "sha256": "012f3dc2694bce82013dac3e0f96dde8918625ecaafa37ceb195fafe511eaf73",
+    "output": "[0.761594, 0.983041]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.5.1",
+    "script": "18-deep-learning/05-sequence-models/examples/18.5.1.py",
+    "sha256": "6de75902585e8dfadbe78c2f83e5cc584bb9feb4c499eb32ab1a1de4aaa03f31",
+    "output": "[1.0, 3.0, 2.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.5.2",
+    "script": "18-deep-learning/05-sequence-models/examples/18.5.2.py",
+    "sha256": "2ca9800731697427dd8fb8b841501004c869b635c04ae5d3d53028c2ae6537c9",
+    "output": "attention output [[2.0, 0.0], [0.6604769229888916, 2.679046154022217]]\n[1.0, 0.0, 0.330238, 0.669762]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.6",
+    "script": "18-deep-learning/06-autoencoders-and-representation-learning/examples/18.6.py",
+    "sha256": "b55584279bdb314d4c75b81061d77756761ad1f5b100880464c29b2072a94eab",
+    "output": "latent 2.0 reconstruction [2.0, 2.0]\n[1.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.7",
+    "script": "18-deep-learning/07-graph-neural-networks-gnns-specialized/examples/18.7.py",
+    "sha256": "625941a13b364d65871677a34218a080150293393b9ba98c3e4d1862c2652d99",
+    "output": "[1.5, 2.333333, 3.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.7.1",
+    "script": "18-deep-learning/07-graph-neural-networks-gnns-specialized/examples/18.7.1.py",
+    "sha256": "0e1763ab74d64cca2883af44d6dbd43cea28ddfe76efd89635232b13f0186230",
+    "output": "training graph shape (2, 2)\n[1.0, 2.0, 1.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.8",
+    "script": "18-deep-learning/08-transfer-learning-and-fine-tuning/examples/18.8.py",
+    "sha256": "4a587f3aa4820476c9ea777c2ac76ee6a49916f3415df11b50e5fecf678302bd",
+    "output": "[6.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "18.9",
+    "script": "18-deep-learning/09-deep-learning-for-tabular-data-specialized/examples/18.9.py",
+    "sha256": "27ed6ea7f8d91d54819beac110c8da81f4eeffd21b231810eaa64f808af291ec",
+    "output": "combined shape (1, 3)\n[3.0, 0.0, 1.0]\n",
+    "status": "passed"
+  }
+]

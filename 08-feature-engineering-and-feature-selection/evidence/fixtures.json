@@ -1,0 +1,632 @@
+[
+  {
+    "id": "8.1",
+    "worked": {
+      "code": "from sklearn.preprocessing import OneHotEncoder\nquery = \"Blue\"\nencoder = OneHotEncoder(categories=[[\"Red\",\"Blue\",\"Green\"]],handle_unknown=\"ignore\",sparse_output=False)\nencoder.fit([[\"Red\"],[\"Blue\"],[\"Green\"]])\nresult=encoder.transform([[query]])\nassert result.shape==(1,3)\nprint(encoder.get_feature_names_out([\"color\"]).tolist())\nprint(result.astype(int).tolist())",
+      "output": "['color_Red', 'color_Blue', 'color_Green']\n[[0, 1, 0]]",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1.py",
+      "input": "\"Blue\""
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import OneHotEncoder\nquery = \"Green\"\nencoder = OneHotEncoder(categories=[[\"Red\",\"Blue\",\"Green\"]],handle_unknown=\"ignore\",sparse_output=False)\nencoder.fit([[\"Red\"],[\"Blue\"],[\"Green\"]])\nresult=encoder.transform([[query]])\nassert result.shape==(1,3)\nprint(encoder.get_feature_names_out([\"color\"]).tolist())\nprint(result.astype(int).tolist())",
+      "output": "['color_Red', 'color_Blue', 'color_Green']\n[[0, 0, 1]]",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-quiz.py",
+      "input": "\"Green\""
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import OneHotEncoder\nquery = \"Purple\"\nencoder = OneHotEncoder(categories=[[\"Red\",\"Blue\",\"Green\"]],handle_unknown=\"ignore\",sparse_output=False)\nencoder.fit([[\"Red\"],[\"Blue\"],[\"Green\"]])\nresult=encoder.transform([[query]])\nassert result.shape==(1,3)\nprint(encoder.get_feature_names_out([\"color\"]).tolist())\nprint(result.astype(int).tolist())",
+      "output": "['color_Red', 'color_Blue', 'color_Green']\n[[0, 0, 0]]",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-retry.py",
+      "input": "\"Purple\""
+    }
+  },
+  {
+    "id": "8.1.1",
+    "worked": {
+      "code": "from sklearn.preprocessing import OneHotEncoder\nquery = \"Green\"\nencoder=OneHotEncoder(categories=[[\"Red\",\"Blue\",\"Green\"]],handle_unknown=\"ignore\",sparse_output=False)\nencoder.fit([[\"Red\"],[\"Blue\"],[\"Green\"]])\nrow=encoder.transform([[query]])[0]\nassert len(row)==3 and row.sum() in [0,1]\nprint(row.astype(int).tolist())\nprint(int(row.sum()))",
+      "output": "[0, 0, 1]\n1",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1-1.py",
+      "input": "\"Green\""
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import OneHotEncoder\nquery = \"Red\"\nencoder=OneHotEncoder(categories=[[\"Red\",\"Blue\",\"Green\"]],handle_unknown=\"ignore\",sparse_output=False)\nencoder.fit([[\"Red\"],[\"Blue\"],[\"Green\"]])\nrow=encoder.transform([[query]])[0]\nassert len(row)==3 and row.sum() in [0,1]\nprint(row.astype(int).tolist())\nprint(int(row.sum()))",
+      "output": "[1, 0, 0]\n1",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-1-quiz.py",
+      "input": "\"Red\""
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import OneHotEncoder\nquery = \"Purple\"\nencoder=OneHotEncoder(categories=[[\"Red\",\"Blue\",\"Green\"]],handle_unknown=\"ignore\",sparse_output=False)\nencoder.fit([[\"Red\"],[\"Blue\"],[\"Green\"]])\nrow=encoder.transform([[query]])[0]\nassert len(row)==3 and row.sum() in [0,1]\nprint(row.astype(int).tolist())\nprint(int(row.sum()))",
+      "output": "[0, 0, 0]\n0",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-1-retry.py",
+      "input": "\"Purple\""
+    }
+  },
+  {
+    "id": "8.1.2",
+    "worked": {
+      "code": "from sklearn.preprocessing import OrdinalEncoder\nquery = \"Medium\"\nencoder=OrdinalEncoder(categories=[[\"Low\",\"Medium\",\"High\"]],handle_unknown=\"use_encoded_value\",unknown_value=-1)\nencoder.fit([[\"Low\"],[\"High\"]])\nprint(int(encoder.transform([[query]])[0,0]))",
+      "output": "1",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1-2.py",
+      "input": "\"Medium\""
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import OrdinalEncoder\nquery = \"High\"\nencoder=OrdinalEncoder(categories=[[\"Low\",\"Medium\",\"High\"]],handle_unknown=\"use_encoded_value\",unknown_value=-1)\nencoder.fit([[\"Low\"],[\"High\"]])\nprint(int(encoder.transform([[query]])[0,0]))",
+      "output": "2",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-2-quiz.py",
+      "input": "\"High\""
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import OrdinalEncoder\nquery = \"Urgent\"\nencoder=OrdinalEncoder(categories=[[\"Low\",\"Medium\",\"High\"]],handle_unknown=\"use_encoded_value\",unknown_value=-1)\nencoder.fit([[\"Low\"],[\"High\"]])\nprint(int(encoder.transform([[query]])[0,0]))",
+      "output": "-1",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-2-retry.py",
+      "input": "\"Urgent\""
+    }
+  },
+  {
+    "id": "8.1.3",
+    "worked": {
+      "code": "query = [0,0,1,1]\nlabels=query\nfolds=[[0,1],[2,3]]\nencoded=[None]*4\nfor held in folds:\n    fitting=[i for i in range(4) if i not in held]\n    mean=sum(labels[i] for i in fitting)/len(fitting)\n    for i in held:\n        encoded[i]=mean\nprint(encoded)\ntraining_mean=sum(labels)/len(labels)\nprint(training_mean)\nassert all(v is not None for v in encoded)",
+      "output": "[1.0, 1.0, 0.0, 0.0]\n0.5",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1-3.py",
+      "input": "[0,0,1,1]"
+    },
+    "quiz": {
+      "code": "query = [0,1,1,1]\nlabels=query\nfolds=[[0,1],[2,3]]\nencoded=[None]*4\nfor held in folds:\n    fitting=[i for i in range(4) if i not in held]\n    mean=sum(labels[i] for i in fitting)/len(fitting)\n    for i in held:\n        encoded[i]=mean\nprint(encoded)\ntraining_mean=sum(labels)/len(labels)\nprint(training_mean)\nassert all(v is not None for v in encoded)",
+      "output": "[1.0, 1.0, 0.5, 0.5]\n0.75",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-3-quiz.py",
+      "input": "[0,1,1,1]"
+    },
+    "retry": {
+      "code": "query = [1,1,0,0]\nlabels=query\nfolds=[[0,1],[2,3]]\nencoded=[None]*4\nfor held in folds:\n    fitting=[i for i in range(4) if i not in held]\n    mean=sum(labels[i] for i in fitting)/len(fitting)\n    for i in held:\n        encoded[i]=mean\nprint(encoded)\ntraining_mean=sum(labels)/len(labels)\nprint(training_mean)\nassert all(v is not None for v in encoded)",
+      "output": "[0.0, 0.0, 1.0, 1.0]\n0.5",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-3-retry.py",
+      "input": "[1,1,0,0]"
+    }
+  },
+  {
+    "id": "8.1.4",
+    "worked": {
+      "code": "from collections import Counter\nquery = \"north\"\ntraining=[\"north\",\"north\",\"south\",\"west\"]\ncounts=Counter(training)\nfrequency=counts[query]/len(training)\ngroup=query if counts[query]>=2 else \"Other\"\nprint(counts[query],frequency,group)\nassert counts[\"north\"]==2",
+      "output": "2 0.5 north",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1-4.py",
+      "input": "\"north\""
+    },
+    "quiz": {
+      "code": "from collections import Counter\nquery = \"south\"\ntraining=[\"north\",\"north\",\"south\",\"west\"]\ncounts=Counter(training)\nfrequency=counts[query]/len(training)\ngroup=query if counts[query]>=2 else \"Other\"\nprint(counts[query],frequency,group)\nassert counts[\"north\"]==2",
+      "output": "1 0.25 Other",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-4-quiz.py",
+      "input": "\"south\""
+    },
+    "retry": {
+      "code": "from collections import Counter\nquery = \"east\"\ntraining=[\"north\",\"north\",\"south\",\"west\"]\ncounts=Counter(training)\nfrequency=counts[query]/len(training)\ngroup=query if counts[query]>=2 else \"Other\"\nprint(counts[query],frequency,group)\nassert counts[\"north\"]==2",
+      "output": "0 0.0 Other",
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-4-retry.py",
+      "input": "\"east\""
+    }
+  },
+  {
+    "id": "8.2",
+    "worked": {
+      "code": "from sklearn.preprocessing import MinMaxScaler\nquery = 60\nscaler=MinMaxScaler().fit([[20],[100]])\nprint(round(float(scaler.transform([[query]])[0,0]),3))\nprint(scaler.data_min_.tolist(),scaler.data_max_.tolist())\nassert scaler.data_min_[0]==20 and scaler.data_max_[0]==100",
+      "output": "0.5\n[20.0] [100.0]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2.py",
+      "input": "60"
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import MinMaxScaler\nquery = 50\nscaler=MinMaxScaler().fit([[20],[100]])\nprint(round(float(scaler.transform([[query]])[0,0]),3))\nprint(scaler.data_min_.tolist(),scaler.data_max_.tolist())\nassert scaler.data_min_[0]==20 and scaler.data_max_[0]==100",
+      "output": "0.375\n[20.0] [100.0]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-quiz.py",
+      "input": "50"
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import MinMaxScaler\nquery = 120\nscaler=MinMaxScaler().fit([[20],[100]])\nprint(round(float(scaler.transform([[query]])[0,0]),3))\nprint(scaler.data_min_.tolist(),scaler.data_max_.tolist())\nassert scaler.data_min_[0]==20 and scaler.data_max_[0]==100",
+      "output": "1.25\n[20.0] [100.0]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-retry.py",
+      "input": "120"
+    }
+  },
+  {
+    "id": "8.2.1",
+    "worked": {
+      "code": "from sklearn.preprocessing import MinMaxScaler\nquery = 120\nplain=MinMaxScaler().fit([[20],[100]])\nclipped=MinMaxScaler(clip=True).fit([[20],[100]])\na=plain.transform([[query]])\nb=clipped.transform([[query]])\nprint(round(float(a[0,0]),3),round(float(b[0,0]),3))\nprint(float(clipped.inverse_transform(b)[0,0]))\nconstant=MinMaxScaler().fit([[5],[5]])\nprint(constant.transform([[5],[6]]).ravel().tolist())\nassert constant.transform([[5]])[0,0]==0",
+      "output": "1.25 1.0\n100.0\n[0.0, 1.0]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-1.py",
+      "input": "120"
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import MinMaxScaler\nquery = 50\nplain=MinMaxScaler().fit([[20],[100]])\nclipped=MinMaxScaler(clip=True).fit([[20],[100]])\na=plain.transform([[query]])\nb=clipped.transform([[query]])\nprint(round(float(a[0,0]),3),round(float(b[0,0]),3))\nprint(float(clipped.inverse_transform(b)[0,0]))\nconstant=MinMaxScaler().fit([[5],[5]])\nprint(constant.transform([[5],[6]]).ravel().tolist())\nassert constant.transform([[5]])[0,0]==0",
+      "output": "0.375 0.375\n50.0\n[0.0, 1.0]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-1-quiz.py",
+      "input": "50"
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import MinMaxScaler\nquery = 180\nplain=MinMaxScaler().fit([[20],[100]])\nclipped=MinMaxScaler(clip=True).fit([[20],[100]])\na=plain.transform([[query]])\nb=clipped.transform([[query]])\nprint(round(float(a[0,0]),3),round(float(b[0,0]),3))\nprint(float(clipped.inverse_transform(b)[0,0]))\nconstant=MinMaxScaler().fit([[5],[5]])\nprint(constant.transform([[5],[6]]).ravel().tolist())\nassert constant.transform([[5]])[0,0]==0",
+      "output": "2.0 1.0\n100.0\n[0.0, 1.0]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-1-retry.py",
+      "input": "180"
+    }
+  },
+  {
+    "id": "8.2.2",
+    "worked": {
+      "code": "from sklearn.preprocessing import StandardScaler\nquery = 70\nscaler=StandardScaler().fit([[40],[60]])\nprint(scaler.mean_.tolist(),scaler.scale_.tolist())\nprint(float(scaler.transform([[query]])[0,0]))\nconstant=StandardScaler().fit([[5],[5]])\nprint(constant.transform([[5],[6]]).ravel().tolist())\nassert scaler.mean_[0]==50 and scaler.scale_[0]==10",
+      "output": "[50.0] [10.0]\n2.0\n[0.0, 1.0]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-2.py",
+      "input": "70"
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import StandardScaler\nquery = 30\nscaler=StandardScaler().fit([[40],[60]])\nprint(scaler.mean_.tolist(),scaler.scale_.tolist())\nprint(float(scaler.transform([[query]])[0,0]))\nconstant=StandardScaler().fit([[5],[5]])\nprint(constant.transform([[5],[6]]).ravel().tolist())\nassert scaler.mean_[0]==50 and scaler.scale_[0]==10",
+      "output": "[50.0] [10.0]\n-2.0\n[0.0, 1.0]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-2-quiz.py",
+      "input": "30"
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import StandardScaler\nquery = 100\nscaler=StandardScaler().fit([[40],[60]])\nprint(scaler.mean_.tolist(),scaler.scale_.tolist())\nprint(float(scaler.transform([[query]])[0,0]))\nconstant=StandardScaler().fit([[5],[5]])\nprint(constant.transform([[5],[6]]).ravel().tolist())\nassert scaler.mean_[0]==50 and scaler.scale_[0]==10",
+      "output": "[50.0] [10.0]\n5.0\n[0.0, 1.0]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-2-retry.py",
+      "input": "100"
+    }
+  },
+  {
+    "id": "8.2.3",
+    "worked": {
+      "code": "import math\nquery = 100\nif query<=-1:\n    raise ValueError(\"log1p needs x greater than -1\")\nprint(round(math.log1p(query),3))\nprint(round(math.log10(query+1),3))\nprint(round(math.expm1(math.log1p(query)),6))\nassert abs(math.expm1(math.log1p(query))-query)<1e-8",
+      "output": "4.615\n2.004\n100.0",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-3.py",
+      "input": "100"
+    },
+    "quiz": {
+      "code": "import math\nquery = 10\nif query<=-1:\n    raise ValueError(\"log1p needs x greater than -1\")\nprint(round(math.log1p(query),3))\nprint(round(math.log10(query+1),3))\nprint(round(math.expm1(math.log1p(query)),6))\nassert abs(math.expm1(math.log1p(query))-query)<1e-8",
+      "output": "2.398\n1.041\n10.0",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-3-quiz.py",
+      "input": "10"
+    },
+    "retry": {
+      "code": "import math\nquery = 0\nif query<=-1:\n    raise ValueError(\"log1p needs x greater than -1\")\nprint(round(math.log1p(query),3))\nprint(round(math.log10(query+1),3))\nprint(round(math.expm1(math.log1p(query)),6))\nassert abs(math.expm1(math.log1p(query))-query)<1e-8",
+      "output": "0.0\n0.0\n0.0",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-3-retry.py",
+      "input": "0"
+    }
+  },
+  {
+    "id": "8.2.4",
+    "worked": {
+      "code": "from sklearn.preprocessing import RobustScaler\nquery = 1000\nscaler=RobustScaler().fit([[10],[15],[20],[1000]])\nprint(scaler.center_.tolist(),scaler.scale_.tolist())\nprint(round(float(scaler.transform([[query]])[0,0]),4))\nassert scaler.center_[0]==17.5 and scaler.scale_[0]==251.25",
+      "output": "[17.5] [251.25]\n3.9104",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-4.py",
+      "input": "1000"
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import RobustScaler\nquery = 20\nscaler=RobustScaler().fit([[10],[15],[20],[1000]])\nprint(scaler.center_.tolist(),scaler.scale_.tolist())\nprint(round(float(scaler.transform([[query]])[0,0]),4))\nassert scaler.center_[0]==17.5 and scaler.scale_[0]==251.25",
+      "output": "[17.5] [251.25]\n0.01",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-4-quiz.py",
+      "input": "20"
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import RobustScaler\nquery = 40\nscaler=RobustScaler().fit([[10],[15],[20],[1000]])\nprint(scaler.center_.tolist(),scaler.scale_.tolist())\nprint(round(float(scaler.transform([[query]])[0,0]),4))\nassert scaler.center_[0]==17.5 and scaler.scale_[0]==251.25",
+      "output": "[17.5] [251.25]\n0.0896",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-4-retry.py",
+      "input": "40"
+    }
+  },
+  {
+    "id": "8.2.5",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.preprocessing import PowerTransformer\nquery = -1\ntransform=PowerTransformer(method=\"yeo-johnson\").fit([[-2],[-1],[0],[1],[4],[10]])\nencoded=transform.transform([[query]])\nprint(round(float(transform.lambdas_[0]),4))\nprint(round(float(encoded[0,0]),4))\nrestored=transform.inverse_transform(encoded)\nassert np.allclose(restored,[[query]],atol=1e-8)\nprint(round(float(restored[0,0]),6))",
+      "output": "0.3961\n-0.7614\n-1.0",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-5.py",
+      "input": "-1"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.preprocessing import PowerTransformer\nquery = 2\ntransform=PowerTransformer(method=\"yeo-johnson\").fit([[-2],[-1],[0],[1],[4],[10]])\nencoded=transform.transform([[query]])\nprint(round(float(transform.lambdas_[0]),4))\nprint(round(float(encoded[0,0]),4))\nrestored=transform.inverse_transform(encoded)\nassert np.allclose(restored,[[query]],atol=1e-8)\nprint(round(float(restored[0,0]),6))",
+      "output": "0.3961\n0.4016\n2.0",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-5-quiz.py",
+      "input": "2"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.preprocessing import PowerTransformer\nquery = 6\ntransform=PowerTransformer(method=\"yeo-johnson\").fit([[-2],[-1],[0],[1],[4],[10]])\nencoded=transform.transform([[query]])\nprint(round(float(transform.lambdas_[0]),4))\nprint(round(float(encoded[0,0]),4))\nrestored=transform.inverse_transform(encoded)\nassert np.allclose(restored,[[query]],atol=1e-8)\nprint(round(float(restored[0,0]),6))",
+      "output": "0.3961\n1.0849\n6.0",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-5-retry.py",
+      "input": "6"
+    }
+  },
+  {
+    "id": "8.2.6",
+    "worked": {
+      "code": "from sklearn.preprocessing import QuantileTransformer\nquery = 25\ntransform=QuantileTransformer(n_quantiles=5,output_distribution=\"uniform\",random_state=0).fit([[0],[10],[20],[30],[40]])\nencoded=transform.transform([[query]])\nprint(round(float(encoded[0,0]),3))\nprint(float(transform.inverse_transform(encoded)[0,0]))\nassert 0<=encoded[0,0]<=1",
+      "output": "0.625\n25.0",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-6.py",
+      "input": "25"
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import QuantileTransformer\nquery = 15\ntransform=QuantileTransformer(n_quantiles=5,output_distribution=\"uniform\",random_state=0).fit([[0],[10],[20],[30],[40]])\nencoded=transform.transform([[query]])\nprint(round(float(encoded[0,0]),3))\nprint(float(transform.inverse_transform(encoded)[0,0]))\nassert 0<=encoded[0,0]<=1",
+      "output": "0.375\n15.0",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-6-quiz.py",
+      "input": "15"
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import QuantileTransformer\nquery = 100\ntransform=QuantileTransformer(n_quantiles=5,output_distribution=\"uniform\",random_state=0).fit([[0],[10],[20],[30],[40]])\nencoded=transform.transform([[query]])\nprint(round(float(encoded[0,0]),3))\nprint(float(transform.inverse_transform(encoded)[0,0]))\nassert 0<=encoded[0,0]<=1",
+      "output": "1.0\n40.0",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-6-retry.py",
+      "input": "100"
+    }
+  },
+  {
+    "id": "8.2.7",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.preprocessing import Normalizer,MaxAbsScaler\nquery = [3,4]\nrow=np.asarray([query],dtype=float)\nnormalized=Normalizer().transform(row)\nprint(np.round(normalized,3).tolist())\nassert np.isclose(np.linalg.norm(normalized),1) or np.linalg.norm(row)==0\nscaler=MaxAbsScaler().fit([[0,4],[-6,2]])\nprint(np.round(scaler.transform(row),3).tolist())",
+      "output": "[[0.6, 0.8]]\n[[0.5, 1.0]]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-7.py",
+      "input": "[3,4]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.preprocessing import Normalizer,MaxAbsScaler\nquery = [6,8]\nrow=np.asarray([query],dtype=float)\nnormalized=Normalizer().transform(row)\nprint(np.round(normalized,3).tolist())\nassert np.isclose(np.linalg.norm(normalized),1) or np.linalg.norm(row)==0\nscaler=MaxAbsScaler().fit([[0,4],[-6,2]])\nprint(np.round(scaler.transform(row),3).tolist())",
+      "output": "[[0.6, 0.8]]\n[[1.0, 2.0]]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-7-quiz.py",
+      "input": "[6,8]"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.preprocessing import Normalizer,MaxAbsScaler\nquery = [0,0]\nrow=np.asarray([query],dtype=float)\nnormalized=Normalizer().transform(row)\nprint(np.round(normalized,3).tolist())\nassert np.isclose(np.linalg.norm(normalized),1) or np.linalg.norm(row)==0\nscaler=MaxAbsScaler().fit([[0,4],[-6,2]])\nprint(np.round(scaler.transform(row),3).tolist())",
+      "output": "[[0.0, 0.0]]\n[[0.0, 0.0]]",
+      "path": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-7-retry.py",
+      "input": "[0,0]"
+    }
+  },
+  {
+    "id": "8.3",
+    "worked": {
+      "code": "query = (3,6)\nitems,weight_kg=query\nif items<=0:\n    raise ValueError(\"positive item count required\")\nprint(round(weight_kg/items,3))\nprint(\"kg per item\")",
+      "output": "2.0\nkg per item",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3.py",
+      "input": "(3,6)"
+    },
+    "quiz": {
+      "code": "query = (4,10)\nitems,weight_kg=query\nif items<=0:\n    raise ValueError(\"positive item count required\")\nprint(round(weight_kg/items,3))\nprint(\"kg per item\")",
+      "output": "2.5\nkg per item",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-quiz.py",
+      "input": "(4,10)"
+    },
+    "retry": {
+      "code": "query = (2,7)\nitems,weight_kg=query\nif items<=0:\n    raise ValueError(\"positive item count required\")\nprint(round(weight_kg/items,3))\nprint(\"kg per item\")",
+      "output": "3.5\nkg per item",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-retry.py",
+      "input": "(2,7)"
+    }
+  },
+  {
+    "id": "8.3.1",
+    "worked": {
+      "code": "query = 12\nif type(query) is not int or not 0<=query<=60:\n    raise ValueError(\"age must be an integer from 0 to 60\")\nif query<=12:\n    label=\"Child\"\nelif query<=19:\n    label=\"Teen\"\nelse:\n    label=\"Adult\"\nprint(label)",
+      "output": "Child",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-1.py",
+      "input": "12"
+    },
+    "quiz": {
+      "code": "query = 13\nif type(query) is not int or not 0<=query<=60:\n    raise ValueError(\"age must be an integer from 0 to 60\")\nif query<=12:\n    label=\"Child\"\nelif query<=19:\n    label=\"Teen\"\nelse:\n    label=\"Adult\"\nprint(label)",
+      "output": "Teen",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-1-quiz.py",
+      "input": "13"
+    },
+    "retry": {
+      "code": "query = 20\nif type(query) is not int or not 0<=query<=60:\n    raise ValueError(\"age must be an integer from 0 to 60\")\nif query<=12:\n    label=\"Child\"\nelif query<=19:\n    label=\"Teen\"\nelse:\n    label=\"Adult\"\nprint(label)",
+      "output": "Adult",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-1-retry.py",
+      "input": "20"
+    }
+  },
+  {
+    "id": "8.3.2",
+    "worked": {
+      "code": "from sklearn.preprocessing import PolynomialFeatures\nquery = [2,3]\npoly=PolynomialFeatures(degree=2,include_bias=False).fit([[1,1]])\nrow=poly.transform([query])\nprint(poly.get_feature_names_out([\"items\",\"weight\"]).tolist())\nprint(row.astype(int).tolist())\nassert row.shape==(1,5)",
+      "output": "['items', 'weight', 'items^2', 'items weight', 'weight^2']\n[[2, 3, 4, 6, 9]]",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-2.py",
+      "input": "[2,3]"
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import PolynomialFeatures\nquery = [3,4]\npoly=PolynomialFeatures(degree=2,include_bias=False).fit([[1,1]])\nrow=poly.transform([query])\nprint(poly.get_feature_names_out([\"items\",\"weight\"]).tolist())\nprint(row.astype(int).tolist())\nassert row.shape==(1,5)",
+      "output": "['items', 'weight', 'items^2', 'items weight', 'weight^2']\n[[3, 4, 9, 12, 16]]",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-2-quiz.py",
+      "input": "[3,4]"
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import PolynomialFeatures\nquery = [1,5]\npoly=PolynomialFeatures(degree=2,include_bias=False).fit([[1,1]])\nrow=poly.transform([query])\nprint(poly.get_feature_names_out([\"items\",\"weight\"]).tolist())\nprint(row.astype(int).tolist())\nassert row.shape==(1,5)",
+      "output": "['items', 'weight', 'items^2', 'items weight', 'weight^2']\n[[1, 5, 1, 5, 25]]",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-2-retry.py",
+      "input": "[1,5]"
+    }
+  },
+  {
+    "id": "8.3.3",
+    "worked": {
+      "code": "query = 5\n# event day, available day, amount in currency units\nrecords=[(1,1,10),(4,6,30),(7,7,50)]\nknown=[r for r in records if r[0]<=query and r[1]<=query]\nmean=sum(r[2] for r in known)/len(known) if known else None\nprint(len(known),mean)\nprint(query-max(r[0] for r in known) if known else None)\nassert all(r[1]<=query for r in known)",
+      "output": "1 10.0\n4",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-3.py",
+      "input": "5"
+    },
+    "quiz": {
+      "code": "query = 6\n# event day, available day, amount in currency units\nrecords=[(1,1,10),(4,6,30),(7,7,50)]\nknown=[r for r in records if r[0]<=query and r[1]<=query]\nmean=sum(r[2] for r in known)/len(known) if known else None\nprint(len(known),mean)\nprint(query-max(r[0] for r in known) if known else None)\nassert all(r[1]<=query for r in known)",
+      "output": "2 20.0\n2",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-3-quiz.py",
+      "input": "6"
+    },
+    "retry": {
+      "code": "query = 8\n# event day, available day, amount in currency units\nrecords=[(1,1,10),(4,6,30),(7,7,50)]\nknown=[r for r in records if r[0]<=query and r[1]<=query]\nmean=sum(r[2] for r in known)/len(known) if known else None\nprint(len(known),mean)\nprint(query-max(r[0] for r in known) if known else None)\nassert all(r[1]<=query for r in known)",
+      "output": "3 30.0\n1",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-3-retry.py",
+      "input": "8"
+    }
+  },
+  {
+    "id": "8.3.4",
+    "worked": {
+      "code": "query = [2,4,6]\nfeatures={\"count\":len(query),\"sum\":sum(query),\"mean\":sum(query)/len(query) if query else None}\nprint(features)\nassert features[\"count\"]==len(query)",
+      "output": "{'count': 3, 'sum': 12, 'mean': 4.0}",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-4.py",
+      "input": "[2,4,6]"
+    },
+    "quiz": {
+      "code": "query = [1,3,8]\nfeatures={\"count\":len(query),\"sum\":sum(query),\"mean\":sum(query)/len(query) if query else None}\nprint(features)\nassert features[\"count\"]==len(query)",
+      "output": "{'count': 3, 'sum': 12, 'mean': 4.0}",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-4-quiz.py",
+      "input": "[1,3,8]"
+    },
+    "retry": {
+      "code": "query = []\nfeatures={\"count\":len(query),\"sum\":sum(query),\"mean\":sum(query)/len(query) if query else None}\nprint(features)\nassert features[\"count\"]==len(query)",
+      "output": "{'count': 0, 'sum': 0, 'mean': None}",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-4-retry.py",
+      "input": "[]"
+    }
+  },
+  {
+    "id": "8.3.5",
+    "worked": {
+      "code": "query = 3\nknots=[2,4]\nbasis=[query]+[max(query-k,0) for k in knots]\nprint(basis)\ncutoff=5\nknown_events=[(1,1,2),(4,6,8),(3,3,4)]\nwindow=[value for event,available,value in known_events if cutoff-3<event<=cutoff and available<=cutoff]\nprint(window,sum(window)/len(window) if window else None)\nassert window==[4]",
+      "output": "[3, 1, 0]\n[4] 4.0",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-5.py",
+      "input": "3"
+    },
+    "quiz": {
+      "code": "query = 5\nknots=[2,4]\nbasis=[query]+[max(query-k,0) for k in knots]\nprint(basis)\ncutoff=5\nknown_events=[(1,1,2),(4,6,8),(3,3,4)]\nwindow=[value for event,available,value in known_events if cutoff-3<event<=cutoff and available<=cutoff]\nprint(window,sum(window)/len(window) if window else None)\nassert window==[4]",
+      "output": "[5, 3, 1]\n[4] 4.0",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-5-quiz.py",
+      "input": "5"
+    },
+    "retry": {
+      "code": "query = 1\nknots=[2,4]\nbasis=[query]+[max(query-k,0) for k in knots]\nprint(basis)\ncutoff=5\nknown_events=[(1,1,2),(4,6,8),(3,3,4)]\nwindow=[value for event,available,value in known_events if cutoff-3<event<=cutoff and available<=cutoff]\nprint(window,sum(window)/len(window) if window else None)\nassert window==[4]",
+      "output": "[1, 0, 0]\n[4] 4.0",
+      "path": "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-5-retry.py",
+      "input": "1"
+    }
+  },
+  {
+    "id": "8.4",
+    "worked": {
+      "code": "from sklearn.preprocessing import MinMaxScaler\nquery = 120\nplain=MinMaxScaler().fit([[20],[100]])\nbounded=MinMaxScaler(clip=True).fit([[20],[100]])\nprint(round(float(plain.transform([[query]])[0,0]),3))\nvalue=float(bounded.transform([[query]])[0,0])\nprint(round(value,3))\nassert 0<=value<=1",
+      "output": "1.25\n1.0",
+      "path": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/examples/8-4.py",
+      "input": "120"
+    },
+    "quiz": {
+      "code": "from sklearn.preprocessing import MinMaxScaler\nquery = 60\nplain=MinMaxScaler().fit([[20],[100]])\nbounded=MinMaxScaler(clip=True).fit([[20],[100]])\nprint(round(float(plain.transform([[query]])[0,0]),3))\nvalue=float(bounded.transform([[query]])[0,0])\nprint(round(value,3))\nassert 0<=value<=1",
+      "output": "0.5\n0.5",
+      "path": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/solutions/8-4-quiz.py",
+      "input": "60"
+    },
+    "retry": {
+      "code": "from sklearn.preprocessing import MinMaxScaler\nquery = -20\nplain=MinMaxScaler().fit([[20],[100]])\nbounded=MinMaxScaler(clip=True).fit([[20],[100]])\nprint(round(float(plain.transform([[query]])[0,0]),3))\nvalue=float(bounded.transform([[query]])[0,0])\nprint(round(value,3))\nassert 0<=value<=1",
+      "output": "-0.5\n0.0",
+      "path": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/solutions/8-4-retry.py",
+      "input": "-20"
+    }
+  },
+  {
+    "id": "8.5",
+    "worked": {
+      "code": "from sklearn.feature_selection import VarianceThreshold\nquery = [4,1]\nselector=VarianceThreshold().fit([[1,1],[2,1],[3,1]])\nprint(selector.get_support().tolist())\nprint(selector.transform([query]).tolist())\nassert selector.get_support().tolist()==[True,False]",
+      "output": "[True, False]\n[[4]]",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5.py",
+      "input": "[4,1]"
+    },
+    "quiz": {
+      "code": "from sklearn.feature_selection import VarianceThreshold\nquery = [5,1]\nselector=VarianceThreshold().fit([[1,1],[2,1],[3,1]])\nprint(selector.get_support().tolist())\nprint(selector.transform([query]).tolist())\nassert selector.get_support().tolist()==[True,False]",
+      "output": "[True, False]\n[[5]]",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-quiz.py",
+      "input": "[5,1]"
+    },
+    "retry": {
+      "code": "from sklearn.feature_selection import VarianceThreshold\nquery = [6,0]\nselector=VarianceThreshold().fit([[1,1],[2,1],[3,1]])\nprint(selector.get_support().tolist())\nprint(selector.transform([query]).tolist())\nassert selector.get_support().tolist()==[True,False]",
+      "output": "[True, False]\n[[6]]",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-retry.py",
+      "input": "[6,0]"
+    }
+  },
+  {
+    "id": "8.5.1",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.feature_selection import chi2\nquery = [3,0]\ntraining=np.array([[0,1],[1,1],[2,1],[3,1]])\nlabels=[0,0,1,1]\nscores,_=chi2(training,labels)\nselected=int(np.argmax(scores))\nprint(np.round(scores,4).tolist(),selected)\nprint(query[selected])\nassert np.all(training>=0) and selected==0",
+      "output": "[2.6667, 0.0] 0\n3",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-1.py",
+      "input": "[3,0]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.feature_selection import chi2\nquery = [5,1]\ntraining=np.array([[0,1],[1,1],[2,1],[3,1]])\nlabels=[0,0,1,1]\nscores,_=chi2(training,labels)\nselected=int(np.argmax(scores))\nprint(np.round(scores,4).tolist(),selected)\nprint(query[selected])\nassert np.all(training>=0) and selected==0",
+      "output": "[2.6667, 0.0] 0\n5",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-1-quiz.py",
+      "input": "[5,1]"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.feature_selection import chi2\nquery = [0,2]\ntraining=np.array([[0,1],[1,1],[2,1],[3,1]])\nlabels=[0,0,1,1]\nscores,_=chi2(training,labels)\nselected=int(np.argmax(scores))\nprint(np.round(scores,4).tolist(),selected)\nprint(query[selected])\nassert np.all(training>=0) and selected==0",
+      "output": "[2.6667, 0.0] 0\n0",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-1-retry.py",
+      "input": "[0,2]"
+    }
+  },
+  {
+    "id": "8.5.2",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.feature_selection import SequentialFeatureSelector\nfrom sklearn.linear_model import LinearRegression\nquery = [10,0]\ntraining=np.array([[i,i%2] for i in range(9)])\ntarget=2*training[:,0]\nselector=SequentialFeatureSelector(LinearRegression(),n_features_to_select=1,cv=3,scoring=\"neg_mean_absolute_error\").fit(training,target)\nmodel=LinearRegression().fit(selector.transform(training),target)\nprint(selector.get_support().tolist())\nprint(round(float(model.predict(selector.transform([query]))[0]),4))\nassert selector.get_support().tolist()==[True,False]",
+      "output": "[True, False]\n20.0",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-2.py",
+      "input": "[10,0]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.feature_selection import SequentialFeatureSelector\nfrom sklearn.linear_model import LinearRegression\nquery = [11,1]\ntraining=np.array([[i,i%2] for i in range(9)])\ntarget=2*training[:,0]\nselector=SequentialFeatureSelector(LinearRegression(),n_features_to_select=1,cv=3,scoring=\"neg_mean_absolute_error\").fit(training,target)\nmodel=LinearRegression().fit(selector.transform(training),target)\nprint(selector.get_support().tolist())\nprint(round(float(model.predict(selector.transform([query]))[0]),4))\nassert selector.get_support().tolist()==[True,False]",
+      "output": "[True, False]\n22.0",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-2-quiz.py",
+      "input": "[11,1]"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.feature_selection import SequentialFeatureSelector\nfrom sklearn.linear_model import LinearRegression\nquery = [12,0]\ntraining=np.array([[i,i%2] for i in range(9)])\ntarget=2*training[:,0]\nselector=SequentialFeatureSelector(LinearRegression(),n_features_to_select=1,cv=3,scoring=\"neg_mean_absolute_error\").fit(training,target)\nmodel=LinearRegression().fit(selector.transform(training),target)\nprint(selector.get_support().tolist())\nprint(round(float(model.predict(selector.transform([query]))[0]),4))\nassert selector.get_support().tolist()==[True,False]",
+      "output": "[True, False]\n24.0",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-2-retry.py",
+      "input": "[12,0]"
+    }
+  },
+  {
+    "id": "8.5.3",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.linear_model import Lasso\nquery = [5,1]\ntraining=np.array([[i,i%2] for i in range(10)],dtype=float)\ntarget=2*training[:,0]\nmodel=make_pipeline(StandardScaler(),Lasso(alpha=.1,max_iter=10000)).fit(training,target)\ncoefs=model[-1].coef_\nprint(np.round(coefs,4).tolist())\nprint(round(float(model.predict([query])[0]),4))\nassert abs(coefs[1])<1e-8",
+      "output": "[5.6446, 0.0]\n9.9826",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-3.py",
+      "input": "[5,1]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.linear_model import Lasso\nquery = [6,0]\ntraining=np.array([[i,i%2] for i in range(10)],dtype=float)\ntarget=2*training[:,0]\nmodel=make_pipeline(StandardScaler(),Lasso(alpha=.1,max_iter=10000)).fit(training,target)\ncoefs=model[-1].coef_\nprint(np.round(coefs,4).tolist())\nprint(round(float(model.predict([query])[0]),4))\nassert abs(coefs[1])<1e-8",
+      "output": "[5.6446, 0.0]\n11.9478",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-3-quiz.py",
+      "input": "[6,0]"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.linear_model import Lasso\nquery = [7,1]\ntraining=np.array([[i,i%2] for i in range(10)],dtype=float)\ntarget=2*training[:,0]\nmodel=make_pipeline(StandardScaler(),Lasso(alpha=.1,max_iter=10000)).fit(training,target)\ncoefs=model[-1].coef_\nprint(np.round(coefs,4).tolist())\nprint(round(float(model.predict([query])[0]),4))\nassert abs(coefs[1])<1e-8",
+      "output": "[5.6446, 0.0]\n13.913",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-3-retry.py",
+      "input": "[7,1]"
+    }
+  },
+  {
+    "id": "8.5.4",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.linear_model import LinearRegression\nfrom sklearn.inspection import permutation_importance\nquery = [12,0]\ntrain=np.array([[i,i%2] for i in range(10)],dtype=float)\ny=2*train[:,0]\nvalidation=np.array([[i,i%2] for i in range(10,20)],dtype=float)\ny_validation=2*validation[:,0]\nmodel=LinearRegression().fit(train,y)\nimportance=permutation_importance(model,validation,y_validation,n_repeats=5,random_state=0,scoring=\"neg_mean_absolute_error\")\nprint(np.round(importance.importances_mean,4).tolist())\nprint(round(float(model.predict([query])[0]),4))\nassert importance.importances_mean[0]>importance.importances_mean[1]",
+      "output": "[6.4, 0.0]\n24.0",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-4.py",
+      "input": "[12,0]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.linear_model import LinearRegression\nfrom sklearn.inspection import permutation_importance\nquery = [13,1]\ntrain=np.array([[i,i%2] for i in range(10)],dtype=float)\ny=2*train[:,0]\nvalidation=np.array([[i,i%2] for i in range(10,20)],dtype=float)\ny_validation=2*validation[:,0]\nmodel=LinearRegression().fit(train,y)\nimportance=permutation_importance(model,validation,y_validation,n_repeats=5,random_state=0,scoring=\"neg_mean_absolute_error\")\nprint(np.round(importance.importances_mean,4).tolist())\nprint(round(float(model.predict([query])[0]),4))\nassert importance.importances_mean[0]>importance.importances_mean[1]",
+      "output": "[6.4, 0.0]\n26.0",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-4-quiz.py",
+      "input": "[13,1]"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.linear_model import LinearRegression\nfrom sklearn.inspection import permutation_importance\nquery = [14,0]\ntrain=np.array([[i,i%2] for i in range(10)],dtype=float)\ny=2*train[:,0]\nvalidation=np.array([[i,i%2] for i in range(10,20)],dtype=float)\ny_validation=2*validation[:,0]\nmodel=LinearRegression().fit(train,y)\nimportance=permutation_importance(model,validation,y_validation,n_repeats=5,random_state=0,scoring=\"neg_mean_absolute_error\")\nprint(np.round(importance.importances_mean,4).tolist())\nprint(round(float(model.predict([query])[0]),4))\nassert importance.importances_mean[0]>importance.importances_mean[1]",
+      "output": "[6.4, 0.0]\n28.0",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-4-retry.py",
+      "input": "[14,0]"
+    }
+  },
+  {
+    "id": "8.5.5",
+    "worked": {
+      "code": "query = 5.0\nbaseline_mae=2.0\nchanged_mae={\"items\":query,\"id\":2.2}\nimportance={name:round(error-baseline_mae,3) for name,error in changed_mae.items()}\nprint(importance)\nassert importance[\"id\"]==.2",
+      "output": "{'items': 3.0, 'id': 0.2}",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-5.py",
+      "input": "5.0"
+    },
+    "quiz": {
+      "code": "query = 4.0\nbaseline_mae=2.0\nchanged_mae={\"items\":query,\"id\":2.2}\nimportance={name:round(error-baseline_mae,3) for name,error in changed_mae.items()}\nprint(importance)\nassert importance[\"id\"]==.2",
+      "output": "{'items': 2.0, 'id': 0.2}",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-5-quiz.py",
+      "input": "4.0"
+    },
+    "retry": {
+      "code": "query = 2.0\nbaseline_mae=2.0\nchanged_mae={\"items\":query,\"id\":2.2}\nimportance={name:round(error-baseline_mae,3) for name,error in changed_mae.items()}\nprint(importance)\nassert importance[\"id\"]==.2",
+      "output": "{'items': 0.0, 'id': 0.2}",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-5-retry.py",
+      "input": "2.0"
+    }
+  },
+  {
+    "id": "8.5.6",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.model_selection import KFold\nfrom sklearn.feature_selection import SelectKBest,f_regression\nfrom sklearn.linear_model import LinearRegression\nfrom sklearn.inspection import permutation_importance\nquery = [20,0]\nX=np.array([[i,i%2] for i in range(15)],dtype=float)\ny=2*X[:,0]+np.array([.1,-.1,0]*5)\nselected=np.zeros(2,dtype=int)\nfor fit_ids,valid_ids in KFold(3,shuffle=True,random_state=7).split(X):\n    selector=SelectKBest(f_regression,k=1).fit(X[fit_ids],y[fit_ids])\n    selected+=selector.get_support()\n    model=LinearRegression().fit(selector.transform(X[fit_ids]),y[fit_ids])\n    held=selector.transform(X[valid_ids])\n    imp=permutation_importance(model,held,y[valid_ids],n_repeats=3,random_state=0,scoring=\"neg_mean_absolute_error\")\n    assert imp.importances_mean[0]>0\n    prediction=model.predict(held)\n    validation_mae=float(np.mean(np.abs(y[valid_ids]-prediction)))\n    print(selector.get_support().tolist(),np.round(model.coef_,4).tolist(),round(validation_mae,4),np.round(imp.importances_mean,4).tolist())\nprint(selected.tolist())\nfinal_selector=SelectKBest(f_regression,k=1).fit(X,y)\nfinal_model=LinearRegression().fit(final_selector.transform(X),y)\nprint(round(float(final_model.predict(final_selector.transform([query]))[0]),4))",
+      "output": "[True, False] [1.9968] 0.0464 [5.8314]\n[True, False] [2.0018] 0.0971 [8.992]\n[True, False] [1.998] 0.0933 [4.989]\n[3, 0]\n39.9768",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-6.py",
+      "input": "[20,0]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.model_selection import KFold\nfrom sklearn.feature_selection import SelectKBest,f_regression\nfrom sklearn.linear_model import LinearRegression\nfrom sklearn.inspection import permutation_importance\nquery = [21,1]\nX=np.array([[i,i%2] for i in range(15)],dtype=float)\ny=2*X[:,0]+np.array([.1,-.1,0]*5)\nselected=np.zeros(2,dtype=int)\nfor fit_ids,valid_ids in KFold(3,shuffle=True,random_state=7).split(X):\n    selector=SelectKBest(f_regression,k=1).fit(X[fit_ids],y[fit_ids])\n    selected+=selector.get_support()\n    model=LinearRegression().fit(selector.transform(X[fit_ids]),y[fit_ids])\n    held=selector.transform(X[valid_ids])\n    imp=permutation_importance(model,held,y[valid_ids],n_repeats=3,random_state=0,scoring=\"neg_mean_absolute_error\")\n    assert imp.importances_mean[0]>0\n    prediction=model.predict(held)\n    validation_mae=float(np.mean(np.abs(y[valid_ids]-prediction)))\n    print(selector.get_support().tolist(),np.round(model.coef_,4).tolist(),round(validation_mae,4),np.round(imp.importances_mean,4).tolist())\nprint(selected.tolist())\nfinal_selector=SelectKBest(f_regression,k=1).fit(X,y)\nfinal_model=LinearRegression().fit(final_selector.transform(X),y)\nprint(round(float(final_model.predict(final_selector.transform([query]))[0]),4))",
+      "output": "[True, False] [1.9968] 0.0464 [5.8314]\n[True, False] [2.0018] 0.0971 [8.992]\n[True, False] [1.998] 0.0933 [4.989]\n[3, 0]\n41.975",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-6-quiz.py",
+      "input": "[21,1]"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.model_selection import KFold\nfrom sklearn.feature_selection import SelectKBest,f_regression\nfrom sklearn.linear_model import LinearRegression\nfrom sklearn.inspection import permutation_importance\nquery = [22,0]\nX=np.array([[i,i%2] for i in range(15)],dtype=float)\ny=2*X[:,0]+np.array([.1,-.1,0]*5)\nselected=np.zeros(2,dtype=int)\nfor fit_ids,valid_ids in KFold(3,shuffle=True,random_state=7).split(X):\n    selector=SelectKBest(f_regression,k=1).fit(X[fit_ids],y[fit_ids])\n    selected+=selector.get_support()\n    model=LinearRegression().fit(selector.transform(X[fit_ids]),y[fit_ids])\n    held=selector.transform(X[valid_ids])\n    imp=permutation_importance(model,held,y[valid_ids],n_repeats=3,random_state=0,scoring=\"neg_mean_absolute_error\")\n    assert imp.importances_mean[0]>0\n    prediction=model.predict(held)\n    validation_mae=float(np.mean(np.abs(y[valid_ids]-prediction)))\n    print(selector.get_support().tolist(),np.round(model.coef_,4).tolist(),round(validation_mae,4),np.round(imp.importances_mean,4).tolist())\nprint(selected.tolist())\nfinal_selector=SelectKBest(f_regression,k=1).fit(X,y)\nfinal_model=LinearRegression().fit(final_selector.transform(X),y)\nprint(round(float(final_model.predict(final_selector.transform([query]))[0]),4))",
+      "output": "[True, False] [1.9968] 0.0464 [5.8314]\n[True, False] [2.0018] 0.0971 [8.992]\n[True, False] [1.998] 0.0933 [4.989]\n[3, 0]\n43.9732",
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-6-retry.py",
+      "input": "[22,0]"
+    }
+  },
+  {
+    "id": "8.6",
+    "worked": {
+      "code": "import numpy as np\nfrom sklearn.decomposition import PCA\nquery = [4,8]\ntransform=PCA(n_components=1).fit([[1,2],[2,4],[3,6]])\nencoded=transform.transform([query])\nreconstructed=transform.inverse_transform(encoded)\nprint(transform.n_components_)\nprint(np.round(reconstructed,4).tolist())\nprint(round(float(np.mean((np.asarray([query])-reconstructed)**2)),6))\nassert transform.explained_variance_ratio_[0]>.9999",
+      "output": "1\n[[4.0, 8.0]]\n0.0",
+      "path": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/examples/8-6.py",
+      "input": "[4,8]"
+    },
+    "quiz": {
+      "code": "import numpy as np\nfrom sklearn.decomposition import PCA\nquery = [5,10]\ntransform=PCA(n_components=1).fit([[1,2],[2,4],[3,6]])\nencoded=transform.transform([query])\nreconstructed=transform.inverse_transform(encoded)\nprint(transform.n_components_)\nprint(np.round(reconstructed,4).tolist())\nprint(round(float(np.mean((np.asarray([query])-reconstructed)**2)),6))\nassert transform.explained_variance_ratio_[0]>.9999",
+      "output": "1\n[[5.0, 10.0]]\n0.0",
+      "path": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/solutions/8-6-quiz.py",
+      "input": "[5,10]"
+    },
+    "retry": {
+      "code": "import numpy as np\nfrom sklearn.decomposition import PCA\nquery = [4,9]\ntransform=PCA(n_components=1).fit([[1,2],[2,4],[3,6]])\nencoded=transform.transform([query])\nreconstructed=transform.inverse_transform(encoded)\nprint(transform.n_components_)\nprint(np.round(reconstructed,4).tolist())\nprint(round(float(np.mean((np.asarray([query])-reconstructed)**2)),6))\nassert transform.explained_variance_ratio_[0]>.9999",
+      "output": "1\n[[4.4, 8.8]]\n0.1",
+      "path": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/solutions/8-6-retry.py",
+      "input": "[4,9]"
+    }
+  },
+  {
+    "id": "8.7",
+    "worked": {
+      "code": "import pickle,hashlib\nimport numpy as np\nimport pandas as pd\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.preprocessing import OneHotEncoder,StandardScaler\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.linear_model import LogisticRegression\nquery = (3,\"express\")\ntraining=pd.DataFrame({\"items\":[1,2,4,5],\"service\":[\"std\",\"express\",\"std\",\"express\"]})\nfeatures=ColumnTransformer([(\"number\",make_pipeline(SimpleImputer(strategy=\"median\"),StandardScaler()),[\"items\"]),(\"category\",OneHotEncoder(handle_unknown=\"ignore\",sparse_output=False),[\"service\"])])\nmodel=make_pipeline(features,LogisticRegression(random_state=0)).fit(training,[0,0,1,1])\nfuture=pd.DataFrame([query],columns=[\"items\",\"service\"])\nbefore=model.predict_proba(future)\nblob=pickle.dumps(model)\napproved=hashlib.sha256(blob).hexdigest()\nassert hashlib.sha256(blob).hexdigest()==approved\nrestored=pickle.loads(blob)\nassert np.allclose(before,restored.predict_proba(future),atol=1e-12)\nprint(np.round(before,4).tolist())\nprint(\"reload parity\",True)",
+      "output": "[[0.5227, 0.4773]]\nreload parity True",
+      "path": "08-feature-engineering-and-feature-selection/07-pipelines/examples/8-7.py",
+      "input": "(3,\"express\")"
+    },
+    "quiz": {
+      "code": "import pickle,hashlib\nimport numpy as np\nimport pandas as pd\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.preprocessing import OneHotEncoder,StandardScaler\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.linear_model import LogisticRegression\nquery = (4,\"std\")\ntraining=pd.DataFrame({\"items\":[1,2,4,5],\"service\":[\"std\",\"express\",\"std\",\"express\"]})\nfeatures=ColumnTransformer([(\"number\",make_pipeline(SimpleImputer(strategy=\"median\"),StandardScaler()),[\"items\"]),(\"category\",OneHotEncoder(handle_unknown=\"ignore\",sparse_output=False),[\"service\"])])\nmodel=make_pipeline(features,LogisticRegression(random_state=0)).fit(training,[0,0,1,1])\nfuture=pd.DataFrame([query],columns=[\"items\",\"service\"])\nbefore=model.predict_proba(future)\nblob=pickle.dumps(model)\napproved=hashlib.sha256(blob).hexdigest()\nassert hashlib.sha256(blob).hexdigest()==approved\nrestored=pickle.loads(blob)\nassert np.allclose(before,restored.predict_proba(future),atol=1e-12)\nprint(np.round(before,4).tolist())\nprint(\"reload parity\",True)",
+      "output": "[[0.3258, 0.6742]]\nreload parity True",
+      "path": "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7-quiz.py",
+      "input": "(4,\"std\")"
+    },
+    "retry": {
+      "code": "import pickle,hashlib\nimport numpy as np\nimport pandas as pd\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.preprocessing import OneHotEncoder,StandardScaler\nfrom sklearn.impute import SimpleImputer\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.linear_model import LogisticRegression\nquery = (None,\"drone\")\ntraining=pd.DataFrame({\"items\":[1,2,4,5],\"service\":[\"std\",\"express\",\"std\",\"express\"]})\nfeatures=ColumnTransformer([(\"number\",make_pipeline(SimpleImputer(strategy=\"median\"),StandardScaler()),[\"items\"]),(\"category\",OneHotEncoder(handle_unknown=\"ignore\",sparse_output=False),[\"service\"])])\nmodel=make_pipeline(features,LogisticRegression(random_state=0)).fit(training,[0,0,1,1])\nfuture=pd.DataFrame([query],columns=[\"items\",\"service\"])\nbefore=model.predict_proba(future)\nblob=pickle.dumps(model)\napproved=hashlib.sha256(blob).hexdigest()\nassert hashlib.sha256(blob).hexdigest()==approved\nrestored=pickle.loads(blob)\nassert np.allclose(before,restored.predict_proba(future),atol=1e-12)\nprint(np.round(before,4).tolist())\nprint(\"reload parity\",True)",
+      "output": "[[0.5, 0.5]]\nreload parity True",
+      "path": "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7-retry.py",
+      "input": "(None,\"drone\")"
+    }
+  },
+  {
+    "id": "8.7.1",
+    "worked": {
+      "code": "import pickle\nimport numpy as np\nimport pandas as pd\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.preprocessing import OneHotEncoder\nfrom sklearn.impute import SimpleImputer\nquery = (None,\"drone\")\ntraining=pd.DataFrame({\"items\":[1,2,4,5],\"service\":[\"std\",\"express\",\"std\",\"express\"]})\ntransform=ColumnTransformer([(\"number\",SimpleImputer(strategy=\"median\"),[\"items\"]),(\"category\",OneHotEncoder(handle_unknown=\"ignore\",sparse_output=False),[\"service\"])])\ntransform.fit(training)\nrequest=dict(zip([\"items\",\"service\"],query))\ndef validate_schema(raw):\n    if set(raw)!={\"items\",\"service\"}:\n        raise ValueError(\"request needs items and service only\")\nvalidate_schema(request)\nfuture=pd.DataFrame([request])\nencoded=transform.transform(future)\nrestored=pickle.loads(pickle.dumps(transform))\nassert np.allclose(encoded,restored.transform(future),atol=1e-12)\nbad=dict(request,post_call_duration=99)\ntry:\n    validate_schema(bad)\nexcept ValueError:\n    rejected=True\nelse:\n    raise AssertionError(\"extra raw field accepted\")\nprint(transform.get_feature_names_out().tolist())\nprint(encoded.tolist())\nprint(\"extra field rejected\",rejected)",
+      "output": "['number__items', 'category__service_express', 'category__service_std']\n[[3.0, 0.0, 0.0]]\nextra field rejected True",
+      "path": "08-feature-engineering-and-feature-selection/07-pipelines/examples/8-7-1.py",
+      "input": "(None,\"drone\")"
+    },
+    "quiz": {
+      "code": "import pickle\nimport numpy as np\nimport pandas as pd\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.preprocessing import OneHotEncoder\nfrom sklearn.impute import SimpleImputer\nquery = (6,\"std\")\ntraining=pd.DataFrame({\"items\":[1,2,4,5],\"service\":[\"std\",\"express\",\"std\",\"express\"]})\ntransform=ColumnTransformer([(\"number\",SimpleImputer(strategy=\"median\"),[\"items\"]),(\"category\",OneHotEncoder(handle_unknown=\"ignore\",sparse_output=False),[\"service\"])])\ntransform.fit(training)\nrequest=dict(zip([\"items\",\"service\"],query))\ndef validate_schema(raw):\n    if set(raw)!={\"items\",\"service\"}:\n        raise ValueError(\"request needs items and service only\")\nvalidate_schema(request)\nfuture=pd.DataFrame([request])\nencoded=transform.transform(future)\nrestored=pickle.loads(pickle.dumps(transform))\nassert np.allclose(encoded,restored.transform(future),atol=1e-12)\nbad=dict(request,post_call_duration=99)\ntry:\n    validate_schema(bad)\nexcept ValueError:\n    rejected=True\nelse:\n    raise AssertionError(\"extra raw field accepted\")\nprint(transform.get_feature_names_out().tolist())\nprint(encoded.tolist())\nprint(\"extra field rejected\",rejected)",
+      "output": "['number__items', 'category__service_express', 'category__service_std']\n[[6.0, 0.0, 1.0]]\nextra field rejected True",
+      "path": "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7-1-quiz.py",
+      "input": "(6,\"std\")"
+    },
+    "retry": {
+      "code": "import pickle\nimport numpy as np\nimport pandas as pd\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.preprocessing import OneHotEncoder\nfrom sklearn.impute import SimpleImputer\nquery = (None,\"express\")\ntraining=pd.DataFrame({\"items\":[1,2,4,5],\"service\":[\"std\",\"express\",\"std\",\"express\"]})\ntransform=ColumnTransformer([(\"number\",SimpleImputer(strategy=\"median\"),[\"items\"]),(\"category\",OneHotEncoder(handle_unknown=\"ignore\",sparse_output=False),[\"service\"])])\ntransform.fit(training)\nrequest=dict(zip([\"items\",\"service\"],query))\ndef validate_schema(raw):\n    if set(raw)!={\"items\",\"service\"}:\n        raise ValueError(\"request needs items and service only\")\nvalidate_schema(request)\nfuture=pd.DataFrame([request])\nencoded=transform.transform(future)\nrestored=pickle.loads(pickle.dumps(transform))\nassert np.allclose(encoded,restored.transform(future),atol=1e-12)\nbad=dict(request,post_call_duration=99)\ntry:\n    validate_schema(bad)\nexcept ValueError:\n    rejected=True\nelse:\n    raise AssertionError(\"extra raw field accepted\")\nprint(transform.get_feature_names_out().tolist())\nprint(encoded.tolist())\nprint(\"extra field rejected\",rejected)",
+      "output": "['number__items', 'category__service_express', 'category__service_std']\n[[3.0, 1.0, 0.0]]\nextra field rejected True",
+      "path": "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7-1-retry.py",
+      "input": "(None,\"express\")"
+    }
+  }
+]

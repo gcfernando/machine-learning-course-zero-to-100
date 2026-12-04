@@ -1,0 +1,6 @@
+order_id,service,items,filled,high
+A001,standard,2,False,False
+A002,express,4,False,False
+A003,standard,4,True,False
+A004,standard,40,False,True
+A006,express,4,False,False

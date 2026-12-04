@@ -1,0 +1,3088 @@
+{
+  "status": "passed",
+  "method": "Real Chromium keyboard navigation at mobile and desktop widths in light and dark themes. Checks representative chapter-order boundaries, numbered lesson panels, quiz and figure detours, retries and optional paths.",
+  "limits": "Custom Markdown reader and agent automation. Human beginner and assistive-technology participant testing remain separate work.",
+  "versions": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "markdown": "3.9",
+    "playwright": "1.65.3",
+    "browser": "157.0.8103.51"
+  },
+  "sources": {
+    "README.md": "c326a2895fd0c1b8ca52fbbfc1f51f47c058ba2b08e3bf4c4382522a7f303220",
+    "00-start-here-and-choose-a-learning-path/README.md": "ccea727c0f863e3144f18cd8588a67f9a047486dc1def8200301e1ca226e21ca",
+    "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md": "ad6448a62cc292ad0fd84df2afc226977bc540b8b1614d2ccae16f436bc353e1",
+    "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md": "5c8a6390725963edb9e31f5b10eac5467bb57f8edfcf642fe5eccaa7c7bd4295",
+    "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md": "86d539663369b657346f6c3ef26f7577dd29054501227280f89d5ad17f7b25e0",
+    "docs/course-route.md": "dc2142bded7d1b9077e0c6dc74273e1a53cecd9da033f465771ce55515f5f7e8",
+    "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md": "364f6ee0fb8afd5b40cebdb99621b059e88ed2433482bc540ac15eb1c349240d",
+    "01-prerequisites-programming-and-tooling/README.md": "4255de7d9439d04caa3d991526c51defaf6bf02253551378a2a6e8a2d25e2352",
+    "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md": "3ce07f6daf6eabb1243b3aeae391d77622b6fbebc6a9c402f45d70ad29b5c05a",
+    "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md": "1919b3aaf86b71ae43110af37e326cc0c6300a96b707135485f168520717109a",
+    "33-math-bridge/01-arithmetic/README.md": "5c2415fac61f24e405c882704e2e0cd88f64d6fdceb0d443903913475fe13601",
+    "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md": "8d8a43b1a2d9324cfef15837987d007bf5db70ebcd42e05f4b3b2b4a8940ac90",
+    "docs/course-complete.md": "ecbd5513b5922f58f132ddc4261baa2bf0992efe5f33ecffaa8e834dfbff5855",
+    "docs/beginner-route.md": "21145bbc747719040db76a0a95432d5ec78a29f24486a09a3abd0335baba82df",
+    "docs/learning-paths.md": "d589a8af0df35f34fdc2b75e31dbd9044566cf1eb3a58a3d6d04457b4b5f5e55",
+    "docs/reading-guide.md": "b3b0f378665b64ba5a69d8b544d788fc2fb27104e64799662af3ec7905b2b0a7"
+  },
+  "cases": [
+    {
+      "width": 390,
+      "theme": "light",
+      "transitions": [
+        {
+          "label": "▶ Start the course at Chapter 00",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/README.md",
+            "start-here-and-choose-a-learning-path"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.1 Find the page that teaches your next skill",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+            "find-the-page-that-teaches-your-next-skill"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.2 Choose the next required step",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+            "choose-the-next-required-step"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.3 Pick a specialization after its bridge",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+            "pick-a-specialization-after-its-bridge"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-00"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "0.7 · Check a lesson before trusting its result",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+            "check-a-lesson-before-trusting-its-result"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "target": [
+            "01-prerequisites-programming-and-tooling/README.md",
+            "programming-and-tooling"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous · 0.7 Check a lesson before trusting its result",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+            "check-a-lesson-before-trusting-its-result"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "target": [
+            "01-prerequisites-programming-and-tooling/README.md",
+            "programming-and-tooling"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-01"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "32.3.1 · Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Jump to practical quiz",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "quiz-32-3-1"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Open full-size figure",
+          "target": [
+            "assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Fresh retry",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "↩ Back to lesson 32.3.1 · Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-32"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "33.1.st01 · Read a change on a number line",
+          "target": [
+            "33-math-bridge/01-arithmetic/README.md",
+            "read-a-change-on-a-number-line"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-33"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "40.4.1 · Clean new stock records",
+          "target": [
+            "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+            "clean-new-stock-records"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Finish → Course completion",
+          "target": [
+            "docs/course-complete.md",
+            ""
+          ],
+          "keyboard_activated": true
+        }
+      ],
+      "pages": [
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Lesson 1 saves print(\"I can run Python\") in the editor. Lesson 2 runs the saved file and displays I can run Python in the terminal.",
+              "source": "assets/figures/docs/figures/first-run.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "c326a2895fd0c1b8ca52fbbfc1f51f47c058ba2b08e3bf4c4382522a7f303220"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "00-start-here-and-choose-a-learning-path/README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "ccea727c0f863e3144f18cd8588a67f9a047486dc1def8200301e1ca226e21ca"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Read from the top box to the bottom. Each step opens a more specific page in the same chapter.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "ad6448a62cc292ad0fd84df2afc226977bc540b8b1614d2ccae16f436bc353e1"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The optional beginner path goes from saving a file through Python setup to meaningful quantities, crossing chapter numbers.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/02-exact-default-path/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "5c8a6390725963edb9e31f5b10eac5467bb57f8edfcf642fe5eccaa7c7bd4295"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The first box establishes evaluation skills. The second adds representations and retrieval. The third uses those skills in a project.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/03-specialization-paths/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "86d539663369b657346f6c3ef26f7577dd29054501227280f89d5ad17f7b25e0"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/course-route.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "dc2142bded7d1b9077e0c6dc74273e1a53cecd9da033f465771ce55515f5f7e8"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The shared fixture is four and eight parcels. The hand calculation, the image and the correct script all produce twelve parcels.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/07-production-and-review/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "364f6ee0fb8afd5b40cebdb99621b059e88ed2433482bc540ac15eb1c349240d"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "01-prerequisites-programming-and-tooling/README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "4255de7d9439d04caa3d991526c51defaf6bf02253551378a2a6e8a2d25e2352"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "For the worked order with 4 items and cutoff 3, the decision sets prediction to Yes and prints Yes.",
+              "source": "../../assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            },
+            {
+              "loaded": true,
+              "alt": "Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.",
+              "source": "../../assets/figures/32-getting-started-from-zero/figures/orders.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "3ce07f6daf6eabb1243b3aeae391d77622b6fbebc6a9c402f45d70ad29b5c05a"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "1919b3aaf86b71ae43110af37e326cc0c6300a96b707135485f168520717109a"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Tray A has two parcels and tray B has three.",
+              "source": "../../assets/figures/33-math-bridge/01-arithmetic/tray.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            },
+            {
+              "loaded": true,
+              "alt": "Inventory change in parcels. −2         −1          0          +1          +2. Lost two         No change          Gained two",
+              "source": "../../assets/figures/33-math-bridge/01-arithmetic/change.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/01-arithmetic/README.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "5c2415fac61f24e405c882704e2e0cd88f64d6fdceb0d443903913475fe13601"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Clean new stock records. Practice replacement equals 4; Practice later quantity equals 35.",
+              "source": "../../assets/figures/40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.1.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 3,
+          "path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "8d8a43b1a2d9324cfef15837987d007bf5db70ebcd42e05f4b3b2b4a8940ac90"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/course-complete.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "ecbd5513b5922f58f132ddc4261baa2bf0992efe5f33ecffaa8e834dfbff5855"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.",
+              "source": "../assets/figures/32-getting-started-from-zero/figures/files.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/beginner-route.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "21145bbc747719040db76a0a95432d5ec78a29f24486a09a3abd0335baba82df"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/learning-paths.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "d589a8af0df35f34fdc2b75e31dbd9044566cf1eb3a58a3d6d04457b4b5f5e55"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/reading-guide.md",
+          "width": 390,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "b3b0f378665b64ba5a69d8b544d788fc2fb27104e64799662af3ec7905b2b0a7"
+        }
+      ],
+      "primary_controls": [
+        {
+          "label": "Next → 0.1 Find the page that teaches your next skill",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md#find-the-page-that-teaches-your-next-skill",
+          "top": 211.21875,
+          "bottom": 258.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 0.2 Choose the next required step",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md#choose-the-next-required-step",
+          "top": 211.21875,
+          "bottom": 232.21875,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 0.3 Pick a specialization after its bridge",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md#pick-a-specialization-after-its-bridge",
+          "top": 211.21875,
+          "bottom": 258.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "href": "http://127.0.0.1:65161/01-prerequisites-programming-and-tooling/README.md#programming-and-tooling",
+          "top": 211.21875,
+          "bottom": 232.21875,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 33.1.1 Compare numbers with meaningful units",
+          "href": "http://127.0.0.1:65161/33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units",
+          "top": 207.046875,
+          "bottom": 254.4375,
+          "viewport": 900
+        },
+        {
+          "label": "Finish → Course completion",
+          "href": "http://127.0.0.1:65161/docs/course-complete.md",
+          "top": 177.21875,
+          "bottom": 198.21875,
+          "viewport": 900
+        }
+      ],
+      "full_size_figure": {
+        "path": "assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+        "size": [
+          2240,
+          1800
+        ],
+        "sha256": "b577b3ac4bae1150dc17c9bff8979dd27c577eca20141454ed26dcf2a27c3e1b"
+      },
+      "status": "passed"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "transitions": [
+        {
+          "label": "▶ Start the course at Chapter 00",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/README.md",
+            "start-here-and-choose-a-learning-path"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.1 Find the page that teaches your next skill",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+            "find-the-page-that-teaches-your-next-skill"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.2 Choose the next required step",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+            "choose-the-next-required-step"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.3 Pick a specialization after its bridge",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+            "pick-a-specialization-after-its-bridge"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-00"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "0.7 · Check a lesson before trusting its result",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+            "check-a-lesson-before-trusting-its-result"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "target": [
+            "01-prerequisites-programming-and-tooling/README.md",
+            "programming-and-tooling"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous · 0.7 Check a lesson before trusting its result",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+            "check-a-lesson-before-trusting-its-result"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "target": [
+            "01-prerequisites-programming-and-tooling/README.md",
+            "programming-and-tooling"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-01"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "32.3.1 · Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Jump to practical quiz",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "quiz-32-3-1"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Open full-size figure",
+          "target": [
+            "assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Fresh retry",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "↩ Back to lesson 32.3.1 · Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-32"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "33.1.st01 · Read a change on a number line",
+          "target": [
+            "33-math-bridge/01-arithmetic/README.md",
+            "read-a-change-on-a-number-line"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-33"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "40.4.1 · Clean new stock records",
+          "target": [
+            "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+            "clean-new-stock-records"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Finish → Course completion",
+          "target": [
+            "docs/course-complete.md",
+            ""
+          ],
+          "keyboard_activated": true
+        }
+      ],
+      "pages": [
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Lesson 1 saves print(\"I can run Python\") in the editor. Lesson 2 runs the saved file and displays I can run Python in the terminal.",
+              "source": "assets/figures/docs/figures/first-run.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "c326a2895fd0c1b8ca52fbbfc1f51f47c058ba2b08e3bf4c4382522a7f303220"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "00-start-here-and-choose-a-learning-path/README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "ccea727c0f863e3144f18cd8588a67f9a047486dc1def8200301e1ca226e21ca"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Read from the top box to the bottom. Each step opens a more specific page in the same chapter.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "ad6448a62cc292ad0fd84df2afc226977bc540b8b1614d2ccae16f436bc353e1"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The optional beginner path goes from saving a file through Python setup to meaningful quantities, crossing chapter numbers.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/02-exact-default-path/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "5c8a6390725963edb9e31f5b10eac5467bb57f8edfcf642fe5eccaa7c7bd4295"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The first box establishes evaluation skills. The second adds representations and retrieval. The third uses those skills in a project.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/03-specialization-paths/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "86d539663369b657346f6c3ef26f7577dd29054501227280f89d5ad17f7b25e0"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/course-route.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "dc2142bded7d1b9077e0c6dc74273e1a53cecd9da033f465771ce55515f5f7e8"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The shared fixture is four and eight parcels. The hand calculation, the image and the correct script all produce twelve parcels.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/07-production-and-review/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "364f6ee0fb8afd5b40cebdb99621b059e88ed2433482bc540ac15eb1c349240d"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "01-prerequisites-programming-and-tooling/README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "4255de7d9439d04caa3d991526c51defaf6bf02253551378a2a6e8a2d25e2352"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "For the worked order with 4 items and cutoff 3, the decision sets prediction to Yes and prints Yes.",
+              "source": "../../assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            },
+            {
+              "loaded": true,
+              "alt": "Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.",
+              "source": "../../assets/figures/32-getting-started-from-zero/figures/orders.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "3ce07f6daf6eabb1243b3aeae391d77622b6fbebc6a9c402f45d70ad29b5c05a"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "1919b3aaf86b71ae43110af37e326cc0c6300a96b707135485f168520717109a"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Tray A has two parcels and tray B has three.",
+              "source": "../../assets/figures/33-math-bridge/01-arithmetic/tray.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            },
+            {
+              "loaded": true,
+              "alt": "Inventory change in parcels. −2         −1          0          +1          +2. Lost two         No change          Gained two",
+              "source": "../../assets/figures/33-math-bridge/01-arithmetic/change.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/01-arithmetic/README.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "5c2415fac61f24e405c882704e2e0cd88f64d6fdceb0d443903913475fe13601"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Clean new stock records. Practice replacement equals 4; Practice later quantity equals 35.",
+              "source": "../../assets/figures/40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.1.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 3,
+          "path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "8d8a43b1a2d9324cfef15837987d007bf5db70ebcd42e05f4b3b2b4a8940ac90"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/course-complete.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "ecbd5513b5922f58f132ddc4261baa2bf0992efe5f33ecffaa8e834dfbff5855"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.",
+              "source": "../assets/figures/32-getting-started-from-zero/figures/files.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 350,
+              "renderedHeight": 281.25
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/beginner-route.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "21145bbc747719040db76a0a95432d5ec78a29f24486a09a3abd0335baba82df"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/learning-paths.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "d589a8af0df35f34fdc2b75e31dbd9044566cf1eb3a58a3d6d04457b4b5f5e55"
+        },
+        {
+          "viewport": 390,
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/reading-guide.md",
+          "width": 390,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "b3b0f378665b64ba5a69d8b544d788fc2fb27104e64799662af3ec7905b2b0a7"
+        }
+      ],
+      "primary_controls": [
+        {
+          "label": "Next → 0.1 Find the page that teaches your next skill",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md#find-the-page-that-teaches-your-next-skill",
+          "top": 211.21875,
+          "bottom": 258.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 0.2 Choose the next required step",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md#choose-the-next-required-step",
+          "top": 211.21875,
+          "bottom": 232.21875,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 0.3 Pick a specialization after its bridge",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md#pick-a-specialization-after-its-bridge",
+          "top": 211.21875,
+          "bottom": 258.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "href": "http://127.0.0.1:65161/01-prerequisites-programming-and-tooling/README.md#programming-and-tooling",
+          "top": 211.21875,
+          "bottom": 232.21875,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 33.1.1 Compare numbers with meaningful units",
+          "href": "http://127.0.0.1:65161/33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units",
+          "top": 207.046875,
+          "bottom": 254.4375,
+          "viewport": 900
+        },
+        {
+          "label": "Finish → Course completion",
+          "href": "http://127.0.0.1:65161/docs/course-complete.md",
+          "top": 177.21875,
+          "bottom": 198.21875,
+          "viewport": 900
+        }
+      ],
+      "full_size_figure": {
+        "path": "assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+        "size": [
+          2240,
+          1800
+        ],
+        "sha256": "b577b3ac4bae1150dc17c9bff8979dd27c577eca20141454ed26dcf2a27c3e1b"
+      },
+      "status": "passed"
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "transitions": [
+        {
+          "label": "▶ Start the course at Chapter 00",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/README.md",
+            "start-here-and-choose-a-learning-path"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.1 Find the page that teaches your next skill",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+            "find-the-page-that-teaches-your-next-skill"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.2 Choose the next required step",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+            "choose-the-next-required-step"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.3 Pick a specialization after its bridge",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+            "pick-a-specialization-after-its-bridge"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-00"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "0.7 · Check a lesson before trusting its result",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+            "check-a-lesson-before-trusting-its-result"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "target": [
+            "01-prerequisites-programming-and-tooling/README.md",
+            "programming-and-tooling"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous · 0.7 Check a lesson before trusting its result",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+            "check-a-lesson-before-trusting-its-result"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "target": [
+            "01-prerequisites-programming-and-tooling/README.md",
+            "programming-and-tooling"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-01"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "32.3.1 · Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Jump to practical quiz",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "quiz-32-3-1"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Open full-size figure",
+          "target": [
+            "assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Fresh retry",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "↩ Back to lesson 32.3.1 · Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-32"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "33.1.st01 · Read a change on a number line",
+          "target": [
+            "33-math-bridge/01-arithmetic/README.md",
+            "read-a-change-on-a-number-line"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-33"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "40.4.1 · Clean new stock records",
+          "target": [
+            "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+            "clean-new-stock-records"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Finish → Course completion",
+          "target": [
+            "docs/course-complete.md",
+            ""
+          ],
+          "keyboard_activated": true
+        }
+      ],
+      "pages": [
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Lesson 1 saves print(\"I can run Python\") in the editor. Lesson 2 runs the saved file and displays I can run Python in the terminal.",
+              "source": "assets/figures/docs/figures/first-run.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "c326a2895fd0c1b8ca52fbbfc1f51f47c058ba2b08e3bf4c4382522a7f303220"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "00-start-here-and-choose-a-learning-path/README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "ccea727c0f863e3144f18cd8588a67f9a047486dc1def8200301e1ca226e21ca"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Read from the top box to the bottom. Each step opens a more specific page in the same chapter.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "ad6448a62cc292ad0fd84df2afc226977bc540b8b1614d2ccae16f436bc353e1"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The optional beginner path goes from saving a file through Python setup to meaningful quantities, crossing chapter numbers.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/02-exact-default-path/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "5c8a6390725963edb9e31f5b10eac5467bb57f8edfcf642fe5eccaa7c7bd4295"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The first box establishes evaluation skills. The second adds representations and retrieval. The third uses those skills in a project.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/03-specialization-paths/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "86d539663369b657346f6c3ef26f7577dd29054501227280f89d5ad17f7b25e0"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/course-route.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "dc2142bded7d1b9077e0c6dc74273e1a53cecd9da033f465771ce55515f5f7e8"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The shared fixture is four and eight parcels. The hand calculation, the image and the correct script all produce twelve parcels.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/07-production-and-review/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "364f6ee0fb8afd5b40cebdb99621b059e88ed2433482bc540ac15eb1c349240d"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "01-prerequisites-programming-and-tooling/README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "4255de7d9439d04caa3d991526c51defaf6bf02253551378a2a6e8a2d25e2352"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "For the worked order with 4 items and cutoff 3, the decision sets prediction to Yes and prints Yes.",
+              "source": "../../assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            },
+            {
+              "loaded": true,
+              "alt": "Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.",
+              "source": "../../assets/figures/32-getting-started-from-zero/figures/orders.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "3ce07f6daf6eabb1243b3aeae391d77622b6fbebc6a9c402f45d70ad29b5c05a"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "1919b3aaf86b71ae43110af37e326cc0c6300a96b707135485f168520717109a"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Tray A has two parcels and tray B has three.",
+              "source": "../../assets/figures/33-math-bridge/01-arithmetic/tray.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            },
+            {
+              "loaded": true,
+              "alt": "Inventory change in parcels. −2         −1          0          +1          +2. Lost two         No change          Gained two",
+              "source": "../../assets/figures/33-math-bridge/01-arithmetic/change.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/01-arithmetic/README.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "5c2415fac61f24e405c882704e2e0cd88f64d6fdceb0d443903913475fe13601"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Clean new stock records. Practice replacement equals 4; Practice later quantity equals 35.",
+              "source": "../../assets/figures/40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.1.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 2,
+          "path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "8d8a43b1a2d9324cfef15837987d007bf5db70ebcd42e05f4b3b2b4a8940ac90"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/course-complete.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "ecbd5513b5922f58f132ddc4261baa2bf0992efe5f33ecffaa8e834dfbff5855"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.",
+              "source": "../assets/figures/32-getting-started-from-zero/figures/files.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/beginner-route.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "21145bbc747719040db76a0a95432d5ec78a29f24486a09a3abd0335baba82df"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/learning-paths.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "d589a8af0df35f34fdc2b75e31dbd9044566cf1eb3a58a3d6d04457b4b5f5e55"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            24,
+            50,
+            60
+          ],
+          "background": [
+            255,
+            255,
+            255
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/reading-guide.md",
+          "width": 1280,
+          "theme": "light",
+          "bodyContrast": 13.46,
+          "source_sha256": "b3b0f378665b64ba5a69d8b544d788fc2fb27104e64799662af3ec7905b2b0a7"
+        }
+      ],
+      "primary_controls": [
+        {
+          "label": "Next → 0.1 Find the page that teaches your next skill",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md#find-the-page-that-teaches-your-next-skill",
+          "top": 212.609375,
+          "bottom": 233.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 0.2 Choose the next required step",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md#choose-the-next-required-step",
+          "top": 212.609375,
+          "bottom": 233.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 0.3 Pick a specialization after its bridge",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md#pick-a-specialization-after-its-bridge",
+          "top": 167.609375,
+          "bottom": 188.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "href": "http://127.0.0.1:65161/01-prerequisites-programming-and-tooling/README.md#programming-and-tooling",
+          "top": 212.609375,
+          "bottom": 233.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 33.1.1 Compare numbers with meaningful units",
+          "href": "http://127.0.0.1:65161/33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units",
+          "top": 149.171875,
+          "bottom": 170.171875,
+          "viewport": 900
+        },
+        {
+          "label": "Finish → Course completion",
+          "href": "http://127.0.0.1:65161/docs/course-complete.md",
+          "top": 167.609375,
+          "bottom": 188.609375,
+          "viewport": 900
+        }
+      ],
+      "full_size_figure": {
+        "path": "assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+        "size": [
+          2240,
+          1800
+        ],
+        "sha256": "b577b3ac4bae1150dc17c9bff8979dd27c577eca20141454ed26dcf2a27c3e1b"
+      },
+      "status": "passed"
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "transitions": [
+        {
+          "label": "▶ Start the course at Chapter 00",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/README.md",
+            "start-here-and-choose-a-learning-path"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.1 Find the page that teaches your next skill",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+            "find-the-page-that-teaches-your-next-skill"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.2 Choose the next required step",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+            "choose-the-next-required-step"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 0.3 Pick a specialization after its bridge",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+            "pick-a-specialization-after-its-bridge"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-00"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "0.7 · Check a lesson before trusting its result",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+            "check-a-lesson-before-trusting-its-result"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "target": [
+            "01-prerequisites-programming-and-tooling/README.md",
+            "programming-and-tooling"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "← Previous · 0.7 Check a lesson before trusting its result",
+          "target": [
+            "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+            "check-a-lesson-before-trusting-its-result"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "target": [
+            "01-prerequisites-programming-and-tooling/README.md",
+            "programming-and-tooling"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-01"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "32.3.1 · Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Jump to practical quiz",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "quiz-32-3-1"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Open full-size figure",
+          "target": [
+            "assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Fresh retry",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md",
+            ""
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "↩ Back to lesson 32.3.1 · Predict with a threshold rule",
+          "target": [
+            "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+            "predict-with-a-threshold-rule"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-32"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "33.1.st01 · Read a change on a number line",
+          "target": [
+            "33-math-bridge/01-arithmetic/README.md",
+            "read-a-change-on-a-number-line"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Course index · 00–40",
+          "target": [
+            "docs/course-route.md",
+            "chapter-33"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "40.4.1 · Clean new stock records",
+          "target": [
+            "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+            "clean-new-stock-records"
+          ],
+          "keyboard_activated": true
+        },
+        {
+          "label": "Finish → Course completion",
+          "target": [
+            "docs/course-complete.md",
+            ""
+          ],
+          "keyboard_activated": true
+        }
+      ],
+      "pages": [
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Lesson 1 saves print(\"I can run Python\") in the editor. Lesson 2 runs the saved file and displays I can run Python in the terminal.",
+              "source": "assets/figures/docs/figures/first-run.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "c326a2895fd0c1b8ca52fbbfc1f51f47c058ba2b08e3bf4c4382522a7f303220"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "00-start-here-and-choose-a-learning-path/README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "ccea727c0f863e3144f18cd8588a67f9a047486dc1def8200301e1ca226e21ca"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Read from the top box to the bottom. Each step opens a more specific page in the same chapter.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "ad6448a62cc292ad0fd84df2afc226977bc540b8b1614d2ccae16f436bc353e1"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The optional beginner path goes from saving a file through Python setup to meaningful quantities, crossing chapter numbers.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/02-exact-default-path/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "5c8a6390725963edb9e31f5b10eac5467bb57f8edfcf642fe5eccaa7c7bd4295"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The first box establishes evaluation skills. The second adds representations and retrieval. The third uses those skills in a project.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/03-specialization-paths/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "86d539663369b657346f6c3ef26f7577dd29054501227280f89d5ad17f7b25e0"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/course-route.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "dc2142bded7d1b9077e0c6dc74273e1a53cecd9da033f465771ce55515f5f7e8"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "The shared fixture is four and eight parcels. The hand calculation, the image and the correct script all produce twelve parcels.",
+              "source": "../../assets/figures/00-start-here-and-choose-a-learning-path/07-production-and-review/figures/example.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 1,
+          "path": "00-start-here-and-choose-a-learning-path/07-production-and-review/README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "364f6ee0fb8afd5b40cebdb99621b059e88ed2433482bc540ac15eb1c349240d"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "01-prerequisites-programming-and-tooling/README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "4255de7d9439d04caa3d991526c51defaf6bf02253551378a2a6e8a2d25e2352"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "For the worked order with 4 items and cutoff 3, the decision sets prediction to Yes and prints Yes.",
+              "source": "../../assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            },
+            {
+              "loaded": true,
+              "alt": "Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.",
+              "source": "../../assets/figures/32-getting-started-from-zero/figures/orders.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "3ce07f6daf6eabb1243b3aeae391d77622b6fbebc6a9c402f45d70ad29b5c05a"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "32-getting-started-from-zero/03-first-prediction/practice/32-3-1.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "1919b3aaf86b71ae43110af37e326cc0c6300a96b707135485f168520717109a"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Tray A has two parcels and tray B has three.",
+              "source": "../../assets/figures/33-math-bridge/01-arithmetic/tray.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            },
+            {
+              "loaded": true,
+              "alt": "Inventory change in parcels. −2         −1          0          +1          +2. Lost two         No change          Gained two",
+              "source": "../../assets/figures/33-math-bridge/01-arithmetic/change.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "33-math-bridge/01-arithmetic/README.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "5c2415fac61f24e405c882704e2e0cd88f64d6fdceb0d443903913475fe13601"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Clean new stock records. Practice replacement equals 4; Practice later quantity equals 35.",
+              "source": "../../assets/figures/40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.1.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 2,
+          "path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "8d8a43b1a2d9324cfef15837987d007bf5db70ebcd42e05f4b3b2b4a8940ac90"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/course-complete.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "ecbd5513b5922f58f132ddc4261baa2bf0992efe5f33ecffaa8e834dfbff5855"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [
+            {
+              "loaded": true,
+              "alt": "Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.",
+              "source": "../assets/figures/32-getting-started-from-zero/figures/files.png",
+              "naturalWidth": 2240,
+              "naturalHeight": 1800,
+              "renderedWidth": 615.484375,
+              "renderedHeight": 494.59375
+            }
+          ],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/beginner-route.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "21145bbc747719040db76a0a95432d5ec78a29f24486a09a3abd0335baba82df"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/learning-paths.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "d589a8af0df35f34fdc2b75e31dbd9044566cf1eb3a58a3d6d04457b4b5f5e55"
+        },
+        {
+          "viewport": 1280,
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "fontSize": 16,
+          "lineHeight": 26.4,
+          "foreground": [
+            228,
+            237,
+            245
+          ],
+          "background": [
+            19,
+            33,
+            44
+          ],
+          "h1": 1,
+          "main": 1,
+          "images": [],
+          "unnamedLinks": 0,
+          "containedOverflow": 0,
+          "path": "docs/reading-guide.md",
+          "width": 1280,
+          "theme": "dark",
+          "bodyContrast": 13.84,
+          "source_sha256": "b3b0f378665b64ba5a69d8b544d788fc2fb27104e64799662af3ec7905b2b0a7"
+        }
+      ],
+      "primary_controls": [
+        {
+          "label": "Next → 0.1 Find the page that teaches your next skill",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md#find-the-page-that-teaches-your-next-skill",
+          "top": 212.609375,
+          "bottom": 233.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 0.2 Choose the next required step",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md#choose-the-next-required-step",
+          "top": 212.609375,
+          "bottom": 233.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 0.3 Pick a specialization after its bridge",
+          "href": "http://127.0.0.1:65161/00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md#pick-a-specialization-after-its-bridge",
+          "top": 167.609375,
+          "bottom": 188.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 1 Programming and tooling",
+          "href": "http://127.0.0.1:65161/01-prerequisites-programming-and-tooling/README.md#programming-and-tooling",
+          "top": 212.609375,
+          "bottom": 233.609375,
+          "viewport": 900
+        },
+        {
+          "label": "Next → 33.1.1 Compare numbers with meaningful units",
+          "href": "http://127.0.0.1:65161/33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units",
+          "top": 149.171875,
+          "bottom": 170.171875,
+          "viewport": 900
+        },
+        {
+          "label": "Finish → Course completion",
+          "href": "http://127.0.0.1:65161/docs/course-complete.md",
+          "top": 167.609375,
+          "bottom": 188.609375,
+          "viewport": 900
+        }
+      ],
+      "full_size_figure": {
+        "path": "assets/figures/32-getting-started-from-zero/figures/32-3-1.png",
+        "size": [
+          2240,
+          1800
+        ],
+        "sha256": "b577b3ac4bae1150dc17c9bff8979dd27c577eca20141454ed26dcf2a27c3e1b"
+      },
+      "status": "passed"
+    }
+  ],
+  "summary": {
+    "viewport_theme_cases": 4,
+    "measured_pages": 64,
+    "actual_link_activations": 80,
+    "main_route_start": "0",
+    "main_route_finish": "40.4.1",
+    "chapter_boundary_and_inverse": true,
+    "quiz_jump": true,
+    "full_size_figure_and_return": true,
+    "exact_retry_return": true,
+    "optional_path_instructions": true
+  }
+}

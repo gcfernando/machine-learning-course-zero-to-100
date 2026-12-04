@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "id": "00123",
+      "date": "2026-03-02",
+      "amount": 1.25,
+      "region": "NA"
+    },
+    {
+      "id": "00124",
+      "date": "2026-03-05",
+      "amount": null,
+      "region": "SE"
+    }
+  ],
+  "review": [
+    {
+      "id": "00125",
+      "source": "unknown",
+      "date": "02/03/2026",
+      "amount": "1,25",
+      "region": "SE",
+      "reason": "unknown_format"
+    },
+    {
+      "id": "00126",
+      "source": "eu-v1",
+      "date": "31/02/2026",
+      "amount": "2,00",
+      "region": "SE",
+      "reason": "impossible_date"
+    }
+  ]
+}

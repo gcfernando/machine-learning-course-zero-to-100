@@ -1,0 +1,111 @@
+{
+  "files": {
+    "40-clean-your-first-dataset/01-read-the-raw-order-files/README.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/01-read-the-raw-order-files/01-see-what-each-row-represents.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        },
+        {
+          "before": "![See what each row represents. A003 recorded count absent equals 0; A003 missing flag equals 1.](figures/40.1.1.png)",
+          "after": "![A003 has a blank, not recorded item count and missing flag: 1. A blank is distinct from an observed zero.](figures/40.1.1.png)"
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/02-clean-the-training-file/README.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/02-clean-the-training-file/01-agree-on-rules-for-text-counts-and-duplicates.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/02-clean-the-training-file/02-learn-a-replacement-for-a-blank-count.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/README.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        },
+        {
+          "before": "![Use the same rules on later orders. B001 items high flag equals 100; B002 filled items equals 4.](figures/40.3.png)",
+          "after": "![B001 retains item count: 100 with Boolean high-count flag: True. B002 receives the saved replacement count: 4.](figures/40.3.png)"
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/02-run-and-check-one-complete-cleaning-job.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/03-check-what-an-importer-changes.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/README.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    },
+    "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md": {
+      "replacements": [
+        {
+          "before": "Look first at the row labels. Each bar starts at zero and ends at the printed count. The printed values supply a text equivalent.",
+          "after": "Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts."
+        }
+      ],
+      "reason": "Match new comparison-card reading layout and preserve exact missing/count/flag distinctions from actual source records."
+    }
+  }
+}

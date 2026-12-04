@@ -1,0 +1,1086 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "runs": [
+    {
+      "node": "8.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1.py"
+      ],
+      "sha256": "9797cb7e11fe4a033ee11a9b0b961da9044d14c57d6e2a78ccf4c169f3370804",
+      "output": "['color_Red', 'color_Blue', 'color_Green']\n[[0, 1, 0]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-quiz.py"
+      ],
+      "sha256": "1f66746ba8227425fd988e7dcd4f06746bbe7453fd8b4ffca33344055eb2a158",
+      "output": "['color_Red', 'color_Blue', 'color_Green']\n[[0, 0, 1]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-retry.py"
+      ],
+      "sha256": "0d8724940527e7d4add1aaf9522d11cc78d16184dacff934eaa7c56d8bc73593",
+      "output": "['color_Red', 'color_Blue', 'color_Green']\n[[0, 0, 0]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1-1.py"
+      ],
+      "sha256": "7367fb5ca451b3e1a9650bdaa55ec8a6a68bb60e7b55f525f1d2540da90af1f2",
+      "output": "[0, 0, 1]\n1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-1-quiz.py"
+      ],
+      "sha256": "4ae163385d87c363b5a5e25c029e5cee9b7fbfbb810f23dfc3669879a7966cb7",
+      "output": "[1, 0, 0]\n1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-1-retry.py"
+      ],
+      "sha256": "91c4a9142710ce8496a5886bc0a22108b76e0e241d1a4dd9dbf15fecb4ff97d5",
+      "output": "[0, 0, 0]\n0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1-2.py"
+      ],
+      "sha256": "cfeecf23eeccc5b3c2c24344e4e6f0c441a4d00366efa22cf1f7beef7b4ab85a",
+      "output": "1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-2-quiz.py"
+      ],
+      "sha256": "dab13cac21bbb68972fc8aaa2745ddb1067e93ef47d7bb54c44ee0cd71e79ddd",
+      "output": "2",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-2-retry.py"
+      ],
+      "sha256": "9d8a5029438c0dd767dd93dc38cb7b7cee13845a52d5b6de62320b4ab98b8d27",
+      "output": "-1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1-3.py"
+      ],
+      "sha256": "d1d018da334f0043aef8eb2fdd62a8f33384d6466c5bd6be25df41c5fea81486",
+      "output": "[1.0, 1.0, 0.0, 0.0]\n0.5",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-3-quiz.py"
+      ],
+      "sha256": "531779afad6168119c373ed66e8c2905eec350353ef14a9f08bd5d144c68c23b",
+      "output": "[1.0, 1.0, 0.5, 0.5]\n0.75",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-3-retry.py"
+      ],
+      "sha256": "6a3db7d3989eaa4cd916bd4877525b9ca1bbf7063d25b92bff175df6babfea2a",
+      "output": "[0.0, 0.0, 1.0, 1.0]\n0.5",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/examples/8-1-4.py"
+      ],
+      "sha256": "916dec0596f7a2b78a84ecff5eb9aa05b053258a0d4cf523dec26ad5ba96090b",
+      "output": "2 0.5 north",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-4-quiz.py"
+      ],
+      "sha256": "b1a37971061cefe5ed1b55eca5cd4bb38f15e25f26f4577a4350f51bfad4eb6d",
+      "output": "1 0.25 Other",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.1.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/01-categorical-encoding/solutions/8-1-4-retry.py"
+      ],
+      "sha256": "801fffd6d64381c498578433057c4cfa1f21990927fe987ca21ed16fe6493337",
+      "output": "0 0.0 Other",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2.py"
+      ],
+      "sha256": "da43095a4dfee8c3d0da62de84854ed0f3984d1d0712d212746c1b5141ca38e8",
+      "output": "0.5\n[20.0] [100.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-quiz.py"
+      ],
+      "sha256": "b52cfe537d83e1d0d6a91eb8bc413fc7b5abf52b25eb67f191d4a34e09dd6428",
+      "output": "0.375\n[20.0] [100.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-retry.py"
+      ],
+      "sha256": "1856f6449b14aeee213701a99854df9cb7aa75a289e57c619e2529e106c93f86",
+      "output": "1.25\n[20.0] [100.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-1.py"
+      ],
+      "sha256": "523bc1cf19826302b30f1733bc195cb7ee987a685718d648b85f858cff03bdfa",
+      "output": "1.25 1.0\n100.0\n[0.0, 1.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-1-quiz.py"
+      ],
+      "sha256": "678515b99a42d95f8cb5065e979f33bdfebc7779b2962e11f6c214c3f09aac02",
+      "output": "0.375 0.375\n50.0\n[0.0, 1.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-1-retry.py"
+      ],
+      "sha256": "23cb6a130da2b6551ebceaba1730457fad2fae878b59154acfed275e30edc865",
+      "output": "2.0 1.0\n100.0\n[0.0, 1.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-2.py"
+      ],
+      "sha256": "25af870f68108254f5f843eff9bed22f44f9765d560933096f52e320dfcaa333",
+      "output": "[50.0] [10.0]\n2.0\n[0.0, 1.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-2-quiz.py"
+      ],
+      "sha256": "af1b6d20e56feda333b52755cd8124216b38787b7507ecbd3a519edfc006852d",
+      "output": "[50.0] [10.0]\n-2.0\n[0.0, 1.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-2-retry.py"
+      ],
+      "sha256": "2be4a32bf15db52eb1fd72016984fd7588890066372e964d6fa3f9fec7b57fba",
+      "output": "[50.0] [10.0]\n5.0\n[0.0, 1.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-3.py"
+      ],
+      "sha256": "caff17c536b8e307e6f088a91b8daedec42072e25b21a42f6e1d0c683242e64b",
+      "output": "4.615\n2.004\n100.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-3-quiz.py"
+      ],
+      "sha256": "df9699ab28d6e969e8d4ef18c139e72b27397891d8a488fe5a7d831260ba061a",
+      "output": "2.398\n1.041\n10.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-3-retry.py"
+      ],
+      "sha256": "948be0c4bb3bfdcb8f3e21c230de4b30644373481c9b15d1800dd131b0a861a7",
+      "output": "0.0\n0.0\n0.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-4.py"
+      ],
+      "sha256": "ff505da4d4b39a71cf5ec326a86d5f59e3f6ca8c1ff7a2138b6a850460ccc6dc",
+      "output": "[17.5] [251.25]\n3.9104",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-4-quiz.py"
+      ],
+      "sha256": "75797bb06c4e0097725edbfe101b21bbf0a2c4f7ac3a6aed7e4457855c74e0ae",
+      "output": "[17.5] [251.25]\n0.01",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-4-retry.py"
+      ],
+      "sha256": "f92feb8e24c0e203b64b3fd515a9bcea7f20191b4a40e5174a847031c61ec799",
+      "output": "[17.5] [251.25]\n0.0896",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-5.py"
+      ],
+      "sha256": "62cdd5ce962f7053204ec76e923ebe40f9637738074945721369568c1a7a5449",
+      "output": "0.3961\n-0.7614\n-1.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-5-quiz.py"
+      ],
+      "sha256": "acd5fcafd71fce97e0e70345d8ea98213b706d91ef847c9dfd80a54c9f1e1a13",
+      "output": "0.3961\n0.4016\n2.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-5-retry.py"
+      ],
+      "sha256": "7d9d6d6291d4aaeac4be097253ba0ad7a4e2a891038d5383d41a99225b5ab439",
+      "output": "0.3961\n1.0849\n6.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.6",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-6.py"
+      ],
+      "sha256": "311b78c6fd465c32bf8e32d65df3255e6ee4e8b2bd353b2a254b07c268702469",
+      "output": "0.625\n25.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.6",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-6-quiz.py"
+      ],
+      "sha256": "60107cc07abdf03d9de554429a3d536c141d1bb3c78d532cc9f44fd52f9f01e3",
+      "output": "0.375\n15.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.6",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-6-retry.py"
+      ],
+      "sha256": "9c5145404fd630a83749c81d1eed526993fa0a5cbe62c7c1abce7521e177431b",
+      "output": "1.0\n40.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.7",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/examples/8-2-7.py"
+      ],
+      "sha256": "9b67b0a8e52316c374fd739ad0cfe20f19a1a85a43ddec4f85e1a805cf9cfe65",
+      "output": "[[0.6, 0.8]]\n[[0.5, 1.0]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.7",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-7-quiz.py"
+      ],
+      "sha256": "3cfa699724d256da4090a416e1b286374b0869294d5a6a6721b6427ef4706189",
+      "output": "[[0.6, 0.8]]\n[[1.0, 2.0]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.2.7",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/solutions/8-2-7-retry.py"
+      ],
+      "sha256": "a0d1776962719b2be1f79b335fa678ab17671753f590f573da85ea4017045452",
+      "output": "[[0.0, 0.0]]\n[[0.0, 0.0]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3.py"
+      ],
+      "sha256": "924718a869e2c5a69ffcdf5794398d89f1ad704ebd0d9a34a895e8122d371b4d",
+      "output": "2.0\nkg per item",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-quiz.py"
+      ],
+      "sha256": "24764abea07411014ff3dbded244a3ccbd78d8bb5e730072a9e1489fd8b5d789",
+      "output": "2.5\nkg per item",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-retry.py"
+      ],
+      "sha256": "da7a19c1e3362a02010e99c3f3fc391427e6935d96a73e8fec934faed1e51000",
+      "output": "3.5\nkg per item",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-1.py"
+      ],
+      "sha256": "c843a79798353ac1ded4a5f863159a5e4b5b486b9c3667c710f789ff4051c7de",
+      "output": "Child",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-1-quiz.py"
+      ],
+      "sha256": "fc3fad33e5ad1e361f1b6c07a2c0201d43db6f941936cc8f3f6f0b2b6e5b5c77",
+      "output": "Teen",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-1-retry.py"
+      ],
+      "sha256": "a609a32998d9b62bd844c4ea9effe634a0b013d8068e7fa411fefd9a6dbaa259",
+      "output": "Adult",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-2.py"
+      ],
+      "sha256": "ed1f00b7e84bbc07acbecbdbce3d0ccd3cb06a1ba3bed1ed3b6e3a391f7552c2",
+      "output": "['items', 'weight', 'items^2', 'items weight', 'weight^2']\n[[2, 3, 4, 6, 9]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-2-quiz.py"
+      ],
+      "sha256": "459a33972be31b890b4e8ed6b51751e4157a3fd8f5c72fd4dbf669a784197f91",
+      "output": "['items', 'weight', 'items^2', 'items weight', 'weight^2']\n[[3, 4, 9, 12, 16]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-2-retry.py"
+      ],
+      "sha256": "68e7f167f5a9f79c991012e5a499294471ef65b2a6895a044f732bcba1f996d9",
+      "output": "['items', 'weight', 'items^2', 'items weight', 'weight^2']\n[[1, 5, 1, 5, 25]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-3.py"
+      ],
+      "sha256": "b8706fdb657b9271912c898032aed5d37f5b44247620dbb438df8341559ccfc0",
+      "output": "1 10.0\n4",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-3-quiz.py"
+      ],
+      "sha256": "5918f9ee102a5d00faa2591f1e0653ac99c242d1c568ded81ee70e864c3c31e2",
+      "output": "2 20.0\n2",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-3-retry.py"
+      ],
+      "sha256": "dfbf7bef5e2255a14dbaa40214d9edb40c7e85ad7dc81cb4ee66f5e29b7a18ec",
+      "output": "3 30.0\n1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-4.py"
+      ],
+      "sha256": "a91fcf243311e310d3a1a40d4606868e428f65a5c95ad191f0d45a0bd6b21c59",
+      "output": "{'count': 3, 'sum': 12, 'mean': 4.0}",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-4-quiz.py"
+      ],
+      "sha256": "68ecf4baaf956773a0202fbf59edc8c10c69a3475fff33b6a76e3be888e07e8c",
+      "output": "{'count': 3, 'sum': 12, 'mean': 4.0}",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-4-retry.py"
+      ],
+      "sha256": "e56d4c0adffb63e5eb3076a4e235ab2c8ef102a432e2ed834d2cbc46882e84c6",
+      "output": "{'count': 0, 'sum': 0, 'mean': None}",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/examples/8-3-5.py"
+      ],
+      "sha256": "52cde98cd4d88aca0094d73179c2c06f539b5a50d90087e1710bd0fbc753f295",
+      "output": "[3, 1, 0]\n[4] 4.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-5-quiz.py"
+      ],
+      "sha256": "aeed4cb2d68de440d70d357e87b3891f2b988983e93f15b36c7aeb1a10b2a9d4",
+      "output": "[5, 3, 1]\n[4] 4.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.3.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/03-feature-construction/solutions/8-3-5-retry.py"
+      ],
+      "sha256": "40a463844f16999843ca76529e8fcf0149bdd2912dececc6a6c4ca754732f02f",
+      "output": "[1, 0, 0]\n[4] 4.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/04-choose-a-transformation/examples/8-4.py"
+      ],
+      "sha256": "0b82c82e217457f443bf53dfe1ebbe7ceab3f246fc095b3d9f16f5bd1dedcca2",
+      "output": "1.25\n1.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/04-choose-a-transformation/solutions/8-4-quiz.py"
+      ],
+      "sha256": "afdede3acb46f6ad030f33cdbe50f14c082baacc10c3df569e6bd997fc1cbc36",
+      "output": "0.5\n0.5",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/04-choose-a-transformation/solutions/8-4-retry.py"
+      ],
+      "sha256": "18a117a029c9d0faab64afd46fd8dfdc17ad841c3f2a6fbc49bbff5f0a1a4381",
+      "output": "-0.5\n0.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5.py"
+      ],
+      "sha256": "abbd90498899fd081cb9ec9e94525ffeff9057ee05062b08d62a222d62c00282",
+      "output": "[True, False]\n[[4]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-quiz.py"
+      ],
+      "sha256": "60ff4ae1ef37c4bc4790696ef08c5cf9604dfdb800659f299cb05870e0c54a46",
+      "output": "[True, False]\n[[5]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-retry.py"
+      ],
+      "sha256": "5c1cc906aae2440c8ee970051e278bb0e08c5b6af7cc1173c3d1ca018b1f7303",
+      "output": "[True, False]\n[[6]]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-1.py"
+      ],
+      "sha256": "58b7c24827927b94d5e669b6fcb53327c66696b91290f68193c011ade19e8e64",
+      "output": "[2.6667, 0.0] 0\n3",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-1-quiz.py"
+      ],
+      "sha256": "f1f89e44dc36d1c7c2101fee04066de52dc74d6a074f532798b3685486a463ac",
+      "output": "[2.6667, 0.0] 0\n5",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-1-retry.py"
+      ],
+      "sha256": "87d82ee9bd411b1fd8825687e01879fa7f159366213aee4cb84966b50e9f23eb",
+      "output": "[2.6667, 0.0] 0\n0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-2.py"
+      ],
+      "sha256": "f31a7f405c4aedac147b1d2306dbebdbd352da507d45a3a5ac0d1578bb46d9b7",
+      "output": "[True, False]\n20.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-2-quiz.py"
+      ],
+      "sha256": "4b693a31cc0d1396720075ca95fed33b34e9bd176757df8c184aa3ec7d04bb51",
+      "output": "[True, False]\n22.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-2-retry.py"
+      ],
+      "sha256": "17066155291a88068d24e7fbebe097e22517742ca682d43ac9aeffaaea594491",
+      "output": "[True, False]\n24.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-3.py"
+      ],
+      "sha256": "9db59dc89ccdb21d8e5fdd224c9e74377a7027e8c2bc4fd0200422dea9d43ed1",
+      "output": "[5.6446, 0.0]\n9.9826",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-3-quiz.py"
+      ],
+      "sha256": "a95ee2a88c010299079e1974162f68bf98a275a6537f4ffb2f97eb910296222d",
+      "output": "[5.6446, 0.0]\n11.9478",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-3-retry.py"
+      ],
+      "sha256": "c747f0ae1b51991a80594ea9d7b7811b6ba530f5ec36d6140e1ac0a4c335327a",
+      "output": "[5.6446, 0.0]\n13.913",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-4.py"
+      ],
+      "sha256": "5221dc788799a70219b95ccfb11632b73ed3527a1fc6fe055820b6b14f3bc654",
+      "output": "[6.4, 0.0]\n24.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-4-quiz.py"
+      ],
+      "sha256": "56d8a6ef7f3ae8f88628737f5faec43c63e8f5dbc738f8714e3d479c6371ddc1",
+      "output": "[6.4, 0.0]\n26.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-4-retry.py"
+      ],
+      "sha256": "86889cd7891a68d38f07e78d04487e7bba4e8ae421220d39454a44a7ee7e77f5",
+      "output": "[6.4, 0.0]\n28.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-5.py"
+      ],
+      "sha256": "36cabb6b821ccc0ccef3f69aa9593aa2d850383f79a9a0b0677cbdefd6290b1f",
+      "output": "{'items': 3.0, 'id': 0.2}",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-5-quiz.py"
+      ],
+      "sha256": "146b3f67b1020b928d603026527e2cffbfa38e7c23de297dd60ca00f22f055a7",
+      "output": "{'items': 2.0, 'id': 0.2}",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-5-retry.py"
+      ],
+      "sha256": "d68306c831e0e83f1f9a09aa2e2398775dab7ae46d15549422a97b88fa855d0d",
+      "output": "{'items': 0.0, 'id': 0.2}",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.6",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-6.py"
+      ],
+      "sha256": "12532e57f4f83f713b83835793271f30ba6961ba0eb12d35fc06f2170d4020e7",
+      "output": "[True, False] [1.9968] 0.0464 [5.8314]\n[True, False] [2.0018] 0.0971 [8.992]\n[True, False] [1.998] 0.0933 [4.989]\n[3, 0]\n39.9768",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.6",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-6-quiz.py"
+      ],
+      "sha256": "a890538073a203c331785becb0d96611e06d26e222b3f6931c22c77b46766ca0",
+      "output": "[True, False] [1.9968] 0.0464 [5.8314]\n[True, False] [2.0018] 0.0971 [8.992]\n[True, False] [1.998] 0.0933 [4.989]\n[3, 0]\n41.975",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.5.6",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/05-feature-selection/solutions/8-5-6-retry.py"
+      ],
+      "sha256": "3c401fd067ccc6b6804b0326b2b3705d9e91d29c779d5ef047dc6ea88df1cd31",
+      "output": "[True, False] [1.9968] 0.0464 [5.8314]\n[True, False] [2.0018] 0.0971 [8.992]\n[True, False] [1.998] 0.0933 [4.989]\n[3, 0]\n43.9732",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.6",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/examples/8-6.py"
+      ],
+      "sha256": "0b3fc17eca99d66cbbe950751d0b2591589d1d6c91b853b7514b6e2fd141b4ea",
+      "output": "1\n[[4.0, 8.0]]\n0.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.6",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/solutions/8-6-quiz.py"
+      ],
+      "sha256": "3047673c409445a709adcbd9a5713236df1eba9a80421ca332135f680767da79",
+      "output": "1\n[[5.0, 10.0]]\n0.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.6",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/solutions/8-6-retry.py"
+      ],
+      "sha256": "f7358c2be4a32b06fd8eea5ec435679da6921838f9c71adf3b345a2ceae07204",
+      "output": "1\n[[4.4, 8.8]]\n0.1",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.7",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/07-pipelines/examples/8-7.py"
+      ],
+      "sha256": "eaa8b6f2dc169cc160da3b0b11dbf48930d906dd4d8316cdac70289cb89e941b",
+      "output": "[[0.5227, 0.4773]]\nreload parity True",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.7",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7-quiz.py"
+      ],
+      "sha256": "7f0f4fec4d337d0496b042209b0240ae93a9616f05ee36b263056a1a23824669",
+      "output": "[[0.3258, 0.6742]]\nreload parity True",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.7",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7-retry.py"
+      ],
+      "sha256": "8c64d6bd2fc0474ee26568e26ddc0cbdaa47196ffc169eace635721be6ee5f34",
+      "output": "[[0.5, 0.5]]\nreload parity True",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.7.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/07-pipelines/examples/8-7-1.py"
+      ],
+      "sha256": "c9914751ffbe21114414cbfa29ab42b8c18758c2205ff270f3a524c612ed8505",
+      "output": "['number__items', 'category__service_express', 'category__service_std']\n[[3.0, 0.0, 0.0]]\nextra field rejected True",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.7.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7-1-quiz.py"
+      ],
+      "sha256": "ac617ba645a92b8662349ab9109c23830c02ac18babb9f98029fd2acc2704705",
+      "output": "['number__items', 'category__service_express', 'category__service_std']\n[[6.0, 0.0, 1.0]]\nextra field rejected True",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "8.7.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "08-feature-engineering-and-feature-selection/07-pipelines/solutions/8-7-1-retry.py"
+      ],
+      "sha256": "b71ab1e87beda972354137ecac44a223c25340d608b66fc6c4a2e2d4c257fb78",
+      "output": "['number__items', 'category__service_express', 'category__service_std']\n[[3.0, 1.0, 0.0]]\nextra field rejected True",
+      "stderr": "",
+      "status": "passed"
+    }
+  ]
+}

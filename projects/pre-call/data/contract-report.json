@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "generator": "pre-call-v1",
+  "source_sha256": "7a5e1dd02c20ff910125423ccd09d81c4b76c3d32d3183a7ec39e0868c4edd68",
+  "raw_sha256": "cce86ff8ef6fa1adde7e2cb144b513d8f3d38114c3e7e78239e3efa919838b43",
+  "raw": 388,
+  "accepted": 384,
+  "duplicate": 2,
+  "quarantined": 2,
+  "cohort_counts": [
+    96,
+    96,
+    96,
+    96
+  ],
+  "cohort_roles": [
+    "training",
+    "calibration",
+    "policy",
+    "final_test"
+  ],
+  "positive_counts": [
+    28,
+    29,
+    28,
+    29
+  ],
+  "checks": [
+    "group_disjoint",
+    "call_disjoint",
+    "strict_time_order",
+    "labels_mature_before_next_cohort",
+    "both_classes",
+    "forbidden_field_absent"
+  ]
+}

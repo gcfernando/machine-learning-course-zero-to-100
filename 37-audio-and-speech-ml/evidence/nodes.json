@@ -1,0 +1,138 @@
+[
+  {
+    "id": "37.1",
+    "role": "topic",
+    "parent": "37",
+    "path": "37-audio-and-speech-ml/01-signals-representations/README.md",
+    "objective": "Sample a waveform with units and an identity",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K30"
+    ],
+    "pair": {
+      "image": "37-audio-and-speech-ml/01-signals-representations/figures/37.1.png",
+      "example_id": "math-37.1",
+      "fixture_id": "math02-37.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-37.1",
+      "anchor": "quiz-37-1",
+      "solution_path": "37-audio-and-speech-ml/01-signals-representations/solutions/37.1.md",
+      "retry_path": "37-audio-and-speech-ml/01-signals-representations/practice/37.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "37-audio-and-speech-ml/evidence/runs.json",
+    "review_evidence": "37-audio-and-speech-ml/review.md"
+  },
+  {
+    "id": "37.1.1",
+    "role": "section",
+    "parent": "37.1",
+    "path": "37-audio-and-speech-ml/01-signals-representations/01-read-time-and-frequency-representations.md",
+    "objective": "Read time and frequency representations",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K30"
+    ],
+    "pair": {
+      "image": "37-audio-and-speech-ml/01-signals-representations/figures/37.1.1.png",
+      "example_id": "math-37.1.1",
+      "fixture_id": "math02-37.1.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-37.1.1",
+      "anchor": "quiz-37-1-1",
+      "solution_path": "37-audio-and-speech-ml/01-signals-representations/solutions/37.1.1.md",
+      "retry_path": "37-audio-and-speech-ml/01-signals-representations/practice/37.1.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "37-audio-and-speech-ml/evidence/runs.json",
+    "review_evidence": "37-audio-and-speech-ml/review.md"
+  },
+  {
+    "id": "37.2",
+    "role": "topic",
+    "parent": "37",
+    "path": "37-audio-and-speech-ml/02-audio-tasks/README.md",
+    "objective": "Match the audio task to its outputs",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K30"
+    ],
+    "pair": {
+      "image": "37-audio-and-speech-ml/02-audio-tasks/figures/37.2.png",
+      "example_id": "math-37.2",
+      "fixture_id": "math02-37.2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-37.2",
+      "anchor": "quiz-37-2",
+      "solution_path": "37-audio-and-speech-ml/02-audio-tasks/solutions/37.2.md",
+      "retry_path": "37-audio-and-speech-ml/02-audio-tasks/practice/37.2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "37-audio-and-speech-ml/evidence/runs.json",
+    "review_evidence": "37-audio-and-speech-ml/review.md"
+  },
+  {
+    "id": "37.2.1",
+    "role": "section",
+    "parent": "37.2",
+    "path": "37-audio-and-speech-ml/02-audio-tasks/01-classify-grouped-recordings-and-score-a-transcript.md",
+    "objective": "Classify grouped recordings and score a transcript",
+    "prerequisites": [
+      "33.1.1",
+      "33.2.1",
+      "33.3.1",
+      "1.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "source_coverage": [
+      "K30"
+    ],
+    "pair": {
+      "image": "37-audio-and-speech-ml/02-audio-tasks/figures/37.2.1.png",
+      "example_id": "math-37.2.1",
+      "fixture_id": "math02-37.2.1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-37.2.1",
+      "anchor": "quiz-37-2-1",
+      "solution_path": "37-audio-and-speech-ml/02-audio-tasks/solutions/37.2.1.md",
+      "retry_path": "37-audio-and-speech-ml/02-audio-tasks/practice/37.2.1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "37-audio-and-speech-ml/evidence/runs.json",
+    "review_evidence": "37-audio-and-speech-ml/review.md"
+  }
+]

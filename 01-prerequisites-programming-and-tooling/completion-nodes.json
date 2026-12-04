@@ -1,0 +1,132 @@
+[
+  {
+    "id": "1.1.2",
+    "role": "section",
+    "parent": "1.1",
+    "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/02-efficient-numerical-code.md",
+    "objective": "Make repeated numerical work measurable",
+    "prerequisites": [
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "pair": {
+      "image": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/figures/1.1.2.png",
+      "example_id": "ch1-1.1.2",
+      "fixture_id": "ch1-completion-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-1.1.2",
+      "anchor": "quiz-1-1-2",
+      "solution_path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/solutions/1.1.2.md",
+      "retry_path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/practice/1.1.2.md",
+      "verification_status": "pending-independent"
+    }
+  },
+  {
+    "id": "1.2.4",
+    "role": "section",
+    "parent": "1.2",
+    "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md",
+    "objective": "Choose a library around a checked interface",
+    "prerequisites": [
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "pair": {
+      "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1.2.4.png",
+      "example_id": "ch1-1.2.4",
+      "fixture_id": "ch1-completion-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-1.2.4",
+      "anchor": "quiz-1-2-4",
+      "solution_path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/solutions/1.2.4.md",
+      "retry_path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/practice/1.2.4.md",
+      "verification_status": "pending-independent"
+    }
+  },
+  {
+    "id": "1.2.5",
+    "role": "section",
+    "parent": "1.2",
+    "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/05-array-and-table-operations.md",
+    "objective": "Trace shape, ownership and memory",
+    "prerequisites": [
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "pair": {
+      "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1.2.5.png",
+      "example_id": "ch1-1.2.5",
+      "fixture_id": "ch1-completion-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-1.2.5",
+      "anchor": "quiz-1-2-5",
+      "solution_path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/solutions/1.2.5.md",
+      "retry_path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/practice/1.2.5.md",
+      "verification_status": "pending-independent"
+    }
+  },
+  {
+    "id": "1.3.1",
+    "role": "section",
+    "parent": "1.3",
+    "path": "01-prerequisites-programming-and-tooling/03-supporting-tools/01-development-environment.md",
+    "objective": "Record the environment that runs your code",
+    "prerequisites": [
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "pair": {
+      "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1.3.1.png",
+      "example_id": "ch1-1.3.1",
+      "fixture_id": "ch1-completion-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-1.3.1",
+      "anchor": "quiz-1-3-1",
+      "solution_path": "01-prerequisites-programming-and-tooling/03-supporting-tools/solutions/1.3.1.md",
+      "retry_path": "01-prerequisites-programming-and-tooling/03-supporting-tools/practice/1.3.1.md",
+      "verification_status": "pending-independent"
+    }
+  },
+  {
+    "id": "1.3.4",
+    "role": "section",
+    "parent": "1.3",
+    "path": "01-prerequisites-programming-and-tooling/03-supporting-tools/04-compute-environments.md",
+    "objective": "Estimate a computation before choosing hardware",
+    "prerequisites": [
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "pair": {
+      "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1.3.4.png",
+      "example_id": "ch1-1.3.4",
+      "fixture_id": "ch1-completion-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-1.3.4",
+      "anchor": "quiz-1-3-4",
+      "solution_path": "01-prerequisites-programming-and-tooling/03-supporting-tools/solutions/1.3.4.md",
+      "retry_path": "01-prerequisites-programming-and-tooling/03-supporting-tools/practice/1.3.4.md",
+      "verification_status": "pending-independent"
+    }
+  }
+]

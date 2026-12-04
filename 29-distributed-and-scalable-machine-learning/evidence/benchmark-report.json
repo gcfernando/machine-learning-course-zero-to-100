@@ -1,0 +1,46 @@
+{
+  "environment": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "scope": "local threaded sum and simulated two-rank checkpoint",
+  "measurements": [
+    {
+      "workers": 1,
+      "median_seconds": 0.0001181000002361543,
+      "all_seconds": [
+        0.0001239000002897228,
+        0.0001181000002361543,
+        0.00011690000019370927,
+        0.00011720000020432053,
+        0.0001316000002589135
+      ],
+      "python_traced_peak_bytes": 556,
+      "result": 199990000
+    },
+    {
+      "workers": 2,
+      "median_seconds": 0.0009081999996851664,
+      "all_seconds": [
+        0.0027432000001681445,
+        0.0007812999997440784,
+        0.0010551999998824613,
+        0.0009081999996851664,
+        0.0008400000001529406
+      ],
+      "python_traced_peak_bytes": 11472,
+      "result": 199990000
+    }
+  ],
+  "modeled_float64_gradient_payload_bytes": 32,
+  "network_measurement": "none",
+  "checkpoint": {
+    "resumed": [
+      0.6000000000000001,
+      0.3999999999999999
+    ],
+    "continuous": [
+      0.6000000000000001,
+      0.3999999999999999
+    ],
+    "corrupt_rejected": true,
+    "approved_sha256": "4717a8dccecb59baa5037b6d448f960b02e3f71da2afbace2cc659d50a805ab6"
+  }
+}

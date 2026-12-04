@@ -1,0 +1,292 @@
+[
+  {
+    "node": "10.1",
+    "query": 2.25,
+    "output": "development predictions [10.0, 10.0, 10.0, 10.0]\nmean_absolute_error 4.0\nfresh input 2.25 [10.0]\n",
+    "status": "passed",
+    "code_sha256": "34d90197c41378d109bb8a78b68302ecf0795f4ddd4019a7a858724aed552bac"
+  },
+  {
+    "node": "10.1",
+    "query": 5.25,
+    "output": "development predictions [10.0, 10.0, 10.0, 10.0]\nmean_absolute_error 4.0\nfresh input 5.25 [10.0]\n",
+    "status": "passed",
+    "code_sha256": "8dad69efeaa43df054462051725bc9f80dce0c2d604d9c3768a6ca6f8af013a3"
+  },
+  {
+    "node": "10.2",
+    "query": 2.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 2.25 [7.5]\n",
+    "status": "passed",
+    "code_sha256": "0a7619874b6ed742f52d1b621e29599bb10e8753812f3fa21cf5f7de9ee1aa15"
+  },
+  {
+    "node": "10.2",
+    "query": 5.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 5.25 [13.5]\n",
+    "status": "passed",
+    "code_sha256": "225b2c46b757009ac5cf61d8c2213b0deb0695f898d03c537cfa3e598376a9de"
+  },
+  {
+    "node": "10.2.1",
+    "query": 2.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 2.25 [7.5]\n",
+    "status": "passed",
+    "code_sha256": "0a7619874b6ed742f52d1b621e29599bb10e8753812f3fa21cf5f7de9ee1aa15"
+  },
+  {
+    "node": "10.2.1",
+    "query": 5.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 5.25 [13.5]\n",
+    "status": "passed",
+    "code_sha256": "225b2c46b757009ac5cf61d8c2213b0deb0695f898d03c537cfa3e598376a9de"
+  },
+  {
+    "node": "10.2.2",
+    "query": 2.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 2.25 [7.5]\n",
+    "status": "passed",
+    "code_sha256": "5064ea84e2a6cdca1b4f0674ee33d7d65b2c42c43705c6d5e9a46ba51c147fc1"
+  },
+  {
+    "node": "10.2.2",
+    "query": 5.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 5.25 [13.5]\n",
+    "status": "passed",
+    "code_sha256": "40f3f50461d0f8e5baf79f7f22fd139572aa46904bb1abaf3463fd7f0bd08b0b"
+  },
+  {
+    "node": "10.2.3",
+    "query": 2.25,
+    "output": "development predictions [4.6667, 8.2222, 11.7778, 15.3333]\nmean_absolute_error 0.4444\nfresh input 2.25 [7.7778]\n",
+    "status": "passed",
+    "code_sha256": "c3028b699fbad54833430173d400dba3a89b716da08ac53dc1cf2868a6019d56"
+  },
+  {
+    "node": "10.2.3",
+    "query": 5.25,
+    "output": "development predictions [4.6667, 8.2222, 11.7778, 15.3333]\nmean_absolute_error 0.4444\nfresh input 5.25 [13.1111]\n",
+    "status": "passed",
+    "code_sha256": "94bdf71f484dded2b7c03ed824c29d895ac95c9f970d1891027f6cbd7b0fd83f"
+  },
+  {
+    "node": "10.2.4",
+    "query": 2.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 2.25 [7.5]\n",
+    "status": "passed",
+    "code_sha256": "ca8992753008a2406c58957096b2dc59b43969bb337d2c41b59f7ef672db61fe"
+  },
+  {
+    "node": "10.2.4",
+    "query": 5.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 5.25 [13.5]\n",
+    "status": "passed",
+    "code_sha256": "5e867bd9968d9db57218de3051f20bb88f70dc2a26356a49ad809f13f56b1405"
+  },
+  {
+    "node": "10.2.5",
+    "query": 2.25,
+    "output": "development predictions [4.7783, 7.2559, 11.018, 16.7307]\nmean_absolute_error 0.8088\nfresh input 2.25 [6.8867]\n",
+    "status": "passed",
+    "code_sha256": "1fcbd7c588d0c9da808fdbb9e14b0b88b37b91916003bf532ba2a2b35e250c93"
+  },
+  {
+    "node": "10.2.5",
+    "query": 5.25,
+    "output": "development predictions [4.7783, 7.2559, 11.018, 16.7307]\nmean_absolute_error 0.8088\nfresh input 5.25 [12.8864]\n",
+    "status": "passed",
+    "code_sha256": "0d12bf9bc6e0158fafaec50e64247e4cb13da62b9f35ba254521554046405740"
+  },
+  {
+    "node": "10.2.6",
+    "query": 2.25,
+    "output": "development predictions [7.1662, 11.1825, 17.1741, 26.1126]\nmean_absolute_error 0.0\nfresh input 2.25 [10.5883]\n",
+    "status": "passed",
+    "code_sha256": "356844ee2d8da8291501c51c1045ac6612aaabd369900b19e8b1b3575826c652"
+  },
+  {
+    "node": "10.2.6",
+    "query": 5.25,
+    "output": "development predictions [7.1662, 11.1825, 17.1741, 26.1126]\nmean_absolute_error 0.0\nfresh input 5.25 [20.1153]\n",
+    "status": "passed",
+    "code_sha256": "d05ead4e2b9cf4789b3a5a47a641250becffa46c37e6d263f473311d6609120b"
+  },
+  {
+    "node": "10.3",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "961b8774e55b7253985f8244e017cadf1223f35dd422e15f2742a8cfedfcc203"
+  },
+  {
+    "node": "10.3",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "a10278006fb4e752ca57d396f333bddc9816681df66bd6b6b20aeea0a4d77114"
+  },
+  {
+    "node": "10.3.1",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "4bbfd8c97b46b99639bcd073bc4a82a752c4437680c0e6a9dd884b8838695f71"
+  },
+  {
+    "node": "10.3.1",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "1f5f19b3c26f572bdbfcea6f358a4e01fa3d950f95c54d6fb43d59a201498414"
+  },
+  {
+    "node": "10.3.2",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "cb568909e51583efc61c37341233718444aa95d31a7abbe65406ed1d974cc2b9"
+  },
+  {
+    "node": "10.3.2",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "e127c51033fb4ef599c22a99ea6299ac2964858b33e190daf1e9edcd4398855d"
+  },
+  {
+    "node": "10.4",
+    "query": 2.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 2.25 [8.0]\n",
+    "status": "passed",
+    "code_sha256": "eadf2adc71f228143f74ec0524b912d69f0d104dab44d93564ff9269c1a816ed"
+  },
+  {
+    "node": "10.4",
+    "query": 5.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 5.25 [14.0]\n",
+    "status": "passed",
+    "code_sha256": "ef675fd0ef7a217fdcf45491182f78cf8ab6ff22d740a4eb64747e32529ada81"
+  },
+  {
+    "node": "10.4.1",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "a35351224e8a37b8f22815c98af9a37b0a2a2d8c9511b163a42e670a9737ec52"
+  },
+  {
+    "node": "10.4.1",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "37d8340d78db67ae7797c5dacb9bcb32cc1dda09d5fe2c0f2a3a6f4843c6ff69"
+  },
+  {
+    "node": "10.5",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "844b0d16680980070912d1942cf205014b076b0f1f2b21bc7acb7693faefe062"
+  },
+  {
+    "node": "10.5",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "4714dd0ff1ecf60af26e72b07058af56c7d03781365ce505c38b8837d9f15f71"
+  },
+  {
+    "node": "10.5.1",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "da1284566539d0a017900569328a9adc09e249edf3d419ffc34cc156c29c9c7c"
+  },
+  {
+    "node": "10.5.1",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "3c45d056ce46977fb766d17f4438481d794a8242497ef2aa9f887df73a233251"
+  },
+  {
+    "node": "10.5.2",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "c924a0c15dd95b9f3c857356eb829482178d104046b5608f913013510be77c5e"
+  },
+  {
+    "node": "10.5.2",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "7d6db45fd139529c2572169002d75c1505776f5afd9a6711554d5b0bf14dd349"
+  },
+  {
+    "node": "10.6",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "e1a16a98d8508752f5df52b850dccc7ab9218c4a1259b7cdbc401832ca778dcb"
+  },
+  {
+    "node": "10.6",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "bf8da8e18aff9e52fc1b1794d0ffdc97e92932664d04a91721a7617ebc70cda7"
+  },
+  {
+    "node": "10.7",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "1b518a8b7db7a45da5102a0193504e2d70a12b44147017ef16c79d6cb4fa3e8b"
+  },
+  {
+    "node": "10.7",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "ab6a7ad6e90d7a6c7f5d2f0322ee0a546b482f290f9b9813dfd8c2e1b0660f0c"
+  },
+  {
+    "node": "10.8",
+    "query": 2.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 2.25 [0]\n",
+    "status": "passed",
+    "code_sha256": "a58e08b0aa7ab6d1c8ff4c2c1152cb4e44a78c1ec85f1ae64cf55f5ade246d64"
+  },
+  {
+    "node": "10.8",
+    "query": 5.25,
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 5.25 [1]\n",
+    "status": "passed",
+    "code_sha256": "9e01a83ef824541c15ad0d0a04398014437f6625ab70bf5db25b12bec705b390"
+  },
+  {
+    "node": "10.9",
+    "query": 2.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 2.25 [8.0]\n",
+    "status": "passed",
+    "code_sha256": "0cb839639a7dca60ce814106352aa290fb6ed5a1227f6f583e130193c4a0b05d"
+  },
+  {
+    "node": "10.9",
+    "query": 5.25,
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 5.25 [12.0]\n",
+    "status": "passed",
+    "code_sha256": "32b067859f8fd9a400f48853ce7cc10bcaeb21981a306066d8433451c4ebcfd5"
+  },
+  {
+    "node": "10.2.7",
+    "status": "passed",
+    "task": "0.4*5 == 0.2*10 == 2; retry 0.5*6 == 3"
+  },
+  {
+    "node": "10.8.1",
+    "status": "passed",
+    "task": "distances [1,3] mean 2; retry [2,0] mean 1"
+  }
+]

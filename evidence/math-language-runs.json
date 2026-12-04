@@ -1,0 +1,91 @@
+{
+  "environment": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "records": [
+    {
+      "id": "33.2",
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+      "script": "33-math-bridge/02-algebra-functions-and-graphs/rule.py",
+      "sha256": "fbc4e3d1045c36fc6f2144542761f0598c83af7541109c76919cd67297c8424f",
+      "observed_output": "2\n7\n",
+      "status": "passed"
+    },
+    {
+      "id": "33.2.1",
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+      "script": "33-math-bridge/02-algebra-functions-and-graphs/graph.py",
+      "sha256": "e17294c4105d30599faf31c01715edd59e1625f36c4fcfcf8f11d4cd8ced4edd",
+      "observed_output": "0 3\n1 5\n2 7\n3 9\nTrue\nFalse\n",
+      "status": "passed"
+    },
+    {
+      "id": "33.3",
+      "path": "33-math-bridge/03-notation-and-language/README.md",
+      "script": "33-math-bridge/03-notation-and-language/sum.py",
+      "sha256": "9da4a9eb249b48cbdaa7428b8c61ef80b1db92214cf4c5555e04dac3402303d5",
+      "observed_output": "2\n5\n",
+      "status": "passed"
+    },
+    {
+      "id": "33.3.1",
+      "path": "33-math-bridge/03-notation-and-language/01-expand-symbols.md",
+      "script": "33-math-bridge/03-notation-and-language/expand.py",
+      "sha256": "a11f5c67662769e7ab9c5dc3ec5d32dde623bfe0f538ecc409d7a00c254622f5",
+      "observed_output": "2\n9\n9\n24\n24\n9\n3.0\n2.0\nTrue\n[4]\n",
+      "status": "passed"
+    }
+  ],
+  "quiz_and_retry_calculations": "passed",
+  "domain_rejections": "passed",
+  "review": "author walkthrough; independent review pending",
+  "assessments": [
+    {
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/solutions/33-2.py",
+      "sha256": "c2f3854ad07336c00e49c75dd6275079f1925c73f191b46601e66f6147889663",
+      "observed_output": "2 10\n",
+      "status": "passed"
+    },
+    {
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/practice/33-2.py",
+      "sha256": "7ab9cf7e3a3f4705e02ff6a7fb6568712d1c4a59c212006ed0de798cac5795e6",
+      "observed_output": "3 13\n",
+      "status": "passed"
+    },
+    {
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/solutions/33-2-1.py",
+      "sha256": "674da48cbb572a054bf6621968f213e9e11a621dd5cc50c6c4b630db4488bc89",
+      "observed_output": "0 2 True\n1 5 True\n2 8 False\n3 11 False\n",
+      "status": "passed"
+    },
+    {
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/practice/33-2-1.py",
+      "sha256": "fecd361a614432a6300c3ab78a31aaecaf8eb74fddeb738a9e022d6836281b6b",
+      "observed_output": "0 1 True\n1 3 True\n2 5 True\n3 7 False\n",
+      "status": "passed"
+    },
+    {
+      "path": "33-math-bridge/03-notation-and-language/solutions/33-3.py",
+      "sha256": "201437a04a19518a6d26bd0b84abfeee097ff248d445567cb5124da8438c33ff",
+      "observed_output": "4\n10\n",
+      "status": "passed"
+    },
+    {
+      "path": "33-math-bridge/03-notation-and-language/practice/33-3.py",
+      "sha256": "c394373147b29e54ddfe49d9072e89c5c93872ab02272848584f03ecf0409a0a",
+      "observed_output": "9\n8\n",
+      "status": "passed"
+    },
+    {
+      "path": "33-math-bridge/03-notation-and-language/solutions/33-3-1.py",
+      "sha256": "1a89a3488311db282d4b0424340b3c1fe8018671610977f58414e726af59ea4d",
+      "observed_output": "1 9 15\n[5]\n25 5.0 3.0\n",
+      "status": "passed"
+    },
+    {
+      "path": "33-math-bridge/03-notation-and-language/practice/33-3-1.py",
+      "sha256": "1ab61c41ca4633e1a51d2d92ab774129b7de810b177f08f44a694ec5369af61b",
+      "observed_output": "4 12 48\n[6]\n16 4.0 1.0\n",
+      "status": "passed"
+    }
+  ],
+  "figure_review": "All five figures inspected visually by the author. Verified labels, coordinates, units, scales, non-color marks and unclipped layout."
+}

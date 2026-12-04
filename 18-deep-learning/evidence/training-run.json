@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "torch": "2.6.0+cpu",
+  "device": "cpu",
+  "dtype": "torch.float64",
+  "seed": 7,
+  "epochs": 120,
+  "selected_development_mae": 4.254333374476005e-08,
+  "probes": [
+    [
+      -0.75
+    ],
+    [
+      0.25
+    ],
+    [
+      2.0
+    ]
+  ],
+  "predictions": [
+    [
+      -0.4999999361884109
+    ],
+    [
+      1.4999999787249216
+    ],
+    [
+      4.9999998298232535
+    ]
+  ],
+  "artifact_sha256": "f5f5efdf3039e4712f3630061366f8a3f9c8587eab5e5a3d94bbed7d3b24f462",
+  "source_sha256": "984d57fe4fb457d7cb0ce572a8aadb3b10d785f23135b18adeb8de4f0705c960",
+  "log": [
+    {
+      "epoch": 1,
+      "training_mse": 6.083182312743787,
+      "gradient_norm": 4.362942113122509,
+      "development_mae": 1.162090058157175
+    },
+    {
+      "epoch": 20,
+      "training_mse": 0.01771686236524029,
+      "gradient_norm": 0.2186990988649024,
+      "development_mae": 0.06976252540953043
+    },
+    {
+      "epoch": 60,
+      "training_mse": 1.8437185827602156e-07,
+      "gradient_norm": 0.0007011908534381568,
+      "development_mae": 0.0002278798493911549
+    },
+    {
+      "epoch": 120,
+      "training_mse": 6.4258056413555235e-15,
+      "gradient_norm": 1.309025658057466e-07,
+      "development_mae": 4.254333374476005e-08
+    }
+  ],
+  "checks": [
+    "finite_gradients",
+    "shape_and_dtype",
+    "tiny_batch_fit",
+    "development_checkpoint",
+    "numeric_artifact_digest",
+    "exact_reload_parity",
+    "eval_mode_separate_from_no_grad"
+  ]
+}

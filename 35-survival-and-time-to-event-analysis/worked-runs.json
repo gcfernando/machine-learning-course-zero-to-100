@@ -1,0 +1,129 @@
+[
+  {
+    "id": "35.1",
+    "script": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/examples/35-1.py",
+    "sha256": "2456247c9ce2ce67c25f5cf5fee2636938724eaf1e96771f0bae0dc5e5ecb345",
+    "cases": [
+      {
+        "input": [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "observed": "3 failures among 5"
+      },
+      {
+        "input": [
+          0,
+          0
+        ],
+        "observed": "0 failures among 2"
+      },
+      {
+        "input": [
+          1,
+          1,
+          1
+        ],
+        "observed": "3 failures among 3"
+      }
+    ]
+  },
+  {
+    "id": "35.1.1",
+    "script": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/examples/35-1-1.py",
+    "sha256": "81ac50b4c6815491036d01f7a68acd0d3a15aa0b119f8d556afd41bd9d34c45b",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "2"
+      },
+      {
+        "input": 2,
+        "observed": "1"
+      },
+      {
+        "input": 4,
+        "observed": "2"
+      }
+    ]
+  },
+  {
+    "id": "35.2",
+    "script": "35-survival-and-time-to-event-analysis/02-estimation-and-modeling/examples/35-2.py",
+    "sha256": "19760e0127d344690106a2798b52c8b8a8f79e74cfce473a027d33eeba6cb988",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "0.533"
+      },
+      {
+        "input": 2,
+        "observed": "0.4"
+      },
+      {
+        "input": 4,
+        "observed": "0.6"
+      }
+    ]
+  },
+  {
+    "id": "35.2.1",
+    "script": "35-survival-and-time-to-event-analysis/02-estimation-and-modeling/examples/35-2-1.py",
+    "sha256": "c4485d4271357e28877ba62744b15474ddb4d6b34c5f5b6f79b60ad8a3e2f8c0",
+    "cases": [
+      {
+        "input": 0.693147,
+        "observed": "2.0"
+      },
+      {
+        "input": -0.693147,
+        "observed": "0.5"
+      },
+      {
+        "input": 0,
+        "observed": "1.0"
+      }
+    ]
+  },
+  {
+    "id": "35.3",
+    "script": "35-survival-and-time-to-event-analysis/03-evaluation-under-censoring/examples/35-3.py",
+    "sha256": "2ec5d700b716ff42a8b23608a6badced2d87a181b42eb49f28ef6e21a72589a8",
+    "cases": [
+      {
+        "input": 1,
+        "observed": "concordant"
+      },
+      {
+        "input": 0,
+        "observed": "unknown"
+      },
+      {
+        "input": 1,
+        "observed": "concordant"
+      }
+    ]
+  },
+  {
+    "id": "35.3.1",
+    "script": "35-survival-and-time-to-event-analysis/03-evaluation-under-censoring/examples/35-3-1.py",
+    "sha256": "f546914721895e57302f6366c178c057e01408c0c1f2661b08326b5819397acd",
+    "cases": [
+      {
+        "input": 0.8,
+        "observed": "0.05"
+      },
+      {
+        "input": 0.4,
+        "observed": "0.45"
+      },
+      {
+        "input": 1.0,
+        "observed": "0.0"
+      }
+    ]
+  }
+]

@@ -1,0 +1,305 @@
+{
+  "status": "passed",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "scope": [
+    "1.1",
+    "1.1.1",
+    "1.1.3"
+  ],
+  "fixtures": "synthetic parcel count text files, whole nonnegative counts, no split or fitted model",
+  "sources": "sources.md",
+  "runs": [
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/batch.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "running total 2\nrunning total 6\nrunning total 12\nparcels 12\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/fundamentals.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "P1 2\n12\n[4, 6]\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/language_extensions.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "P2 review\n4\n['P1', 'P2']\n[3, 5, 7]\n2\n[4, 6]\n[3, 5, 7]\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/transform.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "total parcels 12\n",
+      "stderr": "INFO accepted 3 counts\n",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/handle_bad_count.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "review raw count many\nCount must contain digits 0 through 9\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/bad_type.py"
+      ],
+      "status": "passed",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\bad_type.py\", line 2, in <module>\n    print(text + 1)\n          ~~~~~^~~\nTypeError: can only concatenate str (not \"int\") to str\n",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/transform.py",
+        "not-present.txt"
+      ],
+      "status": "passed",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\transform.py\", line 23, in <module>\n    main()\n  File \"C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\transform.py\", line 18, in main\n    counts = read_counts(args.input)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\transform.py\", line 8, in read_counts\n    with open(path, encoding=\"utf-8\") as stream:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'not-present.txt'\n",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/transform.py",
+        "01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\data\\bad-counts.txt"
+      ],
+      "status": "passed",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\transform.py\", line 23, in <module>\n    main()\n  File \"C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\transform.py\", line 18, in main\n    counts = read_counts(args.input)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\transform.py\", line 10, in read_counts\n    counts.append(parse_count(line))\n                  ^^^^^^^^^^^^^^^^^\n  File \"C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\parcel_tools.py\", line 5, in parse_count\n    raise ValueError(\"Count must contain digits 0 through 9\")\nValueError: Count must contain digits 0 through 9\n",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/bad_import.py"
+      ],
+      "status": "passed",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\bad_import.py\", line 1, in <module>\n    from parcel_tool_typo import parse_count\nModuleNotFoundError: No module named 'parcel_tool_typo'\n",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/debug_one.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "> c:\\gehan\\temp\\machine-learning-zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\debug_one.py(3)<module>()\n-> count = int(text)\n(Pdb) '4'\n(Pdb) > c:\\gehan\\temp\\machine-learning-zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\examples\\debug_one.py(4)<module>()\n-> print(count + 1)\n(Pdb) 4\n(Pdb) 5\n",
+      "stderr": "",
+      "stdin": "p text\nn\np count\nc\n"
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/test_parcel_tools.py",
+        "-q"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "..                                                                       [100%]\n2 passed in 0.02s\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/transform.py",
+        "01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\data\\quiz-counts.txt"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "total parcels 15\n",
+      "stderr": "INFO accepted 3 counts\n",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/transform.py",
+        "01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\data\\retry-counts.txt"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "total parcels 11\n",
+      "stderr": "INFO accepted 3 counts\n",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\topic-quiz.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "running total 1\nrunning total 4\nrunning total 9\nparcels 9\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\topic-retry.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "running total 2\nrunning total 5\nrunning total 12\nparcels 12\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\fundamentals-quiz.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "Q7 3\n9\n[3, 5]\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\fundamentals-retry.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "R8 2\n12\n[6, 4]\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\corrected-type.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "5\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\corrected-import.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "4\n",
+      "stderr": "",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\debug-quiz.py"
+      ],
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "> c:\\users\\gehan\\appdata\\local\\temp\\python-lesson-crd_r8a0\\debug-quiz.py(3)<module>()\n-> count = int(text)\n(Pdb) '5'\n(Pdb) > c:\\users\\gehan\\appdata\\local\\temp\\python-lesson-crd_r8a0\\debug-quiz.py(4)<module>()\n-> print(count + 1)\n(Pdb) 5\n(Pdb) 6\n",
+      "stderr": "",
+      "stdin": "p text\nn\np count\nc\n"
+    },
+    {
+      "command": [
+        "python",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\transform.py",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\invalid.txt"
+      ],
+      "status": "passed",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\transform.py\", line 23, in <module>\n    main()\n  File \"C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\transform.py\", line 18, in main\n    counts = read_counts(args.input)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\transform.py\", line 10, in read_counts\n    counts.append(parse_count(line))\n                  ^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\parcel_tools.py\", line 5, in parse_count\n    raise ValueError(\"Count must contain digits 0 through 9\")\nValueError: Count must contain digits 0 through 9\n",
+      "stdin": null
+    },
+    {
+      "command": [
+        "python",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\transform.py",
+        "C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\invalid.txt"
+      ],
+      "status": "passed",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\transform.py\", line 23, in <module>\n    main()\n  File \"C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\transform.py\", line 18, in main\n    counts = read_counts(args.input)\n             ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\transform.py\", line 10, in read_counts\n    counts.append(parse_count(line))\n                  ^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Gehan\\AppData\\Local\\Temp\\python-lesson-crd_r8a0\\parcel_tools.py\", line 5, in parse_count\n    raise ValueError(\"Count must contain digits 0 through 9\")\nValueError: Count must contain digits 0 through 9\n",
+      "stdin": null
+    },
+    {
+      "command": [
+        "fresh-venv-python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/batch.py"
+      ],
+      "status": "passed",
+      "stdout": "running total 2\nrunning total 6\nrunning total 12\nparcels 12\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "fresh-venv-python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/fundamentals.py"
+      ],
+      "status": "passed",
+      "stdout": "P1 2\n12\n[4, 6]\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "fresh-venv-python",
+        "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/transform.py"
+      ],
+      "status": "passed",
+      "stdout": "total parcels 12\n",
+      "stderr": "INFO accepted 3 counts\n"
+    }
+  ],
+  "quiz_checks": "running totals, changed function/filter inputs, class and iterator transfer, malformed text, negative count, debugger changed input, pytest and recovery",
+  "sha256": {
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/bad_import.py": "77c0359a8eec8db6530d7d4fb021de89a0fcf6d4f2f88c6377d0eab3056a585c",
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/bad_type.py": "3e6c09959013d9b00b66f81ae223bfd4d30790723ad372912fc7005684279876",
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/batch.py": "ad84fdb26dc864d62b91eb592dacb014e4b43a3f3002b23e6d0cf5248a62d9d8",
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/debug_one.py": "1e62e1e837bdf46a6454baa526ac5fb51686fe42b2701b9fb5624162c1bf7496",
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/fundamentals.py": "7c8562dac6c1407552a823873ea6e61e834e142b539aab32381df38576e4abfc",
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/handle_bad_count.py": "5ebb55e57dadad8303c54b26fc255653445750c2caf6e169919931d60bf9ddf0",
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/language_extensions.py": "3f3197348f068d079e8b2f166ee280983a5b0967f2000d4657010e5be00e1a5a",
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/parcel_tools.py": "5162cdcb60ad934e6fb857ef6c419692c1260766164c802a4ed91496924f1adc",
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/test_parcel_tools.py": "646914ae7e12f6453b2af6c49ba2f7eba02f012149dda3380db4b08ed1e8bfc6",
+    "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/transform.py": "673e3ad024dbf95b93ddd2c98f0f76c0c615ccec77fe2ec3c929888e585fd3db"
+  }
+}

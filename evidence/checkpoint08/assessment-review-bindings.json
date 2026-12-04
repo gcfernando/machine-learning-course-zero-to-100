@@ -1,0 +1,27 @@
+{
+  "status": "renewed after preservation verification",
+  "baseline_archive_sha256": "150a46404a1e453b65abeb0f48290afa0e3fc3484842c96cf3b7edf1d43b39ba",
+  "protected_document_proof": "evidence/checkpoint08/markdown-lines.json",
+  "guard_code_sha256": {
+    "tools/check_pilot_exercises.py": "61b3a4bd83a1c49fc214d88fdd0bbd8ac442151483c47a8cf293ff1b15e5c355",
+    "tools/check_ch03_ch07_exercises.py": "947ea938bba76eaec2f995c2e656e3b31e86ab1cfff3ce773c79b2dc2e19e424",
+    "tools/check_lessons.py": "d891890d8fae5854f0db782eab853105fc6ce6d200f52b4f8ec3653f753f5b02",
+    "tools/check_worked_cases.py": "1047c6b58b4ae4db0d5fa640e9391ac10963abe1f619033d48eb7b4f8be194b3",
+    "tools/check_structure.py": "d90e7a07d3166666d8c34fffc230e3ab1a370d57082c1eab34cfe1dccbdd2428"
+  },
+  "renewed_reviews": {
+    "evidence/exercise-cross-review/pilot-reviewed.json": {
+      "baseline_review_sha256": "5776a711cd44d2ac2d69fe3b542ed1b3073e91905e454ca3064a0bc2abfc8ee9",
+      "renewed_sha256": "5776a711cd44d2ac2d69fe3b542ed1b3073e91905e454ca3064a0bc2abfc8ee9",
+      "units": 36,
+      "text_bindings": 96
+    },
+    "evidence/exercise-cross-review/ch03-ch07.json": {
+      "baseline_review_sha256": "441ecc366d3589063aae1b80592b5f026da263f890c02a971f76bb777915bfc8",
+      "renewed_sha256": "441ecc366d3589063aae1b80592b5f026da263f890c02a971f76bb777915bfc8",
+      "units": 42,
+      "file_bindings": 126
+    }
+  },
+  "limits": "This renews exact assessment bindings after declared presentation and navigation additions; original solutions, executable cases and unchanged guard logic retain their prior scope."
+}

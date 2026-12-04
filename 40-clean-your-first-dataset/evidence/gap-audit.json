@@ -1,0 +1,144 @@
+{
+  "status": "passed",
+  "review_kind": "author execution and content audit",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "scope_ids": [
+    "40",
+    "40.1",
+    "40.1.1",
+    "40.2",
+    "40.2.1",
+    "40.2.2",
+    "40.3",
+    "40.3.1",
+    "40.3.2",
+    "40.3.3",
+    "40.4",
+    "40.4.1"
+  ],
+  "local_links": 119,
+  "runs": [
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.1.1.py"
+      ],
+      "output": "A003 ''\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.1.py"
+      ],
+      "output": "7\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.2.1.py"
+      ],
+      "output": "standard\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.2.2.py"
+      ],
+      "output": "[2, 4, 4, 40]\n4.0\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.2.py"
+      ],
+      "output": "7\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.3.1.py"
+      ],
+      "output": "4\nTrue\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.3.2.py"
+      ],
+      "output": "5 ['duplicate', 'invalid_count']\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.3.3.py"
+      ],
+      "output": "00123 1,25 NA\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.3.py"
+      ],
+      "output": "[100, 4]\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.4.1.py"
+      ],
+      "output": "True 4\n",
+      "status": "passed"
+    },
+    {
+      "command": [
+        "python",
+        "examples/cleaning/40.4.py"
+      ],
+      "output": "4\n",
+      "status": "passed"
+    }
+  ],
+  "extended_checks_stdout": "PASS exact rows, duplicates, conflicts, frozen fit, repeats, stock transfer/retry, declared importer and import retry\nPASS stock later retry and four CLI runs including fault recovery\n",
+  "static_docs_sha256": {
+    "docs\\cleaning-datasets.md": "583c3f65d4e9f958bd4c7248ff84aceb70ef59dd79fd1bb58cc7a04bbe114feb",
+    "evidence\\cleaning-review.md": "27b2714633e6b5d4f2e88a0a8fc927d298595b0dd9a42a0fd8d4bab2682fca62"
+  },
+  "static_docs_preserved": true,
+  "boundary_fixture": "data/cleaning/stock-boundaries.csv",
+  "boundary_expected": {
+    "accepted": [
+      "X1",
+      "X2",
+      "X6",
+      "X7"
+    ],
+    "quantities": [
+      99,
+      99,
+      0,
+      5
+    ],
+    "quarantined": [
+      "X3",
+      "X4",
+      "X5"
+    ],
+    "replacement": 5
+  },
+  "boundary_cli": "raw=7 accepted=4 audit=3 replacement=5",
+  "saved_contract_bytes_unchanged": true,
+  "limits": [
+    "No new human beginner test",
+    "No general deployment-quality claim",
+    "Full PDF accessibility remains separate"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "checks": [
+    {
+      "node": "20.1",
+      "purpose": "worked",
+      "source_sha256": "c74e6c25309cd59ca9556d4709ceea97a8154ace0a90890c4136def0edcf238c",
+      "output": "caf\\xe9 parcel 12!\n['caf\\\\xe9', 'parcel', '12']\n16 15",
+      "status": "passed"
+    },
+    {
+      "node": "20.1",
+      "purpose": "quiz",
+      "source_sha256": "02051f8da891511de2c45d6073676aa9c86ca588c9d3b215b3e209379279aee8",
+      "output": "not late, parcel 2.\n['not', 'late', 'parcel', '2']\n19 19",
+      "status": "passed"
+    },
+    {
+      "node": "20.1",
+      "purpose": "retry",
+      "source_sha256": "c04b600fbe80708e3debcc36d26d1a4c02ffaf5c99872a2b6487aee6649f3817",
+      "output": "cafe parcel 3?\n['cafe', 'parcel', '3']\n14 14",
+      "status": "passed"
+    },
+    {
+      "node": "20.2",
+      "purpose": "worked",
+      "source_sha256": "ce830940bc05f23ab6853a1a6207f70ac8da2f86340fecfeaa345bb335af4b26",
+      "output": "['blue', 'parcel', 'red']\n[[0, 1, 1]]\n[[0.0, 0.5797, 0.8148]]",
+      "status": "passed"
+    },
+    {
+      "node": "20.2",
+      "purpose": "quiz",
+      "source_sha256": "aac6ef90c97c6e4887d54ca87ab389d0fb41db68c81681d6c75d2f1d55e6b5c8",
+      "output": "['blue', 'parcel', 'red']\n[[0, 1, 0]]\n[[0.0, 1.0, 0.0]]",
+      "status": "passed"
+    },
+    {
+      "node": "20.2",
+      "purpose": "retry",
+      "source_sha256": "80c52a95fe9a4c6d7be60bb425f242f1d555fc28dff88fe47ac66d9342485a8a",
+      "output": "['blue', 'parcel', 'red']\n[[1, 1, 1]]\n[[0.6317, 0.4494, 0.6317]]",
+      "status": "passed"
+    },
+    {
+      "node": "20.3",
+      "purpose": "worked",
+      "source_sha256": "88a9a9ad3283f901611a97e246936f6e72573da49c8b84688a596f9a496813d9",
+      "output": "MultinomialNB 1\nLogisticRegression 1\nLinearSVC 1",
+      "status": "passed"
+    },
+    {
+      "node": "20.3",
+      "purpose": "quiz",
+      "source_sha256": "b7f857b4126c663bbeec95fcdaf2b675bed0d37f5e659400fea89f951535d8d0",
+      "output": "MultinomialNB 0\nLogisticRegression 0\nLinearSVC 0",
+      "status": "passed"
+    },
+    {
+      "node": "20.3",
+      "purpose": "retry",
+      "source_sha256": "870ed2e38df75b11685c1f150768f60ff1a464d64e3129fa34db2315b1834438",
+      "output": "MultinomialNB 1\nLogisticRegression 1\nLinearSVC 1",
+      "status": "passed"
+    },
+    {
+      "node": "20.4",
+      "purpose": "worked",
+      "source_sha256": "383270a5f14a0167044cc86f320bbc278ac75ecaeba70d88f729b804a20b3726",
+      "output": "[0.1978, 0.4011, 0.4011]\n[0.3302, 0.6698, 0.0]\n[0.3302, 0.6698]",
+      "status": "passed"
+    },
+    {
+      "node": "20.4",
+      "purpose": "quiz",
+      "source_sha256": "321ac0dbc946d667c62580f328ec78544387041d7c11d518a3393d2a751212ea",
+      "output": "[0.4011, 0.1978, 0.4011]\n[1.0, 0.0, 0.0]\n[1.0, 0.0]",
+      "status": "passed"
+    },
+    {
+      "node": "20.4",
+      "purpose": "retry",
+      "source_sha256": "b19e9ce207c232ecf946c6fda8654dc171039ede7c5ba5f4d6815e14f69ff301",
+      "output": "[0.2483, 0.2483, 0.5035]\n[0.2483, 0.2483, 0.5035]\n[0.7517, 0.7517]",
+      "status": "passed"
+    },
+    {
+      "node": "20.5",
+      "purpose": "worked",
+      "source_sha256": "614809ece84945a2f925981317c311614f527ae4398600301b328708b7cb2ba5",
+      "output": "[(0, 8, 'PER'), (13, 17, 'ORG')]\n['Ada Lane', 'Acme']",
+      "status": "passed"
+    },
+    {
+      "node": "20.5",
+      "purpose": "quiz",
+      "source_sha256": "e7b782a740297c43454066d7e8ba116ff14aea52428600ff79a62231a540b420",
+      "output": "[(0, 9, 'PER'), (14, 18, 'ORG')]\n['Noah Reed', 'Beta']",
+      "status": "passed"
+    },
+    {
+      "node": "20.5",
+      "purpose": "retry",
+      "source_sha256": "57e6c99df911e2de73c06b51d8e0050216a243476bb2850723dcb5eb1ae9c287",
+      "output": "[]",
+      "status": "passed"
+    },
+    {
+      "node": "20.6",
+      "purpose": "worked",
+      "source_sha256": "0b5cbf8e20b6413082ab4850ed9fc104cb8f5033c1179e9e9ee4813ead63de9d",
+      "output": "0 1 1\n0.0 0.0 0.0\n0.75",
+      "status": "passed"
+    },
+    {
+      "node": "20.6",
+      "purpose": "quiz",
+      "source_sha256": "0bb45ff40add728a6022e390be83c8d99ad5e60c061358e91e8af618695c64a2",
+      "output": "1 0 0\n1.0 1.0 1.0\n1.0",
+      "status": "passed"
+    },
+    {
+      "node": "20.6",
+      "purpose": "retry",
+      "source_sha256": "c675799c9906095a09b40286f01459bc3d88cdb7e49d2b9a715dcb0c563927c9",
+      "output": "0 1 1\n0.0 0.0 0.0\n0.5",
+      "status": "passed"
+    },
+    {
+      "node": "20.6.1",
+      "purpose": "worked",
+      "source_sha256": "bfc1bd7d37f7e95e7b2a3012776c8ad2829fd00b57a9c4390a1a839b65412dc5",
+      "output": "en 1 2\nsv 1 2\nshort 2 2\n0 8",
+      "status": "passed"
+    },
+    {
+      "node": "20.6.1",
+      "purpose": "quiz",
+      "source_sha256": "63b7f5a23cf9169f6e9e107ee10e534ff5cdef85112f800db6b354269307c0cf",
+      "output": "en 1 2\nsv 1 2\nshort 2 3\n0 8",
+      "status": "passed"
+    },
+    {
+      "node": "20.6.1",
+      "purpose": "retry",
+      "source_sha256": "c4dcda79590a5f8c59de91fd051941e2c494f7220517e635c498927c618a7c59",
+      "output": "en 1 2\nsv 1 2\nshort 1 1\n0 8",
+      "status": "passed"
+    },
+    {
+      "node": "20.7",
+      "purpose": "worked",
+      "source_sha256": "a4d03c30e8edafe994e4ec8718ca5f4a263b419321762cdf5ebffcc6622a2082",
+      "output": "1600 0.1\n440.0 8000.0",
+      "status": "passed"
+    },
+    {
+      "node": "20.7",
+      "purpose": "quiz",
+      "source_sha256": "fb099233e6802d1a2a1425e4e93ca4390421d9a1eb7fdb5369b9cceb8fcb167e",
+      "output": "1600 0.1\n880.0 8000.0",
+      "status": "passed"
+    },
+    {
+      "node": "20.7",
+      "purpose": "retry",
+      "source_sha256": "354c1217e883955def7700563ffe1382f3a39cbf5d886efab7539c6983d02c82",
+      "output": "1600 0.1\n220.0 8000.0",
+      "status": "passed"
+    },
+    {
+      "node": "20.8",
+      "purpose": "worked",
+      "source_sha256": "21f455897adab1d8284df025167e6bf80d3ffa5afb2f8d57021d69c30f175dd8",
+      "output": "scikit-learn 1.6.1\navailable True",
+      "status": "passed"
+    },
+    {
+      "node": "20.8",
+      "purpose": "quiz",
+      "source_sha256": "1d9a6ae77893506e0d6898125f2578c36eb726db6c1526e50881d47d968ac2c0",
+      "output": "numpy 2.2.3\navailable True",
+      "status": "passed"
+    },
+    {
+      "node": "20.8",
+      "purpose": "retry",
+      "source_sha256": "1f69f148476ed7a60e5c59c4a5a099d8879c411a32b3861cf2a604f491c16254",
+      "output": "course-example-package-does-not-exist None\navailable False",
+      "status": "passed"
+    }
+  ],
+  "local_links": 187,
+  "scope_ids": [
+    "20.1",
+    "20.2",
+    "20.3",
+    "20.4",
+    "20.5",
+    "20.6",
+    "20.6.1",
+    "20.7",
+    "20.8"
+  ]
+}

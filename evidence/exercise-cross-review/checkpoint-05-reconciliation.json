@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "date": "2026-12-03",
+  "reviewer": "visualaudit agent",
+  "baseline": "Machine-Learning-Zero-to-100-checkpoint-04.zip",
+  "pilot_ids": 36,
+  "reviewed_text_bindings": 96,
+  "unchanged_text_bindings": 95,
+  "reconciled_text_binding": "32.2.1 lesson only",
+  "bound_script_hashes_checked": 34,
+  "prompt_solution_retry_changes": 0,
+  "rationale": "Only out-of-scope macOS removal, tested Python3.12/setup evidence link and navigation punctuation changed. The actual quiz/hint, solution, retry and first Python block were compared to checkpoint04 and remain identical. No validator condition was removed or relaxed.",
+  "pilot_replay": {
+    "command": "python tools/check_pilot_exercises.py",
+    "result": "PASS36 pilot units with original examples, independent changed-input fixtures, temporary venv CLI error/recovery and cleaning cases",
+    "evidence": "evidence/exercise-cross-review/pilot-units.json"
+  },
+  "proof_33_5_1": {
+    "pilot_id": false,
+    "baseline_difference": "Only figure alternative changed; program and practical quiz/solution/retry unchanged.",
+    "chapter_replay": "All12 Chapter33 inline cases matched output.",
+    "changed_input_checks": [
+      {
+        "n": 7,
+        "sum": 28
+      },
+      {
+        "n": 8,
+        "sum": 36
+      }
+    ],
+    "duplicate_column_predictions": [
+      3,
+      6
+    ],
+    "image_sha256": "04963e409d2a2fd70cae9cca8d5c8418719241b9b777f87a0fb3afcebf226ab2"
+  },
+  "justified_fingerprint_changes": [
+    {
+      "path": "evidence/exercise-cross-review/pilot-reviewed.json",
+      "previous_sha256": "e783255a391d4a5ce7e43914bf4874b63bd575b5286605b2eaabc7b228b3ff6d",
+      "new_sha256": "e783255a391d4a5ce7e43914bf4874b63bd575b5286605b2eaabc7b228b3ff6d"
+    },
+    {
+      "path": "evidence/exercise-cross-review/pilot-units.json",
+      "previous_sha256": "7470bf09b58a5957e1c18e883777f20953609342b99b7538c7eff1d030dd6f8a",
+      "new_sha256": "7470bf09b58a5957e1c18e883777f20953609342b99b7538c7eff1d030dd6f8a"
+    }
+  ]
+}

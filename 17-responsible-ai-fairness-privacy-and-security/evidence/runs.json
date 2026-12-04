@@ -1,0 +1,132 @@
+[
+  {
+    "id": "17.1",
+    "path": "17-responsible-ai-fairness-privacy-and-security/01-governance/examples/17.1.py",
+    "sha256": "9092ac47dc8a2c6712d7ef498573568bf64e7796c735dd5fa92f42864922f1e3",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/01-governance/examples/17.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "True\noperations open",
+    "stderr": ""
+  },
+  {
+    "id": "17.2",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.py",
+    "sha256": "81182c145828d92603b9f907a857b8c453017563428cc8aedef96ae6564cc071",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "A 0.75\nB 0.25\nselection gap 0.5",
+    "stderr": ""
+  },
+  {
+    "id": "17.2.1",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.1.py",
+    "sha256": "5a451137ae12b5aa31f2172ac02eb0713d997600be4cb2688b8132db7ca24423",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "A 0.9 0.8\nB 0.1 0.2",
+    "stderr": ""
+  },
+  {
+    "id": "17.2.2",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.2.py",
+    "sha256": "43ca0ea6323eea30c05c80c97074bdb83d588af731beec5ed68595b6ce0d7e10",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "A TPR 0.75 FPR 0.25 PPV 0.75\nB TPR 0.25 FPR 0.25 PPV 0.5",
+    "stderr": ""
+  },
+  {
+    "id": "17.2.3",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.3.py",
+    "sha256": "3052886748a4d315976a8a12a9ac21912cba8004778c76b3afbbb0787949e9fc",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.5 [0, 0, 1, 1] 2\n0.4 [0, 1, 1, 1] 3",
+    "stderr": ""
+  },
+  {
+    "id": "17.2.4",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.4.py",
+    "sha256": "be883384d15de76499e52314caaedebb66b25a3a3faad721c76a238c6650f358",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "A/north 0 1 0.0\nA/south 3 9 0.333333\nB/north 1 2 0.5\nB/south 2 8 0.25",
+    "stderr": ""
+  },
+  {
+    "id": "17.2.5",
+    "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.5.py",
+    "sha256": "55c956fa371d1e603f21d8cb6d892fb3ac44f455d0494f2b2c5993acbf09315f",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/02-fairness/examples/17.2.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "coverage 3 / 20\navailable True",
+    "stderr": ""
+  },
+  {
+    "id": "17.3",
+    "path": "17-responsible-ai-fairness-privacy-and-security/03-privacy/examples/17.3.py",
+    "sha256": "8b8d88af13db6815f3c27021eb71e4c4cf99d2a2153892d90ab076913f6f23d0",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/03-privacy/examples/17.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "3.0 1.098612\ntwo independent releases basic bound 2.197225",
+    "stderr": ""
+  },
+  {
+    "id": "17.4",
+    "path": "17-responsible-ai-fairness-privacy-and-security/04-security/examples/17.4.py",
+    "sha256": "ee4ab7baa99408dfce28a05007c054476b3bd3829657b0f68f630bc4fe01ab57",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/04-security/examples/17.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "read_public_record True\nsend_private_record False",
+    "stderr": ""
+  },
+  {
+    "id": "17.5",
+    "path": "17-responsible-ai-fairness-privacy-and-security/05-safety/examples/17.5.py",
+    "sha256": "7fb3a90b0112fa8b317aaec829157c6308b0ec1b1464a086862c725114614112",
+    "command": [
+      "python",
+      "17-responsible-ai-fairness-privacy-and-security/05-safety/examples/17.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "automated 2 of 4\n0.2 0.08000000000000002",
+    "stderr": ""
+  }
+]

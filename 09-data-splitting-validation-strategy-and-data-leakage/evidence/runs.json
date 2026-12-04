@@ -1,0 +1,210 @@
+[
+  {
+    "id": "9.1",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/examples/9.1.py",
+    "sha256": "2002a6ef1aeefaa3aaef222c6c21d69042b0d12445c99609ba5d83d52e04d38f",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/examples/9.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "train 6\ndevelopment 2\ntest 2",
+    "stderr": ""
+  },
+  {
+    "id": "9.2",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/examples/9.2.py",
+    "sha256": "4000340b5dc96ac3b7ef954170c803890324dda62a471c930e629ac93b061ade",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/examples/9.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[0, 1, 2, 3, 4, 6, 7, 9] [5, 8]",
+    "stderr": ""
+  },
+  {
+    "id": "9.2.1",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/examples/9.2.1.py",
+    "sha256": "bde3e2a57ce2331f2c8946c1b45b51c080398f4f1751261ee1c1e560291e79a5",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/examples/9.2.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[60, 20, 20]\none final error changes rate by 5.0 percentage points",
+    "stderr": ""
+  },
+  {
+    "id": "9.2.2",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/examples/9.2.2.py",
+    "sha256": "6675b190d42f30e352950709922b10c06f0c8f96fc884693127ff25da4752082",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/examples/9.2.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "Counter({0: 4, 1: 2})\nCounter({0: 4, 1: 2})",
+    "stderr": ""
+  },
+  {
+    "id": "9.3",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.py",
+    "sha256": "7bd4dbe2eb82c879c7a03306404cb4903f1350996caf72829b123d9627e6aad6",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[2, 3, 4, 5] [0, 1]\n[0, 1, 4, 5] [2, 3]\n[0, 1, 2, 3] [4, 5]",
+    "stderr": ""
+  },
+  {
+    "id": "9.3.1",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.1.py",
+    "sha256": "8c2d040d02f28446f7121910a39dc9e4498b46015c241a8ecdf5dae5fb659740",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "8 Counter({0: 2, 1: 2})\n8 Counter({0: 2, 1: 2})\n8 Counter({0: 2, 1: 2})",
+    "stderr": ""
+  },
+  {
+    "id": "9.3.2",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.2.py",
+    "sha256": "99e18ed66259ee1f980eef905f8ae8ce6f68c45ec5257d0a32e52be0f08f8a47",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "groups 4 2\ngroups 4 2\ngroups 4 2\ntime [0] [2, 3]\ntime [0, 1, 2] [4, 5]",
+    "stderr": ""
+  },
+  {
+    "id": "9.3.3",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.3.py",
+    "sha256": "fa30d39e8310ba64301ac63c7a62795b890c7eba82e3c8bfb6eeb606871ca6e8",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "outer [0, 1, 2, 3]\ninner [6, 7] [4, 5]\ninner [4, 5] [6, 7]\nouter [4, 5, 6, 7]\ninner [2, 3] [0, 1]\ninner [0, 1] [2, 3]",
+    "stderr": ""
+  },
+  {
+    "id": "9.3.4",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.4.py",
+    "sha256": "8d9961b4d9177805aa1298db61cf8bfeaefda4a8b35cfdc94a0b2812a307b7aa",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "random shared ['A', 'B', 'C']\nmature train days [1, 2]\nfuture days [5, 6]",
+    "stderr": ""
+  },
+  {
+    "id": "9.3.5",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.5.py",
+    "sha256": "a06434726c12dafc62a98d03ac8b38c4cb1fffade0ce9396b0af512b18fb5a7d",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "existing [('A', 2)]\nnew [('C', 2)]",
+    "stderr": ""
+  },
+  {
+    "id": "9.3.6",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.6.py",
+    "sha256": "9784defd3dbdb69acdba3048402d9b5225b51e8fedaaa46b0cec3256137796bd",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/examples/9.3.6.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "sample 4 / 10 = 0.4\ngroup counts [5, 5] weighted denominator 1.0\npopulation 0.24",
+    "stderr": ""
+  },
+  {
+    "id": "9.4",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/examples/9.4.py",
+    "sha256": "38008cd09b080b942142feed997466e3f7f9725ff905349ad782a91b30da56d6",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/examples/9.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "INVALID demonstration correct 4 of 4",
+    "stderr": ""
+  },
+  {
+    "id": "9.4.1",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/examples/9.4.1.py",
+    "sha256": "bc407c1b07558d0170ac070352eaec1f769a1cc06c5aaaeb1366edc30ba401d7",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/examples/9.4.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "shared identities 2 of 2\nnew identities 1 of 2",
+    "stderr": ""
+  },
+  {
+    "id": "9.4.2",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/examples/9.4.2.py",
+    "sha256": "75567a39fa7c7934f7b2ffb034a129464593c1c2e44c180e79884873d59e6ee5",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/examples/9.4.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "training median [3.0]\n[100.0, 3.0]\nINVALID all-data median [4.0]",
+    "stderr": ""
+  },
+  {
+    "id": "9.4.3",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/examples/9.4.3.py",
+    "sha256": "5a5706a419b12982b79ccec45fce02d1d32e57cd42af83096cc62a5b8622d0f1",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/examples/9.4.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "train 96 0 95\ncalibration 96 96 191\npolicy 96 192 287\nfinal 96 288 383",
+    "stderr": ""
+  },
+  {
+    "id": "9.5",
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/05-distribution/examples/9.5.py",
+    "sha256": "3f4f782738bc0723d0b2f9bb0f320f29b58fdb30ac1399cf993d23e0a83844a0",
+    "command": [
+      "python",
+      "09-data-splitting-validation-strategy-and-data-leakage/05-distribution/examples/9.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "means 2.5 6.5\noutside training range 4 of 4",
+    "stderr": ""
+  }
+]

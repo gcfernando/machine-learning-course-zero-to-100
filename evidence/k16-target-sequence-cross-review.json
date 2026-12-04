@@ -1,0 +1,11 @@
+{
+  "reviewer": "independent scope review agent",
+  "source": "10-supervised-learning/labs/target-and-sequence.py",
+  "sha256": "9f28c1872df02f3c5908762b8d302722bb3b57d5f59fb7bdc676ae54f15cd5b1",
+  "script_exit_code": 0,
+  "stdout": "scale 1.0 mean [4. 8.] upper [ 6. 12.] Gamma deviance 0.2281 pinball loss 1.1\nscale 1.5 mean [ 6. 12.] upper [ 9. 18.] Gamma deviance 0.2281 pinball loss 1.65\nswitch cost 0 path (0, 1, 0) score 11\nswitch cost 2 path (0, 0, 0) score 8\n",
+  "extra_decoder_cases": 50,
+  "method": "3-state decoder checked against exhaustive enumeration on lengths one through five with fixed seed 42",
+  "verdict": "passed",
+  "content_review": "Gamma positive-domain mean, pinball loss and individual versus sum quantile distinction, frozen held-out outcomes and sequence dynamic-programming arithmetic checked"
+}

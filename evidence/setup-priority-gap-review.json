@@ -1,0 +1,17 @@
+{
+  "reviewer": "tooling agent, author self-review of added labs and separate setup review",
+  "visual_review": {
+    "count-diagnostics.png": "Opened actual exported PNG; axes events/day, observed circles, three independent line styles, raw residual=observed-predicted and zero line verified.",
+    "measured-curves.png": "Opened actual exported PNG; left development error varies training count; right partition errors vary degree at40rows; marker/linestyle/axis labels verified."
+  },
+  "files": {
+    "tools/check_setup.py": "7b9bde88be5c0d897dfaf5cac2836502c4c072fba19d537758909e70b22a135a",
+    "check_cleaning.py": "05e2a68e0676efda9b05ff4bdf259355114f64aea135c243ed85fd1060a048a0",
+    "10-supervised-learning/labs/count-diagnostics.py": "4844ed8e64b0e896c3d4772520452cc9044ae7f82863613d2dc96e39d2563dc9",
+    "10-supervised-learning/labs/count-diagnostics.json": "ff0a3099138a39a9cbe3d0844aecc50293b9259f5f3302a9509f036723d261ba",
+    "10-supervised-learning/labs/count-diagnostics.png": "5c816090e6db2bfd54ea0af508004d989d882c6d61814949331ccf91d0f997c2",
+    "14-model-training-and-optimization/labs/measured-curves.py": "0270ce4fa06e5fa994a05d837721c28dd857dbf0585eaa8e37bbd43fec2c1fbe",
+    "14-model-training-and-optimization/labs/measured-curves.json": "bbee2c160fe37e06231db45a7b28a22af27df6319ca72369845d31a4afbd1378",
+    "14-model-training-and-optimization/labs/measured-curves.png": "68758c35eefd6685f4bc3af15316ac08c22f6d1eac5d2d42be2fb46eaaa9f578"
+  }
+}

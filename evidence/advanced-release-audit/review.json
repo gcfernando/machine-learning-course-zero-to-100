@@ -1,0 +1,229 @@
+{
+  "inventory": [
+    {
+      "chapter": 15,
+      "path": "15-model-evaluation-selection-and-comparison",
+      "marked_nodes": 22,
+      "worked_script_files": 21,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 16,
+      "path": "16-interpretability-and-explainable-ai-xai",
+      "marked_nodes": 8,
+      "worked_script_files": 7,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 17,
+      "path": "17-responsible-ai-fairness-privacy-and-security",
+      "marked_nodes": 11,
+      "worked_script_files": 10,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 18,
+      "path": "18-deep-learning",
+      "marked_nodes": 24,
+      "worked_script_files": 23,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 19,
+      "path": "19-time-series-analysis-and-forecasting",
+      "marked_nodes": 10,
+      "worked_script_files": 9,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 20,
+      "path": "20-natural-language-processing-nlp",
+      "marked_nodes": 10,
+      "worked_script_files": 9,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 21,
+      "path": "21-computer-vision-cv",
+      "marked_nodes": 14,
+      "worked_script_files": 13,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 22,
+      "path": "22-recommender-systems",
+      "marked_nodes": 9,
+      "worked_script_files": 8,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 23,
+      "path": "23-generative-ai-and-foundation-models",
+      "marked_nodes": 19,
+      "worked_script_files": 18,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 24,
+      "path": "24-reinforcement-learning",
+      "marked_nodes": 13,
+      "worked_script_files": 12,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 25,
+      "path": "25-machine-learning-system-design",
+      "marked_nodes": 7,
+      "worked_script_files": 6,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 26,
+      "path": "26-mlops-and-machine-learning-engineering",
+      "marked_nodes": 11,
+      "worked_script_files": 10,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 27,
+      "path": "27-model-deployment-and-serving",
+      "marked_nodes": 10,
+      "worked_script_files": 9,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 28,
+      "path": "28-monitoring-and-maintenance",
+      "marked_nodes": 12,
+      "worked_script_files": 11,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 29,
+      "path": "29-distributed-and-scalable-machine-learning",
+      "marked_nodes": 9,
+      "worked_script_files": 8,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 30,
+      "path": "30-practice-datasets",
+      "marked_nodes": 22,
+      "worked_script_files": 21,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 31,
+      "path": "31-practical-projects-and-real-world-applications",
+      "marked_nodes": 7,
+      "worked_script_files": 6,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 32,
+      "path": "32-getting-started-from-zero",
+      "marked_nodes": 10,
+      "worked_script_files": 0,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 33,
+      "path": "33-math-bridge",
+      "marked_nodes": 13,
+      "worked_script_files": 4,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 34,
+      "path": "34-probabilistic-ml-and-uncertainty",
+      "marked_nodes": 13,
+      "worked_script_files": 12,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 35,
+      "path": "35-survival-and-time-to-event-analysis",
+      "marked_nodes": 7,
+      "worked_script_files": 6,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 36,
+      "path": "36-search-and-information-retrieval",
+      "marked_nodes": 7,
+      "worked_script_files": 6,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 37,
+      "path": "37-audio-and-speech-ml",
+      "marked_nodes": 5,
+      "worked_script_files": 4,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 38,
+      "path": "38-research-and-experimental-practice",
+      "marked_nodes": 9,
+      "worked_script_files": 8,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 39,
+      "path": "39-mastery-assessments-and-capstones",
+      "marked_nodes": 10,
+      "worked_script_files": 9,
+      "missing_local_files": []
+    },
+    {
+      "chapter": 40,
+      "path": "40-clean-your-first-dataset",
+      "marked_nodes": 12,
+      "worked_script_files": 0,
+      "missing_local_files": []
+    }
+  ],
+  "independent_cases": [
+    {
+      "case": "independent two-feature Shapley calculation",
+      "output": "0 6.0 3.0 9",
+      "status": "passed"
+    },
+    {
+      "case": "integrated-gradient completeness at changed input",
+      "output": "[6.0, 3.0]\n9.0 9.0",
+      "status": "passed"
+    },
+    {
+      "case": "exact entity boundary andtype (0, 8, 'PER')",
+      "output": "1 0 0\n1.0 1.0 1.0\n1.0",
+      "status": "passed"
+    },
+    {
+      "case": "exact entity boundary andtype (0, 8, 'ORG')",
+      "output": "0 1 1\n0.0 0.0 0.0\n0.5",
+      "status": "passed"
+    },
+    {
+      "case": "causal attention atfirsttoken",
+      "output": "[0.4011, 0.1978, 0.4011]\n[1.0, 0.0, 0.0]\n[1.0, 0.0]",
+      "status": "passed"
+    },
+    {
+      "script": "19-time-series-analysis-and-forecasting/backtest.py",
+      "output": "naive MAE at horizons 1 and 2 7.571 1.286\nseasonal MAE at horizons 1 and 2 0.857 1.286\nrecursive MAE at horizons 1 and 2 4.071 2.107\nintermittent MAE at horizons 1 and 2 3.905 3.81\n",
+      "status": "passed"
+    },
+    {
+      "script": "24-reinforcement-learning/cart.py",
+      "output": "random episodes 200 mean return 0.685 delivered 18 truncated 0\ngreedy episodes 200 mean return 5.285 delivered 200 truncated 0\n",
+      "status": "passed"
+    },
+    {
+      "script": "36-search-and-information-retrieval/retrieve.py",
+      "output": "filter postings ['A', 'C']\nfilter lexical ['A', 'C'] recall, reciprocal rank, NDCG (0.5, 1.0, 0.613)\nfilter exact dense ['A', 'B'] recall, reciprocal rank, NDCG (1.0, 1.0, 1.0)\nfilter hybrid ['A', 'B'] recall, reciprocal rank, NDCG (1.0, 1.0, 1.0)\nfilter reranked ['A', 'B'] recall, reciprocal rank, NDCG (1.0, 1.0, 1.0)\ninvoice lexical ['D', 'C'] recall, reciprocal rank, NDCG (1.0, 1.0, 1.0)\ninvoice exact dense ['D', 'C'] recall, reciprocal rank, NDCG (1.0, 1.0, 1.0)\ninvoice hybrid ['D', 'C'] recall, reciprocal rank, NDCG (1.0, 1.0, 1.0)\ninvoice reranked ['D', 'C'] recall, reciprocal rank, NDCG (1.0, 1.0, 1.0)\n",
+      "status": "passed"
+    }
+  ],
+  "scope": "Inventory15?40;independent executable samples16,19,20,24,36 plus earlier30/34/35/38/39crossreview"
+}

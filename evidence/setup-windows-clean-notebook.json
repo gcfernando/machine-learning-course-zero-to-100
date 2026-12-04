@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "os": "native Windows11",
+  "interpreter": "C:\\Gehan\\Temp\\platform-audit\\windows setup env\\Scripts\\python.exe",
+  "kernel_name": "course-audit",
+  "code_cells": 10,
+  "interpreter_check": [
+    {
+      "output_type": "stream",
+      "name": "stdout",
+      "text": "C:\\Gehan\\Temp\\platform-audit\\windows setup env\\Scripts\\python.exe\n"
+    }
+  ],
+  "notebook": "06-exploratory-data-analysis-eda\\training-profile.ipynb",
+  "scope": "original notebook plus ephemeral kernel interpreter assertion; source unchanged",
+  "environment_recovery": "Initial ipykernel install tried inaccessible user .ipython; configured IPYTHONDIR, JUPYTER_CONFIG_DIR and JUPYTER_RUNTIME_DIR inside fresh venv. Kernel installed under venv prefix.",
+  "observed_warnings": [
+    "PyZMQ registered selector thread for Windows Proactor event loop support",
+    "ipykernel reported unencrypted local TCP kernel transport"
+  ]
+}

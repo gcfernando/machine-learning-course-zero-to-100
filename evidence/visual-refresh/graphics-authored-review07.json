@@ -1,0 +1,1028 @@
+{
+  "reviewer": "Graphics Expert Designer and Graphs Expert Designer (same agent; roles explicitly combined)",
+  "method": "Actually opened all17 current authored contact sheets00 through16 (102 panels). Reopened changed sheets10/11 and14/15/16 after repairs. Examined full native PNGs for unclear quantitative representations separately. Numeric lineage cross-review is independent and recorded by Python QA.",
+  "count": 102,
+  "records": [
+    {
+      "id": "0.1",
+      "image": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/figures/example.png",
+      "image_sha256": "be7abad01007b308342c953d9606c8e404719b32b2abaa5c243feeb64b813487",
+      "sheet": "evidence/visual-refresh/contact/authored-00.jpg",
+      "sheet_sha256": "6518e4cfa62c71401943fc58cc6e1e802b65a4d8b720a711d1c2742c7878b54a",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected hierarchy and route cards, raw acceptance partition, coin sum and proportional meter number line; text contained and values distinct."
+    },
+    {
+      "id": "0.2",
+      "image": "00-start-here-and-choose-a-learning-path/02-exact-default-path/figures/example.png",
+      "image_sha256": "9c3c62a38270a3373c7ec9aa6351482c37c1f0a561a3c9a09a9ff4d2edaa9d9e",
+      "sheet": "evidence/visual-refresh/contact/authored-00.jpg",
+      "sheet_sha256": "6518e4cfa62c71401943fc58cc6e1e802b65a4d8b720a711d1c2742c7878b54a",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected hierarchy and route cards, raw acceptance partition, coin sum and proportional meter number line; text contained and values distinct."
+    },
+    {
+      "id": "0.3",
+      "image": "00-start-here-and-choose-a-learning-path/03-specialization-paths/figures/example.png",
+      "image_sha256": "dd27fb49e7b44d51111c497a1cbd83ba43b5abae1a2597d03da944a53bedcd9b",
+      "sheet": "evidence/visual-refresh/contact/authored-00.jpg",
+      "sheet_sha256": "6518e4cfa62c71401943fc58cc6e1e802b65a4d8b720a711d1c2742c7878b54a",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected hierarchy and route cards, raw acceptance partition, coin sum and proportional meter number line; text contained and values distinct."
+    },
+    {
+      "id": "0.4",
+      "image": "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/figures/example.png",
+      "image_sha256": "1fd0686db3a853b985a54ee5ce2bd93c90338479f160737cdf4d9c11544a940e",
+      "sheet": "evidence/visual-refresh/contact/authored-00.jpg",
+      "sheet_sha256": "6518e4cfa62c71401943fc58cc6e1e802b65a4d8b720a711d1c2742c7878b54a",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected hierarchy and route cards, raw acceptance partition, coin sum and proportional meter number line; text contained and values distinct."
+    },
+    {
+      "id": "0.5",
+      "image": "00-start-here-and-choose-a-learning-path/05-visuals-and-python/figures/example.png",
+      "image_sha256": "59e742d4b2a09930f3903bdb0f6d886d05c698a675d852c9b1f41993f5f0a72e",
+      "sheet": "evidence/visual-refresh/contact/authored-00.jpg",
+      "sheet_sha256": "6518e4cfa62c71401943fc58cc6e1e802b65a4d8b720a711d1c2742c7878b54a",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected hierarchy and route cards, raw acceptance partition, coin sum and proportional meter number line; text contained and values distinct."
+    },
+    {
+      "id": "0.6",
+      "image": "00-start-here-and-choose-a-learning-path/06-learn-from-zero/figures/example.png",
+      "image_sha256": "897ad8dde80b06b7225d808e814cb2a81699e4f44949b354032cd5351317b541",
+      "sheet": "evidence/visual-refresh/contact/authored-00.jpg",
+      "sheet_sha256": "6518e4cfa62c71401943fc58cc6e1e802b65a4d8b720a711d1c2742c7878b54a",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected hierarchy and route cards, raw acceptance partition, coin sum and proportional meter number line; text contained and values distinct."
+    },
+    {
+      "id": "0.7",
+      "image": "00-start-here-and-choose-a-learning-path/07-production-and-review/figures/example.png",
+      "image_sha256": "a7b7051c616b8d042d11ee63861f25cfd63527de03c96947b442e4eb8753c915",
+      "sheet": "evidence/visual-refresh/contact/authored-01.jpg",
+      "sheet_sha256": "3322673d47b4d8c4285fde27d1e9bd95ac4e68f314a57e557438f89be9fb9c48",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected fixture sums, running totals, indexed values, array bytes and parcel sum; input/output distinctions visible."
+    },
+    {
+      "id": "1.1",
+      "image": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/figures/batch.png",
+      "image_sha256": "e3efa944e7a7ffabce79650df9fbd07bb4897e780e67188ba79f34942cf9dc41",
+      "sheet": "evidence/visual-refresh/contact/authored-01.jpg",
+      "sheet_sha256": "3322673d47b4d8c4285fde27d1e9bd95ac4e68f314a57e557438f89be9fb9c48",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected fixture sums, running totals, indexed values, array bytes and parcel sum; input/output distinctions visible."
+    },
+    {
+      "id": "1.1.1",
+      "image": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/figures/fundamentals.png",
+      "image_sha256": "8712a4095affae821439c291194d4ff56496e64a4159eb98a2da203d936b5482",
+      "sheet": "evidence/visual-refresh/contact/authored-01.jpg",
+      "sheet_sha256": "3322673d47b4d8c4285fde27d1e9bd95ac4e68f314a57e557438f89be9fb9c48",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected fixture sums, running totals, indexed values, array bytes and parcel sum; input/output distinctions visible."
+    },
+    {
+      "id": "1.1.2",
+      "image": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/figures/1.1.2.png",
+      "image_sha256": "52622464b257b7ed7008652b6745735e90fa3a1a7396c32ade818939187a1cc5",
+      "sheet": "evidence/visual-refresh/contact/authored-01.jpg",
+      "sheet_sha256": "3322673d47b4d8c4285fde27d1e9bd95ac4e68f314a57e557438f89be9fb9c48",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected fixture sums, running totals, indexed values, array bytes and parcel sum; input/output distinctions visible."
+    },
+    {
+      "id": "1.1.3",
+      "image": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/figures/trace.png",
+      "image_sha256": "e4912e4889eba2575946f442419070585e7833aefd77452c90faab7ebee311f3",
+      "sheet": "evidence/visual-refresh/contact/authored-01.jpg",
+      "sheet_sha256": "3322673d47b4d8c4285fde27d1e9bd95ac4e68f314a57e557438f89be9fb9c48",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected fixture sums, running totals, indexed values, array bytes and parcel sum; input/output distinctions visible."
+    },
+    {
+      "id": "1.2",
+      "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1-2.png",
+      "image_sha256": "9e11be85e12bf3699f3f2dcf57a35066b073becaa7e498c7823d19a7c03ab4cf",
+      "sheet": "evidence/visual-refresh/contact/authored-01.jpg",
+      "sheet_sha256": "3322673d47b4d8c4285fde27d1e9bd95ac4e68f314a57e557438f89be9fb9c48",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected fixture sums, running totals, indexed values, array bytes and parcel sum; input/output distinctions visible."
+    },
+    {
+      "id": "1.2.1",
+      "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1-2-1.png",
+      "image_sha256": "b68e1cca063423e304f4f649207bc61f71873c17cafaab4979402c5c006999f3",
+      "sheet": "evidence/visual-refresh/contact/authored-02.jpg",
+      "sheet_sha256": "9b6db678fb95e199967ee5699193f10e3732724b8f15ee888ac355423f51f5d2",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected array shape/cell, threshold selections, proportional van bars, training rule and byte/JSON cases; units and zero baseline clear."
+    },
+    {
+      "id": "1.2.2",
+      "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1-2-2.png",
+      "image_sha256": "d624ec0eca90f1b0ab5d760e7a52532ce3f04815cb7f50ff65935e0052932dd8",
+      "sheet": "evidence/visual-refresh/contact/authored-02.jpg",
+      "sheet_sha256": "9b6db678fb95e199967ee5699193f10e3732724b8f15ee888ac355423f51f5d2",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected array shape/cell, threshold selections, proportional van bars, training rule and byte/JSON cases; units and zero baseline clear."
+    },
+    {
+      "id": "1.2.3",
+      "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1-2-3.png",
+      "image_sha256": "25b594b58a9f3693738fbb45bcc1f16ece77d6efa92d36a4b6498209db4b7140",
+      "sheet": "evidence/visual-refresh/contact/authored-02.jpg",
+      "sheet_sha256": "9b6db678fb95e199967ee5699193f10e3732724b8f15ee888ac355423f51f5d2",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected array shape/cell, threshold selections, proportional van bars, training rule and byte/JSON cases; units and zero baseline clear."
+    },
+    {
+      "id": "1.2.4",
+      "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1.2.4.png",
+      "image_sha256": "d1ab93fd794df717a69317a6f7812a50422f8e5ecd0862d9d02ad99ac92d868a",
+      "sheet": "evidence/visual-refresh/contact/authored-02.jpg",
+      "sheet_sha256": "9b6db678fb95e199967ee5699193f10e3732724b8f15ee888ac355423f51f5d2",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected array shape/cell, threshold selections, proportional van bars, training rule and byte/JSON cases; units and zero baseline clear."
+    },
+    {
+      "id": "1.2.5",
+      "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1.2.5.png",
+      "image_sha256": "b9911c9dafe2d160943f545767bc72b4e7ac88ff18ddd77aa3457e348a036a88",
+      "sheet": "evidence/visual-refresh/contact/authored-02.jpg",
+      "sheet_sha256": "9b6db678fb95e199967ee5699193f10e3732724b8f15ee888ac355423f51f5d2",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected array shape/cell, threshold selections, proportional van bars, training rule and byte/JSON cases; units and zero baseline clear."
+    },
+    {
+      "id": "1.3",
+      "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1-3.png",
+      "image_sha256": "6b27db2d9abdc1f5b6d86b16e4bd50e731c469d95eb7f83eec8fd1dc846c7768",
+      "sheet": "evidence/visual-refresh/contact/authored-02.jpg",
+      "sheet_sha256": "9b6db678fb95e199967ee5699193f10e3732724b8f15ee888ac355423f51f5d2",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected array shape/cell, threshold selections, proportional van bars, training rule and byte/JSON cases; units and zero baseline clear."
+    },
+    {
+      "id": "1.3.1",
+      "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1.3.1.png",
+      "image_sha256": "52ddcfe90287bf9bd827217b46758d9d9059df65f2a3d04c5b50c0c9c7863123",
+      "sheet": "evidence/visual-refresh/contact/authored-03.jpg",
+      "sheet_sha256": "8bcc3e635788c08370ad1732ca4512fe5c3916fd95387840c6879c84fdc4b164",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected notebook/Git/SQL/matrix dimensions/IDs/vector examples; literal codes and operation quantities preserved."
+    },
+    {
+      "id": "1.3.2",
+      "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1-3-2.png",
+      "image_sha256": "028cc8aec0f16849311f1697f55df1f6cec91b0cf2b2ddd8d02e3b156f8390d3",
+      "sheet": "evidence/visual-refresh/contact/authored-03.jpg",
+      "sheet_sha256": "8bcc3e635788c08370ad1732ca4512fe5c3916fd95387840c6879c84fdc4b164",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected notebook/Git/SQL/matrix dimensions/IDs/vector examples; literal codes and operation quantities preserved."
+    },
+    {
+      "id": "1.3.3",
+      "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1-3-3.png",
+      "image_sha256": "ca1f1c96303e84384b199de74c0846ce376b571b5bd6e40d6df078c481041bd1",
+      "sheet": "evidence/visual-refresh/contact/authored-03.jpg",
+      "sheet_sha256": "8bcc3e635788c08370ad1732ca4512fe5c3916fd95387840c6879c84fdc4b164",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected notebook/Git/SQL/matrix dimensions/IDs/vector examples; literal codes and operation quantities preserved."
+    },
+    {
+      "id": "1.3.4",
+      "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1.3.4.png",
+      "image_sha256": "13b677274c40aa3ad655d0504aa1ca84a1b2730fb260a1ff10e497708ef78d52",
+      "sheet": "evidence/visual-refresh/contact/authored-03.jpg",
+      "sheet_sha256": "8bcc3e635788c08370ad1732ca4512fe5c3916fd95387840c6879c84fdc4b164",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected notebook/Git/SQL/matrix dimensions/IDs/vector examples; literal codes and operation quantities preserved."
+    },
+    {
+      "id": "1.3.5",
+      "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1-3-5.png",
+      "image_sha256": "62beb7d5af448f05d2c6896086df4a2e0ac8b3a6da3a4c4ad96c6d5627d0c889",
+      "sheet": "evidence/visual-refresh/contact/authored-03.jpg",
+      "sheet_sha256": "8bcc3e635788c08370ad1732ca4512fe5c3916fd95387840c6879c84fdc4b164",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected notebook/Git/SQL/matrix dimensions/IDs/vector examples; literal codes and operation quantities preserved."
+    },
+    {
+      "id": "2.1",
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.png",
+      "image_sha256": "91c9d1eaa1e98be282b74a567ac0bda0fb70b8816e1c744393af457015fbb59a",
+      "sheet": "evidence/visual-refresh/contact/authored-03.jpg",
+      "sheet_sha256": "8bcc3e635788c08370ad1732ca4512fe5c3916fd95387840c6879c84fdc4b164",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected notebook/Git/SQL/matrix dimensions/IDs/vector examples; literal codes and operation quantities preserved."
+    },
+    {
+      "id": "2.1.1",
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.1.png",
+      "image_sha256": "e8676e40d66c6f560da0bb5253e3b4a90d24398c4cad207a1ed30ae28fa7bb7d",
+      "sheet": "evidence/visual-refresh/contact/authored-04.jpg",
+      "sheet_sha256": "6a90f93812505c69ccb0f41607aab276fcef7284277b5749acf6dade685e97e2",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected dot product, projection, SVD, least squares and finite difference diagrams; values and labels separate without clipping."
+    },
+    {
+      "id": "2.1.2",
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.2.png",
+      "image_sha256": "3c68e7a04af86c21ce82c5400c770986bf92bad717deb2575b441cf08c0e4674",
+      "sheet": "evidence/visual-refresh/contact/authored-04.jpg",
+      "sheet_sha256": "6a90f93812505c69ccb0f41607aab276fcef7284277b5749acf6dade685e97e2",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected dot product, projection, SVD, least squares and finite difference diagrams; values and labels separate without clipping."
+    },
+    {
+      "id": "2.1.3",
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.3.png",
+      "image_sha256": "089a2314fdc09abe6a76f8621950d231c2bf239b680cdbe663df653c0853b767",
+      "sheet": "evidence/visual-refresh/contact/authored-04.jpg",
+      "sheet_sha256": "6a90f93812505c69ccb0f41607aab276fcef7284277b5749acf6dade685e97e2",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected dot product, projection, SVD, least squares and finite difference diagrams; values and labels separate without clipping."
+    },
+    {
+      "id": "2.1.4",
+      "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.4.png",
+      "image_sha256": "f263f4eb986342435b98814fe9615b7475ac76bdc9a156272dc6e33a8ff707d4",
+      "sheet": "evidence/visual-refresh/contact/authored-04.jpg",
+      "sheet_sha256": "6a90f93812505c69ccb0f41607aab276fcef7284277b5749acf6dade685e97e2",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected dot product, projection, SVD, least squares and finite difference diagrams; values and labels separate without clipping."
+    },
+    {
+      "id": "2.2",
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.png",
+      "image_sha256": "375664ed97e4d6c22ef11f86cc9a1dfe362535a997184766f7c2b6c62e8aa1c7",
+      "sheet": "evidence/visual-refresh/contact/authored-04.jpg",
+      "sheet_sha256": "6a90f93812505c69ccb0f41607aab276fcef7284277b5749acf6dade685e97e2",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected dot product, projection, SVD, least squares and finite difference diagrams; values and labels separate without clipping."
+    },
+    {
+      "id": "2.2.1",
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.1.png",
+      "image_sha256": "44ceb4ff255ccc28f2f650928d974b7c03aca87fd79e738f533675021ab03fc3",
+      "sheet": "evidence/visual-refresh/contact/authored-04.jpg",
+      "sheet_sha256": "6a90f93812505c69ccb0f41607aab276fcef7284277b5749acf6dade685e97e2",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected dot product, projection, SVD, least squares and finite difference diagrams; values and labels separate without clipping."
+    },
+    {
+      "id": "2.2.2",
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.2.png",
+      "image_sha256": "55e8f231e598271a438293bf081cf7baf2d1f1df120472e08648870d90041c54",
+      "sheet": "evidence/visual-refresh/contact/authored-05.jpg",
+      "sheet_sha256": "51e8f911ebd83dace0e49d74a92fb2c06e79f7e6252980ecf387b7156f8454ce",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient approximation, uniform density/probability, constrained optimum and unattained infimum; actual labeled quantities remain readable."
+    },
+    {
+      "id": "2.2.3",
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.3.png",
+      "image_sha256": "c78dd0ae44e39eb5b08709b3a2e68fe611999d29b6fbec32f911303205164b89",
+      "sheet": "evidence/visual-refresh/contact/authored-05.jpg",
+      "sheet_sha256": "51e8f911ebd83dace0e49d74a92fb2c06e79f7e6252980ecf387b7156f8454ce",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient approximation, uniform density/probability, constrained optimum and unattained infimum; actual labeled quantities remain readable."
+    },
+    {
+      "id": "2.2.4",
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.4.png",
+      "image_sha256": "0c9ee960fa25f4ee92ed8e4ebb3c0945d091be01b70991c6bb89609a8876e924",
+      "sheet": "evidence/visual-refresh/contact/authored-05.jpg",
+      "sheet_sha256": "51e8f911ebd83dace0e49d74a92fb2c06e79f7e6252980ecf387b7156f8454ce",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient approximation, uniform density/probability, constrained optimum and unattained infimum; actual labeled quantities remain readable."
+    },
+    {
+      "id": "2.2.5",
+      "image": "02-mathematical-foundations/02-calculus/figures/2.2.5.png",
+      "image_sha256": "f3d07f07e0858cc5d860f1dfd37c8016d6dd2d466644381a58803e975a47743b",
+      "sheet": "evidence/visual-refresh/contact/authored-05.jpg",
+      "sheet_sha256": "51e8f911ebd83dace0e49d74a92fb2c06e79f7e6252980ecf387b7156f8454ce",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient approximation, uniform density/probability, constrained optimum and unattained infimum; actual labeled quantities remain readable."
+    },
+    {
+      "id": "2.3",
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.png",
+      "image_sha256": "affbe63b542a6e48b0ef3bca9111355c93860eb093fcefe55ca498faf9f92b68",
+      "sheet": "evidence/visual-refresh/contact/authored-05.jpg",
+      "sheet_sha256": "51e8f911ebd83dace0e49d74a92fb2c06e79f7e6252980ecf387b7156f8454ce",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient approximation, uniform density/probability, constrained optimum and unattained infimum; actual labeled quantities remain readable."
+    },
+    {
+      "id": "2.3.1",
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.1.png",
+      "image_sha256": "6bcf2053fecea83d0fc45a0f6c1c9620291c19a753674b534fbfe653ff600180",
+      "sheet": "evidence/visual-refresh/contact/authored-05.jpg",
+      "sheet_sha256": "51e8f911ebd83dace0e49d74a92fb2c06e79f7e6252980ecf387b7156f8454ce",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient approximation, uniform density/probability, constrained optimum and unattained infimum; actual labeled quantities remain readable."
+    },
+    {
+      "id": "2.3.2",
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.2.png",
+      "image_sha256": "e5c1d6ec30656abb2bf7a6070591be4677d13a60f72b03c294a40fac315d9859",
+      "sheet": "evidence/visual-refresh/contact/authored-06.jpg",
+      "sheet_sha256": "8cf3f8b0cf645d380842e3bac152dc53da7f4ea5645946800c6f9ec497e0d469",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient update, equality constraint, thresholding and entropy/softmax results; loss/gradient and probabilities remain distinct."
+    },
+    {
+      "id": "2.3.3",
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.3.png",
+      "image_sha256": "7ef98d6971977fa57bee201d721dc15cbef994af17062de718bff3d172b0a2e2",
+      "sheet": "evidence/visual-refresh/contact/authored-06.jpg",
+      "sheet_sha256": "8cf3f8b0cf645d380842e3bac152dc53da7f4ea5645946800c6f9ec497e0d469",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient update, equality constraint, thresholding and entropy/softmax results; loss/gradient and probabilities remain distinct."
+    },
+    {
+      "id": "2.3.4",
+      "image": "02-mathematical-foundations/03-optimization/figures/2.3.4.png",
+      "image_sha256": "7f12b9bea2418630f4f431271cc72ae7a4191c0fb3acad3258747362be5b7bf0",
+      "sheet": "evidence/visual-refresh/contact/authored-06.jpg",
+      "sheet_sha256": "8cf3f8b0cf645d380842e3bac152dc53da7f4ea5645946800c6f9ec497e0d469",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient update, equality constraint, thresholding and entropy/softmax results; loss/gradient and probabilities remain distinct."
+    },
+    {
+      "id": "2.4",
+      "image": "02-mathematical-foundations/04-information-theory/figures/2.4.png",
+      "image_sha256": "579f88df7ca632c395bc1475724903f5ee1ec4146324af0cfd91ced050b15271",
+      "sheet": "evidence/visual-refresh/contact/authored-06.jpg",
+      "sheet_sha256": "8cf3f8b0cf645d380842e3bac152dc53da7f4ea5645946800c6f9ec497e0d469",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient update, equality constraint, thresholding and entropy/softmax results; loss/gradient and probabilities remain distinct."
+    },
+    {
+      "id": "2.4.1",
+      "image": "02-mathematical-foundations/04-information-theory/figures/2.4.1.png",
+      "image_sha256": "a29d3412fb02dd4f02e7cd087d122201b74f3fabca511845d7d4f1421c5dde80",
+      "sheet": "evidence/visual-refresh/contact/authored-06.jpg",
+      "sheet_sha256": "8cf3f8b0cf645d380842e3bac152dc53da7f4ea5645946800c6f9ec497e0d469",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient update, equality constraint, thresholding and entropy/softmax results; loss/gradient and probabilities remain distinct."
+    },
+    {
+      "id": "2.5",
+      "image": "02-mathematical-foundations/05-numerical-computing/figures/2.5.png",
+      "image_sha256": "32f13e2f7e1419e15fc9d9b5f5dc8869838a688c2675ea5fe62ebeb76d6ca487",
+      "sheet": "evidence/visual-refresh/contact/authored-06.jpg",
+      "sheet_sha256": "8cf3f8b0cf645d380842e3bac152dc53da7f4ea5645946800c6f9ec497e0d469",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected gradient update, equality constraint, thresholding and entropy/softmax results; loss/gradient and probabilities remain distinct."
+    },
+    {
+      "id": "2.5.1",
+      "image": "02-mathematical-foundations/05-numerical-computing/figures/2.5.1.png",
+      "image_sha256": "dd2fd0f2178cf8a6943f12ffa8ba9d7d3f8d8b7e76ba4c63fb20d8e6cad804e3",
+      "sheet": "evidence/visual-refresh/contact/authored-07.jpg",
+      "sheet_sha256": "d7cee8991171095c254e1c3f128d4f2fe4d9c6781b4256930a61ad1b3760bd85",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected conditioning, counting, alarms and elementary sample cases; all visible numerical labels readable."
+    },
+    {
+      "id": "3.1",
+      "image": "03-probability-and-statistics/01-probability-theory/figures/3-1.png",
+      "image_sha256": "624bfa4b4e035e8b2f960005dbe5604f1c750b0ee46a1add68fd2b6d210e3584",
+      "sheet": "evidence/visual-refresh/contact/authored-07.jpg",
+      "sheet_sha256": "d7cee8991171095c254e1c3f128d4f2fe4d9c6781b4256930a61ad1b3760bd85",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected conditioning, counting, alarms and elementary sample cases; all visible numerical labels readable."
+    },
+    {
+      "id": "3.1.1",
+      "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-1.png",
+      "image_sha256": "b9b203317419de55510945cabd1cf54037db1d8f4cfcc3680876d0aaa0ccad70",
+      "sheet": "evidence/visual-refresh/contact/authored-07.jpg",
+      "sheet_sha256": "d7cee8991171095c254e1c3f128d4f2fe4d9c6781b4256930a61ad1b3760bd85",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected conditioning, counting, alarms and elementary sample cases; all visible numerical labels readable."
+    },
+    {
+      "id": "3.1.2",
+      "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-2.png",
+      "image_sha256": "a665b2fbebc9ed5340b2a6239815e781cdbf0c22842dc5a9cc6b386f34ee57c1",
+      "sheet": "evidence/visual-refresh/contact/authored-07.jpg",
+      "sheet_sha256": "d7cee8991171095c254e1c3f128d4f2fe4d9c6781b4256930a61ad1b3760bd85",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected conditioning, counting, alarms and elementary sample cases; all visible numerical labels readable."
+    },
+    {
+      "id": "3.1.3",
+      "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-3.png",
+      "image_sha256": "f36f5f294cb67117030f277097f78b74b65da6ea71ae5766eb9fab0f5bcc1e04",
+      "sheet": "evidence/visual-refresh/contact/authored-07.jpg",
+      "sheet_sha256": "d7cee8991171095c254e1c3f128d4f2fe4d9c6781b4256930a61ad1b3760bd85",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected conditioning, counting, alarms and elementary sample cases; all visible numerical labels readable."
+    },
+    {
+      "id": "3.1.4",
+      "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-4.png",
+      "image_sha256": "7fecb8a1d83af3c7f335ddaa4bc938228f08b04688e222904076b83273e04e65",
+      "sheet": "evidence/visual-refresh/contact/authored-07.jpg",
+      "sheet_sha256": "d7cee8991171095c254e1c3f128d4f2fe4d9c6781b4256930a61ad1b3760bd85",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected conditioning, counting, alarms and elementary sample cases; all visible numerical labels readable."
+    },
+    {
+      "id": "3.1.5",
+      "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-5.png",
+      "image_sha256": "2913f361c31ee72df36c8f18e9ca5f0605499790026eb40b66168f5591c0032c",
+      "sheet": "evidence/visual-refresh/contact/authored-08.jpg",
+      "sheet_sha256": "1a5f1f85e7204b03ca5a1c23fa02493c158f80ed18a79157654eddd73b38a05b",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected route means, ordered median, missingness, weighting and experiment rates; denominator labels preserved."
+    },
+    {
+      "id": "3.2",
+      "image": "03-probability-and-statistics/02-descriptive-statistics/figures/3-2.png",
+      "image_sha256": "16b7b5beeb8fc61f25ca55d70dfee2aca1cc5512799dd168a26bd55127de5604",
+      "sheet": "evidence/visual-refresh/contact/authored-08.jpg",
+      "sheet_sha256": "1a5f1f85e7204b03ca5a1c23fa02493c158f80ed18a79157654eddd73b38a05b",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected route means, ordered median, missingness, weighting and experiment rates; denominator labels preserved."
+    },
+    {
+      "id": "3.3",
+      "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3.png",
+      "image_sha256": "4ea9fee790ee67e9202f52d3a0360ee429065a229cf09061899b3e2160f0c2e2",
+      "sheet": "evidence/visual-refresh/contact/authored-08.jpg",
+      "sheet_sha256": "1a5f1f85e7204b03ca5a1c23fa02493c158f80ed18a79157654eddd73b38a05b",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected route means, ordered median, missingness, weighting and experiment rates; denominator labels preserved."
+    },
+    {
+      "id": "3.3.1",
+      "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-1.png",
+      "image_sha256": "325f1c76270ce3e261d288b6dfdfb57ff5f0dab9a6fed243d332cceb1e7b9451",
+      "sheet": "evidence/visual-refresh/contact/authored-08.jpg",
+      "sheet_sha256": "1a5f1f85e7204b03ca5a1c23fa02493c158f80ed18a79157654eddd73b38a05b",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected route means, ordered median, missingness, weighting and experiment rates; denominator labels preserved."
+    },
+    {
+      "id": "3.3.2",
+      "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-2.png",
+      "image_sha256": "a18aae51214f417973fb240fea1b4ec67cdd6ff916fb04b6e60912a77f743728",
+      "sheet": "evidence/visual-refresh/contact/authored-08.jpg",
+      "sheet_sha256": "1a5f1f85e7204b03ca5a1c23fa02493c158f80ed18a79157654eddd73b38a05b",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected route means, ordered median, missingness, weighting and experiment rates; denominator labels preserved."
+    },
+    {
+      "id": "3.3.3",
+      "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-3.png",
+      "image_sha256": "fd815baaeffb0e6cd50cdad439b1d0683493c2c7e714bed947e019ea0e503c4a",
+      "sheet": "evidence/visual-refresh/contact/authored-08.jpg",
+      "sheet_sha256": "1a5f1f85e7204b03ca5a1c23fa02493c158f80ed18a79157654eddd73b38a05b",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected route means, ordered median, missingness, weighting and experiment rates; denominator labels preserved."
+    },
+    {
+      "id": "3.3.4",
+      "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-4.png",
+      "image_sha256": "8f82143d0a13e4ec61e875cc8a8c98e09f0833de9cfeba687a6b2ae4728d854b",
+      "sheet": "evidence/visual-refresh/contact/authored-09.jpg",
+      "sheet_sha256": "7fc43c27a0626608a6fcf9c8a8d34f0043918824728ee41c0a72812796cd065d",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected interval coverage, assignment unit, missing outcomes, posterior mean and confounding/overlap; labeled groups remain separate."
+    },
+    {
+      "id": "3.3.5",
+      "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-5.png",
+      "image_sha256": "f313d08c31834792402e09033c1a0116aedaa7085988d2c50bda701b01538aa8",
+      "sheet": "evidence/visual-refresh/contact/authored-09.jpg",
+      "sheet_sha256": "7fc43c27a0626608a6fcf9c8a8d34f0043918824728ee41c0a72812796cd065d",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected interval coverage, assignment unit, missing outcomes, posterior mean and confounding/overlap; labeled groups remain separate."
+    },
+    {
+      "id": "3.3.6",
+      "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-6.png",
+      "image_sha256": "8039889ad02e2e62484874049dfd79b6048cd85d0dd2df0c66c271c2d82ab08e",
+      "sheet": "evidence/visual-refresh/contact/authored-09.jpg",
+      "sheet_sha256": "7fc43c27a0626608a6fcf9c8a8d34f0043918824728ee41c0a72812796cd065d",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected interval coverage, assignment unit, missing outcomes, posterior mean and confounding/overlap; labeled groups remain separate."
+    },
+    {
+      "id": "3.4",
+      "image": "03-probability-and-statistics/04-bayesian-statistics/figures/3-4.png",
+      "image_sha256": "8c787b831e49c7c7070392cb0521cab2dc86e33b1f257dece19801d7fcc26e21",
+      "sheet": "evidence/visual-refresh/contact/authored-09.jpg",
+      "sheet_sha256": "7fc43c27a0626608a6fcf9c8a8d34f0043918824728ee41c0a72812796cd065d",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected interval coverage, assignment unit, missing outcomes, posterior mean and confounding/overlap; labeled groups remain separate."
+    },
+    {
+      "id": "3.5",
+      "image": "03-probability-and-statistics/05-causal-inference-optional-advanced/figures/3-5.png",
+      "image_sha256": "723cb179e7ba89a6b92dee48f8108392ea9c0da0e19d047e0eff81cf3d830ea7",
+      "sheet": "evidence/visual-refresh/contact/authored-09.jpg",
+      "sheet_sha256": "7fc43c27a0626608a6fcf9c8a8d34f0043918824728ee41c0a72812796cd065d",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected interval coverage, assignment unit, missing outcomes, posterior mean and confounding/overlap; labeled groups remain separate."
+    },
+    {
+      "id": "3.5.1",
+      "image": "03-probability-and-statistics/05-causal-inference-optional-advanced/figures/3-5-1.png",
+      "image_sha256": "fab84ffaa49ba3643107524a38474265e1f6d29e76eacb097efb5d5dfd59b6e4",
+      "sheet": "evidence/visual-refresh/contact/authored-09.jpg",
+      "sheet_sha256": "7fc43c27a0626608a6fcf9c8a8d34f0043918824728ee41c0a72812796cd065d",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected interval coverage, assignment unit, missing outcomes, posterior mean and confounding/overlap; labeled groups remain separate."
+    },
+    {
+      "id": "4.1",
+      "image": "04-machine-learning-fundamentals/01-what-is-machine-learning/figures/4-1.png",
+      "image_sha256": "c4a215db359fb33ce43f62f583a9238431273639a83def10a46b981aabc33558",
+      "sheet": "evidence/visual-refresh/contact/authored-10.jpg",
+      "sheet_sha256": "cfd4249ceec8a9db644fbbca45ed35985af99391b32f4ee1bb2a0c12295729f7",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired independent learning-setting/task cards, training and held-out selection flow, inputs/labels and novel-case examples; no clipping or false arrows between independent paradigms."
+    },
+    {
+      "id": "4.2",
+      "image": "04-machine-learning-fundamentals/02-learning-paradigms/figures/4-2.png",
+      "image_sha256": "a20e661d27c0eba28884894486be8dce08241b24d81f6c2beae74b3f36588d1c",
+      "sheet": "evidence/visual-refresh/contact/authored-10.jpg",
+      "sheet_sha256": "cfd4249ceec8a9db644fbbca45ed35985af99391b32f4ee1bb2a0c12295729f7",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired independent learning-setting/task cards, training and held-out selection flow, inputs/labels and novel-case examples; no clipping or false arrows between independent paradigms."
+    },
+    {
+      "id": "4.3",
+      "image": "04-machine-learning-fundamentals/03-supervised-task-types/figures/4-3.png",
+      "image_sha256": "c1e0abb737e2dd1af1c92b6291d7ddd5cbac46cd040de6b37f81ed07d7a32c1e",
+      "sheet": "evidence/visual-refresh/contact/authored-10.jpg",
+      "sheet_sha256": "cfd4249ceec8a9db644fbbca45ed35985af99391b32f4ee1bb2a0c12295729f7",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired independent learning-setting/task cards, training and held-out selection flow, inputs/labels and novel-case examples; no clipping or false arrows between independent paradigms."
+    },
+    {
+      "id": "4.4",
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4.png",
+      "image_sha256": "f69fd315bcf628f96c543e4e9792745d6968ccbd54beedf0a08a88e88291e424",
+      "sheet": "evidence/visual-refresh/contact/authored-10.jpg",
+      "sheet_sha256": "cfd4249ceec8a9db644fbbca45ed35985af99391b32f4ee1bb2a0c12295729f7",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired independent learning-setting/task cards, training and held-out selection flow, inputs/labels and novel-case examples; no clipping or false arrows between independent paradigms."
+    },
+    {
+      "id": "4.4.1",
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-1.png",
+      "image_sha256": "a980a06a44580e249513b8fcefc4134068f3830f0776e0544a9d61c96077c44b",
+      "sheet": "evidence/visual-refresh/contact/authored-10.jpg",
+      "sheet_sha256": "cfd4249ceec8a9db644fbbca45ed35985af99391b32f4ee1bb2a0c12295729f7",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired independent learning-setting/task cards, training and held-out selection flow, inputs/labels and novel-case examples; no clipping or false arrows between independent paradigms."
+    },
+    {
+      "id": "4.4.2",
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-2.png",
+      "image_sha256": "6fc7d145eff96e4352c4963f0e43ff336500c695fc03e9faa585a8ab7b41d3a7",
+      "sheet": "evidence/visual-refresh/contact/authored-10.jpg",
+      "sheet_sha256": "cfd4249ceec8a9db644fbbca45ed35985af99391b32f4ee1bb2a0c12295729f7",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired independent learning-setting/task cards, training and held-out selection flow, inputs/labels and novel-case examples; no clipping or false arrows between independent paradigms."
+    },
+    {
+      "id": "4.4.3",
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-3.png",
+      "image_sha256": "c02d0d860f0bc79dc1f6e854042f4ffbe1db453694f737d39aacc724d09f9d7e",
+      "sheet": "evidence/visual-refresh/contact/authored-11.jpg",
+      "sheet_sha256": "d417bd5cf30e80d3c3d64388ef505c9a9e733b798b0a055188e0b166744dec5a",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired assumptions and model-family cards; 10 bins in each of 6 dimensions explicitly gives 10^6=1,000,000 cells. Cost, imputation, timing and queue examples readable."
+    },
+    {
+      "id": "4.4.4",
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-4.png",
+      "image_sha256": "3f38f352aa64d18d8fc5bd4c29d850d8501261c9cc44f641b49c15479142054b",
+      "sheet": "evidence/visual-refresh/contact/authored-11.jpg",
+      "sheet_sha256": "d417bd5cf30e80d3c3d64388ef505c9a9e733b798b0a055188e0b166744dec5a",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired assumptions and model-family cards; 10 bins in each of 6 dimensions explicitly gives 10^6=1,000,000 cells. Cost, imputation, timing and queue examples readable."
+    },
+    {
+      "id": "4.4.5",
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-5.png",
+      "image_sha256": "2404caccdf9117332bb494fdf5e020f83cb513536587c920ab1739fb9342065e",
+      "sheet": "evidence/visual-refresh/contact/authored-11.jpg",
+      "sheet_sha256": "d417bd5cf30e80d3c3d64388ef505c9a9e733b798b0a055188e0b166744dec5a",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired assumptions and model-family cards; 10 bins in each of 6 dimensions explicitly gives 10^6=1,000,000 cells. Cost, imputation, timing and queue examples readable."
+    },
+    {
+      "id": "4.5",
+      "image": "04-machine-learning-fundamentals/05-lifecycle/figures/4-5.png",
+      "image_sha256": "f35cd481d29acfa4e8b0f682fdfcfcb17683c5bbd68e98c7c1465fe716a302dc",
+      "sheet": "evidence/visual-refresh/contact/authored-11.jpg",
+      "sheet_sha256": "d417bd5cf30e80d3c3d64388ef505c9a9e733b798b0a055188e0b166744dec5a",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired assumptions and model-family cards; 10 bins in each of 6 dimensions explicitly gives 10^6=1,000,000 cells. Cost, imputation, timing and queue examples readable."
+    },
+    {
+      "id": "4.5.1",
+      "image": "04-machine-learning-fundamentals/05-lifecycle/figures/4-5-1.png",
+      "image_sha256": "1dfcac692d2c1a7e899c7c226d83cccc6c42002d5638aae4a427274b9787bd5f",
+      "sheet": "evidence/visual-refresh/contact/authored-11.jpg",
+      "sheet_sha256": "d417bd5cf30e80d3c3d64388ef505c9a9e733b798b0a055188e0b166744dec5a",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired assumptions and model-family cards; 10 bins in each of 6 dimensions explicitly gives 10^6=1,000,000 cells. Cost, imputation, timing and queue examples readable."
+    },
+    {
+      "id": "5.1",
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.png",
+      "image_sha256": "e00b411abcae715c7a7891f8a36ce91ea2476a1a0f4a6c9bb2f7fea73f55ca0e",
+      "sheet": "evidence/visual-refresh/contact/authored-11.jpg",
+      "sheet_sha256": "d417bd5cf30e80d3c3d64388ef505c9a9e733b798b0a055188e0b166744dec5a",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened current repaired assumptions and model-family cards; 10 bins in each of 6 dimensions explicitly gives 10^6=1,000,000 cells. Cost, imputation, timing and queue examples readable."
+    },
+    {
+      "id": "5.1.1",
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.1.png",
+      "image_sha256": "7c686b418412bcf795b77df480e4e6da48fc774d21a23e0570b12e8fc1487736",
+      "sheet": "evidence/visual-refresh/contact/authored-12.jpg",
+      "sheet_sha256": "f8463e6229137ba63986eec0c04c440d04c17a5937a64ae9d0dae270a0651f8a",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected baseline queue, target timeline, FP/FN cost2+8=10,100ms deadline, delayed labels and distinct-record example; headings and values clear."
+    },
+    {
+      "id": "5.1.2",
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.2.png",
+      "image_sha256": "613d60ebe706ca2cf3d0aff170683248218213628521a6534fc1eaa7b1a429fe",
+      "sheet": "evidence/visual-refresh/contact/authored-12.jpg",
+      "sheet_sha256": "f8463e6229137ba63986eec0c04c440d04c17a5937a64ae9d0dae270a0651f8a",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected baseline queue, target timeline, FP/FN cost2+8=10,100ms deadline, delayed labels and distinct-record example; headings and values clear."
+    },
+    {
+      "id": "5.1.3",
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.3.png",
+      "image_sha256": "c390edf65b067ae7648bd7ef2520f798c0b2bf29c8eef29ed1d5b0b9169c9c9e",
+      "sheet": "evidence/visual-refresh/contact/authored-12.jpg",
+      "sheet_sha256": "f8463e6229137ba63986eec0c04c440d04c17a5937a64ae9d0dae270a0651f8a",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected baseline queue, target timeline, FP/FN cost2+8=10,100ms deadline, delayed labels and distinct-record example; headings and values clear."
+    },
+    {
+      "id": "5.1.4",
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.4.png",
+      "image_sha256": "85a57c900a30dc392fdec3d6ee22194c643d4fd595c255105386b22fe96052a1",
+      "sheet": "evidence/visual-refresh/contact/authored-12.jpg",
+      "sheet_sha256": "f8463e6229137ba63986eec0c04c440d04c17a5937a64ae9d0dae270a0651f8a",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected baseline queue, target timeline, FP/FN cost2+8=10,100ms deadline, delayed labels and distinct-record example; headings and values clear."
+    },
+    {
+      "id": "5.1.5",
+      "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.5.png",
+      "image_sha256": "e50de8c49bba12d2600ef4c5e739f765238db288d50797d46428118a736154a5",
+      "sheet": "evidence/visual-refresh/contact/authored-12.jpg",
+      "sheet_sha256": "f8463e6229137ba63986eec0c04c440d04c17a5937a64ae9d0dae270a0651f8a",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected baseline queue, target timeline, FP/FN cost2+8=10,100ms deadline, delayed labels and distinct-record example; headings and values clear."
+    },
+    {
+      "id": "5.2",
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.png",
+      "image_sha256": "715e2331c4da677108cedd734f69db4a93df981f53d5f8a36485f7799f9b0ce1",
+      "sheet": "evidence/visual-refresh/contact/authored-12.jpg",
+      "sheet_sha256": "f8463e6229137ba63986eec0c04c440d04c17a5937a64ae9d0dae270a0651f8a",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected baseline queue, target timeline, FP/FN cost2+8=10,100ms deadline, delayed labels and distinct-record example; headings and values clear."
+    },
+    {
+      "id": "5.2.1",
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.1.png",
+      "image_sha256": "964b810cc9e20e1d74a866d68a0e2cdd05e913817f339333af91b8703066ccab",
+      "sheet": "evidence/visual-refresh/contact/authored-13.jpg",
+      "sheet_sha256": "d0a995511ab83c0f3b491fb546c5a757bf1e6e75596add3a479719d98a1d94ee",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected API extraction, provenance, reviewer disagreement, raw-quality checks, minimization and point-in-time inclusion; timeline values and decisions readable."
+    },
+    {
+      "id": "5.2.2",
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.2.png",
+      "image_sha256": "773b3c44e4c453cbbeb28e37aebf78acdd559d87f19b3fc2a42d962790a8220f",
+      "sheet": "evidence/visual-refresh/contact/authored-13.jpg",
+      "sheet_sha256": "d0a995511ab83c0f3b491fb546c5a757bf1e6e75596add3a479719d98a1d94ee",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected API extraction, provenance, reviewer disagreement, raw-quality checks, minimization and point-in-time inclusion; timeline values and decisions readable."
+    },
+    {
+      "id": "5.2.3",
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.3.png",
+      "image_sha256": "58b5fd05d33a97f2b9bae2985f30f5e198c1a1e54d4d8aca4c6edc94b1acb982",
+      "sheet": "evidence/visual-refresh/contact/authored-13.jpg",
+      "sheet_sha256": "d0a995511ab83c0f3b491fb546c5a757bf1e6e75596add3a479719d98a1d94ee",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected API extraction, provenance, reviewer disagreement, raw-quality checks, minimization and point-in-time inclusion; timeline values and decisions readable."
+    },
+    {
+      "id": "5.2.4",
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.4.png",
+      "image_sha256": "5cafeb9507cbd1c905e9ac31d0bf0adac77c6eb8a782580ab9ac0e8e798734ee",
+      "sheet": "evidence/visual-refresh/contact/authored-13.jpg",
+      "sheet_sha256": "d0a995511ab83c0f3b491fb546c5a757bf1e6e75596add3a479719d98a1d94ee",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected API extraction, provenance, reviewer disagreement, raw-quality checks, minimization and point-in-time inclusion; timeline values and decisions readable."
+    },
+    {
+      "id": "5.2.5",
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.5.png",
+      "image_sha256": "c5a19620fede219fb00b2d16c804977b35fa309a1a1ef47ebb57a3b8e53fc69d",
+      "sheet": "evidence/visual-refresh/contact/authored-13.jpg",
+      "sheet_sha256": "d0a995511ab83c0f3b491fb546c5a757bf1e6e75596add3a479719d98a1d94ee",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected API extraction, provenance, reviewer disagreement, raw-quality checks, minimization and point-in-time inclusion; timeline values and decisions readable."
+    },
+    {
+      "id": "5.2.6",
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.6.png",
+      "image_sha256": "cc1c4b8f8af2b9469d7798973592988efdee44b26f4e844b159efba1272a4506",
+      "sheet": "evidence/visual-refresh/contact/authored-13.jpg",
+      "sheet_sha256": "d0a995511ab83c0f3b491fb546c5a757bf1e6e75596add3a479719d98a1d94ee",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Inspected API extraction, provenance, reviewer disagreement, raw-quality checks, minimization and point-in-time inclusion; timeline values and decisions readable."
+    },
+    {
+      "id": "5.2.7",
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.7.png",
+      "image_sha256": "76fa252887109d647c1ac5f69a56b6d315046ac40e0c718493a29ccd5dc6a987",
+      "sheet": "evidence/visual-refresh/contact/authored-14.jpg",
+      "sheet_sha256": "f867b0d205446254d17ad470ceee9584d716cc7926e8bcb740033cf1e74d645a",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final token/missingness/day-night cards after removing misleading connectors between independent cases; blank and measured zero visibly distinct."
+    },
+    {
+      "id": "5.2.8",
+      "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.8.png",
+      "image_sha256": "a7aad4fa897b406c94d3427ca2cd32d6165a1454441aa39423187cda8ad1edca",
+      "sheet": "evidence/visual-refresh/contact/authored-14.jpg",
+      "sheet_sha256": "f867b0d205446254d17ad470ceee9584d716cc7926e8bcb740033cf1e74d645a",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final token/missingness/day-night cards after removing misleading connectors between independent cases; blank and measured zero visibly distinct."
+    },
+    {
+      "id": "7.1",
+      "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1.png",
+      "image_sha256": "155c624258d397f649d1a076107b149e2cd5e7ca73c2684326dcb5645cd0fb64",
+      "sheet": "evidence/visual-refresh/contact/authored-14.jpg",
+      "sheet_sha256": "f867b0d205446254d17ad470ceee9584d716cc7926e8bcb740033cf1e74d645a",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final token/missingness/day-night cards after removing misleading connectors between independent cases; blank and measured zero visibly distinct."
+    },
+    {
+      "id": "7.1.1",
+      "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-1.png",
+      "image_sha256": "e4b0d2bb7e57d7fc4e36e10f49e806fd8f0e6eeface444d4c0fb2e4a2356bb33",
+      "sheet": "evidence/visual-refresh/contact/authored-14.jpg",
+      "sheet_sha256": "f867b0d205446254d17ad470ceee9584d716cc7926e8bcb740033cf1e74d645a",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final token/missingness/day-night cards after removing misleading connectors between independent cases; blank and measured zero visibly distinct."
+    },
+    {
+      "id": "7.1.2",
+      "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-2.png",
+      "image_sha256": "1c2c31c23e2e1bad587636c1270a7f8a2163c9946d8ce46aac016f7213cd6a25",
+      "sheet": "evidence/visual-refresh/contact/authored-14.jpg",
+      "sheet_sha256": "f867b0d205446254d17ad470ceee9584d716cc7926e8bcb740033cf1e74d645a",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final token/missingness/day-night cards after removing misleading connectors between independent cases; blank and measured zero visibly distinct."
+    },
+    {
+      "id": "7.1.3",
+      "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3.png",
+      "image_sha256": "e912311492dccfd87171e0c730566275f7aba6d7bbef2387ab99905f4e27e869",
+      "sheet": "evidence/visual-refresh/contact/authored-14.jpg",
+      "sheet_sha256": "f867b0d205446254d17ad470ceee9584d716cc7926e8bcb740033cf1e74d645a",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final token/missingness/day-night cards after removing misleading connectors between independent cases; blank and measured zero visibly distinct."
+    },
+    {
+      "id": "7.1.3.1",
+      "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3-1.png",
+      "image_sha256": "5334fb245bd728ba78d17038a3f72944f5576a0db21309029c1bd1087bcb4b49",
+      "sheet": "evidence/visual-refresh/contact/authored-15.jpg",
+      "sheet_sha256": "5f3e9229cb3065bb02407e88ddf44933e0b438d16da144d51fb00a8c0388db7c",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final deletion, time interpolation, neighbor observations, missing flags and replay examples; independent mapping rows have no chained arrows."
+    },
+    {
+      "id": "7.1.3.2",
+      "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3-2.png",
+      "image_sha256": "425850f06856e41d99e13012cde6ee4dae021a3c47dbdc9cb03db34a3c317587",
+      "sheet": "evidence/visual-refresh/contact/authored-15.jpg",
+      "sheet_sha256": "5f3e9229cb3065bb02407e88ddf44933e0b438d16da144d51fb00a8c0388db7c",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final deletion, time interpolation, neighbor observations, missing flags and replay examples; independent mapping rows have no chained arrows."
+    },
+    {
+      "id": "7.1.3.3",
+      "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3-3.png",
+      "image_sha256": "27761d69a1fbd13d0cdf81051412963a8cd3148ee759fce9f087b175476252f4",
+      "sheet": "evidence/visual-refresh/contact/authored-15.jpg",
+      "sheet_sha256": "5f3e9229cb3065bb02407e88ddf44933e0b438d16da144d51fb00a8c0388db7c",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final deletion, time interpolation, neighbor observations, missing flags and replay examples; independent mapping rows have no chained arrows."
+    },
+    {
+      "id": "7.1.3.4",
+      "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3-4.png",
+      "image_sha256": "06005085a249bd0feacf547598bb742e18a90d16218fe04f895be83862355bf4",
+      "sheet": "evidence/visual-refresh/contact/authored-15.jpg",
+      "sheet_sha256": "5f3e9229cb3065bb02407e88ddf44933e0b438d16da144d51fb00a8c0388db7c",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final deletion, time interpolation, neighbor observations, missing flags and replay examples; independent mapping rows have no chained arrows."
+    },
+    {
+      "id": "7.2",
+      "image": "07-data-cleaning-and-preprocessing/02-removing-duplicates/figures/7-2.png",
+      "image_sha256": "ce0d8bcb2067b3d278934f28c9efa2d5cbbeed13d0a52bf65e2b6ab81cfae5dd",
+      "sheet": "evidence/visual-refresh/contact/authored-15.jpg",
+      "sheet_sha256": "5f3e9229cb3065bb02407e88ddf44933e0b438d16da144d51fb00a8c0388db7c",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final deletion, time interpolation, neighbor observations, missing flags and replay examples; independent mapping rows have no chained arrows."
+    },
+    {
+      "id": "7.2.1",
+      "image": "07-data-cleaning-and-preprocessing/02-removing-duplicates/figures/7-2-1.png",
+      "image_sha256": "4abefce2d71cb3da5568542b5ddf1748ef9dfc0b2ce35053b59175cba3b2c3d6",
+      "sheet": "evidence/visual-refresh/contact/authored-15.jpg",
+      "sheet_sha256": "5f3e9229cb3065bb02407e88ddf44933e0b438d16da144d51fb00a8c0388db7c",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final deletion, time interpolation, neighbor observations, missing flags and replay examples; independent mapping rows have no chained arrows."
+    },
+    {
+      "id": "7.2.2",
+      "image": "07-data-cleaning-and-preprocessing/02-removing-duplicates/figures/7-2-2.png",
+      "image_sha256": "7da71ae8c0e5b72d40e902aa5421e48ef08c906d7e90f5daa573246802e099a8",
+      "sheet": "evidence/visual-refresh/contact/authored-16.jpg",
+      "sheet_sha256": "6dba8de0c8d9933d715fc88e8c6044ceb19f5c265899233b2999e8075b55483f",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final unit conversions, date interpretations, literal-code fields, spelling cases and row constraints; independent examples have no chained arrows; no text clipping."
+    },
+    {
+      "id": "7.3",
+      "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3.png",
+      "image_sha256": "491758a38d1423a96e3ac390541cab2994b59757edbb5b9246d5366200e2ebb8",
+      "sheet": "evidence/visual-refresh/contact/authored-16.jpg",
+      "sheet_sha256": "6dba8de0c8d9933d715fc88e8c6044ceb19f5c265899233b2999e8075b55483f",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final unit conversions, date interpretations, literal-code fields, spelling cases and row constraints; independent examples have no chained arrows; no text clipping."
+    },
+    {
+      "id": "7.3.1",
+      "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3-1.png",
+      "image_sha256": "8157e56513805835bcdc9336894c0c45fd78ba8f91e95109a133b7ac68f9832a",
+      "sheet": "evidence/visual-refresh/contact/authored-16.jpg",
+      "sheet_sha256": "6dba8de0c8d9933d715fc88e8c6044ceb19f5c265899233b2999e8075b55483f",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final unit conversions, date interpretations, literal-code fields, spelling cases and row constraints; independent examples have no chained arrows; no text clipping."
+    },
+    {
+      "id": "7.3.1.1",
+      "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3-1-1.png",
+      "image_sha256": "0b8c23ee838f6c80c9146708ee228fc8fbd546b820b4eff9b8fd3b0df7ef11d9",
+      "sheet": "evidence/visual-refresh/contact/authored-16.jpg",
+      "sheet_sha256": "6dba8de0c8d9933d715fc88e8c6044ceb19f5c265899233b2999e8075b55483f",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final unit conversions, date interpretations, literal-code fields, spelling cases and row constraints; independent examples have no chained arrows; no text clipping."
+    },
+    {
+      "id": "7.3.2",
+      "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3-2.png",
+      "image_sha256": "9173efc8e7100371ff671f089acf69bcfc7e740797b177803c25d7a6b23ada52",
+      "sheet": "evidence/visual-refresh/contact/authored-16.jpg",
+      "sheet_sha256": "6dba8de0c8d9933d715fc88e8c6044ceb19f5c265899233b2999e8075b55483f",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final unit conversions, date interpretations, literal-code fields, spelling cases and row constraints; independent examples have no chained arrows; no text clipping."
+    },
+    {
+      "id": "7.3.3",
+      "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3-3.png",
+      "image_sha256": "e984e3a1c264aacb1896bec66bfb3a4d2c46631b585b78b478a950442739c3bb",
+      "sheet": "evidence/visual-refresh/contact/authored-16.jpg",
+      "sheet_sha256": "6dba8de0c8d9933d715fc88e8c6044ceb19f5c265899233b2999e8075b55483f",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened final unit conversions, date interpretations, literal-code fields, spelling cases and row constraints; independent examples have no chained arrows; no text clipping."
+    }
+  ],
+  "limits": "Agent qualitative inspection, not an independent human learner or assistive-technology session."
+}

@@ -1,0 +1,118 @@
+{
+  "partial_pooling": {
+    "small": {
+      "count": 2,
+      "estimates": {
+        "pooled": 0.36363636363636365,
+        "separate": 1,
+        "hierarchical": 0.5757575757575758
+      },
+      "interval90": [
+        0.2537253305484182,
+        0.8670445475229669
+      ],
+      "heldout_brier": {
+        "pooled": 0.26859504132231404,
+        "separate": 0.5,
+        "hierarchical": 0.25573921028466484
+      }
+    },
+    "large": {
+      "count": 20,
+      "estimates": {
+        "pooled": 0.36363636363636365,
+        "separate": 0.3,
+        "hierarchical": 0.3106060606060606
+      },
+      "interval90": [
+        0.16768615282820243,
+        0.47182691826364104
+      ],
+      "heldout_brier": {
+        "pooled": 0.20041322314049587,
+        "separate": 0.18999999999999997,
+        "hierarchical": 0.1911730945821855
+      }
+    },
+    "new": {
+      "count": 0,
+      "estimates": {
+        "pooled": 0.36363636363636365,
+        "separate": null,
+        "hierarchical": 0.36363636363636365
+      },
+      "interval90": [
+        0.0571112455508014,
+        0.7538869282822516
+      ],
+      "heldout_brier": {
+        "pooled": 0.26859504132231404,
+        "separate": null,
+        "hierarchical": 0.26859504132231404
+      }
+    }
+  },
+  "counts": {
+    "training": {
+      "quiet": [
+        0.25,
+        8
+      ],
+      "busy": [
+        0.75,
+        6
+      ]
+    },
+    "baseline": {
+      "n": 6,
+      "observed_zero_share": 0.5,
+      "predicted_zero_share": 0.5,
+      "positive_n": 3,
+      "positive_size_mae": 1.8333333333333333,
+      "all_count_mae": 3.3333333333333335
+    },
+    "hurdle": {
+      "n": 6,
+      "observed_zero_share": 0.5,
+      "predicted_zero_share": 0.5,
+      "positive_n": 3,
+      "positive_size_mae": 1.3333333333333333,
+      "all_count_mae": 3.0833333333333335
+    }
+  },
+  "prediction_sets": {
+    "cutoff": 0.6,
+    "edge_case": "unbounded",
+    "sets": [
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [],
+      [
+        1,
+        2
+      ]
+    ],
+    "covered": 2,
+    "total": 4,
+    "sizes": [
+      1,
+      2,
+      0,
+      2
+    ]
+  },
+  "ordered_ratings": {
+    "exact_accuracy": 0,
+    "distance_counts": {
+      "1": 1,
+      "4": 1
+    },
+    "mae_steps": 2.5,
+    "mean_cost_points": 11
+  }
+}

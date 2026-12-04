@@ -1,0 +1,338 @@
+{
+  "9.2.1": {
+    "original": [
+      "Total 100 observations",
+      "Train60; develop20; final20",
+      "One error /20",
+      "Rate changes 5 percentage points"
+    ],
+    "display": [
+      "Total 100 observations",
+      "Train 60; develop 20; final 20",
+      "One error /20",
+      "Rate changes 5 percentage points"
+    ]
+  },
+  "9.2.2": {
+    "original": [
+      "12 labels: 8 no,4 yes",
+      "Stratified half split",
+      "Each half: 4 no,2 yes",
+      "Check groups and time separately"
+    ],
+    "display": [
+      "12 labels: 8 no, 4 yes",
+      "Stratified half split",
+      "Each half: 4 no, 2 yes",
+      "Check groups and time separately"
+    ]
+  },
+  "9.3.1": {
+    "original": [
+      "12 balanced labels",
+      "3 stratified folds",
+      "8 fit;4 validate",
+      "Each validation:2 no,2 yes"
+    ],
+    "display": [
+      "12 balanced labels",
+      "3 stratified folds",
+      "8 fit; 4 validate",
+      "Each validation: 2 no, 2 yes"
+    ]
+  },
+  "9.3.2": {
+    "original": [
+      "Groups A,A,B,B,C,C",
+      "Hold complete customers",
+      "Train before validation",
+      "Purge unmatured outcome windows"
+    ],
+    "display": [
+      "Groups A, A, B, B, C, C",
+      "Hold complete customers",
+      "Train before validation",
+      "Purge unmatured outcome windows"
+    ]
+  },
+  "9.3.4": {
+    "original": [
+      "Alternating rows share A,B,C",
+      "New region: hold South",
+      "Future cutoff day5",
+      "Mature training days1,2"
+    ],
+    "display": [
+      "Alternating rows share A, B, C",
+      "New region: hold South",
+      "Future cutoff day 5",
+      "Mature training days 1, 2"
+    ]
+  },
+  "9.3.5": {
+    "original": [
+      "January train A,B",
+      "February A already known",
+      "February C new",
+      "Choose target cohort before fitting"
+    ],
+    "display": [
+      "January train A, B",
+      "February A already known",
+      "February C new",
+      "Choose target cohort before fitting"
+    ]
+  },
+  "9.3.6": {
+    "original": [
+      "A error1/5 =20%",
+      "B error3/5 =60%",
+      "Target mix90% A,10% B",
+      "Weighted error24%; raw40%"
+    ],
+    "display": [
+      "A error 1/5 = 20%",
+      "B error 3/5 = 60%",
+      "Target mix 90% A, 10% B",
+      "Weighted error 24%; raw 40%"
+    ]
+  },
+  "9.4": {
+    "original": [
+      "Outcome truth0,1,1,0",
+      "Copy outcome into feature",
+      "Perfect4/4 is invalid",
+      "Audit feature provenance"
+    ],
+    "display": [
+      "Outcome truth 0, 1, 1, 0",
+      "Copy outcome into feature",
+      "Perfect 4/4 is invalid",
+      "Audit feature provenance"
+    ]
+  },
+  "9.4.1": {
+    "original": [
+      "Training lookup A0,B1",
+      "Same IDs: correct2/2",
+      "New C1,D0: correct1/2",
+      "Claims describe different populations"
+    ],
+    "display": [
+      "Training lookup A 0, B 1",
+      "Same IDs: correct 2/2",
+      "New C 1, D 0: correct 1/2",
+      "Claims describe different populations"
+    ]
+  },
+  "9.4.2": {
+    "original": [
+      "Training2,4,blank",
+      "Fit median3",
+      "Evaluation100,blank",
+      "Apply ->100,3"
+    ],
+    "display": [
+      "Training 2, 4, blank",
+      "Fit median 3",
+      "Evaluation 100, blank",
+      "Apply -> 100, 3"
+    ]
+  },
+  "9.4.3": {
+    "original": [
+      "Train96: fit model",
+      "Calibration96: fit probability map",
+      "Policy96: select actions",
+      "Final96: frozen evaluation"
+    ],
+    "display": [
+      "Train 96: fit model",
+      "Calibration 96: fit probability map",
+      "Policy 96: select actions",
+      "Final 96: frozen evaluation"
+    ]
+  },
+  "9.5": {
+    "original": [
+      "Train counts1,2,3,4",
+      "Future5,6,7,8",
+      "All4 outside train range",
+      "Investigate; collect outcome evidence"
+    ],
+    "display": [
+      "Train counts 1, 2, 3, 4",
+      "Future 5, 6, 7, 8",
+      "All 4 outside train range",
+      "Investigate; collect outcome evidence"
+    ]
+  },
+  "13.1": {
+    "original": [
+      "Inputs0,.1,9.9,10",
+      "Endpoint labels0 and1",
+      "Nearby graph relations",
+      "Inferred labels0,0,1,1"
+    ],
+    "display": [
+      "Inputs 0, .1, 9.9, 10",
+      "Endpoint labels 0 and 1",
+      "Nearby graph relations",
+      "Inferred labels 0, 0, 1, 1"
+    ]
+  },
+  "13.1.1": {
+    "original": [
+      "Sorted points0,.1,9.9,10",
+      "Neighbor gaps.1,9.8,.1",
+      "Largest gap9.8",
+      "Verify geometry against labels"
+    ],
+    "display": [
+      "Sorted points 0, .1, 9.9, 10",
+      "Neighbor gaps .1, 9.8, .1",
+      "Largest gap 9.8",
+      "Verify geometry against labels"
+    ]
+  },
+  "13.1.2": {
+    "original": [
+      "Probabilities.95,.6,.9 maximum",
+      "Confidence threshold.9",
+      "Keep rows0 and2",
+      "Record pseudo-label provenance"
+    ],
+    "display": [
+      "Probabilities .95, .6, .9 maximum",
+      "Confidence threshold .9",
+      "Keep rows 0 and 2",
+      "Record pseudo-label provenance"
+    ]
+  },
+  "13.1.3": {
+    "original": [
+      "Weak view probability.95",
+      "Strong view probability.8",
+      "Squared difference.0225",
+      "Gate weak confidence >=.9"
+    ],
+    "display": [
+      "Weak view probability .95",
+      "Strong view probability .8",
+      "Squared difference .0225",
+      "Gate weak confidence >= .9"
+    ]
+  },
+  "13.1.4": {
+    "original": [
+      "Human labels(0,0),(1,1)",
+      "Teacher pseudo(2,1),(3,1)",
+      "Baseline at4 ->4",
+      "Augmented at4 ->1.5"
+    ],
+    "display": [
+      "Human labels (0, 0), (1, 1)",
+      "Teacher pseudo (2, 1), (3, 1)",
+      "Baseline at 4 -> 4",
+      "Augmented at 4 -> 1.5"
+    ]
+  },
+  "13.2": {
+    "original": [
+      "Raw sequence pack,ship,deliver",
+      "Shift target one position",
+      "Pairs(pack,ship),(ship,deliver)",
+      "Input generates supervision"
+    ],
+    "display": [
+      "Raw sequence pack, ship, deliver",
+      "Shift target one position",
+      "Pairs (pack, ship), (ship, deliver)",
+      "Input generates supervision"
+    ]
+  },
+  "13.2.1": {
+    "original": [
+      "Image[[1,2],[3,4]]",
+      "Hide cell[0,1]",
+      "Input[[1,None],[3,4]]",
+      "Reconstruction target2"
+    ],
+    "display": [
+      "Image [[1, 2], [3, 4]]",
+      "Hide cell [0, 1]",
+      "Input [[1, None], [3, 4]]",
+      "Reconstruction target 2"
+    ]
+  },
+  "13.2.2": {
+    "original": [
+      "Positive similarity1",
+      "Negative similarity0",
+      "Softmax probability.731059",
+      "InfoNCE loss.313262 nats"
+    ],
+    "display": [
+      "Positive similarity 1",
+      "Negative similarity 0",
+      "Softmax probability .731059",
+      "InfoNCE loss .313262 nats"
+    ]
+  },
+  "13.2.3": {
+    "original": [
+      "Frozen embedding coordinates",
+      "Labeled training outputs0,1,1,2",
+      "Linear head coefficients[1,1]",
+      "New[2,1] ->3"
+    ],
+    "display": [
+      "Frozen embedding coordinates",
+      "Labeled training outputs 0, 1, 1, 2",
+      "Linear head coefficients [1, 1]",
+      "New [2, 1] -> 3"
+    ]
+  },
+  "13.3": {
+    "original": [
+      "A .9,B .51,C .2",
+      "Closest to .5 is B",
+      "Request expert label",
+      "Keep independent audit cases"
+    ],
+    "display": [
+      "A .9, B .51, C .2",
+      "Closest to .5 is B",
+      "Request expert label",
+      "Keep independent audit cases"
+    ]
+  },
+  "13.3.1": {
+    "original": [
+      "Stream0,0,10,10",
+      "Predict before seeing each label",
+      "Errors0,0,10,6.666667",
+      "Update running mean after scoring"
+    ],
+    "display": [
+      "Stream 0, 0, 10, 10",
+      "Predict before seeing each label",
+      "Errors 0, 0, 10, 6.666667",
+      "Update running mean after scoring"
+    ]
+  },
+  "13.3.2": {
+    "original": [
+      "Client1:2 records mean1",
+      "Client2:6 records mean3",
+      "Sample-weighted mean2.5",
+      "Equal-client mean2"
+    ],
+    "display": [
+      "Client 1: 2 records mean 1",
+      "Client 2: 6 records mean 3",
+      "Sample-weighted mean 2.5",
+      "Equal-client mean 2"
+    ]
+  }
+}

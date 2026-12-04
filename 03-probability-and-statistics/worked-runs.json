@@ -1,0 +1,104 @@
+[
+  {
+    "node": "3.1",
+    "script": "03-probability-and-statistics/01-probability-theory/examples/3-1.py",
+    "sha256": "f097459683d129439ee3ae6be4e731da8ad6e2d6e07b57f3490c5fdc3a6b2a54",
+    "output": "2 4\n0.5"
+  },
+  {
+    "node": "3.1.1",
+    "script": "03-probability-and-statistics/01-probability-theory/examples/3-1-1.py",
+    "sha256": "b0ef90f1fca827ddcfe4291cb8a8ec277cbb4d8885c1046943472bb38b76d99b",
+    "output": "0.1\n0.4"
+  },
+  {
+    "node": "3.1.2",
+    "script": "03-probability-and-statistics/01-probability-theory/examples/3-1-2.py",
+    "sha256": "4a89635a81267aec95304ca7b5a6ac0c0212b493cc26f848b7e1f6d3e9e5f5d6",
+    "output": "1.0\n0.75\n1.5"
+  },
+  {
+    "node": "3.1.3",
+    "script": "03-probability-and-statistics/01-probability-theory/examples/3-1-3.py",
+    "sha256": "b457f79f2d68fd664318d25c80ec132916486e1dc36d163b8676da17a3fdb8fa",
+    "output": "3 8\n0.375"
+  },
+  {
+    "node": "3.1.4",
+    "script": "03-probability-and-statistics/01-probability-theory/examples/3-1-4.py",
+    "sha256": "6a0d375d3ebfbe09145c2cdc074b8c38253c67164913d9e489c9e6b2b9f4765c",
+    "output": "1 0.25\n4 0.0625"
+  },
+  {
+    "node": "3.1.5",
+    "script": "03-probability-and-statistics/01-probability-theory/examples/3-1-5.py",
+    "sha256": "ace3ec2c982a4c32dc0f678b12610d8900096e8e359b80353d801098fa7c4ec3",
+    "output": "[3, 7] 5\n5"
+  },
+  {
+    "node": "3.2",
+    "script": "03-probability-and-statistics/02-descriptive-statistics/examples/3-2.py",
+    "sha256": "770b168a15fb87259551678d9eb5f43413dd59d3bf12984e30b0353006cc72d6",
+    "output": "6 3 2\n17 1"
+  },
+  {
+    "node": "3.3",
+    "script": "03-probability-and-statistics/03-inferential-statistics/examples/3-3.py",
+    "sha256": "a570c1d08f57c0df863ed87a689f5c47309843e0e93bfa5500402e1ff60e9966",
+    "output": "1 4\n0.25"
+  },
+  {
+    "node": "3.3.1",
+    "script": "03-probability-and-statistics/03-inferential-statistics/examples/3-3-1.py",
+    "sha256": "782e1614ba8d152c6288cba7a296af0d37749ee7ceeef968f29e5f32031100d7",
+    "output": "0.5\n0.35"
+  },
+  {
+    "node": "3.3.2",
+    "script": "03-probability-and-statistics/03-inferential-statistics/examples/3-3-2.py",
+    "sha256": "55963d4a2f97425ce8a3fdb1e9a89492c603515742add6ab8f0e9aa2b6b20ef9",
+    "output": "0.03125"
+  },
+  {
+    "node": "3.3.3",
+    "script": "03-probability-and-statistics/03-inferential-statistics/examples/3-3-3.py",
+    "sha256": "189ef19880aecb1ab0f6131f06c991ba1e8e2517c65975663624ab1fa8534b42",
+    "output": "completion 5 percentage points\ncomplaints 4 percentage points"
+  },
+  {
+    "node": "3.3.4",
+    "script": "03-probability-and-statistics/03-inferential-statistics/examples/3-3-4.py",
+    "sha256": "0d9393dd88eb2afb8be04fc875656a70ddb67761e8faf2ecee67fc0e34f1c0cf",
+    "output": "14 16 0.875"
+  },
+  {
+    "node": "3.3.5",
+    "script": "03-probability-and-statistics/03-inferential-statistics/examples/3-3-5.py",
+    "sha256": "e048a3a27c1360b6145f4cc6f30b8c143dddb6d64b013d1a35c8581f7ee487ad",
+    "output": "4 vans\n40 parcels"
+  },
+  {
+    "node": "3.3.6",
+    "script": "03-probability-and-statistics/03-inferential-statistics/examples/3-3-6.py",
+    "sha256": "a693b088fd51feffbc294c52edc62512160d5ffed1131cf6bda096333c81fec3",
+    "output": "0.0 0 0\n57.6 0 0\n0.0 0 100"
+  },
+  {
+    "node": "3.4",
+    "script": "03-probability-and-statistics/04-bayesian-statistics/examples/3-4.py",
+    "sha256": "272043cee17a4a7d05c8ac79dbd6496aa097ed3967a641c43e35169988ec0c90",
+    "output": "4 2\n0.667"
+  },
+  {
+    "node": "3.5",
+    "script": "03-probability-and-statistics/05-causal-inference-optional-advanced/examples/3-5.py",
+    "sha256": "367d64df3a696953a892164ffc8102217b95887c2c5fc0cd2e67baa50720c4ba",
+    "output": "0.2 0.25\n-5 points"
+  },
+  {
+    "node": "3.5.1",
+    "script": "03-probability-and-statistics/05-causal-inference-optional-advanced/examples/3-5-1.py",
+    "sha256": "71bb042aac3f8f2450234be559d7a071b61b59b2629d1d7ca37d092a204eb39e",
+    "output": "day False\nnight False"
+  }
+]

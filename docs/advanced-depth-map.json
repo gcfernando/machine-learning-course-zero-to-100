@@ -1,0 +1,130 @@
+[
+  {
+    "case": "penalties",
+    "objectives": [
+      "L1 regularization.",
+      "L2 regularization.",
+      "Elastic Net.",
+      "Weight decay."
+    ],
+    "source": "[Linear-model objectives](https://scikit-learn.org/1.6/modules/linear_model.html) \u00b7 [Decoupled decay paper](https://arxiv.org/abs/1711.05101)",
+    "target": "docs/advanced-depth-workshop.md#penalties",
+    "code_sha256": "e6f565d1b668a03dc236719cc913875f37300f563a17b87c0e24f421f007d0f3"
+  },
+  {
+    "case": "training-changes",
+    "objectives": [
+      "Dropout.",
+      "Label smoothing.",
+      "Noise injection.",
+      "Data augmentation.",
+      "Model pruning.",
+      "Capacity control.",
+      "Early stopping."
+    ],
+    "source": "[Dropout API](https://github.com/pytorch/pytorch/blob/v2.6.0/torch/nn/modules/dropout.py) \u00b7 [Cross-entropy smoothing convention](https://github.com/pytorch/pytorch/blob/v2.6.0/torch/nn/modules/loss.py)",
+    "target": "docs/advanced-depth-workshop.md#training-changes",
+    "code_sha256": "1d4905e74feadc06ec9d09b2ab92d0484c6b1b1886e7fbbe0e5f06ef2835375d"
+  },
+  {
+    "case": "search-spaces",
+    "objectives": [
+      "Hyperparameter search spaces.",
+      "Grid search.",
+      "Random search.",
+      "Resource-aware optimization.",
+      "Reproducible experiment tracking.",
+      "Validation overfitting."
+    ],
+    "source": "[Scikit-learn search and nested evaluation](https://scikit-learn.org/1.6/modules/grid_search.html)",
+    "target": "docs/advanced-depth-workshop.md#search-spaces",
+    "code_sha256": "e3e7b1e0e75e2f66600a94771fa7604f075f5b6b01c070cf1cd47a111497c556"
+  },
+  {
+    "case": "bayesian-search",
+    "objectives": [
+      "Bayesian optimization."
+    ],
+    "source": "[Bayesian search context and resource allocation](https://arxiv.org/abs/1603.06560)",
+    "target": "docs/advanced-depth-workshop.md#bayesian-search",
+    "code_sha256": "b3218dff303e634ce32645cf716a1665a94490e03984f7d9d022ece7caf9c290"
+  },
+  {
+    "case": "halving",
+    "objectives": [
+      "Successive halving.",
+      "Hyperband.",
+      "Multi-fidelity optimization."
+    ],
+    "source": "[Hyperband algorithm and brackets](https://arxiv.org/abs/1603.06560) \u00b7 [Successive-halving interfaces](https://scikit-learn.org/1.6/modules/grid_search.html)",
+    "target": "docs/advanced-depth-workshop.md#halving",
+    "code_sha256": "c2bad9846601664b8c072cffb8b15b437d8b525214adc510b28e469d67fc8f85"
+  },
+  {
+    "case": "population",
+    "objectives": [
+      "Population-based training."
+    ],
+    "source": "[Population-based training paper](https://arxiv.org/abs/1711.09846)",
+    "target": "docs/advanced-depth-workshop.md#population",
+    "code_sha256": "1692ae16c15f47690ec4fb513da5fe3a7826e2401741dd91b57d7f42298e7789"
+  },
+  {
+    "case": "architecture",
+    "objectives": [
+      "Automated Machine Learning.",
+      "Neural Architecture Search."
+    ],
+    "source": "[Scikit-learn search boundaries](https://scikit-learn.org/1.6/modules/grid_search.html) \u00b7 [Neural architecture search survey](https://arxiv.org/abs/1808.05377)",
+    "target": "docs/advanced-depth-workshop.md#architecture",
+    "code_sha256": "ceaa37ba30cbaa07ed39f1209757457da155bceac758f5e448e7f448bf0cb71e"
+  },
+  {
+    "case": "hmm",
+    "objectives": [
+      "Hidden Markov Models.",
+      "Probabilistic graphical models."
+    ],
+    "source": "[HMM model and inference tutorial](https://hmmlearn.readthedocs.io/en/stable/tutorial.html)",
+    "target": "docs/advanced-depth-workshop.md#hmm",
+    "code_sha256": "fe941e79d9fb9cde8b23f09a6beb5cc533fdb5f37e0c55a8a8ed1c2675ee3d5e"
+  },
+  {
+    "case": "crf",
+    "objectives": [
+      "Conditional Random Fields."
+    ],
+    "source": "[Sutton and McCallum CRF tutorial](https://arxiv.org/abs/1011.4088)",
+    "target": "docs/advanced-depth-workshop.md#crf",
+    "code_sha256": "b639a44bdb5af65ffc4115870f79e4e1fc11d609224378cd8e62530f6d51a361"
+  },
+  {
+    "case": "normalizing-flow",
+    "objectives": [
+      "Normalizing flows."
+    ],
+    "source": "[Normalizing-flow change-of-variable derivation](https://arxiv.org/abs/1505.05770)",
+    "target": "docs/advanced-depth-workshop.md#normalizing-flow",
+    "code_sha256": "d20cbe879bb05a68229991a28fa5c8ef7a0ca19df8d98a9bf1b8fce8194722a8"
+  },
+  {
+    "case": "flow-score",
+    "objectives": [
+      "Score-based generative models.",
+      "Flow matching.",
+      "Diffusion models."
+    ],
+    "source": "[Flow matching probability paths](https://arxiv.org/abs/2210.02747) \u00b7 [Denoising diffusion objectives](https://arxiv.org/abs/2006.11239)",
+    "target": "docs/advanced-depth-workshop.md#flow-score",
+    "code_sha256": "f3d22d6f6a5f7ec8d8cbbe13549ad597faf380e3595d4c373fbd271dc91cd526"
+  },
+  {
+    "case": "gan",
+    "objectives": [
+      "Generative Adversarial Networks."
+    ],
+    "source": "[Original GAN objectives](https://arxiv.org/abs/1406.2661)",
+    "target": "docs/advanced-depth-workshop.md#gan",
+    "code_sha256": "eceff3eb4ad6fa1920b07e78bde3c99b70206a634d0c06cb431cd3e6fd44a82e"
+  }
+]

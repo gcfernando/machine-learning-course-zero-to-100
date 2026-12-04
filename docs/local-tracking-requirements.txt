@@ -1,0 +1,8 @@
+mlflow-skinny==3.18.0
+dvc==3.67.1
+SQLAlchemy==2.1.9
+alembic==1.20.1
+grpcio==1.86.0
+fastapi==0.165.1
+protobuf==7.36.2
+uvicorn==0.55.0

@@ -1,0 +1,40 @@
+{
+  "platform": "genuine native Windows",
+  "scope": "actual documented command, misspelled path failure, restored valid path; Linux command not executed in this check",
+  "source_sha256": "ff5640f0843e04d6be62d4761181549d121e6b483657e9896f30ce26d4d49bdd",
+  "runs": [
+    {
+      "command": [
+        "py",
+        "-3",
+        "examples/hello.py"
+      ],
+      "working_directory": "course root",
+      "exit_code": 0,
+      "stdout": "I can run Python\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "py",
+        "-3",
+        "examples/helloo.py"
+      ],
+      "working_directory": "course root",
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "C:\\Program Files\\Python312\\python.exe: can't open file 'C:\\\\Gehan\\\\Temp\\\\Machine-Learning-Zero-to-100\\\\examples\\\\helloo.py': [Errno 2] No such file or directory\n"
+    },
+    {
+      "command": [
+        "py",
+        "-3",
+        "examples/hello.py"
+      ],
+      "working_directory": "course root",
+      "exit_code": 0,
+      "stdout": "I can run Python\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "qemu_release": "qemu-v11.1.3-70",
+  "qemu_asset": "https://github.com/jzombie/lab-qemu-portable/releases/download/qemu-v11.1.3-70/qemu-portable-win-x64-UCRT64-11.1.3.zip",
+  "qemu_sha256": "d2de5baa6d520eb7b8af93c8d9e4e056ab35b44640b9fef610a9671bfe197d1e",
+  "ubuntu_image": "https://cloud-images.ubuntu.com/noble/current/noble-server-cloudimg-amd64.img",
+  "ubuntu_sha256": "04e8f2461a16a44e78a370284471f29616cdd9baf1893df25807b71f985b6c94",
+  "qemu_version": "11.1.3",
+  "accelerator": "Windows Hypervisor Platform (WHPX)",
+  "linux_guest": "Ubuntu24.04.5LTS Linux6.8.0-147-generic x86_64",
+  "sdl3_package": "https://mirror.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-sdl3-3.4.16-1-any.pkg.tar.zst",
+  "sdl3_sha256": "0f15a64df89c2aee04890be0992d76d4a1df0e96cbfc90c1370528041771c51f",
+  "wsl": "wsl --list --quiet and wsl --status failed Wsl/E_ACCESSDENIED",
+  "docker": "CLI present; daemon unavailable; no Linux test claimed",
+  "git_bash": "Windows process; not counted as Linux",
+  "polars_original_failure": {
+    "version": "1.36.1",
+    "runtime": "polars-runtime-32",
+    "linux_import_returncode": -4,
+    "guest_cpu": "Haswell-noTSX",
+    "recovery": "Install official polars[rtcompat]==1.36.1; native process succeeds without disabling CPU checks"
+  },
+  "windows_install": {
+    "normal_pip_index_attempt": "stalled; cancelled",
+    "fallback": "Official PyPI JSON and wheels downloaded with TLS verification; SHA256 verified; fresh venv pip installed local wheels with --no-index --no-deps; pip check passed"
+  },
+  "scope": "NativeWindows and actualLinuxguest; no baremetalLinux, WSL or macOS claim"
+}

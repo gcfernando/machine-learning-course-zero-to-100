@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "scope": "ML_PROMPT D.1 small production technical gate",
+  "environment": {
+    "python": "3.12.10",
+    "sklearn": "1.6.1",
+    "numpy": "2.2.3"
+  },
+  "source_sha256": "ac1179c2ecc1d25e492a4529e16d06d57f8e301854ce41c9fc4fb856704642b4",
+  "artifact_sha256": "815fdd4f4747e02037ecbdae71b38a0e88b40a86a68be3aaf9fc538bc1f49ade",
+  "checks": {
+    "train_serve_reload_parity": "passed",
+    "invalid_input": "passed",
+    "artifact_mismatch_recovery": "passed",
+    "digest_rejection": "passed"
+  },
+  "observed_errors": [
+    "item_count must be a finite nonnegative number or null",
+    "item_count must be a finite nonnegative number or null",
+    "item_count must be a finite nonnegative number or null",
+    "request needs schema items-v1 and item_count only",
+    "artifact schema must be items-v1; reload approved artifact",
+    "artifact digest mismatch; restore approved bytes"
+  ],
+  "predictions": {
+    "2": {
+      "probability_late": 0.18293777770000574,
+      "review": false,
+      "version": "pilot-1"
+    },
+    "5": {
+      "probability_late": 0.6778746364725204,
+      "review": true,
+      "version": "pilot-1"
+    }
+  },
+  "load_check": {
+    "requests": 1000,
+    "elapsed_seconds": 0.0007269999996424303,
+    "transport": "in-process"
+  }
+}

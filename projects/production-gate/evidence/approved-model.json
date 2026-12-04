@@ -1,0 +1,10 @@
+{
+  "schema": "items-v1",
+  "version": "pilot-1",
+  "median": 3.5,
+  "mean": 3.5,
+  "scale": 1.5811388300841898,
+  "coefficient": 1.1808950073113458,
+  "intercept": -0.3762737988026535,
+  "threshold": 0.5
+}

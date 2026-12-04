@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "replacement": 4,
+  "review_above": 20,
+  "aliases": {
+    "std": "standard"
+  },
+  "known_services": [
+    "standard",
+    "express"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "20.6": {
+    "original": [
+      "Input query: (0,3,\"PER\")",
+      "Fitting and representation: Score complete entity spans separately from tokens",
+      "Checked result: 0.75"
+    ],
+    "display": [
+      "Input query: (0,3,\"PER\")",
+      "Fitting and representation: Score complete entity spans separately from tokens",
+      "Exact entity F1: 0.0; token accuracy: 0.75"
+    ],
+    "reason": "The previous final scalar.75 is token accuracy, while exact-entity F1 is0.0. Name both quantities instead of leaving the final result ambiguous under an entity-span title.",
+    "actual_stdout": "0 1 1\n0.0 0.0 0.0\n0.75",
+    "source": "20-natural-language-processing-nlp/06-evaluation/README.md",
+    "source_code_sha256": "e7effde6c8a257584da8ba2e8a2fafb140350e356d43cb89c7ef5c80aca2e423"
+  },
+  "40.1.1": {
+    "original": [
+      "A003 recorded count absent equals 0",
+      "A003 missing flag equals 1"
+    ],
+    "cells": [
+      "A003 raw item count: blank / not recorded",
+      "Missing flag: 1"
+    ],
+    "reason": "Distinguish raw missing text from an observed numeric zero.",
+    "source": "data/cleaning/train-orders.csv",
+    "actual_case": {
+      "raw_items": "",
+      "missing_flag": 1
+    }
+  },
+  "40.3": {
+    "original": [
+      "B001 items high flag equals 100",
+      "B002 filled items equals 4"
+    ],
+    "cells": [
+      "B001 item count: 100",
+      "B001 high-count flag: True",
+      "B002 filled item count: 4"
+    ],
+    "reason": "A quantity100 is not its Boolean high-count flag.",
+    "source": "cleaning.apply with actual training/evaluation CSVs",
+    "actual_case": {
+      "B001_items": 100,
+      "B001_high": true,
+      "B002_items": 4
+    }
+  },
+  "4.4.3": {
+    "original": [
+      "Two points — 4 possible binary labelings",
+      "One observed label leaves 2 possible completions",
+      "Six directions × 10 bins → 1,000,000 cells"
+    ],
+    "display": [
+      "Two points — 4 possible binary labelings",
+      "One observed label leaves 2 possible completions",
+      "10 bins in each of 6 dimensions: 10^6 = 1,000,000 cells"
+    ],
+    "reason": "Clarify exponentiation across6dimensions, not multiplication6times10.",
+    "source": "04-machine-learning-fundamentals/04-core-concepts/03-limits-and-principles.md",
+    "actual_stdout": "[(0, 0), (0, 1)]\n1 10\n2 100\n6 1000000",
+    "source_code_sha256": "c5c11c58a5cb7103f1e8097e4cea32302624c2c020f0c0a74bb5317d3f68d7ed"
+  }
+}

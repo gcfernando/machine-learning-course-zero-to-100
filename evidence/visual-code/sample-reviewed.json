@@ -1,0 +1,266 @@
+{
+  "sample_method": "All one subtopic and nine subsections, plus topics/sections across early, middle and advanced chapters, all six replacement beginner figures and repaired21.2 image syntax. Five contact sheets visually inspected by an agent.",
+  "units": [
+    {
+      "id": "1.2.5",
+      "image_sha256": "bd21e64606b94bd5f4d758701c1e3f85aeb72dff7be405bbf2f0fc9bb521eec2",
+      "code_sha256": "95b7756f0468d40e97a343c3d1adfe48d35c5f690da06c255d8bc02d8f5d3abe",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Two by three int64 values use48 data bytes; view/copy descriptions match the observed mutation and retained copied values.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "2.1",
+      "image_sha256": "03d13a177bc341d80a35a92ebbe1b3046693138b3eb47ff4c5b94c3ae69d5887",
+      "code_sha256": "e557ba380e0ddddc3d18a59901b190612aa57cc09a8a22c10e2d39bcbd6e4604",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "The illustrated coordinate sum [3,7] matches the first observed vector; doubled values are an additional output.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "4.4.1",
+      "image_sha256": "342a6d54b19f0636cdff36dfe80314995f2f22c3acc6bca0b8a46bdd2afabb19",
+      "code_sha256": "48d1d01546d4433fe95bb7e96cc2db1479a019a446a8f3a8025a8bca5812cb0b",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "The diagram depicts the instance/feature/label timing boundary; it is conceptual and does not depict every numerical prediction/error output.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "7.1.3.1",
+      "image_sha256": "4e8224e977c98c612a87a5ee74537a09f5a50fb0dcb83100d687ac977dfd5b45",
+      "code_sha256": "25f038c775c35c027adac12a948f4359d518764814847e03870ac21c20a6b327",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Three original rows retain exactly one complete row; the other two are removed.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "7.1.3.2",
+      "image_sha256": "abbf2f9b79f30b528645a59997ad21cb961cd3f877be8460b68d97ae46272073",
+      "code_sha256": "1c98e030e62488071668d3c4c4e01ddd2dc3d25a5e557e2169060e3d640ad082",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Readings10 and16 bracket a blank; output online10 and retrospective13 respect the depicted temporal boundary.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "7.1.3.3",
+      "image_sha256": "e54e18c1ba6d051e2d6e2254db2363584af5af10ce4f20db1aad4b77124afc7b",
+      "code_sha256": "d907bcf983d35faa89e1ed57473d3914192ff38e0b8eee5c8f12877ce2b3a2b8",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "At query3.5, training weight4/cost9 is nearer than weight1/cost3, matching selected pair(4,9).",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "7.1.3.4",
+      "image_sha256": "7e846ae94479b65e6a4a0582a0e75d2f43422eca2144bc49145a00b51703222b",
+      "code_sha256": "fd203681d581a209e23e4adf20c14f1c9e76a1f0a2a8f3b780f3b68c9e4d72a0",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Displayed missingness pairs(4,0),(4,1),(0,0) match all three output lines.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "7.3.1.1",
+      "image_sha256": "5c2c50bc69fffb15df225e9f2233acc514597227c1689cc62d2a9c28930fb12b",
+      "code_sha256": "62ff6624ca47e1a6aa987b7567bdc6565f2f43fb3d65ddb0ceb1a85182e374fa",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "ID00123, regionNA and amount1.25 are retained; code also demonstrates the lossy numeric-ID123 conversion.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "7.4.1.1",
+      "image_sha256": "78b30d70d5867919c7f09d564da2c761c279c2a0a345e0af2d1b752f5ebcf1ca",
+      "code_sha256": "6d54e3472ffb28916b70a90d2a755295d926d9367b0fea868e8343fe9e65421b",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Axis is zero to45units; marks10,12,14,16,18,40 show the22unit final gap.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "7.4.1.2",
+      "image_sha256": "edbef14c29bb7db8d6c043168e84c66cdffdc34f5c4ad35e25cee07ae51568c5",
+      "code_sha256": "c4ddf854dba2c912ceeea36d76fdd40bafc5a42149353291117329aecbb2ac48",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Three bars represent Boolean flags0,1,1, consistent with z unflagged and modified/IQR flagged.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "7.4.1.3",
+      "image_sha256": "d3d450c7709f89c07914fdd3d671d69ef6d8fb1b1997609b7552ba17ebdb4bb0",
+      "code_sha256": "1b515197c7748caece82c11ac5dbe8b182d755b93fcefec76789ae26dafdcd84",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Positive .129 and negative -.010 decision-score bars match rounded observed scores and [1,-1] codes.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "8.1",
+      "image_sha256": "71108982aefd5da10d0b746dc99712b3bbab0b429e59ff81e15c678b8a12a127",
+      "code_sha256": "131aca26afde4f8d00588778cf5a5677923563923c3a97831f05682025eaa83c",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Blue maps to [0,1,0] under the displayed color column order; row-of-boxes dimensions encode no magnitude.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "13.1.1",
+      "image_sha256": "80ecff54f68c47168c87b229bb2fb248704cb8926811c202e24728117fe002dc",
+      "code_sha256": "db347483a6f6c8cf4bc883ebbdd8d87fadce26bb3f8ef614a5ad443a21ee3f52",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Adjacent gaps .1,9.8,.1 correspond to code output; largest gap is at index1.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "16.4",
+      "image_sha256": "d466692a76fb606797e7fccb836e00eea38a3fbbea35199c0b68ed76e1181fad",
+      "code_sha256": "fa703b9ca767f9cecde50151ebf00ed678eadb5c70a7478623e97b5a3f59d6fe",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Baseline0 plus attributions5 and3 gives output8; all four displayed values match the observed case.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "21.2",
+      "image_sha256": "c5d61e35176cdd8528d91d6d84cefea60de4f023fd567155a4c9ecc301af0a4e",
+      "code_sha256": "772cd3e91a50431f23693cfe4430d97566e68e354a6b855ac63f77cfa757d795",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Width4 maps half-open x interval [0,2) to [2,4); full observed flipped box is [2,0,4,2].",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "21.3.1",
+      "image_sha256": "730018da5fbfe71ae059f1d250ed4f7d4b7c48529d06722ea68a18ad41a543d6",
+      "code_sha256": "5969cb0afdb14c6f53af623e0c261a7f2adbea5c91931ce33a73a98fd854b5a4",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Black mean0 gives class0; white mean255 gives class1 under cutoff127.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "24.1",
+      "image_sha256": "7e9588dee8e3febf5844f4c939f205da8fba46afbda60a63358a6861bfc4630f",
+      "code_sha256": "6dc710887e95f2a505b629155015001af0184d810de9a054a5355f7d572dfc31",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Discount .9 times future5 yields4.5 versus immediate2, matching the two labeled outputs.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "30.2.1",
+      "image_sha256": "387e0429bc78b90961c4c357b9a1106e2ea11c962cff45fbcfda5c7e4fb85831",
+      "code_sha256": "36a57bdb9adc83e9e53ecefac63107a71e3fbfede36b22818c047f2c77fd7e47",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Displayed ticket-query overlap T1 matches observed T1.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "32.1",
+      "image_sha256": "1864112481974eaa7c3736213b44f032722ca516f01ce44c10d7f899768b53d8",
+      "code_sha256": "aff7b316b595c242ba43832fb7b74d2ebd8eccf91f0591c774e30e3c1ab30e67",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Distinct figure labels and input/output agree with the corresponding unchanged worked example; full figure is legible with no clipped text. This replacement figure is an author retest.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "32.1.1",
+      "image_sha256": "d245926899ef668298e14f9bfe866304be3a887f126c8490e5b7e200882c2b4c",
+      "code_sha256": "a8120afdc497b2b305129cfa9994c65e8afce6d7f0795cba523806d20e2ce343",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Distinct figure labels and input/output agree with the corresponding unchanged worked example; full figure is legible with no clipped text. This replacement figure is an author retest.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "32.2",
+      "image_sha256": "f0ad5c36f4d123cdb44ea8209d934da60ac977e63f24b5bebc879a59bf75b562",
+      "code_sha256": "781769d1bc3a89523f695d2b76316caf43fcc48180eb0bb1b2af333a1f1a442c",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Distinct figure labels and input/output agree with the corresponding unchanged worked example; full figure is legible with no clipped text. This replacement figure is an author retest.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "32.2.1",
+      "image_sha256": "2f7ed9aead222225cbaa42f993a8e8db8cf9b08ab219172d138e695485a7169d",
+      "code_sha256": "a8120afdc497b2b305129cfa9994c65e8afce6d7f0795cba523806d20e2ce343",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Distinct figure labels and input/output agree with the corresponding unchanged worked example; full figure is legible with no clipped text. This replacement figure is an author retest.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "32.3",
+      "image_sha256": "d68ff00b52893165d7b5c111e2bb73e6a64cf559a78ea8b9719ef5789a473d18",
+      "code_sha256": "a89a3e1e0f1dd2b1fe35b39fe4e263dfef1d274e6661ff174a43a01d3b69cb04",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Distinct figure labels and input/output agree with the corresponding unchanged worked example; full figure is legible with no clipped text. This replacement figure is an author retest.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "32.3.1",
+      "image_sha256": "52a1514d07e90f75d04fd647baa6ec3276b461a560674efc6b4d4844fb95be2c",
+      "code_sha256": "d6ec0ae16be016d7a8d6f5bf025230abbd59614da7c8791befd98e46a7aa1edd",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Distinct figure labels and input/output agree with the corresponding unchanged worked example; full figure is legible with no clipped text. This replacement figure is an author retest.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "35.1",
+      "image_sha256": "38fbe622b6cc912bbf72b7c68358a4c04b5701af51e4f0e703a68492684089eb",
+      "code_sha256": "c171e482c2ee7be7595ac74f7e260e94be902b7b274a6e1fe06764ec330671eb",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Three ones in five flags give three observed failures; two zeros indicate censored observations.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "37.2.1",
+      "image_sha256": "8a0b11756bfd616d4e4b02409b969783afa2e5ae747a870a6e48a9e9f4199680",
+      "code_sha256": "3d8bafe07638c05e2684299a6e31d067927425272c3e0a129387d5a768a78475",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Deleting one word from four reference words gives WER .25.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "40.4",
+      "image_sha256": "3cf9ebecb8a0b52edf4ccb2391c84352d95614951d79afbed0782f23ee23d646",
+      "code_sha256": "6b9b0f01eaec5915fd91068b7849d59e600a1379d2018fcf623bef7530e8a392",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "The depicted worked practice counts2,4,8 have median4; they are explicitly labeled practice values rather than the separate stock-transfer data.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "33.1.1.1",
+      "image_sha256": "b2e4c50040913c107a747ecf8af337d60cabcda6664c452914ce726e40b97e84",
+      "code_sha256": "b9f25703d108010187816c6dff263d24c77061731ffa85c6a99d10b49bd4df07",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Three filled and one empty mark give .75/75percent; code rate2orders/hour uses the stated two-hour duration.",
+      "status": "passed within stated case scope"
+    },
+    {
+      "id": "33.1.st01",
+      "image_sha256": "845391e821bb979439d5da29fa5216534fb5ca82b31e74b56657cc066d9ef8e4",
+      "code_sha256": "0cd5e5918301594d2db56122ab81164f473b8d76f997d57ec9c29a84aa0abc02",
+      "reviewer": "agent visual review",
+      "readability": "legible labels and units at supplied raster size; no clipping or misleading area/axis encoding observed",
+      "case_relation": "Number-line loss of2parcels agrees with observed after-minus-before=-2.",
+      "status": "passed within stated case scope"
+    }
+  ]
+}

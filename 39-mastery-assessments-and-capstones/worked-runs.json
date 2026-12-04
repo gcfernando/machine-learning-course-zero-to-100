@@ -1,0 +1,201 @@
+[
+  {
+    "id": "39.1",
+    "script": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/examples/39-1.py",
+    "sha256": "66fe68c5fd4c01187a223f9b395e13e5bb5cc321ae70475610d7f40ef0cafb41",
+    "cases": [
+      {
+        "input": 5,
+        "observed": "['metrics', 'split']"
+      },
+      {
+        "input": 2,
+        "observed": "[]"
+      },
+      {
+        "input": 9,
+        "observed": "['metrics', 'serving', 'split']"
+      }
+    ]
+  },
+  {
+    "id": "39.1.1",
+    "script": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/examples/39-1-1.py",
+    "sha256": "844781186f4e8502e6c7d659a798a88cf4878ccceaca1eec59041dd5ed0347c3",
+    "cases": [
+      {
+        "input": [
+          "prediction",
+          "run"
+        ],
+        "observed": "['transfer']"
+      },
+      {
+        "input": [
+          "prediction",
+          "run",
+          "transfer"
+        ],
+        "observed": "[]"
+      },
+      {
+        "input": [],
+        "observed": "['prediction', 'run', 'transfer']"
+      }
+    ]
+  },
+  {
+    "id": "39.2",
+    "script": "39-mastery-assessments-and-capstones/02-reference-lessons/examples/39-2.py",
+    "sha256": "8eaa7c75b909cdeef0014a63f05e168b7d4dc1cdba455035103f34a6626dc8b1",
+    "cases": [
+      {
+        "input": 0.5,
+        "observed": "[0, 1, 1]"
+      },
+      {
+        "input": 0.6,
+        "observed": "[0, 0, 1]"
+      },
+      {
+        "input": 0.2,
+        "observed": "[1, 1, 1]"
+      }
+    ]
+  },
+  {
+    "id": "39.2.1",
+    "script": "39-mastery-assessments-and-capstones/02-reference-lessons/examples/39-2-1.py",
+    "sha256": "1e92ea68127ad4c9544cd5ed9b2851805e3c8dc4f1351812847b0fbad89638f1",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "A 7 B 9"
+      },
+      {
+        "input": 1,
+        "observed": "A 4 B 3"
+      },
+      {
+        "input": 8,
+        "observed": "A 11 B 17"
+      }
+    ]
+  },
+  {
+    "id": "39.3",
+    "script": "39-mastery-assessments-and-capstones/03-required-capstones/examples/39-3.py",
+    "sha256": "7000a64bfc62224009636bd387ab2c9157ebaacc6a48288adeb4316617d6a01b",
+    "cases": [
+      {
+        "input": [
+          1,
+          0
+        ],
+        "observed": "hold"
+      },
+      {
+        "input": [
+          1,
+          1
+        ],
+        "observed": "ready for review"
+      },
+      {
+        "input": [
+          0,
+          0
+        ],
+        "observed": "hold"
+      }
+    ]
+  },
+  {
+    "id": "39.3.1",
+    "script": "39-mastery-assessments-and-capstones/03-required-capstones/examples/39-3-1.py",
+    "sha256": "d785cb5c018d5f7f184249c697f0065a78177d9ee5c4f75be85db0f3b7ad3cb0",
+    "cases": [
+      {
+        "input": 13,
+        "observed": "5 minutes saved"
+      },
+      {
+        "input": 18,
+        "observed": "0 minutes saved"
+      },
+      {
+        "input": 21,
+        "observed": "-3 minutes saved"
+      }
+    ]
+  },
+  {
+    "id": "39.3.2",
+    "script": "39-mastery-assessments-and-capstones/03-required-capstones/examples/39-3-2.py",
+    "sha256": "79a335beda34b687e29eab3ff050aa8b8d451aa1003b87e8cccde6dd3e565a80",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "2 of 4"
+      },
+      {
+        "input": 2,
+        "observed": "1 of 4"
+      },
+      {
+        "input": 8,
+        "observed": "3 of 4"
+      }
+    ]
+  },
+  {
+    "id": "39.4",
+    "script": "39-mastery-assessments-and-capstones/04-specialization-projects/examples/39-4.py",
+    "sha256": "29371b7e8db048974f1ecca0452083b60633e9627ceb1d2347523e46c58811df",
+    "cases": [
+      {
+        "input": 1,
+        "observed": "2 uncovered days"
+      },
+      {
+        "input": 3,
+        "observed": "0 uncovered days"
+      },
+      {
+        "input": 7,
+        "observed": "0 uncovered days"
+      }
+    ]
+  },
+  {
+    "id": "39.4.1",
+    "script": "39-mastery-assessments-and-capstones/04-specialization-projects/examples/39-4-1.py",
+    "sha256": "ad7b8d3fcf9ad3b22fec1fa3260414fbb9ff84a7cebb3a77f06c17515a034e2b",
+    "cases": [
+      {
+        "input": [
+          2,
+          4,
+          3
+        ],
+        "observed": "[1, 1, 1]"
+      },
+      {
+        "input": [
+          3,
+          5,
+          4
+        ],
+        "observed": "[0, 0, 0]"
+      },
+      {
+        "input": [
+          5,
+          4,
+          7
+        ],
+        "observed": "[-2, 1, -3]"
+      }
+    ]
+  }
+]

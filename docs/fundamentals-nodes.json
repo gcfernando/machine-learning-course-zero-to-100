@@ -1,0 +1,376 @@
+[
+  {
+    "id": "4.1",
+    "role": "topic",
+    "parent": "4",
+    "path": "04-machine-learning-fundamentals/01-what-is-machine-learning/README.md",
+    "objective": "Decide whether examples should choose the rule",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/01-what-is-machine-learning/figures/4-1.png",
+      "example_id": "fundamentals-4-1",
+      "fixture_id": "fundamentals-4-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-1",
+      "anchor": "quiz-4-1",
+      "solution_path": "04-machine-learning-fundamentals/01-what-is-machine-learning/solutions/4-1.md",
+      "retry_path": "04-machine-learning-fundamentals/01-what-is-machine-learning/practice/4-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.2",
+    "role": "topic",
+    "parent": "4",
+    "path": "04-machine-learning-fundamentals/02-learning-paradigms/README.md",
+    "objective": "Match the learning setting to the available feedback",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/02-learning-paradigms/figures/4-2.png",
+      "example_id": "fundamentals-4-2",
+      "fixture_id": "fundamentals-4-2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-2",
+      "anchor": "quiz-4-2",
+      "solution_path": "04-machine-learning-fundamentals/02-learning-paradigms/solutions/4-2.md",
+      "retry_path": "04-machine-learning-fundamentals/02-learning-paradigms/practice/4-2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.3",
+    "role": "topic",
+    "parent": "4",
+    "path": "04-machine-learning-fundamentals/03-supervised-task-types/README.md",
+    "objective": "Choose what form the prediction must take",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/03-supervised-task-types/figures/4-3.png",
+      "example_id": "fundamentals-4-3",
+      "fixture_id": "fundamentals-4-3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-3",
+      "anchor": "quiz-4-3",
+      "solution_path": "04-machine-learning-fundamentals/03-supervised-task-types/solutions/4-3.md",
+      "retry_path": "04-machine-learning-fundamentals/03-supervised-task-types/practice/4-3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.4",
+    "role": "topic",
+    "parent": "4",
+    "path": "04-machine-learning-fundamentals/04-core-concepts/README.md",
+    "objective": "Separate choosing a model from checking it",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4.png",
+      "example_id": "fundamentals-4-4",
+      "fixture_id": "fundamentals-4-4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-4",
+      "anchor": "quiz-4-4",
+      "solution_path": "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4.md",
+      "retry_path": "04-machine-learning-fundamentals/04-core-concepts/practice/4-4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.4.1",
+    "role": "section",
+    "parent": "4.4",
+    "path": "04-machine-learning-fundamentals/04-core-concepts/01-formal-setup.md",
+    "objective": "Name inputs, labels and the candidate family",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-1.png",
+      "example_id": "fundamentals-4-4-1",
+      "fixture_id": "fundamentals-4-4-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-4-1",
+      "anchor": "quiz-4-4-1",
+      "solution_path": "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-1.md",
+      "retry_path": "04-machine-learning-fundamentals/04-core-concepts/practice/4-4-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.4.2",
+    "role": "section",
+    "parent": "4.4",
+    "path": "04-machine-learning-fundamentals/04-core-concepts/02-generalization.md",
+    "objective": "Compare training success with new cases",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-2.png",
+      "example_id": "fundamentals-4-4-2",
+      "fixture_id": "fundamentals-4-4-2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-4-2",
+      "anchor": "quiz-4-4-2",
+      "solution_path": "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-2.md",
+      "retry_path": "04-machine-learning-fundamentals/04-core-concepts/practice/4-4-2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.4.3",
+    "role": "section",
+    "parent": "4.4",
+    "path": "04-machine-learning-fundamentals/04-core-concepts/03-limits-and-principles.md",
+    "objective": "State the assumptions behind a successful learner",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-3.png",
+      "example_id": "fundamentals-4-4-3",
+      "fixture_id": "fundamentals-4-4-3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-4-3",
+      "anchor": "quiz-4-4-3",
+      "solution_path": "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-3.md",
+      "retry_path": "04-machine-learning-fundamentals/04-core-concepts/practice/4-4-3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.4.4",
+    "role": "section",
+    "parent": "4.4",
+    "path": "04-machine-learning-fundamentals/04-core-concepts/04-parametric-and-non-parametric.md",
+    "objective": "Compare fixed parameters with stored examples",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-4.png",
+      "example_id": "fundamentals-4-4-4",
+      "fixture_id": "fundamentals-4-4-4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-4-4",
+      "anchor": "quiz-4-4-4",
+      "solution_path": "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-4.md",
+      "retry_path": "04-machine-learning-fundamentals/04-core-concepts/practice/4-4-4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.4.5",
+    "role": "section",
+    "parent": "4.4",
+    "path": "04-machine-learning-fundamentals/04-core-concepts/05-risk-and-decisions.md",
+    "objective": "Choose an action using expected loss",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-5.png",
+      "example_id": "fundamentals-4-4-5",
+      "fixture_id": "fundamentals-4-4-5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-4-5",
+      "anchor": "quiz-4-4-5",
+      "solution_path": "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-5.md",
+      "retry_path": "04-machine-learning-fundamentals/04-core-concepts/practice/4-4-5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.5",
+    "role": "topic",
+    "parent": "4",
+    "path": "04-machine-learning-fundamentals/05-lifecycle/README.md",
+    "objective": "Put the evaluation boundary into the workflow",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/05-lifecycle/figures/4-5.png",
+      "example_id": "fundamentals-4-5",
+      "fixture_id": "fundamentals-4-5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-5",
+      "anchor": "quiz-4-5",
+      "solution_path": "04-machine-learning-fundamentals/05-lifecycle/solutions/4-5.md",
+      "retry_path": "04-machine-learning-fundamentals/05-lifecycle/practice/4-5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  },
+  {
+    "id": "4.5.1",
+    "role": "section",
+    "parent": "4.5",
+    "path": "04-machine-learning-fundamentals/05-lifecycle/01-decide-if-ml-is-needed.md",
+    "objective": "Write a decision brief before fitting",
+    "prerequisites": [
+      "32.3.1",
+      "33.1.1",
+      "1.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 35,
+    "source_coverage": [
+      "K1",
+      "K9"
+    ],
+    "pair": {
+      "image": "04-machine-learning-fundamentals/05-lifecycle/figures/4-5-1.png",
+      "example_id": "fundamentals-4-5-1",
+      "fixture_id": "fundamentals-4-5-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-4-5-1",
+      "anchor": "quiz-4-5-1",
+      "solution_path": "04-machine-learning-fundamentals/05-lifecycle/solutions/4-5-1.md",
+      "retry_path": "04-machine-learning-fundamentals/05-lifecycle/practice/4-5-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "04-machine-learning-fundamentals/evidence/run.json",
+    "review_evidence": "04-machine-learning-fundamentals/evidence/review.md"
+  }
+]

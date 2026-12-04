@@ -1,0 +1,6 @@
+{
+  "command": "all code cells in a fresh Python process",
+  "status": "passed",
+  "output": "orders, blank distances, late [12, 1, 4]\n{'phone': {'sum': 4, 'count': 6}, 'web': {'sum': 0, 'count': 6}}\nWilson95 [[0.3, 0.903], [0.0, 0.39]]\n{'items': 'discrete count', 'distance_km': 'continuous measurement', 'channel': 'nominal category', 'late': 'binary outcome'}\nrows 12 unique order IDs 12\nchannel frequencies {'phone': 6, 'web': 6}\nitem range 1 20\nmissing by field {'items': 0, 'distance_km': 1, 'channel': 0, 'late': 0}\nitems total,mean,median 61 5.083 4.0\nunique item values 7\npaired rows 11\nPearson 0.729\nSpearman 0.991\npoint biserial 0.496\nCramer V 0.707\nword frequencies {'fragile': 4, 'ordinary': 8, 'parcel': 12}\nnote lengths [2]\nPCA shape (11, 1)\n{'rows': 12, 'unique_orders': 12, 'missing_distance': 1, 'negative_items': 0}\nPASS all notebook code cells in clean Python process\n",
+  "notebook_sha256": "a88313d655a53fac7fcde260f290ee652af25a8f6f8f7b39bcb7f1136faf072b"
+}

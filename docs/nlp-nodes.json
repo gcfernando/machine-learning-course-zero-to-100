@@ -1,0 +1,290 @@
+[
+  {
+    "id": "20.1",
+    "role": "topic",
+    "parent": "20",
+    "path": "20-natural-language-processing-nlp/01-text-preprocessing/README.md",
+    "objective": "Preserve text meaning before normalizing it",
+    "prerequisites": [
+      "8.7.1",
+      "18.5"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K28"
+    ],
+    "pair": {
+      "image": "20-natural-language-processing-nlp/01-text-preprocessing/figures/20-1.png",
+      "example_id": "nlp-20-1",
+      "fixture_id": "nlp-20-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-20-1",
+      "anchor": "quiz-20-1",
+      "solution_path": "20-natural-language-processing-nlp/01-text-preprocessing/solutions/20-1.md",
+      "retry_path": "20-natural-language-processing-nlp/01-text-preprocessing/practice/20-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "20-natural-language-processing-nlp/evidence/run.json",
+    "review_evidence": "20-natural-language-processing-nlp/evidence/review.md"
+  },
+  {
+    "id": "20.2",
+    "role": "topic",
+    "parent": "20",
+    "path": "20-natural-language-processing-nlp/02-text-representation/README.md",
+    "objective": "Fit a vocabulary on training documents",
+    "prerequisites": [
+      "8.7.1",
+      "18.5"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K28"
+    ],
+    "pair": {
+      "image": "20-natural-language-processing-nlp/02-text-representation/figures/20-2.png",
+      "example_id": "nlp-20-2",
+      "fixture_id": "nlp-20-2-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-20-2",
+      "anchor": "quiz-20-2",
+      "solution_path": "20-natural-language-processing-nlp/02-text-representation/solutions/20-2.md",
+      "retry_path": "20-natural-language-processing-nlp/02-text-representation/practice/20-2.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "20-natural-language-processing-nlp/evidence/run.json",
+    "review_evidence": "20-natural-language-processing-nlp/evidence/review.md"
+  },
+  {
+    "id": "20.3",
+    "role": "topic",
+    "parent": "20",
+    "path": "20-natural-language-processing-nlp/03-classical-methods/README.md",
+    "objective": "Build a classical text baseline before adding scale",
+    "prerequisites": [
+      "8.7.1",
+      "18.5"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K28"
+    ],
+    "pair": {
+      "image": "20-natural-language-processing-nlp/03-classical-methods/figures/20-3.png",
+      "example_id": "nlp-20-3",
+      "fixture_id": "nlp-20-3-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-20-3",
+      "anchor": "quiz-20-3",
+      "solution_path": "20-natural-language-processing-nlp/03-classical-methods/solutions/20-3.md",
+      "retry_path": "20-natural-language-processing-nlp/03-classical-methods/practice/20-3.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "20-natural-language-processing-nlp/evidence/run.json",
+    "review_evidence": "20-natural-language-processing-nlp/evidence/review.md"
+  },
+  {
+    "id": "20.4",
+    "role": "topic",
+    "parent": "20",
+    "path": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/README.md",
+    "objective": "Trace attention with and without a future mask",
+    "prerequisites": [
+      "8.7.1",
+      "18.5"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K28"
+    ],
+    "pair": {
+      "image": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/figures/20-4.png",
+      "example_id": "nlp-20-4",
+      "fixture_id": "nlp-20-4-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-20-4",
+      "anchor": "quiz-20-4",
+      "solution_path": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/solutions/20-4.md",
+      "retry_path": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/practice/20-4.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "20-natural-language-processing-nlp/evidence/run.json",
+    "review_evidence": "20-natural-language-processing-nlp/evidence/review.md"
+  },
+  {
+    "id": "20.5",
+    "role": "topic",
+    "parent": "20",
+    "path": "20-natural-language-processing-nlp/05-core-tasks/README.md",
+    "objective": "Specify the output contract of a language task",
+    "prerequisites": [
+      "8.7.1",
+      "18.5"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K28"
+    ],
+    "pair": {
+      "image": "20-natural-language-processing-nlp/05-core-tasks/figures/20-5.png",
+      "example_id": "nlp-20-5",
+      "fixture_id": "nlp-20-5-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-20-5",
+      "anchor": "quiz-20-5",
+      "solution_path": "20-natural-language-processing-nlp/05-core-tasks/solutions/20-5.md",
+      "retry_path": "20-natural-language-processing-nlp/05-core-tasks/practice/20-5.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "20-natural-language-processing-nlp/evidence/run.json",
+    "review_evidence": "20-natural-language-processing-nlp/evidence/review.md"
+  },
+  {
+    "id": "20.6",
+    "role": "topic",
+    "parent": "20",
+    "path": "20-natural-language-processing-nlp/06-evaluation/README.md",
+    "objective": "Score complete entity spans separately from tokens",
+    "prerequisites": [
+      "8.7.1",
+      "18.5"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K28"
+    ],
+    "pair": {
+      "image": "20-natural-language-processing-nlp/06-evaluation/figures/20-6.png",
+      "example_id": "nlp-20-6",
+      "fixture_id": "nlp-20-6-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-20-6",
+      "anchor": "quiz-20-6",
+      "solution_path": "20-natural-language-processing-nlp/06-evaluation/solutions/20-6.md",
+      "retry_path": "20-natural-language-processing-nlp/06-evaluation/practice/20-6.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "20-natural-language-processing-nlp/evidence/run.json",
+    "review_evidence": "20-natural-language-processing-nlp/evidence/review.md"
+  },
+  {
+    "id": "20.6.1",
+    "role": "section",
+    "parent": "20.6",
+    "path": "20-natural-language-processing-nlp/06-evaluation/01-keep-documents-disjoint-and-align-subwords-to-characters.md",
+    "objective": "Keep documents disjoint and align subwords to characters",
+    "prerequisites": [
+      "8.7.1",
+      "18.5"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K28"
+    ],
+    "pair": {
+      "image": "20-natural-language-processing-nlp/06-evaluation/figures/20-6-1.png",
+      "example_id": "nlp-20-6-1",
+      "fixture_id": "nlp-20-6-1-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-20-6-1",
+      "anchor": "quiz-20-6-1",
+      "solution_path": "20-natural-language-processing-nlp/06-evaluation/solutions/20-6-1.md",
+      "retry_path": "20-natural-language-processing-nlp/06-evaluation/practice/20-6-1.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "20-natural-language-processing-nlp/evidence/run.json",
+    "review_evidence": "20-natural-language-processing-nlp/evidence/review.md"
+  },
+  {
+    "id": "20.7",
+    "role": "topic",
+    "parent": "20",
+    "path": "20-natural-language-processing-nlp/07-speech-and-audio/README.md",
+    "objective": "Inspect the sampling contract before a speech model",
+    "prerequisites": [
+      "8.7.1",
+      "18.5"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K28"
+    ],
+    "pair": {
+      "image": "20-natural-language-processing-nlp/07-speech-and-audio/figures/20-7.png",
+      "example_id": "nlp-20-7",
+      "fixture_id": "nlp-20-7-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-20-7",
+      "anchor": "quiz-20-7",
+      "solution_path": "20-natural-language-processing-nlp/07-speech-and-audio/solutions/20-7.md",
+      "retry_path": "20-natural-language-processing-nlp/07-speech-and-audio/practice/20-7.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "20-natural-language-processing-nlp/evidence/run.json",
+    "review_evidence": "20-natural-language-processing-nlp/evidence/review.md"
+  },
+  {
+    "id": "20.8",
+    "role": "topic",
+    "parent": "20",
+    "path": "20-natural-language-processing-nlp/08-libraries/README.md",
+    "objective": "Choose a library by its task and artifact contract",
+    "prerequisites": [
+      "8.7.1",
+      "18.5"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 40,
+    "source_coverage": [
+      "K28"
+    ],
+    "pair": {
+      "image": "20-natural-language-processing-nlp/08-libraries/figures/20-8.png",
+      "example_id": "nlp-20-8",
+      "fixture_id": "nlp-20-8-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-20-8",
+      "anchor": "quiz-20-8",
+      "solution_path": "20-natural-language-processing-nlp/08-libraries/solutions/20-8.md",
+      "retry_path": "20-natural-language-processing-nlp/08-libraries/practice/20-8.md",
+      "verification_status": "passed-author"
+    },
+    "run_evidence": "20-natural-language-processing-nlp/evidence/run.json",
+    "review_evidence": "20-natural-language-processing-nlp/evidence/review.md"
+  }
+]

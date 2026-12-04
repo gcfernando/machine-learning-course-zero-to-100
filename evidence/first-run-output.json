@@ -1,0 +1,47 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "pdf_pages": 21,
+  "selectable_text": true,
+  "language": "en",
+  "tagged_structure": "pending",
+  "scripts": {
+    "hello.py": {
+      "output": "I can run Python\n",
+      "sha256": "986add88d479fa65d7bca217c1319fef591f4ed707c6676e41e671b2b5d6e4f5"
+    },
+    "compare.py": {
+      "output": "3\nTrue\n",
+      "sha256": "5734fb6ebd3930e62575204cf63604267058c794b361bc9e615ee158dff8664b"
+    },
+    "one_order.py": {
+      "output": "Yes\n",
+      "sha256": "651744176784a576c4e75de913f8ace11306c1442713fae1582adbabaae74788"
+    },
+    "count_training.py": {
+      "output": "3\n",
+      "sha256": "a92f346c360bbb930abb6fd2f75322c55fb20b4ef59f4ea748cc17850eb581c4"
+    },
+    "first_run.py": {
+      "output": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5\n",
+      "sha256": "d345815faf23d803bec0685e2af5e2b2dad8b0fcc74b9847db434dee04146fb8"
+    },
+    "first_fitted_rule.py": {
+      "output": "3 2\n4 3\n5 2\nChosen threshold: 4\nEvaluation correct: 2 of 3\n",
+      "sha256": "e44a3b3f77e616c8fbb3e459430e078bd60288a7ff5a0eae493cdef6e415b227"
+    },
+    "topic-32.1.py": {
+      "output": "examples/hello.py\n",
+      "sha256": "bdaec9d8caf2ae9be941e262fe0666143cd222cb1f861bb0d0a1e20cae2668de"
+    },
+    "topic-32.2.py": {
+      "output": "Python ran this file\n",
+      "sha256": "4202259d447da59cb49605c2ccc97d6cfcee0ff0cc8aa950da90df03755e9793"
+    },
+    "topic-32.3.py": {
+      "output": "True\n",
+      "sha256": "d8025b4b383fa7c6cb6d7b01bf087746445a28346ce0f6fa2764736980260f56"
+    }
+  },
+  "quiz_checks": "Topic comparison and 32.3.1/32.3.2/retry calculations passed assertions. Greeting/path output checked by script. Setup actions need an author walkthrough."
+}

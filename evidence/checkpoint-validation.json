@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "mode": "checkpoint",
+  "editorial_decision": {
+    "status": "pending",
+    "score": 82.25,
+    "required_score": 95,
+    "incomplete_critical_gates": [
+      "required-scope-substantive-acceptance",
+      "material-technical-errors",
+      "research-and-review-traceability"
+    ]
+  },
+  "numbered_and_added_nodes": 579,
+  "published_markers": 579,
+  "pending_pages": 0,
+  "file_checks": 4387,
+  "runs": [
+    {
+      "script": "examples/hello.py",
+      "passed": true,
+      "output": "I can run Python",
+      "stderr": ""
+    },
+    {
+      "script": "examples/first_run.py",
+      "passed": true,
+      "output": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5",
+      "stderr": ""
+    },
+    {
+      "script": "examples/first_fitted_rule.py",
+      "passed": true,
+      "output": "3 2\n4 3\n5 2\nChosen threshold: 4\nEvaluation correct: 2 of 3",
+      "stderr": ""
+    },
+    {
+      "script": "33-math-bridge/01-arithmetic/count.py",
+      "passed": true,
+      "output": "2\n5",
+      "stderr": ""
+    },
+    {
+      "script": "33-math-bridge/01-arithmetic/times.py",
+      "passed": true,
+      "output": "2.0\n3.0",
+      "stderr": ""
+    },
+    {
+      "script": "33-math-bridge/01-arithmetic/share.py",
+      "passed": true,
+      "output": "0.75\n75.0\n2.0",
+      "stderr": ""
+    },
+    {
+      "script": "33-math-bridge/01-arithmetic/change.py",
+      "passed": true,
+      "output": "-2",
+      "stderr": ""
+    }
+  ],
+  "errors": []
+}

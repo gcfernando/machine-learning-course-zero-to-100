@@ -1,0 +1,2376 @@
+{
+  "cases": 474,
+  "nodes": 158,
+  "results": [
+    {
+      "node": "11.1",
+      "case": "worked",
+      "output": "1"
+    },
+    {
+      "node": "11.1",
+      "case": "exercise",
+      "output": "0"
+    },
+    {
+      "node": "11.1",
+      "case": "retry",
+      "output": "1"
+    },
+    {
+      "node": "11.2",
+      "case": "worked",
+      "output": "5"
+    },
+    {
+      "node": "11.2",
+      "case": "exercise",
+      "output": "5"
+    },
+    {
+      "node": "11.2",
+      "case": "retry",
+      "output": "4"
+    },
+    {
+      "node": "11.2.1",
+      "case": "worked",
+      "output": "['B']"
+    },
+    {
+      "node": "11.2.1",
+      "case": "exercise",
+      "output": "['A', 'C', 'D']"
+    },
+    {
+      "node": "11.2.1",
+      "case": "retry",
+      "output": "[]"
+    },
+    {
+      "node": "11.2.2",
+      "case": "worked",
+      "output": "0.5"
+    },
+    {
+      "node": "11.2.2",
+      "case": "exercise",
+      "output": "0.25"
+    },
+    {
+      "node": "11.2.2",
+      "case": "retry",
+      "output": "1.0"
+    },
+    {
+      "node": "11.3",
+      "case": "worked",
+      "output": "6.5"
+    },
+    {
+      "node": "11.3",
+      "case": "exercise",
+      "output": "4.0"
+    },
+    {
+      "node": "11.3",
+      "case": "retry",
+      "output": "5.0"
+    },
+    {
+      "node": "11.3.1",
+      "case": "worked",
+      "output": "0.549"
+    },
+    {
+      "node": "11.3.1",
+      "case": "exercise",
+      "output": "1.099"
+    },
+    {
+      "node": "11.3.1",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "11.3.2",
+      "case": "worked",
+      "output": "6.0"
+    },
+    {
+      "node": "11.3.2",
+      "case": "exercise",
+      "output": "5.0"
+    },
+    {
+      "node": "11.3.2",
+      "case": "retry",
+      "output": "7.0"
+    },
+    {
+      "node": "11.3.3",
+      "case": "worked",
+      "output": "1"
+    },
+    {
+      "node": "11.3.3",
+      "case": "exercise",
+      "output": "0"
+    },
+    {
+      "node": "11.3.3",
+      "case": "retry",
+      "output": "2"
+    },
+    {
+      "node": "11.4",
+      "case": "worked",
+      "output": "7.0"
+    },
+    {
+      "node": "11.4",
+      "case": "exercise",
+      "output": "5.0"
+    },
+    {
+      "node": "11.4",
+      "case": "retry",
+      "output": "6.0"
+    },
+    {
+      "node": "11.4.1",
+      "case": "worked",
+      "output": "[7, 7, 3, 3]"
+    },
+    {
+      "node": "11.4.1",
+      "case": "exercise",
+      "output": "[9, 9, 1, 1]"
+    },
+    {
+      "node": "11.4.1",
+      "case": "retry",
+      "output": "[7, 7, 3, 3]"
+    },
+    {
+      "node": "11.5",
+      "case": "worked",
+      "output": "16 False"
+    },
+    {
+      "node": "11.5",
+      "case": "exercise",
+      "output": "12 True"
+    },
+    {
+      "node": "11.5",
+      "case": "retry",
+      "output": "8 True"
+    },
+    {
+      "node": "15.1",
+      "case": "worked",
+      "output": "0.25"
+    },
+    {
+      "node": "15.1",
+      "case": "exercise",
+      "output": "0.5"
+    },
+    {
+      "node": "15.1",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "15.1.1",
+      "case": "worked",
+      "output": "0.75 0.6"
+    },
+    {
+      "node": "15.1.1",
+      "case": "exercise",
+      "output": "0.5 1.0"
+    },
+    {
+      "node": "15.1.1",
+      "case": "retry",
+      "output": "None 0.0"
+    },
+    {
+      "node": "15.1.2",
+      "case": "worked",
+      "output": "0.5"
+    },
+    {
+      "node": "15.1.2",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "15.1.2",
+      "case": "retry",
+      "output": "0.25"
+    },
+    {
+      "node": "15.1.3",
+      "case": "worked",
+      "output": "0.25 0.0"
+    },
+    {
+      "node": "15.1.3",
+      "case": "exercise",
+      "output": "0.5 0.25"
+    },
+    {
+      "node": "15.1.3",
+      "case": "retry",
+      "output": "0.0 -0.25"
+    },
+    {
+      "node": "15.1.4",
+      "case": "worked",
+      "output": "[1, 2]"
+    },
+    {
+      "node": "15.1.4",
+      "case": "exercise",
+      "output": "[2]"
+    },
+    {
+      "node": "15.1.4",
+      "case": "retry",
+      "output": "[0, 1, 2]"
+    },
+    {
+      "node": "15.1.5",
+      "case": "worked",
+      "output": "alert"
+    },
+    {
+      "node": "15.1.5",
+      "case": "exercise",
+      "output": "silent"
+    },
+    {
+      "node": "15.1.5",
+      "case": "retry",
+      "output": "alert"
+    },
+    {
+      "node": "15.1.6",
+      "case": "worked",
+      "output": "11 1 0.182"
+    },
+    {
+      "node": "15.1.6",
+      "case": "exercise",
+      "output": "10 2 0.2"
+    },
+    {
+      "node": "15.1.6",
+      "case": "retry",
+      "output": "12 0 0.167"
+    },
+    {
+      "node": "15.2",
+      "case": "worked",
+      "output": "3.0"
+    },
+    {
+      "node": "15.2",
+      "case": "exercise",
+      "output": "2.0"
+    },
+    {
+      "node": "15.2",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "15.2.1",
+      "case": "worked",
+      "output": "0.0"
+    },
+    {
+      "node": "15.2.1",
+      "case": "exercise",
+      "output": "0.333"
+    },
+    {
+      "node": "15.2.1",
+      "case": "retry",
+      "output": "1.0"
+    },
+    {
+      "node": "15.3",
+      "case": "worked",
+      "output": "0.667"
+    },
+    {
+      "node": "15.3",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "15.3",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "15.3.1",
+      "case": "worked",
+      "output": "2.5"
+    },
+    {
+      "node": "15.3.1",
+      "case": "exercise",
+      "output": "0.5"
+    },
+    {
+      "node": "15.3.1",
+      "case": "retry",
+      "output": "4.0"
+    },
+    {
+      "node": "15.4",
+      "case": "worked",
+      "output": "(0.7, 0.6)"
+    },
+    {
+      "node": "15.4",
+      "case": "exercise",
+      "output": "(0.7, 0.7)"
+    },
+    {
+      "node": "15.4",
+      "case": "retry",
+      "output": "(0.7, 0.9)"
+    },
+    {
+      "node": "15.5",
+      "case": "worked",
+      "output": "0.5"
+    },
+    {
+      "node": "15.5",
+      "case": "exercise",
+      "output": "0.1"
+    },
+    {
+      "node": "15.5",
+      "case": "retry",
+      "output": "0.25"
+    },
+    {
+      "node": "15.6",
+      "case": "worked",
+      "output": "1"
+    },
+    {
+      "node": "15.6",
+      "case": "exercise",
+      "output": "-1"
+    },
+    {
+      "node": "15.6",
+      "case": "retry",
+      "output": "0"
+    },
+    {
+      "node": "15.6.1",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "15.6.1",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "15.6.1",
+      "case": "retry",
+      "output": "True"
+    },
+    {
+      "node": "15.6.2",
+      "case": "worked",
+      "output": "1"
+    },
+    {
+      "node": "15.6.2",
+      "case": "exercise",
+      "output": "0"
+    },
+    {
+      "node": "15.6.2",
+      "case": "retry",
+      "output": "0"
+    },
+    {
+      "node": "15.6.3",
+      "case": "worked",
+      "output": "24"
+    },
+    {
+      "node": "15.6.3",
+      "case": "exercise",
+      "output": "26"
+    },
+    {
+      "node": "15.6.3",
+      "case": "retry",
+      "output": "30"
+    },
+    {
+      "node": "15.6.4",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "15.6.4",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "15.6.4",
+      "case": "retry",
+      "output": "True"
+    },
+    {
+      "node": "15.7",
+      "case": "worked",
+      "output": "0.16"
+    },
+    {
+      "node": "15.7",
+      "case": "exercise",
+      "output": "0.25"
+    },
+    {
+      "node": "15.7",
+      "case": "retry",
+      "output": "0.4"
+    },
+    {
+      "node": "15.8",
+      "case": "worked",
+      "output": "2"
+    },
+    {
+      "node": "15.8",
+      "case": "exercise",
+      "output": "25"
+    },
+    {
+      "node": "15.8",
+      "case": "retry",
+      "output": "0"
+    },
+    {
+      "node": "15.8.1",
+      "case": "worked",
+      "output": "3 2 15"
+    },
+    {
+      "node": "15.8.1",
+      "case": "exercise",
+      "output": "4 1 15"
+    },
+    {
+      "node": "15.8.1",
+      "case": "retry",
+      "output": "5 0 15"
+    },
+    {
+      "node": "19.1",
+      "case": "worked",
+      "output": "3 3"
+    },
+    {
+      "node": "19.1",
+      "case": "exercise",
+      "output": "0 0"
+    },
+    {
+      "node": "19.1",
+      "case": "retry",
+      "output": "-2 -2"
+    },
+    {
+      "node": "19.2",
+      "case": "worked",
+      "output": "9 3"
+    },
+    {
+      "node": "19.2",
+      "case": "exercise",
+      "output": "1 8"
+    },
+    {
+      "node": "19.2",
+      "case": "retry",
+      "output": "4 4"
+    },
+    {
+      "node": "19.2.1",
+      "case": "worked",
+      "output": "5.0"
+    },
+    {
+      "node": "19.2.1",
+      "case": "exercise",
+      "output": "3.0"
+    },
+    {
+      "node": "19.2.1",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "19.3",
+      "case": "worked",
+      "output": "8.0"
+    },
+    {
+      "node": "19.3",
+      "case": "exercise",
+      "output": "5.0"
+    },
+    {
+      "node": "19.3",
+      "case": "retry",
+      "output": "3.0"
+    },
+    {
+      "node": "19.3.1",
+      "case": "worked",
+      "output": "16"
+    },
+    {
+      "node": "19.3.1",
+      "case": "exercise",
+      "output": "12"
+    },
+    {
+      "node": "19.3.1",
+      "case": "retry",
+      "output": "18"
+    },
+    {
+      "node": "19.4",
+      "case": "worked",
+      "output": "5.5"
+    },
+    {
+      "node": "19.4",
+      "case": "exercise",
+      "output": "4.0"
+    },
+    {
+      "node": "19.4",
+      "case": "retry",
+      "output": "4.0"
+    },
+    {
+      "node": "19.5",
+      "case": "worked",
+      "output": "1.0"
+    },
+    {
+      "node": "19.5",
+      "case": "exercise",
+      "output": "0.0"
+    },
+    {
+      "node": "19.5",
+      "case": "retry",
+      "output": "3.0"
+    },
+    {
+      "node": "19.6",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "19.6",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "19.6",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "19.7",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "19.7",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "19.7",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "23.1",
+      "case": "worked",
+      "output": "0.125"
+    },
+    {
+      "node": "23.1",
+      "case": "exercise",
+      "output": "0.25"
+    },
+    {
+      "node": "23.1",
+      "case": "retry",
+      "output": "0.25"
+    },
+    {
+      "node": "23.2",
+      "case": "worked",
+      "output": "2"
+    },
+    {
+      "node": "23.2",
+      "case": "exercise",
+      "output": "1"
+    },
+    {
+      "node": "23.2",
+      "case": "retry",
+      "output": "3"
+    },
+    {
+      "node": "23.2.1",
+      "case": "worked",
+      "output": "[0, 1, 2]"
+    },
+    {
+      "node": "23.2.1",
+      "case": "exercise",
+      "output": "[0]"
+    },
+    {
+      "node": "23.2.1",
+      "case": "retry",
+      "output": "[0, 1, 2, 3]"
+    },
+    {
+      "node": "23.2.2",
+      "case": "worked",
+      "output": "0.5"
+    },
+    {
+      "node": "23.2.2",
+      "case": "exercise",
+      "output": "-0.4"
+    },
+    {
+      "node": "23.2.2",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "23.2.3",
+      "case": "worked",
+      "output": "0.75"
+    },
+    {
+      "node": "23.2.3",
+      "case": "exercise",
+      "output": "0.634"
+    },
+    {
+      "node": "23.2.3",
+      "case": "retry",
+      "output": "0.9"
+    },
+    {
+      "node": "23.3",
+      "case": "worked",
+      "output": "8"
+    },
+    {
+      "node": "23.3",
+      "case": "exercise",
+      "output": "16"
+    },
+    {
+      "node": "23.3",
+      "case": "retry",
+      "output": "24"
+    },
+    {
+      "node": "23.3.1",
+      "case": "worked",
+      "output": "6"
+    },
+    {
+      "node": "23.3.1",
+      "case": "exercise",
+      "output": "12"
+    },
+    {
+      "node": "23.3.1",
+      "case": "retry",
+      "output": "0"
+    },
+    {
+      "node": "23.3.2",
+      "case": "worked",
+      "output": "4"
+    },
+    {
+      "node": "23.3.2",
+      "case": "exercise",
+      "output": "-4"
+    },
+    {
+      "node": "23.3.2",
+      "case": "retry",
+      "output": "0"
+    },
+    {
+      "node": "23.3.3",
+      "case": "worked",
+      "output": "['A']"
+    },
+    {
+      "node": "23.3.3",
+      "case": "exercise",
+      "output": "['B']"
+    },
+    {
+      "node": "23.3.3",
+      "case": "retry",
+      "output": "[]"
+    },
+    {
+      "node": "23.3.4",
+      "case": "worked",
+      "output": "allow"
+    },
+    {
+      "node": "23.3.4",
+      "case": "exercise",
+      "output": "deny"
+    },
+    {
+      "node": "23.3.4",
+      "case": "retry",
+      "output": "deny"
+    },
+    {
+      "node": "23.3.5",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "23.3.5",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "23.3.5",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "23.3.6",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "23.3.6",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "23.3.6",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "23.4",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "23.4",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "23.4",
+      "case": "retry",
+      "output": "True"
+    },
+    {
+      "node": "23.5",
+      "case": "worked",
+      "output": "0.667"
+    },
+    {
+      "node": "23.5",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "23.5",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "23.6",
+      "case": "worked",
+      "output": "4"
+    },
+    {
+      "node": "23.6",
+      "case": "exercise",
+      "output": "7"
+    },
+    {
+      "node": "23.6",
+      "case": "retry",
+      "output": "3"
+    },
+    {
+      "node": "23.6.1",
+      "case": "worked",
+      "output": "0.5"
+    },
+    {
+      "node": "23.6.1",
+      "case": "exercise",
+      "output": "0.269"
+    },
+    {
+      "node": "23.6.1",
+      "case": "retry",
+      "output": "0.731"
+    },
+    {
+      "node": "23.7",
+      "case": "worked",
+      "output": "2"
+    },
+    {
+      "node": "23.7",
+      "case": "exercise",
+      "output": "4"
+    },
+    {
+      "node": "23.7",
+      "case": "retry",
+      "output": "1"
+    },
+    {
+      "node": "23.8",
+      "case": "worked",
+      "output": "answer"
+    },
+    {
+      "node": "23.8",
+      "case": "exercise",
+      "output": "abstain"
+    },
+    {
+      "node": "23.8",
+      "case": "retry",
+      "output": "abstain"
+    },
+    {
+      "node": "24.1",
+      "case": "worked",
+      "output": "4.5 vs 2"
+    },
+    {
+      "node": "24.1",
+      "case": "exercise",
+      "output": "1.0 vs 2"
+    },
+    {
+      "node": "24.1",
+      "case": "retry",
+      "output": "2.0 vs 2"
+    },
+    {
+      "node": "24.2",
+      "case": "worked",
+      "output": "2.0"
+    },
+    {
+      "node": "24.2",
+      "case": "exercise",
+      "output": "0.5"
+    },
+    {
+      "node": "24.2",
+      "case": "retry",
+      "output": "5.0"
+    },
+    {
+      "node": "24.3",
+      "case": "worked",
+      "output": "3.5"
+    },
+    {
+      "node": "24.3",
+      "case": "exercise",
+      "output": "2"
+    },
+    {
+      "node": "24.3",
+      "case": "retry",
+      "output": "2"
+    },
+    {
+      "node": "24.4",
+      "case": "worked",
+      "output": "2.0"
+    },
+    {
+      "node": "24.4",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "24.4",
+      "case": "retry",
+      "output": "4.0"
+    },
+    {
+      "node": "24.4.1",
+      "case": "worked",
+      "output": "3.0"
+    },
+    {
+      "node": "24.4.1",
+      "case": "exercise",
+      "output": "2.0"
+    },
+    {
+      "node": "24.4.1",
+      "case": "retry",
+      "output": "1.5"
+    },
+    {
+      "node": "24.4.2",
+      "case": "worked",
+      "output": "1.0"
+    },
+    {
+      "node": "24.4.2",
+      "case": "exercise",
+      "output": "-0.5"
+    },
+    {
+      "node": "24.4.2",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "24.4.3",
+      "case": "worked",
+      "output": "1.0"
+    },
+    {
+      "node": "24.4.3",
+      "case": "exercise",
+      "output": "-2.0"
+    },
+    {
+      "node": "24.4.3",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "24.4.4",
+      "case": "worked",
+      "output": "frozen evaluation"
+    },
+    {
+      "node": "24.4.4",
+      "case": "exercise",
+      "output": "discard evaluation"
+    },
+    {
+      "node": "24.4.4",
+      "case": "retry",
+      "output": "frozen evaluation"
+    },
+    {
+      "node": "24.5",
+      "case": "worked",
+      "output": "0.667"
+    },
+    {
+      "node": "24.5",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "24.5",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "24.6",
+      "case": "worked",
+      "output": "1.731"
+    },
+    {
+      "node": "24.6",
+      "case": "exercise",
+      "output": "0.865"
+    },
+    {
+      "node": "24.6",
+      "case": "retry",
+      "output": "0.547"
+    },
+    {
+      "node": "24.6.1",
+      "case": "worked",
+      "output": "1.0"
+    },
+    {
+      "node": "24.6.1",
+      "case": "exercise",
+      "output": "5.0"
+    },
+    {
+      "node": "24.6.1",
+      "case": "retry",
+      "output": "no support"
+    },
+    {
+      "node": "24.7",
+      "case": "worked",
+      "output": "True False"
+    },
+    {
+      "node": "24.7",
+      "case": "exercise",
+      "output": "False True"
+    },
+    {
+      "node": "24.7",
+      "case": "retry",
+      "output": "False False"
+    },
+    {
+      "node": "26.1",
+      "case": "worked",
+      "output": "['data']"
+    },
+    {
+      "node": "26.1",
+      "case": "exercise",
+      "output": "[]"
+    },
+    {
+      "node": "26.1",
+      "case": "retry",
+      "output": "['code', 'env']"
+    },
+    {
+      "node": "26.2",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "26.2",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "26.2",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "26.2.1",
+      "case": "worked",
+      "output": "1.0"
+    },
+    {
+      "node": "26.2.1",
+      "case": "exercise",
+      "output": "0.0"
+    },
+    {
+      "node": "26.2.1",
+      "case": "retry",
+      "output": "2.5"
+    },
+    {
+      "node": "26.3",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "26.3",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "26.3",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "26.4",
+      "case": "worked",
+      "output": "['raw', 'features', 'fit', 'evaluate']"
+    },
+    {
+      "node": "26.4",
+      "case": "exercise",
+      "output": "['features', 'fit', 'evaluate']"
+    },
+    {
+      "node": "26.4",
+      "case": "retry",
+      "output": "['fit', 'evaluate']"
+    },
+    {
+      "node": "26.4.1",
+      "case": "worked",
+      "output": "1.0"
+    },
+    {
+      "node": "26.4.1",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "26.4.1",
+      "case": "retry",
+      "output": "reject"
+    },
+    {
+      "node": "26.5",
+      "case": "worked",
+      "output": "hold"
+    },
+    {
+      "node": "26.5",
+      "case": "exercise",
+      "output": "eligible"
+    },
+    {
+      "node": "26.5",
+      "case": "retry",
+      "output": "hold"
+    },
+    {
+      "node": "26.5.1",
+      "case": "worked",
+      "output": "model-1"
+    },
+    {
+      "node": "26.5.1",
+      "case": "exercise",
+      "output": "model-2"
+    },
+    {
+      "node": "26.5.1",
+      "case": "retry",
+      "output": "model-1"
+    },
+    {
+      "node": "26.6",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "26.6",
+      "case": "exercise",
+      "output": "True"
+    },
+    {
+      "node": "26.6",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "26.7",
+      "case": "worked",
+      "output": "['schema']"
+    },
+    {
+      "node": "26.7",
+      "case": "exercise",
+      "output": "[]"
+    },
+    {
+      "node": "26.7",
+      "case": "retry",
+      "output": "['time', 'version']"
+    },
+    {
+      "node": "27.1",
+      "case": "worked",
+      "output": "7"
+    },
+    {
+      "node": "27.1",
+      "case": "exercise",
+      "output": "1"
+    },
+    {
+      "node": "27.1",
+      "case": "retry",
+      "output": "0"
+    },
+    {
+      "node": "27.1.1",
+      "case": "worked",
+      "output": "2"
+    },
+    {
+      "node": "27.1.1",
+      "case": "exercise",
+      "output": "1"
+    },
+    {
+      "node": "27.1.1",
+      "case": "retry",
+      "output": "3"
+    },
+    {
+      "node": "27.2",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "27.2",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "27.2",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "27.3",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "27.3",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "27.3",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "27.4",
+      "case": "worked",
+      "output": "6 requests/s"
+    },
+    {
+      "node": "27.4",
+      "case": "exercise",
+      "output": "4 requests/s"
+    },
+    {
+      "node": "27.4",
+      "case": "retry",
+      "output": "10 requests/s"
+    },
+    {
+      "node": "27.5",
+      "case": "worked",
+      "output": "32 bytes"
+    },
+    {
+      "node": "27.5",
+      "case": "exercise",
+      "output": "8 bytes"
+    },
+    {
+      "node": "27.5",
+      "case": "retry",
+      "output": "16 bytes"
+    },
+    {
+      "node": "27.6",
+      "case": "worked",
+      "output": "rollback"
+    },
+    {
+      "node": "27.6",
+      "case": "exercise",
+      "output": "continue monitoring"
+    },
+    {
+      "node": "27.6",
+      "case": "retry",
+      "output": "continue monitoring"
+    },
+    {
+      "node": "27.7",
+      "case": "worked",
+      "output": "40"
+    },
+    {
+      "node": "27.7",
+      "case": "exercise",
+      "output": "0"
+    },
+    {
+      "node": "27.7",
+      "case": "retry",
+      "output": "0"
+    },
+    {
+      "node": "27.7.1",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "27.7.1",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "27.7.1",
+      "case": "retry",
+      "output": "True"
+    },
+    {
+      "node": "30.1",
+      "case": "worked",
+      "output": "3 rows; 2 entities"
+    },
+    {
+      "node": "30.1",
+      "case": "exercise",
+      "output": "3 rows; 3 entities"
+    },
+    {
+      "node": "30.1",
+      "case": "retry",
+      "output": "3 rows; 1 entities"
+    },
+    {
+      "node": "30.1.1",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "30.1.1",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "30.1.1",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "30.2",
+      "case": "worked",
+      "output": "0.75"
+    },
+    {
+      "node": "30.2",
+      "case": "exercise",
+      "output": "0.25"
+    },
+    {
+      "node": "30.2",
+      "case": "retry",
+      "output": "1.0"
+    },
+    {
+      "node": "30.2.1",
+      "case": "worked",
+      "output": "['T1']"
+    },
+    {
+      "node": "30.2.1",
+      "case": "exercise",
+      "output": "['T2']"
+    },
+    {
+      "node": "30.2.1",
+      "case": "retry",
+      "output": "[]"
+    },
+    {
+      "node": "30.2.2",
+      "case": "worked",
+      "output": "0.75"
+    },
+    {
+      "node": "30.2.2",
+      "case": "exercise",
+      "output": "0.25"
+    },
+    {
+      "node": "30.2.2",
+      "case": "retry",
+      "output": "undefined"
+    },
+    {
+      "node": "30.2.3",
+      "case": "worked",
+      "output": "['prior_contacts']"
+    },
+    {
+      "node": "30.2.3",
+      "case": "exercise",
+      "output": "['channel']"
+    },
+    {
+      "node": "30.2.3",
+      "case": "retry",
+      "output": "[]"
+    },
+    {
+      "node": "30.2.4",
+      "case": "worked",
+      "output": "0.75"
+    },
+    {
+      "node": "30.2.4",
+      "case": "exercise",
+      "output": "0.5"
+    },
+    {
+      "node": "30.2.4",
+      "case": "retry",
+      "output": "1.0"
+    },
+    {
+      "node": "30.2.5",
+      "case": "worked",
+      "output": "14.0 mm"
+    },
+    {
+      "node": "30.2.5",
+      "case": "exercise",
+      "output": "47.0 mm"
+    },
+    {
+      "node": "30.2.5",
+      "case": "retry",
+      "output": "59.0 mm"
+    },
+    {
+      "node": "30.3",
+      "case": "worked",
+      "output": "3.0"
+    },
+    {
+      "node": "30.3",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "30.3",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "30.3.1",
+      "case": "worked",
+      "output": "36 thousands"
+    },
+    {
+      "node": "30.3.1",
+      "case": "exercise",
+      "output": "30 thousands"
+    },
+    {
+      "node": "30.3.1",
+      "case": "retry",
+      "output": "44 thousands"
+    },
+    {
+      "node": "30.3.2",
+      "case": "worked",
+      "output": "5.0 thousands"
+    },
+    {
+      "node": "30.3.2",
+      "case": "exercise",
+      "output": "10.0 thousands"
+    },
+    {
+      "node": "30.3.2",
+      "case": "retry",
+      "output": "20.0 thousands"
+    },
+    {
+      "node": "30.3.3",
+      "case": "worked",
+      "output": "250000 dollars"
+    },
+    {
+      "node": "30.3.3",
+      "case": "exercise",
+      "output": "120000 dollars"
+    },
+    {
+      "node": "30.3.3",
+      "case": "retry",
+      "output": "75000 dollars"
+    },
+    {
+      "node": "30.3.4",
+      "case": "worked",
+      "output": "1 rating steps"
+    },
+    {
+      "node": "30.3.4",
+      "case": "exercise",
+      "output": "3 rating steps"
+    },
+    {
+      "node": "30.3.4",
+      "case": "retry",
+      "output": "0 rating steps"
+    },
+    {
+      "node": "30.4",
+      "case": "worked",
+      "output": "1.0"
+    },
+    {
+      "node": "30.4",
+      "case": "exercise",
+      "output": "0.0"
+    },
+    {
+      "node": "30.4",
+      "case": "retry",
+      "output": "0.502"
+    },
+    {
+      "node": "30.4.1",
+      "case": "worked",
+      "output": "784 features"
+    },
+    {
+      "node": "30.4.1",
+      "case": "exercise",
+      "output": "4 features"
+    },
+    {
+      "node": "30.4.1",
+      "case": "retry",
+      "output": "196 features"
+    },
+    {
+      "node": "30.4.2",
+      "case": "worked",
+      "output": "0.8"
+    },
+    {
+      "node": "30.4.2",
+      "case": "exercise",
+      "output": "0.4"
+    },
+    {
+      "node": "30.4.2",
+      "case": "retry",
+      "output": "1.0"
+    },
+    {
+      "node": "30.5",
+      "case": "worked",
+      "output": "[2, 2]"
+    },
+    {
+      "node": "30.5",
+      "case": "exercise",
+      "output": "[3]"
+    },
+    {
+      "node": "30.5",
+      "case": "retry",
+      "output": "[1, 2]"
+    },
+    {
+      "node": "30.5.1",
+      "case": "worked",
+      "output": "1.414"
+    },
+    {
+      "node": "30.5.1",
+      "case": "exercise",
+      "output": "1.02"
+    },
+    {
+      "node": "30.5.1",
+      "case": "retry",
+      "output": "1.0"
+    },
+    {
+      "node": "30.6",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "30.6",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "30.6",
+      "case": "retry",
+      "output": "True"
+    },
+    {
+      "node": "30.6.1",
+      "case": "worked",
+      "output": "1000 True"
+    },
+    {
+      "node": "30.6.1",
+      "case": "exercise",
+      "output": "50 True"
+    },
+    {
+      "node": "30.6.1",
+      "case": "retry",
+      "output": "100 False"
+    },
+    {
+      "node": "30.7",
+      "case": "worked",
+      "output": "speaker"
+    },
+    {
+      "node": "30.7",
+      "case": "exercise",
+      "output": "time"
+    },
+    {
+      "node": "30.7",
+      "case": "retry",
+      "output": "query family"
+    },
+    {
+      "node": "31.1",
+      "case": "worked",
+      "output": "0.5"
+    },
+    {
+      "node": "31.1",
+      "case": "exercise",
+      "output": "0.0"
+    },
+    {
+      "node": "31.1",
+      "case": "retry",
+      "output": "2.0"
+    },
+    {
+      "node": "31.2",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "31.2",
+      "case": "exercise",
+      "output": "True"
+    },
+    {
+      "node": "31.2",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "31.3",
+      "case": "worked",
+      "output": "1"
+    },
+    {
+      "node": "31.3",
+      "case": "exercise",
+      "output": "0"
+    },
+    {
+      "node": "31.3",
+      "case": "retry",
+      "output": "2"
+    },
+    {
+      "node": "31.4",
+      "case": "worked",
+      "output": "False"
+    },
+    {
+      "node": "31.4",
+      "case": "exercise",
+      "output": "True"
+    },
+    {
+      "node": "31.4",
+      "case": "retry",
+      "output": "True"
+    },
+    {
+      "node": "31.5",
+      "case": "worked",
+      "output": "['split']"
+    },
+    {
+      "node": "31.5",
+      "case": "exercise",
+      "output": "[]"
+    },
+    {
+      "node": "31.5",
+      "case": "retry",
+      "output": "['question', 'run']"
+    },
+    {
+      "node": "31.5.1",
+      "case": "worked",
+      "output": "True 0.8"
+    },
+    {
+      "node": "31.5.1",
+      "case": "exercise",
+      "output": "False 0.6"
+    },
+    {
+      "node": "31.5.1",
+      "case": "retry",
+      "output": "False 1.0"
+    },
+    {
+      "node": "34.1",
+      "case": "worked",
+      "output": "review"
+    },
+    {
+      "node": "34.1",
+      "case": "exercise",
+      "output": "automatic"
+    },
+    {
+      "node": "34.1",
+      "case": "retry",
+      "output": "automatic"
+    },
+    {
+      "node": "34.1.1",
+      "case": "worked",
+      "output": "1.0 0.25"
+    },
+    {
+      "node": "34.1.1",
+      "case": "exercise",
+      "output": "0.75 0.333"
+    },
+    {
+      "node": "34.1.1",
+      "case": "retry",
+      "output": "0.5 0.0"
+    },
+    {
+      "node": "34.2",
+      "case": "worked",
+      "output": "5"
+    },
+    {
+      "node": "34.2",
+      "case": "exercise",
+      "output": "1"
+    },
+    {
+      "node": "34.2",
+      "case": "retry",
+      "output": "9"
+    },
+    {
+      "node": "34.2.1",
+      "case": "worked",
+      "output": "mean slope 2.0 predictive variance at 2 3.0"
+    },
+    {
+      "node": "34.2.1",
+      "case": "exercise",
+      "output": "mean slope 1.0 predictive variance at 2 3.0"
+    },
+    {
+      "node": "34.2.1",
+      "case": "retry",
+      "output": "mean slope -1.0 predictive variance at 2 3.0"
+    },
+    {
+      "node": "34.2.2",
+      "case": "worked",
+      "output": "0.607"
+    },
+    {
+      "node": "34.2.2",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "34.2.2",
+      "case": "retry",
+      "output": "0.011"
+    },
+    {
+      "node": "34.2.3",
+      "case": "worked",
+      "output": "12.0"
+    },
+    {
+      "node": "34.2.3",
+      "case": "exercise",
+      "output": "15.0"
+    },
+    {
+      "node": "34.2.3",
+      "case": "retry",
+      "output": "10.0"
+    },
+    {
+      "node": "34.3",
+      "case": "worked",
+      "output": "0.18"
+    },
+    {
+      "node": "34.3",
+      "case": "exercise",
+      "output": "0.45"
+    },
+    {
+      "node": "34.3",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "34.3.1",
+      "case": "worked",
+      "output": "0.692"
+    },
+    {
+      "node": "34.3.1",
+      "case": "exercise",
+      "output": "0.9"
+    },
+    {
+      "node": "34.3.1",
+      "case": "retry",
+      "output": "0.5"
+    },
+    {
+      "node": "34.4",
+      "case": "worked",
+      "output": "8 12 4"
+    },
+    {
+      "node": "34.4",
+      "case": "exercise",
+      "output": "10 10 0"
+    },
+    {
+      "node": "34.4",
+      "case": "retry",
+      "output": "6 14 8"
+    },
+    {
+      "node": "34.4.1",
+      "case": "worked",
+      "output": "2"
+    },
+    {
+      "node": "34.4.1",
+      "case": "exercise",
+      "output": "4"
+    },
+    {
+      "node": "34.4.1",
+      "case": "retry",
+      "output": "inf"
+    },
+    {
+      "node": "34.4.2",
+      "case": "worked",
+      "output": "0.667"
+    },
+    {
+      "node": "34.4.2",
+      "case": "exercise",
+      "output": "0"
+    },
+    {
+      "node": "34.4.2",
+      "case": "retry",
+      "output": "2.667"
+    },
+    {
+      "node": "34.4.3",
+      "case": "worked",
+      "output": "[0, 1]"
+    },
+    {
+      "node": "34.4.3",
+      "case": "exercise",
+      "output": "[0]"
+    },
+    {
+      "node": "34.4.3",
+      "case": "retry",
+      "output": "[]"
+    },
+    {
+      "node": "35.1",
+      "case": "worked",
+      "output": "3 failures among 5"
+    },
+    {
+      "node": "35.1",
+      "case": "exercise",
+      "output": "0 failures among 2"
+    },
+    {
+      "node": "35.1",
+      "case": "retry",
+      "output": "3 failures among 3"
+    },
+    {
+      "node": "35.1.1",
+      "case": "worked",
+      "output": "2"
+    },
+    {
+      "node": "35.1.1",
+      "case": "exercise",
+      "output": "1"
+    },
+    {
+      "node": "35.1.1",
+      "case": "retry",
+      "output": "2"
+    },
+    {
+      "node": "35.2",
+      "case": "worked",
+      "output": "0.533"
+    },
+    {
+      "node": "35.2",
+      "case": "exercise",
+      "output": "0.4"
+    },
+    {
+      "node": "35.2",
+      "case": "retry",
+      "output": "0.6"
+    },
+    {
+      "node": "35.2.1",
+      "case": "worked",
+      "output": "2.0"
+    },
+    {
+      "node": "35.2.1",
+      "case": "exercise",
+      "output": "0.5"
+    },
+    {
+      "node": "35.2.1",
+      "case": "retry",
+      "output": "1.0"
+    },
+    {
+      "node": "35.3",
+      "case": "worked",
+      "output": "concordant"
+    },
+    {
+      "node": "35.3",
+      "case": "exercise",
+      "output": "unknown"
+    },
+    {
+      "node": "35.3",
+      "case": "retry",
+      "output": "concordant"
+    },
+    {
+      "node": "35.3.1",
+      "case": "worked",
+      "output": "0.05"
+    },
+    {
+      "node": "35.3.1",
+      "case": "exercise",
+      "output": "0.45"
+    },
+    {
+      "node": "35.3.1",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "36.1",
+      "case": "worked",
+      "output": "[0, 1]"
+    },
+    {
+      "node": "36.1",
+      "case": "exercise",
+      "output": "[1]"
+    },
+    {
+      "node": "36.1",
+      "case": "retry",
+      "output": "[]"
+    },
+    {
+      "node": "36.1.1",
+      "case": "worked",
+      "output": "1.0"
+    },
+    {
+      "node": "36.1.1",
+      "case": "exercise",
+      "output": "1.375"
+    },
+    {
+      "node": "36.1.1",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "36.2",
+      "case": "worked",
+      "output": "0.6"
+    },
+    {
+      "node": "36.2",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "36.2",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "36.2.1",
+      "case": "worked",
+      "output": "eligible"
+    },
+    {
+      "node": "36.2.1",
+      "case": "exercise",
+      "output": "missed"
+    },
+    {
+      "node": "36.2.1",
+      "case": "retry",
+      "output": "eligible"
+    },
+    {
+      "node": "36.3",
+      "case": "worked",
+      "output": "0.5"
+    },
+    {
+      "node": "36.3",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "36.3",
+      "case": "retry",
+      "output": "0"
+    },
+    {
+      "node": "36.3.1",
+      "case": "worked",
+      "output": "0.5"
+    },
+    {
+      "node": "36.3.1",
+      "case": "exercise",
+      "output": "1.0"
+    },
+    {
+      "node": "36.3.1",
+      "case": "retry",
+      "output": "0.0"
+    },
+    {
+      "node": "38.1",
+      "case": "worked",
+      "output": "True"
+    },
+    {
+      "node": "38.1",
+      "case": "exercise",
+      "output": "False"
+    },
+    {
+      "node": "38.1",
+      "case": "retry",
+      "output": "False"
+    },
+    {
+      "node": "38.1.1",
+      "case": "worked",
+      "output": "[]"
+    },
+    {
+      "node": "38.1.1",
+      "case": "exercise",
+      "output": "['b']"
+    },
+    {
+      "node": "38.1.1",
+      "case": "retry",
+      "output": "['a', 'b']"
+    },
+    {
+      "node": "38.2",
+      "case": "worked",
+      "output": "[0.02, -0.02, 0.04]"
+    },
+    {
+      "node": "38.2",
+      "case": "exercise",
+      "output": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "node": "38.2",
+      "case": "retry",
+      "output": "[-0.04, -0.02, -0.01]"
+    },
+    {
+      "node": "38.2.1",
+      "case": "worked",
+      "output": "0.3"
+    },
+    {
+      "node": "38.2.1",
+      "case": "exercise",
+      "output": "0.0"
+    },
+    {
+      "node": "38.2.1",
+      "case": "retry",
+      "output": "-0.2"
+    },
+    {
+      "node": "38.3",
+      "case": "worked",
+      "output": "['north']"
+    },
+    {
+      "node": "38.3",
+      "case": "exercise",
+      "output": "[]"
+    },
+    {
+      "node": "38.3",
+      "case": "retry",
+      "output": "['east']"
+    },
+    {
+      "node": "38.3.1",
+      "case": "worked",
+      "output": "200 metres"
+    },
+    {
+      "node": "38.3.1",
+      "case": "exercise",
+      "output": "0 metres"
+    },
+    {
+      "node": "38.3.1",
+      "case": "retry",
+      "output": "1500 metres"
+    },
+    {
+      "node": "38.3.2",
+      "case": "worked",
+      "output": "residual 0 boundary error 10"
+    },
+    {
+      "node": "38.3.2",
+      "case": "exercise",
+      "output": "residual 0 boundary error 0"
+    },
+    {
+      "node": "38.3.2",
+      "case": "retry",
+      "output": "residual -6 boundary error 0"
+    },
+    {
+      "node": "38.3.3",
+      "case": "worked",
+      "output": "B"
+    },
+    {
+      "node": "38.3.3",
+      "case": "exercise",
+      "output": "C"
+    },
+    {
+      "node": "38.3.3",
+      "case": "retry",
+      "output": "abstain"
+    },
+    {
+      "node": "39.1",
+      "case": "worked",
+      "output": "['metrics', 'split']"
+    },
+    {
+      "node": "39.1",
+      "case": "exercise",
+      "output": "[]"
+    },
+    {
+      "node": "39.1",
+      "case": "retry",
+      "output": "['metrics', 'serving', 'split']"
+    },
+    {
+      "node": "39.1.1",
+      "case": "worked",
+      "output": "['transfer']"
+    },
+    {
+      "node": "39.1.1",
+      "case": "exercise",
+      "output": "[]"
+    },
+    {
+      "node": "39.1.1",
+      "case": "retry",
+      "output": "['prediction', 'run', 'transfer']"
+    },
+    {
+      "node": "39.2",
+      "case": "worked",
+      "output": "[0, 1, 1]"
+    },
+    {
+      "node": "39.2",
+      "case": "exercise",
+      "output": "[0, 0, 1]"
+    },
+    {
+      "node": "39.2",
+      "case": "retry",
+      "output": "[1, 1, 1]"
+    },
+    {
+      "node": "39.2.1",
+      "case": "worked",
+      "output": "A 7 B 9"
+    },
+    {
+      "node": "39.2.1",
+      "case": "exercise",
+      "output": "A 4 B 3"
+    },
+    {
+      "node": "39.2.1",
+      "case": "retry",
+      "output": "A 11 B 17"
+    },
+    {
+      "node": "39.3",
+      "case": "worked",
+      "output": "hold"
+    },
+    {
+      "node": "39.3",
+      "case": "exercise",
+      "output": "ready for review"
+    },
+    {
+      "node": "39.3",
+      "case": "retry",
+      "output": "hold"
+    },
+    {
+      "node": "39.3.1",
+      "case": "worked",
+      "output": "5 minutes saved"
+    },
+    {
+      "node": "39.3.1",
+      "case": "exercise",
+      "output": "0 minutes saved"
+    },
+    {
+      "node": "39.3.1",
+      "case": "retry",
+      "output": "-3 minutes saved"
+    },
+    {
+      "node": "39.3.2",
+      "case": "worked",
+      "output": "2 of 4"
+    },
+    {
+      "node": "39.3.2",
+      "case": "exercise",
+      "output": "1 of 4"
+    },
+    {
+      "node": "39.3.2",
+      "case": "retry",
+      "output": "3 of 4"
+    },
+    {
+      "node": "39.4",
+      "case": "worked",
+      "output": "2 uncovered days"
+    },
+    {
+      "node": "39.4",
+      "case": "exercise",
+      "output": "0 uncovered days"
+    },
+    {
+      "node": "39.4",
+      "case": "retry",
+      "output": "0 uncovered days"
+    },
+    {
+      "node": "39.4.1",
+      "case": "worked",
+      "output": "[1, 1, 1]"
+    },
+    {
+      "node": "39.4.1",
+      "case": "exercise",
+      "output": "[0, 0, 0]"
+    },
+    {
+      "node": "39.4.1",
+      "case": "retry",
+      "output": "[-2, 1, -3]"
+    }
+  ]
+}

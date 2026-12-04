@@ -1,0 +1,62 @@
+{
+  "document": "docs/classical-method-depth-workshop.md",
+  "source_sha256": "ac9c3d31db8b474e432c76f6f9cf3ffec7d977afc02ec834302df0b171eac729",
+  "interpreter": "C:\\Program Files\\Python312\\python.exe",
+  "results": [
+    {
+      "case": "clusters",
+      "passed": true,
+      "stdout": "mini-batch 2 0 1.0\nHDBSCAN 2 0 1.0\nOPTICS 2 0 1.0\nMean Shift 2 0 1.0\nspectral 2 0 1.0\naffinity 4 0 0.449438\nBIRCH 2 0 1.0\n",
+      "stderr": "",
+      "expected": "mini-batch 2 0 1.0\nHDBSCAN 2 0 1.0\nOPTICS 2 0 1.0\nMean Shift 2 0 1.0\nspectral 2 0 1.0\naffinity 4 0 0.449438\nBIRCH 2 0 1.0",
+      "changed_input_solution_checked": true,
+      "code_sha256": "3ebae0bb2266061671f1a9f43df77c834acb81581bbab700a1bd94a657a07956"
+    },
+    {
+      "case": "decomposition",
+      "passed": true,
+      "stdout": "PCA shape [2, 1] finite True\nincremental shape [2, 1] finite True\nsparse shape [2, 1] finite True\nkernel shape [2, 1] finite True\nICA shape [2, 2] finite True\nfactor shape [2, 1] finite True\nNMF nonnegative reconstruction True\n",
+      "stderr": "",
+      "expected": "PCA shape [2, 1] finite True\nincremental shape [2, 1] finite True\nsparse shape [2, 1] finite True\nkernel shape [2, 1] finite True\nICA shape [2, 2] finite True\nfactor shape [2, 1] finite True\nNMF nonnegative reconstruction True",
+      "changed_input_solution_checked": true,
+      "code_sha256": "91650f468c982c0ee55084ba43132d8745f3d4cf950c0a70a3cc47769d9f2f6d"
+    },
+    {
+      "case": "adaptive",
+      "passed": true,
+      "stdout": "SGD [0.9, 1.0]\nmomentum [0.9, 0.91]\nNesterov [0.81, 0.919]\nAdaGrad [0.9, 0.970711]\nRMSProp [0.683772, 0.913188]\nAdam [0.9, 0.905263]\nAdamW [0.89, 0.886363]\n",
+      "stderr": "",
+      "expected": "SGD [0.9, 1.0]\nmomentum [0.9, 0.91]\nNesterov [0.81, 0.919]\nAdaGrad [0.9, 0.970711]\nRMSProp [0.683772, 0.913188]\nAdam [0.9, 0.905263]\nAdamW [0.89, 0.886363]",
+      "changed_input_solution_checked": true,
+      "code_sha256": "b99ab934b263f9071393b689f04274bd5695a117d5c7a820a5726e5165f41c1e"
+    },
+    {
+      "case": "resampling",
+      "passed": true,
+      "stdout": "synthetic minority point [1.0, 3.0]\n",
+      "stderr": "",
+      "expected": "synthetic minority point [1.0, 3.0]",
+      "changed_input_solution_checked": true,
+      "code_sha256": "6794123912eef9f607933a730b31da9bc29eb46b4a9ad0e48afe536f60c7aece"
+    },
+    {
+      "case": "weighted-risk",
+      "passed": true,
+      "stdout": "fitted frequencies 0.1 0.5\ntraining cost {0: 18, 1: 9} chosen constant 1\n",
+      "stderr": "",
+      "expected": "fitted frequencies 0.1 0.5\ntraining cost {0: 18, 1: 9} chosen constant 1",
+      "changed_input_solution_checked": true,
+      "code_sha256": "af0b0ae952dcdf44e02f3dd93cf0fc26545e4c9da5f620c923c320b4cde2f0c4"
+    },
+    {
+      "case": "neighbors",
+      "passed": true,
+      "stdout": "neighbor response mean 7.0 minutes\n",
+      "stderr": "",
+      "expected": "neighbor response mean 7.0 minutes",
+      "changed_input_solution_checked": true,
+      "code_sha256": "707cee4839f5ffe0f38421af1db33d630e4b964b55c4b28a7d3def79c47798a8"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "worked_blocks": 9,
+  "independent_changed": [
+    {
+      "case": "schedule",
+      "changed_cases": 2
+    },
+    {
+      "case": "teacher compression",
+      "fresh_outputs": [
+        -7,
+        -1,
+        8
+      ]
+    },
+    {
+      "case": "PageRank",
+      "damping": 0.5,
+      "independent_solution": [
+        0.2564102564102564,
+        0.3846153846153846,
+        0.3589743589743589
+      ]
+    }
+  ]
+}

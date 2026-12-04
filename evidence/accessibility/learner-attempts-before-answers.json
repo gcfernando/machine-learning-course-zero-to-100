@@ -1,0 +1,371 @@
+[
+  {
+    "chapter": 0,
+    "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+    "quiz": "Open Chapter 32, find its Python setup topic, and open the section that verifies the interpreter. Write its lesson ID and a relative path from the course folder. Return here through the chapter link. Explain which page gives the smaller action. Produce the requested path, calculation or check and one sentence explaining your decision. Attempt it before opening the answer.",
+    "prediction": "Section32.2.1, 32-getting-started-from-zero/02-python-setup/01-verify-and-run.md. The section gives the specific interpreter action.",
+    "attempt_code": "from pathlib import Path\np=Path(\"32-getting-started-from-zero/02-python-setup/01-verify-and-run.md\")\nassert p.exists() and \"node-id: 32.2.1\" in p.read_text(encoding=\"utf-8\")\nprint(p.as_posix())",
+    "author_familiarity": "prior author or gap-audit retest",
+    "expected_error": null
+  },
+  {
+    "chapter": 1,
+    "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/README.md",
+    "quiz": "A new batch holds 1, 3 and 5 items. Change the saved script or a personal copy. Before running, write the three running totals. Run it and explain why the last total equals the last printed parcel count. Produce all four lines. Attempt this before opening the answer.",
+    "prediction": "Running totals1,4,9 parcels; final total9.",
+    "attempt_code": "counts = [1, 3, 5]\ntotal = 0\nfor count in counts:\n    total = total + count\n    print(\"running total\", total)\nprint(\"parcels\", total)",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 2,
+    "path": "02-mathematical-foundations/01-linear-algebra/README.md",
+    "quiz": "Change bag B to [3, 2] kg. Produce the combined vector and its doubled values. Explain why adding the first bag's books to the second bag's food changes the question. Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "Combined [5,5] kg; doubled [10,10]. Match like field positions.",
+    "attempt_code": "a = [2, 3]\nb = [3, 2]\ncombined = [a[0] + b[0], a[1] + b[1]]\nprint(combined)\nprint([2 * value for value in combined])",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 3,
+    "path": "03-probability-and-statistics/01-probability-theory/README.md",
+    "quiz": "Use A, B, B, B and C. Find the chance of B and explain the denominator. Try the change on paper before opening the answer.",
+    "prediction": "B has3 tickets among5, probability0.6.",
+    "attempt_code": "tickets = ['A','B','B','B','C']\nfavorable = tickets.count('B')\nprint(favorable, len(tickets))\nprint(favorable / len(tickets))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 4,
+    "path": "04-machine-learning-fundamentals/01-what-is-machine-learning/README.md",
+    "quiz": "A store charges exactly two currency units per parcel by policy. Another wants to predict tomorrow\u2019s demand from historical demand. Decide which question warrants learning. For training rows (1,No), (3,Yes), (4,Yes), compare cutoffs two and four and freeze your choice. Show your calculation, run the changed program and interpret the result in one or two sentences. Use only the fitting inputs for choices. Attempt this before opening the answer.",
+    "prediction": "Fixed fee is a direct rule. For new training rows cutoff2 has0 mistakes; cutoff4 has1. Freeze2.",
+    "attempt_code": "rows=[(1,False),(3,True),(4,True)]\nprint([sum((x>=cutoff)!=y for x,y in rows) for cutoff in [2,4]])",
+    "author_familiarity": "prior author or gap-audit retest",
+    "expected_error": null
+  },
+  {
+    "chapter": 5,
+    "path": "05-problem-framing-and-data-collection/01-problem-definition/README.md",
+    "quiz": "Capacity falls to one. Select the order and explain what operational assumption changed. Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "Order B, with one available dispatcher call.",
+    "attempt_code": "scores = [(\"A\", .2), (\"B\", .8), (\"C\", .5)]\ncapacity = 1\nqueue = sorted(scores, key=lambda row: (-row[1], row[0]))[:capacity]\nprint([order for order, score in queue])",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 6,
+    "path": "06-exploratory-data-analysis-eda/01-goals-of-eda/README.md",
+    "quiz": "On a copy of the training frame, set the first distance to missing too. Predict the three counts and explain which denominator changes. Attempt this before opening the answer.",
+    "prediction": "12 orders,2 blank distances,4 late; total-order denominator12 remains.",
+    "attempt_code": "from pathlib import Path\nimport sys\nsys.path.insert(0,str(Path(\"06-exploratory-data-analysis-eda\").resolve()))\nfrom eda import training, wilson\nimport matplotlib\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\ndata=training()\ndata.loc[data.index[0],\"distance_km\"]=float(\"nan\")\ncounts=[len(data),int(data.distance_km.isna().sum()),int(data.late.sum())]\nprint(\"orders, blank distances, late\",counts)\nfig,ax=plt.subplots(figsize=(6,3),layout=\"constrained\")\nax.bar([\"All orders\",\"Blank distance\",\"Late\"],counts,color=\"#42777c\")\nax.set(ylabel=\"Training records\",ylim=(0,13),title=\"Training data questions\")\nfor i,value in enumerate(counts):ax.text(i,value+.15,str(value),ha=\"center\")",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 7,
+    "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/README.md",
+    "quiz": "For blank, 0, 0, 8, report the denominator and mean of recorded counts.",
+    "prediction": "3 recorded counts, mean8/3. The blank contributes no recorded count.",
+    "attempt_code": "raw = [None,0,0,8]\nrecorded = [x for x in raw if x is not None]\nprint(len(recorded), sum(recorded)/len(recorded))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 8,
+    "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/README.md",
+    "quiz": "In a copy of the worked program set `query = \"Green\"`. First predict one transformed value, selected feature, or output behavior by hand using the recorded fitting contract. Then run the program, record its complete output and explain why the result follows. State which values were fitted, which came from the query and one failure or limitation that matters for this method. Attempt this before opening the answer.",
+    "prediction": "Red/Blue/Green columns remain fixed; Green becomes[0,0,1].",
+    "attempt_code": "from sklearn.preprocessing import OneHotEncoder\nquery = \"Green\"\nencoder = OneHotEncoder(categories=[[\"Red\",\"Blue\",\"Green\"]],handle_unknown=\"ignore\",sparse_output=False)\nencoder.fit([[\"Red\"],[\"Blue\"],[\"Green\"]])\nresult=encoder.transform([[query]])\nassert result.shape==(1,3)\nprint(encoder.get_feature_names_out([\"color\"]).tolist())\nprint(result.astype(int).tolist())",
+    "author_familiarity": "prior author or gap-audit retest",
+    "expected_error": null
+  },
+  {
+    "chapter": 9,
+    "path": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md",
+    "quiz": "Move record five from training to development. Report all counts and identify which data can choose a threshold. Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "Training5,development3,test2; development can choose threshold.",
+    "attempt_code": "roles = {\"train\": list(range(5)), \"development\": [5,6,7], \"test\": [8,9]}\nfor role, ids in roles.items():\n    print(role, len(ids))\nassert set(roles[\"train\"]).isdisjoint(roles[\"test\"])\nassert set(roles[\"development\"]).isdisjoint(roles[\"test\"])",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 10,
+    "path": "10-supervised-learning/01-baselines/README.md",
+    "quiz": "Keep the fitted estimator and training inputs fixed. Replace only the fresh query 3.5 by 2.25 and predict its output before running. Report the resulting response and explain which units the prediction uses and which rows selected its coefficients. Do not use that answer to refit a new candidate on development outcomes.",
+    "prediction": "The frozen constant baseline stays10 response units at input2.25.",
+    "attempt_code": "from pathlib import Path\nimport numpy as np\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nfrom sklearn.dummy import DummyRegressor\nfrom sklearn.metrics import mean_absolute_error\nx = np.arange(8, dtype=float).reshape(-1, 1)\ny = 2 * x[:, 0] + 3\nx_development = np.array([[0.5], [2.5], [4.5], [6.5]])\ny_development = 2 * x_development[:, 0] + 3\nmodel = DummyRegressor(strategy='mean')\nmodel.fit(x, y)\nprediction = model.predict(x_development)\nprint('development predictions', np.round(prediction, 4).tolist())\nprint('mean_absolute_error', round(mean_absolute_error(y_development, prediction), 4))\nquery = np.array([[2.25]])\nprint('fresh input 3.5', np.round(model.predict(query), 4).tolist())",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 11,
+    "path": "11-ensemble-learning/01-ensemble-principles/README.md",
+    "quiz": "Change `votes` to `[0, 0, 1]`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "0; two classifiers vote no.",
+    "attempt_code": "votes = [0, 0, 1]\nprint(int(sum(votes)>len(votes)/2))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 12,
+    "path": "12-unsupervised-learning/01-clustering/README.md",
+    "quiz": "In a copy of the worked program set `query = 7`. First predict one transformed value, selected feature, or output behavior by hand using the recorded fitting contract. Then run the program, record its complete output and explain why the result follows. State which values were fitted, which came from the fresh input or the declared setting and one failure or limitation that matters for this method. Attempt this before opening the answer.",
+    "prediction": "Centers1 and9; new7 goes to center9 under fixed geometry.",
+    "attempt_code": "import numpy as np\nfrom sklearn.cluster import KMeans\nquery = 7\nmodel=KMeans(n_clusters=2,n_init=10,random_state=0).fit([[0],[1],[2],[8],[9],[10]])\ncenters=model.cluster_centers_.ravel()\nassigned=model.predict([[query]])[0]\nprint(np.round(np.sort(centers),3).tolist())\nprint(round(float(centers[assigned]),3))\nassert len(set(model.labels_))==2",
+    "author_familiarity": "prior author or gap-audit retest",
+    "expected_error": null
+  },
+  {
+    "chapter": 13,
+    "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/README.md",
+    "quiz": "Change the evaluation inputs to [.3,9.7]. Predict the labels and explain why these are separate from graph fitting. Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "Labels[0,1] on fresh .3 and9.7; those rows remain outside graph fitting.",
+    "attempt_code": "from sklearn.semi_supervised import LabelSpreading\nX = [[0.],[.1],[9.9],[10.]]\ny = [0,-1,-1,1]\nmodel = LabelSpreading(kernel=\"rbf\", gamma=1).fit(X,y)\nprint(model.transduction_.tolist())\nprint(model.predict([[.3],[9.7]]).tolist())",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 14,
+    "path": "14-model-training-and-optimization/01-loss-functions/README.md",
+    "quiz": "Use errors two and four. Calculate both means. Attempt this before opening the answer. Run a small calculation to check it, then explain the result using the stated objective and inputs.",
+    "prediction": "MSE10 squared units; MAE3 units.",
+    "attempt_code": "errors=[2,4]\nvalues=[sum(e*e for e in errors)/2,sum(abs(e) for e in errors)/2]\nlabels=['Mean squared error','Mean absolute error']\nprint([round(float(v),6) for v in values])",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 15,
+    "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md",
+    "quiz": "Change `labels` to `[1, 1, 0, 0]`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "0.5, two named positive outcomes among4.",
+    "attempt_code": "labels = [1, 1, 0, 0]\nprint(sum(labels)/len(labels))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 16,
+    "path": "16-interpretability-and-explainable-ai-xai/01-foundations/README.md",
+    "quiz": "In a copy of the worked program set `query = (3,0)`. First predict one transformed value, selected feature, or output behavior by hand using the recorded fitting contract. Then run the program, record its complete output and explain why the result follows. State which values were fitted, which came from the query and one failure or limitation that matters for this method. Attempt this before opening the answer.",
+    "prediction": "Contributions[1,6,0],score7 points; no causal claim.",
+    "attempt_code": "query = (3,0)\nitems,express=query\ncontributions=[1,2*items,3*express]\nprint(contributions)\nprint(sum(contributions))\nassert express in [0,1]",
+    "author_familiarity": "prior author or gap-audit retest",
+    "expected_error": null
+  },
+  {
+    "chapter": 17,
+    "path": "17-responsible-ai-fairness-privacy-and-security/01-governance/README.md",
+    "quiz": "Remove the owner from a copy. Which check fails and what substantive review remains beyond field presence? Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "Required-field check printsFalse; owner lookup raisesKeyError. Restore a named accountable owner, and review substantive accountability/appeals.",
+    "attempt_code": "case = {\"id\":\"fictional-1\",\"decision\":\"review\",\"owner\":\"operations\",\"appeal\":\"open\"}\nrequired = {\"id\",\"decision\",\"owner\",\"appeal\"}\ndel case[\"owner\"]\nprint(required <= case.keys())\nprint(case[\"owner\"], case[\"appeal\"])\nassert case[\"owner\"] and case[\"appeal\"]",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": "KeyError"
+  },
+  {
+    "chapter": 18,
+    "path": "18-deep-learning/01-neural-network-fundamentals/README.md",
+    "quiz": "Use input four with the same weight and bias. Attempt this before opening the answer, then run a small check and explain the meaning of its output.",
+    "prediction": "Weighted input2*4+1=9.",
+    "attempt_code": "import torch\ntorch.set_num_threads(1)\nx=torch.tensor([4.])\nweight=torch.tensor([2.])\nbias=torch.tensor([1.])\noutput=x*weight+bias\nvalues=output.tolist()\nlabels=['Weighted input plus bias']\nprint([round(float(v),6) for v in values])",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 19,
+    "path": "19-time-series-analysis-and-forecasting/01-time-series-fundamentals/README.md",
+    "quiz": "Change `cycles` to `[5, 11, 5, 11]`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "0 and0; repeated pattern has no matched-slot change.",
+    "attempt_code": "cycles = [5, 11, 5, 11]\nprint(cycles[2]-cycles[0], cycles[3]-cycles[1])",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 20,
+    "path": "20-natural-language-processing-nlp/01-text-preprocessing/README.md",
+    "quiz": "In a copy of the worked program set `query = \"Not late, parcel 2.\"`. First predict one transformed value, selected feature, or output behavior by hand using the recorded fitting contract. Then run the program, record its complete output and explain why the result follows. State which values were fitted, which came from the query and one failure or limitation that matters for this method. Attempt this before opening the answer.",
+    "prediction": "Lowercase preserved not; tokens[not,late,parcel,2],raw/normalized lengths19/19.",
+    "attempt_code": "import unicodedata,re\nquery = \"Not late, parcel 2.\"\nnormalized=unicodedata.normalize(\"NFC\",query).lower()\ntokens=re.findall(r\"\\w+\",normalized)\nprint(normalized.encode(\"unicode_escape\").decode(\"ascii\"))\nprint([t.encode(\"unicode_escape\").decode(\"ascii\") for t in tokens])\nprint(len(query),len(normalized))\nassert unicodedata.normalize(\"NFC\",normalized)==normalized",
+    "author_familiarity": "prior author or gap-audit retest",
+    "expected_error": null
+  },
+  {
+    "chapter": 21,
+    "path": "21-computer-vision-cv/01-image-fundamentals/README.md",
+    "quiz": "Replace bottom-right255 with128. Report the normalized bottom row and explain why converting to float happens before division. Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "Bottom row approximately[0.501961,0.501961]; horizontal changes[64,0]. Convert before arithmetic to avoid unsigned wrap and establish fractional representation.",
+    "attempt_code": "import numpy as np\nimage = np.array([[0,64],[128,128]],dtype=np.uint8)\nprint(image.shape, image.dtype)\nprint(np.round(image.astype(np.float32)/255,6).tolist())\nprint(\"horizontal change\", (image.astype(int)[:,1]-image.astype(int)[:,0]).tolist())",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 22,
+    "path": "22-recommender-systems/01-fundamentals/README.md",
+    "quiz": "A 3 by 4 matrix has five observed ratings. Compute observed and unobserved cell counts, and explain whether the other cells are negative. Attempt this before opening the answer, then run a small check and explain the result's scope.",
+    "prediction": "12 cells,5 observed,7 unobserved. Absence is not a recorded negative.",
+    "attempt_code": "print(3*4,5,3*4-5)",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 23,
+    "path": "23-generative-ai-and-foundation-models/01-generative-modeling-foundations/README.md",
+    "quiz": "Change `steps` to `[0.5, 0.5]`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "Sequence probability0.25.",
+    "attempt_code": "steps = [0.5, 0.5]\nfrom math import prod\nprint(prod(steps))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 24,
+    "path": "24-reinforcement-learning/01-key-concepts/README.md",
+    "quiz": "Change `gamma` to `0.2`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "Delayed return1 versus immediate2, so immediate wins under gamma0.2.",
+    "attempt_code": "gamma = 0.2\nprint(5*gamma,'vs',2)",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 25,
+    "path": "25-machine-learning-system-design/01-design-process/README.md",
+    "quiz": "Change items to minus one. Which stage should stop the request,and what should happen to the remaining stages? Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "Validation raisesAssertionError before feature/prediction/policy/record stages.",
+    "attempt_code": "stages = [\"validate\",\"features\",\"predict\",\"policy\",\"record\"]\nrequest = {\"order_id\":\"A\",\"items\":-1}\nassert isinstance(request[\"items\"],int) and request[\"items\"]>=0\nfor stage in stages:\n    print(request[\"order_id\"],stage)",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": "AssertionError"
+  },
+  {
+    "chapter": 26,
+    "path": "26-mlops-and-machine-learning-engineering/01-mlops-foundations/README.md",
+    "quiz": "Change `record` to `['code', 'env', 'model', 'data']`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "Empty missing-field list; identifiers still need accessible actual artifacts and checks.",
+    "attempt_code": "record = ['code','env','model','data']\nprint(sorted({'data','code','env','model'}-set(record)))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 27,
+    "path": "27-model-deployment-and-serving/01-deployment-patterns/README.md",
+    "quiz": "Change `minute` to `14`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "Wait1 minute under stated boundary convention.",
+    "attempt_code": "minute = 14\nprint((-minute)%15)",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 28,
+    "path": "28-monitoring-and-maintenance/01-monitoring-signals/README.md",
+    "quiz": "Only three labels have arrived. Recompute coverage and pending counts. Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "Coverage3/6=0.5;pending3. Invalid-input count is separate.",
+    "attempt_code": "counts = {\"predictions\":6,\"labels\":3,\"invalid_inputs\":2}\nprint(\"label coverage\",counts[\"labels\"]/counts[\"predictions\"])\nprint(\"pending\",counts[\"predictions\"]-counts[\"labels\"])\nassert counts[\"labels\"]<=counts[\"predictions\"]",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 29,
+    "path": "29-distributed-and-scalable-machine-learning/01-data-processing/README.md",
+    "quiz": "Use chunks[[1],[2,3,4,5]]. Compute weighted global mean and equal-chunk mean. Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "Total15,count5,globalmean3; equal-chunk mean2.25 is wrong for unequal chunk sizes.",
+    "attempt_code": "chunks = [[1],[2,3,4,5]]\ntotal = sum(sum(chunk) for chunk in chunks)\ncount = sum(len(chunk) for chunk in chunks)\nprint(total,count,total/count)\nprint(\"incorrect equal chunk mean\",sum(sum(c)/len(c) for c in chunks)/len(chunks))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 30,
+    "path": "30-practice-datasets/01-how-to-use-these-datasets/README.md",
+    "quiz": "Change `ids` to `['b', 'c', 'd']`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "3 rows and3 entities; deployment unit still needs declaration.",
+    "attempt_code": "ids = ['b','c','d']\nprint(len(ids),'rows;',len(set(ids)),'entities')",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 31,
+    "path": "31-practical-projects-and-real-world-applications/01-beginner-projects/README.md",
+    "quiz": "Change `actual` to `[3, 3, 3, 3]`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "MAE0 minutes on four cases; no broad deployment claim.",
+    "attempt_code": "actual = [3,3,3,3]\nprint(sum(abs(v-3) for v in actual)/len(actual))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 32,
+    "path": "32-getting-started-from-zero/01-files-and-folders/README.md",
+    "quiz": "A colleague puts the program in practice/greeting.py. Change the printed path, run it and explain which part names the folder and which names the file. Attempt this before opening the answer.",
+    "prediction": "practice is folder;greeting.py is filename.",
+    "attempt_code": "print(\"practice/greeting.py\")",
+    "author_familiarity": "prior author or gap-audit retest",
+    "expected_error": null
+  },
+  {
+    "chapter": 33,
+    "path": "33-math-bridge/01-arithmetic/README.md",
+    "quiz": "A driver finds four parcels on one tray and two on the next. Change both counts. Show the total and say what the first printed number measures. Try it before opening the hint or answer.",
+    "prediction": "First printed4 parcels in trayA; combined6 parcels.",
+    "attempt_code": "tray_a = 4\ntray_b = 2\nprint(tray_a)\nprint(tray_a + tray_b)",
+    "author_familiarity": "prior author or gap-audit retest",
+    "expected_error": null
+  },
+  {
+    "chapter": 34,
+    "path": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/README.md",
+    "quiz": "Change `p` to `0.95`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "Automatic decision; expected error cost0.5 below review cost2 under assumed perfect review.",
+    "attempt_code": "p = 0.95\nprint('review' if 10*min(p,1-p)>2 else 'automatic')",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 35,
+    "path": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/README.md",
+    "quiz": "Change `observed` to `[0, 0]`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "0 failures among2; both censored, with lifetime lower bounds, not proof of no future failures.",
+    "attempt_code": "observed = [0,0]\nprint(sum(observed), 'failures among',len(observed))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 36,
+    "path": "36-search-and-information-retrieval/01-lexical-retrieval/README.md",
+    "quiz": "Change `query` to `'valve'`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "Document[1] contains valve.",
+    "attempt_code": "query = 'valve'\ndocs=['clean filter filter','valve filter','inspect hose']\nprint([i for i,doc in enumerate(docs) if query in doc.split()])",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 37,
+    "path": "37-audio-and-speech-ml/01-signals-representations/README.md",
+    "quiz": "Use16samples at16Hz for1Hz. State duration and samples per cycle. Save your changed code in a personal copy. Predict its output before running and explain what the result means.",
+    "prediction": "16 samples at16Hz span1 second and16 samples per cycle at1Hz; original7Hz negative-1Hz alias check becomesFalse at16Hz.",
+    "attempt_code": "import numpy as np\nsample_rate = 16\nseconds = np.arange(16)/sample_rate\nwave = np.sin(2*np.pi*seconds)\nalias = np.sin(2*np.pi*7*seconds)\nprint(np.round(wave,6).tolist())\nprint(bool(np.allclose(alias,-wave,atol=1e-12)))\nprint(\"duration\",len(wave)/sample_rate)",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 38,
+    "path": "38-research-and-experimental-practice/01-read-and-plan/README.md",
+    "quiz": "Change `observed` to `0.65`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "False;0.65 is outside predeclared[0.70,0.75].",
+    "attempt_code": "observed = 0.65\nprint(0.70<=observed<=0.75)",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 39,
+    "path": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/README.md",
+    "quiz": "Change `today` to `2`. Predict the printed result before running the script. Explain what it tells you about the question above.",
+    "prediction": "[]; no review is due on day2.",
+    "attempt_code": "today = 2\ndue={'split':3,'metrics':5,'serving':8}\nprint(sorted(k for k,v in due.items() if v<=today))",
+    "author_familiarity": "different author; prior technical knowledge",
+    "expected_error": null
+  },
+  {
+    "chapter": 40,
+    "path": "40-clean-your-first-dataset/01-read-the-raw-order-files/README.md",
+    "quiz": "A separate file has one header and six data lines. How many records does it contain? Explain why the header does not count.\n\nAttempt this before opening the answer. Show the result and explain the decision in one sentence.",
+    "prediction": "6 data records; the header names columns and is not one observation.",
+    "attempt_code": "import csv,io\ntext=\"id,count\\n\"+\"\\n\".join(str(i)+\",1\" for i in range(6))\nprint(len(list(csv.DictReader(io.StringIO(text)))))",
+    "author_familiarity": "prior author or gap-audit retest",
+    "expected_error": null
+  }
+]

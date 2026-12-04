@@ -1,0 +1,263 @@
+{
+  "units": 42,
+  "chapters": {
+    "03": 17,
+    "07_core": 25
+  },
+  "arithmetic_or_contract_fixture_units": 41,
+  "qualitative_only_units": 1,
+  "results": [
+    {
+      "id": "3.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "2 4\n0.5",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.1.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "0.1\n0.4",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.1.2",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "1.0\n0.75\n1.5",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.1.3",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "3 8\n0.375",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.1.4",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "1 0.25\n4 0.0625",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.1.5",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "[3, 7] 5\n5",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.2",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "6 3 2\n17 1",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.3",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "1 4\n0.25",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.3.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "0.5\n0.35",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.3.2",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "0.03125",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.3.3",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "completion 5 percentage points\ncomplaints 4 percentage points",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.3.4",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "14 16 0.875",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.3.5",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "4 vans\n40 parcels",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.3.6",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "0.0 0 0\n57.6 0 0\n0.0 0 100",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.4",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "4 2\n0.667",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.5",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "0.2 0.25\n-5 points",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "3.5.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "day False\nnight False",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "2 2.0",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.1.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "[None, 0, None, 4]\n2",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.1.2",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "day 0.0\nnight 0.5",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.1.3",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "[4, 100]",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.1.3.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "[(4, 2)] 1",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.1.3.2",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "online 10\nretrospective 13.0",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.1.3.3",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "(4, 9) 9",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.1.3.4",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "4 0\n4 1\n0 0",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.2",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "[('A', 4), ('B', 4)]",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.2.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "[('P1', 2), ('P2', 2)]\nTrue",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.2.2",
+      "arithmetic_or_contract_fixture": false,
+      "worked_script_output": "['north dock', 'north dock', 'north docks']",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.3",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "[2, 0.75]",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.3.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "2025-04-03\n2025-03-04",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.3.1.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "00123 NA 1.25\n123",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.3.2",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "STD standard\nstandard standard\nstandrd review",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.3.3",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "A accept\nB end_before_start",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.5",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "001 0 True",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.5.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "['not', 'late']\n1",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.5.2",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "'Y' True\n'N' False\n'' None",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.5.3",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "1.0",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.5.4",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "False\nTrue",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.5.5",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "2 3\nTrue",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.5.6",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "A True\nB False\nFalse",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.6",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "0.1 0.5",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    },
+    {
+      "id": "7.6.1",
+      "arithmetic_or_contract_fixture": true,
+      "worked_script_output": "0.1\n0.5",
+      "manual_answer_review": "main and fresh retry reviewed; see rubric"
+    }
+  ]
+}

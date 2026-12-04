@@ -1,0 +1,426 @@
+[
+  {
+    "id": "23.1",
+    "script": "23-generative-ai-and-foundation-models/01-generative-modeling-foundations/examples/23-1.py",
+    "sha256": "cb63cb804ebffb618cc75a33dc0073ce8b5426ed172373bcc07c8e7a2663c171",
+    "cases": [
+      {
+        "input": [
+          0.5,
+          0.25
+        ],
+        "observed": "0.125"
+      },
+      {
+        "input": [
+          0.5,
+          0.5
+        ],
+        "observed": "0.25"
+      },
+      {
+        "input": [
+          1,
+          0.25
+        ],
+        "observed": "0.25"
+      }
+    ]
+  },
+  {
+    "id": "23.2",
+    "script": "23-generative-ai-and-foundation-models/02-large-language-models-llms/examples/23-2.py",
+    "sha256": "d6f0a01c4e099655f00ed1991addc700de57624f51d49e213c1ee31af5b37095",
+    "cases": [
+      {
+        "input": [
+          "pack",
+          "ing"
+        ],
+        "observed": "2"
+      },
+      {
+        "input": [
+          "box"
+        ],
+        "observed": "1"
+      },
+      {
+        "input": [
+          "re",
+          "pack",
+          "ed"
+        ],
+        "observed": "3"
+      }
+    ]
+  },
+  {
+    "id": "23.2.1",
+    "script": "23-generative-ai-and-foundation-models/02-large-language-models-llms/examples/23-2-1.py",
+    "sha256": "4a7783fab9b734d9f9f1c624b2230a44549e951ebb7ecae91e53566b98c21be7",
+    "cases": [
+      {
+        "input": 2,
+        "observed": "[0, 1, 2]"
+      },
+      {
+        "input": 0,
+        "observed": "[0]"
+      },
+      {
+        "input": 3,
+        "observed": "[0, 1, 2, 3]"
+      }
+    ]
+  },
+  {
+    "id": "23.2.2",
+    "script": "23-generative-ai-and-foundation-models/02-large-language-models-llms/examples/23-2-2.py",
+    "sha256": "0d3000778f33df36c5f3ce7ad069f6cb984371f3a97e1affbe98f11db4d99bf6",
+    "cases": [
+      {
+        "input": [
+          0.6,
+          0.1
+        ],
+        "observed": "0.5"
+      },
+      {
+        "input": [
+          0.2,
+          0.6
+        ],
+        "observed": "-0.4"
+      },
+      {
+        "input": [
+          0.3,
+          0.3
+        ],
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "23.2.3",
+    "script": "23-generative-ai-and-foundation-models/02-large-language-models-llms/examples/23-2-3.py",
+    "sha256": "a5f649c928422b760dbc6f5c9a01215671425de5ed18475ec4a02990b4696ed0",
+    "cases": [
+      {
+        "input": 1,
+        "observed": "0.75"
+      },
+      {
+        "input": 2,
+        "observed": "0.634"
+      },
+      {
+        "input": 0.5,
+        "observed": "0.9"
+      }
+    ]
+  },
+  {
+    "id": "23.3",
+    "script": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/examples/23-3.py",
+    "sha256": "79d0835210739101144ddb1cf2ff14e71bf601548f197922d62197700d836bb3",
+    "cases": [
+      {
+        "input": 1,
+        "observed": "8"
+      },
+      {
+        "input": 2,
+        "observed": "16"
+      },
+      {
+        "input": 3,
+        "observed": "24"
+      }
+    ]
+  },
+  {
+    "id": "23.3.1",
+    "script": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/examples/23-3-1.py",
+    "sha256": "579c85e3b601e432b21f5a5e73efe59e0b18e17bf0ec075d3d32cfe6e97172f8",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "6"
+      },
+      {
+        "input": 2,
+        "observed": "12"
+      },
+      {
+        "input": 4,
+        "observed": "0"
+      }
+    ]
+  },
+  {
+    "id": "23.3.2",
+    "script": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/examples/23-3-2.py",
+    "sha256": "5aed1ac0d1159d42f3385ec7559369215112568f8a02d3671d942e0ab2263ad6",
+    "cases": [
+      {
+        "input": [
+          3,
+          1
+        ],
+        "observed": "4"
+      },
+      {
+        "input": [
+          1,
+          3
+        ],
+        "observed": "-4"
+      },
+      {
+        "input": [
+          2,
+          2
+        ],
+        "observed": "0"
+      }
+    ]
+  },
+  {
+    "id": "23.3.3",
+    "script": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/examples/23-3-3.py",
+    "sha256": "ddefb23c0516e32bc1033cb8fe7428ccf7844292749e6d3211c187d1f662f899",
+    "cases": [
+      {
+        "input": "parcel",
+        "observed": "['A']"
+      },
+      {
+        "input": "train",
+        "observed": "['B']"
+      },
+      {
+        "input": "snow",
+        "observed": "[]"
+      }
+    ]
+  },
+  {
+    "id": "23.3.4",
+    "script": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/examples/23-3-4.py",
+    "sha256": "a2f5386d74b4ce91ae95ff7699597eed33fcbc7de6901877c6ff38596358e1a9",
+    "cases": [
+      {
+        "input": "lookup",
+        "observed": "allow"
+      },
+      {
+        "input": "change-grade",
+        "observed": "deny"
+      },
+      {
+        "input": "unknown",
+        "observed": "deny"
+      }
+    ]
+  },
+  {
+    "id": "23.3.5",
+    "script": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/examples/23-3-5.py",
+    "sha256": "60ad3c17d4724e99c530050c9b93713bc11481de5e59a21ec9b12e12a4b411a8",
+    "cases": [
+      {
+        "input": [
+          "A",
+          7
+        ],
+        "observed": "True"
+      },
+      {
+        "input": [
+          "A",
+          30
+        ],
+        "observed": "False"
+      },
+      {
+        "input": [
+          "B",
+          7
+        ],
+        "observed": "False"
+      }
+    ]
+  },
+  {
+    "id": "23.3.6",
+    "script": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/examples/23-3-6.py",
+    "sha256": "ea5d8092bc40971688230eb41af4fc575bde87dc38b08eba914782f0796654f0",
+    "cases": [
+      {
+        "input": 7,
+        "observed": "True"
+      },
+      {
+        "input": 41,
+        "observed": "False"
+      },
+      {
+        "input": "7",
+        "observed": "False"
+      }
+    ]
+  },
+  {
+    "id": "23.4",
+    "script": "23-generative-ai-and-foundation-models/04-multimodal-foundation-models/examples/23-4.py",
+    "sha256": "23965ba4375d266009bad4999010307c9177d21323c824cc464787c6a134af2a",
+    "cases": [
+      {
+        "input": [
+          "p1",
+          "p1"
+        ],
+        "observed": "True"
+      },
+      {
+        "input": [
+          "p1",
+          "p2"
+        ],
+        "observed": "False"
+      },
+      {
+        "input": [
+          "p3",
+          "p3"
+        ],
+        "observed": "True"
+      }
+    ]
+  },
+  {
+    "id": "23.5",
+    "script": "23-generative-ai-and-foundation-models/05-evaluating-generative-models/examples/23-5.py",
+    "sha256": "3e296d3d3072140b5273ae3fb38041d37daad3bbe5804f25955a295dc746cd1f",
+    "cases": [
+      {
+        "input": [
+          true,
+          false,
+          true
+        ],
+        "observed": "0.667"
+      },
+      {
+        "input": [
+          true,
+          true
+        ],
+        "observed": "1.0"
+      },
+      {
+        "input": [
+          false,
+          false
+        ],
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "23.6",
+    "script": "23-generative-ai-and-foundation-models/06-other-generative-model-families/examples/23-6.py",
+    "sha256": "a7d7f56f31b916ecb65c442d98b76d7982c04209b454d6c70e64700feb09b522",
+    "cases": [
+      {
+        "input": [
+          6,
+          2
+        ],
+        "observed": "4"
+      },
+      {
+        "input": [
+          6,
+          -1
+        ],
+        "observed": "7"
+      },
+      {
+        "input": [
+          3,
+          0
+        ],
+        "observed": "3"
+      }
+    ]
+  },
+  {
+    "id": "23.6.1",
+    "script": "23-generative-ai-and-foundation-models/06-other-generative-model-families/examples/23-6-1.py",
+    "sha256": "ec720c6bb903240297679682305a2522f8c8231480777b5b3c474a164b8f35cc",
+    "cases": [
+      {
+        "input": 0,
+        "observed": "0.5"
+      },
+      {
+        "input": 1,
+        "observed": "0.269"
+      },
+      {
+        "input": -1,
+        "observed": "0.731"
+      }
+    ]
+  },
+  {
+    "id": "23.7",
+    "script": "23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/examples/23-7.py",
+    "sha256": "df76b2c24b02e0fb9f017e83ee47e73862c06d365528cc7e3856cd146cdfd369",
+    "cases": [
+      {
+        "input": 2,
+        "observed": "2"
+      },
+      {
+        "input": 0,
+        "observed": "4"
+      },
+      {
+        "input": 3,
+        "observed": "1"
+      }
+    ]
+  },
+  {
+    "id": "23.8",
+    "script": "23-generative-ai-and-foundation-models/08-risks-and-responsible-use/examples/23-8.py",
+    "sha256": "fcbaa34b7d783d150e86637d5db3a7473506651c952d871745193e5b0928cfdf",
+    "cases": [
+      {
+        "input": [
+          true,
+          true
+        ],
+        "observed": "answer"
+      },
+      {
+        "input": [
+          true,
+          false
+        ],
+        "observed": "abstain"
+      },
+      {
+        "input": [
+          false,
+          false
+        ],
+        "observed": "abstain"
+      }
+    ]
+  }
+]

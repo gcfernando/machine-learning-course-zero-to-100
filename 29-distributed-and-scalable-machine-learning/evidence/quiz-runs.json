@@ -1,0 +1,120 @@
+[
+  {
+    "id": "29.1",
+    "case": "[[1], [2, 3, 4, 5]]",
+    "observed": 3.0,
+    "expected": 3,
+    "status": "passed"
+  },
+  {
+    "id": "29.1",
+    "case": "[[1, 2, 3], [4, 5, 6]]",
+    "observed": 3.5,
+    "expected": 3.5,
+    "status": "passed"
+  },
+  {
+    "id": "29.2",
+    "case": "[(2, 1), (6, 5)]",
+    "observed": 4.0,
+    "expected": 4,
+    "status": "passed"
+  },
+  {
+    "id": "29.2",
+    "case": "[(2, 1), (2, 3)]",
+    "observed": 2.0,
+    "expected": 2,
+    "status": "passed"
+  },
+  {
+    "id": "29.2.1",
+    "case": "(2000, 4)",
+    "observed": 2000.0,
+    "expected": 2000,
+    "status": "passed"
+  },
+  {
+    "id": "29.2.1",
+    "case": "(1000, 2)",
+    "observed": 2000.0,
+    "expected": 2000,
+    "status": "passed"
+  },
+  {
+    "id": "29.2.2",
+    "case": "new gradients",
+    "observed": [
+      3.0,
+      4.0
+    ],
+    "expected": [
+      3,
+      4
+    ],
+    "status": "passed"
+  },
+  {
+    "id": "29.2.2",
+    "case": "mismatched width",
+    "observed": 2,
+    "expected": 2,
+    "status": "passed"
+  },
+  {
+    "id": "29.2.3",
+    "case": "[0.9, 0.8, 0.8]",
+    "observed": "A",
+    "expected": "A",
+    "status": "passed"
+  },
+  {
+    "id": "29.2.3",
+    "case": "[0.8, 0.8, 0.8]",
+    "observed": "A",
+    "expected": "A",
+    "status": "passed"
+  },
+  {
+    "id": "29.2.4",
+    "case": "(0.1, 4)",
+    "observed": 0.19999999999999996,
+    "expected": 0.2,
+    "status": "passed"
+  },
+  {
+    "id": "29.2.4",
+    "case": "(0.2, 2.5)",
+    "observed": 0.0,
+    "expected": 0,
+    "status": "passed"
+  },
+  {
+    "id": "29.3",
+    "case": "(4, 0.04)",
+    "observed": 100.0,
+    "expected": 100,
+    "status": "passed"
+  },
+  {
+    "id": "29.3",
+    "case": "(8, 0.08)",
+    "observed": 100.0,
+    "expected": 100,
+    "status": "passed"
+  },
+  {
+    "id": "29.4",
+    "case": "2000results",
+    "observed": 0.0005,
+    "expected": 0.0005,
+    "status": "passed"
+  },
+  {
+    "id": "29.4",
+    "case": "price3",
+    "observed": 0.001,
+    "expected": 0.001,
+    "status": "passed"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "system": "Ubuntu 24.04.5 LTS, x86_64 QEMU/WHPX",
+  "interpreter": "/opt/advanced-env/bin/python",
+  "install": "python -m pip install -r docs/advanced-application-requirements.txt",
+  "cases": [
+    "21-computer-vision-cv/edge_onnx.py",
+    "29-distributed-and-scalable-machine-learning/distributed_cpu.py",
+    "37-audio-and-speech-ml/offline_asr.py"
+  ],
+  "console_sha256": "7f93b0bd999972486d9ccb5907595f98329ebeb451ac4a75fc4202c10b6ffd5a",
+  "input_archive_sha256": "9d8c5a85e6dfce78df70f87ce2cce656fef5cec476a509e5f8d71ef16678e4cf",
+  "success_marker": "ADVANCED_SUITE_PASSED"
+}

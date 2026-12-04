@@ -1,0 +1,103 @@
+{
+  "baseline_archive_sha256": "c42b32a91a8f62a54e9d70334874895cebf6b6728b5b85a47115387fd7c15063",
+  "role": "Python Expert; independent numerical artist instrumentation and source diff inspection",
+  "method": "Executed frozen06 and current07 versions separately with savefig intercepted, captured actual artists and stdout; no learner image/report outputs were overwritten. Matched both changed inline Python blocks to these executed scripts.",
+  "programs": {
+    "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/examples/1-2-3.py": {
+      "baseline_sha256": "28651dc94cf2ca50ac83102f529e5f1bcbb30ac33c7f4643ef05c0226b07bb74",
+      "current_sha256": "3cfc7049b6991f5450ef2c04b1662faa3f6f235ec7452bf0ad8eabb55923f6a2",
+      "judgment": "plot styling inspected; numerical calculations and observed stdout unchanged",
+      "actual_artist_check": "Line/scatter coordinates, matrix values/color limits, bar values/category centers and Plotly x/y preserved; only visual bar thickness and documented audio half-bin extents differ",
+      "stdout_sha256": "4527c346527ac8821e681ab888931f62bda3ce792fbbc7fff67eb6b3a6a8901a",
+      "before_capture_sha256": "ef2bda9e27fb84e5c911c8de4c1d60ad610ba12afdff96e268c5d47a4d8fe50d",
+      "after_capture_sha256": "c2e3bec94893f9c9db567a180b66a47b11f7633568b18cfdd143fa7933dfe0a3",
+      "before_capture_path": "evidence/visual-refresh/numerical-qa/case-00-before.json",
+      "after_capture_path": "evidence/visual-refresh/numerical-qa/case-00-after.json"
+    },
+    "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/examples/plot_extensions.py": {
+      "baseline_sha256": "c0921fa2bb51b50b2a7a2d62935abae123a102cbfa2ba07fb1f8e1e165bcb4a2",
+      "current_sha256": "198d54b671634bf74e7cebbd5b07b7b38a6d27d118cfbb1af1c157abdd4d97be",
+      "judgment": "plot styling inspected; numerical calculations and observed stdout unchanged",
+      "actual_artist_check": "Line/scatter coordinates, matrix values/color limits, bar values/category centers and Plotly x/y preserved; only visual bar thickness and documented audio half-bin extents differ",
+      "stdout_sha256": "6b1070e213f8c6a8481cbf240abb8359ae723b13993f3677c0de9622bba46b0e",
+      "before_capture_sha256": "f2b0dff98b5bbf334d5099e788226a18c1cb2978cef904f93d40e4ec8fc6bcc4",
+      "after_capture_sha256": "bed8f32c91070faceb0f0dcd0d750d4b21e8072dbcab2bc5fa9a5a33caa5c46c",
+      "before_capture_path": "evidence/visual-refresh/numerical-qa/case-01-before.json",
+      "after_capture_path": "evidence/visual-refresh/numerical-qa/case-01-after.json"
+    },
+    "10-supervised-learning/labs/count-diagnostics.py": {
+      "baseline_sha256": "4844ed8e64b0e896c3d4772520452cc9044ae7f82863613d2dc96e39d2563dc9",
+      "current_sha256": "1262c908612860d529adcbd9020ed7a6640094b59cdad56c7e0eb020ac39be9a",
+      "judgment": "plot styling inspected; numerical calculations and observed stdout unchanged",
+      "actual_artist_check": "Line/scatter coordinates, matrix values/color limits, bar values/category centers and Plotly x/y preserved; only visual bar thickness and documented audio half-bin extents differ",
+      "stdout_sha256": "3d77f5a682f5c7dabc24a2c7c55e19e4f241569889173604a01cb932e494d426",
+      "before_capture_sha256": "c81642c334d42c29126e9a3a770aafb6bedf9dfaa0abfc9aa097f9aa8f20759f",
+      "after_capture_sha256": "e7204974fc8565f6dca14daed03fc2f8f00cdaa965668d957c872f6eeaa7ad2c",
+      "before_capture_path": "evidence/visual-refresh/numerical-qa/case-02-before.json",
+      "after_capture_path": "evidence/visual-refresh/numerical-qa/case-02-after.json"
+    },
+    "14-model-training-and-optimization/labs/measured-curves.py": {
+      "baseline_sha256": "0270ce4fa06e5fa994a05d837721c28dd857dbf0585eaa8e37bbd43fec2c1fbe",
+      "current_sha256": "292143e345f9609f02db9478022ae104d91e49e3f1795b225a4d1a897e4e639d",
+      "judgment": "plot styling inspected; numerical calculations and observed stdout unchanged",
+      "actual_artist_check": "Line/scatter coordinates, matrix values/color limits, bar values/category centers and Plotly x/y preserved; only visual bar thickness and documented audio half-bin extents differ",
+      "stdout_sha256": "4a4b67f0e1dce7b4f5c6f1d96e722eaedc328cbd7b6c6f53a4a71b6dbcbb9973",
+      "before_capture_sha256": "b731a4d53f8fd227b6ab4f96e39346e0710cbe244333e9fa38f445ba38d168fa",
+      "after_capture_sha256": "38902735f160cb55858c828a34784aef4ef2f05506f8077dc5195ce9556eab48",
+      "before_capture_path": "evidence/visual-refresh/numerical-qa/case-03-before.json",
+      "after_capture_path": "evidence/visual-refresh/numerical-qa/case-03-after.json"
+    },
+    "37-audio-and-speech-ml/evidence/audio_lab.py": {
+      "baseline_sha256": "0ae85f04b1fd619712201d923d2e9de4fdc34b7447d63626d3710325cf6783a5",
+      "current_sha256": "9e456d39520b63bfea63af34136d7ba4bf3935caf4fa33f1d47ec7e9c7cc1cc8",
+      "judgment": "plot styling inspected; numerical calculations and observed stdout unchanged",
+      "actual_artist_check": "Line/scatter coordinates, matrix values/color limits, bar values/category centers and Plotly x/y preserved; only visual bar thickness and documented audio half-bin extents differ",
+      "stdout_sha256": "93f2f8e29a5a728a989414e9cf3ef4b6e58cece39982db964a5b47f9cf657106",
+      "before_capture_sha256": "1b3a08db686680f74c3abffe367d1ce5329b52d02b96f8ba1aac9cbc0cc58288",
+      "after_capture_sha256": "5197d7b202e924af14cbe9b8f99c43b435385adfbb100f6e42b9cb8abedba749",
+      "before_capture_path": "evidence/visual-refresh/numerical-qa/case-04-before.json",
+      "after_capture_path": "evidence/visual-refresh/numerical-qa/case-04-after.json"
+    },
+    "evidence/advanced-release-audit/figure.py": {
+      "baseline_sha256": "fb7f0dde8624d72a7d51ed4a1016a92f17548300a7b045fd112dd314dec2813e",
+      "current_sha256": "723d708974bd6af67c4cd31926fe3d360d0e1311ccb0198ba898fea1a4005729",
+      "judgment": "plot styling inspected; numerical calculations and observed stdout unchanged",
+      "actual_artist_check": "Line/scatter coordinates, matrix values/color limits, bar values/category centers and Plotly x/y preserved; only visual bar thickness and documented audio half-bin extents differ",
+      "stdout_sha256": "8864ec2100950a8f55815c78ed8d35e2946d387a3b1e719d50e3f7a61f559b22",
+      "before_capture_sha256": "6a711f008da69a4fe8ae95027b368f6581732ea14497a3485bfea4c3cfdd07fc",
+      "after_capture_sha256": "f9c39298d1fc350820b5c03a1ee89911696db66c39036d342cc64dbdcfb8b9dd",
+      "before_capture_path": "evidence/visual-refresh/numerical-qa/case-05-before.json",
+      "after_capture_path": "evidence/visual-refresh/numerical-qa/case-05-after.json"
+    },
+    "projects/production-gate/figure.py": {
+      "baseline_sha256": "600a7b463d332e6b96a4c915ee186d1c50444faad368c373419fbac52d6c39a1",
+      "current_sha256": "8d6b361cb586055c98f40634e1b44894b64b84b0e648cfe3b65a4164526ef418",
+      "judgment": "plot styling inspected; numerical calculations and observed stdout unchanged",
+      "actual_artist_check": "Line/scatter coordinates, matrix values/color limits, bar values/category centers and Plotly x/y preserved; only visual bar thickness and documented audio half-bin extents differ",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "before_capture_sha256": "b7c025cad506d972c9459315602e1cf41a3d5dccbd53df406beecf660183cef2",
+      "after_capture_sha256": "ec97c97c114c28785e0dc2f1de84e9dada64f30887791623fae6fa2f7f76091f",
+      "before_capture_path": "evidence/visual-refresh/numerical-qa/case-06-before.json",
+      "after_capture_path": "evidence/visual-refresh/numerical-qa/case-06-after.json"
+    }
+  },
+  "markdown": {
+    "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/03-visualization-libraries.md": {
+      "baseline_sha256": "784f4de891f9eba3dc4a81439e89e20175176f9624d98c9cb8c95cabe13a8900",
+      "replacements": [
+        {
+          "before": "```python\nfrom pathlib import Path\nimport matplotlib\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\noutput = Path(\"outputs\")\noutput.mkdir(exist_ok=True)\nfigure, axes = plt.subplots()\naxes.bar([\"A\", \"B\"], [2, 5], color=\"#286e67\", edgecolor=\"black\")\naxes.set_xlabel(\"Van\")\naxes.set_ylabel(\"Parcels\")\naxes.set_ylim(0, 6)\nfigure.savefig(output / \"van-parcels.png\", dpi=150, bbox_inches=\"tight\")\nplt.close(figure)\nprint(\"A 2 parcels\")\nprint(\"B 5 parcels\")\nprint(\"outputs/van-parcels.png\")\n```",
+          "after": "```python\nfrom pathlib import Path\nimport matplotlib\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\noutput = Path(\"outputs\")\noutput.mkdir(exist_ok=True)\nfigure, axes = plt.subplots(figsize=(5, 3.6), layout=\"constrained\")\nbars = axes.bar([\"A\", \"B\"], [2, 5], width=0.56, color=[\"#146897\", \"#087864\"])\naxes.bar_label(bars, padding=4, fontsize=14, fontweight=\"bold\")\naxes.spines[[\"top\", \"right\"]].set_visible(False)\naxes.set_axisbelow(True)\naxes.grid(axis=\"y\", color=\"#dce4ec\")\naxes.set_title(\"Parcels carried by each van\", loc=\"left\", fontweight=\"bold\")\naxes.set_xlabel(\"Van\")\naxes.set_ylabel(\"Parcels\")\naxes.set_ylim(0, 6)\nfigure.savefig(output / \"van-parcels.png\", dpi=150, bbox_inches=\"tight\")\nplt.close(figure)\nprint(\"A 2 parcels\")\nprint(\"B 5 parcels\")\nprint(\"outputs/van-parcels.png\")\n```",
+          "executed_equivalent": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/examples/1-2-3.py"
+        },
+        {
+          "before": "```python\nfrom pathlib import Path\nimport pandas as pd\nimport seaborn as sns\nimport matplotlib\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\nimport plotly.express as px\n\nout = Path(__file__).resolve().parents[3] / \"outputs\" / \"chapter-one\"\nout.mkdir(parents=True, exist_ok=True)\ndata = pd.DataFrame({\"van\": [\"A\", \"B\", \"C\"], \"parcels\": [2, 4, 3]})\nfig, ax = plt.subplots()\nsns.barplot(data=data, x=\"van\", y=\"parcels\", errorbar=None, ax=ax, color=\"#42777c\")\nax.set(ylabel=\"Parcels\", title=\"Counts by van\")\nfig.savefig(out / \"seaborn-counts.png\")\ninteractive = px.bar(data, x=\"van\", y=\"parcels\", labels={\"parcels\": \"Parcels\"}, title=\"Counts by van\")\ninteractive.write_html(out / \"plotly-counts.html\", include_plotlyjs=True)\nprint(data[\"parcels\"].tolist())\nprint(\"PNG and offline HTML saved\")\n```",
+          "after": "```python\nfrom pathlib import Path\nimport pandas as pd\nimport seaborn as sns\nimport matplotlib\nmatplotlib.use(\"Agg\")\nimport matplotlib.pyplot as plt\nimport plotly.express as px\n\nout = Path(__file__).resolve().parents[3] / \"outputs\" / \"chapter-one\"\nout.mkdir(parents=True, exist_ok=True)\ndata = pd.DataFrame({\"van\": [\"A\", \"B\", \"C\"], \"parcels\": [2, 4, 3]})\nfig, ax = plt.subplots(figsize=(5, 3.6), layout=\"constrained\")\nsns.barplot(data=data, x=\"van\", y=\"parcels\", errorbar=None, ax=ax, color=\"#126c91\", saturation=1)\nax.bar_label(ax.containers[0], padding=3, fontsize=13, fontweight=\"bold\")\nax.margins(y=0.18)\nax.set_axisbelow(True)\nax.grid(axis=\"y\", color=\"#dce4ec\")\nsns.despine(ax=ax)\nax.set(xlabel=\"Van\", ylabel=\"Parcels\", title=\"Parcels carried by each van\")\nfig.savefig(out / \"seaborn-counts.png\", dpi=180)\ninteractive = px.bar(data, x=\"van\", y=\"parcels\", labels={\"parcels\": \"Parcels\"}, title=\"Parcels carried by each van\", text=\"parcels\", color_discrete_sequence=[\"#126c91\"])\ninteractive.write_html(out / \"plotly-counts.html\", include_plotlyjs=True)\nprint(data[\"parcels\"].tolist())\nprint(\"PNG and offline HTML saved\")\n```",
+          "executed_equivalent": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/examples/plot_extensions.py"
+        }
+      ]
+    }
+  },
+  "audio_extent_review": "Frame centers are0.05..0.95s with0.05s spacing; imshow edges0.025..0.975s center each pixel. Frequency row centers0..1000Hz use10Hz edges -5..1005Hz; mel/MFCC integer indices use -0.5..N-0.5. Arrays, log bases, STFT/Mel/MFCC computations and classifier splits unchanged.",
+  "limits": "These checks establish stated plotting-data equivalence; graphical readability is reviewed separately and no learner effectiveness or whole-course depth is inferred."
+}

@@ -1,0 +1,2280 @@
+{
+  "status": "passed",
+  "role": "ML Expert Tutor visual cross-review",
+  "reviewer": "AI agent independently reviewing the authored paired-figure refresh",
+  "method": "Actually viewed contact sheets39 through76 covering223 images; checked labels, readability, card/axis meaning and shown arithmetic, then reopened five native PNGs for unclear details. Reinspected sheets43,64 and74 after declared corrections. Only this review receipt was written by the cross-review role.",
+  "limits": "Visual and targeted semantic cross-review, not a human beginner session or assistive-technology conformance audit. Full model/program execution coverage is documented by the independent course verification.",
+  "counts": {
+    "sheets": 38,
+    "paired_figures": 223,
+    "native_png_reopens": 5,
+    "reinspected_sheets": 3,
+    "reported_figure_semantic_issues": 3,
+    "chapter40_reading_corrections": 11,
+    "unresolved_findings": 0
+  },
+  "contact_index": {
+    "path": "evidence/visual-refresh/contact-index.json",
+    "sha256": "0644852f8f4671e7ecc9ef5fa5cb0cf06c3def12f70df1e7f5d5c1044240e70d",
+    "version": "authored-contact07-current"
+  },
+  "findings": [
+    {
+      "id": "20.6",
+      "problem": "A generic checked-result0.75 label could be mistaken for exact entity F1.",
+      "resolution": "Names exact entity F1=0.0 separately from token accuracy=0.75.",
+      "result": "resolved and visually reinspected"
+    },
+    {
+      "id": "40.1.1",
+      "problem": "Missing raw count had been displayed as0, contradicting the explicit blank-versus-zero lesson.",
+      "resolution": "Shows raw count blank/not recorded and missing indicator1 as separate values.",
+      "result": "resolved and visually reinspected"
+    },
+    {
+      "id": "40.3",
+      "problem": "Item count100 had been labelled as the high flag.",
+      "resolution": "Shows item count100, actual Boolean high flagTrue and B002 filled count4 separately.",
+      "result": "resolved and visually reinspected"
+    },
+    {
+      "ids": "all11 Chapter40 comparison-card lessons",
+      "problem": "Inherited instructions described bars after the figure layout changed to comparison cards.",
+      "resolution": "Exact card-reading prose now distinguishes recorded counts, missingness and flags and states that card sizes encode no quantity.",
+      "result": "resolved and source wording checked"
+    }
+  ],
+  "approved_fix_evidence": [
+    "evidence/visual-refresh/semantic-display.json",
+    "evidence/visual-refresh/markdown-edits-ch40.json",
+    "evidence/visual-refresh/markdown-edits.json"
+  ],
+  "semantic_replays": [
+    {
+      "script": "examples/cleaning/40.1.1.py",
+      "source_sha256": "1383e688250f3d8953f1f0b7b26c33b1ba18ea02fb8675af6644ea6b49c4d461",
+      "stdout": "A003 ''\n",
+      "exit_code": 0
+    },
+    {
+      "script": "examples/cleaning/40.3.py",
+      "source_sha256": "9ecb189167191ef1129ec2fb06c79762cd876b2aafcaca0d3befc6950d32a022",
+      "stdout": "[100, 4]\n",
+      "exit_code": 0
+    },
+    {
+      "script": "20-natural-language-processing-nlp/06-evaluation/examples/20-6.py",
+      "source_sha256": "0b5cbf8e20b6413082ab4850ed9fc104cb8f5033c1179e9e9ee4813ead63de9d",
+      "stdout": "0 1 1\n0.0 0.0 0.0\n0.75\n",
+      "exit_code": 0
+    }
+  ],
+  "cleaning_contract_proof": {
+    "source": "cleaning.py",
+    "source_sha256": "e38faaeaffa12885724adbc5d63b2a001bfeb6a5c193de21c0a86deb5f557469",
+    "contract": {
+      "version": 1,
+      "replacement": 4,
+      "review_above": 20,
+      "aliases": {
+        "std": "standard"
+      },
+      "known_services": [
+        "standard",
+        "express"
+      ]
+    },
+    "raw_A003": {
+      "order_id": "A003",
+      "service": "STD",
+      "items": ""
+    },
+    "clean_B001": {
+      "order_id": "B001",
+      "service": "standard",
+      "items": 100,
+      "filled": false,
+      "high": true
+    },
+    "execution": "Imported functions and applied them in memory to the actual training/evaluation CSV files; no outputs written"
+  },
+  "sheets": [
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-39.jpg",
+      "sheet_sha256": "abd3e6bed9bde42bf7cad4e9408c69cb31c68e29e998d638192b79450042b410",
+      "batch": 39,
+      "ids": [
+        "16.4",
+        "16.5",
+        "16.6",
+        "16.6.1",
+        "17.1",
+        "17.2"
+      ],
+      "observation": "Attribution outputs and accountability flow remain readable; versioned backgrounds and additivity residual are labelled; arrows show sequence rather than measured magnitudes.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-40.jpg",
+      "sheet_sha256": "aefcb9284d8fb3bac63fed8ccc835d4075b697021ad967695cc1e783c38bf5ce",
+      "batch": 40,
+      "ids": [
+        "17.2.1",
+        "17.2.2",
+        "17.2.3",
+        "17.2.4",
+        "17.2.5",
+        "17.3"
+      ],
+      "observation": "Fairness denominators explicitly distinguish actual/predicted positives and negatives; threshold counts, slice denominators and privacy likelihood ratio are legible.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-41.jpg",
+      "sheet_sha256": "3a8eb88c0c845a30f2b0a878245c6ac1841dab7fb06706dcca9623148ded35f5",
+      "batch": 41,
+      "ids": [
+        "17.4",
+        "17.5",
+        "19.1",
+        "19.2",
+        "19.2.1",
+        "19.3"
+      ],
+      "observation": "Tool permission checks remain application-controlled; abstention coverage is explicit. Forecast inputs and scalar outputs use separate cards without artificial axes.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-42.jpg",
+      "sheet_sha256": "c4d371f0117b838d4dfa33ca31a5d1e7702c97faa44182c6aa7567f35c7290f8",
+      "batch": 42,
+      "ids": [
+        "19.3.1",
+        "19.4",
+        "19.5",
+        "19.6",
+        "19.7",
+        "20.1"
+      ],
+      "observation": "Forecast horizons, booleans and history outputs remain readable. The Unicode example preserves the explicit combining-character escape and reports both lengths.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-43.jpg",
+      "sheet_sha256": "78192490434338a07125324d4093c9a8fe17e379ad319560684efa185c35b2ca",
+      "batch": 43,
+      "ids": [
+        "20.2",
+        "20.3",
+        "20.4",
+        "20.5",
+        "20.6",
+        "20.6.1"
+      ],
+      "observation": "NLP cards and attention weights remain readable. Reinspected the corrected sheet and native 20.6 PNG: exact entity F1 is explicitly0.0, distinct from token accuracy0.75; both match the actual program output.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-44.jpg",
+      "sheet_sha256": "3e168729d381e5bad7fcec0b50a362d2469d180c7e6bb67a057beaba73f04f9e",
+      "batch": 44,
+      "ids": [
+        "20.7",
+        "20.8",
+        "21.1",
+        "21.2",
+        "21.2.1",
+        "21.3"
+      ],
+      "observation": "Sampling and library controls remain readable. Pixel normalization and horizontal-flip coordinate intervals are stated explicitly; colors do not encode absent image data.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-45.jpg",
+      "sheet_sha256": "e0f89e46bf8da3d72118a7da7bc329bb2de1137f51554dce02a0d932b6cd842f",
+      "batch": 45,
+      "ids": [
+        "21.3.1",
+        "21.3.2",
+        "21.3.3",
+        "21.3.4",
+        "21.3.5",
+        "21.4"
+      ],
+      "observation": "Vision IoU and Dice denominators, Euclidean pixel distance and missed-frame event example are legible and arithmetically consistent with their shown inputs.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-46.jpg",
+      "sheet_sha256": "566cf3baea63d93cd7deba877512d4df71dc70b600405cde9ef880ee4126b1e5",
+      "batch": 46,
+      "ids": [
+        "21.4.1",
+        "21.5",
+        "21.6",
+        "23.1",
+        "23.2",
+        "23.2.1"
+      ],
+      "observation": "Camera-motion subtraction and time conversion are explicit. Quantized pixel reload retains tolerance language; generative examples distinguish input and observed output.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-47.jpg",
+      "sheet_sha256": "259588e173633b0ac75b11f24e6265d66be9ba5d7d8b472ec3215e2cf5127abe",
+      "batch": 47,
+      "ids": [
+        "23.2.2",
+        "23.2.3",
+        "23.3",
+        "23.3.1",
+        "23.3.2",
+        "23.3.3"
+      ],
+      "observation": "Post-training, decoding, adaptation and retrieval examples retain explicit source inputs and scalar/list outputs with readable wrapped titles.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-48.jpg",
+      "sheet_sha256": "f8eaeed1c770052a4dba59a07db49091b3cdd7bbf24305978719efe3d362bed0",
+      "batch": 48,
+      "ids": [
+        "23.3.4",
+        "23.3.5",
+        "23.3.6",
+        "23.4",
+        "23.5",
+        "23.6"
+      ],
+      "observation": "Tool allow/verification results, multimodal identities, evaluation checks and denoising inputs remain readable; no chart scale is implied by card sizes.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-49.jpg",
+      "sheet_sha256": "a787b632ecd304e29389043e820498d0d73359346de5ba0f84ddf544dc06da51",
+      "batch": 49,
+      "ids": [
+        "23.6.1",
+        "23.7",
+        "23.8",
+        "24.1",
+        "24.2",
+        "24.3"
+      ],
+      "observation": "Energy, operations and RL cards preserve scalar input/output meaning; dynamic-programming comparison is legible and does not invent a learning curve.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-50.jpg",
+      "sheet_sha256": "4e215bc6ee100400cf8ff8f46914d2e9dc03852fd991c7dfb92772ba7d3632cb",
+      "batch": 50,
+      "ids": [
+        "24.4",
+        "24.4.1",
+        "24.4.2",
+        "24.4.3",
+        "24.4.4",
+        "24.5"
+      ],
+      "observation": "Value, policy, actor-critic and model-based cards remain legible; frozen-evaluation text is distinct from updated training state.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-51.jpg",
+      "sheet_sha256": "4206ce2dc0982de744e82859186929b5939447a98abf3909d7e23a21c738720a",
+      "batch": 51,
+      "ids": [
+        "24.6",
+        "24.6.1",
+        "24.7",
+        "25.1",
+        "25.2",
+        "25.3"
+      ],
+      "observation": "Logged-policy and tooling outputs remain explicit. Cache age2 versus TTL3 and late-arrival cutoff10 flow are readable and arithmetically consistent.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-52.jpg",
+      "sheet_sha256": "916efe0b4eb0d6c53bba6e2554c1c19529a4d19dc79b761b7c5555d813edd05b",
+      "batch": 52,
+      "ids": [
+        "25.4",
+        "25.4.1",
+        "25.5",
+        "26.1",
+        "26.2",
+        "26.2.1"
+      ],
+      "observation": "Reliability denominator3/4, concurrency40*0.05=2 and ranking one-per-category rules are explicit; unit conversion input is distinguished from its output.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-53.jpg",
+      "sheet_sha256": "f1fcff13a8e2bbe09c0bb6033c6a7355af192f99c78acb8f957db81c544dcdb8",
+      "batch": 53,
+      "ids": [
+        "26.3",
+        "26.4",
+        "26.4.1",
+        "26.5",
+        "26.5.1",
+        "26.6"
+      ],
+      "observation": "Reproducibility, pipeline invalidation, schema conversion, release hold and budget controls remain readable with long lists wrapped within cards.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-54.jpg",
+      "sheet_sha256": "c86d9e98f19beff0eb3c8bcf5b2e3e021b0bb8f51b60f4b642617ff26bd98954",
+      "batch": 54,
+      "ids": [
+        "26.7",
+        "27.1",
+        "27.1.1",
+        "27.2",
+        "27.3",
+        "27.4"
+      ],
+      "observation": "Batch identities, packaging, API validation and throughput output are readable. Reopened27.4 at native size to confirm full requests/s label is not clipped.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-55.jpg",
+      "sheet_sha256": "b5efe09c0ebc9327fd218522d94458c0976e7018943509dd7b3a5f7e32770950",
+      "batch": 55,
+      "ids": [
+        "27.5",
+        "27.6",
+        "27.7",
+        "27.7.1",
+        "28.1",
+        "28.1.1"
+      ],
+      "observation": "Inference bytes, rollback and edge-deployment cards remain readable. Reopened27.7.1 at native size. Label coverage and Brier denominator are explicit and .04+.04+.16+.16 over4 gives.1.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-56.jpg",
+      "sheet_sha256": "ea7d1e4f60470e12e2adfd9bfd8642740bcf4f74b9ecde1fa63fdb34c64dd439",
+      "batch": 56,
+      "ids": [
+        "28.1.2",
+        "28.1.3",
+        "28.1.4",
+        "28.2",
+        "28.3",
+        "28.3.1"
+      ],
+      "observation": "Input shift is separated from outcome effects. Delayed-label IDs, KS=.25 and Wasserstein distance1 retain their distinct meanings; triage waits for valid evidence.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-57.jpg",
+      "sheet_sha256": "463d0ca8ffbc57fa6c1120041f02d88c712ecf910b60e29077a5f7859218d1ac",
+      "batch": 57,
+      "ids": [
+        "28.4",
+        "28.5",
+        "28.6",
+        "29.1",
+        "29.2",
+        "29.2.1"
+      ],
+      "observation": "Replacement gates and changing label coverage remain explicit. Chunk sums/counts give15/5=3; weighted gradient(2*1+6*3)/8=2.5 gives weight.75 at rate.1.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-58.jpg",
+      "sheet_sha256": "268d9873e370d1aeae190b2c15b274b236411948f9fef9271a3900d9d4b87c28",
+      "batch": 58,
+      "ids": [
+        "29.2.2",
+        "29.2.3",
+        "29.2.4",
+        "29.3",
+        "29.4",
+        "30.1"
+      ],
+      "observation": "All-reduce[4,6] versus mean[2,3], deterministic trial tie, resumed weight and ideal throughput/cost arithmetic remain legible and labelled.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-59.jpg",
+      "sheet_sha256": "fdd5a6d25df20ecc41d86cfe21478a9e2e2437e431159eb5d1e2e8985574d7e6",
+      "batch": 59,
+      "ids": [
+        "30.1.1",
+        "30.2",
+        "30.2.1",
+        "30.2.2",
+        "30.2.3",
+        "30.2.4"
+      ],
+      "observation": "Dataset-card inputs, class proportions, ticket grouping and permitted pre-call features remain readable; cards present worked fixture outputs without invented distribution plots.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-60.jpg",
+      "sheet_sha256": "a340ddbfc76f9dc05119e0fd90a57ae8e54df87a4e0e69a5022d0d2900f4ce38",
+      "batch": 60,
+      "ids": [
+        "30.2.5",
+        "30.3",
+        "30.3.1",
+        "30.3.2",
+        "30.3.3",
+        "30.3.4"
+      ],
+      "observation": "Centimetre-to-millimetre and currency units are explicit. Residual magnitude, price errors and rating-step outputs retain declared units; long housing title is fully wrapped.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-61.jpg",
+      "sheet_sha256": "1e40d812f87a1a1848a475e4f830aa4e9c0d9921a9bfbaef2a240f534e68f7cc",
+      "batch": 61,
+      "ids": [
+        "30.4",
+        "30.4.1",
+        "30.4.2",
+        "30.5",
+        "30.5.1",
+        "30.6"
+      ],
+      "observation": "Pixel normalization,28*28=784 features, class counts and cleaning reconciliation remain legible; card sizes do not pretend to be dataset measurements.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-62.jpg",
+      "sheet_sha256": "9f310f27022dad629f273fab075d95aedbc8236dc57a39143d6ceefaef3fd3e2",
+      "batch": 62,
+      "ids": [
+        "30.6.1",
+        "30.7",
+        "31.1",
+        "31.2",
+        "31.3",
+        "31.4"
+      ],
+      "observation": "Install lower-bound parsing, speaker split identity and project validation results remain readable in their explicit input/output roles.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-63.jpg",
+      "sheet_sha256": "43363560a25177328a39a54d8a55d9d7c9029b505b2c2038ffbb872a38618ceb",
+      "batch": 63,
+      "ids": [
+        "31.5",
+        "31.5.1",
+        "32.1",
+        "32.1.1",
+        "32.2",
+        "32.2.1"
+      ],
+      "observation": "Portfolio evidence is distinct from file/run controls. Folder containment, saved instruction, setup dependency and interpreter/script paths remain readable.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-64.jpg",
+      "sheet_sha256": "bd2d343523f5b8c06a38e812c63c06e9ba2061f9f4327cac6050aa6eea2d20be",
+      "batch": 64,
+      "ids": [
+        "32.3",
+        "32.3.1",
+        "32.3.2",
+        "32.4",
+        "32.4.1",
+        "33.1"
+      ],
+      "observation": "Threshold counts[2,3,2] and parcel counts[2,3] use a zero baseline with units/denominators. Reinspected the replacement 32.4.1 unit grid: Box A has3 squares and Box B has5, with each square explicitly one minute, matching the unchanged counting exercise.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-65.jpg",
+      "sheet_sha256": "728143b4df5554c2ecbd57df9a36f32945c67f893c3bb514276022ac016e36c3",
+      "batch": 65,
+      "ids": [
+        "33.1.1",
+        "33.2",
+        "33.2.1",
+        "33.3",
+        "33.3.1",
+        "33.4"
+      ],
+      "observation": "Minute bars[2,4] have a zero baseline; packing graph points(0,3),(1,5),(2,7),(3,9) match3+2x. Sum9 and product24 symbols render distinctly and accurately.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-66.jpg",
+      "sheet_sha256": "fbdd3a223ca67e1dc7f7ddbde2081fed44c4c27292c488c694a12768225bbacd",
+      "batch": 66,
+      "ids": [
+        "33.4.1",
+        "33.5",
+        "33.5.1",
+        "34.1",
+        "34.1.1",
+        "34.2"
+      ],
+      "observation": "Amplitude/frequency/period labels and counterexample logic remain legible. Induction step and finite code checks are labelled separately, preserving their different roles.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-67.jpg",
+      "sheet_sha256": "7946c2d340172d73f57e235be1b29f8df0d830c1e1274f41da7797a2b81806cf",
+      "batch": 67,
+      "ids": [
+        "34.2.1",
+        "34.2.2",
+        "34.2.3",
+        "34.3",
+        "34.3.1",
+        "34.4"
+      ],
+      "observation": "Bayesian/predictive variance language, kernel scalar and partial-pooling cards remain readable; no uncertainty band is fabricated.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-68.jpg",
+      "sheet_sha256": "f828bdb359df5170bafbc0ca92cbc5b97eed08fdd2f237a9fd68534f1cbacd50",
+      "batch": 68,
+      "ids": [
+        "34.4.1",
+        "34.4.2",
+        "34.4.3",
+        "35.1",
+        "35.1.1",
+        "35.2"
+      ],
+      "observation": "Conformal/class-set outputs and censoring counts are legible. Three observed failures among five records is explicit and is not labelled five observed events.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-69.jpg",
+      "sheet_sha256": "8f340468ce1f41fa05ef3e1ac5fb0b2d837ca068ec9ff6f1002703c548c4c149",
+      "batch": 69,
+      "ids": [
+        "35.2.1",
+        "35.3",
+        "35.3.1",
+        "36.1",
+        "36.1.1",
+        "36.2"
+      ],
+      "observation": "Hazard-ratio, censored evaluation and retrieval outputs remain explicit. Long declared-horizon title and BM25 title wrap within their panels.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-70.jpg",
+      "sheet_sha256": "f7f8d20d446f74d5cbab7c50244d304b3cdf73d8169d0c7172017d5dc108b643",
+      "batch": 70,
+      "ids": [
+        "36.2.1",
+        "36.3",
+        "36.3.1",
+        "37.1",
+        "37.1.1",
+        "37.2"
+      ],
+      "observation": "Retrieval recall remains separate from relevance. Audio sampling rate, signed alias frequency,101 bins and19 frames are explicit and consistent with200-sample windows/hop100 over2000 samples.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-71.jpg",
+      "sheet_sha256": "b8f0cd8ea1e08f861be9ce0b642562dc83921bc69bd92436b6b3a54b513a946e",
+      "batch": 71,
+      "ids": [
+        "37.2.1",
+        "38.1",
+        "38.1.1",
+        "38.2",
+        "38.2.1",
+        "38.3"
+      ],
+      "observation": "Reference/hypothesis transcript and one-deletion WER1/4=.25 remain explicit. Replication deltas preserve their signs and are not represented as a fictitious performance plot.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-72.jpg",
+      "sheet_sha256": "8ae45d42eea9d9b86fcc99ce6bf855517b0705e51d156e6400228d61fd055edd",
+      "batch": 72,
+      "ids": [
+        "38.3.1",
+        "38.3.2",
+        "38.3.3",
+        "39.1",
+        "39.1.1",
+        "39.2"
+      ],
+      "observation": "Scientific residual0 and boundary error10 are distinguished; research constraints, spaced review and progress evidence remain legible and do not imply unmeasured outcomes.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-73.jpg",
+      "sheet_sha256": "65ecf1d17901e6265e2e23a85c642a825b69c0c75a9573ab16ff2c0d9c154da6",
+      "batch": 73,
+      "ids": [
+        "39.2.1",
+        "39.3",
+        "39.3.1",
+        "39.3.2",
+        "39.4",
+        "39.4.1"
+      ],
+      "observation": "Capstone hold, decision costs, saved minutes, coverage2of4 and domain transfer outputs retain explicit roles and readable labels.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "sheet_sha256": "70e2af16b5cdc7b5e2e3afba615e8ff163877990ce03fdfe9f2d74d3af85e999",
+      "batch": 74,
+      "ids": [
+        "40.1",
+        "40.1.1",
+        "40.2",
+        "40.2.1",
+        "40.2.2",
+        "40.3"
+      ],
+      "observation": "Reinspected the corrected comparison cells and native 40.1.1/40.3 PNGs. A003 raw count is explicitly blank/not recorded, separate from missing indicator1; B001 count100 is separate from Boolean high flagTrue, and B002 filled count is4. Captions state that card sizes encode no magnitude; all 11 Chapter40 reading sentences now describe cards.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-75.jpg",
+      "sheet_sha256": "88dd2ed73acdd1dec2dfbd5246c429f62440a71890c2fae83c6f880315c4dc4e",
+      "batch": 75,
+      "ids": [
+        "40.3.1",
+        "40.3.2",
+        "40.3.3",
+        "40.4",
+        "40.4.1",
+        "33.1.1.1"
+      ],
+      "observation": "Saved replacement versus later count,7=5+1+1 reconciliation, import review counts and practice quantities remain readable. On-time/late bars[3,1] use a zero baseline and order units.",
+      "result": "passed after any recorded reinspection"
+    },
+    {
+      "sheet": "evidence/visual-refresh/contact/authored-76.jpg",
+      "sheet_sha256": "6b52f324f00b61bb72dcc65940f84982d91a21ac5cb98fd7869db0a2756ab9b5",
+      "batch": 76,
+      "ids": [
+        "33.1.st01"
+      ],
+      "observation": "Signed number line has ordered equally spaced-2,-1,0,+1,+2 positions, explicit loss/no-change/gain labels and inventory-change units; no clipped sign or false positive-only scale.",
+      "result": "passed after any recorded reinspection"
+    }
+  ],
+  "images": [
+    {
+      "id": "16.4",
+      "image": "16-interpretability-and-explainable-ai-xai/04-local-methods/figures/16-4.png",
+      "image_sha256": "fb1cb719e0fa8239e89530ecb6abff9002ecfa33ceaf1dab0acae158b1dac57c",
+      "sheet": "evidence/visual-refresh/contact/authored-39.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "16.5",
+      "image": "16-interpretability-and-explainable-ai-xai/05-deep-learning/figures/16-5.png",
+      "image_sha256": "d02e1a5ec0e296ed02121f1e38e0d6be6ccb47cf1474b8a93ff2999f45e45ce7",
+      "sheet": "evidence/visual-refresh/contact/authored-39.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "16.6",
+      "image": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/figures/16-6.png",
+      "image_sha256": "bf3634ebafe3a6d83ef06d086ecc9d105d126bb3e850d82d83cf23e9de142210",
+      "sheet": "evidence/visual-refresh/contact/authored-39.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "16.6.1",
+      "image": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/figures/16-6-1.png",
+      "image_sha256": "454e63fa6a98c8aefdbac33a48cbf701330ad8f9f8ed4baad2d35f1e0fb8c490",
+      "sheet": "evidence/visual-refresh/contact/authored-39.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.1",
+      "image": "17-responsible-ai-fairness-privacy-and-security/01-governance/figures/17.1.png",
+      "image_sha256": "b74886c48ecc9ada0e900a03bef9c8307839d4b7e964aaab0ed1f0ababf69c23",
+      "sheet": "evidence/visual-refresh/contact/authored-39.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.2",
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.png",
+      "image_sha256": "9c7f4e319cc5b551236fa9c9257187cbc91813019d29725884d72cc8b75255fd",
+      "sheet": "evidence/visual-refresh/contact/authored-39.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.2.1",
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.1.png",
+      "image_sha256": "f0cea1c161730fbb5775747471bed8a1b4801818bb5dba4598480bbf40612b01",
+      "sheet": "evidence/visual-refresh/contact/authored-40.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.2.2",
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.2.png",
+      "image_sha256": "aa0a8a86ac59b1b5fbf7a988d9b20c202cb3dd1ce5f660ac41f73c1694075c1f",
+      "sheet": "evidence/visual-refresh/contact/authored-40.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.2.3",
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.3.png",
+      "image_sha256": "ab480f366779b902281c0a23cb3f4e26368328ec9d07778d97ed30a1529b41bc",
+      "sheet": "evidence/visual-refresh/contact/authored-40.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.2.4",
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.4.png",
+      "image_sha256": "37b8cabf2f4d4d6bf3618b739bcf832bbd7afea7c26b42f5994fd7b6e3d10468",
+      "sheet": "evidence/visual-refresh/contact/authored-40.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.2.5",
+      "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.5.png",
+      "image_sha256": "228de9da667c69402df88cf4aa542c550ee62c24dbd5ad246c69cf51a4bc01d5",
+      "sheet": "evidence/visual-refresh/contact/authored-40.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.3",
+      "image": "17-responsible-ai-fairness-privacy-and-security/03-privacy/figures/17.3.png",
+      "image_sha256": "2ba579bb2a1bb62028b81def62114bc0623eb1a7c579b82d3d7cce202f01fbf3",
+      "sheet": "evidence/visual-refresh/contact/authored-40.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.4",
+      "image": "17-responsible-ai-fairness-privacy-and-security/04-security/figures/17.4.png",
+      "image_sha256": "e77ba49745ee3c34cb2ffe7857d73139c1f3e5031ec4078768420d947c8ba407",
+      "sheet": "evidence/visual-refresh/contact/authored-41.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "17.5",
+      "image": "17-responsible-ai-fairness-privacy-and-security/05-safety/figures/17.5.png",
+      "image_sha256": "d09ae12e469aac898c4f84697bbe31f16d22807b4086fc65e0265eead2c0bd61",
+      "sheet": "evidence/visual-refresh/contact/authored-41.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "19.1",
+      "image": "19-time-series-analysis-and-forecasting/01-time-series-fundamentals/figures/19-1.png",
+      "image_sha256": "27c74ce359dfa56af41f9dc3b1967a7f988021f8bfdd5fbcc48426a724e472be",
+      "sheet": "evidence/visual-refresh/contact/authored-41.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "19.2",
+      "image": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/figures/19-2.png",
+      "image_sha256": "a3557dd1da5ebd50deb13f812104a7aee3c34e14fd49bae59c8f2000fe541198",
+      "sheet": "evidence/visual-refresh/contact/authored-41.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "19.2.1",
+      "image": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/figures/19-2-1.png",
+      "image_sha256": "cfeeddf9475f46f96a17ab59d2a6719849d17d5844c241a32a4537c4733e665e",
+      "sheet": "evidence/visual-refresh/contact/authored-41.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "19.3",
+      "image": "19-time-series-analysis-and-forecasting/03-machine-learning-for-forecasting/figures/19-3.png",
+      "image_sha256": "e7566095b5424889af00e295af692257cf972f8793a6189dfe44e703c3ae2cb8",
+      "sheet": "evidence/visual-refresh/contact/authored-41.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "19.3.1",
+      "image": "19-time-series-analysis-and-forecasting/03-machine-learning-for-forecasting/figures/19-3-1.png",
+      "image_sha256": "6d55a1c9348cc415ac4beaf3822664e21a4ac46d6d59763df69f5f5b4af9d31c",
+      "sheet": "evidence/visual-refresh/contact/authored-42.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "19.4",
+      "image": "19-time-series-analysis-and-forecasting/04-deep-learning-for-time-series/figures/19-4.png",
+      "image_sha256": "9f1edc0ff9a2131ddc9df50f08d056e89d4385769889c32aa23352d41c4bb156",
+      "sheet": "evidence/visual-refresh/contact/authored-42.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "19.5",
+      "image": "19-time-series-analysis-and-forecasting/05-evaluation-for-time-series/figures/19-5.png",
+      "image_sha256": "a3e9474b800cdb026e0093b9da71df00cc3c24be8eceb07225f43dcea77dc695",
+      "sheet": "evidence/visual-refresh/contact/authored-42.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "19.6",
+      "image": "19-time-series-analysis-and-forecasting/06-time-series-anomaly-detection-and-other-tasks/figures/19-6.png",
+      "image_sha256": "99616ba26e94c984dba0510c14cf549fed3623cd16629a541741cfeba7504092",
+      "sheet": "evidence/visual-refresh/contact/authored-42.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "19.7",
+      "image": "19-time-series-analysis-and-forecasting/07-tools/figures/19-7.png",
+      "image_sha256": "e6f174eb6cc145320f4a6e2ba084e4080ae4c05597f5740ecd63cb31a0d2e314",
+      "sheet": "evidence/visual-refresh/contact/authored-42.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "20.1",
+      "image": "20-natural-language-processing-nlp/01-text-preprocessing/figures/20-1.png",
+      "image_sha256": "5ec4d5e5a5c939de507a44dac89328f569e16337d67d2f881d7ad0ebf3a1b841",
+      "sheet": "evidence/visual-refresh/contact/authored-42.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "20.2",
+      "image": "20-natural-language-processing-nlp/02-text-representation/figures/20-2.png",
+      "image_sha256": "51b7f0f950365a4ce103d1fae2daea3890f3045c4281277e9d63a59be5c8fb17",
+      "sheet": "evidence/visual-refresh/contact/authored-43.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "20.3",
+      "image": "20-natural-language-processing-nlp/03-classical-methods/figures/20-3.png",
+      "image_sha256": "9276e83166e7ef6298354cab0b326e0f57635bff08ee2354f3827dac81806b69",
+      "sheet": "evidence/visual-refresh/contact/authored-43.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "20.4",
+      "image": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/figures/20-4.png",
+      "image_sha256": "c45f281f055bbb5b32343a4ab106c8c5b39f028ffc18ebebf056c61ac69b4a6e",
+      "sheet": "evidence/visual-refresh/contact/authored-43.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "20.5",
+      "image": "20-natural-language-processing-nlp/05-core-tasks/figures/20-5.png",
+      "image_sha256": "a473c5785eacf38dddd0686fa0c1c84c531c7f4311f3e20be2e86fada9780ef5",
+      "sheet": "evidence/visual-refresh/contact/authored-43.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "20.6",
+      "image": "20-natural-language-processing-nlp/06-evaluation/figures/20-6.png",
+      "image_sha256": "c8465cd4489ae343b114eaf73eaa8bd6338fa032dd87984231861a548bffdfe0",
+      "sheet": "evidence/visual-refresh/contact/authored-43.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "20.6.1",
+      "image": "20-natural-language-processing-nlp/06-evaluation/figures/20-6-1.png",
+      "image_sha256": "bb7ef9f2278be48ee6fe92a4da28600bb8e34e5cff8b0d759007353d6f1f2903",
+      "sheet": "evidence/visual-refresh/contact/authored-43.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "20.7",
+      "image": "20-natural-language-processing-nlp/07-speech-and-audio/figures/20-7.png",
+      "image_sha256": "ecf144705086f5794e51d5090aa2de9979f6c8238f2709988c64a9bebd891996",
+      "sheet": "evidence/visual-refresh/contact/authored-44.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "20.8",
+      "image": "20-natural-language-processing-nlp/08-libraries/figures/20-8.png",
+      "image_sha256": "96d37501eb259f7cbab2aec618790f31d471c684ee8647133e18f64546ff5edd",
+      "sheet": "evidence/visual-refresh/contact/authored-44.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.1",
+      "image": "21-computer-vision-cv/01-image-fundamentals/figures/21.1.png",
+      "image_sha256": "016f8a79a1fa134da8e512d77b82a9f06173ad73864eecf72509219e0a7a8626",
+      "sheet": "evidence/visual-refresh/contact/authored-44.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.2",
+      "image": "21-computer-vision-cv/02-preprocessing/figures/21.2.png",
+      "image_sha256": "41cc590bb06f0c757130ce4f152b43af6626a616851afab9106683a9f850aaf1",
+      "sheet": "evidence/visual-refresh/contact/authored-44.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.2.1",
+      "image": "21-computer-vision-cv/02-preprocessing/figures/21.2.1.png",
+      "image_sha256": "1f084574c2ba42d41b050cfb78b419bd6fd946d67fda737fb0e432797d384cfe",
+      "sheet": "evidence/visual-refresh/contact/authored-44.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.3",
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.png",
+      "image_sha256": "fa88acff0225960ec1c96facbedc91db3be2131e654c41ee8080cef1c7797e03",
+      "sheet": "evidence/visual-refresh/contact/authored-44.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.3.1",
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.1.png",
+      "image_sha256": "f4ac32387c488742efb15e5291f2aa622e715d607bab517363dc1d1280de7005",
+      "sheet": "evidence/visual-refresh/contact/authored-45.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.3.2",
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.2.png",
+      "image_sha256": "7f170bbad6b3d368c3d3fa7c19369e40704c7921c2c9608f5bf1a1241c313381",
+      "sheet": "evidence/visual-refresh/contact/authored-45.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.3.3",
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.3.png",
+      "image_sha256": "1117efaadab6f4d20cfc89b95dd0e6e50baa8f43543c72bc57db034ba4aba320",
+      "sheet": "evidence/visual-refresh/contact/authored-45.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.3.4",
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.4.png",
+      "image_sha256": "e3957ce45969626ea349352dadfa6dbe97fa47d688e9d3cf46a437cfb74986d4",
+      "sheet": "evidence/visual-refresh/contact/authored-45.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.3.5",
+      "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.5.png",
+      "image_sha256": "c58af809aec59b1e8bc5aa86557c0a1a1e63a03ace96a1a61986641bf9341be5",
+      "sheet": "evidence/visual-refresh/contact/authored-45.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.4",
+      "image": "21-computer-vision-cv/04-video/figures/21.4.png",
+      "image_sha256": "52da8e90c5aaf309ce41bb19e411562e2e0c028ca156b564fcb52073c88a4f70",
+      "sheet": "evidence/visual-refresh/contact/authored-45.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.4.1",
+      "image": "21-computer-vision-cv/04-video/figures/21.4.1.png",
+      "image_sha256": "6f7ae333cd1f5e8d71ae208668a3e4044b43d99b41c1ba68d994144eb6086c59",
+      "sheet": "evidence/visual-refresh/contact/authored-46.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.5",
+      "image": "21-computer-vision-cv/05-multimodal/figures/21.5.png",
+      "image_sha256": "71242b3176a6e580b459cf90be2c359c8e547bbf1e334385d4957572f13ef9e0",
+      "sheet": "evidence/visual-refresh/contact/authored-46.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "21.6",
+      "image": "21-computer-vision-cv/06-deployment/figures/21.6.png",
+      "image_sha256": "e1f9cf7d1c1120e9b7a60e270efa8eb2d098216c98073dfe1ace67fe7a50845d",
+      "sheet": "evidence/visual-refresh/contact/authored-46.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.1",
+      "image": "23-generative-ai-and-foundation-models/01-generative-modeling-foundations/figures/23-1.png",
+      "image_sha256": "7e4ed7f2fcf7e663d12021603a58c456cb8a14c2bddf1b542090772aa1a3e351",
+      "sheet": "evidence/visual-refresh/contact/authored-46.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.2",
+      "image": "23-generative-ai-and-foundation-models/02-large-language-models-llms/figures/23-2.png",
+      "image_sha256": "d7a6ba60ab87d42b1ff376545a5eac00925c9b0fddd4f3216486fb7f7e4185e0",
+      "sheet": "evidence/visual-refresh/contact/authored-46.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.2.1",
+      "image": "23-generative-ai-and-foundation-models/02-large-language-models-llms/figures/23-2-1.png",
+      "image_sha256": "fc48aeb8c70c2f31244a27bc877daac765476da99eefd52745f010e4b036f79f",
+      "sheet": "evidence/visual-refresh/contact/authored-46.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.2.2",
+      "image": "23-generative-ai-and-foundation-models/02-large-language-models-llms/figures/23-2-2.png",
+      "image_sha256": "dd745f15a80deaf85c24e452d0a3d54ed156f0886e1f64a4fe9bc9f115b4a627",
+      "sheet": "evidence/visual-refresh/contact/authored-47.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.2.3",
+      "image": "23-generative-ai-and-foundation-models/02-large-language-models-llms/figures/23-2-3.png",
+      "image_sha256": "c42bf88a7dfa6c9f2336c61e8b9d701564f31e7fe8f323237053a488d4814712",
+      "sheet": "evidence/visual-refresh/contact/authored-47.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.3",
+      "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3.png",
+      "image_sha256": "72e1b4acbcf84ceccc0e4e1cdff0ef9f0121694b1e8b47b507add9e912f0e587",
+      "sheet": "evidence/visual-refresh/contact/authored-47.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.3.1",
+      "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-1.png",
+      "image_sha256": "a515e252835202e7e0a25a6a28668b57eceecb050418830ea3fc822a1b23a889",
+      "sheet": "evidence/visual-refresh/contact/authored-47.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.3.2",
+      "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-2.png",
+      "image_sha256": "e818b81cc6b0d1ddf357c73cd01ac54cb7af54e768b81a99cdf6c6f30f4cd275",
+      "sheet": "evidence/visual-refresh/contact/authored-47.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.3.3",
+      "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-3.png",
+      "image_sha256": "943f2b318f63449e7707dc03ecfea3ac7afb777d86174ee1f9c7549e9bf26123",
+      "sheet": "evidence/visual-refresh/contact/authored-47.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.3.4",
+      "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-4.png",
+      "image_sha256": "bb1f21d19ff9cb88567ffb43437ea9bb9a4995e29e7409d0c841f1220ce8fdc6",
+      "sheet": "evidence/visual-refresh/contact/authored-48.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.3.5",
+      "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-5.png",
+      "image_sha256": "ad244300cadcf645fca62c5acd19c12a11c1b949eac93b9dbe9a3bfd8de72d40",
+      "sheet": "evidence/visual-refresh/contact/authored-48.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.3.6",
+      "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-6.png",
+      "image_sha256": "a67506583add39db3f8f86220eaf83bfba8275daf97880b963a6f5734a5ddd7c",
+      "sheet": "evidence/visual-refresh/contact/authored-48.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.4",
+      "image": "23-generative-ai-and-foundation-models/04-multimodal-foundation-models/figures/23-4.png",
+      "image_sha256": "3b21c39f369662df8400a06625748b8d709c57dbaeee02e2e0452c2a97aabe17",
+      "sheet": "evidence/visual-refresh/contact/authored-48.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.5",
+      "image": "23-generative-ai-and-foundation-models/05-evaluating-generative-models/figures/23-5.png",
+      "image_sha256": "4341fb101250fc6a1c8f90adbae99710907f15bac7879012c335f34faf65beea",
+      "sheet": "evidence/visual-refresh/contact/authored-48.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.6",
+      "image": "23-generative-ai-and-foundation-models/06-other-generative-model-families/figures/23-6.png",
+      "image_sha256": "82ff1698cf011b4d002c4441cf593b90e0e8632edbdd35d0db6223fb71aad111",
+      "sheet": "evidence/visual-refresh/contact/authored-48.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.6.1",
+      "image": "23-generative-ai-and-foundation-models/06-other-generative-model-families/figures/23-6-1.png",
+      "image_sha256": "7d7cc117733088d981c5e31b96a46422fb911249bdd114e536346f2ea2460eca",
+      "sheet": "evidence/visual-refresh/contact/authored-49.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.7",
+      "image": "23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/figures/23-7.png",
+      "image_sha256": "a46a0d5b7450945c711fe904fc8d440e00b05a8cae1a08f7b76c509966ca07b3",
+      "sheet": "evidence/visual-refresh/contact/authored-49.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "23.8",
+      "image": "23-generative-ai-and-foundation-models/08-risks-and-responsible-use/figures/23-8.png",
+      "image_sha256": "034b0e112e39648126d9382f0371212b0a625ced135945a04ca1a67b2ff34ad1",
+      "sheet": "evidence/visual-refresh/contact/authored-49.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.1",
+      "image": "24-reinforcement-learning/01-key-concepts/figures/24-1.png",
+      "image_sha256": "9e287b12e20c03291be363edaab5569369fb452fad8bb118c787767d8ba02dca",
+      "sheet": "evidence/visual-refresh/contact/authored-49.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.2",
+      "image": "24-reinforcement-learning/02-mathematical-framework/figures/24-2.png",
+      "image_sha256": "85b48a81fa5b82df54500f1a7732b600b0e7d2b0356fee45987b3bf0f5381975",
+      "sheet": "evidence/visual-refresh/contact/authored-49.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.3",
+      "image": "24-reinforcement-learning/03-dynamic-programming-known-model/figures/24-3.png",
+      "image_sha256": "1c554bdfd7b60677581334efe305e91888a4e00fa1e26432a636ebefa6e5bc7b",
+      "sheet": "evidence/visual-refresh/contact/authored-49.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.4",
+      "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4.png",
+      "image_sha256": "c89da00cb98abc28be851747cc01ee37f7f398faaaec8fb257d4e40caef25776",
+      "sheet": "evidence/visual-refresh/contact/authored-50.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.4.1",
+      "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4-1.png",
+      "image_sha256": "f479dc7cf8669d40fd461288f3bedeefbc749ab0668e98153f5933c927ac6c61",
+      "sheet": "evidence/visual-refresh/contact/authored-50.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.4.2",
+      "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4-2.png",
+      "image_sha256": "bced86d4838981fe7e6119a795c9e5b02618d79975573d43658db7ad9ed771e4",
+      "sheet": "evidence/visual-refresh/contact/authored-50.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.4.3",
+      "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4-3.png",
+      "image_sha256": "4fdb3ec4efd3e348c8fe1d786abd14489417f91a689026c97939ca10b6bb910b",
+      "sheet": "evidence/visual-refresh/contact/authored-50.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.4.4",
+      "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4-4.png",
+      "image_sha256": "d58abc6050cba241fecf5612adb3a759af128f2f8f9afb34d91a801374079cbc",
+      "sheet": "evidence/visual-refresh/contact/authored-50.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.5",
+      "image": "24-reinforcement-learning/05-model-based-methods/figures/24-5.png",
+      "image_sha256": "799d2a140a5e6f13b65585f5bf389ab1a760470f0a15ab3f40301d3557628cd5",
+      "sheet": "evidence/visual-refresh/contact/authored-50.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.6",
+      "image": "24-reinforcement-learning/06-advanced-topics-optional/figures/24-6.png",
+      "image_sha256": "dcb858fbae2e22be11c6ed18f56f7beac2aa7afa890a24115293fa57442ac96e",
+      "sheet": "evidence/visual-refresh/contact/authored-51.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.6.1",
+      "image": "24-reinforcement-learning/06-advanced-topics-optional/figures/24-6-1.png",
+      "image_sha256": "7de5c1175c3e65e5058a231eee41151763b34441dafd37c4abff6214baef4564",
+      "sheet": "evidence/visual-refresh/contact/authored-51.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "24.7",
+      "image": "24-reinforcement-learning/07-applications-and-tools/figures/24-7.png",
+      "image_sha256": "9dbe4e5df0fdbc41a124a228e0b7a701db1525e1a6cf263ed305b7c63e13e66c",
+      "sheet": "evidence/visual-refresh/contact/authored-51.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "25.1",
+      "image": "25-machine-learning-system-design/01-design-process/figures/25.1.png",
+      "image_sha256": "785145d182d9f6bdee560dca65ae0252506468619c682d16c73a5592d786c3fb",
+      "sheet": "evidence/visual-refresh/contact/authored-51.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "25.2",
+      "image": "25-machine-learning-system-design/02-patterns/figures/25.2.png",
+      "image_sha256": "d6c590e7e1d172643b2f5f9fd233f7bd8db2b007f801dafbf7499f01305bd1d9",
+      "sheet": "evidence/visual-refresh/contact/authored-51.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "25.3",
+      "image": "25-machine-learning-system-design/03-data-infrastructure/figures/25.3.png",
+      "image_sha256": "15607f3841502debe7108a6db4c297f3810d5169c57f646f8eee97dee8306d7b",
+      "sheet": "evidence/visual-refresh/contact/authored-51.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "25.4",
+      "image": "25-machine-learning-system-design/04-service-requirements/figures/25.4.png",
+      "image_sha256": "9d37bff8693ac7a40a34179a2e9401b35dd1608b68ddcdc88eed7bf69db786f8",
+      "sheet": "evidence/visual-refresh/contact/authored-52.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "25.4.1",
+      "image": "25-machine-learning-system-design/04-service-requirements/figures/25.4.1.png",
+      "image_sha256": "3d84e0ec534358e67beafd87c42eb6da41ed1e8c12739c51b67cd422f7fbfc31",
+      "sheet": "evidence/visual-refresh/contact/authored-52.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "25.5",
+      "image": "25-machine-learning-system-design/05-case-studies/figures/25.5.png",
+      "image_sha256": "4ce979e795d2186dacaa902bc32e5672132e0bd4491a1dbf94fc44bf1d5cb4b2",
+      "sheet": "evidence/visual-refresh/contact/authored-52.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.1",
+      "image": "26-mlops-and-machine-learning-engineering/01-mlops-foundations/figures/26-1.png",
+      "image_sha256": "fe6f01dd15716ae8189baeeb0eccfa7eec29f4618941e7788720b8ba27c5f127",
+      "sheet": "evidence/visual-refresh/contact/authored-52.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.2",
+      "image": "26-mlops-and-machine-learning-engineering/02-software-engineering-for-ml/figures/26-2.png",
+      "image_sha256": "c29b6a03587e5a0cf066d0cbdd2bd332344d7c05a2e1257fb66f5b18de2ceaf0",
+      "sheet": "evidence/visual-refresh/contact/authored-52.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.2.1",
+      "image": "26-mlops-and-machine-learning-engineering/02-software-engineering-for-ml/figures/26-2-1.png",
+      "image_sha256": "62b9bfc9e2960a9be26c7690c28ee50c670a37b09a285f667a01792c5809fc95",
+      "sheet": "evidence/visual-refresh/contact/authored-52.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.3",
+      "image": "26-mlops-and-machine-learning-engineering/03-versioning-and-reproducibility/figures/26-3.png",
+      "image_sha256": "d69f751f0a0c147f515b7751b7de5d90ea14b5a9a7ee8fb173a80765350f3517",
+      "sheet": "evidence/visual-refresh/contact/authored-53.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.4",
+      "image": "26-mlops-and-machine-learning-engineering/04-ml-pipelines-and-orchestration/figures/26-4.png",
+      "image_sha256": "67a657e7676d3344c3ce8cbceb0f5ed4b89e21a8e7654151756da9111c762a48",
+      "sheet": "evidence/visual-refresh/contact/authored-53.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.4.1",
+      "image": "26-mlops-and-machine-learning-engineering/04-ml-pipelines-and-orchestration/figures/26-4-1.png",
+      "image_sha256": "7dfc5c172ccce02bb8fabdec37142a3c33439050e175484e4d30b5eddce8f355",
+      "sheet": "evidence/visual-refresh/contact/authored-53.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.5",
+      "image": "26-mlops-and-machine-learning-engineering/05-ci-cd-for-machine-learning/figures/26-5.png",
+      "image_sha256": "f0bc9150c4e902973a08bd3aee219e5e7716e4838878d35205dbdecb10995e66",
+      "sheet": "evidence/visual-refresh/contact/authored-53.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.5.1",
+      "image": "26-mlops-and-machine-learning-engineering/05-ci-cd-for-machine-learning/figures/26-5-1.png",
+      "image_sha256": "ba981b533dffc701be6ba63c7b2ea279fe49df68d1f79074b728ac42387d4e8b",
+      "sheet": "evidence/visual-refresh/contact/authored-53.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.6",
+      "image": "26-mlops-and-machine-learning-engineering/06-containers-and-infrastructure/figures/26-6.png",
+      "image_sha256": "9ded072b4abebd8477cbf59f41b2f3261419cafae899db8175e81474dd3ee797",
+      "sheet": "evidence/visual-refresh/contact/authored-53.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "26.7",
+      "image": "26-mlops-and-machine-learning-engineering/07-governance-and-documentation/figures/26-7.png",
+      "image_sha256": "ff91eaee78d02f899b7ffe304b213b27fd487f5f9409e9ea8ac239c4db79a436",
+      "sheet": "evidence/visual-refresh/contact/authored-54.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "27.1",
+      "image": "27-model-deployment-and-serving/01-deployment-patterns/figures/27-1.png",
+      "image_sha256": "4d3809ca8f9cf0521ab7c841135c2dbfcbe86bc7e387265500ba4a98ff14eaba",
+      "sheet": "evidence/visual-refresh/contact/authored-54.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "27.1.1",
+      "image": "27-model-deployment-and-serving/01-deployment-patterns/figures/27-1-1.png",
+      "image_sha256": "9372f333e223d3e89aecf716a1ea21b97e8894b5930bbff82855cf1d61e78f69",
+      "sheet": "evidence/visual-refresh/contact/authored-54.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "27.2",
+      "image": "27-model-deployment-and-serving/02-model-packaging-and-serialization/figures/27-2.png",
+      "image_sha256": "2659ab02962031ec5cf462a85893048feb78c5decf9ee0db88b0cb20c77783cc",
+      "sheet": "evidence/visual-refresh/contact/authored-54.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "27.3",
+      "image": "27-model-deployment-and-serving/03-serving-models-via-apis/figures/27-3.png",
+      "image_sha256": "a49a88e2e759514cd901c4f348902a796c4aea88c8b9188851caa69337df9ef7",
+      "sheet": "evidence/visual-refresh/contact/authored-54.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "27.4",
+      "image": "27-model-deployment-and-serving/04-deployment-platforms/figures/27-4.png",
+      "image_sha256": "64ab59d0029d35b2e82703a8ed17b068eb7cd6d2ed6baba987c15725e4db7de8",
+      "sheet": "evidence/visual-refresh/contact/authored-54.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "27.5",
+      "image": "27-model-deployment-and-serving/05-model-optimization-for-inference/figures/27-5.png",
+      "image_sha256": "0c483f840527d4445ef18d02cd6b9d188e86e7e85d28d3d81f47644ca1c115aa",
+      "sheet": "evidence/visual-refresh/contact/authored-55.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "27.6",
+      "image": "27-model-deployment-and-serving/06-safe-rollout-strategies/figures/27-6.png",
+      "image_sha256": "686d8cee86a9178e1252672a4054cad115e6a8a898e0c008eb9c2240c82c1ee2",
+      "sheet": "evidence/visual-refresh/contact/authored-55.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "27.7",
+      "image": "27-model-deployment-and-serving/07-serving-concerns/figures/27-7.png",
+      "image_sha256": "3b554f1fbd8f0cefbe4c6e486246c0ff1713498880d6f283d788e65ae8257946",
+      "sheet": "evidence/visual-refresh/contact/authored-55.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "27.7.1",
+      "image": "27-model-deployment-and-serving/07-serving-concerns/figures/27-7-1.png",
+      "image_sha256": "7f8c145fc1d933c2031064fc3906707659eecfbd4bd4af5956ee4d19e3d3481b",
+      "sheet": "evidence/visual-refresh/contact/authored-55.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.1",
+      "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.png",
+      "image_sha256": "c374a4657a30ee0606b521f6a38c48c76026e82768c94eff3d87e00d79effd08",
+      "sheet": "evidence/visual-refresh/contact/authored-55.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.1.1",
+      "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.1.png",
+      "image_sha256": "a58e210cd3a5654f013e9657fdbc05489e652bb5312d57fb492b14c5bba68f84",
+      "sheet": "evidence/visual-refresh/contact/authored-55.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.1.2",
+      "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.2.png",
+      "image_sha256": "982f076f844d53253adfff442a014a953f099d9b21b67c8839249ab6fccb7b1e",
+      "sheet": "evidence/visual-refresh/contact/authored-56.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.1.3",
+      "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.3.png",
+      "image_sha256": "7474b28afa6cbee0bd2a77b79901a7cc4aa05868e07f6dfcc142db58fc34ed78",
+      "sheet": "evidence/visual-refresh/contact/authored-56.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.1.4",
+      "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.4.png",
+      "image_sha256": "48629c61962af23e9d1834cfba02869bc4634149b7eb929fbba7475cc6f0abe9",
+      "sheet": "evidence/visual-refresh/contact/authored-56.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.2",
+      "image": "28-monitoring-and-maintenance/02-drift-methods/figures/28.2.png",
+      "image_sha256": "3f4c6fb2ce27ae3b59404a05f4a6d6d8af8cd2f1455bd964cc2988ebf74954e2",
+      "sheet": "evidence/visual-refresh/contact/authored-56.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.3",
+      "image": "28-monitoring-and-maintenance/03-alert-response/figures/28.3.png",
+      "image_sha256": "4cd25a994a2208cc5b910d1bb77454de65c8d244438dee4b18bdc8f55966b80c",
+      "sheet": "evidence/visual-refresh/contact/authored-56.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.3.1",
+      "image": "28-monitoring-and-maintenance/03-alert-response/figures/28.3.1.png",
+      "image_sha256": "1e99e11130c4849af7ec0448e7080edab0d6ab81706b37711d54e24f3815c157",
+      "sheet": "evidence/visual-refresh/contact/authored-56.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.4",
+      "image": "28-monitoring-and-maintenance/04-maintenance/figures/28.4.png",
+      "image_sha256": "ed43270f239f5163d358a0c8a1dc1821da21351d36a3db451c50457e5c0be813",
+      "sheet": "evidence/visual-refresh/contact/authored-57.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.5",
+      "image": "28-monitoring-and-maintenance/05-visualization/figures/28.5.png",
+      "image_sha256": "5381d70785ec269da53b66759317bb96ac8c09e066d0fbaea7211a19a236dbeb",
+      "sheet": "evidence/visual-refresh/contact/authored-57.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "28.6",
+      "image": "28-monitoring-and-maintenance/06-tools/figures/28.6.png",
+      "image_sha256": "7e42b2661cce3402b9d65ad5e7ad70e844b1fadccbfb50dce584f7cfefb2144f",
+      "sheet": "evidence/visual-refresh/contact/authored-57.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "29.1",
+      "image": "29-distributed-and-scalable-machine-learning/01-data-processing/figures/29.1.png",
+      "image_sha256": "d39e946231ce333d90359d01cb26d6872091b42c05960bb72583018002ede1b6",
+      "sheet": "evidence/visual-refresh/contact/authored-57.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "29.2",
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.png",
+      "image_sha256": "24ad5db7a133e8afbbc0ee717770439269ab24d59e7694400defa294932f8215",
+      "sheet": "evidence/visual-refresh/contact/authored-57.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "29.2.1",
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.1.png",
+      "image_sha256": "d42e8c40445660db4eb16326f2846fbc95710d65d753f295075b5b1b4f4500a5",
+      "sheet": "evidence/visual-refresh/contact/authored-57.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "29.2.2",
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.2.png",
+      "image_sha256": "d61d32895729b78eb4734cac218773af74434648e6aa9d2286b8c951b0a29a69",
+      "sheet": "evidence/visual-refresh/contact/authored-58.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "29.2.3",
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.3.png",
+      "image_sha256": "f768d632c67f9b446746ae75fdb15d92c00203ec69c1633c90ef9974a500e041",
+      "sheet": "evidence/visual-refresh/contact/authored-58.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "29.2.4",
+      "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.4.png",
+      "image_sha256": "c407107b3484fcd4bb34707e128711a897bd9e52c7c45e1c5980ec09d904b534",
+      "sheet": "evidence/visual-refresh/contact/authored-58.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "29.3",
+      "image": "29-distributed-and-scalable-machine-learning/03-inference/figures/29.3.png",
+      "image_sha256": "53579e8f54b0a61b259a91a1c13b8e4731a2349bef977c7226832ff28b57387f",
+      "sheet": "evidence/visual-refresh/contact/authored-58.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "29.4",
+      "image": "29-distributed-and-scalable-machine-learning/04-efficiency/figures/29.4.png",
+      "image_sha256": "8d796a8ef13099d408447664c1acec3f95bdd5b4364e36c90e4cac84a3675f09",
+      "sheet": "evidence/visual-refresh/contact/authored-58.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.1",
+      "image": "30-practice-datasets/01-how-to-use-these-datasets/figures/30-1.png",
+      "image_sha256": "9664eba3bf6a114369c8457321e3f5ab0b6b05984ddd9a2696e0d89175de0da4",
+      "sheet": "evidence/visual-refresh/contact/authored-58.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.1.1",
+      "image": "30-practice-datasets/01-how-to-use-these-datasets/figures/30-1-1.png",
+      "image_sha256": "86bffe42a7cde9ef97afadb7173b05859b0e9b0a8812edb989bf64c76e361a9f",
+      "sheet": "evidence/visual-refresh/contact/authored-59.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.2",
+      "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2.png",
+      "image_sha256": "e2c415b5518e40e6ad245f5af49d938116d005b58dcc4e6490544afe565fec42",
+      "sheet": "evidence/visual-refresh/contact/authored-59.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.2.1",
+      "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-1.png",
+      "image_sha256": "d6d2b79abeba4679a5797fa4290f74d06d2afd9b2009eba004283f18cb2087a1",
+      "sheet": "evidence/visual-refresh/contact/authored-59.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.2.2",
+      "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-2.png",
+      "image_sha256": "13e402049ea966576794908e51b7547e424866b4005016ab10dd117c72c3bc2f",
+      "sheet": "evidence/visual-refresh/contact/authored-59.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.2.3",
+      "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-3.png",
+      "image_sha256": "24aa789084b055f68f520dc777576a6ccb92d8e59849faf13ffd48ecc431bf31",
+      "sheet": "evidence/visual-refresh/contact/authored-59.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.2.4",
+      "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-4.png",
+      "image_sha256": "4911fa2ad515a601c248c19571e6ab4bc298788806cdf384423bc29ba9c4197b",
+      "sheet": "evidence/visual-refresh/contact/authored-59.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.2.5",
+      "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-5.png",
+      "image_sha256": "7f9c30373216ad0363f7621760cf188959aee9db95c0790034e7508366d37b2c",
+      "sheet": "evidence/visual-refresh/contact/authored-60.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.3",
+      "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3.png",
+      "image_sha256": "200c4a888465e6d1a2d31df7ecccf498527bb310fb1b279e5db62916e139a041",
+      "sheet": "evidence/visual-refresh/contact/authored-60.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.3.1",
+      "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3-1.png",
+      "image_sha256": "54037deecb095fc45e7f59b1581b528f74df4e3b0642c3c701b33e85e1a3bae8",
+      "sheet": "evidence/visual-refresh/contact/authored-60.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.3.2",
+      "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3-2.png",
+      "image_sha256": "d91c3c983b028b9615659afea7e4a5a2bbff386d0d0f9fd21e675cd23c9c271c",
+      "sheet": "evidence/visual-refresh/contact/authored-60.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.3.3",
+      "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3-3.png",
+      "image_sha256": "0cbeaf449f3b7e007c22d284b3cea6078fbc23afc22d1dc4b9a5fe0e8ee99e05",
+      "sheet": "evidence/visual-refresh/contact/authored-60.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.3.4",
+      "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3-4.png",
+      "image_sha256": "8f12cd507019767aa4f2ad9457ad935af07f8d334d117f9a1e5e4563c473a2ca",
+      "sheet": "evidence/visual-refresh/contact/authored-60.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.4",
+      "image": "30-practice-datasets/04-image-datasets/figures/30-4.png",
+      "image_sha256": "05b1d9a2510e4aa8a5bf6b8b96709fc10aadd4de87152a3f40c893fb3bf7f4e0",
+      "sheet": "evidence/visual-refresh/contact/authored-61.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.4.1",
+      "image": "30-practice-datasets/04-image-datasets/figures/30-4-1.png",
+      "image_sha256": "a22866a7d6ab238388be10778aa8f2932125eeca25782bc054ea05f240441739",
+      "sheet": "evidence/visual-refresh/contact/authored-61.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.4.2",
+      "image": "30-practice-datasets/04-image-datasets/figures/30-4-2.png",
+      "image_sha256": "d6f1b2033e4fe448a27ec608cf4354430cfe72fbb7f06032baf5ab05a6da7add",
+      "sheet": "evidence/visual-refresh/contact/authored-61.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.5",
+      "image": "30-practice-datasets/05-unsupervised-learning-datasets/figures/30-5.png",
+      "image_sha256": "a7f5d937ad4e0eed9c58875bd129ea4d48d18aa788e92840afacee12c377cb16",
+      "sheet": "evidence/visual-refresh/contact/authored-61.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.5.1",
+      "image": "30-practice-datasets/05-unsupervised-learning-datasets/figures/30-5-1.png",
+      "image_sha256": "689e8afa0e8811164f7d0aad82b566d60c635bffd9841d788e68b8eaa36a8b93",
+      "sheet": "evidence/visual-refresh/contact/authored-61.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.6",
+      "image": "30-practice-datasets/06-data-cleaning-practice-datasets/figures/30-6.png",
+      "image_sha256": "d233fa5cad3e490dad42b946dd61c11aaf11059c17a3e1b9f4a4d09bb65b82a0",
+      "sheet": "evidence/visual-refresh/contact/authored-61.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.6.1",
+      "image": "30-practice-datasets/06-data-cleaning-practice-datasets/figures/30-6-1.png",
+      "image_sha256": "0f231ab2d3c4a8b66e75362d5756805938f18c62432c38da4b3a072b0f1b7b46",
+      "sheet": "evidence/visual-refresh/contact/authored-62.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "30.7",
+      "image": "30-practice-datasets/07-additional-datasets-by-domain/figures/30-7.png",
+      "image_sha256": "946571e98ba1dc1e796edd0376f0081778c119892351a2ecc6eab063e6133977",
+      "sheet": "evidence/visual-refresh/contact/authored-62.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "31.1",
+      "image": "31-practical-projects-and-real-world-applications/01-beginner-projects/figures/31-1.png",
+      "image_sha256": "39334969431ccec69ecce02d2f9dc7bed6ab99e8b19dc6d8e93f09aae0d86c27",
+      "sheet": "evidence/visual-refresh/contact/authored-62.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "31.2",
+      "image": "31-practical-projects-and-real-world-applications/02-intermediate-projects/figures/31-2.png",
+      "image_sha256": "3ec6ace4353dff6b5f66cadd987508b355d3750353f39fb58bfa5cb0a8bed6d9",
+      "sheet": "evidence/visual-refresh/contact/authored-62.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "31.3",
+      "image": "31-practical-projects-and-real-world-applications/03-advanced-production-projects/figures/31-3.png",
+      "image_sha256": "ec963b56de17e5ee3e6bf40c88378b460f98e11fb5f0a19be29b81a40f55ebdc",
+      "sheet": "evidence/visual-refresh/contact/authored-62.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "31.4",
+      "image": "31-practical-projects-and-real-world-applications/04-real-world-application-areas/figures/31-4.png",
+      "image_sha256": "92741e24461f24ecb0e589ed89a9e3bf7e67ce7c2caf619c1c9abfa9dc63e969",
+      "sheet": "evidence/visual-refresh/contact/authored-62.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "31.5",
+      "image": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/figures/31-5.png",
+      "image_sha256": "5d04a3c367458d5ad38e127350cb398ccf0dfd7addb3b804f65900e1f043498e",
+      "sheet": "evidence/visual-refresh/contact/authored-63.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "31.5.1",
+      "image": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/figures/31-5-1.png",
+      "image_sha256": "f51ed79bf5802e7728b5fb6faece820da26d5c1edcc5cd2064a9d7c8806d13f4",
+      "sheet": "evidence/visual-refresh/contact/authored-63.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "32.1",
+      "image": "32-getting-started-from-zero/figures/32-1.png",
+      "image_sha256": "a8ea6a29d3badbce1c9d8901216486053db3156444a3df9850765e52c93d3824",
+      "sheet": "evidence/visual-refresh/contact/authored-63.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "32.1.1",
+      "image": "32-getting-started-from-zero/figures/32-1-1.png",
+      "image_sha256": "b8f117a1e1a7f93f7dd68a63beb897c7aca7624beff530c06ebde72f08fe92d1",
+      "sheet": "evidence/visual-refresh/contact/authored-63.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "32.2",
+      "image": "32-getting-started-from-zero/figures/32-2.png",
+      "image_sha256": "af9086ec78fb63dd6e5ab59ab7c30b7c0d105a88e6aa2256f037d4cfb6f46dab",
+      "sheet": "evidence/visual-refresh/contact/authored-63.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "32.2.1",
+      "image": "32-getting-started-from-zero/figures/32-2-1.png",
+      "image_sha256": "b9d88c30538717096de824710019f4b7a33a636880080d9b20c932939eef7ca7",
+      "sheet": "evidence/visual-refresh/contact/authored-63.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "32.3",
+      "image": "32-getting-started-from-zero/figures/32-3.png",
+      "image_sha256": "040c6449c5aa998d412221ae946ab6793f5dfb7ffef1d64a974047d7c1fb6970",
+      "sheet": "evidence/visual-refresh/contact/authored-64.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "32.3.1",
+      "image": "32-getting-started-from-zero/figures/32-3-1.png",
+      "image_sha256": "6973be710b7a09275723b1e7242a289495ca0d69b4cad680aa8d34fc0e3034c8",
+      "sheet": "evidence/visual-refresh/contact/authored-64.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "32.3.2",
+      "image": "32-getting-started-from-zero/figures/training.png",
+      "image_sha256": "8201c815c9269eebc77cdd0aa4e593563dcfe2c0b2d703217ff2680e93eb95aa",
+      "sheet": "evidence/visual-refresh/contact/authored-64.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "32.4",
+      "image": "32-getting-started-from-zero/04-entry-diagnostic/attempt.png",
+      "image_sha256": "cfc40c07571f4ad0bb9e0b27c6a5750482d833ccff6e2a1e90421809cfddcb4d",
+      "sheet": "evidence/visual-refresh/contact/authored-64.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "32.4.1",
+      "image": "32-getting-started-from-zero/04-entry-diagnostic/boxes.png",
+      "image_sha256": "a0aaa5a7ec4de3cef9530e85118097a1784b6f26e6722ed1922f74f6db8f5762",
+      "sheet": "evidence/visual-refresh/contact/authored-64.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.1",
+      "image": "33-math-bridge/01-arithmetic/tray.png",
+      "image_sha256": "78a89054fe4e822206e36f37b58d69b364e46dc7a90e082a7695de88e381ade8",
+      "sheet": "evidence/visual-refresh/contact/authored-64.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.1.1",
+      "image": "33-math-bridge/01-arithmetic/minutes.png",
+      "image_sha256": "416785291226e8dff1b8a793c6a353352db1afbbb343ce88c53be1fbf9584a8f",
+      "sheet": "evidence/visual-refresh/contact/authored-65.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.2",
+      "image": "33-math-bridge/02-algebra-functions-and-graphs/rule-machine.png",
+      "image_sha256": "31deef5804484c2db1fbececb9d951716bf34326b8208653a9101632dfecec20",
+      "sheet": "evidence/visual-refresh/contact/authored-65.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.2.1",
+      "image": "33-math-bridge/02-algebra-functions-and-graphs/packing-rule.png",
+      "image_sha256": "faa402f1e0f78cd7ad74f2d5bced14f84e4aeae837f40f36dcaf81747c6e0175",
+      "sheet": "evidence/visual-refresh/contact/authored-65.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.3",
+      "image": "33-math-bridge/03-notation-and-language/sum.png",
+      "image_sha256": "fb5f0c90ac4aa0253bc80fd98cb59b858804db706aa88ee0eae7b9f7336b565c",
+      "sheet": "evidence/visual-refresh/contact/authored-65.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.3.1",
+      "image": "33-math-bridge/03-notation-and-language/expand.png",
+      "image_sha256": "dc7dfcf3563301f693ccf988391670cc4f66ab8a3b859477f15980314b3aa0d6",
+      "sheet": "evidence/visual-refresh/contact/authored-65.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.4",
+      "image": "33-math-bridge/04-trigonometry-complex/figures/33.4.png",
+      "image_sha256": "3179b1c4d645b63ee08814feef4e821735d484cf1968a9fc01d861f9bd631125",
+      "sheet": "evidence/visual-refresh/contact/authored-65.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.4.1",
+      "image": "33-math-bridge/04-trigonometry-complex/figures/33.4.1.png",
+      "image_sha256": "cc015a704674f2e8e2d45a0a71f14eca69d23a0dc658e651b265590f2e8195cd",
+      "sheet": "evidence/visual-refresh/contact/authored-66.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.5",
+      "image": "33-math-bridge/05-reasoning-proof/figures/33.5.png",
+      "image_sha256": "70c320ed3c9c287421d72b89b7d62677686caa7397dd9c63888d8f220ce1dcb0",
+      "sheet": "evidence/visual-refresh/contact/authored-66.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.5.1",
+      "image": "33-math-bridge/05-reasoning-proof/figures/33.5.1.png",
+      "image_sha256": "81344fab659dbab0e73b2cc92e54b74adc93f50c7027639f7a735025ace92dc6",
+      "sheet": "evidence/visual-refresh/contact/authored-66.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.1",
+      "image": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/figures/34-1.png",
+      "image_sha256": "f1a290b0410b86788d5a314f97dcca691a90b2ccbfe2e219d8a3b6a30afeddcb",
+      "sheet": "evidence/visual-refresh/contact/authored-66.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.1.1",
+      "image": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/figures/34-1-1.png",
+      "image_sha256": "c545ada6be94b708fd255322020f87e0dc9620677fb67fe0f266ddcab55fd402",
+      "sheet": "evidence/visual-refresh/contact/authored-66.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.2",
+      "image": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/figures/34-2.png",
+      "image_sha256": "6b0dadd1b40e363f7debbede4bc65aa408c5c60324cd03ce281a1bedf87d7fb1",
+      "sheet": "evidence/visual-refresh/contact/authored-66.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.2.1",
+      "image": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/figures/34-2-1.png",
+      "image_sha256": "470633b2145d315d21dfbae918bf8f5788d36e518c29a6a92680a34473c77ee4",
+      "sheet": "evidence/visual-refresh/contact/authored-67.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.2.2",
+      "image": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/figures/34-2-2.png",
+      "image_sha256": "fcc56175ad91cdf79ec3947cdb323fd2b3ce27e850a02cf407585da9262504c0",
+      "sheet": "evidence/visual-refresh/contact/authored-67.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.2.3",
+      "image": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/figures/34-2-3.png",
+      "image_sha256": "76e36e70513fe8bbb16427bddd02629d6349eb750e1efb21ee259344a95aa9d1",
+      "sheet": "evidence/visual-refresh/contact/authored-67.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.3",
+      "image": "34-probabilistic-ml-and-uncertainty/03-probabilistic-graphical-models/figures/34-3.png",
+      "image_sha256": "a31494699402e7123e54722d6a5b277e20769c6ef33bac0359b2207ae69398b0",
+      "sheet": "evidence/visual-refresh/contact/authored-67.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.3.1",
+      "image": "34-probabilistic-ml-and-uncertainty/03-probabilistic-graphical-models/figures/34-3-1.png",
+      "image_sha256": "3ab838edce3c667609ff43d96b46d1849ef7d673a5a83b2931fa0173ad55bd8f",
+      "sheet": "evidence/visual-refresh/contact/authored-67.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.4",
+      "image": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/figures/34-4.png",
+      "image_sha256": "00d0fd16f116a800c01c163d0703b8ef1bab9666c0a05c0026f2e5c87683bd26",
+      "sheet": "evidence/visual-refresh/contact/authored-67.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.4.1",
+      "image": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/figures/34-4-1.png",
+      "image_sha256": "f6fd3fba9bc4a9209edc611ab9e2f010d1d5b0ca3ea9ea173771b8ac92c7c607",
+      "sheet": "evidence/visual-refresh/contact/authored-68.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.4.2",
+      "image": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/figures/34-4-2.png",
+      "image_sha256": "e05c4339a5e3ed6ca31333579bf002995ee8e052bbe3c733dea359ac280d392f",
+      "sheet": "evidence/visual-refresh/contact/authored-68.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "34.4.3",
+      "image": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/figures/34-4-3.png",
+      "image_sha256": "2fd3eb9fc163b788aca9b8af6f94e84ef950e2c910b42bfc77e41fe652dfcefe",
+      "sheet": "evidence/visual-refresh/contact/authored-68.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "35.1",
+      "image": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/figures/35-1.png",
+      "image_sha256": "2ae5bc728966fadc24d73dea343f4850c381986dd16a8b39e9999e9049b6be6f",
+      "sheet": "evidence/visual-refresh/contact/authored-68.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "35.1.1",
+      "image": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/figures/35-1-1.png",
+      "image_sha256": "b782028e2eebb444cf5da68faffd60e3384089f42247eb35a6339f3c19d2e327",
+      "sheet": "evidence/visual-refresh/contact/authored-68.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "35.2",
+      "image": "35-survival-and-time-to-event-analysis/02-estimation-and-modeling/figures/35-2.png",
+      "image_sha256": "fb07d9198ec0610ca3fec20241e99aec59e08f2c763d47fa1f5501f371883a86",
+      "sheet": "evidence/visual-refresh/contact/authored-68.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "35.2.1",
+      "image": "35-survival-and-time-to-event-analysis/02-estimation-and-modeling/figures/35-2-1.png",
+      "image_sha256": "3939e3f3201b1a3eaf2a90455d18a2f1f46081dbff3ad4633f03cf62a705c87b",
+      "sheet": "evidence/visual-refresh/contact/authored-69.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "35.3",
+      "image": "35-survival-and-time-to-event-analysis/03-evaluation-under-censoring/figures/35-3.png",
+      "image_sha256": "567abe439be00f294ce1564184b8a705d724f806a9fe851b6e81a6abb78ab451",
+      "sheet": "evidence/visual-refresh/contact/authored-69.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "35.3.1",
+      "image": "35-survival-and-time-to-event-analysis/03-evaluation-under-censoring/figures/35-3-1.png",
+      "image_sha256": "2b6d027a1a682e34a9dec7623f37410f4e8809a103ad5eb941bbcc3798056940",
+      "sheet": "evidence/visual-refresh/contact/authored-69.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "36.1",
+      "image": "36-search-and-information-retrieval/01-lexical-retrieval/figures/36-1.png",
+      "image_sha256": "58d4cbd7043b0eb4d7cdc88ef04074502b18de4a13a662f3cfdff7f45ce4e806",
+      "sheet": "evidence/visual-refresh/contact/authored-69.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "36.1.1",
+      "image": "36-search-and-information-retrieval/01-lexical-retrieval/figures/36-1-1.png",
+      "image_sha256": "662283579b58f061e68f4ecd34b5b53d69f8afc1ffb2fff8a0e85c11aa717d51",
+      "sheet": "evidence/visual-refresh/contact/authored-69.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "36.2",
+      "image": "36-search-and-information-retrieval/02-dense-and-hybrid-retrieval/figures/36-2.png",
+      "image_sha256": "f0b0daa85b3aad55056e55cad594450d2342d8f56e0aad6c0b28fb3d999c4aef",
+      "sheet": "evidence/visual-refresh/contact/authored-69.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "36.2.1",
+      "image": "36-search-and-information-retrieval/02-dense-and-hybrid-retrieval/figures/36-2-1.png",
+      "image_sha256": "e47ed1c034508c5b6130f5b0dcce4178a54503de4aa2d93f39a097763d8451f4",
+      "sheet": "evidence/visual-refresh/contact/authored-70.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "36.3",
+      "image": "36-search-and-information-retrieval/03-retrieval-evaluation/figures/36-3.png",
+      "image_sha256": "36a16de137b4bb412b4c7fe81b90ebbeb7a15d659cf4d74a5d280ce4843249d5",
+      "sheet": "evidence/visual-refresh/contact/authored-70.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "36.3.1",
+      "image": "36-search-and-information-retrieval/03-retrieval-evaluation/figures/36-3-1.png",
+      "image_sha256": "f2311f9e44d3ed35c9205a13d32b8d74e6564143a7faecad5bdf9c67e48244ce",
+      "sheet": "evidence/visual-refresh/contact/authored-70.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "37.1",
+      "image": "37-audio-and-speech-ml/01-signals-representations/figures/37.1.png",
+      "image_sha256": "e6cc4020e738b341ea2ea4497ee64dddcb4d4e12932176be980bd24314bb1f7e",
+      "sheet": "evidence/visual-refresh/contact/authored-70.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "37.1.1",
+      "image": "37-audio-and-speech-ml/01-signals-representations/figures/37.1.1.png",
+      "image_sha256": "71b742767cf358a8ca6cee1169293f09897a0931c69c33694f49ca00fe787622",
+      "sheet": "evidence/visual-refresh/contact/authored-70.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "37.2",
+      "image": "37-audio-and-speech-ml/02-audio-tasks/figures/37.2.png",
+      "image_sha256": "c1c6e9616a6be720278be4586bdec21c9047da972078602fb73b21e38b45f9bc",
+      "sheet": "evidence/visual-refresh/contact/authored-70.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "37.2.1",
+      "image": "37-audio-and-speech-ml/02-audio-tasks/figures/37.2.1.png",
+      "image_sha256": "9c0056d3daac2731a8b0f940e2c7f3d5b192def894e1634d0b1e0b74cfd0c9ed",
+      "sheet": "evidence/visual-refresh/contact/authored-71.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "38.1",
+      "image": "38-research-and-experimental-practice/01-read-and-plan/figures/38-1.png",
+      "image_sha256": "be1f842020e33ed60def2b9e251c42fa8ca9d66565b31a40b0503f6a727947e9",
+      "sheet": "evidence/visual-refresh/contact/authored-71.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "38.1.1",
+      "image": "38-research-and-experimental-practice/01-read-and-plan/figures/38-1-1.png",
+      "image_sha256": "0aa675579f1a10010e8205054119fad98eb0213cc9333f3d5852a17d9f357c07",
+      "sheet": "evidence/visual-refresh/contact/authored-71.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "38.2",
+      "image": "38-research-and-experimental-practice/02-execute-and-report/figures/38-2.png",
+      "image_sha256": "c3f5bc58f2f9f61f6b9bd9f20f059c4a70770c829e85d6bf74d626b0ff0b7ee8",
+      "sheet": "evidence/visual-refresh/contact/authored-71.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "38.2.1",
+      "image": "38-research-and-experimental-practice/02-execute-and-report/figures/38-2-1.png",
+      "image_sha256": "8e80c2e5842ade8eddfd66e933ca42d555f327abcdcf196afd5cd6dbd8a2e89a",
+      "sheet": "evidence/visual-refresh/contact/authored-71.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "38.3",
+      "image": "38-research-and-experimental-practice/03-advanced-electives/figures/38-3.png",
+      "image_sha256": "5ff0ae4036d747ec1f816b165fdf3c8a17cd89858372541f3ad3295020f697ff",
+      "sheet": "evidence/visual-refresh/contact/authored-71.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "38.3.1",
+      "image": "38-research-and-experimental-practice/03-advanced-electives/figures/38-3-1.png",
+      "image_sha256": "aaef704cb7f71c2e497bcfa1153f737382b2566075a9696d80f00775c1eb0683",
+      "sheet": "evidence/visual-refresh/contact/authored-72.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "38.3.2",
+      "image": "38-research-and-experimental-practice/03-advanced-electives/figures/38-3-2.png",
+      "image_sha256": "3a68dff8be214acf7828e1c642a4aac4c3de1806bc6411014074476a70c94cb1",
+      "sheet": "evidence/visual-refresh/contact/authored-72.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "38.3.3",
+      "image": "38-research-and-experimental-practice/03-advanced-electives/figures/38-3-3.png",
+      "image_sha256": "53643623469d237a52257569c3401f61676f74816342af6c73471db336511117",
+      "sheet": "evidence/visual-refresh/contact/authored-72.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "39.1",
+      "image": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/figures/39-1.png",
+      "image_sha256": "3d2e1d6ec7aefcce98254766077958221eb211ea8b7133b3c3200626a99aaa21",
+      "sheet": "evidence/visual-refresh/contact/authored-72.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "39.1.1",
+      "image": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/figures/39-1-1.png",
+      "image_sha256": "b5aa095e4b9c13eccc0fbe2d49167a3aed9f037936a0601114fe301fd09db1ec",
+      "sheet": "evidence/visual-refresh/contact/authored-72.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "39.2",
+      "image": "39-mastery-assessments-and-capstones/02-reference-lessons/figures/39-2.png",
+      "image_sha256": "39297327ae0b46710cdfdf9206d5a6ecc1b09397bff527b518637f0edda8bd8d",
+      "sheet": "evidence/visual-refresh/contact/authored-72.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "39.2.1",
+      "image": "39-mastery-assessments-and-capstones/02-reference-lessons/figures/39-2-1.png",
+      "image_sha256": "591965dd39563aa38760445dcd88e8fe95d7f26d9aa5e08c69634014dfb6d627",
+      "sheet": "evidence/visual-refresh/contact/authored-73.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "39.3",
+      "image": "39-mastery-assessments-and-capstones/03-required-capstones/figures/39-3.png",
+      "image_sha256": "7747c38e331b8fd1abb198188b6d88398b03f85ca0e833d92bb26ae169e47e73",
+      "sheet": "evidence/visual-refresh/contact/authored-73.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "39.3.1",
+      "image": "39-mastery-assessments-and-capstones/03-required-capstones/figures/39-3-1.png",
+      "image_sha256": "e0af87e82d6aa1eb8cee0cc4d87ee3ee727c676edef585691788567c84a08bab",
+      "sheet": "evidence/visual-refresh/contact/authored-73.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "39.3.2",
+      "image": "39-mastery-assessments-and-capstones/03-required-capstones/figures/39-3-2.png",
+      "image_sha256": "a82fdc682dbbff350c70ac492aaf7e8071a65e4c34e9cf5ce004e0d8de837608",
+      "sheet": "evidence/visual-refresh/contact/authored-73.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "39.4",
+      "image": "39-mastery-assessments-and-capstones/04-specialization-projects/figures/39-4.png",
+      "image_sha256": "990e3c79cf29c5ad8e3f150a42150c7a50296c80fece0ad999c1a94a7c0f8967",
+      "sheet": "evidence/visual-refresh/contact/authored-73.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "39.4.1",
+      "image": "39-mastery-assessments-and-capstones/04-specialization-projects/figures/39-4-1.png",
+      "image_sha256": "ab02cfbdca2e2bc013678ff9892947df81da287fafa32f85ce54281b1111a1cd",
+      "sheet": "evidence/visual-refresh/contact/authored-73.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.1",
+      "image": "40-clean-your-first-dataset/01-read-the-raw-order-files/figures/40.1.png",
+      "image_sha256": "f3da4686fe2353b32946b5f70bbdae8ea959468f16eff31a4fda3d4322ff27f5",
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.1.1",
+      "image": "40-clean-your-first-dataset/01-read-the-raw-order-files/figures/40.1.1.png",
+      "image_sha256": "44cda992a056253755aaccc7cdc6062e40290839ad4277e5b696077855e990c4",
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.2",
+      "image": "40-clean-your-first-dataset/02-clean-the-training-file/figures/40.2.png",
+      "image_sha256": "eaa5f9a64fae348a228f88baac173896d1d2498614f70524a471ecf7abbf783c",
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.2.1",
+      "image": "40-clean-your-first-dataset/02-clean-the-training-file/figures/40.2.1.png",
+      "image_sha256": "07689a4e3220e1fc138e9e4b1f9349de55444066e9fee561af7d365709590c4e",
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.2.2",
+      "image": "40-clean-your-first-dataset/02-clean-the-training-file/figures/40.2.2.png",
+      "image_sha256": "5a51da4f5d0386cd8394d56c4ccf2a43beb6fcb79525ad0770d7f746a312edf3",
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.3",
+      "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.png",
+      "image_sha256": "9530fa3dc3ccf17f8ca73fd64d35ea0888b3b46855b55dbc4bfae2cd07813cfe",
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.3.1",
+      "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.1.png",
+      "image_sha256": "c98b527db930d1d644ab8cc4b06fd0aa687e99d673dbf970c8dcdb22a5d38cb7",
+      "sheet": "evidence/visual-refresh/contact/authored-75.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.3.2",
+      "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.2.png",
+      "image_sha256": "99181bda1f180246adb3878be29bd0425410ab7026fc13875213e9f7e034c575",
+      "sheet": "evidence/visual-refresh/contact/authored-75.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.3.3",
+      "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.3.png",
+      "image_sha256": "7231aa8b1e4af67e93ab04584da1ccb2000829dc614671b9bf3a49bc55ca8973",
+      "sheet": "evidence/visual-refresh/contact/authored-75.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.4",
+      "image": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.png",
+      "image_sha256": "1059993c3acf48418c3a6a4f5469033f9df3dd9339d09589de3b47cc5f5a9f9a",
+      "sheet": "evidence/visual-refresh/contact/authored-75.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "40.4.1",
+      "image": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.1.png",
+      "image_sha256": "d67000b60d5ef9c0bd423aea606b2a5054957aafae71a54e5e4c52fdd73a02cf",
+      "sheet": "evidence/visual-refresh/contact/authored-75.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.1.1.1",
+      "image": "33-math-bridge/01-arithmetic/share.png",
+      "image_sha256": "64a7940546647f3083190217190f436719b6a6b12ba4661e6194f80463ebd3a1",
+      "sheet": "evidence/visual-refresh/contact/authored-75.jpg",
+      "result": "passed visual cross-review"
+    },
+    {
+      "id": "33.1.st01",
+      "image": "33-math-bridge/01-arithmetic/change.png",
+      "image_sha256": "593de516d12a52557269e89ebd7ca5ad03612c7b0e964c16bb894c0ea34225fa",
+      "sheet": "evidence/visual-refresh/contact/authored-76.jpg",
+      "result": "passed visual cross-review"
+    }
+  ],
+  "native_reopens": [
+    {
+      "id": "20.6",
+      "image": "20-natural-language-processing-nlp/06-evaluation/figures/20-6.png",
+      "image_sha256": "c8465cd4489ae343b114eaf73eaa8bd6338fa032dd87984231861a548bffdfe0",
+      "sheet": "evidence/visual-refresh/contact/authored-43.jpg",
+      "result": "passed visual cross-review",
+      "reason": "Reopened actual native PNG to resolve semantics or contact-sheet legibility"
+    },
+    {
+      "id": "27.4",
+      "image": "27-model-deployment-and-serving/04-deployment-platforms/figures/27-4.png",
+      "image_sha256": "64ab59d0029d35b2e82703a8ed17b068eb7cd6d2ed6baba987c15725e4db7de8",
+      "sheet": "evidence/visual-refresh/contact/authored-54.jpg",
+      "result": "passed visual cross-review",
+      "reason": "Reopened actual native PNG to resolve semantics or contact-sheet legibility"
+    },
+    {
+      "id": "27.7.1",
+      "image": "27-model-deployment-and-serving/07-serving-concerns/figures/27-7-1.png",
+      "image_sha256": "7f8c145fc1d933c2031064fc3906707659eecfbd4bd4af5956ee4d19e3d3481b",
+      "sheet": "evidence/visual-refresh/contact/authored-55.jpg",
+      "result": "passed visual cross-review",
+      "reason": "Reopened actual native PNG to resolve semantics or contact-sheet legibility"
+    },
+    {
+      "id": "40.1.1",
+      "image": "40-clean-your-first-dataset/01-read-the-raw-order-files/figures/40.1.1.png",
+      "image_sha256": "44cda992a056253755aaccc7cdc6062e40290839ad4277e5b696077855e990c4",
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "result": "passed visual cross-review",
+      "reason": "Reopened actual native PNG to resolve semantics or contact-sheet legibility"
+    },
+    {
+      "id": "40.3",
+      "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.png",
+      "image_sha256": "9530fa3dc3ccf17f8ca73fd64d35ea0888b3b46855b55dbc4bfae2cd07813cfe",
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "result": "passed visual cross-review",
+      "reason": "Reopened actual native PNG to resolve semantics or contact-sheet legibility"
+    }
+  ],
+  "global_index_rebinding": {
+    "previous_global_sha256": "a15e261728c0f88da673a3fbe8a1fa50aaba3dfefe1243b0f2b189301261345d",
+    "current_global_sha256": "0644852f8f4671e7ecc9ef5fa5cb0cf06c3def12f70df1e7f5d5c1044240e70d",
+    "basis": "Graphics lead confirmed freeze after changes outside sheets 39-76. Rechecked all 38 individual sheet SHA values and 223 asset SHA values against both the actual files and final contact index. All remain identical to the actually viewed images. Unrelated visual review was not repeated.",
+    "individual_sheet_hashes_verified": 38,
+    "individual_asset_hashes_verified": 223
+  }
+}

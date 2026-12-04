@@ -1,0 +1,89 @@
+{
+  "reviewer": "AI visual inspection by supplementary figure author",
+  "method": "Viewed every rebuilt figure and checked labels, bounds, plotted quantities, units, series distinctions and factual diagram semantics. This is author review, not independent human accessibility testing.",
+  "count": 10,
+  "corrections_made": [
+    "Wrapped long subtitles and notes to keep text inside the PNG.",
+    "Moved the clustering legend inside unused plot space.",
+    "Replaced ambiguous folder-type slash separators with explicit parenthetical labels."
+  ],
+  "execution_checks": [
+    "All nine authoritative source programs execute unchanged.",
+    "Numerical data and source outputs match provenance.",
+    "Every rendered text bounding box lies inside the canvas.",
+    "All ten published PNGs reproduce byte-for-byte in the recorded Windows environment."
+  ],
+  "figures": [
+    {
+      "path": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.3-comparison.png",
+      "sha256": "59bea98edd063c9fab3a2aed61f132e29588a9f26cab9aef0e092c6204242b65",
+      "width": 1360,
+      "height": 928,
+      "result": "passed author visual review"
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-5-importance.png",
+      "sha256": "dfa31561441e0750bdba2bc297cacb03b68656e1e1b5b314a57890fd2be0b4fe",
+      "width": 1360,
+      "height": 928,
+      "result": "passed author visual review"
+    },
+    {
+      "path": "11-ensemble-learning/figures/held-out-errors.png",
+      "sha256": "311d6688e5e71be96c17f3601ebab833a54f9df2e5124d31af82a9521cf41fdd",
+      "width": 1360,
+      "height": 928,
+      "result": "passed author visual review"
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/figures/12-1-measurements.png",
+      "sha256": "28f8241c18ab8b1ca63f22f1717ef9748ce5442be5ee96c37e897041b0cb10e4",
+      "width": 1360,
+      "height": 928,
+      "result": "passed author visual review"
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/figures/forecast-horizons.png",
+      "sha256": "9740ff5cc660702f7edbcea8f762d85ceea5fbb70ed6cc27e6b374a71f6582cb",
+      "width": 1360,
+      "height": 928,
+      "result": "passed author visual review"
+    },
+    {
+      "path": "20-natural-language-processing-nlp/06-evaluation/figures/entity-boundary.png",
+      "sha256": "956ec7cdfb30e37be6435012ff1d4ab31b65f7742ae27de553ffa695c4df9583",
+      "width": 1360,
+      "height": 928,
+      "result": "passed author visual review"
+    },
+    {
+      "path": "32-getting-started-from-zero/figures/files.png",
+      "sha256": "c50f17f8610916c51b1feda0c4e8cd85c6cdb9e20baef91a725661a4e8f38c8c",
+      "width": 1280,
+      "height": 960,
+      "result": "passed author visual review"
+    },
+    {
+      "path": "32-getting-started-from-zero/figures/orders.png",
+      "sha256": "b167fedb0ca807c612d154774184c80dbf68d1dc38ce7bc14912afaf9ac43960",
+      "width": 1360,
+      "height": 928,
+      "result": "passed author visual review"
+    },
+    {
+      "path": "33-math-bridge/04-trigonometry-complex/figures/signal.png",
+      "sha256": "06924ab61bec06ca76dc978e592a7c89458e4be6ac4b44cc82e16bebbc4312b8",
+      "width": 1360,
+      "height": 928,
+      "result": "passed author visual review"
+    },
+    {
+      "path": "38-research-and-experimental-practice/figures/ablation-by-seed.png",
+      "sha256": "17fb2ff9b510d2bbef9779d2001d48b487f9bec562422af5b3c9b49a0db7089f",
+      "width": 1360,
+      "height": 928,
+      "result": "passed author visual review"
+    }
+  ],
+  "provenance_sha256": "cb56ab384034df9f45c23521a06f733d96ded8ebb2320201cb40a31c9bc7739d"
+}

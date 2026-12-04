@@ -1,0 +1,270 @@
+[
+  {
+    "id": "19.1",
+    "script": "19-time-series-analysis-and-forecasting/01-time-series-fundamentals/examples/19-1.py",
+    "sha256": "4df67dd7489a82390f74f3f753a54fdfef1b208cb435f52e64d1efe3fde6ee4f",
+    "cases": [
+      {
+        "input": [
+          10,
+          16,
+          13,
+          19
+        ],
+        "observed": "3 3"
+      },
+      {
+        "input": [
+          5,
+          11,
+          5,
+          11
+        ],
+        "observed": "0 0"
+      },
+      {
+        "input": [
+          8,
+          12,
+          6,
+          10
+        ],
+        "observed": "-2 -2"
+      }
+    ]
+  },
+  {
+    "id": "19.2",
+    "script": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/examples/19-2.py",
+    "sha256": "f2bbd01c75b5c3170e7d740727df33a28a8d2ef0209fb4df8343a22623685e30",
+    "cases": [
+      {
+        "input": [
+          2,
+          8,
+          3,
+          9
+        ],
+        "observed": "9 3"
+      },
+      {
+        "input": [
+          7,
+          2,
+          8,
+          1
+        ],
+        "observed": "1 8"
+      },
+      {
+        "input": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "observed": "4 4"
+      }
+    ]
+  },
+  {
+    "id": "19.2.1",
+    "script": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/examples/19-2-1.py",
+    "sha256": "cfeaf8a4fa457f0d54f03590bf115c0effc07d8c1f1a3e438a66c486b4a291b3",
+    "cases": [
+      {
+        "input": [
+          8,
+          4
+        ],
+        "observed": "5.0"
+      },
+      {
+        "input": [
+          8,
+          -4
+        ],
+        "observed": "3.0"
+      },
+      {
+        "input": [
+          0,
+          0
+        ],
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "19.3",
+    "script": "19-time-series-analysis-and-forecasting/03-machine-learning-for-forecasting/examples/19-3.py",
+    "sha256": "193e34ea23c3eec8f8b4180eb9d25fa45926a15fe2356ff2d9bba13d7f57a19a",
+    "cases": [
+      {
+        "input": [
+          5,
+          7,
+          9
+        ],
+        "observed": "8.0"
+      },
+      {
+        "input": [
+          5,
+          7,
+          3
+        ],
+        "observed": "5.0"
+      },
+      {
+        "input": [
+          8,
+          2,
+          4
+        ],
+        "observed": "3.0"
+      }
+    ]
+  },
+  {
+    "id": "19.3.1",
+    "script": "19-time-series-analysis-and-forecasting/03-machine-learning-for-forecasting/examples/19-3-1.py",
+    "sha256": "8892d158d243384b0e79b02fb81508eb039df9b79dd6ba713ac60b37f2d14e27",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "16"
+      },
+      {
+        "input": 1,
+        "observed": "12"
+      },
+      {
+        "input": 4,
+        "observed": "18"
+      }
+    ]
+  },
+  {
+    "id": "19.4",
+    "script": "19-time-series-analysis-and-forecasting/04-deep-learning-for-time-series/examples/19-4.py",
+    "sha256": "8f78499267f4bf3ba9fea5edc80b9b6d722738971abfe794dbbddf24541008d6",
+    "cases": [
+      {
+        "input": [
+          2,
+          4,
+          8
+        ],
+        "observed": "5.5"
+      },
+      {
+        "input": [
+          4,
+          4,
+          4
+        ],
+        "observed": "4.0"
+      },
+      {
+        "input": [
+          8,
+          4,
+          2
+        ],
+        "observed": "4.0"
+      }
+    ]
+  },
+  {
+    "id": "19.5",
+    "script": "19-time-series-analysis-and-forecasting/05-evaluation-for-time-series/examples/19-5.py",
+    "sha256": "a52f0c6225798df43ec2c5a46fae20ed3c9c118442dc06436562e81bae0c7924",
+    "cases": [
+      {
+        "input": [
+          5,
+          8,
+          8
+        ],
+        "observed": "1.0"
+      },
+      {
+        "input": [
+          5,
+          6,
+          7
+        ],
+        "observed": "0.0"
+      },
+      {
+        "input": [
+          2,
+          3,
+          4
+        ],
+        "observed": "3.0"
+      }
+    ]
+  },
+  {
+    "id": "19.6",
+    "script": "19-time-series-analysis-and-forecasting/06-time-series-anomaly-detection-and-other-tasks/examples/19-6.py",
+    "sha256": "c31ab3f228456e2887aada1cb26410d193a5288a4942fc30e9fa85b8db36bba9",
+    "cases": [
+      {
+        "input": [
+          13,
+          14,
+          15
+        ],
+        "observed": "True"
+      },
+      {
+        "input": [
+          10,
+          14,
+          10
+        ],
+        "observed": "False"
+      },
+      {
+        "input": [
+          13,
+          13,
+          12
+        ],
+        "observed": "False"
+      }
+    ]
+  },
+  {
+    "id": "19.7",
+    "script": "19-time-series-analysis-and-forecasting/07-tools/examples/19-7.py",
+    "sha256": "971c433d2aad0c4ee4fca7fec4a473f1f0027a6e09f700ac7c75849e7e782c65",
+    "cases": [
+      {
+        "input": [
+          6,
+          7
+        ],
+        "observed": "True"
+      },
+      {
+        "input": [
+          6,
+          7,
+          8
+        ],
+        "observed": "False"
+      },
+      {
+        "input": [
+          7,
+          8
+        ],
+        "observed": "False"
+      }
+    ]
+  }
+]

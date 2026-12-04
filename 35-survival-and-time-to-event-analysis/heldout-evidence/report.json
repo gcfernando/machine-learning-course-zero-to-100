@@ -1,0 +1,191 @@
+{
+  "environment": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "protocol": {
+    "train_seed": 351,
+    "evaluation_seed": 352,
+    "training_machines": 120,
+    "evaluation_machines": 80,
+    "horizons_days": [
+      4.0,
+      8.0
+    ],
+    "entry": "all at zero",
+    "censoring": "independent exponential mean12days plus administrative end15days",
+    "features": "fixed plan known at entry",
+    "candidate_family": "constant training Kaplan-Meier and one-coefficient Cox PH",
+    "selection": "none;both declared before evaluation"
+  },
+  "frozen_model_sha256": "c8eb2ce0b73ddc271e564c73dceedf65a60f291d0e3a0de89da4765d71c704e6",
+  "training": {
+    "failures": 64,
+    "censored": 56,
+    "cox_beta": -0.7138673798260061,
+    "hazard_ratio": 0.4897464945443882,
+    "negative_log_likelihood": 247.68195086280087
+  },
+  "evaluation": {
+    "failures": 39,
+    "censored": 41
+  },
+  "horizons": [
+    {
+      "day": 4.0,
+      "training_censor_survival": 0.6489742048482683,
+      "models": {
+        "Kaplan-Meier": {
+          "ipcw_brier": 0.22986628094964168,
+          "concordance": {
+            "value": 0.5,
+            "credit": 890.0,
+            "comparable_pairs": 1780,
+            "tied_risk_pairs": 1780
+          },
+          "horizon_auc": {
+            "value": 0.5,
+            "cases": 23,
+            "controls": 40,
+            "weighted_pair_denominator": 1610.2034260776852
+          },
+          "calibration": [
+            {
+              "plan": 0,
+              "machines": 44,
+              "predicted_survival": 0.6805612046936895,
+              "observed_km_survival": 0.6204262689712724
+            },
+            {
+              "plan": 1,
+              "machines": 36,
+              "predicted_survival": 0.6805612046936895,
+              "observed_km_survival": 0.7540246212121213
+            }
+          ]
+        },
+        "Cox": {
+          "ipcw_brier": 0.22435752895986702,
+          "concordance": {
+            "value": 0.5741573033707865,
+            "credit": 1022.0,
+            "comparable_pairs": 1780,
+            "tied_risk_pairs": 894
+          },
+          "horizon_auc": {
+            "value": 0.5869698246081478,
+            "cases": 23,
+            "controls": 40,
+            "weighted_pair_denominator": 1610.2034260776852
+          },
+          "calibration": [
+            {
+              "plan": 0,
+              "machines": 44,
+              "predicted_survival": 0.5955204766462872,
+              "observed_km_survival": 0.6204262689712724
+            },
+            {
+              "plan": 1,
+              "machines": 36,
+              "predicted_survival": 0.7758119189234486,
+              "observed_km_survival": 0.7540246212121213
+            }
+          ]
+        }
+      },
+      "cox_minus_baseline_brier": -0.005508751989774642,
+      "fixed_fit_machine_bootstrap_interval95": [
+        -0.026671869785407788,
+        0.013442407385633431
+      ]
+    },
+    {
+      "day": 8.0,
+      "training_censor_survival": 0.512098179668599,
+      "models": {
+        "Kaplan-Meier": {
+          "ipcw_brier": 0.26713144005079614,
+          "concordance": {
+            "value": 0.5,
+            "credit": 890.0,
+            "comparable_pairs": 1780,
+            "tied_risk_pairs": 1780
+          },
+          "horizon_auc": {
+            "value": 0.5,
+            "cases": 31,
+            "controls": 23,
+            "weighted_pair_denominator": 1783.8717015621442
+          },
+          "calibration": [
+            {
+              "plan": 0,
+              "machines": 44,
+              "predicted_survival": 0.471914715305295,
+              "observed_km_survival": 0.4368841133827717
+            },
+            {
+              "plan": 1,
+              "machines": 36,
+              "predicted_survival": 0.47191471530529505,
+              "observed_km_survival": 0.6367319023569025
+            }
+          ]
+        },
+        "Cox": {
+          "ipcw_brier": 0.25690155247743707,
+          "concordance": {
+            "value": 0.5741573033707865,
+            "credit": 1022.0,
+            "comparable_pairs": 1780,
+            "tied_risk_pairs": 894
+          },
+          "horizon_auc": {
+            "value": 0.6029519146256488,
+            "cases": 31,
+            "controls": 23,
+            "weighted_pair_denominator": 1783.8717015621442
+          },
+          "calibration": [
+            {
+              "plan": 0,
+              "machines": 44,
+              "predicted_survival": 0.35209131606980654,
+              "observed_km_survival": 0.4368841133827717
+            },
+            {
+              "plan": 1,
+              "machines": 36,
+              "predicted_survival": 0.5997579717135612,
+              "observed_km_survival": 0.6367319023569025
+            }
+          ]
+        }
+      },
+      "cox_minus_baseline_brier": -0.010229887573359114,
+      "fixed_fit_machine_bootstrap_interval95": [
+        -0.04567397138495436,
+        0.02766651001836724
+      ]
+    }
+  ],
+  "hand_fixture": {
+    "training_censor_survival_at4": 0.6666666666666667,
+    "ipcw_contributions": [
+      0.04000000000000001,
+      0.0,
+      0.135,
+      0.05999999999999996
+    ],
+    "original_evaluation_n": 4,
+    "brier": 0.05875,
+    "concordance": 1.0,
+    "horizon_auc": 1.0,
+    "unsupported_horizon_rejected": true,
+    "task_brier": 0.11124999999999999,
+    "retry_brier": 0.10375000000000001
+  },
+  "dataset_sha256": {
+    "training": "723420c3d87b4cf40cfe2441f95a1a41c30cd31c38e6c21b258090ff0644bacb",
+    "evaluation": "a8e4a00a9be754c05ca718db4f50097d67c87b2cfaa1736936d0f606201ed41a"
+  },
+  "source_sha256": "c57cc63b45b7cd50bc08b5411f2dd929f98f8f2ef3759302dbe8024892390dcf"
+}

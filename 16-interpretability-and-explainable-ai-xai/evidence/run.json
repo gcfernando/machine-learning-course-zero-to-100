@@ -1,0 +1,258 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "runs": [
+    {
+      "node": "16.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/01-foundations/examples/16-1.py"
+      ],
+      "sha256": "4ff4527c4a4d68c0b780cd1a86f0aae07829ccc712719556ee984cc412934d55",
+      "output": "[1, 4, 3]\n8",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/01-foundations/solutions/16-1-quiz.py"
+      ],
+      "sha256": "bb71d17166adc8048b9d72f2c2788406dc6d20e7b04b993ad38c605ba662706a",
+      "output": "[1, 6, 0]\n7",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/01-foundations/solutions/16-1-retry.py"
+      ],
+      "sha256": "e455362601d688aff929c44b116509fd2c4250dd72b726fe65528fd475cc57a7",
+      "output": "[1, 2, 3]\n6",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/02-interpretable-models/examples/16-2.py"
+      ],
+      "sha256": "82d43733666515c61b9d74cc285830bb930b8c7e1a075836d4bdba667d1028fb",
+      "output": "0.6931 2.0 0.6667",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/02-interpretable-models/solutions/16-2-quiz.py"
+      ],
+      "sha256": "0c7b6a2f9220c272d07c52e89ff7d1f99c85587fde076a5a9beff05384c75664",
+      "output": "1.3863 4.0 0.8",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/02-interpretable-models/solutions/16-2-retry.py"
+      ],
+      "sha256": "d6e772832dfc1fd5fafcb73cb7134acb2fcf68ee71f3891ed1e9717e9c419ef1",
+      "output": "-0.6931 0.5 0.3333",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/03-global-methods/examples/16-3.py"
+      ],
+      "sha256": "8413fc6c4b866b25b5d39f888121a01cd864cc3bf2ee1d15df09f3b0a22f929e",
+      "output": "[3, 4, 5]\n4.0\nobserved relation x1=x2 False",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/03-global-methods/solutions/16-3-quiz.py"
+      ],
+      "sha256": "8bf954ebb99478c3973d3fd72ab3c65bc6c0a5a0370dd970e8c465957249f3e2",
+      "output": "[1, 2, 3]\n2.0\nobserved relation x1=x2 False",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/03-global-methods/solutions/16-3-retry.py"
+      ],
+      "sha256": "fbe2532cdcc4c9054a03e0b0fd8b933bf1113c4f750b3bd7066ba44aed22f77f",
+      "output": "[0, 1, 2]\n1.0\nobserved relation x1=x2 False",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/04-local-methods/examples/16-4.py"
+      ],
+      "sha256": "b355f6aeb23d05d68bd95b63407cd7ea85a2028f3a9eff6adb3e01f8d83c29cb",
+      "output": "0 5.0 3.0 8",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/04-local-methods/solutions/16-4-quiz.py"
+      ],
+      "sha256": "4bb6a7b90ee4130f2531255960a22eb842713f438137fa629df8f081bff1b74a",
+      "output": "0 6.0 3.0 9",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/04-local-methods/solutions/16-4-retry.py"
+      ],
+      "sha256": "abc2486a8614246ff73fb7f6c30b14ef00fe040179f378ad20c00405f340cdd4",
+      "output": "0 3.0 2.0 5",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/05-deep-learning/examples/16-5.py"
+      ],
+      "sha256": "ced1913a971e18fb141bc18cea8a175cbffd58d49344c1642c29ba3ed3e9dbf6",
+      "output": "[5.0, 3.0]\n8.0 8.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/05-deep-learning/solutions/16-5-quiz.py"
+      ],
+      "sha256": "3c96c45433d2f17323658ab26a69458f6ecf5790a5c0057b1c03dd47566a5a98",
+      "output": "[6.0, 3.0]\n9.0 9.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/05-deep-learning/solutions/16-5-retry.py"
+      ],
+      "sha256": "9a8831c98d05e3442cf1f5bd4bb3cb8a5ebe1af0206bafda49ec675a7d6c3c1b",
+      "output": "[3.0, 2.0]\n5.0 5.0",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.6",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/examples/16-6.py"
+      ],
+      "sha256": "4b7d1fc4818794dbc0a004f9511e605ba1fa917175477bb6c6048859253e248a",
+      "output": "0 [0.0, 1.0] [5.0]\n1 [0.0, 1.0] [5.0]\n2 [1.0, 0.0] [5.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.6",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6-quiz.py"
+      ],
+      "sha256": "ed553604883ae0862ad1e53a2f074d98b6fcc2fb4fa1e77787b8a688eb898f8b",
+      "output": "0 [0.0, 1.0] [1.0]\n1 [0.0, 1.0] [1.0]\n2 [1.0, 0.0] [1.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.6",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6-retry.py"
+      ],
+      "sha256": "9bf0c40c410353c4a1279a45423b3b665e8023a5bc189cceee80299955ec7307",
+      "output": "0 [0.0, 1.0] [5.0]\n1 [0.0, 1.0] [5.0]\n2 [1.0, 0.0] [5.0]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.6.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/examples/16-6-1.py"
+      ],
+      "sha256": "a0afdd1f73906a4f3dfdac240fc17b5ded7b047577803e5333c1d6ffaf87e950",
+      "output": "[{\"background\": [0, 0], \"base\": 0, \"contributions\": [5.0, 3.0], \"input\": [2, 3], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 8, \"residual\": 0.0, \"scale\": \"score points\"}, {\"background\": [1, 1], \"base\": 2, \"contributions\": [3.0, 3.0], \"input\": [2, 3], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 8, \"residual\": 0.0, \"scale\": \"score points\"}]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.6.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6-1-quiz.py"
+      ],
+      "sha256": "33ab172799a39054836378313de0560b9571981de9070651268aa57d2914f2be",
+      "output": "[{\"background\": [0, 0], \"base\": 0, \"contributions\": [6.0, 3.0], \"input\": [3, 2], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 9, \"residual\": 0.0, \"scale\": \"score points\"}, {\"background\": [1, 1], \"base\": 2, \"contributions\": [5.0, 2.0], \"input\": [3, 2], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 9, \"residual\": 0.0, \"scale\": \"score points\"}]",
+      "stderr": "",
+      "status": "passed"
+    },
+    {
+      "node": "16.6.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/solutions/16-6-1-retry.py"
+      ],
+      "sha256": "35a43c37b8286df2a80f15f4031007bc2a2f0548750a72cc32f3e0a0464cf408",
+      "output": "[{\"background\": [0, 0], \"base\": 0, \"contributions\": [3.0, 2.0], \"input\": [1, 4], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 5, \"residual\": 0.0, \"scale\": \"score points\"}, {\"background\": [1, 1], \"base\": 2, \"contributions\": [0.0, 3.0], \"input\": [1, 4], \"interpretation\": \"model behavior; no causal claim\", \"method\": \"two-feature-point-Shapley\", \"model\": \"interaction-v1\", \"prediction\": 5, \"residual\": 0.0, \"scale\": \"score points\"}]",
+      "stderr": "",
+      "status": "passed"
+    }
+  ]
+}

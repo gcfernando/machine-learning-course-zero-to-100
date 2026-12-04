@@ -1,0 +1,48 @@
+{
+  "reviewer": "visualaudit agent, independent of route author; inherited course knowledge",
+  "changes": [
+    "Persistent interpreter choice prevents later bare python commands selecting the system interpreter.",
+    "Preparation preview guidance explains returning to the route from later chapter references.",
+    "Entry setup now records supported Windows/Ubuntu evidence and tested Python 3.12."
+  ],
+  "route_contract": "Six phases, 148 ordered headings and 10 additional prerequisite headings passed generated-text equality and placement checks.",
+  "chapter_replay": {
+    "32": {
+      "count": 9,
+      "statuses": {
+        "32.1.1": "matched output",
+        "32.1": "matched output",
+        "32.2.1": "matched output",
+        "32.2": "matched output",
+        "32.3.1": "matched output",
+        "32.3.2": "matched output",
+        "32.3": "matched output",
+        "32.4.1": "matched output",
+        "32.4": "matched output"
+      }
+    },
+    "33": {
+      "count": 12,
+      "statuses": {
+        "33.1.1": "matched output",
+        "33.1.1.1": "matched output",
+        "33.1": "matched output",
+        "33.1.st01": "matched output",
+        "33.2.1": "matched output",
+        "33.2": "matched output",
+        "33.3.1": "matched output",
+        "33.3": "matched output",
+        "33.4.1": "matched output",
+        "33.4": "matched output",
+        "33.5.1": "matched output",
+        "33.5": "matched output"
+      }
+    }
+  },
+  "source_sha256": {
+    "docs/beginner-route.md": "1214a9e5bdab17b8fca3ff1a2507297c8223e5c6c77df39bdf2ce25003fd7bed",
+    "tools/check_beginner_route.py": "a76a7ccbfb6126f52f0e4637672354193a5c74a7c7f39549f585b2ea60a55c14",
+    "32-getting-started-from-zero/02-python-setup/01-verify-and-run.md": "ebd7ad93a7619e345def61b2127b034efbebbf76a2dd08b41a833b61f967c05e"
+  },
+  "limits": "Agent editorial and executable review; no human novice or assistive-technology participant was observed."
+}

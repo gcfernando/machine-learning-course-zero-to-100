@@ -1,0 +1,2512 @@
+{
+  "browser": "159.0.8154.6",
+  "renderer": "Playwright Chromium custom temporary Markdown wrapper; no hosted-reader or screen-reader claim",
+  "cases": [
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "00-start-here-and-choose-a-learning-path/README.md",
+      "width": 390,
+      "source_sha256": "1ff48f8657e0b9821d8ca2b870dd35620dd25562563fdfe08c0855e4357be8de"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "00-start-here-and-choose-a-learning-path/README.md",
+      "width": 1100,
+      "source_sha256": "1ff48f8657e0b9821d8ca2b870dd35620dd25562563fdfe08c0855e4357be8de"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Read from the top box to the bottom. Each step opens a more specific page in the same chapter."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+      "width": 390,
+      "source_sha256": "9e0c1553c97c729193e396839566065788f4371ef613c287766cfe958fcbde2d",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Read from the top box to the bottom. Each step opens a more specific page in the same chapter."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+      "width": 1100,
+      "source_sha256": "9e0c1553c97c729193e396839566065788f4371ef613c287766cfe958fcbde2d",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "01-prerequisites-programming-and-tooling/README.md",
+      "width": 390,
+      "source_sha256": "295f2cf9c6ba3b37db9690d3d8bde2f00f5f3d5c5b1155f5ef597d6055b351a5"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "01-prerequisites-programming-and-tooling/README.md",
+      "width": 1100,
+      "source_sha256": "295f2cf9c6ba3b37db9690d3d8bde2f00f5f3d5c5b1155f5ef597d6055b351a5"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "After reading 2 items the total is 2. After 4 more it is 6. After 6 more it is 12 parcels."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/README.md",
+      "width": 390,
+      "source_sha256": "ee571aaaba2c803b888245d53f3042c74f35b110dc48dc55f23ca3bc5a6e765b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "After reading 2 items the total is 2. After 4 more it is 6. After 6 more it is 12 parcels."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/README.md",
+      "width": 1100,
+      "source_sha256": "ee571aaaba2c803b888245d53f3042c74f35b110dc48dc55f23ca3bc5a6e765b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "02-mathematical-foundations/README.md",
+      "width": 390,
+      "source_sha256": "6d14597b736e1ee59e0692079422bb1aa6a021f916a0cbe2eb8a61aa0ebde0ed"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "02-mathematical-foundations/README.md",
+      "width": 1100,
+      "source_sha256": "6d14597b736e1ee59e0692079422bb1aa6a021f916a0cbe2eb8a61aa0ebde0ed"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Bag A [2, 3] kg. Bag B [1, 4] kg. Add matching fields. Combined [3, 7] kg."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "02-mathematical-foundations/01-linear-algebra/README.md",
+      "width": 390,
+      "source_sha256": "99be71ad4e5cd0aa8f4fccb2117a50bd1064a7d609156170e8a03b768d297d64",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Bag A [2, 3] kg. Bag B [1, 4] kg. Add matching fields. Combined [3, 7] kg."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "02-mathematical-foundations/01-linear-algebra/README.md",
+      "width": 1100,
+      "source_sha256": "99be71ad4e5cd0aa8f4fccb2117a50bd1064a7d609156170e8a03b768d297d64",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "03-probability-and-statistics/README.md",
+      "width": 390,
+      "source_sha256": "77176aaf7cb93247307746d80098b3aedd65d082924748bb0492e3889e4e781f"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "03-probability-and-statistics/README.md",
+      "width": 1100,
+      "source_sha256": "77176aaf7cb93247307746d80098b3aedd65d082924748bb0492e3889e4e781f"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Tickets drawn with equal chance. A; A; B; C. 2 tickets marked A / 4 tickets in the bowl"
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "03-probability-and-statistics/01-probability-theory/README.md",
+      "width": 390,
+      "source_sha256": "d5d4dcf402a6e62105809f5e890fddd2deaf68494d37809cdec5fff3f68b8891",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Tickets drawn with equal chance. A; A; B; C. 2 tickets marked A / 4 tickets in the bowl"
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "03-probability-and-statistics/01-probability-theory/README.md",
+      "width": 1100,
+      "source_sha256": "d5d4dcf402a6e62105809f5e890fddd2deaf68494d37809cdec5fff3f68b8891",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "04-machine-learning-fundamentals/README.md",
+      "width": 390,
+      "source_sha256": "5bf288b3ec3ff280b25702f1ccaf6c6c6a6840a1d8aac9563a0f40d84b80af16"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "04-machine-learning-fundamentals/README.md",
+      "width": 1100,
+      "source_sha256": "5bf288b3ec3ff280b25702f1ccaf6c6c6a6840a1d8aac9563a0f40d84b80af16"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Training cutoff 3 \u2014 0 mistakes. Training cutoff 5 \u2014 1 mistake. Frozen cutoff 3 \u2014 0 of 2 evaluation mistakes."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "04-machine-learning-fundamentals/01-what-is-machine-learning/README.md",
+      "width": 390,
+      "source_sha256": "133148376c9617ccf8d2ec13ec7b6c99b0a65652b4525c9f78340dc1412d399b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Training cutoff 3 \u2014 0 mistakes. Training cutoff 5 \u2014 1 mistake. Frozen cutoff 3 \u2014 0 of 2 evaluation mistakes."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "04-machine-learning-fundamentals/01-what-is-machine-learning/README.md",
+      "width": 1100,
+      "source_sha256": "133148376c9617ccf8d2ec13ec7b6c99b0a65652b4525c9f78340dc1412d399b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "05-problem-framing-and-data-collection/README.md",
+      "width": 390,
+      "source_sha256": "88c05565ec32bccda900dff8a6939da20e006620d50a058a475cb6be6e2eea1a"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "05-problem-framing-and-data-collection/README.md",
+      "width": 1100,
+      "source_sha256": "88c05565ec32bccda900dff8a6939da20e006620d50a058a475cb6be6e2eea1a"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Decision owner: dispatcher. Capacity: 2 calls. Scores A .2, B .8, C .5. Queue B, C."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/README.md",
+      "width": 390,
+      "source_sha256": "cf9e0ed8d16712b40e68a54c855f48db34a1b0da05866cf9da61213fc8aa1580",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Decision owner: dispatcher. Capacity: 2 calls. Scores A .2, B .8, C .5. Queue B, C."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/README.md",
+      "width": 1100,
+      "source_sha256": "cf9e0ed8d16712b40e68a54c855f48db34a1b0da05866cf9da61213fc8aa1580",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "06-exploratory-data-analysis-eda/README.md",
+      "width": 390,
+      "source_sha256": "732c4075413b48bd67dd60e702ed92948d7b9690738b1cffcae5db04032ee1ef"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "06-exploratory-data-analysis-eda/README.md",
+      "width": 1100,
+      "source_sha256": "732c4075413b48bd67dd60e702ed92948d7b9690738b1cffcae5db04032ee1ef"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Ask questions of the training records. Read the all-orders bar as the denominator twelve."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "06-exploratory-data-analysis-eda/01-goals-of-eda/README.md",
+      "width": 390,
+      "source_sha256": "7d1d71caf211cad5ea5fcfc88b2a0dd9a69fd5594582b77ceb2b238e48166a1f",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Ask questions of the training records. Read the all-orders bar as the denominator twelve."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "06-exploratory-data-analysis-eda/01-goals-of-eda/README.md",
+      "width": 1100,
+      "source_sha256": "7d1d71caf211cad5ea5fcfc88b2a0dd9a69fd5594582b77ceb2b238e48166a1f",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "07-data-cleaning-and-preprocessing/README.md",
+      "width": 390,
+      "source_sha256": "c7c8440935a721cd8fc07e2bcf89496c1257c8b5cfa80c5f69fc7d8f6f29679d"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "07-data-cleaning-and-preprocessing/README.md",
+      "width": 1100,
+      "source_sha256": "c7c8440935a721cd8fc07e2bcf89496c1257c8b5cfa80c5f69fc7d8f6f29679d"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "0 = measured; blank = unknown; 4 = measured"
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/README.md",
+      "width": 390,
+      "source_sha256": "4cb58923394661727c9537cf31cff128f42d9f4f2e8de914ce66e6e6512fbcd6",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "0 = measured; blank = unknown; 4 = measured"
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/README.md",
+      "width": 1100,
+      "source_sha256": "4cb58923394661727c9537cf31cff128f42d9f4f2e8de914ce66e6e6512fbcd6",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "08-feature-engineering-and-feature-selection/README.md",
+      "width": 390,
+      "source_sha256": "340cebf42880a437aa095f11f8b29be9ba2aa3fb1020db035861942dc090c277"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "08-feature-engineering-and-feature-selection/README.md",
+      "width": 1100,
+      "source_sha256": "340cebf42880a437aa095f11f8b29be9ba2aa3fb1020db035861942dc090c277"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Input query \u2192 \"Blue\". Fitting and representation \u2192 Turn category names into model inputs. Checked result \u2192 [[0, 1, 0]]."
+        }
+      ],
+      "scrollableCode": 3,
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/README.md",
+      "width": 390,
+      "source_sha256": "f7156242f883a0f054343436ba0680d44ae1fe38bc5a0651e604d82da1d4f739",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Input query \u2192 \"Blue\". Fitting and representation \u2192 Turn category names into model inputs. Checked result \u2192 [[0, 1, 0]]."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/README.md",
+      "width": 1100,
+      "source_sha256": "f7156242f883a0f054343436ba0680d44ae1fe38bc5a0651e604d82da1d4f739",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/README.md",
+      "width": 390,
+      "source_sha256": "a6b44dd33cf277d7e124535861b775b6aa58347533d31e2c4596d7c351255802"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/README.md",
+      "width": 1100,
+      "source_sha256": "a6b44dd33cf277d7e124535861b775b6aa58347533d31e2c4596d7c351255802"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Train IDs 0\u20135. Development IDs 6\u20137. Final IDs 8\u20139. Freeze choices before final test."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md",
+      "width": 390,
+      "source_sha256": "3ee101e11e35de83a814f11582dbdbf7a9b777678021670a98fb840ca63f0ee7",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Train IDs 0\u20135. Development IDs 6\u20137. Final IDs 8\u20139. Freeze choices before final test."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md",
+      "width": 1100,
+      "source_sha256": "3ee101e11e35de83a814f11582dbdbf7a9b777678021670a98fb840ca63f0ee7",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "10-supervised-learning/README.md",
+      "width": 390,
+      "source_sha256": "daec72082c8246219b01879cb554a2ce3c9d95315d9b2ca846864a051aaa7f7b"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "10-supervised-learning/README.md",
+      "width": 1100,
+      "source_sha256": "daec72082c8246219b01879cb554a2ce3c9d95315d9b2ca846864a051aaa7f7b"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Hollow circles show eight training observations. Crosses show the four frozen development predictions for 10.1."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "10-supervised-learning/01-baselines/README.md",
+      "width": 390,
+      "source_sha256": "645b56a05808df59a2e3dc851f26aeb6c06a0ee7dc0a5624ee2a470e544be404",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Hollow circles show eight training observations. Crosses show the four frozen development predictions for 10.1."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "10-supervised-learning/01-baselines/README.md",
+      "width": 1100,
+      "source_sha256": "645b56a05808df59a2e3dc851f26aeb6c06a0ee7dc0a5624ee2a470e544be404",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Compare the three error bars from zero. Shorter bars indicate smaller average absolute errors on these 40 orders."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "11-ensemble-learning/README.md",
+      "width": 390,
+      "source_sha256": "55aed186190aac328d696135f11a2f129de2bfc9ab5152af918a6b552029f8f1"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Compare the three error bars from zero. Shorter bars indicate smaller average absolute errors on these 40 orders."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "11-ensemble-learning/README.md",
+      "width": 1100,
+      "source_sha256": "55aed186190aac328d696135f11a2f129de2bfc9ab5152af918a6b552029f8f1"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "votes = [1, 0, 1] gives 1."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "11-ensemble-learning/01-ensemble-principles/README.md",
+      "width": 390,
+      "source_sha256": "63432d26f3dcbb5952795e58d212802c6e9295ad0bf2864e194da8509d3fad2e",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "votes = [1, 0, 1] gives 1."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "11-ensemble-learning/01-ensemble-principles/README.md",
+      "width": 1100,
+      "source_sha256": "63432d26f3dcbb5952795e58d212802c6e9295ad0bf2864e194da8509d3fad2e",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "12-unsupervised-learning/README.md",
+      "width": 390,
+      "source_sha256": "9ccbbe51c63fd5b9b628248067a32565f377a3636b59e21f9e9d3c9f07a3f7ba"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "12-unsupervised-learning/README.md",
+      "width": 1100,
+      "source_sha256": "9ccbbe51c63fd5b9b628248067a32565f377a3636b59e21f9e9d3c9f07a3f7ba"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Input or setting - 3. Method - Look for groups without outcome labels. Checked result - 1.0."
+        },
+        {
+          "loaded": true,
+          "alt": "Measurements zero, one and two lie near center one. Measurements eight, nine and ten lie near center nine."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "12-unsupervised-learning/01-clustering/README.md",
+      "width": 390,
+      "source_sha256": "e8b0c017e62e742cfaa3cdb5451a26384926eec18079bb02909ee2e7a0b11fbd",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Input or setting - 3. Method - Look for groups without outcome labels. Checked result - 1.0."
+        },
+        {
+          "loaded": true,
+          "alt": "Measurements zero, one and two lie near center one. Measurements eight, nine and ten lie near center nine."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "12-unsupervised-learning/01-clustering/README.md",
+      "width": 1100,
+      "source_sha256": "e8b0c017e62e742cfaa3cdb5451a26384926eec18079bb02909ee2e7a0b11fbd",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "13-semi-supervised-and-self-supervised-learning/README.md",
+      "width": 390,
+      "source_sha256": "26157327d1d82a0d62678ba0dc6a7a27667ddc77dfe29f9f9639ca8c21bd3325"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "13-semi-supervised-and-self-supervised-learning/README.md",
+      "width": 1100,
+      "source_sha256": "26157327d1d82a0d62678ba0dc6a7a27667ddc77dfe29f9f9639ca8c21bd3325"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Inputs0,.1,9.9,10. Endpoint labels0 and1. Nearby graph relations. Inferred labels0,0,1,1."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/README.md",
+      "width": 390,
+      "source_sha256": "de65aec3cad2454aa0a3867fcebdae244c0b25b34fc939520479fcabcaab4190",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Inputs0,.1,9.9,10. Endpoint labels0 and1. Nearby graph relations. Inferred labels0,0,1,1."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/README.md",
+      "width": 1100,
+      "source_sha256": "de65aec3cad2454aa0a3867fcebdae244c0b25b34fc939520479fcabcaab4190",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "14-model-training-and-optimization/README.md",
+      "width": 390,
+      "source_sha256": "f62e1db0ab1f72744c1ce77eb03eaf9fc8c5e40cc2f87e136e3490a5ff790cca"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "14-model-training-and-optimization/README.md",
+      "width": 1100,
+      "source_sha256": "f62e1db0ab1f72744c1ce77eb03eaf9fc8c5e40cc2f87e136e3490a5ff790cca"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Choose what an error costs. Labels name the declared quantities and each bar prints its computed fixture value."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "14-model-training-and-optimization/01-loss-functions/README.md",
+      "width": 390,
+      "source_sha256": "00fe0e85cd7fbe49b93e955264a5ec0e4f120098b90c21b4d6b8844a21c598b7",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Choose what an error costs. Labels name the declared quantities and each bar prints its computed fixture value."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "14-model-training-and-optimization/01-loss-functions/README.md",
+      "width": 1100,
+      "source_sha256": "00fe0e85cd7fbe49b93e955264a5ec0e4f120098b90c21b4d6b8844a21c598b7",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "15-model-evaluation-selection-and-comparison/README.md",
+      "width": 390,
+      "source_sha256": "27e14888ac4742d2b85d18b2eda74c7c49af834c19ea22998cea9e64bf9c6e39"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "15-model-evaluation-selection-and-comparison/README.md",
+      "width": 1100,
+      "source_sha256": "27e14888ac4742d2b85d18b2eda74c7c49af834c19ea22998cea9e64bf9c6e39"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "labels = [0, 0, 0, 1] gives 0.25."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md",
+      "width": 390,
+      "source_sha256": "03f0f922bde6490148cae50c292083bfa25746da5e322ed47d6fb46a8f68ed7f",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "labels = [0, 0, 0, 1] gives 0.25."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/README.md",
+      "width": 1100,
+      "source_sha256": "03f0f922bde6490148cae50c292083bfa25746da5e322ed47d6fb46a8f68ed7f",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "16-interpretability-and-explainable-ai-xai/README.md",
+      "width": 390,
+      "source_sha256": "af5c11096807c20cc4c00ee54bad692c2cff68764eada346ed01387fb27e16c8"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "16-interpretability-and-explainable-ai-xai/README.md",
+      "width": 1100,
+      "source_sha256": "af5c11096807c20cc4c00ee54bad692c2cff68764eada346ed01387fb27e16c8"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Input query \u2014 (2,1). Fitting and representation \u2014 State what an explanation is allowed to explain. Checked result \u2014 8."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "16-interpretability-and-explainable-ai-xai/01-foundations/README.md",
+      "width": 390,
+      "source_sha256": "ab342bf196d628b468acb68e6f370bd08e4155df17bf5f0435c023745bf7baf3",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Input query \u2014 (2,1). Fitting and representation \u2014 State what an explanation is allowed to explain. Checked result \u2014 8."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "16-interpretability-and-explainable-ai-xai/01-foundations/README.md",
+      "width": 1100,
+      "source_sha256": "ab342bf196d628b468acb68e6f370bd08e4155df17bf5f0435c023745bf7baf3",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "17-responsible-ai-fairness-privacy-and-security/README.md",
+      "width": 390,
+      "source_sha256": "edc08bd938019fc3537472bcf02b46fa8ac2d3a6bbfbb2c6af5a92d1e95c7864"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "17-responsible-ai-fairness-privacy-and-security/README.md",
+      "width": 1100,
+      "source_sha256": "edc08bd938019fc3537472bcf02b46fa8ac2d3a6bbfbb2c6af5a92d1e95c7864"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Automated case record. Named accountable owner. Appeal status open. Reviewer can correct the case."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "17-responsible-ai-fairness-privacy-and-security/01-governance/README.md",
+      "width": 390,
+      "source_sha256": "4e298c4b358cf521b4490695a67370303cbbfc20f1166c3341c405311ed304b1",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Automated case record. Named accountable owner. Appeal status open. Reviewer can correct the case."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "17-responsible-ai-fairness-privacy-and-security/01-governance/README.md",
+      "width": 1100,
+      "source_sha256": "4e298c4b358cf521b4490695a67370303cbbfc20f1166c3341c405311ed304b1",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "18-deep-learning/README.md",
+      "width": 390,
+      "source_sha256": "eee3fd545da8b205ea13bc03969e2c7ccb09fd6e66182dfb9b87cd36ee786d96"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "18-deep-learning/README.md",
+      "width": 1100,
+      "source_sha256": "eee3fd545da8b205ea13bc03969e2c7ccb09fd6e66182dfb9b87cd36ee786d96"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Read a weighted input. Category labels and printed fixture values identify the quantity being compared."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "18-deep-learning/01-neural-network-fundamentals/README.md",
+      "width": 390,
+      "source_sha256": "6e5efca33931e5924ad2ed3c66e09337faaa0a6a4149f55fbb254c7c43e013b7",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Read a weighted input. Category labels and printed fixture values identify the quantity being compared."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "18-deep-learning/01-neural-network-fundamentals/README.md",
+      "width": 1100,
+      "source_sha256": "6e5efca33931e5924ad2ed3c66e09337faaa0a6a4149f55fbb254c7c43e013b7",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Read each line from one to two steps ahead. The seasonal and naive lines meet at the two-step horizon on this fixture."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "19-time-series-analysis-and-forecasting/README.md",
+      "width": 390,
+      "source_sha256": "8118f6c4029d3ef6b142d3e42d1ee1b648fbe83e649b10329f030fadc9fae4ea"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Read each line from one to two steps ahead. The seasonal and naive lines meet at the two-step horizon on this fixture."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "19-time-series-analysis-and-forecasting/README.md",
+      "width": 1100,
+      "source_sha256": "8118f6c4029d3ef6b142d3e42d1ee1b648fbe83e649b10329f030fadc9fae4ea"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "cycles = [10, 16, 13, 19] gives 3 3."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "19-time-series-analysis-and-forecasting/01-time-series-fundamentals/README.md",
+      "width": 390,
+      "source_sha256": "fca571352910b499ad9bd96979b97f364cfd26e5b08639e1430f4fe68a66d4f0",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "cycles = [10, 16, 13, 19] gives 3 3."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "19-time-series-analysis-and-forecasting/01-time-series-fundamentals/README.md",
+      "width": 1100,
+      "source_sha256": "fca571352910b499ad9bd96979b97f364cfd26e5b08639e1430f4fe68a66d4f0",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "20-natural-language-processing-nlp/README.md",
+      "width": 390,
+      "source_sha256": "db475be706c0dbd4eb9ee8d8aa2c8dcd94c90919230d45e2c6661dab83c82ca7"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "20-natural-language-processing-nlp/README.md",
+      "width": 1100,
+      "source_sha256": "db475be706c0dbd4eb9ee8d8aa2c8dcd94c90919230d45e2c6661dab83c82ca7"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Input query \u2014 \"Cafe\\u0301 parcel 12!\". Fitting and representation \u2014 Preserve text meaning before normalizing it. Checked result \u2014 16 15."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "20-natural-language-processing-nlp/01-text-preprocessing/README.md",
+      "width": 390,
+      "source_sha256": "9513d2e9b08ee1edfc98366134566a821e221636dbd333ff1c76889639ef95d9",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Input query \u2014 \"Cafe\\u0301 parcel 12!\". Fitting and representation \u2014 Preserve text meaning before normalizing it. Checked result \u2014 16 15."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "20-natural-language-processing-nlp/01-text-preprocessing/README.md",
+      "width": 1100,
+      "source_sha256": "9513d2e9b08ee1edfc98366134566a821e221636dbd333ff1c76889639ef95d9",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "21-computer-vision-cv/README.md",
+      "width": 390,
+      "source_sha256": "7aa1c942de45a3039ab6955d1af34f461df583637b20c664ec0291f202513158"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "21-computer-vision-cv/README.md",
+      "width": 1100,
+      "source_sha256": "7aa1c942de45a3039ab6955d1af34f461df583637b20c664ec0291f202513158"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Grayscale2x2 pixels. Values0,64,128,255. float division by255. Normalized0,.25098,.501961,1."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "21-computer-vision-cv/01-image-fundamentals/README.md",
+      "width": 390,
+      "source_sha256": "9a84411cc8343d79a22116405ad7d8694e226c029f3792a06bb4892e69b586aa",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Grayscale2x2 pixels. Values0,64,128,255. float division by255. Normalized0,.25098,.501961,1."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "21-computer-vision-cv/01-image-fundamentals/README.md",
+      "width": 1100,
+      "source_sha256": "9a84411cc8343d79a22116405ad7d8694e226c029f3792a06bb4892e69b586aa",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "22-recommender-systems/README.md",
+      "width": 390,
+      "source_sha256": "732b9dfa1d813f2f9a5a5f8ba8af54f3a68ad20e42c0f3e11f8848c7fd4a95ed"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "22-recommender-systems/README.md",
+      "width": 1100,
+      "source_sha256": "732b9dfa1d813f2f9a5a5f8ba8af54f3a68ad20e42c0f3e11f8848c7fd4a95ed"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Distinguish a missing interaction from a rejection. Each label names a score or count and its value is printed beside the bar."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "22-recommender-systems/01-fundamentals/README.md",
+      "width": 390,
+      "source_sha256": "f0b35cab40e826c5ca197e020e57579786cccc91d9d2fbdf6670889d29f30671",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Distinguish a missing interaction from a rejection. Each label names a score or count and its value is printed beside the bar."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "22-recommender-systems/01-fundamentals/README.md",
+      "width": 1100,
+      "source_sha256": "f0b35cab40e826c5ca197e020e57579786cccc91d9d2fbdf6670889d29f30671",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "23-generative-ai-and-foundation-models/README.md",
+      "width": 390,
+      "source_sha256": "129268a955eb99a91624da2d9c87650f56cd639ee9411db562cfac3b080cf413"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "23-generative-ai-and-foundation-models/README.md",
+      "width": 1100,
+      "source_sha256": "129268a955eb99a91624da2d9c87650f56cd639ee9411db562cfac3b080cf413"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "steps = [0.5, 0.25] gives 0.125."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "23-generative-ai-and-foundation-models/01-generative-modeling-foundations/README.md",
+      "width": 390,
+      "source_sha256": "8c93bdfd51f020ce118b173764536e253fc13fbeaa93bcf3a1a75668797caf57",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "steps = [0.5, 0.25] gives 0.125."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "23-generative-ai-and-foundation-models/01-generative-modeling-foundations/README.md",
+      "width": 1100,
+      "source_sha256": "8c93bdfd51f020ce118b173764536e253fc13fbeaa93bcf3a1a75668797caf57",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "24-reinforcement-learning/README.md",
+      "width": 390,
+      "source_sha256": "833537c89e2488832f043ad417b3493303f4b4cd030e6d53636ab2b9e988aa6d"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "24-reinforcement-learning/README.md",
+      "width": 1100,
+      "source_sha256": "833537c89e2488832f043ad417b3493303f4b4cd030e6d53636ab2b9e988aa6d"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "gamma = 0.9 gives 4.5 vs 2."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "24-reinforcement-learning/01-key-concepts/README.md",
+      "width": 390,
+      "source_sha256": "81baeaf7a0eb29b5890bc0a58f6cc9154b632fb90fac4d32ae3b676adf9add22",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "gamma = 0.9 gives 4.5 vs 2."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "24-reinforcement-learning/01-key-concepts/README.md",
+      "width": 1100,
+      "source_sha256": "81baeaf7a0eb29b5890bc0a58f6cc9154b632fb90fac4d32ae3b676adf9add22",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "25-machine-learning-system-design/README.md",
+      "width": 390,
+      "source_sha256": "59ae08ec342339aae0f96438c1b67d2b9008eca2f890c534e9c4c42235511209"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "25-machine-learning-system-design/README.md",
+      "width": 1100,
+      "source_sha256": "59ae08ec342339aae0f96438c1b67d2b9008eca2f890c534e9c4c42235511209"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Incoming orderA. Validate schema and units. Predict then choose action. Record version and later outcome."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "25-machine-learning-system-design/01-design-process/README.md",
+      "width": 390,
+      "source_sha256": "45bece74128c4a69ff32460c89b7a190c84e08c747a30d601b8981f011b6722e",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Incoming orderA. Validate schema and units. Predict then choose action. Record version and later outcome."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "25-machine-learning-system-design/01-design-process/README.md",
+      "width": 1100,
+      "source_sha256": "45bece74128c4a69ff32460c89b7a190c84e08c747a30d601b8981f011b6722e",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "26-mlops-and-machine-learning-engineering/README.md",
+      "width": 390,
+      "source_sha256": "a7e5f478cf62b81b1955a3b4f4db2abd98c626b04e56451ff05a5b34ca3ad16c"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "26-mlops-and-machine-learning-engineering/README.md",
+      "width": 1100,
+      "source_sha256": "a7e5f478cf62b81b1955a3b4f4db2abd98c626b04e56451ff05a5b34ca3ad16c"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "record = ['code', 'env', 'model'] gives ['data']."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "26-mlops-and-machine-learning-engineering/01-mlops-foundations/README.md",
+      "width": 390,
+      "source_sha256": "f42ebcb40185ecf5b7bc39edae30a8781df8a4af1a2bfa2415b1862c51b1fb1a",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "record = ['code', 'env', 'model'] gives ['data']."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "26-mlops-and-machine-learning-engineering/01-mlops-foundations/README.md",
+      "width": 1100,
+      "source_sha256": "f42ebcb40185ecf5b7bc39edae30a8781df8a4af1a2bfa2415b1862c51b1fb1a",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "27-model-deployment-and-serving/README.md",
+      "width": 390,
+      "source_sha256": "91f9adbd64852d5800ff96f44bb9ef5604db910e5b88d3702cf03b4ee1dc9d16"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "27-model-deployment-and-serving/README.md",
+      "width": 1100,
+      "source_sha256": "91f9adbd64852d5800ff96f44bb9ef5604db910e5b88d3702cf03b4ee1dc9d16"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "minute = 8 gives 7."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "27-model-deployment-and-serving/01-deployment-patterns/README.md",
+      "width": 390,
+      "source_sha256": "377c0108dcdf77f01ed354edc6fa57120bbb281da406f9897d10df1466e11912",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "minute = 8 gives 7."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "27-model-deployment-and-serving/01-deployment-patterns/README.md",
+      "width": 1100,
+      "source_sha256": "377c0108dcdf77f01ed354edc6fa57120bbb281da406f9897d10df1466e11912",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "28-monitoring-and-maintenance/README.md",
+      "width": 390,
+      "source_sha256": "09aed89a46cf3948234aaa333b59cf376299fd96913b4bb8264f6eb38f28ec2c"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "28-monitoring-and-maintenance/README.md",
+      "width": 1100,
+      "source_sha256": "09aed89a46cf3948234aaa333b59cf376299fd96913b4bb8264f6eb38f28ec2c"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Six valid predictions. Four labels available. Coverage4/6. Two pending;two separate rejects."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "28-monitoring-and-maintenance/01-monitoring-signals/README.md",
+      "width": 390,
+      "source_sha256": "fa38705c12a3d3efcf8824e459582724c252c3b6ab09b69aee75a981d3d0d073",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Six valid predictions. Four labels available. Coverage4/6. Two pending;two separate rejects."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "28-monitoring-and-maintenance/01-monitoring-signals/README.md",
+      "width": 1100,
+      "source_sha256": "fa38705c12a3d3efcf8824e459582724c252c3b6ab09b69aee75a981d3d0d073",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "29-distributed-and-scalable-machine-learning/README.md",
+      "width": 390,
+      "source_sha256": "2c8b836baad40e927f8fe72fc307ff25d8b4a53043f7d94bb0019e9c4379a9a4"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "29-distributed-and-scalable-machine-learning/README.md",
+      "width": 1100,
+      "source_sha256": "2c8b836baad40e927f8fe72fc307ff25d8b4a53043f7d94bb0019e9c4379a9a4"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Chunk[1,2] sum3,count2. Chunk[3,4,5] sum12,count3. Global sum15,count5. Global mean3."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "29-distributed-and-scalable-machine-learning/01-data-processing/README.md",
+      "width": 390,
+      "source_sha256": "8f3d22fc8e6296bd53f182faf6a5dbaff6dde4290ceefb24cbaa7a573af79eca",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Chunk[1,2] sum3,count2. Chunk[3,4,5] sum12,count3. Global sum15,count5. Global mean3."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "29-distributed-and-scalable-machine-learning/01-data-processing/README.md",
+      "width": 1100,
+      "source_sha256": "8f3d22fc8e6296bd53f182faf6a5dbaff6dde4290ceefb24cbaa7a573af79eca",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "30-practice-datasets/README.md",
+      "width": 390,
+      "source_sha256": "1c36306c9339c139d65f48e22fcc52b46b466c8e4c066b4b2f83a078d8478b64"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "30-practice-datasets/README.md",
+      "width": 1100,
+      "source_sha256": "1c36306c9339c139d65f48e22fcc52b46b466c8e4c066b4b2f83a078d8478b64"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "ids = ['a', 'a', 'b'] gives 3 rows; 2 entities."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "30-practice-datasets/01-how-to-use-these-datasets/README.md",
+      "width": 390,
+      "source_sha256": "edbc38c0025c4b63b79ce6e336f8339c63e9257e3c4d6167d7bc556476b74fa9",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "ids = ['a', 'a', 'b'] gives 3 rows; 2 entities."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "30-practice-datasets/01-how-to-use-these-datasets/README.md",
+      "width": 1100,
+      "source_sha256": "edbc38c0025c4b63b79ce6e336f8339c63e9257e3c4d6167d7bc556476b74fa9",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "31-practical-projects-and-real-world-applications/README.md",
+      "width": 390,
+      "source_sha256": "4a38b11c93a1eb8bf653786e5b46a5b67eee933ae989b1861d333a25d6b84496"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "31-practical-projects-and-real-world-applications/README.md",
+      "width": 1100,
+      "source_sha256": "4a38b11c93a1eb8bf653786e5b46a5b67eee933ae989b1861d333a25d6b84496"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "actual = [2, 3, 4, 3] gives 0.5."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "31-practical-projects-and-real-world-applications/01-beginner-projects/README.md",
+      "width": 390,
+      "source_sha256": "5dd990c386a497d38f7bd23163913b927367795bb90fc7a4cfdbafdbde82d908",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "actual = [2, 3, 4, 3] gives 0.5."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "31-practical-projects-and-real-world-applications/01-beginner-projects/README.md",
+      "width": 1100,
+      "source_sha256": "5dd990c386a497d38f7bd23163913b927367795bb90fc7a4cfdbafdbde82d908",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "32-getting-started-from-zero/README.md",
+      "width": 390,
+      "source_sha256": "cb9a3c19a3907c601a39dd1210592ee5e57c0770d6da4c4f3e90041ba341c077"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "32-getting-started-from-zero/README.md",
+      "width": 1100,
+      "source_sha256": "cb9a3c19a3907c601a39dd1210592ee5e57c0770d6da4c4f3e90041ba341c077"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Locate examples/hello.py: examples is the folder and hello.py is the file; the program prints that path."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "32-getting-started-from-zero/01-files-and-folders/README.md",
+      "width": 390,
+      "source_sha256": "9ccdffa63103e549bfee8f3bf76b6546b037f60ee776c82b4c9563d84254924b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Locate examples/hello.py: examples is the folder and hello.py is the file; the program prints that path."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "32-getting-started-from-zero/01-files-and-folders/README.md",
+      "width": 1100,
+      "source_sha256": "9ccdffa63103e549bfee8f3bf76b6546b037f60ee776c82b4c9563d84254924b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "33-math-bridge/README.md",
+      "width": 390,
+      "source_sha256": "e176e1af13d3b01e7064c04d36c7a21fe7e2e8af8b1f63b0bd6109ca203ea492"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "33-math-bridge/README.md",
+      "width": 1100,
+      "source_sha256": "e176e1af13d3b01e7064c04d36c7a21fe7e2e8af8b1f63b0bd6109ca203ea492"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Tray A has two parcels and tray B has three."
+        },
+        {
+          "loaded": true,
+          "alt": "Inventory change in parcels. \u22122         \u22121          0          +1          +2. Lost two         No change          Gained two"
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "33-math-bridge/01-arithmetic/README.md",
+      "width": 390,
+      "source_sha256": "6fdba4b664248f2dd9e790fbf6cd9551e6c914f1404bb3512a24082ff6ed77fc",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Tray A has two parcels and tray B has three."
+        },
+        {
+          "loaded": true,
+          "alt": "Inventory change in parcels. \u22122         \u22121          0          +1          +2. Lost two         No change          Gained two"
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "33-math-bridge/01-arithmetic/README.md",
+      "width": 1100,
+      "source_sha256": "6fdba4b664248f2dd9e790fbf6cd9551e6c914f1404bb3512a24082ff6ed77fc",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "34-probabilistic-ml-and-uncertainty/README.md",
+      "width": 390,
+      "source_sha256": "d0ec0ccf7a585d7e33ba4dff0ce9366e74e2f8fd8bc8a309275d590cbeea800c"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "34-probabilistic-ml-and-uncertainty/README.md",
+      "width": 1100,
+      "source_sha256": "d0ec0ccf7a585d7e33ba4dff0ce9366e74e2f8fd8bc8a309275d590cbeea800c"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "p = 0.6 gives review."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/README.md",
+      "width": 390,
+      "source_sha256": "b2f46b43667a94e16c0e3dab4062a46a7ad62cfaa2eb2753b6de67be8428ab9b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "p = 0.6 gives review."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/README.md",
+      "width": 1100,
+      "source_sha256": "b2f46b43667a94e16c0e3dab4062a46a7ad62cfaa2eb2753b6de67be8428ab9b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "35-survival-and-time-to-event-analysis/README.md",
+      "width": 390,
+      "source_sha256": "8e3722efd5b08e1fdf42a68b28c30dcf2f3ea28b99b9f6a602ac79728b1b7095"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "35-survival-and-time-to-event-analysis/README.md",
+      "width": 1100,
+      "source_sha256": "8e3722efd5b08e1fdf42a68b28c30dcf2f3ea28b99b9f6a602ac79728b1b7095"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "observed = [1, 0, 1, 1, 0] gives 3 failures among 5."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/README.md",
+      "width": 390,
+      "source_sha256": "e51180f9b2d84475119fa1c1575b69f409e3606ef84a703eb82c7e0b0cb14191",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "observed = [1, 0, 1, 1, 0] gives 3 failures among 5."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/README.md",
+      "width": 1100,
+      "source_sha256": "e51180f9b2d84475119fa1c1575b69f409e3606ef84a703eb82c7e0b0cb14191",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "36-search-and-information-retrieval/README.md",
+      "width": 390,
+      "source_sha256": "9d5bd3af403777ef940e16b1d287559549c1eb7a394e24d3b75304147ef1cdae"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "36-search-and-information-retrieval/README.md",
+      "width": 1100,
+      "source_sha256": "9d5bd3af403777ef940e16b1d287559549c1eb7a394e24d3b75304147ef1cdae"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "query = 'filter' gives [0, 1]."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "36-search-and-information-retrieval/01-lexical-retrieval/README.md",
+      "width": 390,
+      "source_sha256": "b7c77aa8509358ad4ffdcd5f68785821ebd71f027332427e7dbc945212f3a817",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "query = 'filter' gives [0, 1]."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "36-search-and-information-retrieval/01-lexical-retrieval/README.md",
+      "width": 1100,
+      "source_sha256": "b7c77aa8509358ad4ffdcd5f68785821ebd71f027332427e7dbc945212f3a817",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "37-audio-and-speech-ml/README.md",
+      "width": 390,
+      "source_sha256": "43f21821764cf4c980c63f32106e6b3beb1b528a04406f6e6923cac87a4e032e"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "37-audio-and-speech-ml/README.md",
+      "width": 1100,
+      "source_sha256": "43f21821764cf4c980c63f32106e6b3beb1b528a04406f6e6923cac87a4e032e"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "8samples/second. 1Hz synthetic sine. 8samples in1second. 7Hz aliases to negative1Hz."
+        }
+      ],
+      "scrollableCode": 2,
+      "path": "37-audio-and-speech-ml/01-signals-representations/README.md",
+      "width": 390,
+      "source_sha256": "22073cbad544605ac2dfacd2b31527c05cb7c4bbd7155c64266eb8385a54b53f",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "8samples/second. 1Hz synthetic sine. 8samples in1second. 7Hz aliases to negative1Hz."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "37-audio-and-speech-ml/01-signals-representations/README.md",
+      "width": 1100,
+      "source_sha256": "22073cbad544605ac2dfacd2b31527c05cb7c4bbd7155c64266eb8385a54b53f",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Each pair uses identical training and test rows. The added noise sensor increases average held-out mean squared error by about 0.020, with worse performance on four of eight seeds."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "38-research-and-experimental-practice/README.md",
+      "width": 390,
+      "source_sha256": "901fc33a145abd9727284d7eaac3ee34e28459785d5dd17670e54eb8c2622ec0"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Each pair uses identical training and test rows. The added noise sensor increases average held-out mean squared error by about 0.020, with worse performance on four of eight seeds."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "38-research-and-experimental-practice/README.md",
+      "width": 1100,
+      "source_sha256": "901fc33a145abd9727284d7eaac3ee34e28459785d5dd17670e54eb8c2622ec0"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "observed = 0.72 gives True."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "38-research-and-experimental-practice/01-read-and-plan/README.md",
+      "width": 390,
+      "source_sha256": "8c8ad17d1d94d75ac7600f3bf4d79a0f3691c4dc286a6dfe449a78ef40546b62",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "observed = 0.72 gives True."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "38-research-and-experimental-practice/01-read-and-plan/README.md",
+      "width": 1100,
+      "source_sha256": "8c8ad17d1d94d75ac7600f3bf4d79a0f3691c4dc286a6dfe449a78ef40546b62",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "39-mastery-assessments-and-capstones/README.md",
+      "width": 390,
+      "source_sha256": "2387bba24defb6f3c363a034deb4bfe41f3ac34c04e44f3a0829bb7614722685"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "39-mastery-assessments-and-capstones/README.md",
+      "width": 1100,
+      "source_sha256": "2387bba24defb6f3c363a034deb4bfe41f3ac34c04e44f3a0829bb7614722685"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "today = 5 gives ['metrics', 'split']."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/README.md",
+      "width": 390,
+      "source_sha256": "7c66e6fc92b489b947b731dbd2f0a67ec396d78af1ae57e4237062d86b96ab3b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "today = 5 gives ['metrics', 'split']."
+        }
+      ],
+      "scrollableCode": 0,
+      "path": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/README.md",
+      "width": 1100,
+      "source_sha256": "7c66e6fc92b489b947b731dbd2f0a67ec396d78af1ae57e4237062d86b96ab3b",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "40-clean-your-first-dataset/README.md",
+      "width": 390,
+      "source_sha256": "42374e7643c71d24ccb47553c8601f833efda329e7a9d5c9defe15bda8a06dc4"
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [],
+      "scrollableCode": 0,
+      "path": "40-clean-your-first-dataset/README.md",
+      "width": 1100,
+      "source_sha256": "42374e7643c71d24ccb47553c8601f833efda329e7a9d5c9defe15bda8a06dc4"
+    },
+    {
+      "viewport": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Read the raw order files. Training reports equals 7; Later reports equals 3."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "40-clean-your-first-dataset/01-read-the-raw-order-files/README.md",
+      "width": 390,
+      "source_sha256": "d94f2378ecc2fab2260758c028b4284076b43ab630852b4d0ad1765c3239edf6",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    },
+    {
+      "viewport": 1100,
+      "scrollWidth": 1100,
+      "h1": 1,
+      "images": [
+        {
+          "loaded": true,
+          "alt": "Read the raw order files. Training reports equals 7; Later reports equals 3."
+        }
+      ],
+      "scrollableCode": 1,
+      "path": "40-clean-your-first-dataset/01-read-the-raw-order-files/README.md",
+      "width": 1100,
+      "source_sha256": "d94f2378ecc2fab2260758c028b4284076b43ab630852b4d0ad1765c3239edf6",
+      "keyboardDisclosure": {
+        "focused": true,
+        "before": false,
+        "after": true
+      }
+    }
+  ]
+}

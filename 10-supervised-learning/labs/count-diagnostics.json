@@ -1,0 +1,44 @@
+{
+  "seed": 17,
+  "training_rows": 100,
+  "development_rows": 40,
+  "observation": "independent daily count",
+  "prediction_feature": "x known before day",
+  "negative_binomial_alpha": 0.5,
+  "training_only_fits": true,
+  "development_target_mean": 2.425,
+  "models": {
+    "Training-mean baseline": {
+      "development_mae": 1.918,
+      "predicted_mean": 3.2599999999999993,
+      "mean_residual": -0.8349999999999997,
+      "paired_mae_difference_vs_baseline": 0.0,
+      "paired_iid_bootstrap95_difference": [
+        0.0,
+        0.0
+      ]
+    },
+    "Poisson": {
+      "development_mae": 2.263460212771528,
+      "predicted_mean": 3.676708354388597,
+      "mean_residual": -1.251708354388597,
+      "paired_mae_difference_vs_baseline": 0.3454602127715286,
+      "paired_iid_bootstrap95_difference": [
+        -0.2689633432122673,
+        0.9447290200512816
+      ]
+    },
+    "NB alpha 0.5": {
+      "development_mae": 2.2994786681370365,
+      "predicted_mean": 3.714768461988568,
+      "mean_residual": -1.289768461988568,
+      "paired_mae_difference_vs_baseline": 0.38147866813703674,
+      "paired_iid_bootstrap95_difference": [
+        -0.25588782524045384,
+        1.0135036672819233
+      ]
+    }
+  },
+  "poisson_training_pearson_dispersion": 2.3783042154617946,
+  "source_sha256": "1262c908612860d529adcbd9020ed7a6640094b59cdad56c7e0eb020ac39be9a"
+}

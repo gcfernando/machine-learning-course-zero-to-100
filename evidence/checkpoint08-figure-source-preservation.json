@@ -1,0 +1,6 @@
+{
+  "baseline_archive_sha256": "150a46404a1e453b65abeb0f48290afa0e3fc3484842c96cf3b7edf1d43b39ba",
+  "source_png_count": 746,
+  "status": "passed",
+  "method": "Compared all562 source instructional PNGs and184 historical evidence PNGs byte for byte with the frozen checkpoint07ZIP. Reader figures are derivative files under assets/figures."
+}

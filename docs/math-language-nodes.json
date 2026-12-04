@@ -1,0 +1,134 @@
+[
+  {
+    "id": "33.2.1",
+    "role": "section",
+    "parent": "33.2",
+    "path": "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+    "anchor": "read-a-graph-and-evaluate-a-function",
+    "objective": "Read a graph and evaluate a function",
+    "prerequisites": [
+      "33.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 30,
+    "source_coverage": [
+      "K3",
+      "K2"
+    ],
+    "pair": {
+      "image": "33-math-bridge/02-algebra-functions-and-graphs/packing-rule.png",
+      "example_id": "math-33-2-1",
+      "fixture_id": "math-language-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-33-2-1",
+      "anchor": "quiz-33-2-1",
+      "solution_path": "33-math-bridge/02-algebra-functions-and-graphs/solutions/33-2-1.md",
+      "retry_path": "33-math-bridge/02-algebra-functions-and-graphs/practice/33-2-1.md",
+      "verification_status": "passed-author"
+    },
+    "review_evidence": "evidence/math-language-review.md",
+    "run_evidence": "evidence/math-language-runs.json"
+  },
+  {
+    "id": "33.2",
+    "role": "topic",
+    "parent": "33",
+    "path": "33-math-bridge/02-algebra-functions-and-graphs/README.md",
+    "anchor": "use-a-rule-with-a-changing-input",
+    "objective": "Use a rule with a changing input",
+    "prerequisites": [
+      "33.1.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 15,
+    "source_coverage": [
+      "K3",
+      "K2"
+    ],
+    "pair": {
+      "image": "33-math-bridge/02-algebra-functions-and-graphs/rule-machine.png",
+      "example_id": "math-33-2",
+      "fixture_id": "math-language-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-33-2",
+      "anchor": "quiz-33-2",
+      "solution_path": "33-math-bridge/02-algebra-functions-and-graphs/solutions/33-2.md",
+      "retry_path": "33-math-bridge/02-algebra-functions-and-graphs/practice/33-2.md",
+      "verification_status": "passed-author"
+    },
+    "review_evidence": "evidence/math-language-review.md",
+    "run_evidence": "evidence/math-language-runs.json"
+  },
+  {
+    "id": "33.3.1",
+    "role": "section",
+    "parent": "33.3",
+    "path": "33-math-bridge/03-notation-and-language/01-expand-symbols.md",
+    "anchor": "read-symbols-and-expand-compact-expressions",
+    "objective": "Read symbols and expand compact expressions",
+    "prerequisites": [
+      "33.3"
+    ],
+    "status": "core",
+    "estimated_minutes": 30,
+    "source_coverage": [
+      "K3",
+      "K2"
+    ],
+    "pair": {
+      "image": "33-math-bridge/03-notation-and-language/expand.png",
+      "example_id": "math-33-3-1",
+      "fixture_id": "math-language-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-33-3-1",
+      "anchor": "quiz-33-3-1",
+      "solution_path": "33-math-bridge/03-notation-and-language/solutions/33-3-1.md",
+      "retry_path": "33-math-bridge/03-notation-and-language/practice/33-3-1.md",
+      "verification_status": "passed-author"
+    },
+    "review_evidence": "evidence/math-language-review.md",
+    "run_evidence": "evidence/math-language-runs.json"
+  },
+  {
+    "id": "33.3",
+    "role": "topic",
+    "parent": "33",
+    "path": "33-math-bridge/03-notation-and-language/README.md",
+    "anchor": "read-a-compact-calculation",
+    "objective": "Read a compact calculation",
+    "prerequisites": [
+      "33.2.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 15,
+    "source_coverage": [
+      "K3",
+      "K2"
+    ],
+    "pair": {
+      "image": "33-math-bridge/03-notation-and-language/sum.png",
+      "example_id": "math-33-3",
+      "fixture_id": "math-language-v1",
+      "run_status": "passed",
+      "figure_review_status": "author-reviewed"
+    },
+    "quiz": {
+      "id": "quiz-33-3",
+      "anchor": "quiz-33-3",
+      "solution_path": "33-math-bridge/03-notation-and-language/solutions/33-3.md",
+      "retry_path": "33-math-bridge/03-notation-and-language/practice/33-3.md",
+      "verification_status": "passed-author"
+    },
+    "review_evidence": "evidence/math-language-review.md",
+    "run_evidence": "evidence/math-language-runs.json"
+  }
+]

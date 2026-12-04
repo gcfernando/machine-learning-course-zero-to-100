@@ -1,0 +1,106 @@
+[
+  {
+    "id": "29.1",
+    "path": "29-distributed-and-scalable-machine-learning/01-data-processing/examples/29.1.py",
+    "sha256": "5831ce315e62d135963b40f6bdc8d6211ec849840c56aebb6f1a05970affaf7d",
+    "command": [
+      "python",
+      "29-distributed-and-scalable-machine-learning/01-data-processing/examples/29.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "15 5 3.0\nincorrect equal chunk mean 2.75",
+    "stderr": ""
+  },
+  {
+    "id": "29.2",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.py",
+    "sha256": "2bb16ff46ed31f05a898d523eee51f86df960bfdc615eb9669a66c30bd536280",
+    "command": [
+      "python",
+      "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "2.5 0.75",
+    "stderr": ""
+  },
+  {
+    "id": "29.2.1",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.1.py",
+    "sha256": "1612047f4e348b59e7b4f652649bc1f43177881a6ebb14e2221e0c683eac4071",
+    "command": [
+      "python",
+      "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "parameter bytes per replica 4000\nideal shard bytes 1000.0",
+    "stderr": ""
+  },
+  {
+    "id": "29.2.2",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.2.py",
+    "sha256": "b250efa10af573084239a3c1394da5acede00812605e987e32e5af1e70c89759",
+    "command": [
+      "python",
+      "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[4.0, 6.0] [2.0, 3.0]",
+    "stderr": ""
+  },
+  {
+    "id": "29.2.3",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.3.py",
+    "sha256": "02289dddab7299fb9b1ee56600e9dd50ae6a1e49fc47566fa873b376d82562e7",
+    "command": [
+      "python",
+      "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "B 0.8",
+    "stderr": ""
+  },
+  {
+    "id": "29.2.4",
+    "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.4.py",
+    "sha256": "4f33f8498d7253b64aef10b8fd892645c36df0e8a903b93a93861848dbeaef22",
+    "command": [
+      "python",
+      "29-distributed-and-scalable-machine-learning/02-distributed-training/examples/29.2.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.5 0.5",
+    "stderr": ""
+  },
+  {
+    "id": "29.3",
+    "path": "29-distributed-and-scalable-machine-learning/03-inference/examples/29.3.py",
+    "sha256": "36346a85befa71739cf01c2088ba698ab28062bb5d1952a3b572f9d88a5c428b",
+    "command": [
+      "python",
+      "29-distributed-and-scalable-machine-learning/03-inference/examples/29.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "ideal batch throughput 200.0\nideal replicas 400.0",
+    "stderr": ""
+  },
+  {
+    "id": "29.4",
+    "path": "29-distributed-and-scalable-machine-learning/04-efficiency/examples/29.4.py",
+    "sha256": "15726cc1a2c6cfb1c3ae2d169246e7ea09f12eeda23622b6751a589dce07a65f",
+    "command": [
+      "python",
+      "29-distributed-and-scalable-machine-learning/04-efficiency/examples/29.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "1.0 0.001\nincluding retry 1.1666666666666667",
+    "stderr": ""
+  }
+]

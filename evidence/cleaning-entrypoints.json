@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "runs": [
+    {
+      "command": "python examples/cleaning/40.1.1.py",
+      "status": "passed",
+      "stdout": "A003 ''\n",
+      "sha256": "1383e688250f3d8953f1f0b7b26c33b1ba18ea02fb8675af6644ea6b49c4d461"
+    },
+    {
+      "command": "python examples/cleaning/40.1.py",
+      "status": "passed",
+      "stdout": "7\n",
+      "sha256": "8a360de3ed2aec6980f3ab77994b2b8659fc37b3b4abebe41fd93c69a32ceeeb"
+    },
+    {
+      "command": "python examples/cleaning/40.2.1.py",
+      "status": "passed",
+      "stdout": "standard\n",
+      "sha256": "b665869078fc6ec5dc8ecee0803fc1f50dcb1ba1926e5a4a649196f925e156c2"
+    },
+    {
+      "command": "python examples/cleaning/40.2.2.py",
+      "status": "passed",
+      "stdout": "[2, 4, 4, 40]\n4.0\n",
+      "sha256": "517719a3e7f96e3bee76a23be5c180f2043e01144e57274f17e9a456ec72aeb6"
+    },
+    {
+      "command": "python examples/cleaning/40.2.py",
+      "status": "passed",
+      "stdout": "7\n",
+      "sha256": "8477cdcbbbf53f39d44d74f0fd1d79ac8083a3128a2dc004930bfc9d1ad715e8"
+    },
+    {
+      "command": "python examples/cleaning/40.3.1.py",
+      "status": "passed",
+      "stdout": "4\nTrue\n",
+      "sha256": "4b0d38a548cd22a4d3f3cb56cb2089f748dae5eff67b72884c6cd0cfd9c7751d"
+    },
+    {
+      "command": "python examples/cleaning/40.3.2.py",
+      "status": "passed",
+      "stdout": "5 ['duplicate', 'invalid_count']\n",
+      "sha256": "4460dbaa914f4bb7d429f259986d13f459a43e9d9587c180165fb4d13c1a0a4b"
+    },
+    {
+      "command": "python examples/cleaning/40.3.3.py",
+      "status": "passed",
+      "stdout": "00123 1,25 NA\n",
+      "sha256": "3c8914d3cf82498f0a8781f4e516dd1d9e9632e1ea917616e7808db502d46421"
+    },
+    {
+      "command": "python examples/cleaning/40.3.py",
+      "status": "passed",
+      "stdout": "[100, 4]\n",
+      "sha256": "9ecb189167191ef1129ec2fb06c79762cd876b2aafcaca0d3befc6950d32a022"
+    },
+    {
+      "command": "python examples/cleaning/40.4.1.py",
+      "status": "passed",
+      "stdout": "True 4\n",
+      "sha256": "e86429e789a96398b626676068e6b51ec3f8182c925604611d0e360f1857a87a"
+    },
+    {
+      "command": "python examples/cleaning/40.4.py",
+      "status": "passed",
+      "stdout": "4\n",
+      "sha256": "8d15e1827c1f96580ba7066bdf9ae666695897fbdd357fb4b438d15a167eb78b"
+    },
+    {
+      "command": "python examples/cleaning/7.4.1.1.py",
+      "status": "passed",
+      "stdout": "22\n",
+      "sha256": "68e9ee6e92773a8b1b18c8c041ec336b55f1dffee49d3640a329693e62fdf374"
+    },
+    {
+      "command": "python examples/cleaning/7.4.1.2.py",
+      "status": "passed",
+      "stdout": "mean 261.25 z 1.732 flag False\nmedian 17.5 MAD 5.0 modified 132.539\nquartiles 13.75 265.0 fences -363.125 641.875\nIQR flag True\n",
+      "sha256": "58314272ec8c71e22ab3b2cbbcb97bd3fc5b69662e298f18945d67ca3f68833b"
+    },
+    {
+      "command": "python examples/cleaning/7.4.1.3.py",
+      "status": "passed",
+      "stdout": "[1, -1]\n[np.float64(0.129), np.float64(-0.01)]\n",
+      "sha256": "d10558821d63846e956c9dc2558cd294117e9a9e831cfe8685ce0c217666c5e2"
+    },
+    {
+      "command": "python examples/cleaning/7.4.1.py",
+      "status": "passed",
+      "stdout": "10 False\n12 False\n14 False\n16 False\n18 False\n40 True\n",
+      "sha256": "1277b743b035d8d670b1550f918093b40b4f882c5ee46f2160f7b76805f46955"
+    },
+    {
+      "command": "python examples/cleaning/7.4.2.py",
+      "status": "passed",
+      "stdout": "40 30\n10\n",
+      "sha256": "28c07a29991bba88b87763d8c9df849d86a3c39f17e6b40f3c00c008eb1fba00"
+    },
+    {
+      "command": "python examples/cleaning/7.4.3-comparison.py",
+      "status": "passed",
+      "stdout": "retain mean 18.333 9.444\ncap mean 16.667 8.889\nmedian 15.0 9.0\nMAD 0.0 IQR 0.0\nZero spread: source review; no division\n",
+      "sha256": "3d4375f58eb3908a9c286ee7b6cad72a042aee6f48cde99d9878cd2ab4ae8780"
+    },
+    {
+      "command": "python examples/cleaning/7.4.3.py",
+      "status": "passed",
+      "stdout": "110\n18.33\n15.0\n",
+      "sha256": "90d8bd67fa1c12308ab414ef0b095c53c0bfba5e31184f27789ea68807643f42"
+    },
+    {
+      "command": "python examples/cleaning/7.4.py",
+      "status": "passed",
+      "stdout": "22\nTrue\n",
+      "sha256": "6ebc7004b409c759c0b417f9ba69c6acd470f77364ccc83d1cca60053ce2992b"
+    },
+    {
+      "command": "python stock.py fit data/cleaning/stock-train.csv --output outputs/stock-training",
+      "status": "passed",
+      "stdout": "raw=6 accepted=4 audit=2 replacement=5\n"
+    },
+    {
+      "command": "python stock.py apply data/cleaning/stock-later.csv --output outputs/stock-later",
+      "status": "passed",
+      "stdout": "raw=2 accepted=2 audit=1 replacement=5\n"
+    },
+    {
+      "command": "python stock.py check",
+      "status": "passed",
+      "stdout": "PASS stock later counts, flags, raw west audit and unchanged saved replacement\n"
+    }
+  ],
+  "environment": "Python 3.12.10, Windows, no PYTHONPATH override"
+}

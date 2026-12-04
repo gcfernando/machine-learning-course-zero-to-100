@@ -1,0 +1,80 @@
+[
+  {
+    "id": "25.1",
+    "path": "25-machine-learning-system-design/01-design-process/examples/25.1.py",
+    "sha256": "6691729d4bbd1abe9aac7934d12eed60cd3c745311a0fc9e781c9083e703a692",
+    "command": [
+      "python",
+      "25-machine-learning-system-design/01-design-process/examples/25.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "A validate\nA features\nA predict\nA policy\nA record",
+    "stderr": ""
+  },
+  {
+    "id": "25.2",
+    "path": "25-machine-learning-system-design/02-patterns/examples/25.2.py",
+    "sha256": "bda2a97bd68d9f81c656d0b5a59f2d5a64892a21e771b84d46bcf86e77bd05f7",
+    "command": [
+      "python",
+      "25-machine-learning-system-design/02-patterns/examples/25.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "True\nroute cache",
+    "stderr": ""
+  },
+  {
+    "id": "25.3",
+    "path": "25-machine-learning-system-design/03-data-infrastructure/examples/25.3.py",
+    "sha256": "00809686a2e6dce6dc16569a872825b1291abb7d9edf5b226461b4267b20cf9e",
+    "command": [
+      "python",
+      "25-machine-learning-system-design/03-data-infrastructure/examples/25.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "2",
+    "stderr": ""
+  },
+  {
+    "id": "25.4",
+    "path": "25-machine-learning-system-design/04-service-requirements/examples/25.4.py",
+    "sha256": "f242685ffad71701421beef708b8255c6e458083223b58605e455f234047ed01",
+    "command": [
+      "python",
+      "25-machine-learning-system-design/04-service-requirements/examples/25.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "3 4 0.75\nbudget for99percent 0.04",
+    "stderr": ""
+  },
+  {
+    "id": "25.4.1",
+    "path": "25-machine-learning-system-design/04-service-requirements/examples/25.4.1.py",
+    "sha256": "ae637df40cb480ae4a53131a3ce3e9dadab43d0defb12720b80b6bff3b6e4770",
+    "command": [
+      "python",
+      "25-machine-learning-system-design/04-service-requirements/examples/25.4.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "mean concurrency 2.0\nA queued\nB queued\nC defer with retry status\nworker ideal qps 20.0",
+    "stderr": ""
+  },
+  {
+    "id": "25.5",
+    "path": "25-machine-learning-system-design/05-case-studies/examples/25.5.py",
+    "sha256": "aa8bfdf6ca5eca699028fde00f69c321cb690478db6f55e82a01644c5d31d823",
+    "command": [
+      "python",
+      "25-machine-learning-system-design/05-case-studies/examples/25.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "['A', 'C']",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,3393 @@
+{
+  "renderer": "PyMuPDF Story temporary in-memory HTML; no HTML or PDF delivered",
+  "scope": "static layout proof, expanded disclosures; no browser keyboard or screen-reader claim",
+  "view_width_points": [
+    390,
+    800
+  ],
+  "source_pages": 133,
+  "render_cases": 266,
+  "results": [
+    {
+      "path": "00-start-here-and-choose-a-learning-path/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "00-start-here-and-choose-a-learning-path-readme-md-390.png"
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "00-start-here-and-choose-a-learning-path-readme-md-800.png"
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\00-start-here-and-choose-a-learning-path\\01-how-the-course-is-organized\\figures\\example.png",
+          "exists": true,
+          "alt": "Read from the top box to the bottom. Each step opens a more specific page in the same chapter."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "00-start-here-and-choose-a-learning-path-01-how-the-course-is-organized-readme-md-390.png"
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/README.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\00-start-here-and-choose-a-learning-path\\01-how-the-course-is-organized\\figures\\example.png",
+          "exists": true,
+          "alt": "Read from the top box to the bottom. Each step opens a more specific page in the same chapter."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "00-start-here-and-choose-a-learning-path-01-how-the-course-is-organized-readme-md-800.png"
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "01-prerequisites-programming-and-tooling-readme-md-390.png"
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "01-prerequisites-programming-and-tooling-readme-md-800.png"
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md",
+      "layout_width_points": 390,
+      "pages": 4,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\figures\\fundamentals.png",
+          "exists": true,
+          "alt": "Positions zero, one and two hold respectively 2, 4 and 6 items."
+        }
+      ],
+      "code_blocks": 4,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "01-prerequisites-programming-and-tooling-01-python-for-machine-learning-01-language-fundamentals-md-390.png"
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md",
+      "layout_width_points": 800,
+      "pages": 3,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\01-prerequisites-programming-and-tooling\\01-python-for-machine-learning\\figures\\fundamentals.png",
+          "exists": true,
+          "alt": "Positions zero, one and two hold respectively 2, 4 and 6 items."
+        }
+      ],
+      "code_blocks": 4,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "01-prerequisites-programming-and-tooling-01-python-for-machine-learning-01-language-fundamentals-md-800.png"
+    },
+    {
+      "path": "02-mathematical-foundations/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "02-mathematical-foundations-readme-md-390.png"
+    },
+    {
+      "path": "02-mathematical-foundations/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "02-mathematical-foundations-readme-md-800.png"
+    },
+    {
+      "path": "02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\02-mathematical-foundations\\01-linear-algebra\\figures\\2.1.1.png",
+          "exists": true,
+          "alt": "Orders: [2,3], [4,1] items. Prices: [5,2] currency/item. Row dot price vector. Costs: [16,22] currency."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "02-mathematical-foundations-01-linear-algebra-01-vectors-and-matrices-md-390.png"
+    },
+    {
+      "path": "02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\02-mathematical-foundations\\01-linear-algebra\\figures\\2.1.1.png",
+          "exists": true,
+          "alt": "Orders: [2,3], [4,1] items. Prices: [5,2] currency/item. Row dot price vector. Costs: [16,22] currency."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "02-mathematical-foundations-01-linear-algebra-01-vectors-and-matrices-md-800.png"
+    },
+    {
+      "path": "03-probability-and-statistics/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "03-probability-and-statistics-readme-md-390.png"
+    },
+    {
+      "path": "03-probability-and-statistics/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "03-probability-and-statistics-readme-md-800.png"
+    },
+    {
+      "path": "03-probability-and-statistics/01-probability-theory/01-fundamentals.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\03-probability-and-statistics\\01-probability-theory\\figures\\3-1-1.png",
+          "exists": true,
+          "alt": "Follow the alarmed batches. 2 damaged; 3 intact. Among the 5 alarms, 2 batches are damaged."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "03-probability-and-statistics-01-probability-theory-01-fundamentals-md-390.png"
+    },
+    {
+      "path": "03-probability-and-statistics/01-probability-theory/01-fundamentals.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\03-probability-and-statistics\\01-probability-theory\\figures\\3-1-1.png",
+          "exists": true,
+          "alt": "Follow the alarmed batches. 2 damaged; 3 intact. Among the 5 alarms, 2 batches are damaged."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "03-probability-and-statistics-01-probability-theory-01-fundamentals-md-800.png"
+    },
+    {
+      "path": "04-machine-learning-fundamentals/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "04-machine-learning-fundamentals/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "04-machine-learning-fundamentals/04-core-concepts/01-formal-setup.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\04-machine-learning-fundamentals\\04-core-concepts\\figures\\4-4-1.png",
+          "exists": true,
+          "alt": "Instance \u2014 one order at submission. Feature count \u2192 cutoff rule \u2192 predicted label. Observed outcome arrives after the horizon."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "04-machine-learning-fundamentals/04-core-concepts/01-formal-setup.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\04-machine-learning-fundamentals\\04-core-concepts\\figures\\4-4-1.png",
+          "exists": true,
+          "alt": "Instance \u2014 one order at submission. Feature count \u2192 cutoff rule \u2192 predicted label. Observed outcome arrives after the horizon."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "05-problem-framing-and-data-collection-readme-md-390.png"
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "05-problem-framing-and-data-collection-readme-md-800.png"
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\05-problem-framing-and-data-collection\\01-problem-definition\\figures\\5.1.1.png",
+          "exists": true,
+          "alt": "Current rule: items >= 4. Order counts 1,4,5. Review B and C. Baseline workload 2."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\05-problem-framing-and-data-collection\\01-problem-definition\\figures\\5.1.1.png",
+          "exists": true,
+          "alt": "Current rule: items >= 4. Order counts 1,4,5. Review B and C. Baseline workload 2."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/README.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/01-goals-of-eda/01-profile-development-data.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\06-exploratory-data-analysis-eda\\01-goals-of-eda\\figures\\6.1.1.png",
+          "exists": true,
+          "alt": "Profile a permitted fitting cohort. Intervals describe the assumed sampling procedure."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/01-goals-of-eda/01-profile-development-data.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\06-exploratory-data-analysis-eda\\01-goals-of-eda\\figures\\6.1.1.png",
+          "exists": true,
+          "alt": "Profile a permitted fitting cohort. Intervals describe the assumed sampling procedure."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\07-data-cleaning-and-preprocessing\\01-handling-missing-values\\figures\\7-1-1.png",
+          "exists": true,
+          "alt": "? \u2192 missing; 0 \u2192 zero; blank \u2192 missing; 4 \u2192 four"
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "07-data-cleaning-and-preprocessing/01-handling-missing-values/01-identifying-missing-values.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\07-data-cleaning-and-preprocessing\\01-handling-missing-values\\figures\\7-1-1.png",
+          "exists": true,
+          "alt": "? \u2192 missing; 0 \u2192 zero; blank \u2192 missing; 4 \u2192 four"
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/01-give-an-unordered-category-its-own-column.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\08-feature-engineering-and-feature-selection\\01-categorical-encoding\\figures\\8-1-1.png",
+          "exists": true,
+          "alt": "Input query \u2192 \"Green\". Fitting and representation \u2192 Give an unordered category its own column. Checked result \u2192 [0, 0, 1]."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/01-categorical-encoding/01-give-an-unordered-category-its-own-column.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\08-feature-engineering-and-feature-selection\\01-categorical-encoding\\figures\\8-1-1.png",
+          "exists": true,
+          "alt": "Input query \u2192 \"Green\". Fitting and representation \u2192 Give an unordered category its own column. Checked result \u2192 [0, 0, 1]."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/01-choose-split-sizes-for-evidence-precision.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\09-data-splitting-validation-strategy-and-data-leakage\\02-hold-out\\figures\\9.2.1.png",
+          "exists": true,
+          "alt": "Total 100 observations. Train60; develop20; final20. One error /20. Rate changes 5 percentage points."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/01-choose-split-sizes-for-evidence-precision.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\09-data-splitting-validation-strategy-and-data-leakage\\02-hold-out\\figures\\9.2.1.png",
+          "exists": true,
+          "alt": "Total 100 observations. Train60; develop20; final20. One error /20. Rate changes 5 percentage points."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "10-supervised-learning/README.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "10-supervised-learning-readme-md-390.png"
+    },
+    {
+      "path": "10-supervised-learning/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "10-supervised-learning-readme-md-800.png"
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\10-supervised-learning\\02-linear-models-for-regression\\figures\\10.2.1.png",
+          "exists": true,
+          "alt": "Hollow circles show eight training observations. Crosses show the four frozen development predictions for 10.2.1."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "10-supervised-learning/02-linear-models-for-regression/01-fit-linear-regression-with-a-stable-solver.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\10-supervised-learning\\02-linear-models-for-regression\\figures\\10.2.1.png",
+          "exists": true,
+          "alt": "Hollow circles show eight training observations. Crosses show the four frozen development predictions for 10.2.1."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "11-ensemble-learning/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\11-ensemble-learning\\figures\\held-out-errors.png",
+          "exists": true,
+          "alt": "Compare the three error bars from zero. Shorter bars indicate smaller average absolute errors on these 40 orders."
+        }
+      ],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "11-ensemble-learning/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\11-ensemble-learning\\figures\\held-out-errors.png",
+          "exists": true,
+          "alt": "Compare the three error bars from zero. Shorter bars indicate smaller average absolute errors on these 40 orders."
+        }
+      ],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "11-ensemble-learning/02-bagging/01-bootstrap-aggregating.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\11-ensemble-learning\\02-bagging\\figures\\11-2-1.png",
+          "exists": true,
+          "alt": "draw = 'AACD' gives ['B']."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "11-ensemble-learning/02-bagging/01-bootstrap-aggregating.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\11-ensemble-learning\\02-bagging\\figures\\11-2-1.png",
+          "exists": true,
+          "alt": "draw = 'AACD' gives ['B']."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "12-unsupervised-learning/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "12-unsupervised-learning/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/01-trace-a-k-means-assignment-and-center-update.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\12-unsupervised-learning\\01-clustering\\figures\\12-1-1.png",
+          "exists": true,
+          "alt": "Input or setting - [0,2,8,10]. Method - Trace a K-Means assignment and center update. Checked result - [1.0, 9.0]."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/01-trace-a-k-means-assignment-and-center-update.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\12-unsupervised-learning\\01-clustering\\figures\\12-1-1.png",
+          "exists": true,
+          "alt": "Input or setting - [0,2,8,10]. Method - Trace a K-Means assignment and center update. Checked result - [1.0, 9.0]."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/01-check-smoothness-and-cluster-assumptions.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\13-semi-supervised-and-self-supervised-learning\\01-semi-supervised\\figures\\13.1.1.png",
+          "exists": true,
+          "alt": "Sorted points0,.1,9.9,10. Neighbor gaps.1,9.8,.1. Largest gap9.8. Verify geometry against labels."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/01-check-smoothness-and-cluster-assumptions.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\13-semi-supervised-and-self-supervised-learning\\01-semi-supervised\\figures\\13.1.1.png",
+          "exists": true,
+          "alt": "Sorted points0,.1,9.9,10. Neighbor gaps.1,9.8,.1. Largest gap9.8. Verify geometry against labels."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "14-model-training-and-optimization/README.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "14-model-training-and-optimization/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "14-model-training-and-optimization/01-loss-functions/01-compare-regression-losses-on-the-same-residuals.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\14-model-training-and-optimization\\01-loss-functions\\figures\\14.1.1.png",
+          "exists": true,
+          "alt": "Compare regression losses on the same residuals. Labels name the declared quantities and each bar prints its computed fixture value."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "14-model-training-and-optimization/01-loss-functions/01-compare-regression-losses-on-the-same-residuals.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\14-model-training-and-optimization\\01-loss-functions\\figures\\14.1.1.png",
+          "exists": true,
+          "alt": "Compare regression losses on the same residuals. Labels name the declared quantities and each bar prints its computed fixture value."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "15-model-evaluation-selection-and-comparison-readme-md-390.png"
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "15-model-evaluation-selection-and-comparison-readme-md-800.png"
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\15-model-evaluation-selection-and-comparison\\01-classification-metrics\\figures\\15-1-1.png",
+          "exists": true,
+          "alt": "counts = [3, 1, 2] gives 0.75 0.6."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "15-model-evaluation-selection-and-comparison/01-classification-metrics/01-confusion-matrix-based-metrics.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\15-model-evaluation-selection-and-comparison\\01-classification-metrics\\figures\\15-1-1.png",
+          "exists": true,
+          "alt": "counts = [3, 1, 2] gives 0.75 0.6."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/01-publish-a-versioned-stability-report.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\16-interpretability-and-explainable-ai-xai\\06-limitations-and-practice\\figures\\16-6-1.png",
+          "exists": true,
+          "alt": "Input query \u2014 [2,3]. Fitting and representation \u2014 Publish a versioned stability report. Checked result \u2014 2 versioned backgrounds; additivity residual 0."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/01-publish-a-versioned-stability-report.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\16-interpretability-and-explainable-ai-xai\\06-limitations-and-practice\\figures\\16-6-1.png",
+          "exists": true,
+          "alt": "Input query \u2014 [2,3]. Fitting and representation \u2014 Publish a versioned stability report. Checked result \u2014 2 versioned backgrounds; additivity residual 0."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/01-locate-bias-through-the-full-data-lifecycle.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\17-responsible-ai-fairness-privacy-and-security\\02-fairness\\figures\\17.2.1.png",
+          "exists": true,
+          "alt": "Target A80%,B20%. Observed sample A90%,B10%. B coverage falls. Investigate selection process."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/02-fairness/01-locate-bias-through-the-full-data-lifecycle.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\17-responsible-ai-fairness-privacy-and-security\\02-fairness\\figures\\17.2.1.png",
+          "exists": true,
+          "alt": "Target A80%,B20%. Observed sample A90%,B10%. B coverage falls. Investigate selection process."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "18-deep-learning/README.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "18-deep-learning/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "18-deep-learning/01-neural-network-fundamentals/01-compose-two-layers-with-an-activation.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\18-deep-learning\\01-neural-network-fundamentals\\figures\\18.1.1.png",
+          "exists": true,
+          "alt": "Compose two layers with an activation. Category labels and printed fixture values identify the quantity being compared."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "18-deep-learning/01-neural-network-fundamentals/01-compose-two-layers-with-an-activation.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\18-deep-learning\\01-neural-network-fundamentals\\figures\\18.1.1.png",
+          "exists": true,
+          "alt": "Compose two layers with an activation. Category labels and printed fixture values identify the quantity being compared."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\19-time-series-analysis-and-forecasting\\figures\\forecast-horizons.png",
+          "exists": true,
+          "alt": "Read each line from one to two steps ahead. The seasonal and naive lines meet at the two-step horizon on this fixture."
+        }
+      ],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\19-time-series-analysis-and-forecasting\\figures\\forecast-horizons.png",
+          "exists": true,
+          "alt": "Read each line from one to two steps ahead. The seasonal and naive lines meet at the two-step horizon on this fixture."
+        }
+      ],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/01-build-ar-ma-arma-and-intermittent-demand-baselines.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\19-time-series-analysis-and-forecasting\\02-statistical-forecasting-methods\\figures\\19-2-1.png",
+          "exists": true,
+          "alt": "last_and_error = [8, 4] gives 5.0."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/01-build-ar-ma-arma-and-intermittent-demand-baselines.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\19-time-series-analysis-and-forecasting\\02-statistical-forecasting-methods\\figures\\19-2-1.png",
+          "exists": true,
+          "alt": "last_and_error = [8, 4] gives 5.0."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "20-natural-language-processing-nlp/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "20-natural-language-processing-nlp-readme-md-390.png"
+    },
+    {
+      "path": "20-natural-language-processing-nlp/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "20-natural-language-processing-nlp-readme-md-800.png"
+    },
+    {
+      "path": "20-natural-language-processing-nlp/06-evaluation/01-keep-documents-disjoint-and-align-subwords-to-characters.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\20-natural-language-processing-nlp\\06-evaluation\\figures\\20-6-1.png",
+          "exists": true,
+          "alt": "Input query \u2014 5. Fitting and representation \u2014 Keep documents disjoint and align subwords to characters. Checked result \u2014 0 8."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "20-natural-language-processing-nlp/06-evaluation/01-keep-documents-disjoint-and-align-subwords-to-characters.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\20-natural-language-processing-nlp\\06-evaluation\\figures\\20-6-1.png",
+          "exists": true,
+          "alt": "Input query \u2014 5. Fitting and representation \u2014 Keep documents disjoint and align subwords to characters. Checked result \u2014 0 8."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "21-computer-vision-cv/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "21-computer-vision-cv/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "21-computer-vision-cv/02-preprocessing/01-choose-color-only-when-its-signal-matters.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\21-computer-vision-cv\\02-preprocessing\\figures\\21.2.1.png",
+          "exists": true,
+          "alt": "RGB red[255,0,0]. RGB green[0,255,0]. Grayscale shape1x2. Intensities76,150."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "21-computer-vision-cv/02-preprocessing/01-choose-color-only-when-its-signal-matters.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\21-computer-vision-cv\\02-preprocessing\\figures\\21.2.1.png",
+          "exists": true,
+          "alt": "RGB red[255,0,0]. RGB green[0,255,0]. Grayscale shape1x2. Intensities76,150."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "22-recommender-systems/README.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "22-recommender-systems/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "22-recommender-systems/06-evaluation/01-audit-an-exposure-aware-popularity-policy.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\22-recommender-systems\\06-evaluation\\figures\\22.6.1.png",
+          "exists": true,
+          "alt": "Audit an exposure-aware popularity policy. Each label names a score or count and its value is printed beside the bar."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "22-recommender-systems/06-evaluation/01-audit-an-exposure-aware-popularity-policy.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\22-recommender-systems\\06-evaluation\\figures\\22.6.1.png",
+          "exists": true,
+          "alt": "Audit an exposure-aware popularity policy. Each label names a score or count and its value is printed beside the bar."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\23-generative-ai-and-foundation-models\\02-large-language-models-llms\\figures\\23-2-1.png",
+          "exists": true,
+          "alt": "position = 2 gives [0, 1, 2]."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "23-generative-ai-and-foundation-models/02-large-language-models-llms/01-architecture-and-pre-training.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\23-generative-ai-and-foundation-models\\02-large-language-models-llms\\figures\\23-2-1.png",
+          "exists": true,
+          "alt": "position = 2 gives [0, 1, 2]."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "24-reinforcement-learning/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "24-reinforcement-learning/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "24-reinforcement-learning/04-model-free-methods/01-value-based-methods.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\24-reinforcement-learning\\04-model-free-methods\\figures\\24-4-1.png",
+          "exists": true,
+          "alt": "best_next = 6 gives 3.0."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "24-reinforcement-learning/04-model-free-methods/01-value-based-methods.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\24-reinforcement-learning\\04-model-free-methods\\figures\\24-4-1.png",
+          "exists": true,
+          "alt": "best_next = 6 gives 3.0."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "25-machine-learning-system-design/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "25-machine-learning-system-design-readme-md-390.png"
+    },
+    {
+      "path": "25-machine-learning-system-design/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "25-machine-learning-system-design-readme-md-800.png"
+    },
+    {
+      "path": "25-machine-learning-system-design/04-service-requirements/01-calculate-capacity-and-bound-the-queue.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\25-machine-learning-system-design\\04-service-requirements\\figures\\25.4.1.png",
+          "exists": true,
+          "alt": "Arrivals40/sec. Mean service.05sec. Average concurrency2. Queue2:third task deferred."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "25-machine-learning-system-design/04-service-requirements/01-calculate-capacity-and-bound-the-queue.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\25-machine-learning-system-design\\04-service-requirements\\figures\\25.4.1.png",
+          "exists": true,
+          "alt": "Arrivals40/sec. Mean service.05sec. Average concurrency2. Queue2:third task deferred."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/02-software-engineering-for-ml/01-move-a-notebook-into-tested-software.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\26-mlops-and-machine-learning-engineering\\02-software-engineering-for-ml\\figures\\26-2-1.png",
+          "exists": true,
+          "alt": "centimetres = 100 gives 1.0."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "26-mlops-and-machine-learning-engineering/02-software-engineering-for-ml/01-move-a-notebook-into-tested-software.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\26-mlops-and-machine-learning-engineering\\02-software-engineering-for-ml\\figures\\26-2-1.png",
+          "exists": true,
+          "alt": "centimetres = 100 gives 1.0."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "27-model-deployment-and-serving/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "27-model-deployment-and-serving/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "27-model-deployment-and-serving/01-deployment-patterns/01-reconcile-a-batch-run-and-a-safe-retry.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\27-model-deployment-and-serving\\01-deployment-patterns\\figures\\27-1-1.png",
+          "exists": true,
+          "alt": "ids = ['p1', 'p2', 'p1'] gives 2."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "27-model-deployment-and-serving/01-deployment-patterns/01-reconcile-a-batch-run-and-a-safe-retry.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\27-model-deployment-and-serving\\01-deployment-patterns\\figures\\27-1-1.png",
+          "exists": true,
+          "alt": "ids = ['p1', 'p2', 'p1'] gives 2."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "28-monitoring-and-maintenance/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "28-monitoring-and-maintenance/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "28-monitoring-and-maintenance/01-monitoring-signals/01-score-outcomes-only-when-they-are-available.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\28-monitoring-and-maintenance\\01-monitoring-signals\\figures\\28.1.1.png",
+          "exists": true,
+          "alt": "Frozen probabilities.2,.8,.6,.4. Available labels0,1,1,0. Squared errors.04,.04,.16,.16. Brier.1 on4labelled cases."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "28-monitoring-and-maintenance/01-monitoring-signals/01-score-outcomes-only-when-they-are-available.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\28-monitoring-and-maintenance\\01-monitoring-signals\\figures\\28.1.1.png",
+          "exists": true,
+          "alt": "Frozen probabilities.2,.8,.6,.4. Available labels0,1,1,0. Squared errors.04,.04,.16,.16. Brier.1 on4labelled cases."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/01-partition-data-parameters-or-pipeline-stages.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\29-distributed-and-scalable-machine-learning\\02-distributed-training\\figures\\29.2.1.png",
+          "exists": true,
+          "alt": "1000parameters x4bytes. Replica stores4000bytes. 4 equal ideal shards. 1000parameter bytes per shard."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "29-distributed-and-scalable-machine-learning/02-distributed-training/01-partition-data-parameters-or-pipeline-stages.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\29-distributed-and-scalable-machine-learning\\02-distributed-training\\figures\\29.2.1.png",
+          "exists": true,
+          "alt": "1000parameters x4bytes. Replica stores4000bytes. 4 equal ideal shards. 1000parameter bytes per shard."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "30-practice-datasets/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "30-practice-datasets-readme-md-390.png"
+    },
+    {
+      "path": "30-practice-datasets/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "30-practice-datasets-readme-md-800.png"
+    },
+    {
+      "path": "30-practice-datasets/01-how-to-use-these-datasets/01-specify-and-verify-a-dataset-card.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\30-practice-datasets\\01-how-to-use-these-datasets\\figures\\30-1-1.png",
+          "exists": true,
+          "alt": "content = 'a,b' gives True."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "30-practice-datasets/01-how-to-use-these-datasets/01-specify-and-verify-a-dataset-card.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\30-practice-datasets\\01-how-to-use-these-datasets\\figures\\30-1-1.png",
+          "exists": true,
+          "alt": "content = 'a,b' gives True."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\31-practical-projects-and-real-world-applications\\05-building-a-portfolio-and-professional-practice\\figures\\31-5-1.png",
+          "exists": true,
+          "alt": "correct = 4 gives True 0.8."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/01-document-portfolio-evidence.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\31-practical-projects-and-real-world-applications\\05-building-a-portfolio-and-professional-practice\\figures\\31-5-1.png",
+          "exists": true,
+          "alt": "correct = 4 gives True 0.8."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "32-getting-started-from-zero/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "32-getting-started-from-zero/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\32-getting-started-from-zero\\figures\\files.png",
+          "exists": true,
+          "alt": "The course folder contains examples, which contains hello.py. The command uses the same relative path."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\32-getting-started-from-zero\\figures\\files.png",
+          "exists": true,
+          "alt": "The course folder contains examples, which contains hello.py. The command uses the same relative path."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "33-math-bridge/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "33-math-bridge/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "33-math-bridge/01-arithmetic/01-compare-units.md",
+      "layout_width_points": 390,
+      "pages": 3,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\01-arithmetic\\minutes.png",
+          "exists": true,
+          "alt": "Order A takes two minutes and B takes four minutes."
+        },
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\01-arithmetic\\share.png",
+          "exists": true,
+          "alt": "Orders that finished on time. On time       \u25a0 \u25a0 \u25a0. Late               \u25a1"
+        }
+      ],
+      "code_blocks": 4,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "33-math-bridge/01-arithmetic/01-compare-units.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\01-arithmetic\\minutes.png",
+          "exists": true,
+          "alt": "Order A takes two minutes and B takes four minutes."
+        },
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\01-arithmetic\\share.png",
+          "exists": true,
+          "alt": "Orders that finished on time. On time       \u25a0 \u25a0 \u25a0. Late               \u25a1"
+        }
+      ],
+      "code_blocks": 4,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/01-distinguish-probability-intervals-and-abstention.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\34-probabilistic-ml-and-uncertainty\\01-uncertainty-and-decisions\\figures\\34-1-1.png",
+          "exists": true,
+          "alt": "keep = 4 gives 1.0 0.25."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/01-distinguish-probability-intervals-and-abstention.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\34-probabilistic-ml-and-uncertainty\\01-uncertainty-and-decisions\\figures\\34-1-1.png",
+          "exists": true,
+          "alt": "keep = 4 gives 1.0 0.25."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "35-survival-and-time-to-event-analysis-readme-md-390.png"
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "35-survival-and-time-to-event-analysis-readme-md-800.png"
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/01-define-the-risk-set-and-observation-window.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\35-survival-and-time-to-event-analysis\\01-time-to-event-data-and-observation\\figures\\35-1-1.png",
+          "exists": true,
+          "alt": "day = 3 gives 2."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/01-define-the-risk-set-and-observation-window.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\35-survival-and-time-to-event-analysis\\01-time-to-event-data-and-observation\\figures\\35-1-1.png",
+          "exists": true,
+          "alt": "day = 3 gives 2."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "36-search-and-information-retrieval/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "36-search-and-information-retrieval/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "36-search-and-information-retrieval/01-lexical-retrieval/01-build-an-inverted-index-and-a-bm25-baseline.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\36-search-and-information-retrieval\\01-lexical-retrieval\\figures\\36-1-1.png",
+          "exists": true,
+          "alt": "tf = 1 gives 1.0."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "36-search-and-information-retrieval/01-lexical-retrieval/01-build-an-inverted-index-and-a-bm25-baseline.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\36-search-and-information-retrieval\\01-lexical-retrieval\\figures\\36-1-1.png",
+          "exists": true,
+          "alt": "tf = 1 gives 1.0."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "37-audio-and-speech-ml/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "37-audio-and-speech-ml/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "37-audio-and-speech-ml/01-signals-representations/01-read-time-and-frequency-representations.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\37-audio-and-speech-ml\\01-signals-representations\\figures\\37.1.1.png",
+          "exists": true,
+          "alt": "Rate2000Hz;duration1sec. Tone200Hz. Window200samples;hop100. STFT101bins x19frames."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "37-audio-and-speech-ml/01-signals-representations/01-read-time-and-frequency-representations.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\37-audio-and-speech-ml\\01-signals-representations\\figures\\37.1.1.png",
+          "exists": true,
+          "alt": "Rate2000Hz;duration1sec. Tone200Hz. Window200samples;hop100. STFT101bins x19frames."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "38-research-and-experimental-practice/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\38-research-and-experimental-practice\\figures\\ablation-by-seed.png",
+          "exists": true,
+          "alt": "Each pair uses identical training and test rows. The added noise sensor increases average held-out mean squared error by about 0.020, with worse performance on four of eight seeds."
+        }
+      ],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "38-research-and-experimental-practice/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\38-research-and-experimental-practice\\figures\\ablation-by-seed.png",
+          "exists": true,
+          "alt": "Each pair uses identical training and test rows. The added noise sensor increases average held-out mean squared error by about 0.020, with worse performance on four of eight seeds."
+        }
+      ],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "38-research-and-experimental-practice/01-read-and-plan/01-turn-a-claim-into-a-replication-protocol.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\38-research-and-experimental-practice\\01-read-and-plan\\figures\\38-1-1.png",
+          "exists": true,
+          "alt": "test_ids = ['c', 'd'] gives []."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "38-research-and-experimental-practice/01-read-and-plan/01-turn-a-claim-into-a-replication-protocol.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\38-research-and-experimental-practice\\01-read-and-plan\\figures\\38-1-1.png",
+          "exists": true,
+          "alt": "test_ids = ['c', 'd'] gives []."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/01-show-progress-at-each-stage.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\39-mastery-assessments-and-capstones\\01-readiness-and-spaced-review\\figures\\39-1-1.png",
+          "exists": true,
+          "alt": "evidence = ['prediction', 'run'] gives ['transfer']."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/01-show-progress-at-each-stage.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\39-mastery-assessments-and-capstones\\01-readiness-and-spaced-review\\figures\\39-1-1.png",
+          "exists": true,
+          "alt": "evidence = ['prediction', 'run'] gives ['transfer']."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "40-clean-your-first-dataset/README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "40-clean-your-first-dataset-readme-md-390.png"
+    },
+    {
+      "path": "40-clean-your-first-dataset/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "40-clean-your-first-dataset-readme-md-800.png"
+    },
+    {
+      "path": "40-clean-your-first-dataset/01-read-the-raw-order-files/01-see-what-each-row-represents.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\40-clean-your-first-dataset\\01-read-the-raw-order-files\\figures\\40.1.1.png",
+          "exists": true,
+          "alt": "See what each row represents. A003 recorded count absent equals 0; A003 missing flag equals 1."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "40-clean-your-first-dataset/01-read-the-raw-order-files/01-see-what-each-row-represents.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\40-clean-your-first-dataset\\01-read-the-raw-order-files\\figures\\40.1.1.png",
+          "exists": true,
+          "alt": "See what each row represents. A003 recorded count absent equals 0; A003 missing flag equals 1."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "README.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/completion-sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/completion-sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "02-mathematical-foundations/sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "02-mathematical-foundations/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "04-machine-learning-fundamentals/sources.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "04-machine-learning-fundamentals/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "05-problem-framing-and-data-collection/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/sources.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "09-data-splitting-validation-strategy-and-data-leakage/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "12-unsupervised-learning/sources.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "12-unsupervised-learning/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "13-semi-supervised-and-self-supervised-learning/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/sources.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "16-interpretability-and-explainable-ai-xai/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/federated-privacy.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/federated-privacy.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "17-responsible-ai-fairness-privacy-and-security/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "20-natural-language-processing-nlp/sources.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "20-natural-language-processing-nlp/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "21-computer-vision-cv/sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "21-computer-vision-cv/sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "30-practice-datasets/source-cards.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "30-practice-datasets/source-cards.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/heldout-comparison.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\35-survival-and-time-to-event-analysis\\heldout-evidence\\comparison.png",
+          "exists": true,
+          "alt": "The left panel compares weighted errors at days four and eight. The right panel compares each group's predicted survival against observed Kaplan\u2013Meier survival."
+        }
+      ],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "35-survival-and-time-to-event-analysis/heldout-comparison.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\35-survival-and-time-to-event-analysis\\heldout-evidence\\comparison.png",
+          "exists": true,
+          "alt": "The left panel compares weighted errors at days four and eight. The right panel compares each group's predicted survival against observed Kaplan\u2013Meier survival."
+        }
+      ],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "37-audio-and-speech-ml/offline-recognition-lab.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "37-audio-and-speech-ml/offline-recognition-lab.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/scorecard.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/scorecard.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/advanced-release-review.md",
+      "layout_width_points": 390,
+      "pages": 4,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\evidence\\advanced-release-audit\\applications.png",
+          "exists": true,
+          "alt": "Two actual synthetic test images, word error rates for four dependent speech conditions, and measured CPU inference medians."
+        }
+      ],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/advanced-release-review.md",
+      "layout_width_points": 800,
+      "pages": 3,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\evidence\\advanced-release-audit\\applications.png",
+          "exists": true,
+          "alt": "Two actual synthetic test images, word error rates for four dependent speech conditions, and measured CPU inference medians."
+        }
+      ],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/audit-additions.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/audit-additions.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/ch03-ch07-exercise-review.md",
+      "layout_width_points": 390,
+      "pages": 4,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/ch03-ch07-exercise-review.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/chapter-one-tools-sources.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/chapter-one-tools-sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/chapters.md",
+      "layout_width_points": 390,
+      "pages": 3,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/chapters.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/checkpoint.md",
+      "layout_width_points": 390,
+      "pages": 3,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/checkpoint.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/glossary.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/glossary.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/learning-paths.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/learning-paths.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/math-language-sources.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/math-language-sources.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/original-notes.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/original-notes.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/specialization-cross-review.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/specialization-cross-review.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/subject-inventory.md",
+      "layout_width_points": 390,
+      "pages": 59,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "docs-subject-inventory-md-390.png"
+    },
+    {
+      "path": "docs/subject-inventory.md",
+      "layout_width_points": 800,
+      "pages": 37,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true,
+      "sample_image": "docs-subject-inventory-md-800.png"
+    },
+    {
+      "path": "docs/worked-chapter-audit.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/worked-chapter-audit.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "evidence/pilot-retest.md",
+      "layout_width_points": 390,
+      "pages": 5,
+      "image_files": [],
+      "code_blocks": 13,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "evidence/pilot-retest.md",
+      "layout_width_points": 800,
+      "pages": 3,
+      "image_files": [],
+      "code_blocks": 13,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "evidence/pilot-review.md",
+      "layout_width_points": 390,
+      "pages": 4,
+      "image_files": [],
+      "code_blocks": 10,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "evidence/pilot-review.md",
+      "layout_width_points": 800,
+      "pages": 3,
+      "image_files": [],
+      "code_blocks": 10,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+      "layout_width_points": 390,
+      "pages": 3,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\00-start-here-and-choose-a-learning-path\\02-exact-default-path\\figures\\example.png",
+          "exists": true,
+          "alt": "The arrows show learning order from saving a file through Python setup to meaningful quantities. Follow them even though chapter numbers change."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/02-exact-default-path/README.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\00-start-here-and-choose-a-learning-path\\02-exact-default-path\\figures\\example.png",
+          "exists": true,
+          "alt": "The arrows show learning order from saving a file through Python setup to meaningful quantities. Follow them even though chapter numbers change."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\00-start-here-and-choose-a-learning-path\\03-specialization-paths\\figures\\example.png",
+          "exists": true,
+          "alt": "The first box establishes evaluation skills. The second adds representations and retrieval. The third uses those skills in a project."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/03-specialization-paths/README.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\00-start-here-and-choose-a-learning-path\\03-specialization-paths\\figures\\example.png",
+          "exists": true,
+          "alt": "The first box establishes evaluation skills. The second adds representations and retrieval. The third uses those skills in a project."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/README.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\00-start-here-and-choose-a-learning-path\\04-checkpoints-and-projects\\figures\\example.png",
+          "exists": true,
+          "alt": "Count every raw report once. Five accepted, one duplicate and one quarantined report account for all seven inputs."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/README.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\00-start-here-and-choose-a-learning-path\\04-checkpoints-and-projects\\figures\\example.png",
+          "exists": true,
+          "alt": "Count every raw report once. Five accepted, one duplicate and one quarantined report account for all seven inputs."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/library-families.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/library-families.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "04-machine-learning-fundamentals/05-lifecycle/README.md",
+      "layout_width_points": 390,
+      "pages": 3,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\04-machine-learning-fundamentals\\05-lifecycle\\figures\\4-5.png",
+          "exists": true,
+          "alt": "Training 2 and 6 \u2192 saved replacement 4. Later blank and 100 \u2192 4 and 100. Final outcomes stay outside workflow choices."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "04-machine-learning-fundamentals/05-lifecycle/README.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\04-machine-learning-fundamentals\\05-lifecycle\\figures\\4-5.png",
+          "exists": true,
+          "alt": "Training 2 and 6 \u2192 saved replacement 4. Later blank and 100 \u2192 4 and 100. Final outcomes stay outside workflow choices."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/02-understanding-data-types/type-actions.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "06-exploratory-data-analysis-eda/02-understanding-data-types/type-actions.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\32-getting-started-from-zero\\figures\\orders.png",
+          "exists": true,
+          "alt": "Orders A through E contain respectively 1, 2, 3, 4 and 5 items."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\32-getting-started-from-zero\\figures\\orders.png",
+          "exists": true,
+          "alt": "Orders A through E contain respectively 1, 2, 3, 4 and 5 items."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\32-getting-started-from-zero\\figures\\training.png",
+          "exists": true,
+          "alt": "Thresholds 3, 4 and 5 give 2, 3 and 2 correct training guesses out of 4."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "32-getting-started-from-zero/03-first-prediction/02-learn-a-rule.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\32-getting-started-from-zero\\figures\\training.png",
+          "exists": true,
+          "alt": "Thresholds 3, 4 and 5 give 2, 3 and 2 correct training guesses out of 4."
+        }
+      ],
+      "code_blocks": 3,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\02-algebra-functions-and-graphs\\packing-rule.png",
+          "exists": true,
+          "alt": "The packing-rule graph has points (0,3), (1,5), (2,7) and (3,9), with parcel count horizontally and minutes vertically."
+        },
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\02-algebra-functions-and-graphs\\scales.png",
+          "exists": true,
+          "alt": "On the linear axis 1 and 10 lie close together compared with 100. On the log axis 1, 10 and 100 are equally spaced."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\02-algebra-functions-and-graphs\\packing-rule.png",
+          "exists": true,
+          "alt": "The packing-rule graph has points (0,3), (1,5), (2,7) and (3,9), with parcel count horizontally and minutes vertically."
+        },
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\02-algebra-functions-and-graphs\\scales.png",
+          "exists": true,
+          "alt": "On the linear axis 1 and 10 lie close together compared with 100. On the log axis 1, 10 and 100 are equally spaced."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "33-math-bridge/03-notation-and-language/01-expand-symbols.md",
+      "layout_width_points": 390,
+      "pages": 3,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\03-notation-and-language\\expand.png",
+          "exists": true,
+          "alt": "x sub one is two, x sub two is three, x sub three is four. Their sum is nine and their product is twenty-four."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "33-math-bridge/03-notation-and-language/01-expand-symbols.md",
+      "layout_width_points": 800,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\33-math-bridge\\03-notation-and-language\\expand.png",
+          "exists": true,
+          "alt": "x sub one is two, x sub two is three, x sub three is four. Their sum is nine and their product is twenty-four."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/02-reference-lessons/01-demonstrate-intuition-manual-work-code-and-transfer.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\39-mastery-assessments-and-capstones\\02-reference-lessons\\figures\\39-2-1.png",
+          "exists": true,
+          "alt": "miss_cost = 4 gives A 7 B 9."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "39-mastery-assessments-and-capstones/02-reference-lessons/01-demonstrate-intuition-manual-work-code-and-transfer.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [
+        {
+          "path": "C:\\Gehan\\Temp\\Machine-Learning-Zero-to-100\\39-mastery-assessments-and-capstones\\02-reference-lessons\\figures\\39-2-1.png",
+          "exists": true,
+          "alt": "miss_cost = 4 gives A 7 B 9."
+        }
+      ],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/reference/curriculum.md",
+      "layout_width_points": 390,
+      "pages": 95,
+      "image_files": [],
+      "code_blocks": 4,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/reference/curriculum.md",
+      "layout_width_points": 800,
+      "pages": 67,
+      "image_files": [],
+      "code_blocks": 4,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/reference/production-brief.md",
+      "layout_width_points": 390,
+      "pages": 40,
+      "image_files": [],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "docs/reference/production-brief.md",
+      "layout_width_points": 800,
+      "pages": 33,
+      "image_files": [],
+      "code_blocks": 2,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "projects/pre-call/ledger.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "projects/pre-call/ledger.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "projects/pre-call/README.md",
+      "layout_width_points": 390,
+      "pages": 2,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "projects/pre-call/README.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 1,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "projects/production-gate/sources-and-review.md",
+      "layout_width_points": 390,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    },
+    {
+      "path": "projects/production-gate/sources-and-review.md",
+      "layout_width_points": 800,
+      "pages": 1,
+      "image_files": [],
+      "code_blocks": 0,
+      "code_blocks_not_contiguous_in_extracted_text": [],
+      "text_outside_page": [],
+      "selectable_text": true
+    }
+  ],
+  "pymupdf_version": "1.26.7",
+  "stylesheet": "body{font-family:sans-serif;font-size:10.5pt;line-height:1.5;color:#18323c;background:#fff}h1{font-size:21pt;line-height:1.2}h2{font-size:16pt}h3{font-size:12pt}a{color:#155a76;text-decoration:underline}pre{font-family:monospace;font-size:8pt;white-space:pre-wrap;overflow-wrap:break-word;background:#f3f5f2;padding:6pt}code{font-family:monospace;overflow-wrap:break-word}table{border-collapse:collapse;font-size:9pt}th,td{border:1px solid #97a7ae;padding:4pt;vertical-align:top}th{background:#edf3f4}blockquote{margin:8pt 0;padding:7pt 10pt;border-left:4pt solid #155a76;background:#eef6ff}summary{font-weight:bold}img{margin-top:5pt}",
+  "rerun_outcome": {
+    "code_blocks_missing_from_extracted_text": 0,
+    "text_outside_page_cases": 0,
+    "note": "Corrected pre/inline code overflow-wrap:break-word before this complete rerun"
+  }
+}

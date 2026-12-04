@@ -1,0 +1,516 @@
+[
+  {
+    "id": "30.1",
+    "script": "30-practice-datasets/01-how-to-use-these-datasets/examples/30-1.py",
+    "sha256": "fb2b73da35e76027fb5549a4a92705115476123bd0b1c5d1ca91d9d8ec6add61",
+    "cases": [
+      {
+        "input": [
+          "a",
+          "a",
+          "b"
+        ],
+        "observed": "3 rows; 2 entities"
+      },
+      {
+        "input": [
+          "b",
+          "c",
+          "d"
+        ],
+        "observed": "3 rows; 3 entities"
+      },
+      {
+        "input": [
+          "a",
+          "a",
+          "a"
+        ],
+        "observed": "3 rows; 1 entities"
+      }
+    ]
+  },
+  {
+    "id": "30.1.1",
+    "script": "30-practice-datasets/01-how-to-use-these-datasets/examples/30-1-1.py",
+    "sha256": "0e42230ee268cc3e6275b4390c149cd1369a3a2929a025ea4f1588b25ad9bf51",
+    "cases": [
+      {
+        "input": "a,b",
+        "observed": "True"
+      },
+      {
+        "input": "a,b ",
+        "observed": "False"
+      },
+      {
+        "input": "a,c",
+        "observed": "False"
+      }
+    ]
+  },
+  {
+    "id": "30.2",
+    "script": "30-practice-datasets/02-tabular-classification-datasets/examples/30-2.py",
+    "sha256": "c0abfbe9e8bf3c05e79d8fc422ed8927ab3a2c9a3623d09130b087e45cae1518",
+    "cases": [
+      {
+        "input": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "observed": "0.75"
+      },
+      {
+        "input": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "observed": "0.25"
+      },
+      {
+        "input": [
+          0,
+          0
+        ],
+        "observed": "1.0"
+      }
+    ]
+  },
+  {
+    "id": "30.2.1",
+    "script": "30-practice-datasets/02-tabular-classification-datasets/examples/30-2-1.py",
+    "sha256": "b0fe085af90acfc51be98cc11647060b498ae4c3f3d6d46651eef4c5f12bb2a5",
+    "cases": [
+      {
+        "input": [
+          "T1",
+          "T3"
+        ],
+        "observed": "['T1']"
+      },
+      {
+        "input": [
+          "T2"
+        ],
+        "observed": "['T2']"
+      },
+      {
+        "input": [
+          "T4"
+        ],
+        "observed": "[]"
+      }
+    ]
+  },
+  {
+    "id": "30.2.2",
+    "script": "30-practice-datasets/02-tabular-classification-datasets/examples/30-2-2.py",
+    "sha256": "eadbb606a9a92aa9d1812975f4feffebb4c0977392af980fff388b9690c6ec57",
+    "cases": [
+      {
+        "input": [
+          3,
+          1
+        ],
+        "observed": "0.75"
+      },
+      {
+        "input": [
+          1,
+          3
+        ],
+        "observed": "0.25"
+      },
+      {
+        "input": [
+          0,
+          0
+        ],
+        "observed": "undefined"
+      }
+    ]
+  },
+  {
+    "id": "30.2.3",
+    "script": "30-practice-datasets/02-tabular-classification-datasets/examples/30-2-3.py",
+    "sha256": "f0d230cba05c201ce4c1c6ed86bc351931890ffd6a4cf1309db9b0a8691577f2",
+    "cases": [
+      {
+        "input": [
+          "prior_contacts",
+          "duration"
+        ],
+        "observed": "['prior_contacts']"
+      },
+      {
+        "input": [
+          "channel"
+        ],
+        "observed": "['channel']"
+      },
+      {
+        "input": [
+          "duration"
+        ],
+        "observed": "[]"
+      }
+    ]
+  },
+  {
+    "id": "30.2.4",
+    "script": "30-practice-datasets/02-tabular-classification-datasets/examples/30-2-4.py",
+    "sha256": "db667808f47af5f565374e30ab6f6dcfd9acc3cf7e67f81fc9769bed407da673",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "0.75"
+      },
+      {
+        "input": 2,
+        "observed": "0.5"
+      },
+      {
+        "input": 4,
+        "observed": "1.0"
+      }
+    ]
+  },
+  {
+    "id": "30.2.5",
+    "script": "30-practice-datasets/02-tabular-classification-datasets/examples/30-2-5.py",
+    "sha256": "0734b5110866edd1e473f0c675d8b34701866aae2ea52d2b88a6d309ca049ab7",
+    "cases": [
+      {
+        "input": 1.4,
+        "observed": "14.0 mm"
+      },
+      {
+        "input": 4.7,
+        "observed": "47.0 mm"
+      },
+      {
+        "input": 5.9,
+        "observed": "59.0 mm"
+      }
+    ]
+  },
+  {
+    "id": "30.3",
+    "script": "30-practice-datasets/03-tabular-regression-datasets/examples/30-3.py",
+    "sha256": "73e448c66f07f85058b5a9a6e3d1de66f89cc91b50df471f049aefcb3162c622",
+    "cases": [
+      {
+        "input": [
+          -2,
+          4
+        ],
+        "observed": "3.0"
+      },
+      {
+        "input": [
+          -1,
+          1
+        ],
+        "observed": "1.0"
+      },
+      {
+        "input": [
+          0,
+          0
+        ],
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "30.3.1",
+    "script": "30-practice-datasets/03-tabular-regression-datasets/examples/30-3-1.py",
+    "sha256": "e330ffbd0eb9ab9b8689a3bae048baf9cf5ecbcee54e74980f8d759aad0dd523",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "36 thousands"
+      },
+      {
+        "input": 0,
+        "observed": "30 thousands"
+      },
+      {
+        "input": 7,
+        "observed": "44 thousands"
+      }
+    ]
+  },
+  {
+    "id": "30.3.2",
+    "script": "30-practice-datasets/03-tabular-regression-datasets/examples/30-3-2.py",
+    "sha256": "cd946d4d76f3bd9d718dbc872dbf684a166b9a92f38d06f9050ea6a325ab5506",
+    "cases": [
+      {
+        "input": [
+          190,
+          220
+        ],
+        "observed": "5.0 thousands"
+      },
+      {
+        "input": [
+          200,
+          200
+        ],
+        "observed": "10.0 thousands"
+      },
+      {
+        "input": [
+          180,
+          240
+        ],
+        "observed": "20.0 thousands"
+      }
+    ]
+  },
+  {
+    "id": "30.3.3",
+    "script": "30-practice-datasets/03-tabular-regression-datasets/examples/30-3-3.py",
+    "sha256": "b2f258606a192e8b5e2d033f962b06de43728b61299a86667c65e1b490322c9c",
+    "cases": [
+      {
+        "input": 2.5,
+        "observed": "250000 dollars"
+      },
+      {
+        "input": 1.2,
+        "observed": "120000 dollars"
+      },
+      {
+        "input": 0.75,
+        "observed": "75000 dollars"
+      }
+    ]
+  },
+  {
+    "id": "30.3.4",
+    "script": "30-practice-datasets/03-tabular-regression-datasets/examples/30-3-4.py",
+    "sha256": "788bed23fbaed49636f82a270037a672fc58c382c08936fdac54c00bc77daff0",
+    "cases": [
+      {
+        "input": [
+          6,
+          7
+        ],
+        "observed": "1 rating steps"
+      },
+      {
+        "input": [
+          4,
+          7
+        ],
+        "observed": "3 rating steps"
+      },
+      {
+        "input": [
+          7,
+          7
+        ],
+        "observed": "0 rating steps"
+      }
+    ]
+  },
+  {
+    "id": "30.4",
+    "script": "30-practice-datasets/04-image-datasets/examples/30-4.py",
+    "sha256": "d66ce65f6f2176788bada4742f94ceb9f478de5df2a731bbad75fdc037676a3f",
+    "cases": [
+      {
+        "input": 255,
+        "observed": "1.0"
+      },
+      {
+        "input": 0,
+        "observed": "0.0"
+      },
+      {
+        "input": 128,
+        "observed": "0.502"
+      }
+    ]
+  },
+  {
+    "id": "30.4.1",
+    "script": "30-practice-datasets/04-image-datasets/examples/30-4-1.py",
+    "sha256": "1858a1c0e843ebcc966a17df1cf7ced25939223fbc91bdef276dfa4df013fd81",
+    "cases": [
+      {
+        "input": 28,
+        "observed": "784 features"
+      },
+      {
+        "input": 2,
+        "observed": "4 features"
+      },
+      {
+        "input": 14,
+        "observed": "196 features"
+      }
+    ]
+  },
+  {
+    "id": "30.4.2",
+    "script": "30-practice-datasets/04-image-datasets/examples/30-4-2.py",
+    "sha256": "ceaa1ef4316025f271a333b4cb98cd6faad045db8f3fb5e1afd307f48f940d35",
+    "cases": [
+      {
+        "input": [
+          8,
+          2,
+          0
+        ],
+        "observed": "0.8"
+      },
+      {
+        "input": [
+          4,
+          5,
+          1
+        ],
+        "observed": "0.4"
+      },
+      {
+        "input": [
+          6,
+          0,
+          0
+        ],
+        "observed": "1.0"
+      }
+    ]
+  },
+  {
+    "id": "30.5",
+    "script": "30-practice-datasets/05-unsupervised-learning-datasets/examples/30-5.py",
+    "sha256": "2ccfb1ea5c40f8e7421fafe20047e489f6d43143acb80782b3227cd1baff7de4",
+    "cases": [
+      {
+        "input": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "observed": "[2, 2]"
+      },
+      {
+        "input": [
+          1,
+          1,
+          1
+        ],
+        "observed": "[3]"
+      },
+      {
+        "input": [
+          0,
+          0,
+          1
+        ],
+        "observed": "[1, 2]"
+      }
+    ]
+  },
+  {
+    "id": "30.5.1",
+    "script": "30-practice-datasets/05-unsupervised-learning-datasets/examples/30-5-1.py",
+    "sha256": "18f53312bef057b4f7bf2701bbd2ccbbc7adb15deda30befc89d3cfa2fe05f3a",
+    "cases": [
+      {
+        "input": 100,
+        "observed": "1.414"
+      },
+      {
+        "input": 20,
+        "observed": "1.02"
+      },
+      {
+        "input": 0,
+        "observed": "1.0"
+      }
+    ]
+  },
+  {
+    "id": "30.6",
+    "script": "30-practice-datasets/06-data-cleaning-practice-datasets/examples/30-6.py",
+    "sha256": "887c1b8de42660af4d5f6879ef4ce1cf97dfaef76f7b4f7c9b869f69d481412a",
+    "cases": [
+      {
+        "input": [
+          7,
+          5,
+          1,
+          1
+        ],
+        "observed": "True"
+      },
+      {
+        "input": [
+          7,
+          6,
+          0,
+          0
+        ],
+        "observed": "False"
+      },
+      {
+        "input": [
+          3,
+          2,
+          0,
+          1
+        ],
+        "observed": "True"
+      }
+    ]
+  },
+  {
+    "id": "30.6.1",
+    "script": "30-practice-datasets/06-data-cleaning-practice-datasets/examples/30-6-1.py",
+    "sha256": "a0dc2c45a4ab6e33bae2caab1eb6f03c23b0f734687451082822ae7f6627bd4b",
+    "cases": [
+      {
+        "input": "1,000+",
+        "observed": "1000 True"
+      },
+      {
+        "input": "50+",
+        "observed": "50 True"
+      },
+      {
+        "input": "100",
+        "observed": "100 False"
+      }
+    ]
+  },
+  {
+    "id": "30.7",
+    "script": "30-practice-datasets/07-additional-datasets-by-domain/examples/30-7.py",
+    "sha256": "f743b75c3b78cf2ec6e917a4f02b0ba9585650de2e0fd0d96412fa206b2c9eb9",
+    "cases": [
+      {
+        "input": "speech",
+        "observed": "speaker"
+      },
+      {
+        "input": "forecast",
+        "observed": "time"
+      },
+      {
+        "input": "retrieval",
+        "observed": "query family"
+      }
+    ]
+  }
+]

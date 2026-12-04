@@ -1,0 +1,10 @@
+import numpy as np
+X = np.array([[1., 1.], [1., 2.], [1., 3.]])
+y = np.array([3., 5., 7.])
+beta, _, rank, _ = np.linalg.lstsq(X, y, rcond=None)
+print(np.round(beta, 6).tolist(), rank)
+duplicated = np.column_stack([X, X[:, 1]])
+b, _, rank2, _ = np.linalg.lstsq(duplicated, y, rcond=None)
+print(np.round(b, 6).tolist(), rank2)
+assert np.allclose(b, np.linalg.pinv(duplicated) @ y)
+assert np.allclose(X @ beta, y)

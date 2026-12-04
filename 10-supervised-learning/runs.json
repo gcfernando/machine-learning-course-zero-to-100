@@ -1,0 +1,178 @@
+[
+  {
+    "node": "10.1",
+    "script": "10-supervised-learning/01-baselines/examples/10.1.py",
+    "sha256": "f600e4a9ed7e610c221d527dc0da9169c3754fb1e1e1df0e4094b9186a9c52bb",
+    "output": "development predictions [10.0, 10.0, 10.0, 10.0]\nmean_absolute_error 4.0\nfresh input 3.5 [10.0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.2",
+    "script": "10-supervised-learning/02-linear-models-for-regression/examples/10.2.py",
+    "sha256": "3e4ce4ab1ed60a4c17ee20d4d07a76b07c211fd512c4dea66daac53ac42ca531",
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 3.5 [10.0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.2.1",
+    "script": "10-supervised-learning/02-linear-models-for-regression/examples/10.2.1.py",
+    "sha256": "7880c95a6414d1db434b118cbbad72dc30329453c40ef2a68490838762ee7885",
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 3.5 [10.0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.2.2",
+    "script": "10-supervised-learning/02-linear-models-for-regression/examples/10.2.2.py",
+    "sha256": "9d6c2de57740b00acb02a8e7b4551e65cfba017b59cf40ac0226bb4635f6c429",
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 3.5 [10.0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.2.3",
+    "script": "10-supervised-learning/02-linear-models-for-regression/examples/10.2.3.py",
+    "sha256": "a044ec39bc58affb020badc5914d3639f15d1b282088494bd9f299972c78a05f",
+    "output": "development predictions [4.6667, 8.2222, 11.7778, 15.3333]\nmean_absolute_error 0.4444\nfresh input 3.5 [10.0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.2.4",
+    "script": "10-supervised-learning/02-linear-models-for-regression/examples/10.2.4.py",
+    "sha256": "0349332b47753231ae7bcdd765e05f3a5bc661c805f1f9a2e02edbad0971eb75",
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 3.5 [10.0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.2.5",
+    "script": "10-supervised-learning/02-linear-models-for-regression/examples/10.2.5.py",
+    "sha256": "e4feb790a0c3eec9a9a12a5a1d66bb2df659b1d2daa782c35ea15449ccd1cbbe",
+    "output": "development predictions [4.7783, 7.2559, 11.018, 16.7307]\nmean_absolute_error 0.8088\nfresh input 3.5 [8.9412]\n",
+    "stderr": "C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py:136: UserWarning: Could not find the number of physical cores for the following reason:\n[WinError 2] The system cannot find the file specified\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n  warnings.warn(\n  File \"C:\\Users\\Gehan\\AppData\\Roaming\\Python\\Python312\\site-packages\\joblib\\externals\\loky\\backend\\context.py\", line 257, in _count_physical_cores\n    cpu_info = subprocess.run(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Program Files\\Python312\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+    "status": "passed"
+  },
+  {
+    "node": "10.2.6",
+    "script": "10-supervised-learning/02-linear-models-for-regression/examples/10.2.6.py",
+    "sha256": "6ba0d76e8bd6475b85d1f1650ec4792fc39989e80731d96e181a6b308de7c58d",
+    "output": "development predictions [7.1662, 11.1825, 17.1741, 26.1126]\nmean_absolute_error 0.0\nfresh input 3.5 [13.8797]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.2.7",
+    "script": "10-supervised-learning/02-linear-models-for-regression/examples/10.2.7.py",
+    "sha256": "5ecea7bda74747acf95c6792b5e4e1c2c4776d9d272a6ea4ce5bff5671d302d5",
+    "output": "positive probability and size {'quiet': (0.25, 8), 'busy': (0.75, 6)}\nexpected counts {'quiet': 2.0, 'busy': 4.5}\nbaseline and hurdle MAE 3.3333 3.0833\npredicted zero share and positive-size MAE 0.5 1.3333\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.3",
+    "script": "10-supervised-learning/03-linear-models-for-classification/examples/10.3.py",
+    "sha256": "3a9212a1ae0d8b30588889672c1ad15c894a1084a056fb39abca886a01b14c72",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.3.1",
+    "script": "10-supervised-learning/03-linear-models-for-classification/examples/10.3.1.py",
+    "sha256": "b6b6bb7f6150331bb356ae2b5d4a2c66da0eb41cc161fb032224521216949b76",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.3.2",
+    "script": "10-supervised-learning/03-linear-models-for-classification/examples/10.3.2.py",
+    "sha256": "9e91c5e7fd07cb05a73ebde649569edc5f03213459ed05b984faaaf73d85eb70",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.4",
+    "script": "10-supervised-learning/04-instance-based-learning/examples/10.4.py",
+    "sha256": "18363381806aee46fe15229af0dbabed3f1c213c316750aab323385196f128d1",
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 3.5 [10.0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.4.1",
+    "script": "10-supervised-learning/04-instance-based-learning/examples/10.4.1.py",
+    "sha256": "41bce48542dd142d9f7499d32afc732704695801e1f64b9e375d9adf3e3819aa",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.5",
+    "script": "10-supervised-learning/05-probabilistic-models/examples/10.5.py",
+    "sha256": "27408186bbde43dbc1a7cd82e47cd57876a395a8fce1c3de7044e112fbd9c057",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.5.1",
+    "script": "10-supervised-learning/05-probabilistic-models/examples/10.5.1.py",
+    "sha256": "5b2b0918d5d661c3b0fc2e3047185d0d9db5de7be1a4eb81afa8cfd0bd8564b8",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.5.2",
+    "script": "10-supervised-learning/05-probabilistic-models/examples/10.5.2.py",
+    "sha256": "d006fd93a3e8a6cc39cbcc63ac439c825ef1e7e7488955c8046c314d91059757",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.6",
+    "script": "10-supervised-learning/06-support-vector-machines-svm/examples/10.6.py",
+    "sha256": "a5025b96bf00d52913ab4d9293ae10cd9e1499777ddc52118332908a2cf5f0b0",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.7",
+    "script": "10-supervised-learning/07-decision-trees/examples/10.7.py",
+    "sha256": "fc531c52033241c7c7433de42a6a1b02292ff11b4f8b0bd28b47ab3fe70dfda2",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.8",
+    "script": "10-supervised-learning/08-multi-class-and-multi-label-strategies/examples/10.8.py",
+    "sha256": "5cd2ec7d58a761b83d50060eb3fa0c0812f089958112e90cc1741bbe6f58d556",
+    "output": "development predictions [0, 0, 1, 1]\naccuracy_score 1.0\nfresh input 3.5 [0]\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.8.1",
+    "script": "10-supervised-learning/08-multi-class-and-multi-label-strategies/examples/10.8.1.py",
+    "sha256": "166d66ce4ecdb967c190b9e790a1fa752e3dc8906729cb79a6710b4739a3189f",
+    "output": "rating distances [1, 4]\nmultilabel shape (2, 3)\nmultioutput shape (2, 2)\nsequence shape (1, 3)\n",
+    "stderr": "",
+    "status": "passed"
+  },
+  {
+    "node": "10.9",
+    "script": "10-supervised-learning/09-algorithm-selection-guide/examples/10.9.py",
+    "sha256": "e604b9f6ead165b91862b40bc058c363a0901f5c91a5fb985cf4f5da0c6f7f0f",
+    "output": "development predictions [4.0, 8.0, 12.0, 16.0]\nmean_absolute_error 0.0\nfresh input 3.5 [8.0]\n",
+    "stderr": "",
+    "status": "passed"
+  }
+]

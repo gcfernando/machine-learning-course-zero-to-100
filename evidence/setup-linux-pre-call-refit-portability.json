@@ -1,0 +1,271 @@
+{
+  "approved_bytes_preserved": true,
+  "approved_sha256": "eada3a499be91ec06fdf390cb7f5a9d42dd41ff26e3a1b6c3141844eb31d172f",
+  "byte_identical": false,
+  "candidate_sha256": "bf5fa1427b0fe5955ac2b0add296e1c63241ade0a83fe9f5460c4919f9f7b624",
+  "environment": {
+    "numpy": "2.2.3",
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "sklearn": "1.6.1"
+  },
+  "grid": [
+    {
+      "approved_probability": 0.29489906679966865,
+      "candidate_probability": 0.29489906679966865,
+      "channel": "phone",
+      "contact": true,
+      "prior_contacts": null,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.29491658858375774,
+      "candidate_probability": 0.2949165885837577,
+      "channel": "email",
+      "contact": true,
+      "prior_contacts": null,
+      "probability_difference": -5.551115123125783e-17
+    },
+    {
+      "approved_probability": 0.2948506288508253,
+      "candidate_probability": 0.2948506288508253,
+      "channel": "unknown",
+      "contact": true,
+      "prior_contacts": null,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.3483959382668736,
+      "candidate_probability": 0.34839593826687354,
+      "channel": "phone",
+      "contact": true,
+      "prior_contacts": 0,
+      "probability_difference": -5.551115123125783e-17
+    },
+    {
+      "approved_probability": 0.34841506798386157,
+      "candidate_probability": 0.3484150679838615,
+      "channel": "email",
+      "contact": true,
+      "prior_contacts": 0,
+      "probability_difference": -5.551115123125783e-17
+    },
+    {
+      "approved_probability": 0.3483430543839976,
+      "candidate_probability": 0.3483430543839976,
+      "channel": "unknown",
+      "contact": true,
+      "prior_contacts": 0,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.3300480776032151,
+      "candidate_probability": 0.3300480776032151,
+      "channel": "phone",
+      "contact": true,
+      "prior_contacts": 1,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.3300667101918393,
+      "candidate_probability": 0.3300667101918393,
+      "channel": "email",
+      "contact": true,
+      "prior_contacts": 1,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.3299965683257886,
+      "candidate_probability": 0.3299965683257886,
+      "channel": "unknown",
+      "contact": true,
+      "prior_contacts": 1,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.29489906679966865,
+      "candidate_probability": 0.29489906679966865,
+      "channel": "phone",
+      "contact": true,
+      "prior_contacts": 3,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.29491658858375774,
+      "candidate_probability": 0.2949165885837577,
+      "channel": "email",
+      "contact": true,
+      "prior_contacts": 3,
+      "probability_difference": -5.551115123125783e-17
+    },
+    {
+      "approved_probability": 0.2948506288508253,
+      "candidate_probability": 0.2948506288508253,
+      "channel": "unknown",
+      "contact": true,
+      "prior_contacts": 3,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.24650908832775703,
+      "candidate_probability": 0.24650908832775703,
+      "channel": "phone",
+      "contact": true,
+      "prior_contacts": 6,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.24652474020242285,
+      "candidate_probability": 0.24652474020242285,
+      "channel": "email",
+      "contact": true,
+      "prior_contacts": 6,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.2464658202984808,
+      "candidate_probability": 0.2464658202984808,
+      "channel": "unknown",
+      "contact": true,
+      "prior_contacts": 6,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.2037647760675965,
+      "candidate_probability": 0.20376477606759652,
+      "channel": "phone",
+      "contact": true,
+      "prior_contacts": 9,
+      "probability_difference": 2.7755575615628914e-17
+    },
+    {
+      "approved_probability": 0.20377844792340946,
+      "candidate_probability": 0.20377844792340946,
+      "channel": "email",
+      "contact": true,
+      "prior_contacts": 9,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.20372698211323828,
+      "candidate_probability": 0.20372698211323828,
+      "channel": "unknown",
+      "contact": true,
+      "prior_contacts": 9,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.09419137587901785,
+      "candidate_probability": 0.09419137587901785,
+      "channel": "phone",
+      "contact": false,
+      "prior_contacts": 20,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.09419856554267682,
+      "candidate_probability": 0.09419856554267682,
+      "channel": "email",
+      "contact": false,
+      "prior_contacts": 20,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.09417150173906799,
+      "candidate_probability": 0.09417150173906806,
+      "channel": "unknown",
+      "contact": false,
+      "prior_contacts": 20,
+      "probability_difference": 6.938893903907228e-17
+    },
+    {
+      "approved_probability": 0.08743453200422066,
+      "candidate_probability": 0.08743453200422066,
+      "channel": "phone",
+      "contact": false,
+      "prior_contacts": 21,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.08744125570301552,
+      "candidate_probability": 0.08744125570301552,
+      "channel": "email",
+      "contact": false,
+      "prior_contacts": 21,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.08741594595475255,
+      "candidate_probability": 0.08741594595475263,
+      "channel": "unknown",
+      "contact": false,
+      "prior_contacts": 21,
+      "probability_difference": 8.326672684688674e-17
+    },
+    {
+      "approved_probability": 0.04384747222368339,
+      "candidate_probability": 0.043847472223683424,
+      "channel": "phone",
+      "contact": false,
+      "prior_contacts": 30,
+      "probability_difference": 3.469446951953614e-17
+    },
+    {
+      "approved_probability": 0.043851005149868214,
+      "candidate_probability": 0.043851005149868214,
+      "channel": "email",
+      "contact": false,
+      "prior_contacts": 30,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.04383770643330695,
+      "candidate_probability": 0.04383770643330695,
+      "channel": "unknown",
+      "contact": false,
+      "prior_contacts": 30,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.0,
+      "candidate_probability": 0.0,
+      "channel": "phone",
+      "contact": false,
+      "prior_contacts": 1000000,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.0,
+      "candidate_probability": 0.0,
+      "channel": "email",
+      "contact": false,
+      "prior_contacts": 1000000,
+      "probability_difference": 0.0
+    },
+    {
+      "approved_probability": 0.0,
+      "candidate_probability": 0.0,
+      "channel": "unknown",
+      "contact": false,
+      "prior_contacts": 1000000,
+      "probability_difference": 0.0
+    }
+  ],
+  "maximum_parameter_absolute_difference": 2.962040335230398e-16,
+  "maximum_probability_absolute_difference": 8.326672684688674e-17,
+  "parameter_absolute_tolerance": 1e-12,
+  "parameter_differences": {
+    "calibration_coefficient": 1.1102230246251565e-16,
+    "calibration_intercept": 0.0,
+    "coefficients[0]": 0.0,
+    "coefficients[1]": 2.962040335230398e-16,
+    "coefficients[2]": 3.9898639947466563e-17,
+    "intercept": -2.220446049250313e-16,
+    "mean": 0.0,
+    "median": 0.0,
+    "scale": 0.0
+  },
+  "policy_rule": "exact same decisions on predeclared 30-case grid; exact threshold and category order",
+  "probability_absolute_tolerance": 1e-12,
+  "status": "passed"
+}

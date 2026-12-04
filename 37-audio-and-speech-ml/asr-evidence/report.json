@@ -1,0 +1,227 @@
+{
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "versions": {
+      "pocketsphinx": "5.0.4",
+      "numpy": "2.2.3",
+      "scipy": "1.15.1"
+    }
+  },
+  "source": {
+    "repository": "https://github.com/cmusphinx/pocketsphinx",
+    "commit": "f20ff1b7a5db64c5e892a798479e20df86e79a35",
+    "audio_path": "test/data/goforward.raw",
+    "format": "signed16-bit little-endian mono PCM,16000Hz",
+    "reference": "go forward ten meters",
+    "license": "repository BSD-style;retained exact notice in POCKETSPHINX-LICENSE.txt",
+    "audio_sha256": "f15c60ec54059d8b66e410d0064945a0b0a04ea56e1ddca1958e493c0cf70e71",
+    "reference_evidence": "https://github.com/cmusphinx/pocketsphinx/blob/f20ff1b7a5db64c5e892a798479e20df86e79a35/cython/test/jsgf_test.py"
+  },
+  "samples": 44580,
+  "sample_rate": 16000,
+  "duration_seconds": 2.78625,
+  "reference_origin": "upstream test fixture transcript;not provided as a constrained grammar to decoder",
+  "recognition": "PocketSphinx default bundled US English acoustic andlanguage models",
+  "normalization": "lowercase;non-ASCII-letter/digit punctuation replaced by spaces;whitespace split",
+  "alignment_ties": "diagonal substitution/match before deletion before insertion",
+  "seed": 3701,
+  "runs": {
+    "original": {
+      "transcript": "go forward ten meters",
+      "decode_seconds": 0.6509535999994114,
+      "reference_words": [
+        "go",
+        "forward",
+        "ten",
+        "meters"
+      ],
+      "hypothesis_words": [
+        "go",
+        "forward",
+        "ten",
+        "meters"
+      ],
+      "edits": {
+        "substitution": 0,
+        "deletion": 0,
+        "insertion": 0
+      },
+      "reference_count": 4,
+      "wer": 0.0,
+      "alignment": [
+        {
+          "operation": "match",
+          "reference": "go",
+          "hypothesis": "go"
+        },
+        {
+          "operation": "match",
+          "reference": "forward",
+          "hypothesis": "forward"
+        },
+        {
+          "operation": "match",
+          "reference": "ten",
+          "hypothesis": "ten"
+        },
+        {
+          "operation": "match",
+          "reference": "meters",
+          "hypothesis": "meters"
+        }
+      ]
+    },
+    "half_gain": {
+      "transcript": "go forward ten meters",
+      "decode_seconds": 0.6832790999997087,
+      "reference_words": [
+        "go",
+        "forward",
+        "ten",
+        "meters"
+      ],
+      "hypothesis_words": [
+        "go",
+        "forward",
+        "ten",
+        "meters"
+      ],
+      "edits": {
+        "substitution": 0,
+        "deletion": 0,
+        "insertion": 0
+      },
+      "reference_count": 4,
+      "wer": 0.0,
+      "alignment": [
+        {
+          "operation": "match",
+          "reference": "go",
+          "hypothesis": "go"
+        },
+        {
+          "operation": "match",
+          "reference": "forward",
+          "hypothesis": "forward"
+        },
+        {
+          "operation": "match",
+          "reference": "ten",
+          "hypothesis": "ten"
+        },
+        {
+          "operation": "match",
+          "reference": "meters",
+          "hypothesis": "meters"
+        }
+      ]
+    },
+    "noise_std300": {
+      "transcript": "go forward ten years",
+      "decode_seconds": 1.6690256000001682,
+      "reference_words": [
+        "go",
+        "forward",
+        "ten",
+        "meters"
+      ],
+      "hypothesis_words": [
+        "go",
+        "forward",
+        "ten",
+        "years"
+      ],
+      "edits": {
+        "substitution": 1,
+        "deletion": 0,
+        "insertion": 0
+      },
+      "reference_count": 4,
+      "wer": 0.25,
+      "alignment": [
+        {
+          "operation": "match",
+          "reference": "go",
+          "hypothesis": "go"
+        },
+        {
+          "operation": "match",
+          "reference": "forward",
+          "hypothesis": "forward"
+        },
+        {
+          "operation": "match",
+          "reference": "ten",
+          "hypothesis": "ten"
+        },
+        {
+          "operation": "substitution",
+          "reference": "meters",
+          "hypothesis": "years"
+        }
+      ]
+    },
+    "resampled_8k_back16k": {
+      "transcript": "go forward and majors",
+      "decode_seconds": 1.7305348999998387,
+      "reference_words": [
+        "go",
+        "forward",
+        "ten",
+        "meters"
+      ],
+      "hypothesis_words": [
+        "go",
+        "forward",
+        "and",
+        "majors"
+      ],
+      "edits": {
+        "substitution": 2,
+        "deletion": 0,
+        "insertion": 0
+      },
+      "reference_count": 4,
+      "wer": 0.5,
+      "alignment": [
+        {
+          "operation": "match",
+          "reference": "go",
+          "hypothesis": "go"
+        },
+        {
+          "operation": "match",
+          "reference": "forward",
+          "hypothesis": "forward"
+        },
+        {
+          "operation": "substitution",
+          "reference": "ten",
+          "hypothesis": "and"
+        },
+        {
+          "operation": "substitution",
+          "reference": "meters",
+          "hypothesis": "majors"
+        }
+      ]
+    }
+  },
+  "empty_reference_rejected": true,
+  "invalid_pcm_rejected": true,
+  "model_file_sha256": {
+    "CMakeLists.txt": "8248deb5d839ee9eb52e96fbe2b6d501efbb100b7f1dc6ee101ba689568171fe",
+    "en-us/cmudict-en-us.dict": "b5ef92f6b9584f30fb8552acce799e5ff432d0b19bd81488a9a6b20a6bd2d644",
+    "en-us/en-us/feat.params": "d3d506732e1ae0bf1a9cd0ff6e74103aff3fbe5c4f00f7f20655000a8ed560da",
+    "en-us/en-us/mdef": "2360f9a86889c1cfee8bd618a0269387911e5fb2920a594f506b18b8c79683b0",
+    "en-us/en-us/means": "832019e32cac12eb318964f96f469034acb12d0348eeddc3831831a100cb4dd4",
+    "en-us/en-us/noisedict": "1b223ef144429cb6f174bc75b06d11df651de6621d8add1655458d89f0913cff",
+    "en-us/en-us/README": "dc05e4e8e270fc059f9775535a8c59dfcc036fa4d3f8043e7387efe10036698c",
+    "en-us/en-us/sendump": "8c9564c0d5bef69ca9d9bf1014abe162f071644cf02cf1fa8a483c3dc165a7a8",
+    "en-us/en-us/transition_matrices": "c1f7f28ea43177be734be1f88bd7f1b9a853d0e660f8599c67c6eaeca8bb539a",
+    "en-us/en-us/variances": "b00d696f85e96834fc10f8e5f06428d8c4db6bffdbe5845b6f69bf6efbc48fa5",
+    "en-us/en-us-phone.lm.bin": "c57e0fa4191b096b1279cfe3a77927f52568fdecfc6624ddb5cec9527c763a54",
+    "en-us/en-us.lm.bin": "db21d0642286677699e6dbc859d2e5395570222361999387ce60f6e1d01995d6"
+  },
+  "source_sha256": "f2a41252cdc7f20c9299da6bfc42b81f7818498d98b462963a453bb0c542a6a2"
+}

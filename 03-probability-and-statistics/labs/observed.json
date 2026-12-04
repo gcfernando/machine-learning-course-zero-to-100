@@ -1,0 +1,87 @@
+{
+  "distribution_guide": {
+    "means": {
+      "one success indicator": 0.25,
+      "successes in ten independent tries": 2.5,
+      "events per hour": 3.0,
+      "tries until first success": 4.0,
+      "position in a four-metre interval": 2.0,
+      "symmetric measurement error": 0.0,
+      "waiting time at rate two per hour": 0.5,
+      "wait for three events at rate two per hour": 1.5,
+      "unknown success probability": 0.4,
+      "standardized mean under estimated variance": 0.0,
+      "sum of four squared independent standard normal variables": 4.0
+    },
+    "category_probabilities": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "expected_category_counts": [
+      2.0,
+      3.0,
+      5.0
+    ],
+    "multivariate_normal_covariance": [
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "transform": {
+    "cdf_y_at_one": 0.5,
+    "pdf_y_at_one": 0.25,
+    "x_cov_y": 1.3333333333333333
+  },
+  "descriptive": {
+    "quartiles": [
+      2.0,
+      3.0,
+      4.0
+    ],
+    "sd": 5.0990195135927845,
+    "skewness": 1.3577270894181972,
+    "excess_kurtosis": 0.06331360946745601,
+    "pearson": 0.7657048647896111,
+    "spearman": 0.9999999999999999,
+    "kendall": 0.9999999999999999
+  },
+  "tests": {
+    "welch_t": 0.12883578978982033,
+    "two_sample_rank": 0.140016503197169,
+    "distribution_equality": 0.82,
+    "three_group_anova": 0.04519685075902292,
+    "categorical_independence": 0.0025688315270227164,
+    "bonferroni_cutoff": 0.016666666666666666,
+    "bh_adjusted": [
+      0.024,
+      0.037500000000000006,
+      0.4
+    ]
+  },
+  "resampling": {
+    "bootstrap_sd_cluster": 2.21266445716471,
+    "bootstrap_sd_row": 1.4663219291819922,
+    "paired_percentile_interval": [
+      1.25,
+      2.75
+    ],
+    "exact_two_sided_p": 0.125
+  },
+  "design": {
+    "required_independent_units_per_arm": 63,
+    "minimum_effect_minutes": 2,
+    "sd_minutes": 4
+  },
+  "causal": {
+    "crude_difference": -0.17666666666666667,
+    "standardized_difference": -0.04999999999999999,
+    "ipw_difference": -0.04999999999999999
+  }
+}

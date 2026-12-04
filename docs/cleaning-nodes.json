@@ -1,0 +1,310 @@
+[
+  {
+    "id": "40.1",
+    "role": "topic",
+    "parent": "40",
+    "path": "40-clean-your-first-dataset/01-read-the-raw-order-files/README.md",
+    "anchor": "read-the-raw-order-files",
+    "objective": "Read the raw order files",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 1,
+    "pair": {
+      "image": "40-clean-your-first-dataset/01-read-the-raw-order-files/figures/40.1.png",
+      "example_id": "clean-40.1",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.1",
+      "anchor": "quiz-40.1",
+      "solution_path": "40-clean-your-first-dataset/01-read-the-raw-order-files/solutions/40.1.md",
+      "retry_path": "40-clean-your-first-dataset/01-read-the-raw-order-files/practice/40.1.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.1.1",
+    "role": "section",
+    "parent": "40.1",
+    "path": "40-clean-your-first-dataset/01-read-the-raw-order-files/01-see-what-each-row-represents.md",
+    "anchor": "see-what-each-row-represents",
+    "objective": "See what each row represents",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 2,
+    "pair": {
+      "image": "40-clean-your-first-dataset/01-read-the-raw-order-files/figures/40.1.1.png",
+      "example_id": "clean-40.1.1",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.1.1",
+      "anchor": "quiz-40.1.1",
+      "solution_path": "40-clean-your-first-dataset/01-read-the-raw-order-files/solutions/40.1.1.md",
+      "retry_path": "40-clean-your-first-dataset/01-read-the-raw-order-files/practice/40.1.1.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.2",
+    "role": "topic",
+    "parent": "40",
+    "path": "40-clean-your-first-dataset/02-clean-the-training-file/README.md",
+    "anchor": "clean-the-training-file",
+    "objective": "Clean the training file",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 3,
+    "pair": {
+      "image": "40-clean-your-first-dataset/02-clean-the-training-file/figures/40.2.png",
+      "example_id": "clean-40.2",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.2",
+      "anchor": "quiz-40.2",
+      "solution_path": "40-clean-your-first-dataset/02-clean-the-training-file/solutions/40.2.md",
+      "retry_path": "40-clean-your-first-dataset/02-clean-the-training-file/practice/40.2.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.2.1",
+    "role": "section",
+    "parent": "40.2",
+    "path": "40-clean-your-first-dataset/02-clean-the-training-file/01-agree-on-rules-for-text-counts-and-duplicates.md",
+    "anchor": "agree-on-rules-for-text-counts-and-duplicates",
+    "objective": "Agree on rules for text counts and duplicates",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 4,
+    "pair": {
+      "image": "40-clean-your-first-dataset/02-clean-the-training-file/figures/40.2.1.png",
+      "example_id": "clean-40.2.1",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.2.1",
+      "anchor": "quiz-40.2.1",
+      "solution_path": "40-clean-your-first-dataset/02-clean-the-training-file/solutions/40.2.1.md",
+      "retry_path": "40-clean-your-first-dataset/02-clean-the-training-file/practice/40.2.1.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.2.2",
+    "role": "section",
+    "parent": "40.2",
+    "path": "40-clean-your-first-dataset/02-clean-the-training-file/02-learn-a-replacement-for-a-blank-count.md",
+    "anchor": "learn-a-replacement-for-a-blank-count",
+    "objective": "Learn a replacement for a blank count",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 5,
+    "pair": {
+      "image": "40-clean-your-first-dataset/02-clean-the-training-file/figures/40.2.2.png",
+      "example_id": "clean-40.2.2",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.2.2",
+      "anchor": "quiz-40.2.2",
+      "solution_path": "40-clean-your-first-dataset/02-clean-the-training-file/solutions/40.2.2.md",
+      "retry_path": "40-clean-your-first-dataset/02-clean-the-training-file/practice/40.2.2.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.3",
+    "role": "topic",
+    "parent": "40",
+    "path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/README.md",
+    "anchor": "use-the-same-rules-on-later-orders",
+    "objective": "Use the same rules on later orders",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 6,
+    "pair": {
+      "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.png",
+      "example_id": "clean-40.3",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.3",
+      "anchor": "quiz-40.3",
+      "solution_path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/solutions/40.3.md",
+      "retry_path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/practice/40.3.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.3.1",
+    "role": "section",
+    "parent": "40.3",
+    "path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md",
+    "anchor": "apply-the-saved-contract-without-fitting-again",
+    "objective": "Apply the saved contract without fitting again",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 7,
+    "pair": {
+      "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.1.png",
+      "example_id": "clean-40.3.1",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.3.1",
+      "anchor": "quiz-40.3.1",
+      "solution_path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/solutions/40.3.1.md",
+      "retry_path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/practice/40.3.1.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.3.2",
+    "role": "section",
+    "parent": "40.3",
+    "path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/02-run-and-check-one-complete-cleaning-job.md",
+    "anchor": "run-and-check-one-complete-cleaning-job",
+    "objective": "Run and check one complete cleaning job",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 8,
+    "pair": {
+      "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.2.png",
+      "example_id": "clean-40.3.2",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.3.2",
+      "anchor": "quiz-40.3.2",
+      "solution_path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/solutions/40.3.2.md",
+      "retry_path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/practice/40.3.2.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.3.3",
+    "role": "section",
+    "parent": "40.3",
+    "path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/03-check-what-an-importer-changes.md",
+    "anchor": "check-what-an-importer-changes",
+    "objective": "Check what an importer changes",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 9,
+    "pair": {
+      "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.3.png",
+      "example_id": "clean-40.3.3",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.3.3",
+      "anchor": "quiz-40.3.3",
+      "solution_path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/solutions/40.3.3.md",
+      "retry_path": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/practice/40.3.3.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.4",
+    "role": "topic",
+    "parent": "40",
+    "path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/README.md",
+    "anchor": "try-one-without-copying-the-walkthrough",
+    "objective": "Try one without copying the walkthrough",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 10,
+    "pair": {
+      "image": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.png",
+      "example_id": "clean-40.4",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.4",
+      "anchor": "quiz-40.4",
+      "solution_path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/solutions/40.4.md",
+      "retry_path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/practice/40.4.md",
+      "verification_status": "pending"
+    }
+  },
+  {
+    "id": "40.4.1",
+    "role": "section",
+    "parent": "40.4",
+    "path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/01-clean-new-stock-records.md",
+    "anchor": "clean-new-stock-records",
+    "objective": "Clean new stock records",
+    "prerequisites": [
+      "32.3.1"
+    ],
+    "status": "core",
+    "estimated_minutes": 10,
+    "path_order": 11,
+    "pair": {
+      "image": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.1.png",
+      "example_id": "clean-40.4.1",
+      "fixture_id": "cleaning-orders-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-40.4.1",
+      "anchor": "quiz-40.4.1",
+      "solution_path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/solutions/40.4.1.md",
+      "retry_path": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/practice/40.4.1.md",
+      "verification_status": "pending"
+    }
+  }
+]

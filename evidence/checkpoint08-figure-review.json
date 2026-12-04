@@ -1,0 +1,136 @@
+{
+  "status": "passed",
+  "role": "Graphics and graphs agent",
+  "command": "python tools/check_published_figures.py --replay-scientific",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "publication_sha256": "cbdae0091102d2901491b167859fd0f790da724f489f055d8ed7127996c5e367",
+  "automated": {
+    "figures": 562,
+    "uniform_dimensions": [
+      2240,
+      1800
+    ],
+    "source_pixel_comparisons": 560,
+    "reflowed_scientific_figures": 2,
+    "scientific_replay": true,
+    "empty_outer_margin_pixels": 40,
+    "content_side_margin_pixels": 88,
+    "clipped_source_images": 0
+  },
+  "visually_inspected_current_images": [
+    {
+      "id": "0.1",
+      "display": "assets/figures/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/figures/example.png",
+      "display_sha256": "dcf51a7e77fa5c4fcf79c47e836cff2495e744607fb541e2a7186411237982f3",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "6.3",
+      "display": "assets/figures/06-exploratory-data-analysis-eda/03-univariate-analysis/figures/6.3.png",
+      "display_sha256": "4ddbb188a5368a7cca769897eee281b27efdb048e1dd34cb9a915e9ce4d71d65",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "6.1.1",
+      "display": "assets/figures/06-exploratory-data-analysis-eda/01-goals-of-eda/figures/6.1.1.png",
+      "display_sha256": "ba26a667a5ccfea2f6981efcebc2c8dc3e7e041d4ecb8902f3dc83eb7a236324",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "6.5",
+      "display": "assets/figures/06-exploratory-data-analysis-eda/05-specialized-eda/figures/6.5.png",
+      "display_sha256": "82aba8dfe02cc5ea18c70d63bf0584b1c92243758f1decc1e60fa5a82aec420e",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "1.2.5",
+      "display": "assets/figures/01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1.2.5.png",
+      "display_sha256": "e42f708a2186c67e75ead3c0596a7fcce37e33667e321e772e8925a21c004188",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "2.1.2",
+      "display": "assets/figures/02-mathematical-foundations/01-linear-algebra/figures/2.1.2.png",
+      "display_sha256": "bd80b9b61022badc0b07362ba2caf4dae6477b2544729f9f90afc476ad8b21e1",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "3.2",
+      "display": "assets/figures/03-probability-and-statistics/02-descriptive-statistics/figures/3-2.png",
+      "display_sha256": "f690df27696068872a83dc4752ffee56889535cfc1a193e73a6bdfcb42914b2b",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "7.4.1.3",
+      "display": "assets/figures/07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.3.png",
+      "display_sha256": "d1bf90815bef64e90aa2202f7ff7cd31d4d5766e0fd617eef7e86001b011fec0",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "7.5.2",
+      "display": "assets/figures/07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-2.png",
+      "display_sha256": "d8ea0e169210032846263f7800ddbc74d3f2116b1835e2491e3149e53f8c43c6",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "20.6",
+      "display": "assets/figures/20-natural-language-processing-nlp/06-evaluation/figures/20-6.png",
+      "display_sha256": "68e45d3d0b84861984ee48934875c9c6bcbb3f060ca0111b76a7e9b05607a1f2",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "32.4.1",
+      "display": "assets/figures/32-getting-started-from-zero/04-entry-diagnostic/boxes.png",
+      "display_sha256": "f58238bd4eb12fb1bfcea8d1dc372db926ee67f14fb648500257bd53faf852bb",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "33.1.st01",
+      "display": "assets/figures/33-math-bridge/01-arithmetic/change.png",
+      "display_sha256": "330095cafb62815c68ab1f686774bc65090f2adf34bc8d5af0f3db343475ced5",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "33.2.1",
+      "display": "assets/figures/33-math-bridge/02-algebra-functions-and-graphs/packing-rule.png",
+      "display_sha256": "07562f099916ef2a6e4a292b43b03595e93a1c592b56b8239248cb1608bcfc49",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "33.3.1",
+      "display": "assets/figures/33-math-bridge/03-notation-and-language/expand.png",
+      "display_sha256": "1a24c2265e2e51c7c47825c032c95b7146635cae5c5428ea5923111c42f163d4",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "40.1.1",
+      "display": "assets/figures/40-clean-your-first-dataset/01-read-the-raw-order-files/figures/40.1.1.png",
+      "display_sha256": "e47612780a0d56002f86a9035ebc8cda919c429bb385962ad18ed863fa37c7b9",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    },
+    {
+      "id": "40.3",
+      "display": "assets/figures/40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.png",
+      "display_sha256": "b2eca434d9b2fb2e37040c252266de737e8310dc117e024a8adef13c5d47ab81",
+      "status": "passed",
+      "judgment": "Inspected the current padded reader PNG at a legible preview size. Header, content extent, labels and margins fit their frame. Source values remain legible and color/shape distinctions are retained."
+    }
+  ],
+  "limits": "All562 assets have complete byte/dimension/padding checks.560 have exact proportional-resampling pixel comparisons with the original source. Both reflowed scientific charts have executed original-code state and stdout checks. Direct current visual inspection covers16 varied examples; broader prior source-figure reviews remain in checkpoint07 evidence."
+}

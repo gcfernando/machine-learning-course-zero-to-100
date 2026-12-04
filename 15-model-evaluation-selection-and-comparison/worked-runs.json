@@ -1,0 +1,485 @@
+[
+  {
+    "id": "15.1",
+    "script": "15-model-evaluation-selection-and-comparison/01-classification-metrics/examples/15-1.py",
+    "sha256": "0afbcb6e5e68a2012e4e14da05fbe5bd538fb0bdb41844149a91f243c3e09ed4",
+    "cases": [
+      {
+        "input": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "observed": "0.25"
+      },
+      {
+        "input": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "observed": "0.5"
+      },
+      {
+        "input": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "15.1.1",
+    "script": "15-model-evaluation-selection-and-comparison/01-classification-metrics/examples/15-1-1.py",
+    "sha256": "408d11300cc8421e38ff436ea362de398eebc66540d4c6d36d9158f06c83a437",
+    "cases": [
+      {
+        "input": [
+          3,
+          1,
+          2
+        ],
+        "observed": "0.75 0.6"
+      },
+      {
+        "input": [
+          2,
+          2,
+          0
+        ],
+        "observed": "0.5 1.0"
+      },
+      {
+        "input": [
+          0,
+          0,
+          3
+        ],
+        "observed": "None 0.0"
+      }
+    ]
+  },
+  {
+    "id": "15.1.2",
+    "script": "15-model-evaluation-selection-and-comparison/01-classification-metrics/examples/15-1-2.py",
+    "sha256": "9613543aa02664f6643b44b24c629914e4c5bfb00db6b9230f926a02b7632c29",
+    "cases": [
+      {
+        "input": 2,
+        "observed": "0.5"
+      },
+      {
+        "input": 1,
+        "observed": "1.0"
+      },
+      {
+        "input": 4,
+        "observed": "0.25"
+      }
+    ]
+  },
+  {
+    "id": "15.1.3",
+    "script": "15-model-evaluation-selection-and-comparison/01-classification-metrics/examples/15-1-3.py",
+    "sha256": "90d3237a38325c83ea4669d54789aa83e4a4cfc91af80b6c57cb65d38765572b",
+    "cases": [
+      {
+        "input": 1,
+        "observed": "0.25 0.0"
+      },
+      {
+        "input": 2,
+        "observed": "0.5 0.25"
+      },
+      {
+        "input": 0,
+        "observed": "0.0 -0.25"
+      }
+    ]
+  },
+  {
+    "id": "15.1.4",
+    "script": "15-model-evaluation-selection-and-comparison/01-classification-metrics/examples/15-1-4.py",
+    "sha256": "fbb3b9277251bd4792da065b29c9ae1a16ce62c4cef2c2adf4da36c2673d9f06",
+    "cases": [
+      {
+        "input": 0.5,
+        "observed": "[1, 2]"
+      },
+      {
+        "input": 0.51,
+        "observed": "[2]"
+      },
+      {
+        "input": 0.2,
+        "observed": "[0, 1, 2]"
+      }
+    ]
+  },
+  {
+    "id": "15.1.5",
+    "script": "15-model-evaluation-selection-and-comparison/01-classification-metrics/examples/15-1-5.py",
+    "sha256": "cf83fc2b772ac1d2d2b549b686e9ba4cb22c9fb5c1c4c8bf688468cf860b2c5e",
+    "cases": [
+      {
+        "input": 0.25,
+        "observed": "alert"
+      },
+      {
+        "input": 0.1,
+        "observed": "silent"
+      },
+      {
+        "input": 0.5,
+        "observed": "alert"
+      }
+    ]
+  },
+  {
+    "id": "15.1.6",
+    "script": "15-model-evaluation-selection-and-comparison/01-classification-metrics/examples/15-1-6.py",
+    "sha256": "641a15fadcac3f6164e2fd62d3b31dcc61c8bdd8cd38fbdacc50a14392ef6707",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "11 1 0.182"
+      },
+      {
+        "input": 2,
+        "observed": "10 2 0.2"
+      },
+      {
+        "input": 4,
+        "observed": "12 0 0.167"
+      }
+    ]
+  },
+  {
+    "id": "15.2",
+    "script": "15-model-evaluation-selection-and-comparison/02-regression-metrics/examples/15-2.py",
+    "sha256": "1694bd5e1c938dad9bc0d2d24335018f9a5fe79a06536de18887c6440ebbab73",
+    "cases": [
+      {
+        "input": [
+          -2,
+          2,
+          5
+        ],
+        "observed": "3.0"
+      },
+      {
+        "input": [
+          -3,
+          0,
+          3
+        ],
+        "observed": "2.0"
+      },
+      {
+        "input": [
+          0,
+          0,
+          0
+        ],
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "15.2.1",
+    "script": "15-model-evaluation-selection-and-comparison/02-regression-metrics/examples/15-2-1.py",
+    "sha256": "54bbc40d90a9a2995802dc7e43ca7b17780f26b5a2280f0ad6f0ae4783fb1f1d",
+    "cases": [
+      {
+        "input": [
+          3,
+          3,
+          3
+        ],
+        "observed": "0.0"
+      },
+      {
+        "input": [
+          2,
+          3,
+          3
+        ],
+        "observed": "0.333"
+      },
+      {
+        "input": [
+          4,
+          4,
+          4
+        ],
+        "observed": "1.0"
+      }
+    ]
+  },
+  {
+    "id": "15.3",
+    "script": "15-model-evaluation-selection-and-comparison/03-metrics-for-other-tasks/examples/15-3.py",
+    "sha256": "2a313efb9ffb680b24534801a8f6f18be51dc4f0ef4b2e74b95050e7b4065aef",
+    "cases": [
+      {
+        "input": "ABC",
+        "observed": "0.667"
+      },
+      {
+        "input": "ACD",
+        "observed": "1.0"
+      },
+      {
+        "input": "BEF",
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "15.3.1",
+    "script": "15-model-evaluation-selection-and-comparison/03-metrics-for-other-tasks/examples/15-3-1.py",
+    "sha256": "aa2346f6339dcf1ba61f6cbc4ed82419199bf4c78830aeded53da09700e0053f",
+    "cases": [
+      {
+        "input": [
+          4,
+          1
+        ],
+        "observed": "2.5"
+      },
+      {
+        "input": [
+          5,
+          4
+        ],
+        "observed": "0.5"
+      },
+      {
+        "input": [
+          1,
+          1
+        ],
+        "observed": "4.0"
+      }
+    ]
+  },
+  {
+    "id": "15.4",
+    "script": "15-model-evaluation-selection-and-comparison/04-visualization-for-model-evaluation/examples/15-4.py",
+    "sha256": "a973ca1bf4e0d39b6536045b1fd1fe05716af115f9bdb1b9e779880ba60fdd3a",
+    "cases": [
+      {
+        "input": 6,
+        "observed": "(0.7, 0.6)"
+      },
+      {
+        "input": 7,
+        "observed": "(0.7, 0.7)"
+      },
+      {
+        "input": 9,
+        "observed": "(0.7, 0.9)"
+      }
+    ]
+  },
+  {
+    "id": "15.5",
+    "script": "15-model-evaluation-selection-and-comparison/05-error-analysis/examples/15-5.py",
+    "sha256": "e2983889831155af7f3a3ba52c4146df44c06b337a7a16a4ff962a2806822c6c",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "0.5"
+      },
+      {
+        "input": 20,
+        "observed": "0.1"
+      },
+      {
+        "input": 8,
+        "observed": "0.25"
+      }
+    ]
+  },
+  {
+    "id": "15.6",
+    "script": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/examples/15-6.py",
+    "sha256": "6b1c1ce95f04ec47c2e24cfd9543fec5a58853bc4279b859707632ec8cc9d961",
+    "cases": [
+      {
+        "input": 4,
+        "observed": "1"
+      },
+      {
+        "input": 6,
+        "observed": "-1"
+      },
+      {
+        "input": 5,
+        "observed": "0"
+      }
+    ]
+  },
+  {
+    "id": "15.6.1",
+    "script": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/examples/15-6-1.py",
+    "sha256": "555d5004f2d51c3918c138fc98936afbfb1eef94ff5c912e2241042a4a9ee5e5",
+    "cases": [
+      {
+        "input": 4.0,
+        "observed": "True"
+      },
+      {
+        "input": 4.3,
+        "observed": "False"
+      },
+      {
+        "input": 3.8,
+        "observed": "True"
+      }
+    ]
+  },
+  {
+    "id": "15.6.2",
+    "script": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/examples/15-6-2.py",
+    "sha256": "51a738351bb758639d45f8dbaeb320d224283502f951fee0a0cdcb75d4589710",
+    "cases": [
+      {
+        "input": [
+          1,
+          -1,
+          3
+        ],
+        "observed": "1"
+      },
+      {
+        "input": [
+          0,
+          0,
+          0
+        ],
+        "observed": "0"
+      },
+      {
+        "input": [
+          -2,
+          0,
+          2
+        ],
+        "observed": "0"
+      }
+    ]
+  },
+  {
+    "id": "15.6.3",
+    "script": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/examples/15-6-3.py",
+    "sha256": "b1f8826030bcaeb7a37f54835c1dd55e0e3aa2c08d8c91311d5597832f0ba4db",
+    "cases": [
+      {
+        "input": 2,
+        "observed": "24"
+      },
+      {
+        "input": 3,
+        "observed": "26"
+      },
+      {
+        "input": 5,
+        "observed": "30"
+      }
+    ]
+  },
+  {
+    "id": "15.6.4",
+    "script": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/examples/15-6-4.py",
+    "sha256": "ba409cb2b622c989d3d985720136cd6a7b7da3defbb55be3c449fd868ab4d130",
+    "cases": [
+      {
+        "input": [
+          1,
+          3,
+          2
+        ],
+        "observed": "True"
+      },
+      {
+        "input": [
+          1,
+          1,
+          2
+        ],
+        "observed": "False"
+      },
+      {
+        "input": [
+          2,
+          2,
+          3
+        ],
+        "observed": "True"
+      }
+    ]
+  },
+  {
+    "id": "15.7",
+    "script": "15-model-evaluation-selection-and-comparison/07-robustness-and-reliability-testing/examples/15-7.py",
+    "sha256": "d9845d07ee60c0223554b32b826300d6b1d9e14ad880f2070efd8335f3a12128",
+    "cases": [
+      {
+        "input": 0.2,
+        "observed": "0.16"
+      },
+      {
+        "input": 0.5,
+        "observed": "0.25"
+      },
+      {
+        "input": 1.0,
+        "observed": "0.4"
+      }
+    ]
+  },
+  {
+    "id": "15.8",
+    "script": "15-model-evaluation-selection-and-comparison/08-offline-vs-online-evaluation/examples/15-8.py",
+    "sha256": "9aea910deb334c8d46e34b2a613567e757416b4460fab1e8e046753ecf694b07",
+    "cases": [
+      {
+        "input": 98,
+        "observed": "2"
+      },
+      {
+        "input": 75,
+        "observed": "25"
+      },
+      {
+        "input": 100,
+        "observed": "0"
+      }
+    ]
+  },
+  {
+    "id": "15.8.1",
+    "script": "15-model-evaluation-selection-and-comparison/08-offline-vs-online-evaluation/examples/15-8-1.py",
+    "sha256": "ff0629ec956c88ab5330d73ec2a785ed6e394f4425fa99a407cd04c2081c8df0",
+    "cases": [
+      {
+        "input": 3,
+        "observed": "3 2 15"
+      },
+      {
+        "input": 4,
+        "observed": "4 1 15"
+      },
+      {
+        "input": 5,
+        "observed": "5 0 15"
+      }
+    ]
+  }
+]

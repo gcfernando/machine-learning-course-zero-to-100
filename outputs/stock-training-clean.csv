@@ -1,0 +1,5 @@
+stock_id,warehouse,quantity,quantity_filled,high
+S1,north,3,False,False
+S2,south,5,False,False
+S3,north,9,False,False
+S4,south,5,True,False

@@ -1,0 +1,183 @@
+{
+  "method": "actual extraction and isolated subprocess execution of 19 stdlib workbook blocks",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "source": "docs/subject-transfer-workshop.md",
+  "source_sha256": "3c5ac619734f0899db2ea4b093df425d02675fcf0798572ad8dcc8435466e1b8",
+  "checked_cases": 19,
+  "passed_cases": 19,
+  "results": [
+    {
+      "case": "K4",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "costs [6, 14] total 20\n",
+      "stderr": "",
+      "expected_stdout": "costs [6, 14] total 20",
+      "code_sha256": "cc29cf2aef67451af82462e6e9619ff4ebaa75da96d8dde77f01060474b8ba61"
+    },
+    {
+      "case": "K5",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "0.5 1.5 2.5\n0.1 1.9 2.1\n0.01 1.99 2.01\nvalue at 1 is undefined\n",
+      "stderr": "",
+      "expected_stdout": "0.5 1.5 2.5\n0.1 1.9 2.1\n0.01 1.99 2.01\nvalue at 1 is undefined",
+      "code_sha256": "892b9d071a39b33261d48cfc5b8895edfca96928cf9f64eba25938e6377fa5c0"
+    },
+    {
+      "case": "K9",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "k 3 development MAE 0.133333\n",
+      "stderr": "",
+      "expected_stdout": "k 3 development MAE 0.133333",
+      "code_sha256": "f11a2e2961d437298b89f2b7eef8fc2d592f546db4a46c4975b64b186d6adc70"
+    },
+    {
+      "case": "K12",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "fitted 4.0 evaluation MAE 96.0\n",
+      "stderr": "",
+      "expected_stdout": "fitted 4.0 evaluation MAE 96.0",
+      "code_sha256": "8af680459c7b487c5462f0f59fcfd24cd5ce5a9ed88b3add98382b6ff4641645"
+    },
+    {
+      "case": "K15",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "mean RMS crossings (0.0, 1.0, 3)\n",
+      "stderr": "",
+      "expected_stdout": "mean RMS crossings (0.0, 1.0, 3)",
+      "code_sha256": "1a7476d2198120955c3bb62b7dee646dfb66b60d2c21f43ff5232f10132aa932"
+    },
+    {
+      "case": "K17",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "individual [2, 1, 1]\ndiverse vote 0 cloned vote 2\n",
+      "stderr": "",
+      "expected_stdout": "individual [2, 1, 1]\ndiverse vote 0 cloned vote 2",
+      "code_sha256": "4c9cc7f8361b8eee8b6c67d04d0f790119329712e70ce97bf0e2a22a2782e05f"
+    },
+    {
+      "case": "K18",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "after batch one [1.0, 9.0] [2, 2]\nafter batch two [2.0, 8.0] [3, 3]\n",
+      "stderr": "",
+      "expected_stdout": "after batch one [1.0, 9.0] [2, 2]\nafter batch two [2.0, 8.0] [3, 3]",
+      "code_sha256": "f5b0a8197bf11fb18e0f7869b6d17637d3b4cda41098f945fffd4e436416b464"
+    },
+    {
+      "case": "K19",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "weak labels [1, None, 0]\n",
+      "stderr": "",
+      "expected_stdout": "weak labels [1, None, 0]",
+      "code_sha256": "bea3b2e52c4432267e5f4844d16b5a88993d627431612c212ead969c68503034"
+    },
+    {
+      "case": "K23",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "n 4 mean variance 0.25 predictive variance 1.25\nn 8 mean variance 0.125 predictive variance 1.125\n",
+      "stderr": "",
+      "expected_stdout": "n 4 mean variance 0.25 predictive variance 1.25\nn 8 mean variance 0.125 predictive variance 1.125",
+      "code_sha256": "fbfc55c7a0ea617dc5eb998cce84c965b606b9d4ae4ac3d47ccd027e83cba699"
+    },
+    {
+      "case": "K25",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "selected 2 FNR {'A': 0.0, 'B': 1.0} gate False\n",
+      "stderr": "",
+      "expected_stdout": "selected 2 FNR {'A': 0.0, 'B': 1.0} gate False",
+      "code_sha256": "ecf26968d2b5aae01132959210c5acf5c4a180a4fef7e0c726b85c0d5117f0b8"
+    },
+    {
+      "case": "K26",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "AND predictions [-1, -1, -1, 1]\n",
+      "stderr": "",
+      "expected_stdout": "AND predictions [-1, -1, -1, 1]",
+      "code_sha256": "99f837f74b5964cc64bfa0b017924b4b6d0eb3539e488b6b63a3f4c1aa9c28e3"
+    },
+    {
+      "case": "K30",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "duration 1.0 seconds; peak 1.0 Hz; amplitude 1.0\n",
+      "stderr": "",
+      "expected_stdout": "duration 1.0 seconds; peak 1.0 Hz; amplitude 1.0",
+      "code_sha256": "e5a129f05275aabcd21e234514c7b81035860ddb0e3dcc4a92d5d3653cff16ce"
+    },
+    {
+      "case": "K32",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "goal 1 True False\ntime limit 0 False True\n",
+      "stderr": "",
+      "expected_stdout": "goal 1 True False\ntime limit 0 False True",
+      "code_sha256": "c569f8aaa3e76f789e4e7b0fbb01aa463b73c039574e311a6fb102a705457c82"
+    },
+    {
+      "case": "K33",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "P(rain) 2/5\nP(late|rain) 3/4\n",
+      "stderr": "",
+      "expected_stdout": "P(rain) 2/5\nP(late|rain) 3/4",
+      "code_sha256": "7bf0417178b26223efa9d7deb4ff2cf725bfa082ed0ce4a91fefc5fee715ba1d"
+    },
+    {
+      "case": "K35",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "checks {'latency': True, 'capacity': False, 'retention': True} accepted False\n",
+      "stderr": "",
+      "expected_stdout": "checks {'latency': True, 'capacity': False, 'retention': True} accepted False",
+      "code_sha256": "9075dd4424095960d5cf9e80bff922af8961623d223dc787d6331a58602e22f7"
+    },
+    {
+      "case": "K37",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "promoted v2 development MAE 0.0\nrolled back v1\n",
+      "stderr": "",
+      "expected_stdout": "promoted v2 development MAE 0.0\nrolled back v1",
+      "code_sha256": "2d3e9191a57f09543a1b31c9442c1fa6b92989ea151cada731f0f01109ce6f94"
+    },
+    {
+      "case": "K38",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "reloaded predictions [1.0, 5.0, 9.0]\nmodified bytes rejected\n",
+      "stderr": "",
+      "expected_stdout": "reloaded predictions [1.0, 5.0, 9.0]\nmodified bytes rejected",
+      "code_sha256": "9b39ec564b79319343e52342928768e3860678ae19f35d187c985cd179d18601"
+    },
+    {
+      "case": "K40",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "rows 50000 sum 149997 largest batch 1024\n",
+      "stderr": "",
+      "expected_stdout": "rows 50000 sum 149997 largest batch 1024",
+      "code_sha256": "0774fda53167900e8bd758ac47ea8b5154b381c8daeff0cee5ebdf7d2d354c2e"
+    },
+    {
+      "case": "K41",
+      "status": "passed",
+      "exit_code": 0,
+      "stdout": "program components 3\nsame data, changed tools: robust\n",
+      "stderr": "",
+      "expected_stdout": "program components 3\nsame data, changed tools: robust",
+      "code_sha256": "2f5609d6308ebab9d816399c6f0faba3a5fd52f1f50c92d0eaccc8fe169a249c"
+    }
+  ],
+  "limits": "No human trial, hosted-reader test, external service, or independent replication of the cited paper"
+}

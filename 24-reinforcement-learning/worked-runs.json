@@ -1,0 +1,250 @@
+[
+  {
+    "id": "24.1",
+    "script": "24-reinforcement-learning/01-key-concepts/examples/24-1.py",
+    "sha256": "054f0f1c2db065a9b331c39fb9079013ce4f16f52432f371d8d1b1e9104edb04",
+    "cases": [
+      {
+        "input": 0.9,
+        "observed": "4.5 vs 2"
+      },
+      {
+        "input": 0.2,
+        "observed": "1.0 vs 2"
+      },
+      {
+        "input": 0.4,
+        "observed": "2.0 vs 2"
+      }
+    ]
+  },
+  {
+    "id": "24.2",
+    "script": "24-reinforcement-learning/02-mathematical-framework/examples/24-2.py",
+    "sha256": "eba402d1d94c7033de916a139fc7ad083f1874292ad55201923b27c75aa458f4",
+    "cases": [
+      {
+        "input": 0.5,
+        "observed": "2.0"
+      },
+      {
+        "input": 0.25,
+        "observed": "0.5"
+      },
+      {
+        "input": 1.0,
+        "observed": "5.0"
+      }
+    ]
+  },
+  {
+    "id": "24.3",
+    "script": "24-reinforcement-learning/03-dynamic-programming-known-model/examples/24-3.py",
+    "sha256": "d20fc734d2841409eee5f1a8a33bd2abf67b3ac29b60a7a012eaa9e03ec185b3",
+    "cases": [
+      {
+        "input": 5,
+        "observed": "3.5"
+      },
+      {
+        "input": 2,
+        "observed": "2"
+      },
+      {
+        "input": 0,
+        "observed": "2"
+      }
+    ]
+  },
+  {
+    "id": "24.4",
+    "script": "24-reinforcement-learning/04-model-free-methods/examples/24-4.py",
+    "sha256": "4015829c61e35a4eabe8786bc8ea0a74c168263ddd46a8fcdb0f1be8f629ca8a",
+    "cases": [
+      {
+        "input": [
+          2,
+          4,
+          0
+        ],
+        "observed": "2.0"
+      },
+      {
+        "input": [
+          1,
+          1
+        ],
+        "observed": "1.0"
+      },
+      {
+        "input": [
+          5,
+          4,
+          3
+        ],
+        "observed": "4.0"
+      }
+    ]
+  },
+  {
+    "id": "24.4.1",
+    "script": "24-reinforcement-learning/04-model-free-methods/examples/24-4-1.py",
+    "sha256": "ee11e329718d407b3bec236db5c70f90419f88b0f4ed948d8597dab1b7c94b84",
+    "cases": [
+      {
+        "input": 6,
+        "observed": "3.0"
+      },
+      {
+        "input": 2,
+        "observed": "2.0"
+      },
+      {
+        "input": 0,
+        "observed": "1.5"
+      }
+    ]
+  },
+  {
+    "id": "24.4.2",
+    "script": "24-reinforcement-learning/04-model-free-methods/examples/24-4-2.py",
+    "sha256": "9777a9a25f51a5fede84cfbd9fba44e8f3a0570a3df0a22c3520958c4d078876",
+    "cases": [
+      {
+        "input": 2,
+        "observed": "1.0"
+      },
+      {
+        "input": -1,
+        "observed": "-0.5"
+      },
+      {
+        "input": 0,
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "24.4.3",
+    "script": "24-reinforcement-learning/04-model-free-methods/examples/24-4-3.py",
+    "sha256": "6bd3815f19b03106660325b5d1aa68a99b4270f3eb9832afd066fff9b44f278b",
+    "cases": [
+      {
+        "input": 2,
+        "observed": "1.0"
+      },
+      {
+        "input": -1,
+        "observed": "-2.0"
+      },
+      {
+        "input": 1,
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "24.4.4",
+    "script": "24-reinforcement-learning/04-model-free-methods/examples/24-4-4.py",
+    "sha256": "214514e72d08f31765e49f152631dc94069f474b598ed2344284fd49c4a2d657",
+    "cases": [
+      {
+        "input": false,
+        "observed": "frozen evaluation"
+      },
+      {
+        "input": true,
+        "observed": "discard evaluation"
+      },
+      {
+        "input": false,
+        "observed": "frozen evaluation"
+      }
+    ]
+  },
+  {
+    "id": "24.5",
+    "script": "24-reinforcement-learning/05-model-based-methods/examples/24-5.py",
+    "sha256": "a8986a9e57435ac37da8958eae2ed8af7fe4180ca6ef433679a404cad24c66a5",
+    "cases": [
+      {
+        "input": [
+          "left",
+          "right",
+          "right"
+        ],
+        "observed": "0.667"
+      },
+      {
+        "input": [
+          "right",
+          "right"
+        ],
+        "observed": "1.0"
+      },
+      {
+        "input": [
+          "left"
+        ],
+        "observed": "0.0"
+      }
+    ]
+  },
+  {
+    "id": "24.6",
+    "script": "24-reinforcement-learning/06-advanced-topics-optional/examples/24-6.py",
+    "sha256": "3928d091f8eb03fcc3edac9a6d1ea58614b4cb914286c3a79ede8d6f3b9f52e3",
+    "cases": [
+      {
+        "input": 2,
+        "observed": "1.731"
+      },
+      {
+        "input": 8,
+        "observed": "0.865"
+      },
+      {
+        "input": 20,
+        "observed": "0.547"
+      }
+    ]
+  },
+  {
+    "id": "24.6.1",
+    "script": "24-reinforcement-learning/06-advanced-topics-optional/examples/24-6-1.py",
+    "sha256": "8f7cb309f73b1f434a5df47fb0c6e126b6a31cae3a8285113a179504b1a10b40",
+    "cases": [
+      {
+        "input": 0.5,
+        "observed": "1.0"
+      },
+      {
+        "input": 0.1,
+        "observed": "5.0"
+      },
+      {
+        "input": 0,
+        "observed": "no support"
+      }
+    ]
+  },
+  {
+    "id": "24.7",
+    "script": "24-reinforcement-learning/07-applications-and-tools/examples/24-7.py",
+    "sha256": "5eb50d94defc5d4945270a7f4dd32329795bb3d15dc7fdad78bc057157c3e019",
+    "cases": [
+      {
+        "input": "bay",
+        "observed": "True False"
+      },
+      {
+        "input": "time",
+        "observed": "False True"
+      },
+      {
+        "input": "running",
+        "observed": "False False"
+      }
+    ]
+  }
+]

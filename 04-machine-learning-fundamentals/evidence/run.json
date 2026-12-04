@@ -1,0 +1,369 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "runs": [
+    {
+      "node": "4.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/01-what-is-machine-learning/examples/4-1.py"
+      ],
+      "sha256": "dda59723ca29958791f2a5700e70eab9535b10a9d690e2dad98737df4d8211bb",
+      "output": "3 0\n5 1\n0",
+      "status": "passed"
+    },
+    {
+      "node": "4.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/01-what-is-machine-learning/solutions/4-1-check.py"
+      ],
+      "sha256": "5a441114373e14722ffa88aedbd64a88ec1261213cdad5815e8602782374d078",
+      "output": "[0, 1]",
+      "status": "passed"
+    },
+    {
+      "node": "4.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/01-what-is-machine-learning/solutions/4-1-retry.py"
+      ],
+      "sha256": "a310651482e638703f7123c399a66cc6a4a72c84547be48065d1ba02353b7ccf",
+      "output": "[0, 1]",
+      "status": "passed"
+    },
+    {
+      "node": "4.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/02-learning-paradigms/examples/4-2.py"
+      ],
+      "sha256": "41e8006c2cc4ada8b905a82cfb4c63c68e673dbd80c658b9a73992f0a6a85f9c",
+      "output": "2\n2\nthe",
+      "status": "passed"
+    },
+    {
+      "node": "4.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/02-learning-paradigms/solutions/4-2-check.py"
+      ],
+      "sha256": "de0fda60c4b9b2d6dc46b036ef76ca3d55c9058747e1173617dc765de43e84d5",
+      "output": "2\n3\nthis",
+      "status": "passed"
+    },
+    {
+      "node": "4.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/02-learning-paradigms/solutions/4-2-retry.py"
+      ],
+      "sha256": "2c7dd36457b38a0480ed4f03945680f94ee478a3d1175b26c4b48de67cc1cd01",
+      "output": "1\n3",
+      "status": "passed"
+    },
+    {
+      "node": "4.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/03-supervised-task-types/examples/4-3.py"
+      ],
+      "sha256": "68f44479beab7e35c1c3951a360f2381134a3938fafc7cb6f1f7e553a578da28",
+      "output": "3\nlate\n['fragile', 'refrigerated']",
+      "status": "passed"
+    },
+    {
+      "node": "4.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/03-supervised-task-types/solutions/4-3-check.py"
+      ],
+      "sha256": "0c4b22d8decf06041b33365d9c24fdf91712303edb262b4afceaeeaaa9e62636",
+      "output": "4\nmulticlass",
+      "status": "passed"
+    },
+    {
+      "node": "4.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/03-supervised-task-types/solutions/4-3-retry.py"
+      ],
+      "sha256": "ecc22a193057ecd4aa7e253705525520515766a0063d0e0c2ef67df9a2856ae2",
+      "output": "4\nmultilabel",
+      "status": "passed"
+    },
+    {
+      "node": "4.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/examples/4-4.py"
+      ],
+      "sha256": "c905236badae7621e0124402a8b4b002e0d221644b735fc520f331d4d87f45b8",
+      "output": "4 4 3\n6 6 3\n1",
+      "status": "passed"
+    },
+    {
+      "node": "4.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-check.py"
+      ],
+      "sha256": "16348c5559fb8a2ae33de1f58fc24708a283e603dc45e33ad36221bae331c59a",
+      "output": "[4, 6]\n3",
+      "status": "passed"
+    },
+    {
+      "node": "4.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-retry.py"
+      ],
+      "sha256": "c739e573c6c8b31fe21ea892a79fda78050ee3b88dd68bdbbfaef7d4f0ebd6cd",
+      "output": "[4, 6]\n1",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/examples/4-4-1.py"
+      ],
+      "sha256": "6ee119ee8ef5fd97395e7eab53c5f11d96b7df910aafb214a20c3c794cb4bc9a",
+      "output": "3 [0, 0, 0] 0.0\n5 [0, 1, 0] 0.333",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-1-check.py"
+      ],
+      "sha256": "7bce50447bc18889b0677049d640c3cf0be3cb813859c2ba7da1e3ca89c59fda",
+      "output": "[[0, 0, 0], [0, 1, 0]]",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-1-retry.py"
+      ],
+      "sha256": "c1f2928b69b83b856d6df6133f869af737c315deb86e783b426eeb1146b13ff8",
+      "output": "[[0, 0, 0], [0, 1, 0]]",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.2",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/examples/4-4-2.py"
+      ],
+      "sha256": "be7f134b2ccdb8501214a179b7ee4997a03088779514cd71243d247d19347810",
+      "output": "0\n0\n8\n0",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.2",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-2-check.py"
+      ],
+      "sha256": "b82d62e095d7d5e88d175521753eccf7232cfc828be948ae1fc52c96b4e82eae",
+      "output": "10\n0",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.2",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-2-retry.py"
+      ],
+      "sha256": "07e3b01dd502e7968bc552bf101f08012c1dee37eaa2697115622fc72a4fed6e",
+      "output": "12\n0",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.3",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/examples/4-4-3.py"
+      ],
+      "sha256": "cd0c560564b26db57b34c4b3939feea2ba924bd1bb63bfcda140fadf3381e9b4",
+      "output": "[(0, 0), (0, 1)]\n1 10\n2 100\n6 1000000",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.3",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-3-check.py"
+      ],
+      "sha256": "4d5b500ff396e3e7d8a9f5bb851bf5803f1644761ec4bcea0a104dd87b4d0251",
+      "output": "[(1, 0), (1, 1)]\n625",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.3",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-3-retry.py"
+      ],
+      "sha256": "24624d8bd41bbc07fde42667466d956ca6e99e23d5a5984cd975d9adc29a1a0e",
+      "output": "243\n1",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.4",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/examples/4-4-4.py"
+      ],
+      "sha256": "743879bc4e0457c385ea0aee3e18545bd0fa962cfc90077cc390866e81e12bb2",
+      "output": "6\n8\n0.571",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.4",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-4-check.py"
+      ],
+      "sha256": "0002f13a3dbbd21a50352081b6c43d486ea096d87b4ea7f3d015fb8947df84e4",
+      "output": "6\n10\n11",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.4",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-4-retry.py"
+      ],
+      "sha256": "670582e2b205adc48afc1e18cf30787983b846918c2be3a5d70dd82c3e277c94",
+      "output": "14\n12",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/examples/4-4-5.py"
+      ],
+      "sha256": "a198a0df8b7c71a22138c821c8f16c9582bb51b25d07962ce477e60da835d64c",
+      "output": "0.7 1.2\n2.8 0.3\n2 1",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-5-check.py"
+      ],
+      "sha256": "378fbaaca66d576448b0c017a98c22659ed38ec9d672abd5466f53ccd464e775",
+      "output": "0.8 1.2",
+      "status": "passed"
+    },
+    {
+      "node": "4.4.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/04-core-concepts/solutions/4-4-5-retry.py"
+      ],
+      "sha256": "808733743cbabbe0f75838e472e7118f5fff4bcb8701c6917461f01cbf581893",
+      "output": "1.2 0.6",
+      "status": "passed"
+    },
+    {
+      "node": "4.5",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/05-lifecycle/examples/4-5.py"
+      ],
+      "sha256": "061904427ddf9f9d4083e338e94d65e6ba290f463490a99b2f39e6267c9f662a",
+      "output": "4.0\n[4.0, 100]\n4.0",
+      "status": "passed"
+    },
+    {
+      "node": "4.5",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/05-lifecycle/solutions/4-5-check.py"
+      ],
+      "sha256": "65b7c4c41f2fd5af4db05b90d527a3d7685c0defa4968a7191cea2f5189010e6",
+      "output": "6.0\n[6.0, 50]\n6.0",
+      "status": "passed"
+    },
+    {
+      "node": "4.5",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/05-lifecycle/solutions/4-5-retry.py"
+      ],
+      "sha256": "f1d737c396620b08475391c52210e3b695e7a76351a304a0210736b9a4b0a645",
+      "output": "6.0\n[99, 6.0]\n6.0",
+      "status": "passed"
+    },
+    {
+      "node": "4.5.1",
+      "purpose": "worked",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/05-lifecycle/examples/4-5-1.py"
+      ],
+      "sha256": "88ec45853558b2cf3f5bb50d3a6bb4849805529e538b0853699c39e6089b28f6",
+      "output": "['A', 'B', 'C']\n3",
+      "status": "passed"
+    },
+    {
+      "node": "4.5.1",
+      "purpose": "quiz",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/05-lifecycle/solutions/4-5-1-check.py"
+      ],
+      "sha256": "b8b66930e8d50758c4282cc03685af7a5ccbb8a53442f84bab90b6454cc32ed1",
+      "output": "['Y', 'X']",
+      "status": "passed"
+    },
+    {
+      "node": "4.5.1",
+      "purpose": "retry",
+      "command": [
+        "python",
+        "04-machine-learning-fundamentals/05-lifecycle/solutions/4-5-1-retry.py"
+      ],
+      "sha256": "671f7c4949d28c7741c94ddd5b81c964679cef1f4c19997c2e5b44c9bb2bcb85",
+      "output": "['L']",
+      "status": "passed"
+    }
+  ]
+}

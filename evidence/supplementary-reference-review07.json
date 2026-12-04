@@ -1,0 +1,225 @@
+{
+  "status": "passed",
+  "method": "Independent current-source reference scan and comparison of nearby reading directions with the actual supplementary PNGs and recorded source data. Final full Markdown checker passed all1768 pages,21148local references and9142fragments.",
+  "count": 10,
+  "all_supplementary_figures_discoverable": true,
+  "factual_correction": "The supplementary entity-span alternative now states start0 inclusive and stop-before8/stop-before3 instead of ambiguous through-eight wording.",
+  "discoverability_correction": "The generated Phase1 guide now embeds the existing file-saving diagram with accurate alt. First file-management lesson remains unchanged.",
+  "navigation_static_linux_review": {
+    "status": "passed static platform review",
+    "generated_relative_controls_checked": 7541,
+    "basis": "Every generated link uses a relative URL with forward slashes and an existing exact-case target. Percent-encoded top quiz fragments decode to unchanged authored anchors. Navigation adds no Windows-only executable command or absolute Windows file path. Actual Ubuntu execution is monitored separately and is not inferred from this review."
+  },
+  "figures": [
+    {
+      "path": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.3-comparison.png",
+      "sha256": "59bea98edd063c9fab3a2aed61f132e29588a9f26cab9aef0e092c6204242b65",
+      "sources": [
+        {
+          "path": "examples/cleaning/7.4.3-comparison.py",
+          "sha256": "3d4375f58eb3908a9c286ee7b6cad72a042aee6f48cde99d9878cd2ab4ae8780",
+          "stdout": "retain mean 18.333 9.444\ncap mean 16.667 8.889\nmedian 15.0 9.0\nMAD 0.0 IQR 0.0\nZero spread: source review; no division\n"
+        }
+      ],
+      "references": [
+        {
+          "page": "07-data-cleaning-and-preprocessing/04-handling-outliers/03-choose-a-response.md",
+          "line": 52,
+          "label": "Retained mean gives 18.333 units with development mean absolute error 9.444. Capped mean gives 16.667 and error 8.889. Median gives 15 and error 9.0.",
+          "href": "figures/7.4.3-comparison.png",
+          "reading_direction": "Read the bar labels first. Lower values mean smaller average prediction distances for these three development answers. The three errors are close and use only three cases. This exercise cannot establish a dependable deployment advantage. A real decision needs a declared loss, representative fitting/development partitions, investigation of genuine rare cases, and uncertainty. Fit candidate thresholds and any scaling separately inside each permitted fold. Lock the chosen policy before final evaluation."
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-5-importance.png",
+      "sha256": "dfa31561441e0750bdba2bc297cacb03b68656e1e1b5b314a57890fd2be0b4fe",
+      "sources": [
+        {
+          "path": "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-5.py",
+          "sha256": "36cabb6b821ccc0ccef3f69aa9593aa2d850383f79a9a0b0677cbdefd6290b1f",
+          "stdout": "{'items': 3.0, 'id': 0.2}\n"
+        }
+      ],
+      "references": [
+        {
+          "page": "08-feature-engineering-and-feature-selection/05-feature-selection/05-read-a-feature-comparison-with-its-units.md",
+          "line": 30,
+          "label": "Items permutation increases validation MAE by 3 minutes; ID permutation increases it by 0.2 minutes.",
+          "href": "figures/8-5-5-importance.png",
+          "reading_direction": "Both bars start at zero. The same validation cohort and baseline error of two minutes apply to both. The labels show the increase in minutes. This plot uses the declared worked fixture."
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    },
+    {
+      "path": "11-ensemble-learning/figures/held-out-errors.png",
+      "sha256": "311d6688e5e71be96c17f3601ebab833a54f9df2e5124d31af82a9521cf41fdd",
+      "sources": [
+        {
+          "path": "11-ensemble-learning/forest-lab.py",
+          "sha256": "5119f9daed915903d9f4a52319bcb475727f27b23b6dedc79f25f68c2ecf15ec",
+          "stdout": "forest 0.447 minutes MAE\nboost 0.406 minutes MAE\nstack 0.402 minutes MAE\n"
+        }
+      ],
+      "references": [
+        {
+          "page": "11-ensemble-learning/README.md",
+          "line": 35,
+          "label": "Compare the three error bars from zero. Shorter bars indicate smaller average absolute errors on these 40 orders.",
+          "href": "figures/held-out-errors.png",
+          "reading_direction": "Compare the three error bars from zero. Shorter bars indicate smaller average absolute errors on these 40 orders. The plotted values come from [forest-lab.py](forest-lab.py)."
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/figures/12-1-measurements.png",
+      "sha256": "28f8241c18ab8b1ca63f22f1717ef9748ce5442be5ee96c37e897041b0cb10e4",
+      "sources": [
+        {
+          "path": "12-unsupervised-learning/01-clustering/examples/12-1.py",
+          "sha256": "0252eb1b38c27e0d7bd12fc7e4358bdb0f79725731e15720b6e341d6ba4a331c",
+          "stdout": "[1.0, 9.0]\n1.0\n"
+        }
+      ],
+      "references": [
+        {
+          "page": "12-unsupervised-learning/01-clustering/README.md",
+          "line": 30,
+          "label": "Measurements zero, one and two lie near center one. Measurements eight, nine and ten lie near center nine.",
+          "href": "figures/12-1-measurements.png",
+          "reading_direction": "Circles and triangles distinguish the two fitted groups. Diamonds show their means. The horizontal axis has the same unit for every point. The vertical offset only makes the centers visible and has no measurement meaning."
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/figures/forecast-horizons.png",
+      "sha256": "9740ff5cc660702f7edbcea8f762d85ceea5fbb70ed6cc27e6b374a71f6582cb",
+      "sources": [
+        {
+          "path": "19-time-series-analysis-and-forecasting/backtest.py",
+          "sha256": "513fb1c69347e81b4af8b694f8349c0853962cd1b68936562cb3e2a7fa3d9b89",
+          "stdout": "naive MAE at horizons 1 and 2 7.571 1.286\nseasonal MAE at horizons 1 and 2 0.857 1.286\nrecursive MAE at horizons 1 and 2 4.071 2.107\nintermittent MAE at horizons 1 and 2 3.905 3.81\n"
+        }
+      ],
+      "references": [
+        {
+          "page": "19-time-series-analysis-and-forecasting/README.md",
+          "line": 33,
+          "label": "Read each line from one to two steps ahead. The seasonal and naive lines meet at the two-step horizon on this fixture.",
+          "href": "figures/forecast-horizons.png",
+          "reading_direction": "Read each line from one to two steps ahead. The seasonal and naive lines meet at the two-step horizon on this fixture. The plotted values come from [backtest.py](backtest.py)."
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    },
+    {
+      "path": "20-natural-language-processing-nlp/06-evaluation/figures/entity-boundary.png",
+      "sha256": "956ec7cdfb30e37be6435012ff1d4ab31b65f7742ae27de553ffa695c4df9583",
+      "sources": [
+        {
+          "path": "20-natural-language-processing-nlp/06-evaluation/examples/20-6.py",
+          "sha256": "0b5cbf8e20b6413082ab4850ed9fc104cb8f5033c1179e9e9ee4813ead63de9d",
+          "stdout": "0 1 1\n0.0 0.0 0.0\n0.75\n"
+        }
+      ],
+      "references": [
+        {
+          "page": "20-natural-language-processing-nlp/06-evaluation/README.md",
+          "line": 32,
+          "label": "The gold person span starts at index 0 and stops before index 8. The prediction stops before index 3 and misses Lane.",
+          "href": "figures/entity-boundary.png",
+          "reading_direction": "Both intervals begin at zero in the original text. The gold interval stops before index eight, while the prediction stops before index three. The shorter span fails exact-entity matching even though Ada is recognized."
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    },
+    {
+      "path": "32-getting-started-from-zero/figures/files.png",
+      "sha256": "c50f17f8610916c51b1feda0c4e8cd85c6cdb9e20baef91a725661a4e8f38c8c",
+      "sources": [
+        {
+          "path": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+          "sha256": "40f6c9b7e703efdee25072526c83cc0d66f39db1dc607178b86e0f01ca270c64",
+          "source_kind": "Declared file/path teaching contract"
+        }
+      ],
+      "references": [
+        {
+          "page": "docs/beginner-route.md",
+          "line": 38,
+          "label": "Logical folder diagram. The course folder contains examples, which contains hello.py. After Python setup, run python examples/hello.py from the course folder.",
+          "href": "../32-getting-started-from-zero/figures/files.png",
+          "reading_direction": "Find the examples folder and save hello.py there. The diagram shows folder containment and a later run command, not an operating-system screenshot."
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    },
+    {
+      "path": "32-getting-started-from-zero/figures/orders.png",
+      "sha256": "b167fedb0ca807c612d154774184c80dbf68d1dc38ce7bc14912afaf9ac43960",
+      "sources": [
+        {
+          "path": "examples/first_run.py",
+          "sha256": "d345815faf23d803bec0685e2af5e2b2dad8b0fcc74b9847db434dee04146fb8",
+          "stdout": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5\n"
+        }
+      ],
+      "references": [
+        {
+          "page": "32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md",
+          "line": 36,
+          "label": "Orders A through E have 1, 2, 3, 4 and 5 items. The three-item threshold includes C, D and E.",
+          "href": "../figures/orders.png",
+          "reading_direction": "Look first at order C. Its bar reaches three items, so it qualifies for Yes. The horizontal labels name orders and the vertical numbers count items. The bars show inputs, and the table supplies the outcomes."
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    },
+    {
+      "path": "33-math-bridge/04-trigonometry-complex/figures/signal.png",
+      "sha256": "06924ab61bec06ca76dc978e592a7c89458e4be6ac4b44cc82e16bebbc4312b8",
+      "sources": [
+        {
+          "path": "33-math-bridge/04-trigonometry-complex/examples/33.4.1.py",
+          "sha256": "a4ed34a9eecb692cc8b564548412c4ba2ebc707d5e4dc7ce5e8b8fec342fcfb1",
+          "stdout": "[0.0, 2.0, 0.0, -2.0, -0.0]\nperiod seconds 1.0\n"
+        }
+      ],
+      "references": [
+        {
+          "page": "33-math-bridge/04-trigonometry-complex/01-read-amplitude-frequency-and-phase.md",
+          "line": 69,
+          "label": "A sine wave from0to1second,with samples0,2,0,-2,0at quarter-second intervals.",
+          "href": "figures/signal.png",
+          "reading_direction": "Look first at the two-unit peak at.25seconds. One full cycle takes one second.\n<!-- learning-navigation: start 33.4.1 bottom -->"
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    },
+    {
+      "path": "38-research-and-experimental-practice/figures/ablation-by-seed.png",
+      "sha256": "17fb2ff9b510d2bbef9779d2001d48b487f9bec562422af5b3c9b49a0db7089f",
+      "sources": [
+        {
+          "path": "38-research-and-experimental-practice/ablation.py",
+          "sha256": "9a80992d9952759ef8391865d77be624dcf55e40cb6a99ded88c8995d0656313",
+          "stdout": "seed 0 base and expanded MSE [1.3095 1.3201]\nseed 1 base and expanded MSE [0.9823 1.0386]\nseed 2 base and expanded MSE [1.3052 1.3322]\nseed 3 base and expanded MSE [1.1373 1.1361]\nseed 4 base and expanded MSE [1.0222 1.0142]\nseed 5 base and expanded MSE [0.9051 0.9046]\nseed 6 base and expanded MSE [1.0055 1.082 ]\nseed 7 base and expanded MSE [1.1649 1.1634]\nmean paired change 0.0199\nseeds harmed 4 of 8\npositive control MSE at seed 7 10.185\npositive control MSE at seed 7 1.1634\n"
+        }
+      ],
+      "references": [
+        {
+          "page": "38-research-and-experimental-practice/README.md",
+          "line": 32,
+          "label": "Each pair uses identical training and test rows. The added noise sensor increases average held-out mean squared error by about 0.020, with worse performance on four of eight seeds.",
+          "href": "figures/ablation-by-seed.png",
+          "reading_direction": "Each pair uses identical training and test rows. The added noise sensor increases average held-out mean squared error by about 0.020, with worse performance on four of eight seeds. The plotted values come from [ablation.py](ablation.py)."
+        }
+      ],
+      "directions_result": "consistent with plotted quantities, units and diagram semantics"
+    }
+  ]
+}

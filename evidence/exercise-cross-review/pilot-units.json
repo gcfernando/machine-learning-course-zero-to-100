@@ -1,0 +1,1052 @@
+{
+  "status": "passed",
+  "units": [
+    {
+      "id": "1.1.2",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Double [2,4,6] to [4,8,12], sum24, float32 buffer12 bytes and float64 buffer24 bytes. Change separate joblib literal too for parity.",
+        "retry": "Double [3,5] to [6,10], sum16, buffer8 bytes; worker overhead prevents a guaranteed speedup."
+      },
+      "fresh_fixtures": {
+        "main_sum": 24,
+        "main_float32_bytes": 12,
+        "main_float64_bytes": 24,
+        "retry_sum": 16,
+        "retry_float32_bytes": 8
+      },
+      "worked_source": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/examples/1.1.2.py",
+      "worked_stdout": "[2, 4, 6, 8]\n20 16\n100000000 100000001\nTrue\nprofile captured True\n[2, 4, 6, 8]",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "1.2.4",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Fit y=3x+1, predict13 at4; training mean baseline7.",
+        "retry": "Fit y=4x+2, predict22 at5; training mean baseline10."
+      },
+      "fresh_fixtures": {
+        "main_prediction": 13,
+        "main_baseline": 7,
+        "retry_prediction": 22,
+        "retry_baseline": 10
+      },
+      "worked_source": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/examples/1.2.4.py",
+      "worked_stdout": "[9.0]\n(3, 1)\n[0.0, 0.0, 0.0]\nbaseline 5.0\ntraining mean 5.0",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "1.2.5",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Eight int64 values use64 bytes; first-row view/copy shapes(4,); view mutation changes grid while copy retains zero.",
+        "retry": "Shape(3,2),48 bytes; two broadcast increments map to columns across three rows."
+      },
+      "fresh_fixtures": {
+        "main_bytes": 64,
+        "retry_bytes": 48,
+        "view_changes_original": true,
+        "copy_independent": true
+      },
+      "worked_source": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/examples/1.2.5.py",
+      "worked_stdout": "[[9, 1, 2], [3, 4, 5]] [0, 1, 2]\n(2, 3) (3,) int64 48\n[[19, 21, 32], [13, 24, 35]]\nsparse bytes 84\nsame results True\npositive measured times True",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "1.3.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Changed inputs [1,3,8] sum12; JSON round trip retains12. Record actual sys.executable rather than guessing.",
+        "retry": "[0,5] sums5; a restarted kernel loses that process remembered names/imports/resources."
+      },
+      "fresh_fixtures": {
+        "main_total": 12,
+        "retry_total": 5,
+        "actual_interpreter": "C:\\Program Files\\Python312\\python.exe"
+      },
+      "worked_source": "01-prerequisites-programming-and-tooling/03-supporting-tools/examples/1.3.1.py",
+      "worked_stdout": "[2, 4, 6] 12\ninterpreter identified True\nenvironment recorded True\n12",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "1.3.4",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Matrix output[[3],[7]], four multiplications,8 float32 output bytes.",
+        "retry": "Output[[8]], three multiplications,4 output bytes."
+      },
+      "fresh_fixtures": {
+        "main": [
+          [
+            3.0
+          ],
+          [
+            7.0
+          ]
+        ],
+        "main_multiplications": 4,
+        "main_bytes": 8,
+        "retry": [
+          [
+            8.0
+          ]
+        ],
+        "retry_multiplications": 3,
+        "retry_bytes": 4
+      },
+      "worked_source": "01-prerequisites-programming-and-tooling/03-supporting-tools/examples/1.3.4.py",
+      "worked_stdout": "[[3.0, 3.0, 3.0, 3.0], [12.0, 12.0, 12.0, 12.0]]\n(2, 4) 32\nmultiplications 24\ninput bytes 72",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "7.4",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "14 is unflagged,42 flagged under strict >30; keep verified pressure-test observation with source context.",
+        "retry": "Preserve raw44 and record approved correction4.4 with evidence."
+      },
+      "fresh_fixtures": {
+        "main_flags": [
+          false,
+          true
+        ],
+        "retry_raw": 44,
+        "retry_approved_correction": 4.4,
+        "source_judgment": "manual review"
+      },
+      "worked_source": "examples/cleaning/7.4.py",
+      "worked_stdout": "22\nTrue",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "7.4.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "29,30,31 give False,False,True; boundary30 is unflagged.",
+        "retry": "34,35,36 against35 give False,False,True."
+      },
+      "fresh_fixtures": {
+        "main_flags": [
+          false,
+          false,
+          true
+        ],
+        "retry_flags": [
+          false,
+          false,
+          true
+        ]
+      },
+      "worked_source": "examples/cleaning/7.4.1.py",
+      "worked_stdout": "10 False\n12 False\n14 False\n16 False\n18 False\n40 True",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "7.4.1.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Largest adjacent gap22 units between17 and39.",
+        "retry": "Largest gap26 units between12 and38; preserve values during review."
+      },
+      "fresh_fixtures": {
+        "main_largest_gap": 22,
+        "retry_largest_gap": 26,
+        "unit": "reading units"
+      },
+      "worked_source": "examples/cleaning/7.4.1.1.py",
+      "worked_stdout": "22",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "7.4.1.2",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Mean13, SDsqrt245, z~1.725 unflagged; median5,MAD2,modified-z11.80375 flagged; inclusive fences[-13,31] flag40.",
+        "retry": "Translation by1 preserves distances/scores/flags; fences[-12,32]."
+      },
+      "fresh_fixtures": {
+        "main": {
+          "z": 1.7249667254998378,
+          "modified_z": 11.803749999999999,
+          "q1": 3.5,
+          "q3": 14.5,
+          "lower": -13.0,
+          "upper": 31.0,
+          "flags": [
+            false,
+            true,
+            true
+          ]
+        },
+        "retry": {
+          "z": 1.7249667254998378,
+          "modified_z": 11.803749999999999,
+          "q1": 4.5,
+          "q3": 15.5,
+          "lower": -12.0,
+          "upper": 32.0,
+          "flags": [
+            false,
+            true,
+            true
+          ]
+        }
+      },
+      "worked_source": "examples/cleaning/7.4.1.2.py",
+      "worked_stdout": "mean 261.25 z 1.732 flag False\nmedian 17.5 MAD 5.0 modified 132.539\nquartiles 13.75 265.0 fences -363.125 641.875\nIQR flag True",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "7.4.1.3",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Frozen IsolationForest returns[1,-1]; only10,12,14,16,18 fit. Outlier codes do not prove corruption.",
+        "retry": "Frozen codes[1,-1]; fitting later rows would change reference population."
+      },
+      "fresh_fixtures": {
+        "main_codes": [
+          1,
+          -1
+        ],
+        "retry_codes": [
+          1,
+          -1
+        ],
+        "fitting_values": [
+          10,
+          12,
+          14,
+          16,
+          18
+        ]
+      },
+      "worked_source": "examples/cleaning/7.4.1.3.py",
+      "worked_stdout": "[1, -1]\n[np.float64(0.129), np.float64(-0.01)]",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "7.4.2",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Retain verified45 with flag/context; quarantine many with invalid_count and raw text.",
+        "retry": "Retain80 flagged; quarantine -2 with negative_count reason."
+      },
+      "fresh_fixtures": {
+        "retained": [
+          45,
+          80
+        ],
+        "quarantined": [
+          "many",
+          "-2"
+        ],
+        "reasons": [
+          "invalid_count",
+          "negative_count"
+        ]
+      },
+      "worked_source": "examples/cleaning/7.4.2.py",
+      "worked_stdout": "40 30\n10",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "7.4.3",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Total60,mean12,median6; replacing40 by400 gives mean84,median6. Retain/cap20/median constants12,8,6 yield MAE14,38/3,12 on4,6,40. Zero spread prohibits scale division.",
+        "retry": "Total65,mean13,median7; replacing41 by401 gives mean85,median7. Key extended to compare cap8.8 and median7 plus fixed development MAEs, distinguishing refitting from frozen prediction."
+      },
+      "fresh_fixtures": {
+        "main_constants": [
+          12,
+          8,
+          6
+        ],
+        "main_mae": [
+          14,
+          12.666666666666666,
+          12
+        ],
+        "retry_constants": [
+          13,
+          8.8,
+          7
+        ],
+        "retry_mae": [
+          14.333333333333334,
+          12.933333333333334,
+          12.333333333333334
+        ],
+        "refitted_changed_constants": [
+          85,
+          8.8,
+          7
+        ],
+        "refitted_changed_mae": [
+          68.33333333333333,
+          12.933333333333334,
+          12.333333333333334
+        ],
+        "zero_spread_no_division": true
+      },
+      "worked_source": "examples/cleaning/7.4.3.py",
+      "worked_stdout": "110\n18.33\n15.0",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "32.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "practice/greeting.py prints the path; practice is folder and greeting.py the file.",
+        "retry": "work is folder and count.py is file; printed path work/count.py."
+      },
+      "fresh_fixtures": {
+        "main_output": "practice/greeting.py",
+        "retry_output": "work/count.py",
+        "path_parts_checked": true
+      },
+      "worked_source": "examples/topic-32.1.py",
+      "worked_stdout": "examples/hello.py",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "32.1.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Create examples/welcome.py, verify .py extension rather than .py.txt, print Welcome to my course.",
+        "retry": "Create examples/retry.py and run it to print Ready."
+      },
+      "fresh_fixtures": {
+        "main_output": "Welcome to my course",
+        "retry_output": "Ready",
+        "extension": ".py"
+      },
+      "worked_source": "examples/hello.py",
+      "worked_stdout": "I can run Python",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "32.2",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Saved greeting run prints I opened my course; check current directory and exact path after a missing-file error.",
+        "retry": "Saved change with same command prints My next attempt."
+      },
+      "fresh_fixtures": {
+        "main_output": "I opened my course",
+        "retry_output": "My next attempt"
+      },
+      "worked_source": "examples/topic-32.2.py",
+      "worked_stdout": "Python ran this file",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "32.2.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "An actual newly created venv interpreter runs My first run; misspelled helloo.py fails and corrected hello.py recovers. Record observed version.",
+        "retry": "Same environment interpreter runs Again; interpreter path is the first command component."
+      },
+      "fresh_fixtures": {
+        "venv_interpreter": "C:\\Users\\Gehan\\AppData\\Local\\Temp\\pilot-exercises-ydn74_2j\\environment\\Scripts\\python.exe",
+        "version": "Python 3.12.10",
+        "missing_path_status": 2,
+        "recovered_output": "My first run",
+        "retry_output": "Again"
+      },
+      "worked_source": "examples/hello.py",
+      "worked_stdout": "I can run Python",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "32.3",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Two is below cutoff3, comparisonFalse; this is a rule output, not proof of future delivery.",
+        "retry": "Five and exactly three both giveTrue."
+      },
+      "fresh_fixtures": {
+        "main": false,
+        "retry": [
+          true,
+          true
+        ]
+      },
+      "worked_source": "examples/topic-32.3.py",
+      "worked_stdout": "True",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "32.3.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "PredictionsNo,Yes,Yes produce2/3 agreements; G is a false alarm.",
+        "retry": "No,Yes versusYes,Yes gives1/2; first is a missed delay."
+      },
+      "fresh_fixtures": {
+        "main_predictions": [
+          "No",
+          "Yes",
+          "Yes"
+        ],
+        "main_agreements": 2,
+        "retry_predictions": [
+          "No",
+          "Yes"
+        ],
+        "retry_agreements": 1
+      },
+      "worked_source": "examples/first_run.py",
+      "worked_stdout": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "32.3.2",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Threshold scores3,4,3 choose3 before final row; five predictsYes despite observedNo. Final outcome cannot select the frozen rule.",
+        "retry": "Scores3,2 choose2; four predictsYes."
+      },
+      "fresh_fixtures": {
+        "main_scores": [
+          3,
+          4,
+          3
+        ],
+        "main_threshold": 3,
+        "main_final_prediction": true,
+        "retry_scores": [
+          3,
+          2
+        ],
+        "retry_threshold": 2,
+        "retry_prediction": true
+      },
+      "worked_source": "examples/first_fitted_rule.py",
+      "worked_stdout": "3 2\n4 3\n5 2\nChosen threshold: 4\nEvaluation correct: 2 of 3",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "32.4",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Four tasks minus three independent completions leavesone; plan a new explanation attempt.",
+        "retry": "Five minus two leaves three; learner must select an actual action/date. No learner score inferred."
+      },
+      "fresh_fixtures": {
+        "main_remaining": 1,
+        "retry_remaining": 3,
+        "practice_plan": "manually reviewed; no learner-performance claim"
+      },
+      "worked_source": "32-getting-started-from-zero/04-entry-diagnostic/README.md first unchanged Python block",
+      "worked_stdout": "1",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "32.4.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Two/six marks total8 minutes,mean4; movingtwo squares equalizes rows. Placement depends on actual action independence.",
+        "retry": "One/seven total8,mean4; movethree squares. Numeric check does not establish a learner placement score."
+      },
+      "fresh_fixtures": {
+        "main_total_minutes": 8,
+        "main_mean_minutes": 4,
+        "retry_total_minutes": 8,
+        "retry_mean_minutes": 4,
+        "actual_learner_score": null
+      },
+      "worked_source": "32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md first unchanged Python block",
+      "worked_stdout": "8\n4.0",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "33.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "First tray4 parcels, total6 parcels; first output measures the first tray rather than the total.",
+        "retry": "Empty first tray prints0; total5 parcels."
+      },
+      "fresh_fixtures": {
+        "main_first_count": 4,
+        "main_total": 6,
+        "retry_first_count": 0,
+        "retry_total": 5
+      },
+      "worked_source": "33-math-bridge/01-arithmetic/count.py",
+      "worked_stdout": "2\n5",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "33.1.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "180seconds=3minutes; D5minutes is slower,mean4 minutes.",
+        "retry": "60seconds=1minute; F3minutes is slower,mean2 minutes."
+      },
+      "fresh_fixtures": {
+        "main_minutes": 3,
+        "main_mean": 4,
+        "retry_minutes": 1,
+        "retry_mean": 2
+      },
+      "worked_source": "33-math-bridge/01-arithmetic/times.py",
+      "worked_stdout": "2.0\n3.0",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Six data records; header supplies field names.",
+        "retry": "Four records; header excluded."
+      },
+      "fresh_fixtures": {
+        "main_records": 6,
+        "retry_records": 4,
+        "header_not_a_record": true
+      },
+      "worked_source": "examples/cleaning/40.1.py",
+      "worked_stdout": "7",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.1.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "OrderX1 identity known, count missing; blank is not automaticallyzero.",
+        "retry": "Recorded0 is valid and observed."
+      },
+      "fresh_fixtures": {
+        "blank_is_missing": true,
+        "zero_is_recorded": true
+      },
+      "worked_source": "examples/cleaning/40.1.1.py",
+      "worked_stdout": "A003 ''",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.2",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Eight minus one duplicate minus two invalid givesfive accepted; all reports accounted.",
+        "retry": "Nine minus two duplicates minus one invalid givessix accepted."
+      },
+      "fresh_fixtures": {
+        "main_accepted": 5,
+        "retry_accepted": 6
+      },
+      "worked_source": "examples/cleaning/40.2.py",
+      "worked_stdout": "7",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.2.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Both Q1 variants quarantined conflicting_id with original rawfields; do not silently keepfirst.",
+        "retry": "Keep Q2,Q3 as distinct IDs despite equalcount8."
+      },
+      "fresh_fixtures": {
+        "conflicting_Q1_both_quarantined": true,
+        "equal_quantity_separate_ids_preserved": true
+      },
+      "worked_source": "examples/cleaning/40.2.1.py",
+      "worked_stdout": "standard",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.2.2",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Trainingmedian6; later100 cannot influencefill6.",
+        "retry": "Trainingmedian7; later200 cannot influencefill7."
+      },
+      "fresh_fixtures": {
+        "main_replacement": 6,
+        "retry_replacement": 7,
+        "training_only": true
+      },
+      "worked_source": "examples/cleaning/40.2.2.py",
+      "worked_stdout": "[2, 4, 4, 40]\n4.0",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.3",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Cleaned80,6;80 retained with >20 highflag.",
+        "retry": "90,7;90 retained flagged."
+      },
+      "fresh_fixtures": {
+        "main_counts": [
+          80,
+          6
+        ],
+        "retry_counts": [
+          90,
+          7
+        ],
+        "flags": [
+          true,
+          false
+        ]
+      },
+      "worked_source": "examples/cleaning/40.3.py",
+      "worked_stdout": "[100, 4]",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.3.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "UnknownMoon receivescount5; rawMoon survives service_unknown audit.",
+        "retry": "Blankservice is missing, count6, raw blanks retained in audit."
+      },
+      "fresh_fixtures": {
+        "main_count": 5,
+        "main_category": "unknown",
+        "raw_Moon_preserved": true,
+        "retry_count": 6,
+        "retry_category": "missing",
+        "raw_blank_preserved": true
+      },
+      "worked_source": "examples/cleaning/40.3.1.py",
+      "worked_stdout": "4\nTrue",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.3.2",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Actual CLI later summary raw3 clean2 duplicate0 quarantined1 replacement4; nonexistentpath exits2, correctedpath recovers.",
+        "retry": "Wrongquantityheader exits2; restoring order_id,service,items recovers."
+      },
+      "fresh_fixtures": {
+        "later_summary": "raw=3 clean=2 duplicate=0 quarantined=1 replacement=4",
+        "missing_file_status": 2,
+        "wrong_header_status": 2,
+        "path_and_header_recovery": true
+      },
+      "worked_source": "examples/cleaning/40.3.2.py",
+      "worked_stdout": "5 ['duplicate', 'invalid_count']",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.3.3",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "us-v1 makes03 month:2026-03-04, amount2.50, ID0007 and regionNA preserved.",
+        "retry": "2026-12-31, ID0008 and amountmissing."
+      },
+      "fresh_fixtures": {
+        "main_id": "0007",
+        "main_date": "2026-03-04",
+        "main_amount": "2.50",
+        "region": "NA",
+        "retry_id": "0008",
+        "retry_date": "2026-12-31",
+        "retry_amount": null
+      },
+      "worked_source": "examples/cleaning/40.3.3.py",
+      "worked_stdout": "00123 1,25 NA",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.4",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Stockmedian5;6 trainingreports yield4 accepted,duplicateS2,invalidS5. Later99 retained flagged/unknownwest; blank becomes5; fittedcontract unchanged.",
+        "retry": "Median7;4 accepted retrytrainingrows,duplicateR2,invalidR5;88 retained flagged/unknown and laterblank7."
+      },
+      "fresh_fixtures": {
+        "main_clean": [
+          {
+            "order_id": "S1",
+            "service": "north",
+            "items": 3,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "S2",
+            "service": "south",
+            "items": 5,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "S3",
+            "service": "north",
+            "items": 9,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "S4",
+            "service": "south",
+            "items": 5,
+            "filled": true,
+            "high": false
+          }
+        ],
+        "main_audit": [
+          {
+            "order_id": "S2",
+            "service": "south",
+            "items": "5",
+            "reason": "duplicate"
+          },
+          {
+            "order_id": "S5",
+            "service": "north",
+            "items": "many",
+            "reason": "invalid_count"
+          }
+        ],
+        "later_clean": [
+          {
+            "order_id": "T1",
+            "service": "unknown",
+            "items": 99,
+            "filled": false,
+            "high": true
+          },
+          {
+            "order_id": "T2",
+            "service": "north",
+            "items": 5,
+            "filled": true,
+            "high": false
+          }
+        ],
+        "later_audit": [
+          {
+            "order_id": "T1",
+            "service": "west",
+            "items": "99",
+            "reason": "service_unknown"
+          }
+        ],
+        "replacement": 5,
+        "retry_clean": [
+          {
+            "order_id": "R1",
+            "service": "north",
+            "items": 2,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "R2",
+            "service": "north",
+            "items": 7,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "R3",
+            "service": "north",
+            "items": 11,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "R4",
+            "service": "north",
+            "items": 7,
+            "filled": true,
+            "high": false
+          }
+        ],
+        "retry_audit": [
+          {
+            "order_id": "R2",
+            "service": "north",
+            "items": "7",
+            "reason": "duplicate"
+          },
+          {
+            "order_id": "R5",
+            "service": "north",
+            "items": "bad",
+            "reason": "invalid_count"
+          }
+        ],
+        "retry_later": [
+          {
+            "order_id": "U1",
+            "service": "unknown",
+            "items": 88,
+            "filled": false,
+            "high": true
+          },
+          {
+            "order_id": "U2",
+            "service": "north",
+            "items": 7,
+            "filled": true,
+            "high": false
+          }
+        ],
+        "retry_replacement": 7
+      },
+      "worked_source": "examples/cleaning/40.4.py",
+      "worked_stdout": "4",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "40.4.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "AcceptedS1=3,S2=5,S3=9,S4=5filled; T1=99high/unknownwest,T2=5filled. T1 remains valid despite reviewflag.",
+        "retry": "R1=2,R2=7,R3=11,R4=7filled; duplicateR2,invalidR5;U1=88high/unknownwest,U2=7fillednorth; rawwest audited."
+      },
+      "fresh_fixtures": {
+        "main_clean": [
+          {
+            "order_id": "S1",
+            "service": "north",
+            "items": 3,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "S2",
+            "service": "south",
+            "items": 5,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "S3",
+            "service": "north",
+            "items": 9,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "S4",
+            "service": "south",
+            "items": 5,
+            "filled": true,
+            "high": false
+          }
+        ],
+        "main_audit": [
+          {
+            "order_id": "S2",
+            "service": "south",
+            "items": "5",
+            "reason": "duplicate"
+          },
+          {
+            "order_id": "S5",
+            "service": "north",
+            "items": "many",
+            "reason": "invalid_count"
+          }
+        ],
+        "later_clean": [
+          {
+            "order_id": "T1",
+            "service": "unknown",
+            "items": 99,
+            "filled": false,
+            "high": true
+          },
+          {
+            "order_id": "T2",
+            "service": "north",
+            "items": 5,
+            "filled": true,
+            "high": false
+          }
+        ],
+        "later_audit": [
+          {
+            "order_id": "T1",
+            "service": "west",
+            "items": "99",
+            "reason": "service_unknown"
+          }
+        ],
+        "replacement": 5,
+        "retry_clean": [
+          {
+            "order_id": "R1",
+            "service": "north",
+            "items": 2,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "R2",
+            "service": "north",
+            "items": 7,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "R3",
+            "service": "north",
+            "items": 11,
+            "filled": false,
+            "high": false
+          },
+          {
+            "order_id": "R4",
+            "service": "north",
+            "items": 7,
+            "filled": true,
+            "high": false
+          }
+        ],
+        "retry_audit": [
+          {
+            "order_id": "R2",
+            "service": "north",
+            "items": "7",
+            "reason": "duplicate"
+          },
+          {
+            "order_id": "R5",
+            "service": "north",
+            "items": "bad",
+            "reason": "invalid_count"
+          }
+        ],
+        "retry_later": [
+          {
+            "order_id": "U1",
+            "service": "unknown",
+            "items": 88,
+            "filled": false,
+            "high": true
+          },
+          {
+            "order_id": "U2",
+            "service": "north",
+            "items": 7,
+            "filled": true,
+            "high": false
+          }
+        ],
+        "retry_replacement": 7
+      },
+      "worked_source": "examples/cleaning/40.4.1.py",
+      "worked_stdout": "True 4",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "33.1.1.1",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "Three of six on time=50%; six in three hours=2 orders/hour.",
+        "retry": "Two of eight=25%; eight in two hours=4 orders/hour."
+      },
+      "fresh_fixtures": {
+        "main_percentage": 50,
+        "main_orders_per_hour": 2,
+        "retry_percentage": 25,
+        "retry_orders_per_hour": 4
+      },
+      "worked_source": "33-math-bridge/01-arithmetic/share.py",
+      "worked_stdout": "0.75\n75.0\n2.0",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    },
+    {
+      "id": "33.1.st01",
+      "status": "passed",
+      "main_review": "passed",
+      "retry_review": "passed",
+      "independent_solutions": {
+        "main": "New shelf count7, change+5 parcels.",
+        "retry": "Four remain, change-2 parcels."
+      },
+      "fresh_fixtures": {
+        "main_new_count": 7,
+        "main_change": 5,
+        "retry_new_count": 4,
+        "retry_change": -2
+      },
+      "worked_source": "33-math-bridge/01-arithmetic/change.py",
+      "worked_stdout": "-2",
+      "review_type": "expert solution review plus executable fixtures; learner transfer not observed"
+    }
+  ],
+  "unit_count": 36,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "limitations": "Qualitative answers manually reviewed; file/CLI fixtures do not establish GUI/editor usability, learning outcomes or cross-platform execution."
+}

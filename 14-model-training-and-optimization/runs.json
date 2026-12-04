@@ -1,0 +1,135 @@
+[
+  {
+    "node": "14.1",
+    "script": "14-model-training-and-optimization/01-loss-functions/examples/14.1.py",
+    "sha256": "ed4c8532e2571ec3812667ec379ff10b210c6fac2b0c54261bbf80c43bb8faf3",
+    "output": "[5.0, 2.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.1.1",
+    "script": "14-model-training-and-optimization/01-loss-functions/examples/14.1.1.py",
+    "sha256": "ed5b9ae01c9f4c44479e84269b63d553785f8ada0211c64b039f751a7b27e2d1",
+    "output": "[5.0, 2.0, 1.5]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.1.2",
+    "script": "14-model-training-and-optimization/01-loss-functions/examples/14.1.2.py",
+    "sha256": "6961bd2553a74a507c56b7aff45c124db80683860c30c305b1c330b2dc573f62",
+    "output": "[0.223144, 1.609438]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.1.3",
+    "script": "14-model-training-and-optimization/01-loss-functions/examples/14.1.3.py",
+    "sha256": "290334dbfd147b2b5c935975faec9651775d22d807b999900a836af588e55ce0",
+    "output": "[0.126928, 2.126928]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.2",
+    "script": "14-model-training-and-optimization/02-optimization-algorithms/examples/14.2.py",
+    "sha256": "5c007e94ea0f7580494410faa116a7f52110dc4f743b81db488b0e3cb2b15349",
+    "output": "[0.0, 0.6]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.2.1",
+    "script": "14-model-training-and-optimization/02-optimization-algorithms/examples/14.2.1.py",
+    "sha256": "a87146080be0be9357475818bb9c8ce669d47211babf16d26fdec497ec3bbcb1",
+    "output": "[0.6, 1.12]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.2.2",
+    "script": "14-model-training-and-optimization/02-optimization-algorithms/examples/14.2.2.py",
+    "sha256": "2d7e32f32f83147671e8a8b9a65303d06632dee0ec3437da8c28b5d09c4be4eb",
+    "output": "[3.0, 2.8, 2.42]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.2.3",
+    "script": "14-model-training-and-optimization/02-optimization-algorithms/examples/14.2.3.py",
+    "sha256": "1e6ce6d89cf18227d23971072fba4e64e26867b00d20489a8dd12eb82740a978",
+    "output": "[0.1, 0.085355, 0.05, 0.014645, 0.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.2.4",
+    "script": "14-model-training-and-optimization/02-optimization-algorithms/examples/14.2.4.py",
+    "sha256": "58e4c982ee6d5d4e03d2b1828db1f24357f98226c89a592e44a24243163b0aba",
+    "output": "[5.0, 2.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.3",
+    "script": "14-model-training-and-optimization/03-regularization-techniques/examples/14.3.py",
+    "sha256": "2a25c791f2fa753ee5b9c234f0affb6f6bb4148a90afa6a3ade9597b29c1452f",
+    "output": "[1.1, 0.8, 1.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.3.1",
+    "script": "14-model-training-and-optimization/03-regularization-techniques/examples/14.3.1.py",
+    "sha256": "22c400bdfdc3034b5c1fafbf02339a3b009cc5320124f671c06296b5c04e5e2a",
+    "output": "[1.965, 1.955]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.3.2",
+    "script": "14-model-training-and-optimization/03-regularization-techniques/examples/14.3.2.py",
+    "sha256": "aeded70d43211a58bc5b6d8ded686251bd214ea7cad17d6144fdbee521846849",
+    "output": "selected epoch 3\n[5.0, 3.0, 2.0, 2.4]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.3.3",
+    "script": "14-model-training-and-optimization/03-regularization-techniques/examples/14.3.3.py",
+    "sha256": "86980c30b357555ba023ca03428d09b1b6ddfe8cdbda183f774fcff9d328fe07",
+    "output": "[8.0, 10.0, 12.0, 10.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.4",
+    "script": "14-model-training-and-optimization/04-hyperparameter-optimization/examples/14.4.py",
+    "sha256": "07053f2d0f7af600d94ea82f1c4568880f433a1f95810d27d80ed76e045f3fb9",
+    "output": "[3.0, 6.0, 12.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.4.1",
+    "script": "14-model-training-and-optimization/04-hyperparameter-optimization/examples/14.4.1.py",
+    "sha256": "5311f05b512503840db50328b4f2ddb3acd20a2194732628ccfc7f4a90716991",
+    "output": "selected B\n[0.8, 0.6, 0.7]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.4.2",
+    "script": "14-model-training-and-optimization/04-hyperparameter-optimization/examples/14.4.2.py",
+    "sha256": "e7a6e4a594fd36687e3977ec8a34f139e4d220b27eeda3fc8e6f3d2fdd5b075e",
+    "output": "[0.075039, 0.491633, 0.212352, 0.004738]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.4.3",
+    "script": "14-model-training-and-optimization/04-hyperparameter-optimization/examples/14.4.3.py",
+    "sha256": "e279e793057ae5e3c9497c852f5b96d75875425f0fc712f8bb9e0884dcb49ab5",
+    "output": "selected under budget candidate\n[1.0, 5.0, 50.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.5",
+    "script": "14-model-training-and-optimization/05-training-workflow-and-diagnostics/examples/14.5.py",
+    "sha256": "6bdb3b1d49890570c2bc6c387b23fa1ecd33fc550a30a40339e780b8a1d09547",
+    "output": "[1.2, 0.9, 0.8, 1.0]\n",
+    "status": "passed"
+  },
+  {
+    "node": "14.5.1",
+    "script": "14-model-training-and-optimization/05-training-workflow-and-diagnostics/examples/14.5.1.py",
+    "sha256": "53e81dd416cb0b110e66ac0fab7727d3a817d3247ea730a0e709b6a8ef1b9dc4",
+    "output": "gradient agreement True\n[4.0, 4.0]\n",
+    "status": "passed"
+  }
+]

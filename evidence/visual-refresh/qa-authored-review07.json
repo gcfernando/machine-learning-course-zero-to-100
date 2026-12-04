@@ -1,0 +1,925 @@
+{
+  "reviewer": "Python Expert independent cross-review",
+  "method": "Opened all8 actual current contact sheets17 through24 (48panels). Initially found4 misleading directional-field diagrams; requested repair and reopened both changed sheets18/19 before passing. Also directly reopened the repaired novelty-score PNG. Independently checked source data separately.",
+  "count": 48,
+  "records": [
+    {
+      "id": "7.4",
+      "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.png",
+      "image_sha256": "7d23703960452d6d81b6c741ca1d698cea36fc6fa3a7e5e946e5ca19a151b92e",
+      "sheet": "evidence/visual-refresh/contact/authored-17.jpg",
+      "sheet_sha256": "7c4fffbe54b1312321d3667330b9e3dc4efac2e77820509a778691c98038b055",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Meter-reading coordinates share the same scale and show the22-unit final gap. Rule-result cards distinguish ordinary and robust outlier flags. The repaired mixed-sign score bar has a clear zero and legible separate value labels.",
+      "current_figure_content": {
+        "values": [
+          10,
+          12,
+          14,
+          16,
+          18,
+          40
+        ],
+        "limits": [
+          0,
+          45
+        ],
+        "unit": "Meter reading (units)",
+        "caption": "Ordinary gaps: 2 units. Final gap: 22 units.",
+        "layout": "proportional number line; alternating labels avoid overlap"
+      }
+    },
+    {
+      "id": "7.4.1",
+      "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.png",
+      "image_sha256": "c259f8fc97c84118c9c2640f0a8d21b4967f68507e82b80ef9c4c26a729cfd8a",
+      "sheet": "evidence/visual-refresh/contact/authored-17.jpg",
+      "sheet_sha256": "7c4fffbe54b1312321d3667330b9e3dc4efac2e77820509a778691c98038b055",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Meter-reading coordinates share the same scale and show the22-unit final gap. Rule-result cards distinguish ordinary and robust outlier flags. The repaired mixed-sign score bar has a clear zero and legible separate value labels.",
+      "current_figure_content": {
+        "values": [
+          10,
+          12,
+          14,
+          16,
+          18,
+          40
+        ],
+        "limits": [
+          0,
+          45
+        ],
+        "unit": "Meter reading (units)",
+        "caption": "Ordinary gaps: 2 units. Final gap: 22 units.",
+        "layout": "proportional number line; alternating labels avoid overlap"
+      }
+    },
+    {
+      "id": "7.4.1.1",
+      "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.1.png",
+      "image_sha256": "1b16910f75af08e46b0d0ed4274bfaf5e54b8bf2b422a47e7b8cf017826e6b97",
+      "sheet": "evidence/visual-refresh/contact/authored-17.jpg",
+      "sheet_sha256": "7c4fffbe54b1312321d3667330b9e3dc4efac2e77820509a778691c98038b055",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Meter-reading coordinates share the same scale and show the22-unit final gap. Rule-result cards distinguish ordinary and robust outlier flags. The repaired mixed-sign score bar has a clear zero and legible separate value labels.",
+      "current_figure_content": {
+        "values": [
+          10,
+          12,
+          14,
+          16,
+          18,
+          40
+        ],
+        "limits": [
+          0,
+          45
+        ],
+        "unit": "Meter reading (units)",
+        "caption": "Ordinary gaps: 2 units. Final gap: 22 units.",
+        "layout": "proportional number line; alternating labels avoid overlap"
+      }
+    },
+    {
+      "id": "7.4.1.2",
+      "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.2.png",
+      "image_sha256": "6c62b6d62fed162c68beaac00b30ac579f1d8841fcf30d201b3f4ce4d910b341",
+      "sheet": "evidence/visual-refresh/contact/authored-17.jpg",
+      "sheet_sha256": "7c4fffbe54b1312321d3667330b9e3dc4efac2e77820509a778691c98038b055",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Meter-reading coordinates share the same scale and show the22-unit final gap. Rule-result cards distinguish ordinary and robust outlier flags. The repaired mixed-sign score bar has a clear zero and legible separate value labels.",
+      "current_figure_content": {
+        "cells": [
+          "z-score: no flag",
+          "Modified z-score: flags 1000",
+          "IQR: flags 1000"
+        ],
+        "caption": "Different rules answer different deviation questions.",
+        "layout": "separate comparison cells, not a directional flow"
+      }
+    },
+    {
+      "id": "7.4.1.3",
+      "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.3.png",
+      "image_sha256": "410bf9697baa80aa433b13753a8f619886f33949cd2e0c081eb5c51de09adc5b",
+      "sheet": "evidence/visual-refresh/contact/authored-17.jpg",
+      "sheet_sha256": "7c4fffbe54b1312321d3667330b9e3dc4efac2e77820509a778691c98038b055",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Meter-reading coordinates share the same scale and show the22-unit final gap. Rule-result cards distinguish ordinary and robust outlier flags. The repaired mixed-sign score bar has a clear zero and legible separate value labels.",
+      "current_figure_content": {
+        "names": [
+          "Later reading 14",
+          "Later reading 40"
+        ],
+        "values": [
+          0.129,
+          -0.01
+        ],
+        "unit": "Novelty score (rounded to 3 decimals)",
+        "zero_baseline": true,
+        "layout": "horizontal quantitative bars"
+      }
+    },
+    {
+      "id": "7.4.2",
+      "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.2.png",
+      "image_sha256": "d2343ba9c26cf0ac9bbff0d36fffb328971936383df335981eac4280b02cfb2a",
+      "sheet": "evidence/visual-refresh/contact/authored-17.jpg",
+      "sheet_sha256": "7c4fffbe54b1312321d3667330b9e3dc4efac2e77820509a778691c98038b055",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Meter-reading coordinates share the same scale and show the22-unit final gap. Rule-result cards distinguish ordinary and robust outlier flags. The repaired mixed-sign score bar has a clear zero and legible separate value labels.",
+      "current_figure_content": {
+        "values": [
+          10,
+          12,
+          14,
+          16,
+          18,
+          40
+        ],
+        "limits": [
+          0,
+          45
+        ],
+        "unit": "Meter reading (units)",
+        "caption": "Ordinary gaps: 2 units. Final gap: 22 units.",
+        "layout": "proportional number line; alternating labels avoid overlap"
+      }
+    },
+    {
+      "id": "7.4.3",
+      "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.3.png",
+      "image_sha256": "217e5fc25131158048f7c4672a03b883523b32d940bdc9d326157c625745b462",
+      "sheet": "evidence/visual-refresh/contact/authored-18.jpg",
+      "sheet_sha256": "ebdf2b69479b79cd5fd809ecbb5b999d1e804b99c9df75bfe2af9a19c899ec52",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Number-line labels and units are legible. Reopened the updated composite: field/type and Boolean mapping cases now use independent cells without false transformation arrows; raw-to-token and departure/arrival flows retain their appropriate order.",
+      "current_figure_content": {
+        "values": [
+          10,
+          12,
+          14,
+          16,
+          18,
+          40
+        ],
+        "limits": [
+          0,
+          45
+        ],
+        "unit": "Meter reading (units)",
+        "caption": "Ordinary gaps: 2 units. Final gap: 22 units.",
+        "layout": "proportional number line; alternating labels avoid overlap"
+      }
+    },
+    {
+      "id": "7.5",
+      "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5.png",
+      "image_sha256": "584ce62214f5148ea06306d41e1ebcd749e4d2233fefe816fe44d7590a38ff1d",
+      "sheet": "evidence/visual-refresh/contact/authored-18.jpg",
+      "sheet_sha256": "ebdf2b69479b79cd5fd809ecbb5b999d1e804b99c9df75bfe2af9a19c899ec52",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Number-line labels and units are legible. Reopened the updated composite: field/type and Boolean mapping cases now use independent cells without false transformation arrows; raw-to-token and departure/arrival flows retain their appropriate order.",
+      "current_figure_content": {
+        "cells": [
+          "ID: 001",
+          "Count: 0",
+          "Active: True"
+        ],
+        "caption": "Read these independent fields or mappings separately. Card sizes do not encode quantities.",
+        "layout": "separate comparison cells, not a directional flow"
+      }
+    },
+    {
+      "id": "7.5.1",
+      "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-1.png",
+      "image_sha256": "622e31f5fe6517895f45fb42c77a71ead20d31a8d81ec4cf933757344dd3cba6",
+      "sheet": "evidence/visual-refresh/contact/authored-18.jpg",
+      "sheet_sha256": "ebdf2b69479b79cd5fd809ecbb5b999d1e804b99c9df75bfe2af9a19c899ec52",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Number-line labels and units are legible. Reopened the updated composite: field/type and Boolean mapping cases now use independent cells without false transformation arrows; raw-to-token and departure/arrival flows retain their appropriate order.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Raw: NOT late",
+          "Tokens: not | late"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "7.5.2",
+      "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-2.png",
+      "image_sha256": "5306d8f3eef7e9dceb79d115776cba3da01aabf273730cd0416e23f7d0710b8a",
+      "sheet": "evidence/visual-refresh/contact/authored-18.jpg",
+      "sheet_sha256": "ebdf2b69479b79cd5fd809ecbb5b999d1e804b99c9df75bfe2af9a19c899ec52",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Number-line labels and units are legible. Reopened the updated composite: field/type and Boolean mapping cases now use independent cells without false transformation arrows; raw-to-token and departure/arrival flows retain their appropriate order.",
+      "current_figure_content": {
+        "cells": [
+          "Y → true",
+          "N → false",
+          "blank → absent"
+        ],
+        "caption": "Read these independent fields or mappings separately. Card sizes do not encode quantities.",
+        "layout": "separate comparison cells, not a directional flow"
+      }
+    },
+    {
+      "id": "7.5.3",
+      "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-3.png",
+      "image_sha256": "cffeefd17de7407fce33acebd8c567421823dee45bf99c05500ace7ceffb3a83",
+      "sheet": "evidence/visual-refresh/contact/authored-18.jpg",
+      "sheet_sha256": "ebdf2b69479b79cd5fd809ecbb5b999d1e804b99c9df75bfe2af9a19c899ec52",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Number-line labels and units are legible. Reopened the updated composite: field/type and Boolean mapping cases now use independent cells without false transformation arrows; raw-to-token and departure/arrival flows retain their appropriate order.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "09:00 +02 = 07:00 UTC",
+          "Arrival 08:00 UTC"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "7.5.4",
+      "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-4.png",
+      "image_sha256": "a427a5293be9cb5ee40d9104d9dd7adfbd89b4231c3d85e99d0c100fc96f5fd0",
+      "sheet": "evidence/visual-refresh/contact/authored-18.jpg",
+      "sheet_sha256": "ebdf2b69479b79cd5fd809ecbb5b999d1e804b99c9df75bfe2af9a19c899ec52",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Number-line labels and units are legible. Reopened the updated composite: field/type and Boolean mapping cases now use independent cells without false transformation arrows; raw-to-token and departure/arrival flows retain their appropriate order.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "ID ends 992",
+          "ID ends 993",
+          "float can collide"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "7.5.5",
+      "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-5.png",
+      "image_sha256": "39ba8e435e7de81a463ffbdf7dca4eb56315ccaa8ecb2728a618fa8dc48c1339",
+      "sheet": "evidence/visual-refresh/contact/authored-19.jpg",
+      "sheet_sha256": "d5ecc1f5c33d6bd2c1dfd98bd9be9e41ca5cfb1200605ab0cb5f3d9bbdef0f6e",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened updated composite: media rows and node/edge facts now occupy independent comparison cells. Resampling and encoding diagrams show the stated input and output, with complete visible numbers and wrapping.",
+      "current_figure_content": {
+        "cells": [
+          "Row 1: 10 20 30",
+          "Row 2: 0 255 90"
+        ],
+        "caption": "Read these independent fields or mappings separately. Card sizes do not encode quantities.",
+        "layout": "separate comparison cells, not a directional flow"
+      }
+    },
+    {
+      "id": "7.5.6",
+      "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-6.png",
+      "image_sha256": "88b63771782da873e16fc7d8aa2d3c00429dbb224dbba2ae3a5137c5bdd5c943",
+      "sheet": "evidence/visual-refresh/contact/authored-19.jpg",
+      "sheet_sha256": "d5ecc1f5c33d6bd2c1dfd98bd9be9e41ca5cfb1200605ab0cb5f3d9bbdef0f6e",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened updated composite: media rows and node/edge facts now occupy independent comparison cells. Resampling and encoding diagrams show the stated input and output, with complete visible numbers and wrapping.",
+      "current_figure_content": {
+        "cells": [
+          "A: 51°,10°",
+          "B: 92°,11°",
+          "Edge A → C"
+        ],
+        "caption": "Read these independent fields or mappings separately. Card sizes do not encode quantities.",
+        "layout": "separate comparison cells, not a directional flow"
+      }
+    },
+    {
+      "id": "7.6",
+      "image": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/figures/7-6.png",
+      "image_sha256": "77c7bf718517fe864c688c6cf7f2de7b1bacd4849c95cc4cc94896512337df11",
+      "sheet": "evidence/visual-refresh/contact/authored-19.jpg",
+      "sheet_sha256": "d5ecc1f5c33d6bd2c1dfd98bd9be9e41ca5cfb1200605ab0cb5f3d9bbdef0f6e",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened updated composite: media rows and node/edge facts now occupy independent comparison cells. Resampling and encoding diagrams show the stated input and output, with complete visible numbers and wrapping.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Original: 2 in 20",
+          "Resampled: 18 in 36"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "7.6.1",
+      "image": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/figures/7-6-1.png",
+      "image_sha256": "a9c4624db93fc86fea777f05c4c641bae67e5a01b46439022d2c702ac4b4431f",
+      "sheet": "evidence/visual-refresh/contact/authored-19.jpg",
+      "sheet_sha256": "d5ecc1f5c33d6bd2c1dfd98bd9be9e41ca5cfb1200605ab0cb5f3d9bbdef0f6e",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened updated composite: media rows and node/edge facts now occupy independent comparison cells. Resampling and encoding diagrams show the stated input and output, with complete visible numbers and wrapping.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Fit 0.1",
+          "Oversample 0.5",
+          "Calibrate on real mix"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.1",
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1.png",
+      "image_sha256": "1b56ada61191dcd099f654d8d37410461f82bc7e9edd69fe1acf764816ef5539",
+      "sheet": "evidence/visual-refresh/contact/authored-19.jpg",
+      "sheet_sha256": "d5ecc1f5c33d6bd2c1dfd98bd9be9e41ca5cfb1200605ab0cb5f3d9bbdef0f6e",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened updated composite: media rows and node/edge facts now occupy independent comparison cells. Resampling and encoding diagrams show the stated input and output, with complete visible numbers and wrapping.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — \"Blue\"",
+          "Fitting and representation — Turn category names into model inputs",
+          "Checked result — [[0, 1, 0]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.1.1",
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-1.png",
+      "image_sha256": "88016c10d4b3382ebbc09c715ade4a2807ad7b4f115c857bda28c772b56e4d1d",
+      "sheet": "evidence/visual-refresh/contact/authored-19.jpg",
+      "sheet_sha256": "d5ecc1f5c33d6bd2c1dfd98bd9be9e41ca5cfb1200605ab0cb5f3d9bbdef0f6e",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Reopened updated composite: media rows and node/edge facts now occupy independent comparison cells. Resampling and encoding diagrams show the stated input and output, with complete visible numbers and wrapping.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — \"Green\"",
+          "Fitting and representation — Give an unordered category its own column",
+          "Checked result — [0, 0, 1]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.1.2",
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-2.png",
+      "image_sha256": "1c38a041c22d4d44dc5cc67100e36f2a397eef6f83a96f89f58cf1f2bdecd0eb",
+      "sheet": "evidence/visual-refresh/contact/authored-20.jpg",
+      "sheet_sha256": "80e9f34a3112a7acc4524f56542a9ccc198b1dd197d92dedd987fa340d15356b",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Each encoding/scaling query and checked output is visible and matches the explicit reviewed case. Multi-value arrays remain complete; arrows indicate transformation rather than a quantitative scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — \"Medium\"",
+          "Fitting and representation — Encode a true order explicitly",
+          "Checked result — 1"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.1.3",
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-3.png",
+      "image_sha256": "9e6e2df90f83cada17be3075b41c339b884826df10085bbed5880b7dd460ccfa",
+      "sheet": "evidence/visual-refresh/contact/authored-20.jpg",
+      "sheet_sha256": "80e9f34a3112a7acc4524f56542a9ccc198b1dd197d92dedd987fa340d15356b",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Each encoding/scaling query and checked output is visible and matches the explicit reviewed case. Multi-value arrays remain complete; arrows indicate transformation rather than a quantitative scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [0,0,1,1]",
+          "Fitting and representation — Keep target information out of a row’s encoding",
+          "Checked result — [1.0, 1.0, 0.0, 0.0]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.1.4",
+      "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-4.png",
+      "image_sha256": "d519dee2a5e81e3205ce52fa153170d5d027d36d435bdfffef856ef202f734c3",
+      "sheet": "evidence/visual-refresh/contact/authored-20.jpg",
+      "sheet_sha256": "80e9f34a3112a7acc4524f56542a9ccc198b1dd197d92dedd987fa340d15356b",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Each encoding/scaling query and checked output is visible and matches the explicit reviewed case. Multi-value arrays remain complete; arrows indicate transformation rather than a quantitative scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — \"north\"",
+          "Fitting and representation — Control a growing category vocabulary",
+          "Checked result — 2 0.5 north"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.2",
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2.png",
+      "image_sha256": "a901d25e5211fbd6d146062718f37c4de5d292edf1673c09231b02e81da5c68d",
+      "sheet": "evidence/visual-refresh/contact/authored-20.jpg",
+      "sheet_sha256": "80e9f34a3112a7acc4524f56542a9ccc198b1dd197d92dedd987fa340d15356b",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Each encoding/scaling query and checked output is visible and matches the explicit reviewed case. Multi-value arrays remain complete; arrows indicate transformation rather than a quantitative scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 60",
+          "Fitting and representation — Choose a scale in the fitting partition",
+          "Checked result — 0.5"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.2.1",
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-1.png",
+      "image_sha256": "5706e831981483e0b4f86ea729474ae07d7429f04c76e733b476bdfe573197b3",
+      "sheet": "evidence/visual-refresh/contact/authored-20.jpg",
+      "sheet_sha256": "80e9f34a3112a7acc4524f56542a9ccc198b1dd197d92dedd987fa340d15356b",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Each encoding/scaling query and checked output is visible and matches the explicit reviewed case. Multi-value arrays remain complete; arrows indicate transformation rather than a quantitative scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 120",
+          "Fitting and representation — Test min-max scaling beyond its fitted endpoints",
+          "Checked result — 1.25 1.0"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.2.2",
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-2.png",
+      "image_sha256": "60388957aa30e5399e77bfbafee5ed122dc76c67d68f39c4bf2f2fcc118acdd9",
+      "sheet": "evidence/visual-refresh/contact/authored-20.jpg",
+      "sheet_sha256": "80e9f34a3112a7acc4524f56542a9ccc198b1dd197d92dedd987fa340d15356b",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Each encoding/scaling query and checked output is visible and matches the explicit reviewed case. Multi-value arrays remain complete; arrows indicate transformation rather than a quantitative scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 70",
+          "Fitting and representation — Reuse the training mean and spread",
+          "Checked result — 2.0"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.2.3",
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-3.png",
+      "image_sha256": "9687a185f05101f4c666290ef3fecdf2764447d596196a03219bacdcb03ec983",
+      "sheet": "evidence/visual-refresh/contact/authored-21.jpg",
+      "sheet_sha256": "a2d62a2885ede2552134aca2ddc9dfc3de37c1d0f4330ee78a0681f81d1ab5fb",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Log, robust/power/rank scaling, row normalization and feature calculations retain their input signs and exact scoped outputs. Titles wrap within the cards, and negative and fractional values are legible.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 100",
+          "Fitting and representation — State the logarithm base and its domain",
+          "Checked result — 4.615"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.2.4",
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-4.png",
+      "image_sha256": "81b563537dfffd389b701c4f52315e84d9f766982cc765385c866a99ced3f0b7",
+      "sheet": "evidence/visual-refresh/contact/authored-21.jpg",
+      "sheet_sha256": "a2d62a2885ede2552134aca2ddc9dfc3de37c1d0f4330ee78a0681f81d1ab5fb",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Log, robust/power/rank scaling, row normalization and feature calculations retain their input signs and exact scoped outputs. Titles wrap within the cards, and negative and fractional values are legible.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 1000",
+          "Fitting and representation — Measure robust scaling with an explicit quartile rule",
+          "Checked result — 3.9104"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.2.5",
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-5.png",
+      "image_sha256": "f9b5622e41ce4eab6960adfd0c21d7e5018f3c3c11ae9ff5ecc82ec2f87ab049",
+      "sheet": "evidence/visual-refresh/contact/authored-21.jpg",
+      "sheet_sha256": "a2d62a2885ede2552134aca2ddc9dfc3de37c1d0f4330ee78a0681f81d1ab5fb",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Log, robust/power/rank scaling, row normalization and feature calculations retain their input signs and exact scoped outputs. Titles wrap within the cards, and negative and fractional values are legible.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — -1",
+          "Fitting and representation — Fit a power transform inside training",
+          "Checked result — -0.7614"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.2.6",
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-6.png",
+      "image_sha256": "53ccdf5f486d19fc7de4d0a349b3954fa0d3abc7da9914b59de67f693bc959ec",
+      "sheet": "evidence/visual-refresh/contact/authored-21.jpg",
+      "sheet_sha256": "a2d62a2885ede2552134aca2ddc9dfc3de37c1d0f4330ee78a0681f81d1ab5fb",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Log, robust/power/rank scaling, row normalization and feature calculations retain their input signs and exact scoped outputs. Titles wrap within the cards, and negative and fractional values are legible.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 25",
+          "Fitting and representation — Inspect rank mapping and boundary behavior",
+          "Checked result — 0.625"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.2.7",
+      "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-7.png",
+      "image_sha256": "c4e88a8351e2010a14268d362acb2a0e64fcdee2cb87835f52e97c560a5d77b9",
+      "sheet": "evidence/visual-refresh/contact/authored-21.jpg",
+      "sheet_sha256": "a2d62a2885ede2552134aca2ddc9dfc3de37c1d0f4330ee78a0681f81d1ab5fb",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Log, robust/power/rank scaling, row normalization and feature calculations retain their input signs and exact scoped outputs. Titles wrap within the cards, and negative and fractional values are legible.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [3,4]",
+          "Fitting and representation — Distinguish column scaling from row normalization",
+          "Checked result — [[0.6, 0.8]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.3",
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3.png",
+      "image_sha256": "eada5d0345688138f7d7f306ff6ccda227c13cde7fe7e26d6e44ce671bc73b99",
+      "sheet": "evidence/visual-refresh/contact/authored-21.jpg",
+      "sheet_sha256": "a2d62a2885ede2552134aca2ddc9dfc3de37c1d0f4330ee78a0681f81d1ab5fb",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Log, robust/power/rank scaling, row normalization and feature calculations retain their input signs and exact scoped outputs. Titles wrap within the cards, and negative and fractional values are legible.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — (3,6)",
+          "Fitting and representation — Build a feature that exists at prediction time",
+          "Checked result — 2.0"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.3.1",
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-1.png",
+      "image_sha256": "d32f84b76e0d8cb11d0ae93d18af97c89f06f981cd734668607aacd499d3bbf6",
+      "sheet": "evidence/visual-refresh/contact/authored-22.jpg",
+      "sheet_sha256": "a0b4cd872dcfd2d96fbcbcb2450f8a2592477d7859e95e984c2b6b837f460732",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Bin-boundary, polynomial, domain-feature, aggregate, spline and selection examples display complete scoped input/output values. Nested arrays and dictionary output are not clipped or truncated.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 12",
+          "Fitting and representation — Declare bin edges and boundary inclusion",
+          "Checked result — Child"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.3.2",
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-2.png",
+      "image_sha256": "fc98f2a1c78d762a43c9bdd5c06150f7bfcd48e7852db854d7420915a1a14b42",
+      "sheet": "evidence/visual-refresh/contact/authored-22.jpg",
+      "sheet_sha256": "a0b4cd872dcfd2d96fbcbcb2450f8a2592477d7859e95e984c2b6b837f460732",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Bin-boundary, polynomial, domain-feature, aggregate, spline and selection examples display complete scoped input/output values. Nested arrays and dictionary output are not clipped or truncated.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [2,3]",
+          "Fitting and representation — Inspect polynomial terms and interactions",
+          "Checked result — [[2, 3, 4, 6, 9]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.3.3",
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-3.png",
+      "image_sha256": "f235b5448d9944b759ddc502a3785d154ff4022e8c8d5de0ca053d5dc23109bb",
+      "sheet": "evidence/visual-refresh/contact/authored-22.jpg",
+      "sheet_sha256": "a0b4cd872dcfd2d96fbcbcb2450f8a2592477d7859e95e984c2b6b837f460732",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Bin-boundary, polynomial, domain-feature, aggregate, spline and selection examples display complete scoped input/output values. Nested arrays and dictionary output are not clipped or truncated.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 5",
+          "Fitting and representation — Give domain features units and a cutoff",
+          "Checked result — 1 10.0"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.3.4",
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-4.png",
+      "image_sha256": "f7ae968b1f6c594aa6e96fee343be374fa7140687a8b15f95f7b37d1ed586b39",
+      "sheet": "evidence/visual-refresh/contact/authored-22.jpg",
+      "sheet_sha256": "a0b4cd872dcfd2d96fbcbcb2450f8a2592477d7859e95e984c2b6b837f460732",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Bin-boundary, polynomial, domain-feature, aggregate, spline and selection examples display complete scoped input/output values. Nested arrays and dictionary output are not clipped or truncated.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [2,4,6]",
+          "Fitting and representation — Bound automated feature generation",
+          "Checked result — {'count': 3, 'sum': 12, 'mean': 4.0}"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.3.5",
+      "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-5.png",
+      "image_sha256": "3a008e8ec192830b754affee90ea853e9f219027c33272bc2a0008b89e172474",
+      "sheet": "evidence/visual-refresh/contact/authored-22.jpg",
+      "sheet_sha256": "a0b4cd872dcfd2d96fbcbcb2450f8a2592477d7859e95e984c2b6b837f460732",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Bin-boundary, polynomial, domain-feature, aggregate, spline and selection examples display complete scoped input/output values. Nested arrays and dictionary output are not clipped or truncated.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 3",
+          "Fitting and representation — Check spline boundaries and historical windows",
+          "Checked result — [3, 1, 0]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.4",
+      "image": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/figures/8-4.png",
+      "image_sha256": "61d8a4310b0b09a4138201665cfece7af08f27f3c29c5e25c1d5ab5ec2da17b1",
+      "sheet": "evidence/visual-refresh/contact/authored-22.jpg",
+      "sheet_sha256": "a0b4cd872dcfd2d96fbcbcb2450f8a2592477d7859e95e984c2b6b837f460732",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Bin-boundary, polynomial, domain-feature, aggregate, spline and selection examples display complete scoped input/output values. Nested arrays and dictionary output are not clipped or truncated.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 120",
+          "Fitting and representation — Select a transformation for the task contract",
+          "Checked result — 1.0"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.5",
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5.png",
+      "image_sha256": "e22fe197cda8c512dd8c46cfb1d4f96cf33b1898982904e3ff3318c314452fb7",
+      "sheet": "evidence/visual-refresh/contact/authored-23.jpg",
+      "sheet_sha256": "02e9bc464c07a109c11e6d2235f62b0b7a57cc907744d6f1107fe5286c5bf4ca",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Selection and importance examples preserve full numerical/list/dictionary outputs and explain their intended transformation in distinct cards. Colors are accompanied by explicit text; all panels are legible at the inspected composite scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [4,1]",
+          "Fitting and representation — Keep a feature only for a stated reason",
+          "Checked result — [[4]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.5.1",
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-1.png",
+      "image_sha256": "6a0892fc5a8dd50a070424143f099e6a92f4aaf669fea205cbb052cc8d931276",
+      "sheet": "evidence/visual-refresh/contact/authored-23.jpg",
+      "sheet_sha256": "02e9bc464c07a109c11e6d2235f62b0b7a57cc907744d6f1107fe5286c5bf4ca",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Selection and importance examples preserve full numerical/list/dictionary outputs and explain their intended transformation in distinct cards. Colors are accompanied by explicit text; all panels are legible at the inspected composite scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [3,0]",
+          "Fitting and representation — Match a filter statistic to its inputs",
+          "Checked result — [2.6667, 0.0] 0"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.5.2",
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-2.png",
+      "image_sha256": "932c3611a3794c7983d2586a56d96b7fa1f50aa0cc84a0d5cafd5dd2cc67ae60",
+      "sheet": "evidence/visual-refresh/contact/authored-23.jpg",
+      "sheet_sha256": "02e9bc464c07a109c11e6d2235f62b0b7a57cc907744d6f1107fe5286c5bf4ca",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Selection and importance examples preserve full numerical/list/dictionary outputs and explain their intended transformation in distinct cards. Colors are accompanied by explicit text; all panels are legible at the inspected composite scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [10,0]",
+          "Fitting and representation — Compare feature subsets within development",
+          "Checked result — [True, False]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.5.3",
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-3.png",
+      "image_sha256": "e5724634cee0c58b64fddce10a8e5de59ca049fe9ce7f9301faed769ba5151c4",
+      "sheet": "evidence/visual-refresh/contact/authored-23.jpg",
+      "sheet_sha256": "02e9bc464c07a109c11e6d2235f62b0b7a57cc907744d6f1107fe5286c5bf4ca",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Selection and importance examples preserve full numerical/list/dictionary outputs and explain their intended transformation in distinct cards. Colors are accompanied by explicit text; all panels are legible at the inspected composite scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [5,1]",
+          "Fitting and representation — Inspect selection inside model fitting",
+          "Checked result — [5.6446, 0.0]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.5.4",
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-4.png",
+      "image_sha256": "87d3bfc8e4eba1081e2f336d1e44cd1edf9401de7a8730f2ea71f111911bf4f1",
+      "sheet": "evidence/visual-refresh/contact/authored-23.jpg",
+      "sheet_sha256": "02e9bc464c07a109c11e6d2235f62b0b7a57cc907744d6f1107fe5286c5bf4ca",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Selection and importance examples preserve full numerical/list/dictionary outputs and explain their intended transformation in distinct cards. Colors are accompanied by explicit text; all panels are legible at the inspected composite scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [12,0]",
+          "Fitting and representation — Measure importance on a held-out development set",
+          "Checked result — [6.4, 0.0]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.5.5",
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-5.png",
+      "image_sha256": "a90f956d9b62934b5b8c3e362e9cc588f1dcf7f9addc3660ca10c26273a7eed8",
+      "sheet": "evidence/visual-refresh/contact/authored-23.jpg",
+      "sheet_sha256": "02e9bc464c07a109c11e6d2235f62b0b7a57cc907744d6f1107fe5286c5bf4ca",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Selection and importance examples preserve full numerical/list/dictionary outputs and explain their intended transformation in distinct cards. Colors are accompanied by explicit text; all panels are legible at the inspected composite scale.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — 5.0",
+          "Fitting and representation — Read a feature comparison with its units",
+          "Checked result — {'items': 3.0, 'id': 0.2}"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.5.6",
+      "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-6.png",
+      "image_sha256": "ad2f0ffc06a3bfd09ffb1fa07dc556eccc2808c1cd1c97437067bd5c0be57f3a",
+      "sheet": "evidence/visual-refresh/contact/authored-24.jpg",
+      "sheet_sha256": "2bd53ebd32c9dc6447f97995b058e44410e55b8f753e507ddf159410074b2bb6",
+      "zero_based_panel": 0,
+      "status": "passed within stated worked-case scope",
+      "observations": "Feature stability, component, pipeline and unknown-category examples retain complete outputs. Split ID groups and holdout workflow are distinctly labeled and their counts/ordering are coherent with the stated protocol.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [20,0]",
+          "Fitting and representation — Measure how a selected feature changes across folds",
+          "Checked result — [3, 0]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.6",
+      "image": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/figures/8-6.png",
+      "image_sha256": "d8f5aa55da0aad8d1e2eb65a209517b52ed0e31bbf62bd88ed1bb39f9568b820",
+      "sheet": "evidence/visual-refresh/contact/authored-24.jpg",
+      "sheet_sha256": "2bd53ebd32c9dc6447f97995b058e44410e55b8f753e507ddf159410074b2bb6",
+      "zero_based_panel": 1,
+      "status": "passed within stated worked-case scope",
+      "observations": "Feature stability, component, pipeline and unknown-category examples retain complete outputs. Split ID groups and holdout workflow are distinctly labeled and their counts/ordering are coherent with the stated protocol.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — [4,8]",
+          "Fitting and representation — Reduce dimensions without using future outcomes",
+          "Checked result — [[4.0, 8.0]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.7",
+      "image": "08-feature-engineering-and-feature-selection/07-pipelines/figures/8-7.png",
+      "image_sha256": "42e3da48a86ca1beffe1daa185d2cc2bd357d6104cd2c6c06a29b68498be1572",
+      "sheet": "evidence/visual-refresh/contact/authored-24.jpg",
+      "sheet_sha256": "2bd53ebd32c9dc6447f97995b058e44410e55b8f753e507ddf159410074b2bb6",
+      "zero_based_panel": 2,
+      "status": "passed within stated worked-case scope",
+      "observations": "Feature stability, component, pipeline and unknown-category examples retain complete outputs. Split ID groups and holdout workflow are distinctly labeled and their counts/ordering are coherent with the stated protocol.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — (3,\"express\")",
+          "Fitting and representation — Keep preprocessing and prediction together",
+          "Checked result — [[0.5227, 0.4773]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "8.7.1",
+      "image": "08-feature-engineering-and-feature-selection/07-pipelines/figures/8-7-1.png",
+      "image_sha256": "a2ecaead01b1708f26c60c0730b37b0eddad3a2e0b9613596477ef703edf0450",
+      "sheet": "evidence/visual-refresh/contact/authored-24.jpg",
+      "sheet_sha256": "2bd53ebd32c9dc6447f97995b058e44410e55b8f753e507ddf159410074b2bb6",
+      "zero_based_panel": 3,
+      "status": "passed within stated worked-case scope",
+      "observations": "Feature stability, component, pipeline and unknown-category examples retain complete outputs. Split ID groups and holdout workflow are distinctly labeled and their counts/ordering are coherent with the stated protocol.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Input query — (None,\"drone\")",
+          "Fitting and representation — Trace feature names, unknowns and schema at inference",
+          "Checked result — [[3.0, 0.0, 0.0]]"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "9.1",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/figures/9.1.png",
+      "image_sha256": "f12b2a1267e5be0abeba477bdc237c2c251f9dc2d64148617e26cb46e30a9af6",
+      "sheet": "evidence/visual-refresh/contact/authored-24.jpg",
+      "sheet_sha256": "2bd53ebd32c9dc6447f97995b058e44410e55b8f753e507ddf159410074b2bb6",
+      "zero_based_panel": 4,
+      "status": "passed within stated worked-case scope",
+      "observations": "Feature stability, component, pipeline and unknown-category examples retain complete outputs. Split ID groups and holdout workflow are distinctly labeled and their counts/ordering are coherent with the stated protocol.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "Train IDs 0–5",
+          "Development IDs 6–7",
+          "Final IDs 8–9",
+          "Freeze choices before final test"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    },
+    {
+      "id": "9.2",
+      "image": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/figures/9.2.png",
+      "image_sha256": "c31e6277f7f9fdb7dfc5f355853ea1beab830f5e69a765a91768f9d934131bda",
+      "sheet": "evidence/visual-refresh/contact/authored-24.jpg",
+      "sheet_sha256": "2bd53ebd32c9dc6447f97995b058e44410e55b8f753e507ddf159410074b2bb6",
+      "zero_based_panel": 5,
+      "status": "passed within stated worked-case scope",
+      "observations": "Feature stability, component, pipeline and unknown-category examples retain complete outputs. Split ID groups and holdout workflow are distinctly labeled and their counts/ordering are coherent with the stated protocol.",
+      "current_figure_content": {
+        "rendered_labels": [
+          "10 eligible independent orders",
+          "Recorded seed 7",
+          "8 fitting, 2 final",
+          "Assert disjoint IDs and coverage"
+        ],
+        "layout": "vertical wrapped flow; card size does not encode a quantity"
+      }
+    }
+  ],
+  "limits": "Contact-sheet raster inspection and stated worked-case agreement; not an assistive-technology or human learner study."
+}

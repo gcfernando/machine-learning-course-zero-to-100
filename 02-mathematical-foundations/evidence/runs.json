@@ -1,0 +1,262 @@
+[
+  {
+    "id": "2.1",
+    "path": "02-mathematical-foundations/01-linear-algebra/examples/2.1.py",
+    "sha256": "076b8d03fe36e8fd3698242f2614915d488183a91486d27eae18da67e0ad6337",
+    "command": [
+      "python",
+      "02-mathematical-foundations/01-linear-algebra/examples/2.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[3, 7]\n[6, 14]",
+    "stderr": ""
+  },
+  {
+    "id": "2.1.1",
+    "path": "02-mathematical-foundations/01-linear-algebra/examples/2.1.1.py",
+    "sha256": "a690bf05750cc553a32dbc98ee59cb53dc66dbd3f1d077f6a97835e8cadd53f5",
+    "command": [
+      "python",
+      "02-mathematical-foundations/01-linear-algebra/examples/2.1.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[16.0, 22.0]\n7.0 5.385165 5.0\n[[2.0, 4.0], [3.0, 1.0]]\n-10 3.0",
+    "stderr": ""
+  },
+  {
+    "id": "2.1.2",
+    "path": "02-mathematical-foundations/01-linear-algebra/examples/2.1.2.py",
+    "sha256": "372fdae5310e81ca25173a3df392d988a971a3688800ef86ea36ecb483df3a19",
+    "command": [
+      "python",
+      "02-mathematical-foundations/01-linear-algebra/examples/2.1.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[3.0, 0.0] [0.0, 2.0]\n1 [0.0, 0.0]",
+    "stderr": ""
+  },
+  {
+    "id": "2.1.3",
+    "path": "02-mathematical-foundations/01-linear-algebra/examples/2.1.3.py",
+    "sha256": "abf4c4653b129846e3b0f758cd2981faa8da39a6cfa3bc772d9b95039fe6b0f7",
+    "command": [
+      "python",
+      "02-mathematical-foundations/01-linear-algebra/examples/2.1.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[3.0, 1.0] [[3.0, 0.0], [0.0, 0.0]]\n[1.0, 3.0]",
+    "stderr": ""
+  },
+  {
+    "id": "2.1.4",
+    "path": "02-mathematical-foundations/01-linear-algebra/examples/2.1.4.py",
+    "sha256": "911236d40a9f1054a612bb8d5925abab5c60a4992f2017400ab9f6c32f28a302",
+    "command": [
+      "python",
+      "02-mathematical-foundations/01-linear-algebra/examples/2.1.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[1.0, 2.0] 2\n[1.0, 1.0, 1.0] 2",
+    "stderr": ""
+  },
+  {
+    "id": "2.2",
+    "path": "02-mathematical-foundations/02-calculus/examples/2.2.py",
+    "sha256": "51f12b572340c5bda9ec7afd5def2489f2c20b3712a5d4ddc1cfa84089a7ab3e",
+    "command": [
+      "python",
+      "02-mathematical-foundations/02-calculus/examples/2.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "4.0 1.0\n5.0 4.0\n6.0 9.0\nlocal slope 4.0",
+    "stderr": ""
+  },
+  {
+    "id": "2.2.1",
+    "path": "02-mathematical-foundations/02-calculus/examples/2.2.1.py",
+    "sha256": "1432f35f9f424a297ed536fc20337663400dddb305ef8b98f0471ef0331ddd93",
+    "command": [
+      "python",
+      "02-mathematical-foundations/02-calculus/examples/2.2.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "4.41 3.61 4.0\n0.006648",
+    "stderr": ""
+  },
+  {
+    "id": "2.2.2",
+    "path": "02-mathematical-foundations/02-calculus/examples/2.2.2.py",
+    "sha256": "a05a667baeef0975f2678b848ba4ff07d883ebbe7529b42ec8cc3591a785f92a",
+    "command": [
+      "python",
+      "02-mathematical-foundations/02-calculus/examples/2.2.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[2.0, 12.0] 12.0 12.04 12.04",
+    "stderr": ""
+  },
+  {
+    "id": "2.2.3",
+    "path": "02-mathematical-foundations/02-calculus/examples/2.2.3.py",
+    "sha256": "04d63b39b5518d8b17116a6f6d60b8cef41cec1c6fb0de6486eac43bed94ca5b",
+    "command": [
+      "python",
+      "02-mathematical-foundations/02-calculus/examples/2.2.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.5 1.0",
+    "stderr": ""
+  },
+  {
+    "id": "2.2.4",
+    "path": "02-mathematical-foundations/02-calculus/examples/2.2.4.py",
+    "sha256": "b67c50f3596eabeaa04a109a4956f084a320bf6b61dd2001c0d39489d6af614e",
+    "command": [
+      "python",
+      "02-mathematical-foundations/02-calculus/examples/2.2.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "14.0 [4.0, 12.0]\n[4.0, 12.0]",
+    "stderr": ""
+  },
+  {
+    "id": "2.2.5",
+    "path": "02-mathematical-foundations/02-calculus/examples/2.2.5.py",
+    "sha256": "d670dd9bbcddb3342cb2799c0a94e20003fde31c3e6650f97beb16e47fb8f0ee",
+    "command": [
+      "python",
+      "02-mathematical-foundations/02-calculus/examples/2.2.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "1.0 [-4.0]\n0.1 -4.0\n0.0001 -4.0\n1e-08 -4.0",
+    "stderr": ""
+  },
+  {
+    "id": "2.3",
+    "path": "02-mathematical-foundations/03-optimization/examples/2.3.py",
+    "sha256": "032eb832471dfd57d75e2fc38860f93e0104c4268903a2ccfd7a8899064dbdde",
+    "command": [
+      "python",
+      "02-mathematical-foundations/03-optimization/examples/2.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[(1.0, 4.0), (2.0, 1.0), (3.0, 0.0), (4.0, 1.0)]\n(2.0, 1.0)",
+    "stderr": ""
+  },
+  {
+    "id": "2.3.1",
+    "path": "02-mathematical-foundations/03-optimization/examples/2.3.1.py",
+    "sha256": "c48cff87b47a480e4f5b20075b0ebf623df9ebdd330c5e684bcffcdae4772ee7",
+    "command": [
+      "python",
+      "02-mathematical-foundations/03-optimization/examples/2.3.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[1.0, 0.367879, 0.135335, 0.006738]\n[0, 0, 0]\n0 1 -1",
+    "stderr": ""
+  },
+  {
+    "id": "2.3.2",
+    "path": "02-mathematical-foundations/03-optimization/examples/2.3.2.py",
+    "sha256": "2148f0c7eaca7ece7500b436214a993ed742cd52a4e47141d6e3046e8e518e5d",
+    "command": [
+      "python",
+      "02-mathematical-foundations/03-optimization/examples/2.3.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0 0.0 9.0\n1 1.5 2.25\n2 2.25 0.5625\n3 2.625 0.140625\nNewton 3.0",
+    "stderr": ""
+  },
+  {
+    "id": "2.3.3",
+    "path": "02-mathematical-foundations/03-optimization/examples/2.3.3.py",
+    "sha256": "dfab770bb62bd62634ffefee063fbc6429ceecca6832764370f25d0c7960bee1",
+    "command": [
+      "python",
+      "02-mathematical-foundations/03-optimization/examples/2.3.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "1.0 0.5\n0.0 0.0",
+    "stderr": ""
+  },
+  {
+    "id": "2.3.4",
+    "path": "02-mathematical-foundations/03-optimization/examples/2.3.4.py",
+    "sha256": "f8105d3f0814b134e52b94545a9bf9b1bf4b436e530733d1d8bfa51515269e1e",
+    "command": [
+      "python",
+      "02-mathematical-foundations/03-optimization/examples/2.3.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[2.0, 0.0] 4.625 2.625",
+    "stderr": ""
+  },
+  {
+    "id": "2.4",
+    "path": "02-mathematical-foundations/04-information-theory/examples/2.4.py",
+    "sha256": "ef82230a3bef2652e05d01d8e3e8f496f2ab6fe2b6536cc573f760097caca6a6",
+    "command": [
+      "python",
+      "02-mathematical-foundations/04-information-theory/examples/2.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "1.0 1.207519 0.207519",
+    "stderr": ""
+  },
+  {
+    "id": "2.4.1",
+    "path": "02-mathematical-foundations/04-information-theory/examples/2.4.1.py",
+    "sha256": "54a52f8e6704045a4cb3e26796fa6cd22915bb4f8de551560ceb57c82643b51b",
+    "command": [
+      "python",
+      "02-mathematical-foundations/04-information-theory/examples/2.4.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "2.0 1.0 0.0\nJS bits 1.0",
+    "stderr": ""
+  },
+  {
+    "id": "2.5",
+    "path": "02-mathematical-foundations/05-numerical-computing/examples/2.5.py",
+    "sha256": "07348865974ad752cc52f9de7c60a77c785aad6a9a98824ccdf9c64bec5f5e15",
+    "command": [
+      "python",
+      "02-mathematical-foundations/05-numerical-computing/examples/2.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[0.268941, 0.731059]\nFalse 0.0",
+    "stderr": ""
+  },
+  {
+    "id": "2.5.1",
+    "path": "02-mathematical-foundations/05-numerical-computing/examples/2.5.1.py",
+    "sha256": "3c750b8af47dcf473b8604eb3acee6a827a4bd4fe1faa357e29eee79893f63ae",
+    "command": [
+      "python",
+      "02-mathematical-foundations/05-numerical-computing/examples/2.5.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "False 0.0\n6.85 [1.0, 1.0]\n4e+08 [0.0, 2.0]",
+    "stderr": ""
+  }
+]

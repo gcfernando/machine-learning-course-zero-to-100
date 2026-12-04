@@ -1,0 +1,462 @@
+{
+  "method": "Matplotlib redraw from unchanged authoritative script data or explicitly declared instructional file-path contract. Verification replays numeric data with a relative tolerance of 1e-9 and absolute tolerance of 1e-10 and checks current PNG hashes. Optional --exact-render also requires byte-identical rendering in the recorded environment.",
+  "role": "Supplementary scientific figure author",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "count": 10,
+  "versions": {
+    "numpy": "2.2.3",
+    "matplotlib": "3.10.0",
+    "Pillow": "11.1.0",
+    "scikit-learn": "1.6.1"
+  },
+  "renderer": {
+    "path": "tools/render_supplementary_figures.py",
+    "sha256": "fc0077454cd4a4549d57ef058e5d134a66e68b37ff1efac86142a10cdfa301ee"
+  },
+  "figures": [
+    {
+      "path": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.3-comparison.png",
+      "data": {
+        "training": [
+          10,
+          12,
+          14,
+          16,
+          18,
+          40
+        ],
+        "development": [
+          14,
+          16,
+          40
+        ],
+        "predictions": [
+          18.333333333333332,
+          16.666666666666668,
+          15.0
+        ],
+        "mae": [
+          9.444444444444445,
+          8.88888888888889,
+          9.0
+        ]
+      },
+      "sources": [
+        {
+          "path": "examples/cleaning/7.4.3-comparison.py",
+          "sha256": "3d4375f58eb3908a9c286ee7b6cad72a042aee6f48cde99d9878cd2ab4ae8780",
+          "stdout": "retain mean 18.333 9.444\ncap mean 16.667 8.889\nmedian 15.0 9.0\nMAD 0.0 IQR 0.0\nZero spread: source review; no division\n"
+        }
+      ],
+      "semantic_checks": [
+        "MAE is computed on the same development rows for every candidate",
+        "Bars start at zero",
+        "Prediction units and error units match the original fixture"
+      ],
+      "sha256": "59bea98edd063c9fab3a2aed61f132e29588a9f26cab9aef0e092c6204242b65",
+      "previous_sha256": "abe4d3b0495ad21a572b755b13367c32ea4e7118da564473ee2d7504f2b4c592",
+      "width": 1360,
+      "height": 928
+    },
+    {
+      "path": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-5-importance.png",
+      "data": {
+        "baseline_mae": 2.0,
+        "changed_mae": {
+          "items": 5.0,
+          "id": 2.2
+        },
+        "importance": {
+          "items": 3.0,
+          "id": 0.2
+        }
+      },
+      "sources": [
+        {
+          "path": "08-feature-engineering-and-feature-selection/05-feature-selection/examples/8-5-5.py",
+          "sha256": "36cabb6b821ccc0ccef3f69aa9593aa2d850383f79a9a0b0677cbdefd6290b1f",
+          "stdout": "{'items': 3.0, 'id': 0.2}\n"
+        }
+      ],
+      "semantic_checks": [
+        "Bars show changes, not total MAE",
+        "Minutes are explicit",
+        "No fitted-model or causal claim is added"
+      ],
+      "sha256": "dfa31561441e0750bdba2bc297cacb03b68656e1e1b5b314a57890fd2be0b4fe",
+      "previous_sha256": "320b81213ce2c1d49218fbfd13777f8024eb76502e88823da88770293698c978",
+      "width": 1360,
+      "height": 928
+    },
+    {
+      "path": "11-ensemble-learning/figures/held-out-errors.png",
+      "data": {
+        "model_names": [
+          "forest",
+          "boost",
+          "stack"
+        ],
+        "mae_minutes": [
+          0.44668035149027235,
+          0.40648486065923894,
+          0.4017731490110867
+        ],
+        "training_rows": 100,
+        "held_out_rows": 40
+      },
+      "sources": [
+        {
+          "path": "11-ensemble-learning/forest-lab.py",
+          "sha256": "5119f9daed915903d9f4a52319bcb475727f27b23b6dedc79f25f68c2ecf15ec",
+          "stdout": "forest 0.447 minutes MAE\nboost 0.406 minutes MAE\nstack 0.402 minutes MAE\n"
+        }
+      ],
+      "semantic_checks": [
+        "Read actual fitted model predictions from the authoritative script namespace",
+        "All three errors use identical test rows",
+        "Zero baseline and three-decimal labels preserve the original comparison"
+      ],
+      "sha256": "311d6688e5e71be96c17f3601ebab833a54f9df2e5124d31af82a9521cf41fdd",
+      "previous_sha256": "d0bbfc01ff0aa6c60167ce051a81074b172e3d9aafafc613ceb7cb32c419eecb",
+      "width": 1360,
+      "height": 928
+    },
+    {
+      "path": "12-unsupervised-learning/01-clustering/figures/12-1-measurements.png",
+      "data": {
+        "measurements": [
+          0,
+          1,
+          2,
+          8,
+          9,
+          10
+        ],
+        "centers": [
+          9.0,
+          1.0
+        ],
+        "fitted_groups": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "query": 3,
+        "query_center": 1.0
+      },
+      "sources": [
+        {
+          "path": "12-unsupervised-learning/01-clustering/examples/12-1.py",
+          "sha256": "0252eb1b38c27e0d7bd12fc7e4358bdb0f79725731e15720b6e341d6ba4a331c",
+          "stdout": "[1.0, 9.0]\n1.0\n"
+        }
+      ],
+      "semantic_checks": [
+        "Actual fit-input literal is extracted from the authoritative program AST",
+        "Centers and membership come from the executed model",
+        "Vertical offsets are explicitly decorative and do not suggest a second variable"
+      ],
+      "sha256": "28f8241c18ab8b1ca63f22f1717ef9748ce5442be5ee96c37e897041b0cb10e4",
+      "previous_sha256": "8f49fb6fef83a6251b612c03202fb515e6cfe7218375b2b09849fe386b734006",
+      "width": 1360,
+      "height": 928
+    },
+    {
+      "path": "19-time-series-analysis-and-forecasting/figures/forecast-horizons.png",
+      "data": {
+        "sales": [
+          0,
+          5,
+          0,
+          6,
+          0,
+          5,
+          0,
+          8,
+          0,
+          7,
+          0,
+          9,
+          0,
+          6
+        ],
+        "origins": 7,
+        "horizons": [
+          1,
+          2
+        ],
+        "mae_by_method": {
+          "naive": [
+            7.571428571428571,
+            1.2857142857142858
+          ],
+          "seasonal": [
+            0.8571428571428571,
+            1.2857142857142858
+          ],
+          "recursive": [
+            4.071428571428571,
+            2.107142857142857
+          ],
+          "intermittent": [
+            3.9047619047619047,
+            3.8095238095238098
+          ]
+        }
+      },
+      "sources": [
+        {
+          "path": "19-time-series-analysis-and-forecasting/backtest.py",
+          "sha256": "513fb1c69347e81b4af8b694f8349c0853962cd1b68936562cb3e2a7fa3d9b89",
+          "stdout": "naive MAE at horizons 1 and 2 7.571 1.286\nseasonal MAE at horizons 1 and 2 0.857 1.286\nrecursive MAE at horizons 1 and 2 4.071 2.107\nintermittent MAE at horizons 1 and 2 3.905 3.81\n"
+        }
+      ],
+      "semantic_checks": [
+        "MAE is averaged from actual rolling-origin errors for each method and horizon",
+        "Only the two evaluated horizons are shown",
+        "Markers and line patterns distinguish series when colors are unavailable"
+      ],
+      "sha256": "9740ff5cc660702f7edbcea8f762d85ceea5fbb70ed6cc27e6b374a71f6582cb",
+      "previous_sha256": "a24f4d9ab2425213f06a9c55d727ad3f85654906777ea223605d1377bb01e540",
+      "width": 1360,
+      "height": 928
+    },
+    {
+      "path": "20-natural-language-processing-nlp/06-evaluation/figures/entity-boundary.png",
+      "data": {
+        "text": "Ada Lane met Acme",
+        "gold": [
+          0,
+          8,
+          "PER"
+        ],
+        "prediction": [
+          0,
+          3,
+          "PER"
+        ],
+        "entity_tp": 0,
+        "entity_fp": 1,
+        "entity_fn": 1
+      },
+      "sources": [
+        {
+          "path": "20-natural-language-processing-nlp/06-evaluation/examples/20-6.py",
+          "sha256": "0b5cbf8e20b6413082ab4850ed9fc104cb8f5033c1179e9e9ee4813ead63de9d",
+          "stdout": "0 1 1\n0.0 0.0 0.0\n0.75\n"
+        }
+      ],
+      "semantic_checks": [
+        "Exact executed character offsets and type are used",
+        "Half-open intervals are stated explicitly",
+        "Spaces are drawn as dots only to make boundaries visible"
+      ],
+      "sha256": "956ec7cdfb30e37be6435012ff1d4ab31b65f7742ae27de553ffa695c4df9583",
+      "previous_sha256": "e035ee4e1d009cdf4653adcce9931895cb240de8dbbdb4738f8c74274a1a05fb",
+      "width": 1360,
+      "height": 928
+    },
+    {
+      "path": "32-getting-started-from-zero/figures/files.png",
+      "data": {
+        "folders": [
+          "Course folder",
+          "examples"
+        ],
+        "file": "hello.py",
+        "relative_path": "examples/hello.py",
+        "command": "python examples/hello.py"
+      },
+      "sources": [
+        {
+          "path": "32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md",
+          "sha256": "cb00182576d5da4a47108b4b5f13bd3803d552e8a668d383dd6561a19a122937",
+          "source_kind": "Declared file/path teaching contract"
+        }
+      ],
+      "semantic_checks": [
+        "Diagram depicts logical folder containment, not an operating-system screenshot",
+        "The same saved relative path appears in the run command",
+        "Setup is explicitly required before running the command"
+      ],
+      "sha256": "c50f17f8610916c51b1feda0c4e8cd85c6cdb9e20baef91a725661a4e8f38c8c",
+      "previous_sha256": "ae21c25855b65a4661a280b4c20c0b4dd62f43024cfb052c30a386548c6234a8",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "path": "32-getting-started-from-zero/figures/orders.png",
+      "data": {
+        "orders": [
+          [
+            "A",
+            1,
+            "No"
+          ],
+          [
+            "B",
+            2,
+            "No"
+          ],
+          [
+            "C",
+            3,
+            "Yes"
+          ],
+          [
+            "D",
+            4,
+            "No"
+          ],
+          [
+            "E",
+            5,
+            "Yes"
+          ]
+        ],
+        "plotted_items": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "sources": [
+        {
+          "path": "examples/first_run.py",
+          "sha256": "d345815faf23d803bec0685e2af5e2b2dad8b0fcc74b9847db434dee04146fb8",
+          "stdout": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5\n"
+        }
+      ],
+      "semantic_checks": [
+        "Uses the actual five-order fixture from first_run.py",
+        "No later outcome is encoded as an input",
+        "Bar heights start at zero and show integer item counts"
+      ],
+      "sha256": "b167fedb0ca807c612d154774184c80dbf68d1dc38ce7bc14912afaf9ac43960",
+      "previous_sha256": "8487fa8ded98a659fc5b565f3cf0b87ea65730396a6f12843d26e5ce75820732",
+      "width": 1360,
+      "height": 928
+    },
+    {
+      "path": "33-math-bridge/04-trigonometry-complex/figures/signal.png",
+      "data": {
+        "amplitude": 2.0,
+        "frequency_hz": 1.0,
+        "phase_radians": 0.0,
+        "times_seconds": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "sample_values": [
+          0.0,
+          2.0,
+          2.4492935982947064e-16,
+          -2.0,
+          -4.898587196589413e-16
+        ],
+        "period_seconds": 1.0
+      },
+      "sources": [
+        {
+          "path": "33-math-bridge/04-trigonometry-complex/examples/33.4.1.py",
+          "sha256": "a4ed34a9eecb692cc8b564548412c4ba2ebc707d5e4dc7ce5e8b8fec342fcfb1",
+          "stdout": "[0.0, 2.0, 0.0, -2.0, -0.0]\nperiod seconds 1.0\n"
+        }
+      ],
+      "semantic_checks": [
+        "Exact sample values come from the executed script",
+        "Axes state seconds and signal units",
+        "The continuous formula is distinguished from the five measured sample locations"
+      ],
+      "sha256": "06924ab61bec06ca76dc978e592a7c89458e4be6ac4b44cc82e16bebbc4312b8",
+      "previous_sha256": "56c8c39b66671b99a092850bc02af665111015b99ed6a59c94814440584d55b2",
+      "width": 1360,
+      "height": 928
+    },
+    {
+      "path": "38-research-and-experimental-practice/figures/ablation-by-seed.png",
+      "data": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "base_and_expanded_mse": [
+          [
+            1.3094760748277041,
+            1.3200712196268154
+          ],
+          [
+            0.9823142999560556,
+            1.0385915829522707
+          ],
+          [
+            1.3051814446335563,
+            1.33223822558818
+          ],
+          [
+            1.1372769761753683,
+            1.1360974195283255
+          ],
+          [
+            1.0222340870793254,
+            1.0141717420105232
+          ],
+          [
+            0.9051101812351906,
+            0.904587150002327
+          ],
+          [
+            1.0055379464479224,
+            1.081956995637383
+          ],
+          [
+            1.1648532940013159,
+            1.1634063463763529
+          ]
+        ],
+        "paired_differences": [
+          0.010595144799111278,
+          0.05627728299621515,
+          0.027056780954623605,
+          -0.0011795566470427232,
+          -0.008062345068802212,
+          -0.0005230312328635689,
+          0.07641904918946052,
+          -0.001446947624963002
+        ],
+        "mean_paired_change": 0.01989204717071738,
+        "seeds_harmed": 4
+      },
+      "sources": [
+        {
+          "path": "38-research-and-experimental-practice/ablation.py",
+          "sha256": "9a80992d9952759ef8391865d77be624dcf55e40cb6a99ded88c8995d0656313",
+          "stdout": "seed 0 base and expanded MSE [1.3095 1.3201]\nseed 1 base and expanded MSE [0.9823 1.0386]\nseed 2 base and expanded MSE [1.3052 1.3322]\nseed 3 base and expanded MSE [1.1373 1.1361]\nseed 4 base and expanded MSE [1.0222 1.0142]\nseed 5 base and expanded MSE [0.9051 0.9046]\nseed 6 base and expanded MSE [1.0055 1.082 ]\nseed 7 base and expanded MSE [1.1649 1.1634]\nmean paired change 0.0199\nseeds harmed 4 of 8\npositive control MSE at seed 7 10.185\npositive control MSE at seed 7 1.1634\n"
+        }
+      ],
+      "semantic_checks": [
+        "Capture exact errors from the unmodified authoritative script immediately before differences.append",
+        "Pairing preserves identical rows within each seed",
+        "The vertical axis is MSE, not a feature coefficient or a significance measure"
+      ],
+      "sha256": "17fb2ff9b510d2bbef9779d2001d48b487f9bec562422af5b3c9b49a0db7089f",
+      "previous_sha256": "8de746fd629cc38c33f05f2c6cb40636eb527ac8c1d9643a38e561c105c2bbf8",
+      "width": 1360,
+      "height": 928
+    }
+  ]
+}

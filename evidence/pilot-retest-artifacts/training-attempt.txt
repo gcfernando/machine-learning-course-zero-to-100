@@ -1,0 +1,9 @@
+Training-only attempt before opening stock-later.csv:
+S1 north 3: accepted quantity 3.
+S2 south 5: first accepted quantity 5.
+S2 south 5 repeated: exact duplicate, review, not another median observation.
+S3 north 9: accepted quantity 9.
+S4 south blank: accepted, fill from saved median, retain filled flag.
+S5 north many: invalid nonnumeric quantity, quarantine/review.
+Recorded accepted training quantities [3,5,9]; sorted [3,5,9]; median 5.
+Frozen replacement = 5. Accepted 4 + duplicate 1 + invalid 1 = 6 reports.

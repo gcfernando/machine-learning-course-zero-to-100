@@ -1,0 +1,3 @@
+stock_id,warehouse,quantity,quantity_filled,high
+RL1,unknown,88,False,True
+RL2,north,7,True,False

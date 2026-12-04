@@ -1,0 +1,2833 @@
+{
+  "version": "authored-contact07-current",
+  "specs_sha256": "35a77bc96d0c1320e0317d38274af4b83a6c59bd91f519ff19860d6fbed37179",
+  "images": 457,
+  "sheets": [
+    {
+      "batch": 0,
+      "sheet": "evidence/visual-refresh/contact/authored-00.jpg",
+      "sheet_sha256": "6518e4cfa62c71401943fc58cc6e1e802b65a4d8b720a711d1c2742c7878b54a",
+      "images": [
+        {
+          "id": "0.1",
+          "image": "00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/figures/example.png",
+          "image_sha256": "be7abad01007b308342c953d9606c8e404719b32b2abaa5c243feeb64b813487"
+        },
+        {
+          "id": "0.2",
+          "image": "00-start-here-and-choose-a-learning-path/02-exact-default-path/figures/example.png",
+          "image_sha256": "9c3c62a38270a3373c7ec9aa6351482c37c1f0a561a3c9a09a9ff4d2edaa9d9e"
+        },
+        {
+          "id": "0.3",
+          "image": "00-start-here-and-choose-a-learning-path/03-specialization-paths/figures/example.png",
+          "image_sha256": "dd27fb49e7b44d51111c497a1cbd83ba43b5abae1a2597d03da944a53bedcd9b"
+        },
+        {
+          "id": "0.4",
+          "image": "00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/figures/example.png",
+          "image_sha256": "1fd0686db3a853b985a54ee5ce2bd93c90338479f160737cdf4d9c11544a940e"
+        },
+        {
+          "id": "0.5",
+          "image": "00-start-here-and-choose-a-learning-path/05-visuals-and-python/figures/example.png",
+          "image_sha256": "59e742d4b2a09930f3903bdb0f6d886d05c698a675d852c9b1f41993f5f0a72e"
+        },
+        {
+          "id": "0.6",
+          "image": "00-start-here-and-choose-a-learning-path/06-learn-from-zero/figures/example.png",
+          "image_sha256": "897ad8dde80b06b7225d808e814cb2a81699e4f44949b354032cd5351317b541"
+        }
+      ]
+    },
+    {
+      "batch": 1,
+      "sheet": "evidence/visual-refresh/contact/authored-01.jpg",
+      "sheet_sha256": "3322673d47b4d8c4285fde27d1e9bd95ac4e68f314a57e557438f89be9fb9c48",
+      "images": [
+        {
+          "id": "0.7",
+          "image": "00-start-here-and-choose-a-learning-path/07-production-and-review/figures/example.png",
+          "image_sha256": "a7b7051c616b8d042d11ee63861f25cfd63527de03c96947b442e4eb8753c915"
+        },
+        {
+          "id": "1.1",
+          "image": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/figures/batch.png",
+          "image_sha256": "e3efa944e7a7ffabce79650df9fbd07bb4897e780e67188ba79f34942cf9dc41"
+        },
+        {
+          "id": "1.1.1",
+          "image": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/figures/fundamentals.png",
+          "image_sha256": "8712a4095affae821439c291194d4ff56496e64a4159eb98a2da203d936b5482"
+        },
+        {
+          "id": "1.1.2",
+          "image": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/figures/1.1.2.png",
+          "image_sha256": "52622464b257b7ed7008652b6745735e90fa3a1a7396c32ade818939187a1cc5"
+        },
+        {
+          "id": "1.1.3",
+          "image": "01-prerequisites-programming-and-tooling/01-python-for-machine-learning/figures/trace.png",
+          "image_sha256": "e4912e4889eba2575946f442419070585e7833aefd77452c90faab7ebee311f3"
+        },
+        {
+          "id": "1.2",
+          "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1-2.png",
+          "image_sha256": "9e11be85e12bf3699f3f2dcf57a35066b073becaa7e498c7823d19a7c03ab4cf"
+        }
+      ]
+    },
+    {
+      "batch": 2,
+      "sheet": "evidence/visual-refresh/contact/authored-02.jpg",
+      "sheet_sha256": "9b6db678fb95e199967ee5699193f10e3732724b8f15ee888ac355423f51f5d2",
+      "images": [
+        {
+          "id": "1.2.1",
+          "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1-2-1.png",
+          "image_sha256": "b68e1cca063423e304f4f649207bc61f71873c17cafaab4979402c5c006999f3"
+        },
+        {
+          "id": "1.2.2",
+          "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1-2-2.png",
+          "image_sha256": "d624ec0eca90f1b0ab5d760e7a52532ce3f04815cb7f50ff65935e0052932dd8"
+        },
+        {
+          "id": "1.2.3",
+          "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1-2-3.png",
+          "image_sha256": "25b594b58a9f3693738fbb45bcc1f16ece77d6efa92d36a4b6498209db4b7140"
+        },
+        {
+          "id": "1.2.4",
+          "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1.2.4.png",
+          "image_sha256": "d1ab93fd794df717a69317a6f7812a50422f8e5ecd0862d9d02ad99ac92d868a"
+        },
+        {
+          "id": "1.2.5",
+          "image": "01-prerequisites-programming-and-tooling/02-core-scientific-libraries/figures/1.2.5.png",
+          "image_sha256": "b9911c9dafe2d160943f545767bc72b4e7ac88ff18ddd77aa3457e348a036a88"
+        },
+        {
+          "id": "1.3",
+          "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1-3.png",
+          "image_sha256": "6b27db2d9abdc1f5b6d86b16e4bd50e731c469d95eb7f83eec8fd1dc846c7768"
+        }
+      ]
+    },
+    {
+      "batch": 3,
+      "sheet": "evidence/visual-refresh/contact/authored-03.jpg",
+      "sheet_sha256": "8bcc3e635788c08370ad1732ca4512fe5c3916fd95387840c6879c84fdc4b164",
+      "images": [
+        {
+          "id": "1.3.1",
+          "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1.3.1.png",
+          "image_sha256": "52ddcfe90287bf9bd827217b46758d9d9059df65f2a3d04c5b50c0c9c7863123"
+        },
+        {
+          "id": "1.3.2",
+          "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1-3-2.png",
+          "image_sha256": "028cc8aec0f16849311f1697f55df1f6cec91b0cf2b2ddd8d02e3b156f8390d3"
+        },
+        {
+          "id": "1.3.3",
+          "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1-3-3.png",
+          "image_sha256": "ca1f1c96303e84384b199de74c0846ce376b571b5bd6e40d6df078c481041bd1"
+        },
+        {
+          "id": "1.3.4",
+          "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1.3.4.png",
+          "image_sha256": "13b677274c40aa3ad655d0504aa1ca84a1b2730fb260a1ff10e497708ef78d52"
+        },
+        {
+          "id": "1.3.5",
+          "image": "01-prerequisites-programming-and-tooling/03-supporting-tools/figures/1-3-5.png",
+          "image_sha256": "62beb7d5af448f05d2c6896086df4a2e0ac8b3a6da3a4c4ad96c6d5627d0c889"
+        },
+        {
+          "id": "2.1",
+          "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.png",
+          "image_sha256": "91c9d1eaa1e98be282b74a567ac0bda0fb70b8816e1c744393af457015fbb59a"
+        }
+      ]
+    },
+    {
+      "batch": 4,
+      "sheet": "evidence/visual-refresh/contact/authored-04.jpg",
+      "sheet_sha256": "6a90f93812505c69ccb0f41607aab276fcef7284277b5749acf6dade685e97e2",
+      "images": [
+        {
+          "id": "2.1.1",
+          "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.1.png",
+          "image_sha256": "e8676e40d66c6f560da0bb5253e3b4a90d24398c4cad207a1ed30ae28fa7bb7d"
+        },
+        {
+          "id": "2.1.2",
+          "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.2.png",
+          "image_sha256": "3c68e7a04af86c21ce82c5400c770986bf92bad717deb2575b441cf08c0e4674"
+        },
+        {
+          "id": "2.1.3",
+          "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.3.png",
+          "image_sha256": "089a2314fdc09abe6a76f8621950d231c2bf239b680cdbe663df653c0853b767"
+        },
+        {
+          "id": "2.1.4",
+          "image": "02-mathematical-foundations/01-linear-algebra/figures/2.1.4.png",
+          "image_sha256": "f263f4eb986342435b98814fe9615b7475ac76bdc9a156272dc6e33a8ff707d4"
+        },
+        {
+          "id": "2.2",
+          "image": "02-mathematical-foundations/02-calculus/figures/2.2.png",
+          "image_sha256": "375664ed97e4d6c22ef11f86cc9a1dfe362535a997184766f7c2b6c62e8aa1c7"
+        },
+        {
+          "id": "2.2.1",
+          "image": "02-mathematical-foundations/02-calculus/figures/2.2.1.png",
+          "image_sha256": "44ceb4ff255ccc28f2f650928d974b7c03aca87fd79e738f533675021ab03fc3"
+        }
+      ]
+    },
+    {
+      "batch": 5,
+      "sheet": "evidence/visual-refresh/contact/authored-05.jpg",
+      "sheet_sha256": "51e8f911ebd83dace0e49d74a92fb2c06e79f7e6252980ecf387b7156f8454ce",
+      "images": [
+        {
+          "id": "2.2.2",
+          "image": "02-mathematical-foundations/02-calculus/figures/2.2.2.png",
+          "image_sha256": "55e8f231e598271a438293bf081cf7baf2d1f1df120472e08648870d90041c54"
+        },
+        {
+          "id": "2.2.3",
+          "image": "02-mathematical-foundations/02-calculus/figures/2.2.3.png",
+          "image_sha256": "c78dd0ae44e39eb5b08709b3a2e68fe611999d29b6fbec32f911303205164b89"
+        },
+        {
+          "id": "2.2.4",
+          "image": "02-mathematical-foundations/02-calculus/figures/2.2.4.png",
+          "image_sha256": "0c9ee960fa25f4ee92ed8e4ebb3c0945d091be01b70991c6bb89609a8876e924"
+        },
+        {
+          "id": "2.2.5",
+          "image": "02-mathematical-foundations/02-calculus/figures/2.2.5.png",
+          "image_sha256": "f3d07f07e0858cc5d860f1dfd37c8016d6dd2d466644381a58803e975a47743b"
+        },
+        {
+          "id": "2.3",
+          "image": "02-mathematical-foundations/03-optimization/figures/2.3.png",
+          "image_sha256": "affbe63b542a6e48b0ef3bca9111355c93860eb093fcefe55ca498faf9f92b68"
+        },
+        {
+          "id": "2.3.1",
+          "image": "02-mathematical-foundations/03-optimization/figures/2.3.1.png",
+          "image_sha256": "6bcf2053fecea83d0fc45a0f6c1c9620291c19a753674b534fbfe653ff600180"
+        }
+      ]
+    },
+    {
+      "batch": 6,
+      "sheet": "evidence/visual-refresh/contact/authored-06.jpg",
+      "sheet_sha256": "8cf3f8b0cf645d380842e3bac152dc53da7f4ea5645946800c6f9ec497e0d469",
+      "images": [
+        {
+          "id": "2.3.2",
+          "image": "02-mathematical-foundations/03-optimization/figures/2.3.2.png",
+          "image_sha256": "e5c1d6ec30656abb2bf7a6070591be4677d13a60f72b03c294a40fac315d9859"
+        },
+        {
+          "id": "2.3.3",
+          "image": "02-mathematical-foundations/03-optimization/figures/2.3.3.png",
+          "image_sha256": "7ef98d6971977fa57bee201d721dc15cbef994af17062de718bff3d172b0a2e2"
+        },
+        {
+          "id": "2.3.4",
+          "image": "02-mathematical-foundations/03-optimization/figures/2.3.4.png",
+          "image_sha256": "7f12b9bea2418630f4f431271cc72ae7a4191c0fb3acad3258747362be5b7bf0"
+        },
+        {
+          "id": "2.4",
+          "image": "02-mathematical-foundations/04-information-theory/figures/2.4.png",
+          "image_sha256": "579f88df7ca632c395bc1475724903f5ee1ec4146324af0cfd91ced050b15271"
+        },
+        {
+          "id": "2.4.1",
+          "image": "02-mathematical-foundations/04-information-theory/figures/2.4.1.png",
+          "image_sha256": "a29d3412fb02dd4f02e7cd087d122201b74f3fabca511845d7d4f1421c5dde80"
+        },
+        {
+          "id": "2.5",
+          "image": "02-mathematical-foundations/05-numerical-computing/figures/2.5.png",
+          "image_sha256": "32f13e2f7e1419e15fc9d9b5f5dc8869838a688c2675ea5fe62ebeb76d6ca487"
+        }
+      ]
+    },
+    {
+      "batch": 7,
+      "sheet": "evidence/visual-refresh/contact/authored-07.jpg",
+      "sheet_sha256": "d7cee8991171095c254e1c3f128d4f2fe4d9c6781b4256930a61ad1b3760bd85",
+      "images": [
+        {
+          "id": "2.5.1",
+          "image": "02-mathematical-foundations/05-numerical-computing/figures/2.5.1.png",
+          "image_sha256": "dd2fd0f2178cf8a6943f12ffa8ba9d7d3f8d8b7e76ba4c63fb20d8e6cad804e3"
+        },
+        {
+          "id": "3.1",
+          "image": "03-probability-and-statistics/01-probability-theory/figures/3-1.png",
+          "image_sha256": "624bfa4b4e035e8b2f960005dbe5604f1c750b0ee46a1add68fd2b6d210e3584"
+        },
+        {
+          "id": "3.1.1",
+          "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-1.png",
+          "image_sha256": "b9b203317419de55510945cabd1cf54037db1d8f4cfcc3680876d0aaa0ccad70"
+        },
+        {
+          "id": "3.1.2",
+          "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-2.png",
+          "image_sha256": "a665b2fbebc9ed5340b2a6239815e781cdbf0c22842dc5a9cc6b386f34ee57c1"
+        },
+        {
+          "id": "3.1.3",
+          "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-3.png",
+          "image_sha256": "f36f5f294cb67117030f277097f78b74b65da6ea71ae5766eb9fab0f5bcc1e04"
+        },
+        {
+          "id": "3.1.4",
+          "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-4.png",
+          "image_sha256": "7fecb8a1d83af3c7f335ddaa4bc938228f08b04688e222904076b83273e04e65"
+        }
+      ]
+    },
+    {
+      "batch": 8,
+      "sheet": "evidence/visual-refresh/contact/authored-08.jpg",
+      "sheet_sha256": "1a5f1f85e7204b03ca5a1c23fa02493c158f80ed18a79157654eddd73b38a05b",
+      "images": [
+        {
+          "id": "3.1.5",
+          "image": "03-probability-and-statistics/01-probability-theory/figures/3-1-5.png",
+          "image_sha256": "2913f361c31ee72df36c8f18e9ca5f0605499790026eb40b66168f5591c0032c"
+        },
+        {
+          "id": "3.2",
+          "image": "03-probability-and-statistics/02-descriptive-statistics/figures/3-2.png",
+          "image_sha256": "16b7b5beeb8fc61f25ca55d70dfee2aca1cc5512799dd168a26bd55127de5604"
+        },
+        {
+          "id": "3.3",
+          "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3.png",
+          "image_sha256": "4ea9fee790ee67e9202f52d3a0360ee429065a229cf09061899b3e2160f0c2e2"
+        },
+        {
+          "id": "3.3.1",
+          "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-1.png",
+          "image_sha256": "325f1c76270ce3e261d288b6dfdfb57ff5f0dab9a6fed243d332cceb1e7b9451"
+        },
+        {
+          "id": "3.3.2",
+          "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-2.png",
+          "image_sha256": "a18aae51214f417973fb240fea1b4ec67cdd6ff916fb04b6e60912a77f743728"
+        },
+        {
+          "id": "3.3.3",
+          "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-3.png",
+          "image_sha256": "fd815baaeffb0e6cd50cdad439b1d0683493c2c7e714bed947e019ea0e503c4a"
+        }
+      ]
+    },
+    {
+      "batch": 9,
+      "sheet": "evidence/visual-refresh/contact/authored-09.jpg",
+      "sheet_sha256": "7fc43c27a0626608a6fcf9c8a8d34f0043918824728ee41c0a72812796cd065d",
+      "images": [
+        {
+          "id": "3.3.4",
+          "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-4.png",
+          "image_sha256": "8f82143d0a13e4ec61e875cc8a8c98e09f0833de9cfeba687a6b2ae4728d854b"
+        },
+        {
+          "id": "3.3.5",
+          "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-5.png",
+          "image_sha256": "f313d08c31834792402e09033c1a0116aedaa7085988d2c50bda701b01538aa8"
+        },
+        {
+          "id": "3.3.6",
+          "image": "03-probability-and-statistics/03-inferential-statistics/figures/3-3-6.png",
+          "image_sha256": "8039889ad02e2e62484874049dfd79b6048cd85d0dd2df0c66c271c2d82ab08e"
+        },
+        {
+          "id": "3.4",
+          "image": "03-probability-and-statistics/04-bayesian-statistics/figures/3-4.png",
+          "image_sha256": "8c787b831e49c7c7070392cb0521cab2dc86e33b1f257dece19801d7fcc26e21"
+        },
+        {
+          "id": "3.5",
+          "image": "03-probability-and-statistics/05-causal-inference-optional-advanced/figures/3-5.png",
+          "image_sha256": "723cb179e7ba89a6b92dee48f8108392ea9c0da0e19d047e0eff81cf3d830ea7"
+        },
+        {
+          "id": "3.5.1",
+          "image": "03-probability-and-statistics/05-causal-inference-optional-advanced/figures/3-5-1.png",
+          "image_sha256": "fab84ffaa49ba3643107524a38474265e1f6d29e76eacb097efb5d5dfd59b6e4"
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "sheet": "evidence/visual-refresh/contact/authored-10.jpg",
+      "sheet_sha256": "cfd4249ceec8a9db644fbbca45ed35985af99391b32f4ee1bb2a0c12295729f7",
+      "images": [
+        {
+          "id": "4.1",
+          "image": "04-machine-learning-fundamentals/01-what-is-machine-learning/figures/4-1.png",
+          "image_sha256": "c4a215db359fb33ce43f62f583a9238431273639a83def10a46b981aabc33558"
+        },
+        {
+          "id": "4.2",
+          "image": "04-machine-learning-fundamentals/02-learning-paradigms/figures/4-2.png",
+          "image_sha256": "a20e661d27c0eba28884894486be8dce08241b24d81f6c2beae74b3f36588d1c"
+        },
+        {
+          "id": "4.3",
+          "image": "04-machine-learning-fundamentals/03-supervised-task-types/figures/4-3.png",
+          "image_sha256": "c1e0abb737e2dd1af1c92b6291d7ddd5cbac46cd040de6b37f81ed07d7a32c1e"
+        },
+        {
+          "id": "4.4",
+          "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4.png",
+          "image_sha256": "f69fd315bcf628f96c543e4e9792745d6968ccbd54beedf0a08a88e88291e424"
+        },
+        {
+          "id": "4.4.1",
+          "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-1.png",
+          "image_sha256": "a980a06a44580e249513b8fcefc4134068f3830f0776e0544a9d61c96077c44b"
+        },
+        {
+          "id": "4.4.2",
+          "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-2.png",
+          "image_sha256": "6fc7d145eff96e4352c4963f0e43ff336500c695fc03e9faa585a8ab7b41d3a7"
+        }
+      ]
+    },
+    {
+      "batch": 11,
+      "sheet": "evidence/visual-refresh/contact/authored-11.jpg",
+      "sheet_sha256": "d417bd5cf30e80d3c3d64388ef505c9a9e733b798b0a055188e0b166744dec5a",
+      "images": [
+        {
+          "id": "4.4.3",
+          "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-3.png",
+          "image_sha256": "c02d0d860f0bc79dc1f6e854042f4ffbe1db453694f737d39aacc724d09f9d7e"
+        },
+        {
+          "id": "4.4.4",
+          "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-4.png",
+          "image_sha256": "3f38f352aa64d18d8fc5bd4c29d850d8501261c9cc44f641b49c15479142054b"
+        },
+        {
+          "id": "4.4.5",
+          "image": "04-machine-learning-fundamentals/04-core-concepts/figures/4-4-5.png",
+          "image_sha256": "2404caccdf9117332bb494fdf5e020f83cb513536587c920ab1739fb9342065e"
+        },
+        {
+          "id": "4.5",
+          "image": "04-machine-learning-fundamentals/05-lifecycle/figures/4-5.png",
+          "image_sha256": "f35cd481d29acfa4e8b0f682fdfcfcb17683c5bbd68e98c7c1465fe716a302dc"
+        },
+        {
+          "id": "4.5.1",
+          "image": "04-machine-learning-fundamentals/05-lifecycle/figures/4-5-1.png",
+          "image_sha256": "1dfcac692d2c1a7e899c7c226d83cccc6c42002d5638aae4a427274b9787bd5f"
+        },
+        {
+          "id": "5.1",
+          "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.png",
+          "image_sha256": "e00b411abcae715c7a7891f8a36ce91ea2476a1a0f4a6c9bb2f7fea73f55ca0e"
+        }
+      ]
+    },
+    {
+      "batch": 12,
+      "sheet": "evidence/visual-refresh/contact/authored-12.jpg",
+      "sheet_sha256": "f8463e6229137ba63986eec0c04c440d04c17a5937a64ae9d0dae270a0651f8a",
+      "images": [
+        {
+          "id": "5.1.1",
+          "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.1.png",
+          "image_sha256": "7c686b418412bcf795b77df480e4e6da48fc774d21a23e0570b12e8fc1487736"
+        },
+        {
+          "id": "5.1.2",
+          "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.2.png",
+          "image_sha256": "613d60ebe706ca2cf3d0aff170683248218213628521a6534fc1eaa7b1a429fe"
+        },
+        {
+          "id": "5.1.3",
+          "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.3.png",
+          "image_sha256": "c390edf65b067ae7648bd7ef2520f798c0b2bf29c8eef29ed1d5b0b9169c9c9e"
+        },
+        {
+          "id": "5.1.4",
+          "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.4.png",
+          "image_sha256": "85a57c900a30dc392fdec3d6ee22194c643d4fd595c255105386b22fe96052a1"
+        },
+        {
+          "id": "5.1.5",
+          "image": "05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.5.png",
+          "image_sha256": "e50de8c49bba12d2600ef4c5e739f765238db288d50797d46428118a736154a5"
+        },
+        {
+          "id": "5.2",
+          "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.png",
+          "image_sha256": "715e2331c4da677108cedd734f69db4a93df981f53d5f8a36485f7799f9b0ce1"
+        }
+      ]
+    },
+    {
+      "batch": 13,
+      "sheet": "evidence/visual-refresh/contact/authored-13.jpg",
+      "sheet_sha256": "d0a995511ab83c0f3b491fb546c5a757bf1e6e75596add3a479719d98a1d94ee",
+      "images": [
+        {
+          "id": "5.2.1",
+          "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.1.png",
+          "image_sha256": "964b810cc9e20e1d74a866d68a0e2cdd05e913817f339333af91b8703066ccab"
+        },
+        {
+          "id": "5.2.2",
+          "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.2.png",
+          "image_sha256": "773b3c44e4c453cbbeb28e37aebf78acdd559d87f19b3fc2a42d962790a8220f"
+        },
+        {
+          "id": "5.2.3",
+          "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.3.png",
+          "image_sha256": "58b5fd05d33a97f2b9bae2985f30f5e198c1a1e54d4d8aca4c6edc94b1acb982"
+        },
+        {
+          "id": "5.2.4",
+          "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.4.png",
+          "image_sha256": "5cafeb9507cbd1c905e9ac31d0bf0adac77c6eb8a782580ab9ac0e8e798734ee"
+        },
+        {
+          "id": "5.2.5",
+          "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.5.png",
+          "image_sha256": "c5a19620fede219fb00b2d16c804977b35fa309a1a1ef47ebb57a3b8e53fc69d"
+        },
+        {
+          "id": "5.2.6",
+          "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.6.png",
+          "image_sha256": "cc1c4b8f8af2b9469d7798973592988efdee44b26f4e844b159efba1272a4506"
+        }
+      ]
+    },
+    {
+      "batch": 14,
+      "sheet": "evidence/visual-refresh/contact/authored-14.jpg",
+      "sheet_sha256": "f867b0d205446254d17ad470ceee9584d716cc7926e8bcb740033cf1e74d645a",
+      "images": [
+        {
+          "id": "5.2.7",
+          "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.7.png",
+          "image_sha256": "76fa252887109d647c1ac5f69a56b6d315046ac40e0c718493a29ccd5dc6a987"
+        },
+        {
+          "id": "5.2.8",
+          "image": "05-problem-framing-and-data-collection/02-data-collection/figures/5.2.8.png",
+          "image_sha256": "a7aad4fa897b406c94d3427ca2cd32d6165a1454441aa39423187cda8ad1edca"
+        },
+        {
+          "id": "7.1",
+          "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1.png",
+          "image_sha256": "155c624258d397f649d1a076107b149e2cd5e7ca73c2684326dcb5645cd0fb64"
+        },
+        {
+          "id": "7.1.1",
+          "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-1.png",
+          "image_sha256": "e4b0d2bb7e57d7fc4e36e10f49e806fd8f0e6eeface444d4c0fb2e4a2356bb33"
+        },
+        {
+          "id": "7.1.2",
+          "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-2.png",
+          "image_sha256": "1c2c31c23e2e1bad587636c1270a7f8a2163c9946d8ce46aac016f7213cd6a25"
+        },
+        {
+          "id": "7.1.3",
+          "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3.png",
+          "image_sha256": "e912311492dccfd87171e0c730566275f7aba6d7bbef2387ab99905f4e27e869"
+        }
+      ]
+    },
+    {
+      "batch": 15,
+      "sheet": "evidence/visual-refresh/contact/authored-15.jpg",
+      "sheet_sha256": "5f3e9229cb3065bb02407e88ddf44933e0b438d16da144d51fb00a8c0388db7c",
+      "images": [
+        {
+          "id": "7.1.3.1",
+          "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3-1.png",
+          "image_sha256": "5334fb245bd728ba78d17038a3f72944f5576a0db21309029c1bd1087bcb4b49"
+        },
+        {
+          "id": "7.1.3.2",
+          "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3-2.png",
+          "image_sha256": "425850f06856e41d99e13012cde6ee4dae021a3c47dbdc9cb03db34a3c317587"
+        },
+        {
+          "id": "7.1.3.3",
+          "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3-3.png",
+          "image_sha256": "27761d69a1fbd13d0cdf81051412963a8cd3148ee759fce9f087b175476252f4"
+        },
+        {
+          "id": "7.1.3.4",
+          "image": "07-data-cleaning-and-preprocessing/01-handling-missing-values/figures/7-1-3-4.png",
+          "image_sha256": "06005085a249bd0feacf547598bb742e18a90d16218fe04f895be83862355bf4"
+        },
+        {
+          "id": "7.2",
+          "image": "07-data-cleaning-and-preprocessing/02-removing-duplicates/figures/7-2.png",
+          "image_sha256": "ce0d8bcb2067b3d278934f28c9efa2d5cbbeed13d0a52bf65e2b6ab81cfae5dd"
+        },
+        {
+          "id": "7.2.1",
+          "image": "07-data-cleaning-and-preprocessing/02-removing-duplicates/figures/7-2-1.png",
+          "image_sha256": "4abefce2d71cb3da5568542b5ddf1748ef9dfc0b2ce35053b59175cba3b2c3d6"
+        }
+      ]
+    },
+    {
+      "batch": 16,
+      "sheet": "evidence/visual-refresh/contact/authored-16.jpg",
+      "sheet_sha256": "6dba8de0c8d9933d715fc88e8c6044ceb19f5c265899233b2999e8075b55483f",
+      "images": [
+        {
+          "id": "7.2.2",
+          "image": "07-data-cleaning-and-preprocessing/02-removing-duplicates/figures/7-2-2.png",
+          "image_sha256": "7da71ae8c0e5b72d40e902aa5421e48ef08c906d7e90f5daa573246802e099a8"
+        },
+        {
+          "id": "7.3",
+          "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3.png",
+          "image_sha256": "491758a38d1423a96e3ac390541cab2994b59757edbb5b9246d5366200e2ebb8"
+        },
+        {
+          "id": "7.3.1",
+          "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3-1.png",
+          "image_sha256": "8157e56513805835bcdc9336894c0c45fd78ba8f91e95109a133b7ac68f9832a"
+        },
+        {
+          "id": "7.3.1.1",
+          "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3-1-1.png",
+          "image_sha256": "0b8c23ee838f6c80c9146708ee228fc8fbd546b820b4eff9b8fd3b0df7ef11d9"
+        },
+        {
+          "id": "7.3.2",
+          "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3-2.png",
+          "image_sha256": "9173efc8e7100371ff671f089acf69bcfc7e740797b177803c25d7a6b23ada52"
+        },
+        {
+          "id": "7.3.3",
+          "image": "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/figures/7-3-3.png",
+          "image_sha256": "e984e3a1c264aacb1896bec66bfb3a4d2c46631b585b78b478a950442739c3bb"
+        }
+      ]
+    },
+    {
+      "batch": 17,
+      "sheet": "evidence/visual-refresh/contact/authored-17.jpg",
+      "sheet_sha256": "7c4fffbe54b1312321d3667330b9e3dc4efac2e77820509a778691c98038b055",
+      "images": [
+        {
+          "id": "7.4",
+          "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.png",
+          "image_sha256": "7d23703960452d6d81b6c741ca1d698cea36fc6fa3a7e5e946e5ca19a151b92e"
+        },
+        {
+          "id": "7.4.1",
+          "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.png",
+          "image_sha256": "c259f8fc97c84118c9c2640f0a8d21b4967f68507e82b80ef9c4c26a729cfd8a"
+        },
+        {
+          "id": "7.4.1.1",
+          "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.1.png",
+          "image_sha256": "1b16910f75af08e46b0d0ed4274bfaf5e54b8bf2b422a47e7b8cf017826e6b97"
+        },
+        {
+          "id": "7.4.1.2",
+          "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.2.png",
+          "image_sha256": "6c62b6d62fed162c68beaac00b30ac579f1d8841fcf30d201b3f4ce4d910b341"
+        },
+        {
+          "id": "7.4.1.3",
+          "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.1.3.png",
+          "image_sha256": "410bf9697baa80aa433b13753a8f619886f33949cd2e0c081eb5c51de09adc5b"
+        },
+        {
+          "id": "7.4.2",
+          "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.2.png",
+          "image_sha256": "d2343ba9c26cf0ac9bbff0d36fffb328971936383df335981eac4280b02cfb2a"
+        }
+      ]
+    },
+    {
+      "batch": 18,
+      "sheet": "evidence/visual-refresh/contact/authored-18.jpg",
+      "sheet_sha256": "ebdf2b69479b79cd5fd809ecbb5b999d1e804b99c9df75bfe2af9a19c899ec52",
+      "images": [
+        {
+          "id": "7.4.3",
+          "image": "07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.3.png",
+          "image_sha256": "217e5fc25131158048f7c4672a03b883523b32d940bdc9d326157c625745b462"
+        },
+        {
+          "id": "7.5",
+          "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5.png",
+          "image_sha256": "584ce62214f5148ea06306d41e1ebcd749e4d2233fefe816fe44d7590a38ff1d"
+        },
+        {
+          "id": "7.5.1",
+          "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-1.png",
+          "image_sha256": "622e31f5fe6517895f45fb42c77a71ead20d31a8d81ec4cf933757344dd3cba6"
+        },
+        {
+          "id": "7.5.2",
+          "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-2.png",
+          "image_sha256": "5306d8f3eef7e9dceb79d115776cba3da01aabf273730cd0416e23f7d0710b8a"
+        },
+        {
+          "id": "7.5.3",
+          "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-3.png",
+          "image_sha256": "cffeefd17de7407fce33acebd8c567421823dee45bf99c05500ace7ceffb3a83"
+        },
+        {
+          "id": "7.5.4",
+          "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-4.png",
+          "image_sha256": "a427a5293be9cb5ee40d9104d9dd7adfbd89b4231c3d85e99d0c100fc96f5fd0"
+        }
+      ]
+    },
+    {
+      "batch": 19,
+      "sheet": "evidence/visual-refresh/contact/authored-19.jpg",
+      "sheet_sha256": "d5ecc1f5c33d6bd2c1dfd98bd9be9e41ca5cfb1200605ab0cb5f3d9bbdef0f6e",
+      "images": [
+        {
+          "id": "7.5.5",
+          "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-5.png",
+          "image_sha256": "39ba8e435e7de81a463ffbdf7dca4eb56315ccaa8ecb2728a618fa8dc48c1339"
+        },
+        {
+          "id": "7.5.6",
+          "image": "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/figures/7-5-6.png",
+          "image_sha256": "88b63771782da873e16fc7d8aa2d3c00429dbb224dbba2ae3a5137c5bdd5c943"
+        },
+        {
+          "id": "7.6",
+          "image": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/figures/7-6.png",
+          "image_sha256": "77c7bf718517fe864c688c6cf7f2de7b1bacd4849c95cc4cc94896512337df11"
+        },
+        {
+          "id": "7.6.1",
+          "image": "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/figures/7-6-1.png",
+          "image_sha256": "a9c4624db93fc86fea777f05c4c641bae67e5a01b46439022d2c702ac4b4431f"
+        },
+        {
+          "id": "8.1",
+          "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1.png",
+          "image_sha256": "1b56ada61191dcd099f654d8d37410461f82bc7e9edd69fe1acf764816ef5539"
+        },
+        {
+          "id": "8.1.1",
+          "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-1.png",
+          "image_sha256": "88016c10d4b3382ebbc09c715ade4a2807ad7b4f115c857bda28c772b56e4d1d"
+        }
+      ]
+    },
+    {
+      "batch": 20,
+      "sheet": "evidence/visual-refresh/contact/authored-20.jpg",
+      "sheet_sha256": "80e9f34a3112a7acc4524f56542a9ccc198b1dd197d92dedd987fa340d15356b",
+      "images": [
+        {
+          "id": "8.1.2",
+          "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-2.png",
+          "image_sha256": "1c38a041c22d4d44dc5cc67100e36f2a397eef6f83a96f89f58cf1f2bdecd0eb"
+        },
+        {
+          "id": "8.1.3",
+          "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-3.png",
+          "image_sha256": "9e6e2df90f83cada17be3075b41c339b884826df10085bbed5880b7dd460ccfa"
+        },
+        {
+          "id": "8.1.4",
+          "image": "08-feature-engineering-and-feature-selection/01-categorical-encoding/figures/8-1-4.png",
+          "image_sha256": "d519dee2a5e81e3205ce52fa153170d5d027d36d435bdfffef856ef202f734c3"
+        },
+        {
+          "id": "8.2",
+          "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2.png",
+          "image_sha256": "a901d25e5211fbd6d146062718f37c4de5d292edf1673c09231b02e81da5c68d"
+        },
+        {
+          "id": "8.2.1",
+          "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-1.png",
+          "image_sha256": "5706e831981483e0b4f86ea729474ae07d7429f04c76e733b476bdfe573197b3"
+        },
+        {
+          "id": "8.2.2",
+          "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-2.png",
+          "image_sha256": "60388957aa30e5399e77bfbafee5ed122dc76c67d68f39c4bf2f2fcc118acdd9"
+        }
+      ]
+    },
+    {
+      "batch": 21,
+      "sheet": "evidence/visual-refresh/contact/authored-21.jpg",
+      "sheet_sha256": "a2d62a2885ede2552134aca2ddc9dfc3de37c1d0f4330ee78a0681f81d1ab5fb",
+      "images": [
+        {
+          "id": "8.2.3",
+          "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-3.png",
+          "image_sha256": "9687a185f05101f4c666290ef3fecdf2764447d596196a03219bacdcb03ec983"
+        },
+        {
+          "id": "8.2.4",
+          "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-4.png",
+          "image_sha256": "81b563537dfffd389b701c4f52315e84d9f766982cc765385c866a99ced3f0b7"
+        },
+        {
+          "id": "8.2.5",
+          "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-5.png",
+          "image_sha256": "f9b5622e41ce4eab6960adfd0c21d7e5018f3c3c11ae9ff5ecc82ec2f87ab049"
+        },
+        {
+          "id": "8.2.6",
+          "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-6.png",
+          "image_sha256": "53ccdf5f486d19fc7de4d0a349b3954fa0d3abc7da9914b59de67f693bc959ec"
+        },
+        {
+          "id": "8.2.7",
+          "image": "08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-7.png",
+          "image_sha256": "c4e88a8351e2010a14268d362acb2a0e64fcdee2cb87835f52e97c560a5d77b9"
+        },
+        {
+          "id": "8.3",
+          "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3.png",
+          "image_sha256": "eada5d0345688138f7d7f306ff6ccda227c13cde7fe7e26d6e44ce671bc73b99"
+        }
+      ]
+    },
+    {
+      "batch": 22,
+      "sheet": "evidence/visual-refresh/contact/authored-22.jpg",
+      "sheet_sha256": "a0b4cd872dcfd2d96fbcbcb2450f8a2592477d7859e95e984c2b6b837f460732",
+      "images": [
+        {
+          "id": "8.3.1",
+          "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-1.png",
+          "image_sha256": "d32f84b76e0d8cb11d0ae93d18af97c89f06f981cd734668607aacd499d3bbf6"
+        },
+        {
+          "id": "8.3.2",
+          "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-2.png",
+          "image_sha256": "fc98f2a1c78d762a43c9bdd5c06150f7bfcd48e7852db854d7420915a1a14b42"
+        },
+        {
+          "id": "8.3.3",
+          "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-3.png",
+          "image_sha256": "f235b5448d9944b759ddc502a3785d154ff4022e8c8d5de0ca053d5dc23109bb"
+        },
+        {
+          "id": "8.3.4",
+          "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-4.png",
+          "image_sha256": "f7ae968b1f6c594aa6e96fee343be374fa7140687a8b15f95f7b37d1ed586b39"
+        },
+        {
+          "id": "8.3.5",
+          "image": "08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-5.png",
+          "image_sha256": "3a008e8ec192830b754affee90ea853e9f219027c33272bc2a0008b89e172474"
+        },
+        {
+          "id": "8.4",
+          "image": "08-feature-engineering-and-feature-selection/04-choose-a-transformation/figures/8-4.png",
+          "image_sha256": "61d8a4310b0b09a4138201665cfece7af08f27f3c29c5e25c1d5ab5ec2da17b1"
+        }
+      ]
+    },
+    {
+      "batch": 23,
+      "sheet": "evidence/visual-refresh/contact/authored-23.jpg",
+      "sheet_sha256": "02e9bc464c07a109c11e6d2235f62b0b7a57cc907744d6f1107fe5286c5bf4ca",
+      "images": [
+        {
+          "id": "8.5",
+          "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5.png",
+          "image_sha256": "e22fe197cda8c512dd8c46cfb1d4f96cf33b1898982904e3ff3318c314452fb7"
+        },
+        {
+          "id": "8.5.1",
+          "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-1.png",
+          "image_sha256": "6a0892fc5a8dd50a070424143f099e6a92f4aaf669fea205cbb052cc8d931276"
+        },
+        {
+          "id": "8.5.2",
+          "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-2.png",
+          "image_sha256": "932c3611a3794c7983d2586a56d96b7fa1f50aa0cc84a0d5cafd5dd2cc67ae60"
+        },
+        {
+          "id": "8.5.3",
+          "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-3.png",
+          "image_sha256": "e5724634cee0c58b64fddce10a8e5de59ca049fe9ce7f9301faed769ba5151c4"
+        },
+        {
+          "id": "8.5.4",
+          "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-4.png",
+          "image_sha256": "87d3bfc8e4eba1081e2f336d1e44cd1edf9401de7a8730f2ea71f111911bf4f1"
+        },
+        {
+          "id": "8.5.5",
+          "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-5.png",
+          "image_sha256": "a90f956d9b62934b5b8c3e362e9cc588f1dcf7f9addc3660ca10c26273a7eed8"
+        }
+      ]
+    },
+    {
+      "batch": 24,
+      "sheet": "evidence/visual-refresh/contact/authored-24.jpg",
+      "sheet_sha256": "2bd53ebd32c9dc6447f97995b058e44410e55b8f753e507ddf159410074b2bb6",
+      "images": [
+        {
+          "id": "8.5.6",
+          "image": "08-feature-engineering-and-feature-selection/05-feature-selection/figures/8-5-6.png",
+          "image_sha256": "ad2f0ffc06a3bfd09ffb1fa07dc556eccc2808c1cd1c97437067bd5c0be57f3a"
+        },
+        {
+          "id": "8.6",
+          "image": "08-feature-engineering-and-feature-selection/06-dimensionality-reduction/figures/8-6.png",
+          "image_sha256": "d8f5aa55da0aad8d1e2eb65a209517b52ed0e31bbf62bd88ed1bb39f9568b820"
+        },
+        {
+          "id": "8.7",
+          "image": "08-feature-engineering-and-feature-selection/07-pipelines/figures/8-7.png",
+          "image_sha256": "42e3da48a86ca1beffe1daa185d2cc2bd357d6104cd2c6c06a29b68498be1572"
+        },
+        {
+          "id": "8.7.1",
+          "image": "08-feature-engineering-and-feature-selection/07-pipelines/figures/8-7-1.png",
+          "image_sha256": "a2ecaead01b1708f26c60c0730b37b0eddad3a2e0b9613596477ef703edf0450"
+        },
+        {
+          "id": "9.1",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/figures/9.1.png",
+          "image_sha256": "f12b2a1267e5be0abeba477bdc237c2c251f9dc2d64148617e26cb46e30a9af6"
+        },
+        {
+          "id": "9.2",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/figures/9.2.png",
+          "image_sha256": "c31e6277f7f9fdb7dfc5f355853ea1beab830f5e69a765a91768f9d934131bda"
+        }
+      ]
+    },
+    {
+      "batch": 25,
+      "sheet": "evidence/visual-refresh/contact/authored-25.jpg",
+      "sheet_sha256": "4a9cc97a1195dcaeaa3099161c0ab58bf00aea66c6863fa76a8ba7ed9350dbdc",
+      "images": [
+        {
+          "id": "9.2.1",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/figures/9.2.1.png",
+          "image_sha256": "4f17957d67b7000b89b3dd573da3072c275d080b324dcaa804a5806106478b93"
+        },
+        {
+          "id": "9.2.2",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/02-hold-out/figures/9.2.2.png",
+          "image_sha256": "58b5df6f6a5ab3b8d7f98e5bd7da793dc6ecc0019c37aa835c311dac553f14f5"
+        },
+        {
+          "id": "9.3",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.png",
+          "image_sha256": "214e53b059c800d9b84c800567c280694d45093c6014ae3ef2d6a71f5cddd581"
+        },
+        {
+          "id": "9.3.1",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.1.png",
+          "image_sha256": "c1e505911577875bca330962e4699b2da8b57ffd92c453525026d334361a90da"
+        },
+        {
+          "id": "9.3.2",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.2.png",
+          "image_sha256": "fb74544e45444f5c771876c2de8f2b0a7996acf8f8c6ad40e737f3f45d7f3ce5"
+        },
+        {
+          "id": "9.3.3",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.3.png",
+          "image_sha256": "f5ab04fe964334ec72d9699971a8941d3dbcd4b728ba5a49ce917c30f555b628"
+        }
+      ]
+    },
+    {
+      "batch": 26,
+      "sheet": "evidence/visual-refresh/contact/authored-26.jpg",
+      "sheet_sha256": "57ce6653385cd32ebc6ccce8a3746332bb3df5c37785c3550ba3e962b839d747",
+      "images": [
+        {
+          "id": "9.3.4",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.4.png",
+          "image_sha256": "92713c60cf8fe0b1186e5c6f014738d6d2a9629e5c9670e50bb835474083746e"
+        },
+        {
+          "id": "9.3.5",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.5.png",
+          "image_sha256": "85dbbcd813a653ac74994004dcd72ba5782a7cabcdb80ce4447175dafec36078"
+        },
+        {
+          "id": "9.3.6",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/03-cross-validation/figures/9.3.6.png",
+          "image_sha256": "4771662e3f4d1b732f8d905fc6257565473bf8a60b609a18459c29088c11e572"
+        },
+        {
+          "id": "9.4",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.png",
+          "image_sha256": "1c60eafd4e135d2b622c34156d2a8a810169ebc1e73858eea93d5296bd5ac725"
+        },
+        {
+          "id": "9.4.1",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.1.png",
+          "image_sha256": "229ca315ffb31b58606a3d073f945c424bbff972f6d0e4ddea0de92f9be68e10"
+        },
+        {
+          "id": "9.4.2",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.2.png",
+          "image_sha256": "889e8fc6b23b5dacd0b569fa8c3d70a505de1495b47b80da001eda33fb95692d"
+        }
+      ]
+    },
+    {
+      "batch": 27,
+      "sheet": "evidence/visual-refresh/contact/authored-27.jpg",
+      "sheet_sha256": "6335682c29451ae8327d0e2c506ebe17001d3137da984011a793881bf136bbea",
+      "images": [
+        {
+          "id": "9.4.3",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/04-data-leakage/figures/9.4.3.png",
+          "image_sha256": "1b38adcc697d56f647806123c8db620defa7f8484c626608945d4a9b6167d13b"
+        },
+        {
+          "id": "9.5",
+          "image": "09-data-splitting-validation-strategy-and-data-leakage/05-distribution/figures/9.5.png",
+          "image_sha256": "3df02e90a6079e6c2e3b733a55f4dd6ab7d8677d41c3d370ccd2ceafa2eed2b2"
+        },
+        {
+          "id": "11.1",
+          "image": "11-ensemble-learning/01-ensemble-principles/figures/11-1.png",
+          "image_sha256": "ed739a6709c49940dfaf69a7836174c00fa26e7732cb088733e85ebb741eee93"
+        },
+        {
+          "id": "11.2",
+          "image": "11-ensemble-learning/02-bagging/figures/11-2.png",
+          "image_sha256": "689e6c537600cef9828c5cb66295b2441961a942cbaed09349a35a36128a0db9"
+        },
+        {
+          "id": "11.2.1",
+          "image": "11-ensemble-learning/02-bagging/figures/11-2-1.png",
+          "image_sha256": "718579b958e603bb48b107c4ae5f2f82b63cbff743141cc1ffd861dcd00041fd"
+        },
+        {
+          "id": "11.2.2",
+          "image": "11-ensemble-learning/02-bagging/figures/11-2-2.png",
+          "image_sha256": "cf3c5b448aebae054866e011a235ed6ded0b192cbc41d4df867669d46fe6bc72"
+        }
+      ]
+    },
+    {
+      "batch": 28,
+      "sheet": "evidence/visual-refresh/contact/authored-28.jpg",
+      "sheet_sha256": "5ce545fdd69005fa8563cc044610b1ae663fd95108c51b46f16537a06882a6ab",
+      "images": [
+        {
+          "id": "11.3",
+          "image": "11-ensemble-learning/03-boosting/figures/11-3.png",
+          "image_sha256": "b7c4154b4d4b2536dc24e8eb61cd02b1d93a1c2b3eccc88129b29a164694434b"
+        },
+        {
+          "id": "11.3.1",
+          "image": "11-ensemble-learning/03-boosting/figures/11-3-1.png",
+          "image_sha256": "048fbbb08a2977b0edcfd3b80150a7585b053c42ed9d629a080838610d96c2f6"
+        },
+        {
+          "id": "11.3.2",
+          "image": "11-ensemble-learning/03-boosting/figures/11-3-2.png",
+          "image_sha256": "05eddab458a3a39bf24d76f55630432979113335b70db6fa405b280764bb37ab"
+        },
+        {
+          "id": "11.3.3",
+          "image": "11-ensemble-learning/03-boosting/figures/11-3-3.png",
+          "image_sha256": "132faf10b1d0873b01750189599545f386c67362899291a282f750036d9eaf64"
+        },
+        {
+          "id": "11.4",
+          "image": "11-ensemble-learning/04-stacking-and-blending/figures/11-4.png",
+          "image_sha256": "ccb7a9cbe301634bb18170195b80b9bbdff77184ddfbdddcb70150e6633e02b1"
+        },
+        {
+          "id": "11.4.1",
+          "image": "11-ensemble-learning/04-stacking-and-blending/figures/11-4-1.png",
+          "image_sha256": "9cd08641b36f31f187c74c5887bbcdd32a748108232d61a8a2456b7d60656a45"
+        }
+      ]
+    },
+    {
+      "batch": 29,
+      "sheet": "evidence/visual-refresh/contact/authored-29.jpg",
+      "sheet_sha256": "eeef0efbf8e538c2cc3dbff58a8db7d92401e71c2878149121b63efe93444ef4",
+      "images": [
+        {
+          "id": "11.5",
+          "image": "11-ensemble-learning/05-practical-considerations/figures/11-5.png",
+          "image_sha256": "9ce10ae7aa39fd9efb355a514687f91a2956f3789a83ab4dbfe1bed3d40cd973"
+        },
+        {
+          "id": "12.1",
+          "image": "12-unsupervised-learning/01-clustering/figures/12-1.png",
+          "image_sha256": "69536b937f85958b44ba2c82d1d908c9102b91f39f93ee126de9d69781a8dd39"
+        },
+        {
+          "id": "12.1.1",
+          "image": "12-unsupervised-learning/01-clustering/figures/12-1-1.png",
+          "image_sha256": "d78e4bab79579627eed6eb98448ededc552ef38a68c0c665ef393263fb7a755f"
+        },
+        {
+          "id": "12.1.2",
+          "image": "12-unsupervised-learning/01-clustering/figures/12-1-2.png",
+          "image_sha256": "74db3ccb907ead877acc9128183904987b2c34b0e09743ce1b03a24051b0de3e"
+        },
+        {
+          "id": "12.1.3",
+          "image": "12-unsupervised-learning/01-clustering/figures/12-1-3.png",
+          "image_sha256": "4dda5cff867a4df25dbe4a2542929a7fc46628731d3905b60cf30f14e3add225"
+        },
+        {
+          "id": "12.1.4",
+          "image": "12-unsupervised-learning/01-clustering/figures/12-1-4.png",
+          "image_sha256": "53b0b88fdfc8900ff43f0fc9088a30166f9771ecddec4e98db09707b56f79232"
+        }
+      ]
+    },
+    {
+      "batch": 30,
+      "sheet": "evidence/visual-refresh/contact/authored-30.jpg",
+      "sheet_sha256": "1b73e141484fdef7a99a46b874617cb51d2b2b6315089ff5469f139ef3d80130",
+      "images": [
+        {
+          "id": "12.1.5",
+          "image": "12-unsupervised-learning/01-clustering/figures/12-1-5.png",
+          "image_sha256": "b2ba57ae59e894d933c83a2d90e98127f7e1b327f1460ab583e1fdad81eafabd"
+        },
+        {
+          "id": "12.1.6",
+          "image": "12-unsupervised-learning/01-clustering/figures/12-1-6.png",
+          "image_sha256": "a82cc09aaac7a8c11fd599362a8c4744d0c36ac4fd619c7591c0b797b17a80f0"
+        },
+        {
+          "id": "12.1.7",
+          "image": "12-unsupervised-learning/01-clustering/figures/12-1-7.png",
+          "image_sha256": "d8a41d21bb763851994fae685b32aa794ee88c05f32c40749311519d962dbb3c"
+        },
+        {
+          "id": "12.2",
+          "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2.png",
+          "image_sha256": "81938847193bd45fc1eccc038d95a18d830619392222f931528ee87c6e11cd1a"
+        },
+        {
+          "id": "12.2.1",
+          "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-1.png",
+          "image_sha256": "a8068cce57f42d847f850e23cd64cc9de3c8669de22484f80ff2346a121990d5"
+        },
+        {
+          "id": "12.2.2",
+          "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-2.png",
+          "image_sha256": "f598ffadc27e03d985e2a3879dda3f6d936bd33e381266dcb3ee8df1fb17b60c"
+        }
+      ]
+    },
+    {
+      "batch": 31,
+      "sheet": "evidence/visual-refresh/contact/authored-31.jpg",
+      "sheet_sha256": "fe728a2289cc5f63ab5dce56cd996bf0b1686904fe232ce39dd82cadc8fec1cd",
+      "images": [
+        {
+          "id": "12.2.3",
+          "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-3.png",
+          "image_sha256": "dc162210f01d6289f3a5fdde16e2e3fc0a420fed814033114c32ca77f321b26b"
+        },
+        {
+          "id": "12.2.4",
+          "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-4.png",
+          "image_sha256": "2ee66b649637acd4d483996d9dcdc6602aa05ad2b9fde558c17ddaa2938414de"
+        },
+        {
+          "id": "12.2.5",
+          "image": "12-unsupervised-learning/02-dimensionality-reduction/figures/12-2-5.png",
+          "image_sha256": "ec8eff2af1d0b48a9e5c41f198fb8d985cd1e467281f1c9656e2605dbd160773"
+        },
+        {
+          "id": "12.3",
+          "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3.png",
+          "image_sha256": "aae0c98dc1cae3947322ab162306dda48ac6284e2d0f64ea68ac2a5c688d1a69"
+        },
+        {
+          "id": "12.3.1",
+          "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3-1.png",
+          "image_sha256": "0974ecec921f3b7beac3ce6a76209f2f5d06d83533b05924f4f8980786303492"
+        },
+        {
+          "id": "12.3.2",
+          "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3-2.png",
+          "image_sha256": "57a9ea9ef701f4648958eeff2d69f7064030a92cb8500bb0a9dfb72fc3af906a"
+        }
+      ]
+    },
+    {
+      "batch": 32,
+      "sheet": "evidence/visual-refresh/contact/authored-32.jpg",
+      "sheet_sha256": "a58659c9bf1c518fc799d47dcc44a9cd11e69cd4ff989fea1e3a6a0072e381ea",
+      "images": [
+        {
+          "id": "12.3.3",
+          "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3-3.png",
+          "image_sha256": "d829707da0df7c2679d220e83441bb7d1bf3815e5451611eb87181b2e36e4627"
+        },
+        {
+          "id": "12.3.4",
+          "image": "12-unsupervised-learning/03-anomaly-detection/figures/12-3-4.png",
+          "image_sha256": "5580154bd2f0ef96037fa7fc69a65ae00ba10e51bc8a2e2f55d9d32fb11f78bf"
+        },
+        {
+          "id": "12.4",
+          "image": "12-unsupervised-learning/04-association-rules/figures/12-4.png",
+          "image_sha256": "001f864bb1cf5cc74395b9709e080e0117ec08d7d35850613c1add9eb8ff80e3"
+        },
+        {
+          "id": "12.5",
+          "image": "12-unsupervised-learning/05-density-estimation/figures/12-5.png",
+          "image_sha256": "df361473d11bb3e7fbce367d9009d9051bfde0e0910ef78c092b5fd1d3f07e33"
+        },
+        {
+          "id": "12.6",
+          "image": "12-unsupervised-learning/06-algorithm-summary/figures/12-6.png",
+          "image_sha256": "cdf3fbceb0c7e05b4fc9e92ffb88c60c925d43134258a65381a129b652d64337"
+        },
+        {
+          "id": "13.1",
+          "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.png",
+          "image_sha256": "c3b3abb26eca8bd1bde9377e6a7a25b800aeffab098c882b3f8bf6dc97f23589"
+        }
+      ]
+    },
+    {
+      "batch": 33,
+      "sheet": "evidence/visual-refresh/contact/authored-33.jpg",
+      "sheet_sha256": "8b9e8a39a0484a9fe2ce44840925fecf1d5ac16b204726bf542d7a19ab3f072b",
+      "images": [
+        {
+          "id": "13.1.1",
+          "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.1.png",
+          "image_sha256": "1e6afc3ed06fb032b158692adafd8db46957a64bf929b4cc01fd145553d4d3c7"
+        },
+        {
+          "id": "13.1.2",
+          "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.2.png",
+          "image_sha256": "de442c271ab3637cd1dbd3d19d53bd25c04cffb2a3f87f4e97ee90e28c56ecee"
+        },
+        {
+          "id": "13.1.3",
+          "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.3.png",
+          "image_sha256": "104187bf3422b3c54931be1064b11147b417c39ff5d1060ede2354bf6deb253f"
+        },
+        {
+          "id": "13.1.4",
+          "image": "13-semi-supervised-and-self-supervised-learning/01-semi-supervised/figures/13.1.4.png",
+          "image_sha256": "401c8c669fd73f770b3af59274f308c3c623817075e8791850378b35f542be66"
+        },
+        {
+          "id": "13.2",
+          "image": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/figures/13.2.png",
+          "image_sha256": "88a1b5b072fec5d40fddc7267676e568d3decf448c2f5046c7f38cdd46d8fe32"
+        },
+        {
+          "id": "13.2.1",
+          "image": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/figures/13.2.1.png",
+          "image_sha256": "c05f529a4951e429aa5b90bcb67a7e4c8d76d6eef7febe72b0d4d33e3c09c194"
+        }
+      ]
+    },
+    {
+      "batch": 34,
+      "sheet": "evidence/visual-refresh/contact/authored-34.jpg",
+      "sheet_sha256": "f729f7e19ddb3a3e125d8c46d25d5179974b507b7fb1cfe5761a07228435e93a",
+      "images": [
+        {
+          "id": "13.2.2",
+          "image": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/figures/13.2.2.png",
+          "image_sha256": "57182e9390106524024fd8fdb11e48deacb2ec1b3a04c33a49a2148305d558c3"
+        },
+        {
+          "id": "13.2.3",
+          "image": "13-semi-supervised-and-self-supervised-learning/02-self-supervised/figures/13.2.3.png",
+          "image_sha256": "a6a060026dad8943bd0a85ca3a63a2f949f40af6e38427c032e6cf2438e90097"
+        },
+        {
+          "id": "13.3",
+          "image": "13-semi-supervised-and-self-supervised-learning/03-related-settings/figures/13.3.png",
+          "image_sha256": "7c76fb5321d7e6ab9ef8fd633c35d922e31d346bf8e3a10a8fa220913156b4f7"
+        },
+        {
+          "id": "13.3.1",
+          "image": "13-semi-supervised-and-self-supervised-learning/03-related-settings/figures/13.3.1.png",
+          "image_sha256": "195225b13a8894a67825c6ca8db67f2e674ad78c9d2b7c391c431f14071f1fa8"
+        },
+        {
+          "id": "13.3.2",
+          "image": "13-semi-supervised-and-self-supervised-learning/03-related-settings/figures/13.3.2.png",
+          "image_sha256": "6c2362a10c912e6764f9ff0f976faa469baac947298f3dee569e3ed338a716ad"
+        },
+        {
+          "id": "13.3.3",
+          "image": "13-semi-supervised-and-self-supervised-learning/03-related-settings/figures/13.3.3.png",
+          "image_sha256": "ffe05503e4168dcfd9d40c444aeffaa2d827d1862587ece0fd06891a323b4067"
+        }
+      ]
+    },
+    {
+      "batch": 35,
+      "sheet": "evidence/visual-refresh/contact/authored-35.jpg",
+      "sheet_sha256": "742b24029f851a4669149bb1e859e242866a4f4b9b51e84d658b0bfc6cca71f7",
+      "images": [
+        {
+          "id": "15.1",
+          "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1.png",
+          "image_sha256": "c2e26e84742254416933ec870127f26ea2de91e611adf4d9e560cb61520a4874"
+        },
+        {
+          "id": "15.1.1",
+          "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-1.png",
+          "image_sha256": "d84965e04cc6f7f64f070336ccb49e4bed053803261c5656941d061361adcffb"
+        },
+        {
+          "id": "15.1.2",
+          "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-2.png",
+          "image_sha256": "f4ec8883fc0ab781c5d5b848017567e82f097c055c954bb3bb0fca6ba9497d57"
+        },
+        {
+          "id": "15.1.3",
+          "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-3.png",
+          "image_sha256": "5b7b80a1577654e0bb15e2c9c3e6aaa06329a48be19df762d728bcab838c8a3b"
+        },
+        {
+          "id": "15.1.4",
+          "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-4.png",
+          "image_sha256": "7b947ddb3c054c5518caf36ed708b4cf5b2188c3a18e852bc12eb44ec4042efb"
+        },
+        {
+          "id": "15.1.5",
+          "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-5.png",
+          "image_sha256": "533cbc3166b904e2f1de71e794467a4332ba60c89970cd4a24a7f6bca771134e"
+        }
+      ]
+    },
+    {
+      "batch": 36,
+      "sheet": "evidence/visual-refresh/contact/authored-36.jpg",
+      "sheet_sha256": "d335239ed935d182ba484f2ebc672f268f89cbb77ecee27130ebaceadd04fe81",
+      "images": [
+        {
+          "id": "15.1.6",
+          "image": "15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-6.png",
+          "image_sha256": "037f7a51a115c7ad7ca02bf2145e1fc519eb64126cd4b6550b8c1f5e032cd174"
+        },
+        {
+          "id": "15.2",
+          "image": "15-model-evaluation-selection-and-comparison/02-regression-metrics/figures/15-2.png",
+          "image_sha256": "4ee60ff04e86da93840cff279b93e4a3461e278b22c2e89bd90dc7cce23bd044"
+        },
+        {
+          "id": "15.2.1",
+          "image": "15-model-evaluation-selection-and-comparison/02-regression-metrics/figures/15-2-1.png",
+          "image_sha256": "56773211ae033162891d48e19cb82dd18f0e450519bc518f5d2ca8d5d4c755f4"
+        },
+        {
+          "id": "15.3",
+          "image": "15-model-evaluation-selection-and-comparison/03-metrics-for-other-tasks/figures/15-3.png",
+          "image_sha256": "652dcc7463b94b9fefd5f88da935420c8cf10b075045f5a27c29d5b9861e1ca9"
+        },
+        {
+          "id": "15.3.1",
+          "image": "15-model-evaluation-selection-and-comparison/03-metrics-for-other-tasks/figures/15-3-1.png",
+          "image_sha256": "01b3b04343011f4147746e26faeab9366486a46cbd8e7c86bdcc3ade202e8257"
+        },
+        {
+          "id": "15.4",
+          "image": "15-model-evaluation-selection-and-comparison/04-visualization-for-model-evaluation/figures/15-4.png",
+          "image_sha256": "74b02d1c03112a1cbcc407b133a19dbfbc582db355ce3a463dda101ba2891ef2"
+        }
+      ]
+    },
+    {
+      "batch": 37,
+      "sheet": "evidence/visual-refresh/contact/authored-37.jpg",
+      "sheet_sha256": "ba9ba9651e8147b882001dd3928006f78f0e08a98846d90603a05d1cc7439c12",
+      "images": [
+        {
+          "id": "15.5",
+          "image": "15-model-evaluation-selection-and-comparison/05-error-analysis/figures/15-5.png",
+          "image_sha256": "69f5c6224287b13480f21a1902192a026e603fca65b04d8830d7245e8eea2f89"
+        },
+        {
+          "id": "15.6",
+          "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6.png",
+          "image_sha256": "7d1fe43d8640e37df83c0f3df9459267492eabf6734590ea27479906d5a2011b"
+        },
+        {
+          "id": "15.6.1",
+          "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6-1.png",
+          "image_sha256": "78293139bb6cdcf100ec7c0adc5fbd766bf66b345ff784bd1d2df43b0a1a2edd"
+        },
+        {
+          "id": "15.6.2",
+          "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6-2.png",
+          "image_sha256": "1ebdde117f2fd2c4042062d63fb4b476a25054e79a209c6ea38d1aaa4db496cd"
+        },
+        {
+          "id": "15.6.3",
+          "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6-3.png",
+          "image_sha256": "b2bd075c55f67ed01378006e1e3ec7aba795b531f2e0b8e69ee9131e9d169961"
+        },
+        {
+          "id": "15.6.4",
+          "image": "15-model-evaluation-selection-and-comparison/06-model-selection-and-comparison/figures/15-6-4.png",
+          "image_sha256": "e81f509682cc4364dc0dc386bb000011f3a10021c7075f7fe629dfa7fff36898"
+        }
+      ]
+    },
+    {
+      "batch": 38,
+      "sheet": "evidence/visual-refresh/contact/authored-38.jpg",
+      "sheet_sha256": "6b7e0195c78fca98dcc1e30c8786fc6b833aaf0acf4697bc8e06b978562b0640",
+      "images": [
+        {
+          "id": "15.7",
+          "image": "15-model-evaluation-selection-and-comparison/07-robustness-and-reliability-testing/figures/15-7.png",
+          "image_sha256": "63c4da0e5a5e72be8a25f6dac3a7e36be13c3220e9330686c066addc53c77b65"
+        },
+        {
+          "id": "15.8",
+          "image": "15-model-evaluation-selection-and-comparison/08-offline-vs-online-evaluation/figures/15-8.png",
+          "image_sha256": "4afee93f2f2a9eeaac50218ad1db973c4eb48a1a4807b23c9ee723b84770607a"
+        },
+        {
+          "id": "15.8.1",
+          "image": "15-model-evaluation-selection-and-comparison/08-offline-vs-online-evaluation/figures/15-8-1.png",
+          "image_sha256": "a0e3a6caa4789ccbe8784629bb94c03b58a83db150dc21056f32cc394a2401cc"
+        },
+        {
+          "id": "16.1",
+          "image": "16-interpretability-and-explainable-ai-xai/01-foundations/figures/16-1.png",
+          "image_sha256": "b8637a1b0a0aa96dfcd6f36ec08fcfb7a541c86682375f5c261a457df170505c"
+        },
+        {
+          "id": "16.2",
+          "image": "16-interpretability-and-explainable-ai-xai/02-interpretable-models/figures/16-2.png",
+          "image_sha256": "91a51fc2ae5cbcaa3832fb722df180a76398b85a6644461eb5b0e10e321196ba"
+        },
+        {
+          "id": "16.3",
+          "image": "16-interpretability-and-explainable-ai-xai/03-global-methods/figures/16-3.png",
+          "image_sha256": "52b7f84a82539c33058030295cf79a7c708dc38bd2b55a7b3df638f56058c6c0"
+        }
+      ]
+    },
+    {
+      "batch": 39,
+      "sheet": "evidence/visual-refresh/contact/authored-39.jpg",
+      "sheet_sha256": "abd3e6bed9bde42bf7cad4e9408c69cb31c68e29e998d638192b79450042b410",
+      "images": [
+        {
+          "id": "16.4",
+          "image": "16-interpretability-and-explainable-ai-xai/04-local-methods/figures/16-4.png",
+          "image_sha256": "fb1cb719e0fa8239e89530ecb6abff9002ecfa33ceaf1dab0acae158b1dac57c"
+        },
+        {
+          "id": "16.5",
+          "image": "16-interpretability-and-explainable-ai-xai/05-deep-learning/figures/16-5.png",
+          "image_sha256": "d02e1a5ec0e296ed02121f1e38e0d6be6ccb47cf1474b8a93ff2999f45e45ce7"
+        },
+        {
+          "id": "16.6",
+          "image": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/figures/16-6.png",
+          "image_sha256": "bf3634ebafe3a6d83ef06d086ecc9d105d126bb3e850d82d83cf23e9de142210"
+        },
+        {
+          "id": "16.6.1",
+          "image": "16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/figures/16-6-1.png",
+          "image_sha256": "454e63fa6a98c8aefdbac33a48cbf701330ad8f9f8ed4baad2d35f1e0fb8c490"
+        },
+        {
+          "id": "17.1",
+          "image": "17-responsible-ai-fairness-privacy-and-security/01-governance/figures/17.1.png",
+          "image_sha256": "b74886c48ecc9ada0e900a03bef9c8307839d4b7e964aaab0ed1f0ababf69c23"
+        },
+        {
+          "id": "17.2",
+          "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.png",
+          "image_sha256": "9c7f4e319cc5b551236fa9c9257187cbc91813019d29725884d72cc8b75255fd"
+        }
+      ]
+    },
+    {
+      "batch": 40,
+      "sheet": "evidence/visual-refresh/contact/authored-40.jpg",
+      "sheet_sha256": "aefcb9284d8fb3bac63fed8ccc835d4075b697021ad967695cc1e783c38bf5ce",
+      "images": [
+        {
+          "id": "17.2.1",
+          "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.1.png",
+          "image_sha256": "f0cea1c161730fbb5775747471bed8a1b4801818bb5dba4598480bbf40612b01"
+        },
+        {
+          "id": "17.2.2",
+          "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.2.png",
+          "image_sha256": "aa0a8a86ac59b1b5fbf7a988d9b20c202cb3dd1ce5f660ac41f73c1694075c1f"
+        },
+        {
+          "id": "17.2.3",
+          "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.3.png",
+          "image_sha256": "ab480f366779b902281c0a23cb3f4e26368328ec9d07778d97ed30a1529b41bc"
+        },
+        {
+          "id": "17.2.4",
+          "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.4.png",
+          "image_sha256": "37b8cabf2f4d4d6bf3618b739bcf832bbd7afea7c26b42f5994fd7b6e3d10468"
+        },
+        {
+          "id": "17.2.5",
+          "image": "17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.5.png",
+          "image_sha256": "228de9da667c69402df88cf4aa542c550ee62c24dbd5ad246c69cf51a4bc01d5"
+        },
+        {
+          "id": "17.3",
+          "image": "17-responsible-ai-fairness-privacy-and-security/03-privacy/figures/17.3.png",
+          "image_sha256": "2ba579bb2a1bb62028b81def62114bc0623eb1a7c579b82d3d7cce202f01fbf3"
+        }
+      ]
+    },
+    {
+      "batch": 41,
+      "sheet": "evidence/visual-refresh/contact/authored-41.jpg",
+      "sheet_sha256": "3a8eb88c0c845a30f2b0a878245c6ac1841dab7fb06706dcca9623148ded35f5",
+      "images": [
+        {
+          "id": "17.4",
+          "image": "17-responsible-ai-fairness-privacy-and-security/04-security/figures/17.4.png",
+          "image_sha256": "e77ba49745ee3c34cb2ffe7857d73139c1f3e5031ec4078768420d947c8ba407"
+        },
+        {
+          "id": "17.5",
+          "image": "17-responsible-ai-fairness-privacy-and-security/05-safety/figures/17.5.png",
+          "image_sha256": "d09ae12e469aac898c4f84697bbe31f16d22807b4086fc65e0265eead2c0bd61"
+        },
+        {
+          "id": "19.1",
+          "image": "19-time-series-analysis-and-forecasting/01-time-series-fundamentals/figures/19-1.png",
+          "image_sha256": "27c74ce359dfa56af41f9dc3b1967a7f988021f8bfdd5fbcc48426a724e472be"
+        },
+        {
+          "id": "19.2",
+          "image": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/figures/19-2.png",
+          "image_sha256": "a3557dd1da5ebd50deb13f812104a7aee3c34e14fd49bae59c8f2000fe541198"
+        },
+        {
+          "id": "19.2.1",
+          "image": "19-time-series-analysis-and-forecasting/02-statistical-forecasting-methods/figures/19-2-1.png",
+          "image_sha256": "cfeeddf9475f46f96a17ab59d2a6719849d17d5844c241a32a4537c4733e665e"
+        },
+        {
+          "id": "19.3",
+          "image": "19-time-series-analysis-and-forecasting/03-machine-learning-for-forecasting/figures/19-3.png",
+          "image_sha256": "e7566095b5424889af00e295af692257cf972f8793a6189dfe44e703c3ae2cb8"
+        }
+      ]
+    },
+    {
+      "batch": 42,
+      "sheet": "evidence/visual-refresh/contact/authored-42.jpg",
+      "sheet_sha256": "c4d371f0117b838d4dfa33ca31a5d1e7702c97faa44182c6aa7567f35c7290f8",
+      "images": [
+        {
+          "id": "19.3.1",
+          "image": "19-time-series-analysis-and-forecasting/03-machine-learning-for-forecasting/figures/19-3-1.png",
+          "image_sha256": "6d55a1c9348cc415ac4beaf3822664e21a4ac46d6d59763df69f5f5b4af9d31c"
+        },
+        {
+          "id": "19.4",
+          "image": "19-time-series-analysis-and-forecasting/04-deep-learning-for-time-series/figures/19-4.png",
+          "image_sha256": "9f1edc0ff9a2131ddc9df50f08d056e89d4385769889c32aa23352d41c4bb156"
+        },
+        {
+          "id": "19.5",
+          "image": "19-time-series-analysis-and-forecasting/05-evaluation-for-time-series/figures/19-5.png",
+          "image_sha256": "a3e9474b800cdb026e0093b9da71df00cc3c24be8eceb07225f43dcea77dc695"
+        },
+        {
+          "id": "19.6",
+          "image": "19-time-series-analysis-and-forecasting/06-time-series-anomaly-detection-and-other-tasks/figures/19-6.png",
+          "image_sha256": "99616ba26e94c984dba0510c14cf549fed3623cd16629a541741cfeba7504092"
+        },
+        {
+          "id": "19.7",
+          "image": "19-time-series-analysis-and-forecasting/07-tools/figures/19-7.png",
+          "image_sha256": "e6f174eb6cc145320f4a6e2ba084e4080ae4c05597f5740ecd63cb31a0d2e314"
+        },
+        {
+          "id": "20.1",
+          "image": "20-natural-language-processing-nlp/01-text-preprocessing/figures/20-1.png",
+          "image_sha256": "5ec4d5e5a5c939de507a44dac89328f569e16337d67d2f881d7ad0ebf3a1b841"
+        }
+      ]
+    },
+    {
+      "batch": 43,
+      "sheet": "evidence/visual-refresh/contact/authored-43.jpg",
+      "sheet_sha256": "78192490434338a07125324d4093c9a8fe17e379ad319560684efa185c35b2ca",
+      "images": [
+        {
+          "id": "20.2",
+          "image": "20-natural-language-processing-nlp/02-text-representation/figures/20-2.png",
+          "image_sha256": "51b7f0f950365a4ce103d1fae2daea3890f3045c4281277e9d63a59be5c8fb17"
+        },
+        {
+          "id": "20.3",
+          "image": "20-natural-language-processing-nlp/03-classical-methods/figures/20-3.png",
+          "image_sha256": "9276e83166e7ef6298354cab0b326e0f57635bff08ee2354f3827dac81806b69"
+        },
+        {
+          "id": "20.4",
+          "image": "20-natural-language-processing-nlp/04-neural-and-transformer-nlp/figures/20-4.png",
+          "image_sha256": "c45f281f055bbb5b32343a4ab106c8c5b39f028ffc18ebebf056c61ac69b4a6e"
+        },
+        {
+          "id": "20.5",
+          "image": "20-natural-language-processing-nlp/05-core-tasks/figures/20-5.png",
+          "image_sha256": "a473c5785eacf38dddd0686fa0c1c84c531c7f4311f3e20be2e86fada9780ef5"
+        },
+        {
+          "id": "20.6",
+          "image": "20-natural-language-processing-nlp/06-evaluation/figures/20-6.png",
+          "image_sha256": "c8465cd4489ae343b114eaf73eaa8bd6338fa032dd87984231861a548bffdfe0"
+        },
+        {
+          "id": "20.6.1",
+          "image": "20-natural-language-processing-nlp/06-evaluation/figures/20-6-1.png",
+          "image_sha256": "bb7ef9f2278be48ee6fe92a4da28600bb8e34e5cff8b0d759007353d6f1f2903"
+        }
+      ]
+    },
+    {
+      "batch": 44,
+      "sheet": "evidence/visual-refresh/contact/authored-44.jpg",
+      "sheet_sha256": "3e168729d381e5bad7fcec0b50a362d2469d180c7e6bb67a057beaba73f04f9e",
+      "images": [
+        {
+          "id": "20.7",
+          "image": "20-natural-language-processing-nlp/07-speech-and-audio/figures/20-7.png",
+          "image_sha256": "ecf144705086f5794e51d5090aa2de9979f6c8238f2709988c64a9bebd891996"
+        },
+        {
+          "id": "20.8",
+          "image": "20-natural-language-processing-nlp/08-libraries/figures/20-8.png",
+          "image_sha256": "96d37501eb259f7cbab2aec618790f31d471c684ee8647133e18f64546ff5edd"
+        },
+        {
+          "id": "21.1",
+          "image": "21-computer-vision-cv/01-image-fundamentals/figures/21.1.png",
+          "image_sha256": "016f8a79a1fa134da8e512d77b82a9f06173ad73864eecf72509219e0a7a8626"
+        },
+        {
+          "id": "21.2",
+          "image": "21-computer-vision-cv/02-preprocessing/figures/21.2.png",
+          "image_sha256": "41cc590bb06f0c757130ce4f152b43af6626a616851afab9106683a9f850aaf1"
+        },
+        {
+          "id": "21.2.1",
+          "image": "21-computer-vision-cv/02-preprocessing/figures/21.2.1.png",
+          "image_sha256": "1f084574c2ba42d41b050cfb78b419bd6fd946d67fda737fb0e432797d384cfe"
+        },
+        {
+          "id": "21.3",
+          "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.png",
+          "image_sha256": "fa88acff0225960ec1c96facbedc91db3be2131e654c41ee8080cef1c7797e03"
+        }
+      ]
+    },
+    {
+      "batch": 45,
+      "sheet": "evidence/visual-refresh/contact/authored-45.jpg",
+      "sheet_sha256": "e0f89e46bf8da3d72118a7da7bc329bb2de1137f51554dce02a0d932b6cd842f",
+      "images": [
+        {
+          "id": "21.3.1",
+          "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.1.png",
+          "image_sha256": "f4ac32387c488742efb15e5291f2aa622e715d607bab517363dc1d1280de7005"
+        },
+        {
+          "id": "21.3.2",
+          "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.2.png",
+          "image_sha256": "7f170bbad6b3d368c3d3fa7c19369e40704c7921c2c9608f5bf1a1241c313381"
+        },
+        {
+          "id": "21.3.3",
+          "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.3.png",
+          "image_sha256": "1117efaadab6f4d20cfc89b95dd0e6e50baa8f43543c72bc57db034ba4aba320"
+        },
+        {
+          "id": "21.3.4",
+          "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.4.png",
+          "image_sha256": "e3957ce45969626ea349352dadfa6dbe97fa47d688e9d3cf46a437cfb74986d4"
+        },
+        {
+          "id": "21.3.5",
+          "image": "21-computer-vision-cv/03-vision-tasks/figures/21.3.5.png",
+          "image_sha256": "c58af809aec59b1e8bc5aa86557c0a1a1e63a03ace96a1a61986641bf9341be5"
+        },
+        {
+          "id": "21.4",
+          "image": "21-computer-vision-cv/04-video/figures/21.4.png",
+          "image_sha256": "52da8e90c5aaf309ce41bb19e411562e2e0c028ca156b564fcb52073c88a4f70"
+        }
+      ]
+    },
+    {
+      "batch": 46,
+      "sheet": "evidence/visual-refresh/contact/authored-46.jpg",
+      "sheet_sha256": "566cf3baea63d93cd7deba877512d4df71dc70b600405cde9ef880ee4126b1e5",
+      "images": [
+        {
+          "id": "21.4.1",
+          "image": "21-computer-vision-cv/04-video/figures/21.4.1.png",
+          "image_sha256": "6f7ae333cd1f5e8d71ae208668a3e4044b43d99b41c1ba68d994144eb6086c59"
+        },
+        {
+          "id": "21.5",
+          "image": "21-computer-vision-cv/05-multimodal/figures/21.5.png",
+          "image_sha256": "71242b3176a6e580b459cf90be2c359c8e547bbf1e334385d4957572f13ef9e0"
+        },
+        {
+          "id": "21.6",
+          "image": "21-computer-vision-cv/06-deployment/figures/21.6.png",
+          "image_sha256": "e1f9cf7d1c1120e9b7a60e270efa8eb2d098216c98073dfe1ace67fe7a50845d"
+        },
+        {
+          "id": "23.1",
+          "image": "23-generative-ai-and-foundation-models/01-generative-modeling-foundations/figures/23-1.png",
+          "image_sha256": "7e4ed7f2fcf7e663d12021603a58c456cb8a14c2bddf1b542090772aa1a3e351"
+        },
+        {
+          "id": "23.2",
+          "image": "23-generative-ai-and-foundation-models/02-large-language-models-llms/figures/23-2.png",
+          "image_sha256": "d7a6ba60ab87d42b1ff376545a5eac00925c9b0fddd4f3216486fb7f7e4185e0"
+        },
+        {
+          "id": "23.2.1",
+          "image": "23-generative-ai-and-foundation-models/02-large-language-models-llms/figures/23-2-1.png",
+          "image_sha256": "fc48aeb8c70c2f31244a27bc877daac765476da99eefd52745f010e4b036f79f"
+        }
+      ]
+    },
+    {
+      "batch": 47,
+      "sheet": "evidence/visual-refresh/contact/authored-47.jpg",
+      "sheet_sha256": "259588e173633b0ac75b11f24e6265d66be9ba5d7d8b472ec3215e2cf5127abe",
+      "images": [
+        {
+          "id": "23.2.2",
+          "image": "23-generative-ai-and-foundation-models/02-large-language-models-llms/figures/23-2-2.png",
+          "image_sha256": "dd745f15a80deaf85c24e452d0a3d54ed156f0886e1f64a4fe9bc9f115b4a627"
+        },
+        {
+          "id": "23.2.3",
+          "image": "23-generative-ai-and-foundation-models/02-large-language-models-llms/figures/23-2-3.png",
+          "image_sha256": "c42bf88a7dfa6c9f2336c61e8b9d701564f31e7fe8f323237053a488d4814712"
+        },
+        {
+          "id": "23.3",
+          "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3.png",
+          "image_sha256": "72e1b4acbcf84ceccc0e4e1cdff0ef9f0121694b1e8b47b507add9e912f0e587"
+        },
+        {
+          "id": "23.3.1",
+          "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-1.png",
+          "image_sha256": "a515e252835202e7e0a25a6a28668b57eceecb050418830ea3fc822a1b23a889"
+        },
+        {
+          "id": "23.3.2",
+          "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-2.png",
+          "image_sha256": "e818b81cc6b0d1ddf357c73cd01ac54cb7af54e768b81a99cdf6c6f30f4cd275"
+        },
+        {
+          "id": "23.3.3",
+          "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-3.png",
+          "image_sha256": "943f2b318f63449e7707dc03ecfea3ac7afb777d86174ee1f9c7549e9bf26123"
+        }
+      ]
+    },
+    {
+      "batch": 48,
+      "sheet": "evidence/visual-refresh/contact/authored-48.jpg",
+      "sheet_sha256": "f8eaeed1c770052a4dba59a07db49091b3cdd7bbf24305978719efe3d362bed0",
+      "images": [
+        {
+          "id": "23.3.4",
+          "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-4.png",
+          "image_sha256": "bb1f21d19ff9cb88567ffb43437ea9bb9a4995e29e7409d0c841f1220ce8fdc6"
+        },
+        {
+          "id": "23.3.5",
+          "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-5.png",
+          "image_sha256": "ad244300cadcf645fca62c5acd19c12a11c1b949eac93b9dbe9a3bfd8de72d40"
+        },
+        {
+          "id": "23.3.6",
+          "image": "23-generative-ai-and-foundation-models/03-adapting-foundation-models/figures/23-3-6.png",
+          "image_sha256": "a67506583add39db3f8f86220eaf83bfba8275daf97880b963a6f5734a5ddd7c"
+        },
+        {
+          "id": "23.4",
+          "image": "23-generative-ai-and-foundation-models/04-multimodal-foundation-models/figures/23-4.png",
+          "image_sha256": "3b21c39f369662df8400a06625748b8d709c57dbaeee02e2e0452c2a97aabe17"
+        },
+        {
+          "id": "23.5",
+          "image": "23-generative-ai-and-foundation-models/05-evaluating-generative-models/figures/23-5.png",
+          "image_sha256": "4341fb101250fc6a1c8f90adbae99710907f15bac7879012c335f34faf65beea"
+        },
+        {
+          "id": "23.6",
+          "image": "23-generative-ai-and-foundation-models/06-other-generative-model-families/figures/23-6.png",
+          "image_sha256": "82ff1698cf011b4d002c4441cf593b90e0e8632edbdd35d0db6223fb71aad111"
+        }
+      ]
+    },
+    {
+      "batch": 49,
+      "sheet": "evidence/visual-refresh/contact/authored-49.jpg",
+      "sheet_sha256": "a787b632ecd304e29389043e820498d0d73359346de5ba0f84ddf544dc06da51",
+      "images": [
+        {
+          "id": "23.6.1",
+          "image": "23-generative-ai-and-foundation-models/06-other-generative-model-families/figures/23-6-1.png",
+          "image_sha256": "7d7cc117733088d981c5e31b96a46422fb911249bdd114e536346f2ea2460eca"
+        },
+        {
+          "id": "23.7",
+          "image": "23-generative-ai-and-foundation-models/07-llm-engineering-and-operations-llmops/figures/23-7.png",
+          "image_sha256": "a46a0d5b7450945c711fe904fc8d440e00b05a8cae1a08f7b76c509966ca07b3"
+        },
+        {
+          "id": "23.8",
+          "image": "23-generative-ai-and-foundation-models/08-risks-and-responsible-use/figures/23-8.png",
+          "image_sha256": "034b0e112e39648126d9382f0371212b0a625ced135945a04ca1a67b2ff34ad1"
+        },
+        {
+          "id": "24.1",
+          "image": "24-reinforcement-learning/01-key-concepts/figures/24-1.png",
+          "image_sha256": "9e287b12e20c03291be363edaab5569369fb452fad8bb118c787767d8ba02dca"
+        },
+        {
+          "id": "24.2",
+          "image": "24-reinforcement-learning/02-mathematical-framework/figures/24-2.png",
+          "image_sha256": "85b48a81fa5b82df54500f1a7732b600b0e7d2b0356fee45987b3bf0f5381975"
+        },
+        {
+          "id": "24.3",
+          "image": "24-reinforcement-learning/03-dynamic-programming-known-model/figures/24-3.png",
+          "image_sha256": "1c554bdfd7b60677581334efe305e91888a4e00fa1e26432a636ebefa6e5bc7b"
+        }
+      ]
+    },
+    {
+      "batch": 50,
+      "sheet": "evidence/visual-refresh/contact/authored-50.jpg",
+      "sheet_sha256": "4e215bc6ee100400cf8ff8f46914d2e9dc03852fd991c7dfb92772ba7d3632cb",
+      "images": [
+        {
+          "id": "24.4",
+          "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4.png",
+          "image_sha256": "c89da00cb98abc28be851747cc01ee37f7f398faaaec8fb257d4e40caef25776"
+        },
+        {
+          "id": "24.4.1",
+          "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4-1.png",
+          "image_sha256": "f479dc7cf8669d40fd461288f3bedeefbc749ab0668e98153f5933c927ac6c61"
+        },
+        {
+          "id": "24.4.2",
+          "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4-2.png",
+          "image_sha256": "bced86d4838981fe7e6119a795c9e5b02618d79975573d43658db7ad9ed771e4"
+        },
+        {
+          "id": "24.4.3",
+          "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4-3.png",
+          "image_sha256": "4fdb3ec4efd3e348c8fe1d786abd14489417f91a689026c97939ca10b6bb910b"
+        },
+        {
+          "id": "24.4.4",
+          "image": "24-reinforcement-learning/04-model-free-methods/figures/24-4-4.png",
+          "image_sha256": "d58abc6050cba241fecf5612adb3a759af128f2f8f9afb34d91a801374079cbc"
+        },
+        {
+          "id": "24.5",
+          "image": "24-reinforcement-learning/05-model-based-methods/figures/24-5.png",
+          "image_sha256": "799d2a140a5e6f13b65585f5bf389ab1a760470f0a15ab3f40301d3557628cd5"
+        }
+      ]
+    },
+    {
+      "batch": 51,
+      "sheet": "evidence/visual-refresh/contact/authored-51.jpg",
+      "sheet_sha256": "4206ce2dc0982de744e82859186929b5939447a98abf3909d7e23a21c738720a",
+      "images": [
+        {
+          "id": "24.6",
+          "image": "24-reinforcement-learning/06-advanced-topics-optional/figures/24-6.png",
+          "image_sha256": "dcb858fbae2e22be11c6ed18f56f7beac2aa7afa890a24115293fa57442ac96e"
+        },
+        {
+          "id": "24.6.1",
+          "image": "24-reinforcement-learning/06-advanced-topics-optional/figures/24-6-1.png",
+          "image_sha256": "7de5c1175c3e65e5058a231eee41151763b34441dafd37c4abff6214baef4564"
+        },
+        {
+          "id": "24.7",
+          "image": "24-reinforcement-learning/07-applications-and-tools/figures/24-7.png",
+          "image_sha256": "9dbe4e5df0fdbc41a124a228e0b7a701db1525e1a6cf263ed305b7c63e13e66c"
+        },
+        {
+          "id": "25.1",
+          "image": "25-machine-learning-system-design/01-design-process/figures/25.1.png",
+          "image_sha256": "785145d182d9f6bdee560dca65ae0252506468619c682d16c73a5592d786c3fb"
+        },
+        {
+          "id": "25.2",
+          "image": "25-machine-learning-system-design/02-patterns/figures/25.2.png",
+          "image_sha256": "d6c590e7e1d172643b2f5f9fd233f7bd8db2b007f801dafbf7499f01305bd1d9"
+        },
+        {
+          "id": "25.3",
+          "image": "25-machine-learning-system-design/03-data-infrastructure/figures/25.3.png",
+          "image_sha256": "15607f3841502debe7108a6db4c297f3810d5169c57f646f8eee97dee8306d7b"
+        }
+      ]
+    },
+    {
+      "batch": 52,
+      "sheet": "evidence/visual-refresh/contact/authored-52.jpg",
+      "sheet_sha256": "916efe0b4eb0d6c53bba6e2554c1c19529a4d19dc79b761b7c5555d813edd05b",
+      "images": [
+        {
+          "id": "25.4",
+          "image": "25-machine-learning-system-design/04-service-requirements/figures/25.4.png",
+          "image_sha256": "9d37bff8693ac7a40a34179a2e9401b35dd1608b68ddcdc88eed7bf69db786f8"
+        },
+        {
+          "id": "25.4.1",
+          "image": "25-machine-learning-system-design/04-service-requirements/figures/25.4.1.png",
+          "image_sha256": "3d84e0ec534358e67beafd87c42eb6da41ed1e8c12739c51b67cd422f7fbfc31"
+        },
+        {
+          "id": "25.5",
+          "image": "25-machine-learning-system-design/05-case-studies/figures/25.5.png",
+          "image_sha256": "4ce979e795d2186dacaa902bc32e5672132e0bd4491a1dbf94fc44bf1d5cb4b2"
+        },
+        {
+          "id": "26.1",
+          "image": "26-mlops-and-machine-learning-engineering/01-mlops-foundations/figures/26-1.png",
+          "image_sha256": "fe6f01dd15716ae8189baeeb0eccfa7eec29f4618941e7788720b8ba27c5f127"
+        },
+        {
+          "id": "26.2",
+          "image": "26-mlops-and-machine-learning-engineering/02-software-engineering-for-ml/figures/26-2.png",
+          "image_sha256": "c29b6a03587e5a0cf066d0cbdd2bd332344d7c05a2e1257fb66f5b18de2ceaf0"
+        },
+        {
+          "id": "26.2.1",
+          "image": "26-mlops-and-machine-learning-engineering/02-software-engineering-for-ml/figures/26-2-1.png",
+          "image_sha256": "62b9bfc9e2960a9be26c7690c28ee50c670a37b09a285f667a01792c5809fc95"
+        }
+      ]
+    },
+    {
+      "batch": 53,
+      "sheet": "evidence/visual-refresh/contact/authored-53.jpg",
+      "sheet_sha256": "f1fcff13a8e2bbe09c0bb6033c6a7355af192f99c78acb8f957db81c544dcdb8",
+      "images": [
+        {
+          "id": "26.3",
+          "image": "26-mlops-and-machine-learning-engineering/03-versioning-and-reproducibility/figures/26-3.png",
+          "image_sha256": "d69f751f0a0c147f515b7751b7de5d90ea14b5a9a7ee8fb173a80765350f3517"
+        },
+        {
+          "id": "26.4",
+          "image": "26-mlops-and-machine-learning-engineering/04-ml-pipelines-and-orchestration/figures/26-4.png",
+          "image_sha256": "67a657e7676d3344c3ce8cbceb0f5ed4b89e21a8e7654151756da9111c762a48"
+        },
+        {
+          "id": "26.4.1",
+          "image": "26-mlops-and-machine-learning-engineering/04-ml-pipelines-and-orchestration/figures/26-4-1.png",
+          "image_sha256": "7dfc5c172ccce02bb8fabdec37142a3c33439050e175484e4d30b5eddce8f355"
+        },
+        {
+          "id": "26.5",
+          "image": "26-mlops-and-machine-learning-engineering/05-ci-cd-for-machine-learning/figures/26-5.png",
+          "image_sha256": "f0bc9150c4e902973a08bd3aee219e5e7716e4838878d35205dbdecb10995e66"
+        },
+        {
+          "id": "26.5.1",
+          "image": "26-mlops-and-machine-learning-engineering/05-ci-cd-for-machine-learning/figures/26-5-1.png",
+          "image_sha256": "ba981b533dffc701be6ba63c7b2ea279fe49df68d1f79074b728ac42387d4e8b"
+        },
+        {
+          "id": "26.6",
+          "image": "26-mlops-and-machine-learning-engineering/06-containers-and-infrastructure/figures/26-6.png",
+          "image_sha256": "9ded072b4abebd8477cbf59f41b2f3261419cafae899db8175e81474dd3ee797"
+        }
+      ]
+    },
+    {
+      "batch": 54,
+      "sheet": "evidence/visual-refresh/contact/authored-54.jpg",
+      "sheet_sha256": "c86d9e98f19beff0eb3c8bcf5b2e3e021b0bb8f51b60f4b642617ff26bd98954",
+      "images": [
+        {
+          "id": "26.7",
+          "image": "26-mlops-and-machine-learning-engineering/07-governance-and-documentation/figures/26-7.png",
+          "image_sha256": "ff91eaee78d02f899b7ffe304b213b27fd487f5f9409e9ea8ac239c4db79a436"
+        },
+        {
+          "id": "27.1",
+          "image": "27-model-deployment-and-serving/01-deployment-patterns/figures/27-1.png",
+          "image_sha256": "4d3809ca8f9cf0521ab7c841135c2dbfcbe86bc7e387265500ba4a98ff14eaba"
+        },
+        {
+          "id": "27.1.1",
+          "image": "27-model-deployment-and-serving/01-deployment-patterns/figures/27-1-1.png",
+          "image_sha256": "9372f333e223d3e89aecf716a1ea21b97e8894b5930bbff82855cf1d61e78f69"
+        },
+        {
+          "id": "27.2",
+          "image": "27-model-deployment-and-serving/02-model-packaging-and-serialization/figures/27-2.png",
+          "image_sha256": "2659ab02962031ec5cf462a85893048feb78c5decf9ee0db88b0cb20c77783cc"
+        },
+        {
+          "id": "27.3",
+          "image": "27-model-deployment-and-serving/03-serving-models-via-apis/figures/27-3.png",
+          "image_sha256": "a49a88e2e759514cd901c4f348902a796c4aea88c8b9188851caa69337df9ef7"
+        },
+        {
+          "id": "27.4",
+          "image": "27-model-deployment-and-serving/04-deployment-platforms/figures/27-4.png",
+          "image_sha256": "64ab59d0029d35b2e82703a8ed17b068eb7cd6d2ed6baba987c15725e4db7de8"
+        }
+      ]
+    },
+    {
+      "batch": 55,
+      "sheet": "evidence/visual-refresh/contact/authored-55.jpg",
+      "sheet_sha256": "b5efe09c0ebc9327fd218522d94458c0976e7018943509dd7b3a5f7e32770950",
+      "images": [
+        {
+          "id": "27.5",
+          "image": "27-model-deployment-and-serving/05-model-optimization-for-inference/figures/27-5.png",
+          "image_sha256": "0c483f840527d4445ef18d02cd6b9d188e86e7e85d28d3d81f47644ca1c115aa"
+        },
+        {
+          "id": "27.6",
+          "image": "27-model-deployment-and-serving/06-safe-rollout-strategies/figures/27-6.png",
+          "image_sha256": "686d8cee86a9178e1252672a4054cad115e6a8a898e0c008eb9c2240c82c1ee2"
+        },
+        {
+          "id": "27.7",
+          "image": "27-model-deployment-and-serving/07-serving-concerns/figures/27-7.png",
+          "image_sha256": "3b554f1fbd8f0cefbe4c6e486246c0ff1713498880d6f283d788e65ae8257946"
+        },
+        {
+          "id": "27.7.1",
+          "image": "27-model-deployment-and-serving/07-serving-concerns/figures/27-7-1.png",
+          "image_sha256": "7f8c145fc1d933c2031064fc3906707659eecfbd4bd4af5956ee4d19e3d3481b"
+        },
+        {
+          "id": "28.1",
+          "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.png",
+          "image_sha256": "c374a4657a30ee0606b521f6a38c48c76026e82768c94eff3d87e00d79effd08"
+        },
+        {
+          "id": "28.1.1",
+          "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.1.png",
+          "image_sha256": "a58e210cd3a5654f013e9657fdbc05489e652bb5312d57fb492b14c5bba68f84"
+        }
+      ]
+    },
+    {
+      "batch": 56,
+      "sheet": "evidence/visual-refresh/contact/authored-56.jpg",
+      "sheet_sha256": "ea7d1e4f60470e12e2adfd9bfd8642740bcf4f74b9ecde1fa63fdb34c64dd439",
+      "images": [
+        {
+          "id": "28.1.2",
+          "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.2.png",
+          "image_sha256": "982f076f844d53253adfff442a014a953f099d9b21b67c8839249ab6fccb7b1e"
+        },
+        {
+          "id": "28.1.3",
+          "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.3.png",
+          "image_sha256": "7474b28afa6cbee0bd2a77b79901a7cc4aa05868e07f6dfcc142db58fc34ed78"
+        },
+        {
+          "id": "28.1.4",
+          "image": "28-monitoring-and-maintenance/01-monitoring-signals/figures/28.1.4.png",
+          "image_sha256": "48629c61962af23e9d1834cfba02869bc4634149b7eb929fbba7475cc6f0abe9"
+        },
+        {
+          "id": "28.2",
+          "image": "28-monitoring-and-maintenance/02-drift-methods/figures/28.2.png",
+          "image_sha256": "3f4c6fb2ce27ae3b59404a05f4a6d6d8af8cd2f1455bd964cc2988ebf74954e2"
+        },
+        {
+          "id": "28.3",
+          "image": "28-monitoring-and-maintenance/03-alert-response/figures/28.3.png",
+          "image_sha256": "4cd25a994a2208cc5b910d1bb77454de65c8d244438dee4b18bdc8f55966b80c"
+        },
+        {
+          "id": "28.3.1",
+          "image": "28-monitoring-and-maintenance/03-alert-response/figures/28.3.1.png",
+          "image_sha256": "1e99e11130c4849af7ec0448e7080edab0d6ab81706b37711d54e24f3815c157"
+        }
+      ]
+    },
+    {
+      "batch": 57,
+      "sheet": "evidence/visual-refresh/contact/authored-57.jpg",
+      "sheet_sha256": "463d0ca8ffbc57fa6c1120041f02d88c712ecf910b60e29077a5f7859218d1ac",
+      "images": [
+        {
+          "id": "28.4",
+          "image": "28-monitoring-and-maintenance/04-maintenance/figures/28.4.png",
+          "image_sha256": "ed43270f239f5163d358a0c8a1dc1821da21351d36a3db451c50457e5c0be813"
+        },
+        {
+          "id": "28.5",
+          "image": "28-monitoring-and-maintenance/05-visualization/figures/28.5.png",
+          "image_sha256": "5381d70785ec269da53b66759317bb96ac8c09e066d0fbaea7211a19a236dbeb"
+        },
+        {
+          "id": "28.6",
+          "image": "28-monitoring-and-maintenance/06-tools/figures/28.6.png",
+          "image_sha256": "7e42b2661cce3402b9d65ad5e7ad70e844b1fadccbfb50dce584f7cfefb2144f"
+        },
+        {
+          "id": "29.1",
+          "image": "29-distributed-and-scalable-machine-learning/01-data-processing/figures/29.1.png",
+          "image_sha256": "d39e946231ce333d90359d01cb26d6872091b42c05960bb72583018002ede1b6"
+        },
+        {
+          "id": "29.2",
+          "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.png",
+          "image_sha256": "24ad5db7a133e8afbbc0ee717770439269ab24d59e7694400defa294932f8215"
+        },
+        {
+          "id": "29.2.1",
+          "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.1.png",
+          "image_sha256": "d42e8c40445660db4eb16326f2846fbc95710d65d753f295075b5b1b4f4500a5"
+        }
+      ]
+    },
+    {
+      "batch": 58,
+      "sheet": "evidence/visual-refresh/contact/authored-58.jpg",
+      "sheet_sha256": "268d9873e370d1aeae190b2c15b274b236411948f9fef9271a3900d9d4b87c28",
+      "images": [
+        {
+          "id": "29.2.2",
+          "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.2.png",
+          "image_sha256": "d61d32895729b78eb4734cac218773af74434648e6aa9d2286b8c951b0a29a69"
+        },
+        {
+          "id": "29.2.3",
+          "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.3.png",
+          "image_sha256": "f768d632c67f9b446746ae75fdb15d92c00203ec69c1633c90ef9974a500e041"
+        },
+        {
+          "id": "29.2.4",
+          "image": "29-distributed-and-scalable-machine-learning/02-distributed-training/figures/29.2.4.png",
+          "image_sha256": "c407107b3484fcd4bb34707e128711a897bd9e52c7c45e1c5980ec09d904b534"
+        },
+        {
+          "id": "29.3",
+          "image": "29-distributed-and-scalable-machine-learning/03-inference/figures/29.3.png",
+          "image_sha256": "53579e8f54b0a61b259a91a1c13b8e4731a2349bef977c7226832ff28b57387f"
+        },
+        {
+          "id": "29.4",
+          "image": "29-distributed-and-scalable-machine-learning/04-efficiency/figures/29.4.png",
+          "image_sha256": "8d796a8ef13099d408447664c1acec3f95bdd5b4364e36c90e4cac84a3675f09"
+        },
+        {
+          "id": "30.1",
+          "image": "30-practice-datasets/01-how-to-use-these-datasets/figures/30-1.png",
+          "image_sha256": "9664eba3bf6a114369c8457321e3f5ab0b6b05984ddd9a2696e0d89175de0da4"
+        }
+      ]
+    },
+    {
+      "batch": 59,
+      "sheet": "evidence/visual-refresh/contact/authored-59.jpg",
+      "sheet_sha256": "fdd5a6d25df20ecc41d86cfe21478a9e2e2437e431159eb5d1e2e8985574d7e6",
+      "images": [
+        {
+          "id": "30.1.1",
+          "image": "30-practice-datasets/01-how-to-use-these-datasets/figures/30-1-1.png",
+          "image_sha256": "86bffe42a7cde9ef97afadb7173b05859b0e9b0a8812edb989bf64c76e361a9f"
+        },
+        {
+          "id": "30.2",
+          "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2.png",
+          "image_sha256": "e2c415b5518e40e6ad245f5af49d938116d005b58dcc4e6490544afe565fec42"
+        },
+        {
+          "id": "30.2.1",
+          "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-1.png",
+          "image_sha256": "d6d2b79abeba4679a5797fa4290f74d06d2afd9b2009eba004283f18cb2087a1"
+        },
+        {
+          "id": "30.2.2",
+          "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-2.png",
+          "image_sha256": "13e402049ea966576794908e51b7547e424866b4005016ab10dd117c72c3bc2f"
+        },
+        {
+          "id": "30.2.3",
+          "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-3.png",
+          "image_sha256": "24aa789084b055f68f520dc777576a6ccb92d8e59849faf13ffd48ecc431bf31"
+        },
+        {
+          "id": "30.2.4",
+          "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-4.png",
+          "image_sha256": "4911fa2ad515a601c248c19571e6ab4bc298788806cdf384423bc29ba9c4197b"
+        }
+      ]
+    },
+    {
+      "batch": 60,
+      "sheet": "evidence/visual-refresh/contact/authored-60.jpg",
+      "sheet_sha256": "a340ddbfc76f9dc05119e0fd90a57ae8e54df87a4e0e69a5022d0d2900f4ce38",
+      "images": [
+        {
+          "id": "30.2.5",
+          "image": "30-practice-datasets/02-tabular-classification-datasets/figures/30-2-5.png",
+          "image_sha256": "7f9c30373216ad0363f7621760cf188959aee9db95c0790034e7508366d37b2c"
+        },
+        {
+          "id": "30.3",
+          "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3.png",
+          "image_sha256": "200c4a888465e6d1a2d31df7ecccf498527bb310fb1b279e5db62916e139a041"
+        },
+        {
+          "id": "30.3.1",
+          "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3-1.png",
+          "image_sha256": "54037deecb095fc45e7f59b1581b528f74df4e3b0642c3c701b33e85e1a3bae8"
+        },
+        {
+          "id": "30.3.2",
+          "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3-2.png",
+          "image_sha256": "d91c3c983b028b9615659afea7e4a5a2bbff386d0d0f9fd21e675cd23c9c271c"
+        },
+        {
+          "id": "30.3.3",
+          "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3-3.png",
+          "image_sha256": "0cbeaf449f3b7e007c22d284b3cea6078fbc23afc22d1dc4b9a5fe0e8ee99e05"
+        },
+        {
+          "id": "30.3.4",
+          "image": "30-practice-datasets/03-tabular-regression-datasets/figures/30-3-4.png",
+          "image_sha256": "8f12cd507019767aa4f2ad9457ad935af07f8d334d117f9a1e5e4563c473a2ca"
+        }
+      ]
+    },
+    {
+      "batch": 61,
+      "sheet": "evidence/visual-refresh/contact/authored-61.jpg",
+      "sheet_sha256": "1e40d812f87a1a1848a475e4f830aa4e9c0d9921a9bfbaef2a240f534e68f7cc",
+      "images": [
+        {
+          "id": "30.4",
+          "image": "30-practice-datasets/04-image-datasets/figures/30-4.png",
+          "image_sha256": "05b1d9a2510e4aa8a5bf6b8b96709fc10aadd4de87152a3f40c893fb3bf7f4e0"
+        },
+        {
+          "id": "30.4.1",
+          "image": "30-practice-datasets/04-image-datasets/figures/30-4-1.png",
+          "image_sha256": "a22866a7d6ab238388be10778aa8f2932125eeca25782bc054ea05f240441739"
+        },
+        {
+          "id": "30.4.2",
+          "image": "30-practice-datasets/04-image-datasets/figures/30-4-2.png",
+          "image_sha256": "d6f1b2033e4fe448a27ec608cf4354430cfe72fbb7f06032baf5ab05a6da7add"
+        },
+        {
+          "id": "30.5",
+          "image": "30-practice-datasets/05-unsupervised-learning-datasets/figures/30-5.png",
+          "image_sha256": "a7f5d937ad4e0eed9c58875bd129ea4d48d18aa788e92840afacee12c377cb16"
+        },
+        {
+          "id": "30.5.1",
+          "image": "30-practice-datasets/05-unsupervised-learning-datasets/figures/30-5-1.png",
+          "image_sha256": "689e8afa0e8811164f7d0aad82b566d60c635bffd9841d788e68b8eaa36a8b93"
+        },
+        {
+          "id": "30.6",
+          "image": "30-practice-datasets/06-data-cleaning-practice-datasets/figures/30-6.png",
+          "image_sha256": "d233fa5cad3e490dad42b946dd61c11aaf11059c17a3e1b9f4a4d09bb65b82a0"
+        }
+      ]
+    },
+    {
+      "batch": 62,
+      "sheet": "evidence/visual-refresh/contact/authored-62.jpg",
+      "sheet_sha256": "9f310f27022dad629f273fab075d95aedbc8236dc57a39143d6ceefaef3fd3e2",
+      "images": [
+        {
+          "id": "30.6.1",
+          "image": "30-practice-datasets/06-data-cleaning-practice-datasets/figures/30-6-1.png",
+          "image_sha256": "0f231ab2d3c4a8b66e75362d5756805938f18c62432c38da4b3a072b0f1b7b46"
+        },
+        {
+          "id": "30.7",
+          "image": "30-practice-datasets/07-additional-datasets-by-domain/figures/30-7.png",
+          "image_sha256": "946571e98ba1dc1e796edd0376f0081778c119892351a2ecc6eab063e6133977"
+        },
+        {
+          "id": "31.1",
+          "image": "31-practical-projects-and-real-world-applications/01-beginner-projects/figures/31-1.png",
+          "image_sha256": "39334969431ccec69ecce02d2f9dc7bed6ab99e8b19dc6d8e93f09aae0d86c27"
+        },
+        {
+          "id": "31.2",
+          "image": "31-practical-projects-and-real-world-applications/02-intermediate-projects/figures/31-2.png",
+          "image_sha256": "3ec6ace4353dff6b5f66cadd987508b355d3750353f39fb58bfa5cb0a8bed6d9"
+        },
+        {
+          "id": "31.3",
+          "image": "31-practical-projects-and-real-world-applications/03-advanced-production-projects/figures/31-3.png",
+          "image_sha256": "ec963b56de17e5ee3e6bf40c88378b460f98e11fb5f0a19be29b81a40f55ebdc"
+        },
+        {
+          "id": "31.4",
+          "image": "31-practical-projects-and-real-world-applications/04-real-world-application-areas/figures/31-4.png",
+          "image_sha256": "92741e24461f24ecb0e589ed89a9e3bf7e67ce7c2caf619c1c9abfa9dc63e969"
+        }
+      ]
+    },
+    {
+      "batch": 63,
+      "sheet": "evidence/visual-refresh/contact/authored-63.jpg",
+      "sheet_sha256": "43363560a25177328a39a54d8a55d9d7c9029b505b2c2038ffbb872a38618ceb",
+      "images": [
+        {
+          "id": "31.5",
+          "image": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/figures/31-5.png",
+          "image_sha256": "5d04a3c367458d5ad38e127350cb398ccf0dfd7addb3b804f65900e1f043498e"
+        },
+        {
+          "id": "31.5.1",
+          "image": "31-practical-projects-and-real-world-applications/05-building-a-portfolio-and-professional-practice/figures/31-5-1.png",
+          "image_sha256": "f51ed79bf5802e7728b5fb6faece820da26d5c1edcc5cd2064a9d7c8806d13f4"
+        },
+        {
+          "id": "32.1",
+          "image": "32-getting-started-from-zero/figures/32-1.png",
+          "image_sha256": "a8ea6a29d3badbce1c9d8901216486053db3156444a3df9850765e52c93d3824"
+        },
+        {
+          "id": "32.1.1",
+          "image": "32-getting-started-from-zero/figures/32-1-1.png",
+          "image_sha256": "b8f117a1e1a7f93f7dd68a63beb897c7aca7624beff530c06ebde72f08fe92d1"
+        },
+        {
+          "id": "32.2",
+          "image": "32-getting-started-from-zero/figures/32-2.png",
+          "image_sha256": "af9086ec78fb63dd6e5ab59ab7c30b7c0d105a88e6aa2256f037d4cfb6f46dab"
+        },
+        {
+          "id": "32.2.1",
+          "image": "32-getting-started-from-zero/figures/32-2-1.png",
+          "image_sha256": "b9d88c30538717096de824710019f4b7a33a636880080d9b20c932939eef7ca7"
+        }
+      ]
+    },
+    {
+      "batch": 64,
+      "sheet": "evidence/visual-refresh/contact/authored-64.jpg",
+      "sheet_sha256": "bd2d343523f5b8c06a38e812c63c06e9ba2061f9f4327cac6050aa6eea2d20be",
+      "images": [
+        {
+          "id": "32.3",
+          "image": "32-getting-started-from-zero/figures/32-3.png",
+          "image_sha256": "040c6449c5aa998d412221ae946ab6793f5dfb7ffef1d64a974047d7c1fb6970"
+        },
+        {
+          "id": "32.3.1",
+          "image": "32-getting-started-from-zero/figures/32-3-1.png",
+          "image_sha256": "6973be710b7a09275723b1e7242a289495ca0d69b4cad680aa8d34fc0e3034c8"
+        },
+        {
+          "id": "32.3.2",
+          "image": "32-getting-started-from-zero/figures/training.png",
+          "image_sha256": "8201c815c9269eebc77cdd0aa4e593563dcfe2c0b2d703217ff2680e93eb95aa"
+        },
+        {
+          "id": "32.4",
+          "image": "32-getting-started-from-zero/04-entry-diagnostic/attempt.png",
+          "image_sha256": "cfc40c07571f4ad0bb9e0b27c6a5750482d833ccff6e2a1e90421809cfddcb4d"
+        },
+        {
+          "id": "32.4.1",
+          "image": "32-getting-started-from-zero/04-entry-diagnostic/boxes.png",
+          "image_sha256": "a0aaa5a7ec4de3cef9530e85118097a1784b6f26e6722ed1922f74f6db8f5762"
+        },
+        {
+          "id": "33.1",
+          "image": "33-math-bridge/01-arithmetic/tray.png",
+          "image_sha256": "78a89054fe4e822206e36f37b58d69b364e46dc7a90e082a7695de88e381ade8"
+        }
+      ]
+    },
+    {
+      "batch": 65,
+      "sheet": "evidence/visual-refresh/contact/authored-65.jpg",
+      "sheet_sha256": "728143b4df5554c2ecbd57df9a36f32945c67f893c3bb514276022ac016e36c3",
+      "images": [
+        {
+          "id": "33.1.1",
+          "image": "33-math-bridge/01-arithmetic/minutes.png",
+          "image_sha256": "416785291226e8dff1b8a793c6a353352db1afbbb343ce88c53be1fbf9584a8f"
+        },
+        {
+          "id": "33.2",
+          "image": "33-math-bridge/02-algebra-functions-and-graphs/rule-machine.png",
+          "image_sha256": "31deef5804484c2db1fbececb9d951716bf34326b8208653a9101632dfecec20"
+        },
+        {
+          "id": "33.2.1",
+          "image": "33-math-bridge/02-algebra-functions-and-graphs/packing-rule.png",
+          "image_sha256": "faa402f1e0f78cd7ad74f2d5bced14f84e4aeae837f40f36dcaf81747c6e0175"
+        },
+        {
+          "id": "33.3",
+          "image": "33-math-bridge/03-notation-and-language/sum.png",
+          "image_sha256": "fb5f0c90ac4aa0253bc80fd98cb59b858804db706aa88ee0eae7b9f7336b565c"
+        },
+        {
+          "id": "33.3.1",
+          "image": "33-math-bridge/03-notation-and-language/expand.png",
+          "image_sha256": "dc7dfcf3563301f693ccf988391670cc4f66ab8a3b859477f15980314b3aa0d6"
+        },
+        {
+          "id": "33.4",
+          "image": "33-math-bridge/04-trigonometry-complex/figures/33.4.png",
+          "image_sha256": "3179b1c4d645b63ee08814feef4e821735d484cf1968a9fc01d861f9bd631125"
+        }
+      ]
+    },
+    {
+      "batch": 66,
+      "sheet": "evidence/visual-refresh/contact/authored-66.jpg",
+      "sheet_sha256": "fbdd3a223ca67e1dc7f7ddbde2081fed44c4c27292c488c694a12768225bbacd",
+      "images": [
+        {
+          "id": "33.4.1",
+          "image": "33-math-bridge/04-trigonometry-complex/figures/33.4.1.png",
+          "image_sha256": "cc015a704674f2e8e2d45a0a71f14eca69d23a0dc658e651b265590f2e8195cd"
+        },
+        {
+          "id": "33.5",
+          "image": "33-math-bridge/05-reasoning-proof/figures/33.5.png",
+          "image_sha256": "70c320ed3c9c287421d72b89b7d62677686caa7397dd9c63888d8f220ce1dcb0"
+        },
+        {
+          "id": "33.5.1",
+          "image": "33-math-bridge/05-reasoning-proof/figures/33.5.1.png",
+          "image_sha256": "81344fab659dbab0e73b2cc92e54b74adc93f50c7027639f7a735025ace92dc6"
+        },
+        {
+          "id": "34.1",
+          "image": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/figures/34-1.png",
+          "image_sha256": "f1a290b0410b86788d5a314f97dcca691a90b2ccbfe2e219d8a3b6a30afeddcb"
+        },
+        {
+          "id": "34.1.1",
+          "image": "34-probabilistic-ml-and-uncertainty/01-uncertainty-and-decisions/figures/34-1-1.png",
+          "image_sha256": "c545ada6be94b708fd255322020f87e0dc9620677fb67fe0f266ddcab55fd402"
+        },
+        {
+          "id": "34.2",
+          "image": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/figures/34-2.png",
+          "image_sha256": "6b0dadd1b40e363f7debbede4bc65aa408c5c60324cd03ce281a1bedf87d7fb1"
+        }
+      ]
+    },
+    {
+      "batch": 67,
+      "sheet": "evidence/visual-refresh/contact/authored-67.jpg",
+      "sheet_sha256": "7946c2d340172d73f57e235be1b29f8df0d830c1e1274f41da7797a2b81806cf",
+      "images": [
+        {
+          "id": "34.2.1",
+          "image": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/figures/34-2-1.png",
+          "image_sha256": "470633b2145d315d21dfbae918bf8f5788d36e518c29a6a92680a34473c77ee4"
+        },
+        {
+          "id": "34.2.2",
+          "image": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/figures/34-2-2.png",
+          "image_sha256": "fcc56175ad91cdf79ec3947cdb323fd2b3ce27e850a02cf407585da9262504c0"
+        },
+        {
+          "id": "34.2.3",
+          "image": "34-probabilistic-ml-and-uncertainty/02-probabilistic-regression/figures/34-2-3.png",
+          "image_sha256": "76e36e70513fe8bbb16427bddd02629d6349eb750e1efb21ee259344a95aa9d1"
+        },
+        {
+          "id": "34.3",
+          "image": "34-probabilistic-ml-and-uncertainty/03-probabilistic-graphical-models/figures/34-3.png",
+          "image_sha256": "a31494699402e7123e54722d6a5b277e20769c6ef33bac0359b2207ae69398b0"
+        },
+        {
+          "id": "34.3.1",
+          "image": "34-probabilistic-ml-and-uncertainty/03-probabilistic-graphical-models/figures/34-3-1.png",
+          "image_sha256": "3ab838edce3c667609ff43d96b46d1849ef7d673a5a83b2931fa0173ad55bd8f"
+        },
+        {
+          "id": "34.4",
+          "image": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/figures/34-4.png",
+          "image_sha256": "00d0fd16f116a800c01c163d0703b8ef1bab9666c0a05c0026f2e5c87683bd26"
+        }
+      ]
+    },
+    {
+      "batch": 68,
+      "sheet": "evidence/visual-refresh/contact/authored-68.jpg",
+      "sheet_sha256": "f828bdb359df5170bafbc0ca92cbc5b97eed08fdd2f237a9fd68534f1cbacd50",
+      "images": [
+        {
+          "id": "34.4.1",
+          "image": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/figures/34-4-1.png",
+          "image_sha256": "f6fd3fba9bc4a9209edc611ab9e2f010d1d5b0ca3ea9ea173771b8ac92c7c607"
+        },
+        {
+          "id": "34.4.2",
+          "image": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/figures/34-4-2.png",
+          "image_sha256": "e05c4339a5e3ed6ca31333579bf002995ee8e052bbe3c733dea359ac280d392f"
+        },
+        {
+          "id": "34.4.3",
+          "image": "34-probabilistic-ml-and-uncertainty/04-predictive-uncertainty-methods/figures/34-4-3.png",
+          "image_sha256": "2fd3eb9fc163b788aca9b8af6f94e84ef950e2c910b42bfc77e41fe652dfcefe"
+        },
+        {
+          "id": "35.1",
+          "image": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/figures/35-1.png",
+          "image_sha256": "2ae5bc728966fadc24d73dea343f4850c381986dd16a8b39e9999e9049b6be6f"
+        },
+        {
+          "id": "35.1.1",
+          "image": "35-survival-and-time-to-event-analysis/01-time-to-event-data-and-observation/figures/35-1-1.png",
+          "image_sha256": "b782028e2eebb444cf5da68faffd60e3384089f42247eb35a6339f3c19d2e327"
+        },
+        {
+          "id": "35.2",
+          "image": "35-survival-and-time-to-event-analysis/02-estimation-and-modeling/figures/35-2.png",
+          "image_sha256": "fb07d9198ec0610ca3fec20241e99aec59e08f2c763d47fa1f5501f371883a86"
+        }
+      ]
+    },
+    {
+      "batch": 69,
+      "sheet": "evidence/visual-refresh/contact/authored-69.jpg",
+      "sheet_sha256": "8f340468ce1f41fa05ef3e1ac5fb0b2d837ca068ec9ff6f1002703c548c4c149",
+      "images": [
+        {
+          "id": "35.2.1",
+          "image": "35-survival-and-time-to-event-analysis/02-estimation-and-modeling/figures/35-2-1.png",
+          "image_sha256": "3939e3f3201b1a3eaf2a90455d18a2f1f46081dbff3ad4633f03cf62a705c87b"
+        },
+        {
+          "id": "35.3",
+          "image": "35-survival-and-time-to-event-analysis/03-evaluation-under-censoring/figures/35-3.png",
+          "image_sha256": "567abe439be00f294ce1564184b8a705d724f806a9fe851b6e81a6abb78ab451"
+        },
+        {
+          "id": "35.3.1",
+          "image": "35-survival-and-time-to-event-analysis/03-evaluation-under-censoring/figures/35-3-1.png",
+          "image_sha256": "2b6d027a1a682e34a9dec7623f37410f4e8809a103ad5eb941bbcc3798056940"
+        },
+        {
+          "id": "36.1",
+          "image": "36-search-and-information-retrieval/01-lexical-retrieval/figures/36-1.png",
+          "image_sha256": "58d4cbd7043b0eb4d7cdc88ef04074502b18de4a13a662f3cfdff7f45ce4e806"
+        },
+        {
+          "id": "36.1.1",
+          "image": "36-search-and-information-retrieval/01-lexical-retrieval/figures/36-1-1.png",
+          "image_sha256": "662283579b58f061e68f4ecd34b5b53d69f8afc1ffb2fff8a0e85c11aa717d51"
+        },
+        {
+          "id": "36.2",
+          "image": "36-search-and-information-retrieval/02-dense-and-hybrid-retrieval/figures/36-2.png",
+          "image_sha256": "f0b0daa85b3aad55056e55cad594450d2342d8f56e0aad6c0b28fb3d999c4aef"
+        }
+      ]
+    },
+    {
+      "batch": 70,
+      "sheet": "evidence/visual-refresh/contact/authored-70.jpg",
+      "sheet_sha256": "f7f8d20d446f74d5cbab7c50244d304b3cdf73d8169d0c7172017d5dc108b643",
+      "images": [
+        {
+          "id": "36.2.1",
+          "image": "36-search-and-information-retrieval/02-dense-and-hybrid-retrieval/figures/36-2-1.png",
+          "image_sha256": "e47ed1c034508c5b6130f5b0dcce4178a54503de4aa2d93f39a097763d8451f4"
+        },
+        {
+          "id": "36.3",
+          "image": "36-search-and-information-retrieval/03-retrieval-evaluation/figures/36-3.png",
+          "image_sha256": "36a16de137b4bb412b4c7fe81b90ebbeb7a15d659cf4d74a5d280ce4843249d5"
+        },
+        {
+          "id": "36.3.1",
+          "image": "36-search-and-information-retrieval/03-retrieval-evaluation/figures/36-3-1.png",
+          "image_sha256": "f2311f9e44d3ed35c9205a13d32b8d74e6564143a7faecad5bdf9c67e48244ce"
+        },
+        {
+          "id": "37.1",
+          "image": "37-audio-and-speech-ml/01-signals-representations/figures/37.1.png",
+          "image_sha256": "e6cc4020e738b341ea2ea4497ee64dddcb4d4e12932176be980bd24314bb1f7e"
+        },
+        {
+          "id": "37.1.1",
+          "image": "37-audio-and-speech-ml/01-signals-representations/figures/37.1.1.png",
+          "image_sha256": "71b742767cf358a8ca6cee1169293f09897a0931c69c33694f49ca00fe787622"
+        },
+        {
+          "id": "37.2",
+          "image": "37-audio-and-speech-ml/02-audio-tasks/figures/37.2.png",
+          "image_sha256": "c1c6e9616a6be720278be4586bdec21c9047da972078602fb73b21e38b45f9bc"
+        }
+      ]
+    },
+    {
+      "batch": 71,
+      "sheet": "evidence/visual-refresh/contact/authored-71.jpg",
+      "sheet_sha256": "b8f0cd8ea1e08f861be9ce0b642562dc83921bc69bd92436b6b3a54b513a946e",
+      "images": [
+        {
+          "id": "37.2.1",
+          "image": "37-audio-and-speech-ml/02-audio-tasks/figures/37.2.1.png",
+          "image_sha256": "9c0056d3daac2731a8b0f940e2c7f3d5b192def894e1634d0b1e0b74cfd0c9ed"
+        },
+        {
+          "id": "38.1",
+          "image": "38-research-and-experimental-practice/01-read-and-plan/figures/38-1.png",
+          "image_sha256": "be1f842020e33ed60def2b9e251c42fa8ca9d66565b31a40b0503f6a727947e9"
+        },
+        {
+          "id": "38.1.1",
+          "image": "38-research-and-experimental-practice/01-read-and-plan/figures/38-1-1.png",
+          "image_sha256": "0aa675579f1a10010e8205054119fad98eb0213cc9333f3d5852a17d9f357c07"
+        },
+        {
+          "id": "38.2",
+          "image": "38-research-and-experimental-practice/02-execute-and-report/figures/38-2.png",
+          "image_sha256": "c3f5bc58f2f9f61f6b9bd9f20f059c4a70770c829e85d6bf74d626b0ff0b7ee8"
+        },
+        {
+          "id": "38.2.1",
+          "image": "38-research-and-experimental-practice/02-execute-and-report/figures/38-2-1.png",
+          "image_sha256": "8e80c2e5842ade8eddfd66e933ca42d555f327abcdcf196afd5cd6dbd8a2e89a"
+        },
+        {
+          "id": "38.3",
+          "image": "38-research-and-experimental-practice/03-advanced-electives/figures/38-3.png",
+          "image_sha256": "5ff0ae4036d747ec1f816b165fdf3c8a17cd89858372541f3ad3295020f697ff"
+        }
+      ]
+    },
+    {
+      "batch": 72,
+      "sheet": "evidence/visual-refresh/contact/authored-72.jpg",
+      "sheet_sha256": "8ae45d42eea9d9b86fcc99ce6bf855517b0705e51d156e6400228d61fd055edd",
+      "images": [
+        {
+          "id": "38.3.1",
+          "image": "38-research-and-experimental-practice/03-advanced-electives/figures/38-3-1.png",
+          "image_sha256": "aaef704cb7f71c2e497bcfa1153f737382b2566075a9696d80f00775c1eb0683"
+        },
+        {
+          "id": "38.3.2",
+          "image": "38-research-and-experimental-practice/03-advanced-electives/figures/38-3-2.png",
+          "image_sha256": "3a68dff8be214acf7828e1c642a4aac4c3de1806bc6411014074476a70c94cb1"
+        },
+        {
+          "id": "38.3.3",
+          "image": "38-research-and-experimental-practice/03-advanced-electives/figures/38-3-3.png",
+          "image_sha256": "53643623469d237a52257569c3401f61676f74816342af6c73471db336511117"
+        },
+        {
+          "id": "39.1",
+          "image": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/figures/39-1.png",
+          "image_sha256": "3d2e1d6ec7aefcce98254766077958221eb211ea8b7133b3c3200626a99aaa21"
+        },
+        {
+          "id": "39.1.1",
+          "image": "39-mastery-assessments-and-capstones/01-readiness-and-spaced-review/figures/39-1-1.png",
+          "image_sha256": "b5aa095e4b9c13eccc0fbe2d49167a3aed9f037936a0601114fe301fd09db1ec"
+        },
+        {
+          "id": "39.2",
+          "image": "39-mastery-assessments-and-capstones/02-reference-lessons/figures/39-2.png",
+          "image_sha256": "39297327ae0b46710cdfdf9206d5a6ecc1b09397bff527b518637f0edda8bd8d"
+        }
+      ]
+    },
+    {
+      "batch": 73,
+      "sheet": "evidence/visual-refresh/contact/authored-73.jpg",
+      "sheet_sha256": "65ecf1d17901e6265e2e23a85c642a825b69c0c75a9573ab16ff2c0d9c154da6",
+      "images": [
+        {
+          "id": "39.2.1",
+          "image": "39-mastery-assessments-and-capstones/02-reference-lessons/figures/39-2-1.png",
+          "image_sha256": "591965dd39563aa38760445dcd88e8fe95d7f26d9aa5e08c69634014dfb6d627"
+        },
+        {
+          "id": "39.3",
+          "image": "39-mastery-assessments-and-capstones/03-required-capstones/figures/39-3.png",
+          "image_sha256": "7747c38e331b8fd1abb198188b6d88398b03f85ca0e833d92bb26ae169e47e73"
+        },
+        {
+          "id": "39.3.1",
+          "image": "39-mastery-assessments-and-capstones/03-required-capstones/figures/39-3-1.png",
+          "image_sha256": "e0af87e82d6aa1eb8cee0cc4d87ee3ee727c676edef585691788567c84a08bab"
+        },
+        {
+          "id": "39.3.2",
+          "image": "39-mastery-assessments-and-capstones/03-required-capstones/figures/39-3-2.png",
+          "image_sha256": "a82fdc682dbbff350c70ac492aaf7e8071a65e4c34e9cf5ce004e0d8de837608"
+        },
+        {
+          "id": "39.4",
+          "image": "39-mastery-assessments-and-capstones/04-specialization-projects/figures/39-4.png",
+          "image_sha256": "990e3c79cf29c5ad8e3f150a42150c7a50296c80fece0ad999c1a94a7c0f8967"
+        },
+        {
+          "id": "39.4.1",
+          "image": "39-mastery-assessments-and-capstones/04-specialization-projects/figures/39-4-1.png",
+          "image_sha256": "ab02cfbdca2e2bc013678ff9892947df81da287fafa32f85ce54281b1111a1cd"
+        }
+      ]
+    },
+    {
+      "batch": 74,
+      "sheet": "evidence/visual-refresh/contact/authored-74.jpg",
+      "sheet_sha256": "70e2af16b5cdc7b5e2e3afba615e8ff163877990ce03fdfe9f2d74d3af85e999",
+      "images": [
+        {
+          "id": "40.1",
+          "image": "40-clean-your-first-dataset/01-read-the-raw-order-files/figures/40.1.png",
+          "image_sha256": "f3da4686fe2353b32946b5f70bbdae8ea959468f16eff31a4fda3d4322ff27f5"
+        },
+        {
+          "id": "40.1.1",
+          "image": "40-clean-your-first-dataset/01-read-the-raw-order-files/figures/40.1.1.png",
+          "image_sha256": "44cda992a056253755aaccc7cdc6062e40290839ad4277e5b696077855e990c4"
+        },
+        {
+          "id": "40.2",
+          "image": "40-clean-your-first-dataset/02-clean-the-training-file/figures/40.2.png",
+          "image_sha256": "eaa5f9a64fae348a228f88baac173896d1d2498614f70524a471ecf7abbf783c"
+        },
+        {
+          "id": "40.2.1",
+          "image": "40-clean-your-first-dataset/02-clean-the-training-file/figures/40.2.1.png",
+          "image_sha256": "07689a4e3220e1fc138e9e4b1f9349de55444066e9fee561af7d365709590c4e"
+        },
+        {
+          "id": "40.2.2",
+          "image": "40-clean-your-first-dataset/02-clean-the-training-file/figures/40.2.2.png",
+          "image_sha256": "5a51da4f5d0386cd8394d56c4ccf2a43beb6fcb79525ad0770d7f746a312edf3"
+        },
+        {
+          "id": "40.3",
+          "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.png",
+          "image_sha256": "9530fa3dc3ccf17f8ca73fd64d35ea0888b3b46855b55dbc4bfae2cd07813cfe"
+        }
+      ]
+    },
+    {
+      "batch": 75,
+      "sheet": "evidence/visual-refresh/contact/authored-75.jpg",
+      "sheet_sha256": "88dd2ed73acdd1dec2dfbd5246c429f62440a71890c2fae83c6f880315c4dc4e",
+      "images": [
+        {
+          "id": "40.3.1",
+          "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.1.png",
+          "image_sha256": "c98b527db930d1d644ab8cc4b06fd0aa687e99d673dbf970c8dcdb22a5d38cb7"
+        },
+        {
+          "id": "40.3.2",
+          "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.2.png",
+          "image_sha256": "99181bda1f180246adb3878be29bd0425410ab7026fc13875213e9f7e034c575"
+        },
+        {
+          "id": "40.3.3",
+          "image": "40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/figures/40.3.3.png",
+          "image_sha256": "7231aa8b1e4af67e93ab04584da1ccb2000829dc614671b9bf3a49bc55ca8973"
+        },
+        {
+          "id": "40.4",
+          "image": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.png",
+          "image_sha256": "1059993c3acf48418c3a6a4f5469033f9df3dd9339d09589de3b47cc5f5a9f9a"
+        },
+        {
+          "id": "40.4.1",
+          "image": "40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.1.png",
+          "image_sha256": "d67000b60d5ef9c0bd423aea606b2a5054957aafae71a54e5e4c52fdd73a02cf"
+        },
+        {
+          "id": "33.1.1.1",
+          "image": "33-math-bridge/01-arithmetic/share.png",
+          "image_sha256": "64a7940546647f3083190217190f436719b6a6b12ba4661e6194f80463ebd3a1"
+        }
+      ]
+    },
+    {
+      "batch": 76,
+      "sheet": "evidence/visual-refresh/contact/authored-76.jpg",
+      "sheet_sha256": "6b52f324f00b61bb72dcc65940f84982d91a21ac5cb98fd7869db0a2756ab9b5",
+      "images": [
+        {
+          "id": "33.1.st01",
+          "image": "33-math-bridge/01-arithmetic/change.png",
+          "image_sha256": "593de516d12a52557269e89ebd7ca5ad03612c7b0e964c16bb894c0ea34225fa"
+        }
+      ]
+    }
+  ],
+  "label-spacing.json_sha256": "3f6bc1d66f2b279bed743e244f29b20d83dff40eacb82b1866a4bbd216f105fb",
+  "semantic-display.json_sha256": "129b0f0ad12c00b1dcf261282b5e35ae10d8ae422d7d4970f51c5adb290b5d02"
+}

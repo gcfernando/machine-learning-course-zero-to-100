@@ -1,0 +1,13 @@
+order_id,customer_id,submitted,items,distance_km,channel,late,label_available,note
+T01,C01,2026-01-01,1,2,web,0,2026-01-03,fragile parcel
+T02,C02,2026-01-02,2,3,phone,0,2026-01-04,ordinary parcel
+T03,C03,2026-01-03,2,4,web,0,2026-01-05,ordinary parcel
+T04,C04,2026-01-04,3,5,phone,1,2026-01-06,fragile parcel
+T05,C05,2026-01-05,3,,web,0,2026-01-07,ordinary parcel
+T06,C06,2026-01-06,4,7,phone,0,2026-01-08,ordinary parcel
+T07,C07,2026-01-07,4,8,web,0,2026-01-09,fragile parcel
+T08,C08,2026-01-08,5,9,phone,1,2026-01-10,ordinary parcel
+T09,C09,2026-01-09,5,10,web,0,2026-01-11,ordinary parcel
+T10,C10,2026-01-10,6,11,phone,1,2026-01-12,fragile parcel
+T11,C11,2026-01-11,6,12,web,0,2026-01-13,ordinary parcel
+T12,C12,2026-01-12,20,13,phone,1,2026-01-14,ordinary parcel

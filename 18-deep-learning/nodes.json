@@ -1,0 +1,692 @@
+[
+  {
+    "id": "18.1",
+    "role": "topic",
+    "parent": "18",
+    "path": "18-deep-learning/01-neural-network-fundamentals/README.md",
+    "objective": "Read a weighted input",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/01-neural-network-fundamentals/figures/18.1.png",
+      "example_id": "neural-18.1",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.1",
+      "anchor": "quiz-18-1",
+      "solution_path": "18-deep-learning/01-neural-network-fundamentals/solutions/18.1.md",
+      "retry_path": "18-deep-learning/01-neural-network-fundamentals/practice/18.1.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.1.1",
+    "role": "section",
+    "parent": "18.1",
+    "path": "18-deep-learning/01-neural-network-fundamentals/01-compose-two-layers-with-an-activation.md",
+    "objective": "Compose two layers with an activation",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/01-neural-network-fundamentals/figures/18.1.1.png",
+      "example_id": "neural-18.1.1",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.1.1",
+      "anchor": "quiz-18-1-1",
+      "solution_path": "18-deep-learning/01-neural-network-fundamentals/solutions/18.1.1.md",
+      "retry_path": "18-deep-learning/01-neural-network-fundamentals/practice/18.1.1.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.1.2",
+    "role": "section",
+    "parent": "18.1",
+    "path": "18-deep-learning/01-neural-network-fundamentals/02-compare-activations-at-a-stated-input.md",
+    "objective": "Compare activations at a stated input",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/01-neural-network-fundamentals/figures/18.1.2.png",
+      "example_id": "neural-18.1.2",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.1.2",
+      "anchor": "quiz-18-1-2",
+      "solution_path": "18-deep-learning/01-neural-network-fundamentals/solutions/18.1.2.md",
+      "retry_path": "18-deep-learning/01-neural-network-fundamentals/practice/18.1.2.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.1.3",
+    "role": "section",
+    "parent": "18.1",
+    "path": "18-deep-learning/01-neural-network-fundamentals/03-follow-a-gradient-through-a-computation-graph.md",
+    "objective": "Follow a gradient through a computation graph",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/01-neural-network-fundamentals/figures/18.1.3.png",
+      "example_id": "neural-18.1.3",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.1.3",
+      "anchor": "quiz-18-1-3",
+      "solution_path": "18-deep-learning/01-neural-network-fundamentals/solutions/18.1.3.md",
+      "retry_path": "18-deep-learning/01-neural-network-fundamentals/practice/18.1.3.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.1.4",
+    "role": "section",
+    "parent": "18.1",
+    "path": "18-deep-learning/01-neural-network-fundamentals/04-match-logits-and-targets-to-the-loss-interface.md",
+    "objective": "Match logits and targets to the loss interface",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/01-neural-network-fundamentals/figures/18.1.4.png",
+      "example_id": "neural-18.1.4",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.1.4",
+      "anchor": "quiz-18-1-4",
+      "solution_path": "18-deep-learning/01-neural-network-fundamentals/solutions/18.1.4.md",
+      "retry_path": "18-deep-learning/01-neural-network-fundamentals/practice/18.1.4.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.1.5",
+    "role": "section",
+    "parent": "18.1",
+    "path": "18-deep-learning/01-neural-network-fundamentals/05-check-one-update-three-ways.md",
+    "objective": "Check one update three ways",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/01-neural-network-fundamentals/figures/18.1.5.png",
+      "example_id": "neural-18.1.5",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.1.5",
+      "anchor": "quiz-18-1-5",
+      "solution_path": "18-deep-learning/01-neural-network-fundamentals/solutions/18.1.5.md",
+      "retry_path": "18-deep-learning/01-neural-network-fundamentals/practice/18.1.5.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.2",
+    "role": "topic",
+    "parent": "18",
+    "path": "18-deep-learning/02-deep-learning-frameworks/README.md",
+    "objective": "Read a batch and its device",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/02-deep-learning-frameworks/figures/18.2.png",
+      "example_id": "neural-18.2",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.2",
+      "anchor": "quiz-18-2",
+      "solution_path": "18-deep-learning/02-deep-learning-frameworks/solutions/18.2.md",
+      "retry_path": "18-deep-learning/02-deep-learning-frameworks/practice/18.2.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.3",
+    "role": "topic",
+    "parent": "18",
+    "path": "18-deep-learning/03-training-deep-networks/README.md",
+    "objective": "Observe loss under repeated updates",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/03-training-deep-networks/figures/18.3.png",
+      "example_id": "neural-18.3",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.3",
+      "anchor": "quiz-18-3",
+      "solution_path": "18-deep-learning/03-training-deep-networks/solutions/18.3.md",
+      "retry_path": "18-deep-learning/03-training-deep-networks/practice/18.3.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.3.1",
+    "role": "section",
+    "parent": "18.3",
+    "path": "18-deep-learning/03-training-deep-networks/01-set-initialization-scale-from-layer-widths.md",
+    "objective": "Set initialization scale from layer widths",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/03-training-deep-networks/figures/18.3.1.png",
+      "example_id": "neural-18.3.1",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.3.1",
+      "anchor": "quiz-18-3-1",
+      "solution_path": "18-deep-learning/03-training-deep-networks/solutions/18.3.1.md",
+      "retry_path": "18-deep-learning/03-training-deep-networks/practice/18.3.1.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.3.2",
+    "role": "section",
+    "parent": "18.3",
+    "path": "18-deep-learning/03-training-deep-networks/02-name-the-dimensions-used-for-normalization.md",
+    "objective": "Name the dimensions used for normalization",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/03-training-deep-networks/figures/18.3.2.png",
+      "example_id": "neural-18.3.2",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.3.2",
+      "anchor": "quiz-18-3-2",
+      "solution_path": "18-deep-learning/03-training-deep-networks/solutions/18.3.2.md",
+      "retry_path": "18-deep-learning/03-training-deep-networks/practice/18.3.2.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.3.3",
+    "role": "section",
+    "parent": "18.3",
+    "path": "18-deep-learning/03-training-deep-networks/03-distinguish-dropout-training-and-evaluation.md",
+    "objective": "Distinguish dropout training and evaluation",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/03-training-deep-networks/figures/18.3.3.png",
+      "example_id": "neural-18.3.3",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.3.3",
+      "anchor": "quiz-18-3-3",
+      "solution_path": "18-deep-learning/03-training-deep-networks/solutions/18.3.3.md",
+      "retry_path": "18-deep-learning/03-training-deep-networks/practice/18.3.3.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.3.4",
+    "role": "section",
+    "parent": "18.3",
+    "path": "18-deep-learning/03-training-deep-networks/04-accumulate-the-same-gradient-under-a-declared-reduction.md",
+    "objective": "Accumulate the same gradient under a declared reduction",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/03-training-deep-networks/figures/18.3.4.png",
+      "example_id": "neural-18.3.4",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.3.4",
+      "anchor": "quiz-18-3-4",
+      "solution_path": "18-deep-learning/03-training-deep-networks/solutions/18.3.4.md",
+      "retry_path": "18-deep-learning/03-training-deep-networks/practice/18.3.4.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.3.5",
+    "role": "section",
+    "parent": "18.3",
+    "path": "18-deep-learning/03-training-deep-networks/05-check-a-tiny-batch-before-scaling-up.md",
+    "objective": "Check a tiny batch before scaling up",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/03-training-deep-networks/figures/18.3.5.png",
+      "example_id": "neural-18.3.5",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.3.5",
+      "anchor": "quiz-18-3-5",
+      "solution_path": "18-deep-learning/03-training-deep-networks/solutions/18.3.5.md",
+      "retry_path": "18-deep-learning/03-training-deep-networks/practice/18.3.5.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.3.6",
+    "role": "section",
+    "parent": "18.3",
+    "path": "18-deep-learning/03-training-deep-networks/06-prove-a-saved-parameter-set-reloads-correctly.md",
+    "objective": "Prove a saved parameter set reloads correctly",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/03-training-deep-networks/figures/18.3.6.png",
+      "example_id": "neural-18.3.6",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.3.6",
+      "anchor": "quiz-18-3-6",
+      "solution_path": "18-deep-learning/03-training-deep-networks/solutions/18.3.6.md",
+      "retry_path": "18-deep-learning/03-training-deep-networks/practice/18.3.6.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.4",
+    "role": "topic",
+    "parent": "18",
+    "path": "18-deep-learning/04-convolutional-neural-networks-cnns/README.md",
+    "objective": "Slide one shared filter across a signal",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/04-convolutional-neural-networks-cnns/figures/18.4.png",
+      "example_id": "neural-18.4",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.4",
+      "anchor": "quiz-18-4",
+      "solution_path": "18-deep-learning/04-convolutional-neural-networks-cnns/solutions/18.4.md",
+      "retry_path": "18-deep-learning/04-convolutional-neural-networks-cnns/practice/18.4.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.5",
+    "role": "topic",
+    "parent": "18",
+    "path": "18-deep-learning/05-sequence-models/README.md",
+    "objective": "Carry a state through ordered inputs",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/05-sequence-models/figures/18.5.png",
+      "example_id": "neural-18.5",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.5",
+      "anchor": "quiz-18-5",
+      "solution_path": "18-deep-learning/05-sequence-models/solutions/18.5.md",
+      "retry_path": "18-deep-learning/05-sequence-models/practice/18.5.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.5.1",
+    "role": "section",
+    "parent": "18.5",
+    "path": "18-deep-learning/05-sequence-models/01-inspect-a-gated-recurrent-unit-s-shape.md",
+    "objective": "Inspect a gated recurrent unit's shape",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/05-sequence-models/figures/18.5.1.png",
+      "example_id": "neural-18.5.1",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.5.1",
+      "anchor": "quiz-18-5-1",
+      "solution_path": "18-deep-learning/05-sequence-models/solutions/18.5.1.md",
+      "retry_path": "18-deep-learning/05-sequence-models/practice/18.5.1.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.5.2",
+    "role": "section",
+    "parent": "18.5",
+    "path": "18-deep-learning/05-sequence-models/02-mask-future-positions-before-attention.md",
+    "objective": "Mask future positions before attention",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/05-sequence-models/figures/18.5.2.png",
+      "example_id": "neural-18.5.2",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.5.2",
+      "anchor": "quiz-18-5-2",
+      "solution_path": "18-deep-learning/05-sequence-models/solutions/18.5.2.md",
+      "retry_path": "18-deep-learning/05-sequence-models/practice/18.5.2.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.6",
+    "role": "topic",
+    "parent": "18",
+    "path": "18-deep-learning/06-autoencoders-and-representation-learning/README.md",
+    "objective": "Inspect the information lost through a bottleneck",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/06-autoencoders-and-representation-learning/figures/18.6.png",
+      "example_id": "neural-18.6",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.6",
+      "anchor": "quiz-18-6",
+      "solution_path": "18-deep-learning/06-autoencoders-and-representation-learning/solutions/18.6.md",
+      "retry_path": "18-deep-learning/06-autoencoders-and-representation-learning/practice/18.6.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.7",
+    "role": "topic",
+    "parent": "18",
+    "path": "18-deep-learning/07-graph-neural-networks-gnns-specialized/README.md",
+    "objective": "Aggregate a declared neighborhood",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/07-graph-neural-networks-gnns-specialized/figures/18.7.png",
+      "example_id": "neural-18.7",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.7",
+      "anchor": "quiz-18-7",
+      "solution_path": "18-deep-learning/07-graph-neural-networks-gnns-specialized/solutions/18.7.md",
+      "retry_path": "18-deep-learning/07-graph-neural-networks-gnns-specialized/practice/18.7.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.7.1",
+    "role": "section",
+    "parent": "18.7",
+    "path": "18-deep-learning/07-graph-neural-networks-gnns-specialized/01-separate-graph-structure-from-hidden-labels.md",
+    "objective": "Separate graph structure from hidden labels",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/07-graph-neural-networks-gnns-specialized/figures/18.7.1.png",
+      "example_id": "neural-18.7.1",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.7.1",
+      "anchor": "quiz-18-7-1",
+      "solution_path": "18-deep-learning/07-graph-neural-networks-gnns-specialized/solutions/18.7.1.md",
+      "retry_path": "18-deep-learning/07-graph-neural-networks-gnns-specialized/practice/18.7.1.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.8",
+    "role": "topic",
+    "parent": "18",
+    "path": "18-deep-learning/08-transfer-learning-and-fine-tuning/README.md",
+    "objective": "Freeze a feature extractor deliberately",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "core",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/08-transfer-learning-and-fine-tuning/figures/18.8.png",
+      "example_id": "neural-18.8",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.8",
+      "anchor": "quiz-18-8",
+      "solution_path": "18-deep-learning/08-transfer-learning-and-fine-tuning/solutions/18.8.md",
+      "retry_path": "18-deep-learning/08-transfer-learning-and-fine-tuning/practice/18.8.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  },
+  {
+    "id": "18.9",
+    "role": "topic",
+    "parent": "18",
+    "path": "18-deep-learning/09-deep-learning-for-tabular-data-specialized/README.md",
+    "objective": "Represent a category without inventing order",
+    "prerequisites": [
+      "1.2.1",
+      "2.2.1",
+      "14.2"
+    ],
+    "status": "specialization",
+    "estimated_minutes": 25,
+    "pair": {
+      "image": "18-deep-learning/09-deep-learning-for-tabular-data-specialized/figures/18.9.png",
+      "example_id": "neural-18.9",
+      "fixture_id": "neural-cpu-tiny-v1",
+      "run_status": "passed",
+      "figure_review_status": "pending"
+    },
+    "quiz": {
+      "id": "quiz-18.9",
+      "anchor": "quiz-18-9",
+      "solution_path": "18-deep-learning/09-deep-learning-for-tabular-data-specialized/solutions/18.9.md",
+      "retry_path": "18-deep-learning/09-deep-learning-for-tabular-data-specialized/practice/18.9.md",
+      "verification_status": "pending"
+    },
+    "run_evidence": "18-deep-learning/runs.json",
+    "review_evidence": "18-deep-learning/review.md"
+  }
+]

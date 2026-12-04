@@ -1,0 +1,13 @@
+# Versions present on the Windows CPU build machine
+numpy==2.2.3
+scipy==1.15.1
+scikit-learn==1.6.1
+joblib==1.4.2
+threadpoolctl==3.5.0
+Markdown==3.9
+jsonschema==4.23.0
+matplotlib==3.10.0
+Pillow==11.1.0
+PyMuPDF==1.26.7
+pandas==2.2.3
+pytest==8.3.4

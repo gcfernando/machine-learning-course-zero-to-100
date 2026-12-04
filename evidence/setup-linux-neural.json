@@ -1,0 +1,80 @@
+{
+  "checker_version": 2,
+  "course_root": "/opt/course with spaces",
+  "findings": [
+    {
+      "check": "required file",
+      "passed": true,
+      "path": "README.md"
+    },
+    {
+      "check": "required file",
+      "passed": true,
+      "path": "examples/first_run.py"
+    },
+    {
+      "check": "required file",
+      "passed": true,
+      "path": "examples/first_fitted_rule.py"
+    },
+    {
+      "check": "required file",
+      "passed": true,
+      "path": "data/cleaning/train-orders.csv"
+    },
+    {
+      "check": "copied standalone entrypoint",
+      "observed": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5"
+      },
+      "passed": true,
+      "path": "first_run.py"
+    },
+    {
+      "check": "copied standalone entrypoint",
+      "observed": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "3 2\n4 3\n5 2\nChosen threshold: 4\nEvaluation correct: 2 of 3"
+      },
+      "passed": true,
+      "path": "first_fitted_rule.py"
+    },
+    {
+      "check": "wrong-folder failure and corrected entrypoint",
+      "observed_recovery": {
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "A 1 No No\nB 2 No No\nC 3 Yes Yes\nD 4 Yes No\nE 5 Yes Yes\nCorrect: 4 of 5"
+      },
+      "observed_wrong": {
+        "returncode": 2,
+        "stderr": "/opt/course-env/bin/python: can't open file '/tmp/ml-setup-masryrub/examples/first_run.py': [Errno 2] No such file or directory",
+        "stdout": ""
+      },
+      "passed": true
+    },
+    {
+      "check": "UTF-8 CSV/JSON, leading-zero identifiers and literal zero",
+      "passed": true
+    }
+  ],
+  "interpreter": "/opt/course-env/bin/python",
+  "machine": "x86_64",
+  "os": "Linux",
+  "packages": [
+    {
+      "cpu_sum": 5.0,
+      "module": "torch",
+      "passed": true,
+      "version": "2.6.0+cpu"
+    }
+  ],
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "profile": "neural",
+  "python": "3.12.3",
+  "status": "passed",
+  "virtual_environment": true
+}

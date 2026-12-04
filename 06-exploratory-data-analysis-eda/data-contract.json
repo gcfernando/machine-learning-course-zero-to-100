@@ -1,0 +1,31 @@
+{
+  "version": "parcel-eda-training-v1",
+  "observation": "submitted order",
+  "prediction_cutoff": "submission",
+  "features": [
+    "items",
+    "distance_km",
+    "channel"
+  ],
+  "forbidden_features": [
+    "late",
+    "label_available",
+    "customer_id",
+    "order_id",
+    "note"
+  ],
+  "label": "late",
+  "train_n": 12,
+  "development_n": 4,
+  "test_n": 4,
+  "train_boundary": "2026-01-20",
+  "final_boundary": "2026-01-27",
+  "source": "original synthetic examples",
+  "rights": "original course fixture; reuse permitted",
+  "limitations": "Tiny artificial cohort. Channel perfectly separates observed labels. No real-population validity.",
+  "sha256": {
+    "development.csv": "852d83bd9d05a83b2672c31573a0021e853f675405363cd72fccdd927db221e8",
+    "test.csv": "7f85398bb472bae5f0160587b39ce3e251c52f5faf764dc2aef8d578095b5402",
+    "train.csv": "21d2dc7da59294631a49a7c35fce925ee52c8a2c7c0a1bbd9235e167ae5ee4db"
+  }
+}

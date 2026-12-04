@@ -1,0 +1,14 @@
+[
+  {
+    "check": "Box-Cox rejects zero",
+    "status": "passed"
+  },
+  {
+    "check": "centering sparse input rejected",
+    "status": "passed"
+  },
+  {
+    "check": "chi2 rejects negative values",
+    "status": "passed"
+  }
+]

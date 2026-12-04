@@ -1,0 +1,171 @@
+[
+  {
+    "id": "21.1",
+    "path": "21-computer-vision-cv/01-image-fundamentals/examples/21.1.py",
+    "sha256": "d67cae862a283ba96711e88b166cdd9852d0c0d0d431e3b673cf4a540c77cc4e",
+    "command": [
+      "python",
+      "21-computer-vision-cv/01-image-fundamentals/examples/21.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "(2, 2) uint8\n[[0.0, 0.2509799897670746], [0.5019609928131104, 1.0]]\nhorizontal change [64, 127]",
+    "stderr": ""
+  },
+  {
+    "id": "21.2",
+    "path": "21-computer-vision-cv/02-preprocessing/examples/21.2.py",
+    "sha256": "a78f734989396c9bde959910a0eb5ce8122937de2a395b0df4bdd660e46bcef3",
+    "command": [
+      "python",
+      "21-computer-vision-cv/02-preprocessing/examples/21.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[[4, 3, 2, 1], [8, 7, 6, 5]]\n[2, 0, 4, 2]",
+    "stderr": ""
+  },
+  {
+    "id": "21.2.1",
+    "path": "21-computer-vision-cv/02-preprocessing/examples/21.2.1.py",
+    "sha256": "9589325b0ab29df2ecb8b832980088cda02ff1832157c940698fbb92df56f92f",
+    "command": [
+      "python",
+      "21-computer-vision-cv/02-preprocessing/examples/21.2.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "(1, 2, 3) (1, 2)\n[[76, 150]]",
+    "stderr": ""
+  },
+  {
+    "id": "21.3",
+    "path": "21-computer-vision-cv/03-vision-tasks/examples/21.3.py",
+    "sha256": "9c79a4ae9716c277b9db146a11eddb20f65b6fa205e11e7d99ad1caf61d283de",
+    "command": [
+      "python",
+      "21-computer-vision-cv/03-vision-tasks/examples/21.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[[0, 0, 0], [0, 1, 1], [0, 1, 1]]\n[1, 1, 3, 3]",
+    "stderr": ""
+  },
+  {
+    "id": "21.3.1",
+    "path": "21-computer-vision-cv/03-vision-tasks/examples/21.3.1.py",
+    "sha256": "7d907d3f3df70a0d388dd6586300d496505b7471fcd0de81718de38fa777e978",
+    "command": [
+      "python",
+      "21-computer-vision-cv/03-vision-tasks/examples/21.3.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.0 0\n255.0 1",
+    "stderr": ""
+  },
+  {
+    "id": "21.3.2",
+    "path": "21-computer-vision-cv/03-vision-tasks/examples/21.3.2.py",
+    "sha256": "eaac1b61fe61e2286db5874b1ab03a23b63ac7b734037401ab82be4bb6ac8f06",
+    "command": [
+      "python",
+      "21-computer-vision-cv/03-vision-tasks/examples/21.3.2.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.142857",
+    "stderr": ""
+  },
+  {
+    "id": "21.3.3",
+    "path": "21-computer-vision-cv/03-vision-tasks/examples/21.3.3.py",
+    "sha256": "5b6605dd47ac4c8002fab833de31a6730a671d10bd52d9b8b23a7dfa36dc0fea",
+    "command": [
+      "python",
+      "21-computer-vision-cv/03-vision-tasks/examples/21.3.3.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.666667\n0.8",
+    "stderr": ""
+  },
+  {
+    "id": "21.3.4",
+    "path": "21-computer-vision-cv/03-vision-tasks/examples/21.3.4.py",
+    "sha256": "f52dd5267f233a14b6d8189aa5a411f8bfc4cfa3213d0f6beca54ce7012c7e97",
+    "command": [
+      "python",
+      "21-computer-vision-cv/03-vision-tasks/examples/21.3.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "5.0 pixels",
+    "stderr": ""
+  },
+  {
+    "id": "21.3.5",
+    "path": "21-computer-vision-cv/03-vision-tasks/examples/21.3.5.py",
+    "sha256": "93e50bd1d207bccf29cfb9079950289f39f3353d592dbff8d5ca163d9163af76",
+    "command": [
+      "python",
+      "21-computer-vision-cv/03-vision-tasks/examples/21.3.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "0.55 0.1",
+    "stderr": ""
+  },
+  {
+    "id": "21.4",
+    "path": "21-computer-vision-cv/04-video/examples/21.4.py",
+    "sha256": "cdf718ca18e5ecd50d6a93c8b1042255f6109e22ca91447fbcaa1d554aa1d404",
+    "command": [
+      "python",
+      "21-computer-vision-cv/04-video/examples/21.4.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[0, 2, 4, 6]\nevent observed False",
+    "stderr": ""
+  },
+  {
+    "id": "21.4.1",
+    "path": "21-computer-vision-cv/04-video/examples/21.4.1.py",
+    "sha256": "ad717850e9ed9132727f3c764ae7b755f8890b27a1aded353c08ce63273f190c",
+    "command": [
+      "python",
+      "21-computer-vision-cv/04-video/examples/21.4.1.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[3.0, 0.0] [1.0, 0.0] [2.0, 0.0]",
+    "stderr": ""
+  },
+  {
+    "id": "21.5",
+    "path": "21-computer-vision-cv/05-multimodal/examples/21.5.py",
+    "sha256": "39f50d17bcbfe9eca59347ef3be99632d8553b6b79e2ea047e9c053e28651cba",
+    "command": [
+      "python",
+      "21-computer-vision-cv/05-multimodal/examples/21.5.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[1.0, 0.0]\n0",
+    "stderr": ""
+  },
+  {
+    "id": "21.6",
+    "path": "21-computer-vision-cv/06-deployment/examples/21.6.py",
+    "sha256": "095da34c677deb5bd6e8292f60872d532a2876d1ca52f2e82779d72a74198765",
+    "command": [
+      "python",
+      "21-computer-vision-cv/06-deployment/examples/21.6.py"
+    ],
+    "cwd": "course root",
+    "status": "passed",
+    "stdout": "[128] [0.501961]",
+    "stderr": ""
+  }
+]

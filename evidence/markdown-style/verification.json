@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "styled_files_checked": 1176,
+  "exact_original_body_preserved": true,
+  "style_categories": {
+    "practice": 533,
+    "solution": 538,
+    "sources": 31,
+    "workshop": 22,
+    "review": 34,
+    "guide": 16,
+    "navigation": 1,
+    "glossary": 1
+  },
+  "original_headings_and_code": "Preserved exactly by removing only the declared inserted cue. No new heading IDs or code changed.",
+  "links": {
+    "pages": 1766,
+    "local_references": 10358,
+    "markdown_fragments": 2733,
+    "renderer": "Python-Markdown tables, fenced_code, toc and md_in_html",
+    "errors": []
+  },
+  "failures": [],
+  "color_and_readability": "GFM TIP/NOTE/IMPORTANT callouts use renderer/theme colors when supported. Every cue has an explicit text label and instruction; icons and color carry no unique meaning. Plain Markdown fallback remains a readable blockquote.",
+  "accessibility_evidence": "evidence/markdown-style/accessibility.json",
+  "limits": "Source-structure and renderer link checks do not establish human usability, screen-reader support or contrast in every third-party renderer.",
+  "scope": "Design-pass snapshot of pages with inserted reader cues. The lead editor separately redesigned the chapter directory. Final link and structure results are in evidence/markdown-link-audit.json and evidence/accessibility/markdown-inventory.json."
+}

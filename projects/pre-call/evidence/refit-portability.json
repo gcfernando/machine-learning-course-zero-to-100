@@ -1,0 +1,271 @@
+{
+  "status": "passed",
+  "approved_sha256": "eada3a499be91ec06fdf390cb7f5a9d42dd41ff26e3a1b6c3141844eb31d172f",
+  "candidate_sha256": "eada3a499be91ec06fdf390cb7f5a9d42dd41ff26e3a1b6c3141844eb31d172f",
+  "byte_identical": true,
+  "approved_bytes_preserved": true,
+  "parameter_absolute_tolerance": 1e-12,
+  "probability_absolute_tolerance": 1e-12,
+  "parameter_differences": {
+    "intercept": 0.0,
+    "calibration_coefficient": 0.0,
+    "coefficients[0]": 0.0,
+    "coefficients[1]": 0.0,
+    "coefficients[2]": 0.0,
+    "mean": 0.0,
+    "calibration_intercept": 0.0,
+    "scale": 0.0,
+    "median": 0.0
+  },
+  "maximum_parameter_absolute_difference": 0.0,
+  "maximum_probability_absolute_difference": 0.0,
+  "policy_rule": "exact same decisions on predeclared 30-case grid; exact threshold and category order",
+  "grid": [
+    {
+      "prior_contacts": null,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.29489906679966865,
+      "candidate_probability": 0.29489906679966865,
+      "contact": true
+    },
+    {
+      "prior_contacts": null,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.29491658858375774,
+      "candidate_probability": 0.29491658858375774,
+      "contact": true
+    },
+    {
+      "prior_contacts": null,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.2948506288508253,
+      "candidate_probability": 0.2948506288508253,
+      "contact": true
+    },
+    {
+      "prior_contacts": 0,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.3483959382668736,
+      "candidate_probability": 0.3483959382668736,
+      "contact": true
+    },
+    {
+      "prior_contacts": 0,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.34841506798386157,
+      "candidate_probability": 0.34841506798386157,
+      "contact": true
+    },
+    {
+      "prior_contacts": 0,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.3483430543839976,
+      "candidate_probability": 0.3483430543839976,
+      "contact": true
+    },
+    {
+      "prior_contacts": 1,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.3300480776032151,
+      "candidate_probability": 0.3300480776032151,
+      "contact": true
+    },
+    {
+      "prior_contacts": 1,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.3300667101918393,
+      "candidate_probability": 0.3300667101918393,
+      "contact": true
+    },
+    {
+      "prior_contacts": 1,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.3299965683257886,
+      "candidate_probability": 0.3299965683257886,
+      "contact": true
+    },
+    {
+      "prior_contacts": 3,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.29489906679966865,
+      "candidate_probability": 0.29489906679966865,
+      "contact": true
+    },
+    {
+      "prior_contacts": 3,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.29491658858375774,
+      "candidate_probability": 0.29491658858375774,
+      "contact": true
+    },
+    {
+      "prior_contacts": 3,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.2948506288508253,
+      "candidate_probability": 0.2948506288508253,
+      "contact": true
+    },
+    {
+      "prior_contacts": 6,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.24650908832775703,
+      "candidate_probability": 0.24650908832775703,
+      "contact": true
+    },
+    {
+      "prior_contacts": 6,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.24652474020242285,
+      "candidate_probability": 0.24652474020242285,
+      "contact": true
+    },
+    {
+      "prior_contacts": 6,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.2464658202984808,
+      "candidate_probability": 0.2464658202984808,
+      "contact": true
+    },
+    {
+      "prior_contacts": 9,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.2037647760675965,
+      "candidate_probability": 0.2037647760675965,
+      "contact": true
+    },
+    {
+      "prior_contacts": 9,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.20377844792340946,
+      "candidate_probability": 0.20377844792340946,
+      "contact": true
+    },
+    {
+      "prior_contacts": 9,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.20372698211323828,
+      "candidate_probability": 0.20372698211323828,
+      "contact": true
+    },
+    {
+      "prior_contacts": 20,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.09419137587901785,
+      "candidate_probability": 0.09419137587901785,
+      "contact": false
+    },
+    {
+      "prior_contacts": 20,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.09419856554267682,
+      "candidate_probability": 0.09419856554267682,
+      "contact": false
+    },
+    {
+      "prior_contacts": 20,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.09417150173906799,
+      "candidate_probability": 0.09417150173906799,
+      "contact": false
+    },
+    {
+      "prior_contacts": 21,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.08743453200422066,
+      "candidate_probability": 0.08743453200422066,
+      "contact": false
+    },
+    {
+      "prior_contacts": 21,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.08744125570301552,
+      "candidate_probability": 0.08744125570301552,
+      "contact": false
+    },
+    {
+      "prior_contacts": 21,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.08741594595475255,
+      "candidate_probability": 0.08741594595475255,
+      "contact": false
+    },
+    {
+      "prior_contacts": 30,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.04384747222368339,
+      "candidate_probability": 0.04384747222368339,
+      "contact": false
+    },
+    {
+      "prior_contacts": 30,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.043851005149868214,
+      "candidate_probability": 0.043851005149868214,
+      "contact": false
+    },
+    {
+      "prior_contacts": 30,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.04383770643330695,
+      "candidate_probability": 0.04383770643330695,
+      "contact": false
+    },
+    {
+      "prior_contacts": 1000000,
+      "channel": "phone",
+      "probability_difference": 0.0,
+      "approved_probability": 0.0,
+      "candidate_probability": 0.0,
+      "contact": false
+    },
+    {
+      "prior_contacts": 1000000,
+      "channel": "email",
+      "probability_difference": 0.0,
+      "approved_probability": 0.0,
+      "candidate_probability": 0.0,
+      "contact": false
+    },
+    {
+      "prior_contacts": 1000000,
+      "channel": "unknown",
+      "probability_difference": 0.0,
+      "approved_probability": 0.0,
+      "candidate_probability": 0.0,
+      "contact": false
+    }
+  ],
+  "environment": {
+    "python": "3.12.10",
+    "numpy": "2.2.3",
+    "sklearn": "1.6.1",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}
