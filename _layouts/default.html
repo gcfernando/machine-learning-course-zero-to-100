@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign first_heading = content | split: '<h1' %}
+  {% assign page_heading = page.title | default: site.title %}
+  {% if first_heading.size > 1 %}
+    {% assign page_heading = first_heading[1] | split: '</h1>' | first | split: '>' | shift | join: '>' | strip_html | strip %}
+  {% endif %}
+  {% seo title=false %}
+  <title>{{ page_heading | escape_once }}{% unless page.url == '/' %} | {{ site.title | escape }}{% endunless %}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/documentation.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/library-navigation.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/images/mark.svg' | relative_url }}" type="image/svg+xml">
+  <script src="{{ '/assets/js/course-search.js' | relative_url }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-banner">
+    <div class="banner-inner">
+      <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">GF</span><span>{{ site.title }}</span></a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        {% for item in site.data.navigation %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+        <a href="#library-search">Search course</a>
+        <a class="github-link" href="https://github.com/{{ site.repository }}">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="banner-copy">
+        <p class="eyebrow">Learn, reference &amp; build · Machine learning</p>
+        <p class="banner-title">Explore. Learn. Build.</p>
+        <p>{{ site.description }}</p>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="page-shell" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        {% if page.url == '/' %}
+        <li><span aria-current="page">Home</span></li>
+        {% else %}
+        <li><a href="{{ '/' | relative_url }}">Home</a></li>
+        {% assign folder = page.url | split: '/' | slice: 1 | first %}
+        {% assign parts = folder | split: '-' %}
+        {% assign chapter = parts.first | plus: 0 | prepend: '0' | slice: -2, 2 %}
+        {% if parts.size > 1 and chapter == parts.first %}
+        <li><a href="{{ '/docs/course-route.html' | relative_url }}">Course index</a></li>
+        {% assign chapter_url = folder | prepend: '/' | append: '/' %}
+        {% unless chapter_url == page.url %}<li><a href="{{ chapter_url | relative_url }}">Chapter {{ chapter }}</a></li>{% endunless %}
+        {% endif %}
+        <li><span aria-current="page">{{ page_heading | escape_once }}</span></li>
+        {% endif %}
+      </ol>
+    </nav>
+    <details class="library-search" id="library-search" data-manifest="{{ '/course-manifest.json' | relative_url }}">
+      <summary>Search this course</summary>
+      <p>Find a chapter or lesson by subject, learning objective, lesson ID, or filename.</p>
+      <form hidden role="search" aria-label="Search the course">
+        <div class="search-fields">
+          <label>Words or lesson ID<input type="search" name="q" placeholder="Python, linear algebra, or 1.2.1" autocomplete="off"></label>
+          <label>Chapter<select name="chapter"><option value="">All chapters</option></select></label>
+          <button type="reset">Clear search</button>
+        </div>
+      </form>
+      <p class="search-status" role="status" aria-live="polite"></p>
+      <ul class="library-results"></ul>
+      <p><a href="{{ '/docs/course-route.html' | relative_url }}">Browse every lesson</a> · <a href="{{ '/docs/learning-paths.html' | relative_url }}">Choose a learning path</a></p>
+      <noscript><p>Search needs JavaScript. You can browse all lessons in the course index.</p></noscript>
+    </details>
+    <article class="content-card markdown-body">
+      {% unless content contains '<h1' %}<div class="page-heading"><h1>{{ page_heading | escape_once }}</h1></div>{% endunless %}
+      {% comment %}Keep course links to the first heading working when GFM includes extra hyphens in its ID.{% endcomment %}
+      {% assign heading_slug = page_heading | slugify %}
+      {% capture heading_id %}id="{{ heading_slug }}"{% endcapture %}
+      <div class="document-content"{% unless heading_slug == empty or content contains heading_id %} {{ heading_id }}{% endunless %}>
+        {{ content
+          | replace: '<p>[!TIP]', '<p><strong class="course-callout-label">Tip</strong>'
+          | replace: '<p>[!NOTE]', '<p><strong class="course-callout-label">Note</strong>'
+          | replace: '<p>[!IMPORTANT]', '<p><strong class="course-callout-label">Important</strong>'
+          | replace: '<p>[!WARNING]', '<p><strong class="course-callout-label">Warning</strong>'
+          | replace: '<p>[!CAUTION]', '<p><strong class="course-callout-label">Caution</strong>'
+        }}
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div><strong>{{ site.author }}</strong><p>Practical software. Clear examples. Shared knowledge.</p></div>
+    <nav aria-label="Footer navigation">
+      <a href="{{ '/documentation.html' | relative_url }}">Documentation</a>
+      <a href="{{ site.projects_hub }}">Projects</a>
+      <a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a>
+      <a href="https://github.com/{{ site.repository }}">Source on GitHub</a>
+    </nav>
+  </footer>
+</body>
+</html>
