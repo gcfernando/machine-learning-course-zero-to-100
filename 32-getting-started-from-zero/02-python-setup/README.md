@@ -1,5 +1,25 @@
 <!-- node-id: 32.2; role: topic -->
 # Check that your interpreter runs
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [32 Getting Started From Zero](../README.md#getting-started-from-zero) → 32.2 Python and Editor Setup
+
+**Numbered learning map**
+
+| Unit | Level | What you will learn |
+|---|---|---|
+| 32.2.1 | Section | [Verify the interpreter and run a script](01-verify-and-run.md#verify-the-interpreter-and-run-a-script) |
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Check that your interpreter runs](#lesson-32-2-part-1) · [2. Check that your interpreter runs](#lesson-32-2-part-2) · [3. What simple test would show that an interpreter is running the intended project?](#lesson-32-2-part-3) · [Practice and answers](#lesson-32-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 32.2 top -->
 
 > [!NOTE]
@@ -15,13 +35,68 @@
 
 <!-- learning-navigation: end 32.2 top -->
 
-[Course home](../../README.md) · [Chapter](../README.md)
+</details>
 
-What evidence shows that Python executed a saved file? Start after finding examples/hello.py. You will run a tiny greeting before adding any packages. This gives you a quick setup check for later projects.
+<a id="lesson-32-2-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 32.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-32-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What evidence shows that Python executed a saved file?
+
+First run a tiny saved program, then list the call-table experiments using the same interpreter.
+
+<a id="lesson-32-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+Start after finding examples/hello.py. You will run a tiny greeting before adding any packages. This gives you a quick setup check for later projects.
+
+**In the shared project.** A file stores information under a name. A folder groups files. A Python interpreter reads and executes a Python program. A terminal is where you type a command to start it.
+
+<a id="lesson-32-2-step-3"></a>
+
+## 3. When and where to use it
+
+Check the interpreter when starting on a new computer or switching environments.
+
+<a id="lesson-32-2-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 32.2 / Steps 4–5 · Check that your interpreter runs</strong></p>
+
+<a id="lesson-32-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| malformed-2 | -3 | phone | 1 |
+
+A negative count in the file breaches a physical constraint. A valid row can still produce an invalid request if a required field is dropped.
+
+**Miniature example.**
 
 ![Run python examples/topic-32.2.py from the course folder to display Python ran this file.](../../assets/figures/32-getting-started-from-zero/figures/32-2.png)
 
 The command points to the same saved hello.py file that appears inside examples. Read the file path first.
+
+<a id="lesson-32-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 32.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · final line | <code>Python ran this file</code> |
+
+**Run the miniature calculation.**
 
 ```python
 print("Python ran this file")
@@ -34,6 +109,66 @@ Expected output
 ```text
 Python ran this file
 ```
+
+<details markdown="1"><summary>Shared project comparison · schema</summary>
+
+**Hand check on the call records.** Use the integer 1 and the string email with schema pre-call-v1. As constructed probes, replace 1 with −3 or add a fourth field. Both are rejected before scoring.
+
+From the course folder run `python projects/pre-call/course_cases.py schema`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (schema)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `rejected` = `2`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    checks = run(["schema"])["schema"]
+    print(checks["valid"])
+    print(checks["rejected"], checks["reasons"])
+
+</details>
+
+<a id="lesson-32-2-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 32.2 / Steps 6–7 · What simple test would show that an interpreter is running the intended project?</strong></p>
+
+<a id="lesson-32-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+First run a tiny saved program, then list the call-table experiments using the same interpreter.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-32-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+First run a tiny saved program, then list the call-table experiments using the same interpreter.
+
+First submit the valid request. A negative count is stopped by the form; sending it directly to the API produces a validation error before scoring.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-32-2"></a>
 
@@ -52,6 +187,21 @@ Change one input and check the saved file before rerunning.
 You are ready when your output agrees and you can explain it. Otherwise revisit the example and attempt the fresh retry before opening its answer.
 
 [Begin the section](01-verify-and-run.md)
+
+<a id="lesson-32-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** First run a tiny saved program, then list the call-table experiments using the same interpreter.
+
+**Check your understanding.** What simple test would show that an interpreter is running the intended project?
+
+**Try it.** Why check the Python executable before investigating an import error in a lesson?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-32-2)
+
+**Continue.** [32.2.1 · Verify the interpreter and run a script](01-verify-and-run.md#verify-the-interpreter-and-run-a-script). A correct interpreter needs the project's installed libraries. Verify its version and path before diagnosing a model-loading problem.
+
 <!-- learning-navigation: start 32.2 bottom -->
 
 > [!TIP]

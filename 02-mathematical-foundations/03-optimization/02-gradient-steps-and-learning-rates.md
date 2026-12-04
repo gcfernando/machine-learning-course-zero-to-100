@@ -1,5 +1,21 @@
 <!-- node-id: 2.3.2; role: section -->
 # Gradient steps and learning rates
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.3 Optimization Foundations](README.md#optimization-choose-a-setting-by-a-declared-objective) → 2.3.2 Gradient-Based Methods
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.3 · Optimization: choose a setting by a declared objective](README.md#optimization-choose-a-setting-by-a-declared-objective) → 2.3.2 · Gradient-Based Methods. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Gradient steps and learning rates](#lesson-2-3-2-part-1) · [2. Work through the example](#lesson-2-3-2-part-2) · [3. Follow the prediction to the client](#lesson-2-3-2-part-3) · [Practice and answers](#lesson-2-3-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.3.2 top -->
 
 > [!NOTE]
@@ -14,6 +30,64 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-3-2)
 
 <!-- learning-navigation: end 2.3.2 top -->
+
+</details>
+
+<a id="lesson-2-3-2-part-1"></a>
+
+<p class="lesson-band"><strong>Section 2.3.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-3-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+You have a downhill direction but still need to choose the length of your step. A huge step can cross the bottom of the bowl; a tiny one can make little progress.
+
+<a id="lesson-2-3-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+Gradient descent subtracts a positive multiple of the slope from the current setting. That multiple is the learning rate. With q measured as a probability, the update must still produce a valid probability for this exercise.
+
+<a id="lesson-2-3-2-step-3"></a>
+
+## 3. When and where to use it
+
+Use repeated updates when a direct solution is impractical. Here the direct mean gives the answer and lets us check the update. A large learning rate or an unconstrained update can leave the permissible interval.
+
+<a id="lesson-2-3-2-part-2"></a>
+
+<p class="lesson-band"><strong>Section 2.3.2 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-3-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+At q=0.25 the four-call loss is 0.3125 and the slope is −0.5. The negative sign means increasing q slightly should reduce the loss. Adding the slope instead would move in the wrong direction. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+![Mean squared error is 0.3125 at a guess of 0.25, falls to 0.265625 at 0.375 and reaches 0.25 at 0.5.](../../assets/figures/pre-call/four-call-loss.png)
+
+The curve evaluates constant guesses on these four observed outcomes. The square marks the starting guess, the triangle shows one downhill update, and the circle marks the minimum. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-2-3-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Choose a learning rate of 0.25. Calculate q_new = 0.25 − 0.25 × (−0.5) = 0.375. Substituting it into the loss gives 0.265625. This improvement is measured on the four teaching calls only.
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    q_new = q - 0.25 * slope(q, y)
+    print("2.3.2 after one step:", q_new, squared_loss(q_new, y))
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -53,6 +127,43 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+**Follow the worked program for 2.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>w</code> | <code>0</code> |
+| Line 2 · <code>rate</code> | <code>0.25</code> |
+| Line 6 · <code>newton</code> | <code>3</code> |
+| Terminal · final line | <code>Newton 3.0</code> |
+
+<a id="lesson-2-3-2-part-3"></a>
+
+<p class="lesson-band"><strong>Section 2.3.2 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-3-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+This hand update explains how a numerical training method can reduce a loss. The actual logistic regression uses the declared L-BFGS solver and its own objective. No learning rate from this exercise is installed in the serving artifact. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-3-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Two identical browser requests do not cause two training steps. The saved model must give the same unrounded response for both even when their arrival order changes. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-3-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Gradient descent subtracts a positive multiple of the slope from the current setting.
+
+**Check your understanding.** Why does subtracting the slope here increase q?
+
+**Try it.** Starting from 0.375, apply the same learning rate once more and check that you move toward 0.5.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-3-2)
+
 <a id="quiz-2-3-2"></a>
 
 ## Practical quiz
@@ -71,6 +182,9 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+Continue to [2.3.3 · Constraints and multipliers](03-constraints-and-multipliers.md#constraints-and-multipliers).
+
 <!-- learning-navigation: start 2.3.2 bottom -->
 
 > [!TIP]

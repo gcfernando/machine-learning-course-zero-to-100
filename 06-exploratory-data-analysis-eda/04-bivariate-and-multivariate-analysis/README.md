@@ -1,5 +1,21 @@
 <!-- node-id: 6.4; role: topic -->
 # Describe association without claiming its cause
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → 6.4 Bivariate and Multivariate Analysis
+
+**Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Describe association without claiming its cause](#lesson-6-4-part-1) · [2. Describe association without claiming its cause](#lesson-6-4-part-2) · [3. Does the higher observed email rate prove that sending email improves subscriptions?](#lesson-6-4-part-3) · [Practice and answers](#lesson-6-4-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 6.4 top -->
 
 > [!NOTE]
@@ -15,13 +31,74 @@
 
 <!-- learning-navigation: end 6.4 top -->
 
-Do more parcels cause later arrival? A scatter plot shows observed co-occurrence. It cannot isolate traffic, distance or dispatch decisions.
+</details>
+
+<a id="lesson-6-4-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 6.4 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-6-4-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Do more parcels cause later arrival?
+
+Compare conditional rates before investigating explanations, then examine how the records were generated. In the worked program, start with <code>chi2</code> at <code>6</code>. Follow that value to the result in step 5.
+
+<a id="lesson-6-4-step-2"></a>
+
+## 2. What it is and why it matters
+
+A scatter plot shows observed co-occurrence. It cannot isolate traffic, distance or dispatch decisions.
 
 Place items on the horizontal axis and route length on the vertical axis. Each mark is one training order with both measurements. The blank distance excludes one row from this plot, so the plotted denominator is eleven. Pearson correlation measures linear association; Spearman compares ranks and can reveal a monotonic pattern. A point-biserial correlation compares a numerical variable and a binary indicator and equals Pearson on the zero/one coding.
+
+**In the shared project.** Exploring data means inspecting examples, counts, distributions and relationships before drawing conclusions. A distribution tells you which values occur and how often.
+
+<a id="lesson-6-4-step-3"></a>
+
+## 3. When and where to use it
+
+Use association to generate hypotheses. Strong evidence about a cause requires an appropriate design and comparison.
+
+<a id="lesson-6-4-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 6.4 / Steps 4–5 · Describe association without claiming its cause</strong></p>
+
+<a id="lesson-6-4-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+Filtering to email leaves two events here, with different outcomes. Filtering to subscriptions leaves one phone and one email event.
+
+**Miniature example.**
 
 ![Describe association without claiming its cause. Cramer's V measures association between categories, using a contingency table; sparse tables make inferred significance unstable.](../../assets/figures/06-exploratory-data-analysis-eda/04-bivariate-and-multivariate-analysis/figures/6.4.png)
 
 Cramer's V measures association between categories, using a contingency table; sparse tables make inferred significance unstable. Cross-tabulate channel and late to count every combination. Stacked bars can show totals or proportions, so label the denominator. Pair plots repeat scatter plots across numerical pairs. Grouped boxes or violins compare numerical distributions by category; violin widths are estimated densities. Multicollinearity means predictors have redundant linear information. For a predictor's variance inflation factor, fit it from the other predictors and calculate 1/(1-R-squared). Exact redundancy makes the denominator zero. Inspect a duplicated items-times-two feature as an example and remove the duplicate by design. Correlations and VIF describe this training data and depend on chosen predictors.
+
+<a id="lesson-6-4-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 6.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 17 · <code>chi2</code> | <code>6</code> |
+| Line 18 · <code>v</code> | <code>0.707107</code> |
+| Terminal · final line | <code>Cramer V 0.707</code> |
+
+**Run the miniature calculation.**
 
 ## Run the matching profile
 
@@ -71,6 +148,72 @@ Cramer V 0.707
 
 The loader reads only data/train.csv. Square brackets select named fields, a dot selects a library method, and parentheses supply its inputs. Read each displayed count with its stated denominator. If the file cannot be found, return to the folder containing the course README and rerun the documented command. A missing import means the selected interpreter needs the [chapter requirements](../requirements.txt). Install them using `python -m pip install -r 06-exploratory-data-analysis-eda/requirements.txt`.
 
+<details markdown="1"><summary>Shared project comparison · conditional</summary>
+
+**Hand check on the call records.** In the entire training group, 15 of 48 emails led to a subscription. The fraction is 15/48 = 0.3125. Among all 28 subscriptions, the fraction from email is 15/28 ≈ 0.536.
+
+From the course folder run `python projects/pre-call/course_cases.py conditional`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (conditional)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `positive_given_email` = `0.3125`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    email = [r for r in train if r["channel"] == "email"]
+    positive = [r for r in train if r["subscribed_within_7d"] == 1]
+    both = sum(r["subscribed_within_7d"] for r in email)
+    print(both / len(email), both / len(positive))
+
+</details>
+
+<a id="lesson-6-4-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 6.4 / Steps 6–7 · Does the higher observed email rate prove that sending email improves subscriptions?</strong></p>
+
+<a id="lesson-6-4-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The artificial generator assigns channel and outcome by index-based rules. The two rates describe associations only.
+
+On the final 96 opportunities the fitted probabilities scored 0.215159 versus 0.210938 for the constant baseline. Both policies marked all 96 calls for contact. A measured difference in probability error can coexist with identical actions.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-6-4-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Compare conditional rates before investigating explanations, then examine how the records were generated.
+
+Selecting email changes a model input. The answer is the estimate for this count and channel, not the fraction of subscribers who happened to use email.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-6-4"></a>
 
 ## Practical quiz
@@ -88,6 +231,21 @@ Start with a small table on paper. Keep every input row visible and write the un
 You are ready when your output matches your hand calculation and your explanation respects the split and observation unit. If you got stuck, revisit the figure and try the fresh retry.
 
 [Chapter and split contract](../README.md) · [Course home](../../README.md) · [Sources](../sources.md)
+
+<a id="lesson-6-4-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Compare conditional rates before investigating explanations, then examine how the records were generated.
+
+**Check your understanding.** Does the higher observed email rate prove that sending email improves subscriptions?
+
+**Try it.** Phone and email have different observed subscription rates. Give one reason that difference could arise without a channel effect.
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-4)
+
+**Continue.** [6.5 · Respect order, space and representation](../05-specialized-eda/README.md#respect-order-space-and-representation). Preserve time and grouping when exploring a sequence. Sorting a copy of the table can reveal gaps.
+
 <!-- learning-navigation: start 6.4 bottom -->
 
 > [!TIP]

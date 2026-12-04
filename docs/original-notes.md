@@ -1,5 +1,9 @@
 # Original notes and dataset coverage
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
 <!-- page-design: reference -->
 
 > [!NOTE]

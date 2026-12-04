@@ -1,5 +1,21 @@
 <!-- node-id: 0.6; role: topic -->
 # Build a skill with a small example
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.6 How to Teach Someone Who Has Never Studied Math
+
+**Learning map** · [0 · Orientation](../README.md) → 0.6 · How to Teach Someone Who Has Never Studied Math. [All planned units and step coverage](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Build a skill with a small example](#lesson-0-6-part-1) · [2. Work through the example](#lesson-0-6-part-2) · [3. Follow the prediction to the client](#lesson-0-6-part-3) · [Practice and answers](#lesson-0-6-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 0.6 top -->
 
 > [!NOTE]
@@ -15,29 +31,66 @@
 
 <!-- learning-navigation: end 0.6 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-How can you check that you understand an addition before learning a formula? You need ordinary reading skills for this orientation. Allow about 10 minutes for reading and 10 for practice. These are study estimates. The small script completes in under a second after Python starts on the build machine.
+<a id="lesson-0-6-part-1"></a>
 
-Place two coins in one row and three in another. Point to one coin at a time and count aloud. Start with two, then count on three more times. Three, four, five. There are five coins in all. We write `2 + 3 = 5`, read “two plus three equals five.” The symbol plus means add. The equals sign in this written statement says the totals agree.
+<p class="lesson-band"><strong>Topic 0.6 / Steps 1–3 · Understand the idea</strong></p>
 
-First try an action with familiar objects. Then draw the objects, describe the result and run the matching calculation. After that, use the new term or formula when it helps communicate the idea. Later math lessons provide worked bridges before derivations. If a symbol interrupts your understanding, locate its first-use explanation in the [glossary](../../docs/glossary.md) or go back to the [counting bridge](../../33-math-bridge/01-arithmetic/README.md).
+<a id="lesson-0-6-step-1"></a>
 
-A workable study session has a question, a prediction, a check and a fresh attempt. Explain why the method fits the new input, interpret the output with its unit and test a likely mistake. Record the skill you needed help with and revisit it tomorrow and after a week. Those intervals are a practical course schedule. Adapt them to what your retrieval attempt shows. Explaining and solving from memory, spread across sessions, gives evidence beyond rereading the answer.
+## 1. Introduction: build intuition
+
+Put two slips of paper on the table, one for each email. Draw a tick on the slip whose outcome is 1. You have already done most of the work of calculating a percentage. By the end you can explain the result before touching a calculator.
+
+<a id="lesson-0-6-step-2"></a>
+
+## 2. What it is and why it matters
+
+A **fraction** compares a part with a whole. Here the whole is two call opportunities and the part is the one followed by a subscription. One out of two is one half. A **percent** expresses the same share per hundred: half of 100 is 50. We write `100 × 1 / 2 = 50%`, where × means multiply and / means divide.
+
+<a id="lesson-0-6-step-3"></a>
+
+## 3. When and where to use it
+
+Use this calculation to describe a set of known outcomes. Name the set before quoting the percentage. Counting customers answers a different question because the same customer appears twice. If there are zero calls, there is no denominator and the percentage is undefined. If a call’s outcome is still pending, wait for the stated observation window.
+
+<a id="lesson-0-6-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 0.6 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-0-6-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| CSV line | Call ID | Customer ID | Subscribed within 7 days (1 = yes, 0 = no) |
+|---|---|---|---|
+| 4 | call-0-01-0 | customer-0-01 | 0 |
+| 5 | call-0-01-1 | customer-0-01 | 1 |
+
+Read 0 as an observed no and 1 as an observed yes. Both are known outcomes for historical calls. An empty cell in `prior_contacts` elsewhere in the table has a different meaning. Adding only rows with a yes and forgetting the no gives a misleading denominator. These are actual rows from the fictional call table. [Source CSV](../../projects/pre-call/data/raw.csv)
+
+![Both email opportunities had one prior contact. One led to a subscription and one did not.](../../assets/figures/pre-call/two-calls.png)
+
+Both email opportunities had one prior contact. One led to a subscription and one did not. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-0-6-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Lay out the slips again. Count both slips to get the denominator, then add their outcome values, 0 + 1 = 1. Divide 1 by 2, then multiply by 100. In the complete Python example, `sum` adds the outcomes and `len` counts the calls. It selects the same two identified records as the table.
+
+**Miniature practice.** Two piles of coins give a small counting exercise before you count call outcomes.
 
 ![Count two coins in the first row and three in the second. Counting every coin once gives five.](../../assets/figures/00-start-here-and-choose-a-learning-path/06-learn-from-zero/figures/example.png)
 
 Count two coins in the first row and three in the second. Counting every coin once gives five.
 
-## Run the matching example
-
-Read the example now or return after [Python setup](../../32-getting-started-from-zero/02-python-setup/01-verify-and-run.md). Python is a program that follows the instructions saved in a file. This example needs Python 3 and its standard library. The course was checked with Python 3.12.10 on Windows. The supplied [worked.py](examples/worked.py) contains the following lines. If you type them yourself, save that file as plain text with the `.py` ending.
-
 ```python
 print(2 + 3)
 ```
 
-Open a terminal in the course folder containing the main README.md. Enter this command there, then press Enter.
+Run the miniature from the course folder.
 
 ```text
 python 00-start-here-and-choose-a-learning-path/06-learn-from-zero/examples/worked.py
@@ -49,7 +102,31 @@ Expected output
 5
 ```
 
-Python displays 5. Each number counts coins, and plus combines the counts. Parentheses surround the calculation that print displays. Change one input and predict the result using coins before running again. If Python reports that the file cannot be found, check the current folder and the spelling of its path. If it reports SyntaxError, compare the quotation marks and round brackets with the supplied file. The shell's command prompt is supplied by the terminal. Type only the command above.
+[Complete miniature program](examples/worked.py)
+
+**At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(100 * sum(r["subscribed_within_7d"] for r in pair) / len(pair))`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
+
+**Follow the worked program for 0.6.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · final line | <code>5</code> |
+
+<a id="lesson-0-6-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 0.6 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-0-6-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The simple comparison model, called a **baseline**, uses this counting method on the training group: 28 positives among 96 calls gives about 29.2%. It sends that same probability for every future call. The fitted model uses both inputs and its separate calibration group. The two-row 50% is an observed fraction for a tiny slice, so there is no basis for installing it as a new model parameter. [Complete training, split, evaluation and frozen export](../../projects/pre-call/evaluate.py) · [Worked model comparison](../../projects/pre-call/lesson.md#training-and-evaluation)
+
+<a id="lesson-0-6-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The browser performs one arithmetic operation you can now check. For 1 and email the server sends `probability_subscribed` about 0.33007. Multiplying by 100 gives about 33.007 and rounding gives 33.0%. The displayed 33.0% and your historical two-call 50% answer different questions. Repeatedly clicking Estimate cannot produce a new observed subscription. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-6"></a>
 
@@ -64,11 +141,26 @@ Start with three and count four more steps.
 
 </details>
 
-[Worked answer](solutions/answer.md) · [Fresh retry](practice/retry.md)
+[Worked answer](solutions/answer.md#miniature-practice-solution) · [Fresh retry](practice/retry.md)
 
 **Readiness check.** You are ready when your result agrees with the evidence in the answer and you can explain it using the declared inputs. If you need help, revisit this worked example, close the answer, and complete the linked fresh retry. Keep normal navigation available while you practice.
 
 [Sources](../sources.md)
+
+<a id="lesson-0-6-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Choose a whole, count the part, then scale the fraction to a percentage. Keep the denominator with your result.
+
+**Check your understanding.** What exactly does 50% describe in this exercise?
+
+**Try it.** For the first four valid calls in the CSV, draw one mark per call, circle each positive outcome and compute the observed percentage.
+
+[Check your answers](solutions/answer.md)
+
+Next, use a small hand calculation to review a claim about a browser result.
+
 <!-- learning-navigation: start 0.6 bottom -->
 
 > [!TIP]

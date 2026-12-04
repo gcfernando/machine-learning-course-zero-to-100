@@ -1,5 +1,9 @@
 # 📚 All 41 chapters
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Course / Learning map</strong></p>
+
 > [!TIP]
 > **[▶ Start the main route at Chapter 00](../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path)**
 >
@@ -122,3 +126,10 @@ The chapters below follow the main route from 00 to 40. Open a chapter overview,
 The 41 chapters cover all 577 numbered headings. Browse the [full curriculum](reference/curriculum.md) or the [detailed subject index](subject-inventory.md). Reviewers can see the [five-chapter audit](worked-chapter-audit.md), [checkpoint 05 content review](checkpoint-05-review.md) and [earlier release evidence](continuation-review.md).
 
 [🏠 Course home](../README.md) · [🧭 Beginner route](beginner-route.md)
+
+
+## Connection to the shared call project
+
+Follow a topic's dotted number from its chapter overview down to the smallest mapped unit. The same four customer cohorts retain their fitting, calibration, policy-selection and final-test roles.
+
+From the course folder, run `python projects/pre-call/course_cases.py split`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

@@ -1,5 +1,23 @@
 <!-- node-id: 1.3.5; role: section -->
 # Check a CSV and JSON round trip
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.3 Supporting Tools](README.md#move-a-record-between-representations) → 1.3.5 Read, Exchange and Serialize Data
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.3.5 · Read, Exchange and Serialize Data.
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Check a CSV and JSON round trip](#lesson-1-3-5-part-1) · [2. Work through the example](#lesson-1-3-5-part-2) · [3. Follow the prediction to the client](#lesson-1-3-5-part-3) · [Practice and answers](#lesson-1-3-5-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.3.5 top -->
 
 > [!NOTE]
@@ -14,6 +32,61 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-3-5)
 
 <!-- learning-navigation: end 1.3.5 top -->
+
+</details>
+
+<a id="lesson-1-3-5-part-1"></a>
+
+<p class="lesson-band"><strong>Section 1.3.5 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-3-5-step-1"></a>
+
+## 1. Introduction: build intuition
+
+A CSV import can look correct while quietly turning a missing count into a word. You’ll send a row through both formats and check that it still means the same thing when scored.
+
+<a id="lesson-1-3-5-step-2"></a>
+
+## 2. What it is and why it matters
+
+A data contract names the accepted fields, types and units. A round-trip test encodes a known record, decodes it and compares what the consumer can do with the result. For prediction, structural equality and prediction equality answer complementary questions.
+
+<a id="lesson-1-3-5-step-3"></a>
+
+## 3. When and where to use it
+
+Use this check when one program writes data for another. Preserve identifiers in the source and audit trail. Include only permitted inputs in the prediction contract. Converting every string that looks numeric can corrupt identifiers and field semantics.
+
+<a id="lesson-1-3-5-part-2"></a>
+
+<p class="lesson-band"><strong>Section 1.3.5 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-3-5-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The first row has the text ID call-0-00-0, a blank count, channel phone and a later target of 1. Sending the entire raw row would add future information and extra fields to the request. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-3-5-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Read the CSV by header, map the blank to None, and create the named request. Encode it as JSON and decode it again. The final project check sends that decoded value to the frozen predictor, which returns about 0.294899. A test probe replacing null with the string “null” should fail.
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.3.5**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    with (ROOT / "data/raw.csv").open(newline="", encoding="utf-8") as source:
+        first_message = json.loads(json.dumps(inputs(next(csv.DictReader(source)))))
+    print("1.3.5 score after CSV-to-JSON exchange:", predict(model, first_message)["probability_subscribed"])
+
+### Miniature worked example and further practice
 
 [Home](../../README.md) · [Chapter](../README.md) · [Topic](README.md)
 
@@ -82,6 +155,41 @@ Run `python -c "import sys; print(sys.executable)"` from the same terminal when 
 
 The existing mock in this lesson accepts a JSON array with id and parcels fields. In a real receiver first check that the root is a list and each row is a dictionary, then apply those field checks and reject repeated IDs. Keep leading zeros in identifiers by preserving their text type. Parameterize SQL values as shown in the data-access lesson so values enter as data.
 
+**Follow the worked program for 1.3.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 21 · <code>original</code> | <code>[{&#x27;id&#x27;: &#x27;001&#x27;, &#x27;parcels&#x27;: 2}, {&#x27;id&#x27;: &#x27;002&#x27;, &#x27;parcels&#x27;: 5}]</code> |
+| Terminal · final line | <code>7</code> |
+
+<a id="lesson-1-3-5-part-3"></a>
+
+<p class="lesson-band"><strong>Section 1.3.5 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-3-5-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Feature extraction and serialization end before model scoring. The runtime validates the contract, restores the training replacement and keeps the fitted feature order. It loads the saved policy rather than making a new threshold choice from a request. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-3-5-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Trace the first row through the shared sequence diagram. The browser sends `prior_contacts:null`, the backend applies 3, and the response supplies the probability and model version for the display. The client handles an invalid response or connection failure without displaying an old estimate. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-3-5-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Read the CSV by header, map the blank to None, and create the named request.
+
+**Check your understanding.** Why check the score after the structural round trip?
+
+**Try it.** Construct a valid request from the third row and one invalid variant with a leaked target field. Predict the two outcomes of validation.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-3-5)
+
 <a id="quiz-1-3-5"></a>
 
 ## Practical quiz
@@ -105,6 +213,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [use mathematical tools to explain operations on these ordered features](../../02-mathematical-foundations/README.md#mathematical-foundations).
+
 <!-- learning-navigation: start 1.3.5 bottom -->
 
 > [!TIP]

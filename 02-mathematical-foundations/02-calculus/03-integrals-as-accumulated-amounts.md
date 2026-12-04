@@ -1,5 +1,21 @@
 <!-- node-id: 2.2.3; role: section -->
 # Integrals as accumulated amounts
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.2 Calculus](README.md#calculus-measure-how-a-small-change-matters) → 2.2.3 Integral Calculus
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.2 · Calculus: measure how a small change matters](README.md#calculus-measure-how-a-small-change-matters) → 2.2.3 · Integral Calculus. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Integrals as accumulated amounts](#lesson-2-2-3-part-1) · [2. Work through the example](#lesson-2-2-3-part-2) · [3. Follow the prediction to the client](#lesson-2-2-3-part-3) · [Practice and answers](#lesson-2-2-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.2.3 top -->
 
 > [!NOTE]
@@ -14,6 +30,65 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-2-3)
 
 <!-- learning-navigation: end 2.2.3 top -->
+
+</details>
+
+<a id="lesson-2-2-3-part-1"></a>
+
+<p class="lesson-band"><strong>Section 2.2.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-2-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Imagine watching a slope flatten as you roll from q = 0.25 to q = 0.5. How much error disappears over that whole interval? You’ll recover the total change from the slopes.
+
+<a id="lesson-2-2-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+A definite integral accumulates local change over an interval. Here integrating the loss derivative from the starting q to the ending q gives ending loss minus starting loss. A linear slope graph makes the signed area a triangle.
+
+<a id="lesson-2-2-3-step-3"></a>
+
+## 3. When and where to use it
+
+Use integration for total change from a rate that varies. Multiplying the starting slope by the entire interval assumes the slope stays fixed. That would overstate the improvement in this example.
+
+<a id="lesson-2-2-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 2.2.3 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-2-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+At q = 0.25 the four-call loss slope is −0.5. By q = 0.5 it is zero. Both endpoints describe the same four synthetic observations, so the loss function stays fixed as you move along it. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+![Mean squared error is 0.3125 at a guess of 0.25, falls to 0.265625 at 0.375 and reaches 0.25 at 0.5.](../../assets/figures/pre-call/four-call-loss.png)
+
+The curve evaluates constant guesses on these four observed outcomes. The square marks the starting guess, the triangle shows one downhill update, and the circle marks the minimum. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-2-2-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+The interval width is 0.25. The average of the endpoint slopes is (−0.5 + 0)/2 = −0.25 because the slope changes linearly. Multiply width by average slope to get −0.0625. Check directly: 0.25 − 0.3125 = −0.0625.
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    area = (0.5 - q) * (slope(q, y) + slope(0.5, y)) / 2
+    assert np.isclose(area, squared_loss(0.5, y) - squared_loss(q, y))
+    print("2.2.3 accumulated loss change:", area)
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -48,6 +123,43 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+**Follow the worked program for 2.2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>probability</code> | <code>0.5</code> |
+| Line 2 · <code>error</code> | <code>5.55112e-15</code> |
+| Line 3 · <code>expectation</code> | <code>1</code> |
+| Terminal · final line | <code>0.5 1.0</code> |
+
+<a id="lesson-2-2-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 2.2.3 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-2-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The integral summarizes a change in an illustrative training objective. It is not a new held-out score or a claim that the deployed classifier improved by that amount. The code checks the integral against directly evaluated losses. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-2-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+There is no integration step in a prediction request. A valid 1/email response still displays 33.0%. The bridge is explanatory: the same data and same function must be used at both ends of a comparison. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-2-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A definite integral accumulates local change over an interval.
+
+**Check your understanding.** Why is the area negative even though the loss is never negative?
+
+**Try it.** Compute the signed change if you move back from 0.5 to 0.25.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-2-3)
+
 <a id="quiz-2-2-3"></a>
 
 ## Practical quiz
@@ -66,6 +178,9 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+Continue to [2.2.4 · Matrix calculus and automatic differentiation](04-matrix-calculus-and-automatic-differentiation.md#matrix-calculus-and-automatic-differentiation).
+
 <!-- learning-navigation: start 2.2.3 bottom -->
 
 > [!TIP]

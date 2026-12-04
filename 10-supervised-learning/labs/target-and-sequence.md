@@ -1,4 +1,10 @@
-﻿# Predict a mean, an upper quantile or a sequence of labels
+# Predict a mean, an upper quantile or a sequence of labels
+
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** Would a conditional mean, a high quantile or a sequence of labels answer the user’s question? Use [the data in lesson 10.2.5](../02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md#lesson-10-2-5-step-4) and [its worked reasoning](../02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md#lesson-10-2-5-step-5) to make a prediction. After the lab, [trace the application response](../02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md#lesson-10-2-5-step-7) and [try the lesson exercise](../02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md#lesson-10-2-5-practice).
 
 <!-- reader-cue: guide -->
 
@@ -50,3 +56,10 @@ The decoder retains the best path ending in each state. For every candidate stat
 
 > [!TIP]
 > Check your explanation with one more change. If every time is multiplied by 1.5, the upper forecasts become 9 and 18, and pinball loss scales from 1.1 to 1.65. The sequence decoder's scores remain in their own units.
+
+
+## Connection to the shared call project
+
+Check the output type before fitting. The shared CSV contains one binary outcome per call. It supplies neither an ordered label sequence nor a positive purchase amount.
+
+From the course folder, run `python projects/pre-call/course_cases.py labels`. [Experiment code](../../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../../projects/pre-call/lesson.md)

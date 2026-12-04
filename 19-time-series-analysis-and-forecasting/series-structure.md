@@ -1,4 +1,10 @@
-﻿# Separate trend, seasonal pattern and lag dependence
+# Separate trend, seasonal pattern and lag dependence
+
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** What remains predictable once you account for the alternating shifts? Use [the data in lesson 19](README.md#lesson-19-step-4) and [its worked reasoning](README.md#lesson-19-step-5) to make a prediction. After the lab, [trace the application response](README.md#lesson-19-step-7) and [try the lesson exercise](README.md#lesson-19-practice).
 
 <!-- reader-cue: workshop -->
 
@@ -39,3 +45,10 @@ For additive Holt–Winters take a previous level of 10, trend of 1, and an old 
 **Fresh retry.** With the same prior state, substitute an observation of 11. The new state is level **10**, trend **0.5**, seasonal effect **1.5**. The prior forecast remains 13 in both trials because it was issued before observing the outcome. The executable asserts both states.
 
 [Statistical forecasting methods](02-statistical-forecasting-methods/README.md) · [Jump to the forecast-origin lab](forecast-origin-lab.md)
+
+
+## Connection to the shared call project
+
+Choose the calendar and what you count before inspecting a series. Opportunity volume by call date differs from known subscriptions by label release date.
+
+From the course folder, run `python projects/pre-call/course_cases.py timeline`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

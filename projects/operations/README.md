@@ -1,5 +1,9 @@
 ﻿# Operational exercises
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Run and reproduce</strong></p>
+
 <!-- reader-cue: guide -->
 
 > [!NOTE]
@@ -46,3 +50,10 @@ For a fresh retry, delay P3 until January 12. On January 11 only P0–P2 have la
 Sources read on 2026-12-03 include Python Software Foundation, Python 3.12 sqlite3 documentation, supporting connection lifetime, transactions, primary key storage and parameterized SQL. The code and synthetic fixtures are original. [Python sqlite3 documentation](https://docs.python.org/3.12/library/sqlite3.html)
 
 The project agent performed Python implementation and operational review. The lead can reproduce this supporting activity from the command above. Learner review and full capstone acceptance remain pending.
+
+
+## Connection to the shared call project
+
+Check that splitting four events into chunks preserves the ordered results. This is a parity test; deciding capacity for a real deployment also requires load and timing measurements.
+
+From the course folder, run `python projects/pre-call/course_cases.py batch`. [Experiment code](../pre-call/course_cases.py) · [Setup, data and client walkthrough](../pre-call/lesson.md)

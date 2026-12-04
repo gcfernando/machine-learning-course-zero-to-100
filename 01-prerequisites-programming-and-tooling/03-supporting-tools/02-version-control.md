@@ -1,5 +1,23 @@
 <!-- node-id: 1.3.2; role: section -->
 # Inspect a saved revision
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.3 Supporting Tools](README.md#move-a-record-between-representations) → 1.3.2 Version Control and Collaboration
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.3.2 · Version Control and Collaboration.
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Inspect a saved revision](#lesson-1-3-2-part-1) · [2. Work through the example](#lesson-1-3-2-part-2) · [3. Follow the prediction to the client](#lesson-1-3-2-part-3) · [Practice and answers](#lesson-1-3-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.3.2 top -->
 
 > [!NOTE]
@@ -14,6 +32,59 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-3-2)
 
 <!-- learning-navigation: end 1.3.2 top -->
+
+</details>
+
+<a id="lesson-1-3-2-part-1"></a>
+
+<p class="lesson-band"><strong>Section 1.3.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-3-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+A reviewer changes one line in the browser and another person replaces a data file. Both edits can change a result, but they call for different checks. You’ll identify which artifact changed before interpreting a prediction.
+
+<a id="lesson-1-3-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+Version control records related file changes as revisions. A diff shows changed lines. A digest is a compact fingerprint of file bytes. A trusted expected digest can detect a change even when two files look alike on screen.
+
+<a id="lesson-1-3-2-step-3"></a>
+
+## 3. When and where to use it
+
+Use Git status and a diff for human-readable edits. Use a digest for exact identity, including line endings. A matching digest tells you which bytes you have. It cannot tell you whether the data collection was scientifically sound.
+
+<a id="lesson-1-3-2-part-2"></a>
+
+<p class="lesson-band"><strong>Section 1.3.2 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-3-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The two leading phone records have distinct call IDs and outcomes even though the predictor sees the same features. A change to either target would be an important data edit despite an unchanged-looking browser display. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-3-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Locate the CSV and calculate its SHA-256 digest, as the chapter program does with `hashlib`. Compare it with `raw_sha256` in the contract report. For a proposed source change, inspect `git diff` on that file. Keep a proposed model artifact distinct from the trusted original during review.
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.3.2**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    print("1.3.2 raw file SHA-256:", hashlib.sha256((ROOT / "data/raw.csv").read_bytes()).hexdigest())
+
+### Miniature worked example and further practice
 
 [Home](../../README.md) · [Chapter](../README.md) · [Topic](README.md)
 
@@ -94,6 +165,41 @@ with tempfile.TemporaryDirectory() as folder:
 
 **Guided change.** Change the expected doubled input to four with answer eight in a copy. Inspect the diff before merging and show the final saved line. [Check your answer](solutions/git_extensions.md).
 
+**Follow the worked program for 1.3.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · first line | <code>M count.txt</code> |
+| Terminal · final line | <code>?? notes.txt</code> |
+
+<a id="lesson-1-3-2-part-3"></a>
+
+<p class="lesson-band"><strong>Section 1.3.2 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-3-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The project checks a fresh training run against a fixed approved artifact. The startup check refuses altered model bytes. If only a paragraph or label changes, replaying the same request provides a concrete check that the scoring path remains consistent. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-3-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Include model version `pre-call-model-1` with a reported 29.5% so a colleague can replay blank/phone. A stale HTML label calls for a client diff. A backend digest error calls for checking the approved model file. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-3-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Locate the CSV and calculate its SHA-256 digest, as the chapter program does with `hashlib`.
+
+**Check your understanding.** Could a page edit change the display without changing the model bytes?
+
+**Try it.** Name one command or recorded value that distinguishes a changed CSV from a changed model file.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-3-2)
+
 <a id="quiz-1-3-2"></a>
 
 ## Practical quiz
@@ -117,6 +223,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [summarize the observed records with a database query](03-data-access.md#ask-a-small-database-for-totals).
+
 <!-- learning-navigation: start 1.3.2 bottom -->
 
 > [!TIP]

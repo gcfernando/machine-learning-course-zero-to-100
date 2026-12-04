@@ -1,5 +1,11 @@
 # Export and reload a vision classifier through ONNX Runtime
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** When you export the fitted model, how will you check its outputs on identical input? Use [the data in lesson 21.6](06-deployment/README.md#lesson-21-6-step-4) and [its worked reasoning](06-deployment/README.md#lesson-21-6-step-5) to make a prediction. After the lab, [trace the application response](06-deployment/README.md#lesson-21-6-step-7) and [try the lesson exercise](06-deployment/README.md#lesson-21-6-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -51,3 +57,10 @@ Row-major and column-major flattening can produce the same length with different
 </details>
 
 [sklearn-onnx documentation](https://onnx.ai/sklearn-onnx/) | [ONNX Runtime Python](https://onnxruntime.ai/docs/get-started/with-python.html) | [Chapter](README.md)
+
+
+## Connection to the shared call project
+
+The ONNX miniature preserves the image model's preprocessing and classes. Test the analogous property in the tabular app by comparing the full response for one earlier contact by email before and after reload.
+
+From the course folder, run `python projects/pre-call/course_cases.py reload`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

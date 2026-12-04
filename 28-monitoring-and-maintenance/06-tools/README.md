@@ -1,5 +1,21 @@
 <!-- node-id: 28.6; role: topic -->
 # Choose tools around evidence and ownership
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [28 Monitoring and Maintenance](../README.md#monitoring-and-maintenance) → 28.6 Monitoring Tools
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Choose tools around evidence and ownership](#lesson-28-6-part-1) · [2. Choose tools around evidence and ownership](#lesson-28-6-part-2) · [3. Which identities must survive a change of monitoring tool?](#lesson-28-6-part-3) · [Practice and answers](#lesson-28-6-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 28.6 top -->
 
 > [!NOTE]
@@ -15,15 +31,71 @@
 
 <!-- learning-navigation: end 28.6 top -->
 
-[Chapter](../README.md) · [Home](../../README.md)
+</details>
 
-Which monitoring layer owns this signal? Infrastructure tools such as Prometheus collect time series,andGrafana visualizes them. ML-oriented platforms such as Evidently,NannyML,whylogs,Arize andFiddler provide different data/performance analysis workflows. Generative-system tracing such as Langfuse,LangSmith andPhoenix adds retrieval,tool andgeneration context. Their features anddeployment options change over time.
+<a id="lesson-28-6-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 28.6 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-28-6-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Which monitoring layer owns this signal?
+
+Preserve event identity and serving version throughout the monitoring toolchain so a disputed result can be reproduced.
+
+<a id="lesson-28-6-step-2"></a>
+
+## 2. What it is and why it matters
+
+Infrastructure tools such as Prometheus collect time series,andGrafana visualizes them. ML-oriented platforms such as Evidently,NannyML,whylogs,Arize andFiddler provide different data/performance analysis workflows. Generative-system tracing such as Langfuse,LangSmith andPhoenix adds retrieval,tool andgeneration context. Their features anddeployment options change over time.
 
 Choose based on required signals,labels,privacy,retention,ownership andcost. A tool cannot infer ground truth that was never collected. Keep high-cardinality or sensitive user identifiers out of metric labels;use controlled event logs when case-level analysis is required. The fixture demonstrates bounded version/status dimensions rather than exposing request IDs in a time-series label.
+
+**In the shared project.** Monitoring follows inputs, service behavior, decisions and outcomes over time. A cohort is a group defined in advance, for example by prediction date. A mature outcome is one whose observation window and reporting delay have passed.
+
+<a id="lesson-28-6-step-3"></a>
+
+## 3. When and where to use it
+
+Select monitoring labels and tools that answer operational questions without exposing unnecessary identities.
+
+<a id="lesson-28-6-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 28.6 / Steps 4–5 · Choose tools around evidence and ownership</strong></p>
+
+<a id="lesson-28-6-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-01-0 | 1 | email | 0 |
+
+The raw file names its features. A stored numeric array instead relies on position, so swapping two columns can silently change a result.
+
+**Miniature example.**
 
 ![Counter prediction_requests_total. Labels modelv1,statusok. Value6. No customer identifier label.](../../assets/figures/28-monitoring-and-maintenance/06-tools/figures/28.6.png)
 
 Read the boxes from top to bottom. Start with the inputs and follow the calculation. The labels give a complete text equivalent.
+
+<a id="lesson-28-6-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 28.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>metric</code> | <code>{&#x27;name&#x27;: &#x27;prediction_requests_total&#x27;, &#x27;labels&#x27;: {&#x27;model&#x27;: &#x27;v1&#x27;, &#x27;status&#x27;: &#x27;ok&#x27;}, &#x27;value&#x27;: 6}</code> |
+| Terminal · final line | <code>True</code> |
+
+**Run the miniature calculation.**
 
 ## Run the calculation
 
@@ -42,7 +114,66 @@ Expected output
 True
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** The example accepts model and status as metric labels. A per-customer label would create a new series for every identity and spread identifiable information through monitoring.
+
+<details markdown="1"><summary>Shared project comparison · reload</summary>
+
+**Hand check on the call records.** Verify the artifact digest, then load the median, scale, coefficients, calibration, cutoff and category order together. Score 1/email before and after reload. The experiment checks equality of the complete result.
+
+From the course folder run `python projects/pre-call/course_cases.py reload`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (reload)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `same_result` = `true`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    replay = run(["reload"])["reload"]
+    print(replay["digest_matches"], replay["numeric_input_order"], replay["same_result"])
+
+</details>
+
+<a id="lesson-28-6-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 28.6 / Steps 6–7 · Which identities must survive a change of monitoring tool?</strong></p>
+
+<a id="lesson-28-6-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Preserve event identity and serving version throughout the monitoring toolchain so a disputed result can be reproduced.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-28-6-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Preserve event identity and serving version throughout the monitoring toolchain so a disputed result can be reproduced.
+
+The service verifies the saved model at startup. The version in a successful response identifies the approved artifact used for this request.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": null,
+      "channel": "phone"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.29489906679966865,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-28-6"></a>
 
@@ -65,6 +196,19 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 ## Sections
 
+<a id="lesson-28-6-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Preserve event identity and serving version throughout the monitoring toolchain so a disputed result can be reproduced.
+
+**Check your understanding.** Which identities must survive a change of monitoring tool?
+
+**Try it.** Would customer_id be a good label for a general request-count metric? What would you use instead?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-28-6)
+
+**Continue.** [29 · Distributed and scalable machine learning](../../29-distributed-and-scalable-machine-learning/README.md#distributed-and-scalable-machine-learning). Suppose four call records arrive at two workers. Success means each event receives the same result as it would in one serial run.
 
 <!-- learning-navigation: start 28.6 bottom -->
 

@@ -151,7 +151,7 @@
       "status": "passed"
     }
   ],
-  "local_links": 151,
+  "local_links": 307,
   "checks": [
     "worked blocks match executable source",
     "independent exact expected values",

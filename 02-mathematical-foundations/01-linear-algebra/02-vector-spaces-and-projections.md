@@ -1,5 +1,21 @@
 <!-- node-id: 2.1.2; role: section -->
 # Vector spaces and projections
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.1 Linear Algebra](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.2 Vector Spaces
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.1 · Linear algebra: calculate with ordered measurements](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.2 · Vector Spaces. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Vector spaces and projections](#lesson-2-1-2-part-1) · [2. Work through the example](#lesson-2-1-2-part-2) · [3. Follow the prediction to the client](#lesson-2-1-2-part-3) · [Practice and answers](#lesson-2-1-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.1.2 top -->
 
 > [!NOTE]
@@ -14,6 +30,61 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-1-2)
 
 <!-- learning-navigation: end 2.1.2 top -->
+
+</details>
+
+<a id="lesson-2-1-2-part-1"></a>
+
+<p class="lesson-band"><strong>Section 2.1.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-1-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Suppose the only pattern you allow is “one number for phone and zero elsewhere”. How much of the four observed outcomes can that pattern describe? You’ll find the nearest such pattern.
+
+<a id="lesson-2-1-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+A vector space is a collection of vectors closed under addition and scaling. All multiples of the phone indicator form a line through zero in four-dimensional space. Projection picks the point on that line with the smallest sum of squared differences from the outcome vector.
+
+<a id="lesson-2-1-2-step-3"></a>
+
+## 3. When and where to use it
+
+Use projection to understand what a restricted set of patterns can capture. A phone-only direction cannot also describe the email outcomes. Adding directions increases what can be represented but can also make a model harder to estimate.
+
+<a id="lesson-2-1-2-part-2"></a>
+
+<p class="lesson-band"><strong>Section 2.1.2 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-1-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+Write the phone indicator as v = [1, 1, 0, 0] and the outcomes as y = [1, 0, 0, 1]. The two phone rows disagree, so no multiple of v can match both exactly. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-2-1-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+The dot product v·y is 1 and v·v is 2. Divide 1 by 2 and multiply v by that result. The projected pattern is [0.5, 0.5, 0, 0]. Subtract it from y. Its residual has dot product zero with v, the check for perpendicularity. This formula requires v to be nonzero.
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    phone = matrix[:, 1]
+    projection = phone * ((phone @ y) / (phone @ phone))
+    print("2.1.2 projection on phone:", projection.tolist(), "residual dot phone:", (y - projection) @ phone)
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -51,6 +122,43 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+**Follow the worked program for 2.1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>v</code> | <code>[3, 2]</code> |
+| Line 3 · <code>u</code> | <code>[1, 0]</code> |
+| Line 6 · <code>A</code> | <code>[[1, 2], [0, 0]]</code> |
+| Terminal · final line | <code>1 [0.0, 0.0]</code> |
+
+<a id="lesson-2-1-2-part-3"></a>
+
+<p class="lesson-band"><strong>Section 2.1.2 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-1-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+This offline projection uses four known training outcomes. The live classifier has a different set of inputs and loss. Projection helps diagnose what a single direction explains without changing the saved classifier. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-1-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+A user should still submit a count and channel. Substituting the projected phone coordinate 0.5 as a contact count would violate the integer contract. Valid 1/email continues to use the full model and display 33.0%. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-1-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A vector space is a collection of vectors closed under addition and scaling.
+
+**Check your understanding.** Why does the projected value appear twice in the first two positions?
+
+**Try it.** Use the email indicator instead. Give its projected vector for the same outcomes.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-1-2)
+
 <a id="quiz-2-1-2"></a>
 
 ## Practical quiz
@@ -69,6 +177,9 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+Continue to [2.1.3 · Decompose a matrix into simpler maps](03-decompose-a-matrix-into-simpler-maps.md#decompose-a-matrix-into-simpler-maps).
+
 <!-- learning-navigation: start 2.1.2 bottom -->
 
 > [!TIP]

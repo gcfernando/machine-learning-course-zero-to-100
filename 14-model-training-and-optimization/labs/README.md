@@ -1,5 +1,11 @@
 # Measure learning and validation curves from actual fits
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** Which training decision can you make before looking at the final test data? Use [the data in lesson 14.5](../05-training-workflow-and-diagnostics/README.md#lesson-14-5-step-4) and [its worked reasoning](../05-training-workflow-and-diagnostics/README.md#lesson-14-5-step-5) to make a prediction. After the lab, [trace the application response](../05-training-workflow-and-diagnostics/README.md#lesson-14-5-step-7) and [try the lesson exercise](../05-training-workflow-and-diagnostics/README.md#lesson-14-5-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -40,3 +46,10 @@ For a fresh retry, use degree six at the same size, compare both errors, and dec
 The distinction between fitting over training sizes and scoring held-out data follows the [scikit-learn 1.6 learning_curve reference](https://scikit-learn.org/1.6/modules/generated/sklearn.model_selection.learning_curve.html). This lab implements twelve explicit fits so every row can be inspected. The fixture and illustration are original.
 
 [Return to Chapter 14](../README.md)
+
+
+## Connection to the shared call project
+
+Check a single update against a hand calculation before interpreting an entire learning curve. On the four recorded labels, changing a constant guess from 0.25 to 0.375 lowers squared probability error.
+
+From the course folder, run `python projects/pre-call/course_cases.py loss`. [Experiment code](../../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../../projects/pre-call/lesson.md)

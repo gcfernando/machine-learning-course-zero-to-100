@@ -1,5 +1,19 @@
 <!-- node-id: 15.1.5; role: section -->
 # Measure Calibration and Choose a Decision
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [15 Model Evaluation, Selection, and Comparison](../README.md#model-evaluation-selection-and-comparison) → [15.1 Classification Metrics](README.md#classification-metrics) → 15.1.5 Measure Calibration and Choose a Decision
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Measure Calibration and Choose a Decision](#lesson-15-1-5-part-1) · [2. Measure Calibration and Choose a Decision](#lesson-15-1-5-part-2) · [3. Which cohorts serve calibration and threshold selection?](#lesson-15-1-5-part-3) · [Practice and answers](#lesson-15-1-5-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 15.1.5 top -->
 
 > [!NOTE]
@@ -15,11 +29,72 @@
 
 <!-- learning-navigation: end 15.1.5 top -->
 
-**Can a calibrated score still be expensive?** With an event probability p, an unnecessary alert costs two points and a missed event costs eight. Expected alert cost is twice the non-event probability. Expected silence cost is eight times p. In the worked case p=0.25, 1.5 points for an alert beats 2 for silence. These costs assume the declared action/outcome table.
+</details>
+
+<a id="lesson-15-1-5-part-1"></a>
+
+<p class="lesson-band"><strong>Section 15.1.5 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-15-1-5-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Can a calibrated score still be expensive?
+
+Use the second cohort to calibrate probabilities and the third to choose the action threshold. In the worked program, start with <code>p</code> at <code>0.25</code>. Follow that value to the result in step 5.
+
+<a id="lesson-15-1-5-step-2"></a>
+
+## 2. What it is and why it matters
+
+With an event probability p, an unnecessary alert costs two points and a missed event costs eight. Expected alert cost is twice the non-event probability. Expected silence cost is eight times p. In the worked case p=0.25, 1.5 points for an alert beats 2 for silence. These costs assume the declared action/outcome table.
+
+**In the shared project.** A metric is a numerical rule for judging a named outcome. A baseline is a simple reference rule. Choose both before inspecting the final group of calls so the comparison addresses the original question.
+
+<a id="lesson-15-1-5-step-3"></a>
+
+## 3. When and where to use it
+
+Calibrate probability and choose policy in distinct steps when both depend on labeled outcomes.
+
+<a id="lesson-15-1-5-part-2"></a>
+
+<p class="lesson-band"><strong>Section 15.1.5 / Steps 4–5 · Measure Calibration and Choose a Decision</strong></p>
+
+<a id="lesson-15-1-5-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Opportunity date (UTC) | Earlier contacts (count) | Planned channel | Outcome released (UTC) |
+|---|---|---|---|---|
+| call-0-00-0 | 2025-01-01 | blank | phone | 2025-01-11 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 2025-01-18 |
+| call-1-00-0 | 2025-02-05 | blank | phone | 2025-02-15 |
+
+Two events share one customer. The first call from the next cohort comes later and belongs to a different customer.
+
+**Miniature example.**
 
 ![p = 0.25 gives alert.](../../assets/figures/15-model-evaluation-selection-and-comparison/01-classification-metrics/figures/15-1-5.png)
 
 Follow the input into the calculation. A probability model and its chosen action have different jobs. Calibrate on one cohort, select policy on another and evaluate once.
+
+<a id="lesson-15-1-5-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 15.1.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>p</code> | <code>0.25</code> |
+| Line 2 · <code>alert</code> | <code>1.5</code> |
+| Line 3 · <code>silent</code> | <code>2</code> |
+| Terminal · final line | <code>alert</code> |
+
+**Run the miniature calculation.**
 
 From the course folder run `python 15-model-evaluation-selection-and-comparison/01-classification-metrics/examples/15-1-5.py`. [Open the script](examples/15-1-5.py).
 
@@ -36,6 +111,66 @@ Expected output
 alert
 ```
 
+<details markdown="1"><summary>Shared project comparison · split</summary>
+
+**Hand check on the call records.** Keep each customer's events together. Compare the latest training label, January 27, with the first calibration call, February 5. All 96 training answers are available before calibration begins.
+
+From the course folder run `python projects/pre-call/course_cases.py split`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (split)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `sizes` = `[96, 96, 96, 96]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    split = run(["split"])["split"]
+    print(list(zip(split["roles"], split["sizes"])))
+    print(split["last_earliest_cohort_label"] < split["first_calibration_prediction"])
+
+</details>
+
+<a id="lesson-15-1-5-part-3"></a>
+
+<p class="lesson-band"><strong>Section 15.1.5 / Steps 6–7 · Which cohorts serve calibration and threshold selection?</strong></p>
+
+<a id="lesson-15-1-5-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Use the second cohort to calibrate probabilities and the third to choose the action threshold. Save both decisions before the final test.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-15-1-5-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Save both decisions before the final test.
+
+The server loads parameters learned earlier. A new prediction request belongs to none of the fitting or calibration jobs and cannot update their constants.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-15-1-5"></a>
 
 ## Practical quiz
@@ -51,6 +186,21 @@ Keep the other inputs fixed and work through the operation on the changed value.
 [Worked answer](solutions/15-1-5.md) · [Fresh retry](practice/15-1-5.md). Move on when you can justify your output on a new case.
 
 [Chapter](../README.md) · [Home](../../README.md) · [Parent](README.md)
+
+<a id="lesson-15-1-5-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Use the second cohort to calibrate probabilities and the third to choose the action threshold. Save both decisions before the final test.
+
+**Check your understanding.** Which cohorts serve calibration and threshold selection?
+
+**Try it.** Where would you fit a probability calibration mapping, and where would you select a contact policy using that mapping?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-15-1-5)
+
+**Continue.** [15.1.6 · Evaluate a Policy That Sends Some Cases to People](06-evaluate-a-policy-that-sends-some-cases-to-people.md#evaluate-a-policy-that-sends-some-cases-to-people). A human-review policy would need a review action, capacity and cost. The current boolean response has only contact or skip.
+
 <!-- learning-navigation: start 15.1.5 bottom -->
 
 > [!TIP]

@@ -1,5 +1,11 @@
 # 🧪 How much can one client's update change an aggregate?
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** If one entire store changes its records, which contribution to the aggregate can change? Use [the data in lesson 13.3.2](../13-semi-supervised-and-self-supervised-learning/03-related-settings/02-separate-tasks-domains-and-federated-clients.md#lesson-13-3-2-step-4) and [its worked reasoning](../13-semi-supervised-and-self-supervised-learning/03-related-settings/02-separate-tasks-domains-and-federated-clients.md#lesson-13-3-2-step-5) to make a prediction. After the lab, [trace the application response](../13-semi-supervised-and-self-supervised-learning/03-related-settings/02-separate-tasks-domains-and-federated-clients.md#lesson-13-3-2-step-7) and [try the lesson exercise](../13-semi-supervised-and-self-supervised-learning/03-related-settings/02-separate-tasks-domains-and-federated-clients.md#lesson-13-3-2-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -35,3 +41,10 @@ On the public replay fixture, the fitted slope is about 1.855. Mean absolute err
 **Fresh retry.** With 16 clients, double the clipping bound to 2. The replacement sensitivity becomes 4/16 = 0.25. Keeping the original scale of 0.25 would spend ε = 1 per round, exhausting the same budget after four rounds.
 
 [Runnable implementation](federated_privacy.py) · [Dwork and Roth, Laplace mechanism and composition](https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf) · [Chapter contents](README.md)
+
+
+## Connection to the shared call project
+
+Group events by customer when accounting for one person's possible contribution. Keeping customers in distinct folds is an evaluation safeguard; a privacy guarantee would also require a declared mechanism and accounting.
+
+From the course folder, run `python projects/pre-call/course_cases.py identity`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

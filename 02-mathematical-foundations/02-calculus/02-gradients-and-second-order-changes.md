@@ -1,5 +1,21 @@
 <!-- node-id: 2.2.2; role: section -->
 # Gradients and second-order changes
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.2 Calculus](README.md#calculus-measure-how-a-small-change-matters) → 2.2.2 Multivariable Calculus
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.2 · Calculus: measure how a small change matters](README.md#calculus-measure-how-a-small-change-matters) → 2.2.2 · Multivariable Calculus. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Gradients and second-order changes](#lesson-2-2-2-part-1) · [2. Work through the example](#lesson-2-2-2-part-2) · [3. Follow the prediction to the client](#lesson-2-2-2-part-3) · [Practice and answers](#lesson-2-2-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.2.2 top -->
 
 > [!NOTE]
@@ -14,6 +30,66 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-2-2)
 
 <!-- learning-navigation: end 2.2.2 top -->
+
+</details>
+
+<a id="lesson-2-2-2-part-1"></a>
+
+<p class="lesson-band"><strong>Section 2.2.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-2-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Now give email and phone separate dials. One may need to go up while the other goes down. You’ll read a pair of slopes and then check how rapidly the slopes themselves change.
+
+<a id="lesson-2-2-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+A gradient lists one partial derivative per parameter, holding the others fixed. A Hessian is a matrix of second derivatives describing change in those slopes. Write e for the email guess and p for phone. In this slice the gradient of mean squared loss is [e − 0.5, p − 0.5].
+
+<a id="lesson-2-2-2-step-3"></a>
+
+## 3. When and where to use it
+
+Use a gradient to choose a direction in multiple dimensions. Curvature can help choose step size. A Hessian may be expensive for many parameters; this exercise has only two.
+
+<a id="lesson-2-2-2-part-2"></a>
+
+<p class="lesson-band"><strong>Section 2.2.2 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-2-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+There is one yes and one no for each channel. Changing the email dial affects only two rows. Updating both dials identically would ignore that they started on opposite sides of the observed channel means. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+![Mean squared error is 0.3125 at a guess of 0.25, falls to 0.265625 at 0.375 and reaches 0.25 at 0.5.](../../assets/figures/pre-call/four-call-loss.png)
+
+The curve evaluates constant guesses on these four observed outcomes. The square marks the starting guess, the triangle shows one downhill update, and the circle marks the minimum. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-2-2-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+At [e,p] = [0.25,0.75] the gradient is [−0.25,+0.25]. Increase email and decrease phone to move downhill. Increasing e by 0.1 increases its slope by 0.1 and leaves the phone slope fixed. Thus the Hessian is [[1,0],[0,1]].
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    w = np.array([0.25, 0.75])
+    gradient = 2 * matrix.T @ (matrix @ w - y) / len(y)
+    hessian = 2 * matrix.T @ matrix / len(y)
+    print("2.2.2 gradient and second derivatives:", gradient.tolist(), hessian.tolist())
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -53,6 +129,43 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+**Follow the worked program for 2.2.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>a</code> | <code>1</code> |
+| Line 2 · <code>b</code> | <code>2</code> |
+| Line 9 · <code>actual</code> | <code>12.04</code> |
+| Terminal · final line | <code>[2.0, 12.0] 12.0 12.04 12.04</code> |
+
+<a id="lesson-2-2-2-part-3"></a>
+
+<p class="lesson-band"><strong>Section 2.2.2 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-2-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The fixed category order is email, phone here, matching the indicator matrix. Derivatives computed for those miniature probability dials do not replace the live logit coefficients. A training implementation must associate each derivative with its own parameter. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-2-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The browser expresses channel by name. Swapping the two derivative entries during hypothetical training could alter future scores; the actual request path reads the already approved weights and performs no derivatives. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-2-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A gradient lists one partial derivative per parameter, holding the others fixed.
+
+**Check your understanding.** Which cross-derivative is zero in this two-dial exercise, and why?
+
+**Try it.** At guesses [0.4,0.6], write the gradient and the direction toward smaller loss.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-2-2)
+
 <a id="quiz-2-2-2"></a>
 
 ## Practical quiz
@@ -71,6 +184,9 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+Continue to [2.2.3 · Integrals as accumulated amounts](03-integrals-as-accumulated-amounts.md#integrals-as-accumulated-amounts).
+
 <!-- learning-navigation: start 2.2.2 bottom -->
 
 > [!TIP]

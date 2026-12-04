@@ -1,5 +1,9 @@
 # 🧭 Follow the course from Chapter 00 to Chapter 40
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Course / Learning map</strong></p>
+
 > [!TIP]
 > **🟩 Start at Chapter 00, then follow Next.**
 >
@@ -39,3 +43,10 @@ GitHub renders the callouts in color. A plain Markdown reader still shows the la
 [🏠 Course home](../README.md) · [📚 Chapter 00–40 route](course-route.md) · [🧭 Optional learning paths](learning-paths.md)
 
 [Figure sizes, full-size examples and plotting commands](figure-files.md)
+
+
+## Connection to the shared call project
+
+At each numbered unit, read the example, try the calculation before running the code and check the client-facing result. A repeated customer can contribute two different events.
+
+From the course folder, run `python projects/pre-call/course_cases.py identity`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

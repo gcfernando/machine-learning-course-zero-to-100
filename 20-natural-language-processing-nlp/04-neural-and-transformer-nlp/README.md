@@ -1,5 +1,21 @@
 <!-- node-id: 20.4; role: topic -->
 # Trace attention with and without a future mask
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.4 Neural and Transformer-Based NLP
+
+**Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Trace attention with and without a future mask](#lesson-20-4-part-1) · [2. Trace attention with and without a future mask](#lesson-20-4-part-2) · [3. Can a future mask rescue a transcript recorded after prediction time?](#lesson-20-4-part-3) · [Practice and answers](#lesson-20-4-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 20.4 top -->
 
 > [!NOTE]
@@ -15,19 +31,75 @@
 
 <!-- learning-navigation: end 20.4 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-20-4-part-1"></a>
 
-Which tokens may influence the current position? An encoder can attend to the whole permitted input. A causal decoder masks future positions while predicting the next token. An encoder–decoder model uses an encoded source and a causal target decoder with cross-attention. RNNs and LSTMs process sequential state; sequence-to-sequence systems can also use attention.
+<p class="lesson-band"><strong>Topic 20.4 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-20-4-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Which tokens may influence the current position?
+
+A language representation of the current event cannot include a transcript created after the call. In the worked program, start with <code>query</code> at <code>1</code>. Follow that value to the result in step 5.
+
+<a id="lesson-20-4-step-2"></a>
+
+## 2. What it is and why it matters
+
+An encoder can attend to the whole permitted input. A causal decoder masks future positions while predicting the next token. An encoder–decoder model uses an encoded source and a causal target decoder with cross-attention. RNNs and LSTMs process sequential state; sequence-to-sequence systems can also use attention.
 
 The tiny attention fixture has three declared two-dimensional vectors. For one query position, compute dot products with all keys, divide by the square root of dimension, apply softmax and take a weighted sum of values. The causal version assigns zero weight to positions after the query. These are declared matrices, not pretrained language representations. Positional information, learned Q/K/V maps, multi-head structure, residuals, normalization, feed-forward blocks and training objectives complete practical Transformer architectures.
 
 BERT/RoBERTa/DeBERTa are encoder families, GPT-style models are decoders and T5/BART are encoder–decoder families. Fine-tuning with transformers requires the matching tokenizer, labels, attention masks, disjoint documents, task-specific head, versioned checkpoint and CPU/budget plan. This local attention contract is a bounded runnable bridge without a model download. Training and evaluating a pretrained checkpoint is advanced project work.
 
+**In the shared project.** Natural language processing works with human language. A document is one text example; a token is a piece of it used by a program. Token identity, order and the original text may all matter.
+
+<a id="lesson-20-4-step-3"></a>
+
+## 3. When and where to use it
+
+Choose masked attention for causal prediction or bidirectional context when the whole input is available.
+
+<a id="lesson-20-4-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 20.4 / Steps 4–5 · Trace attention with and without a future mask</strong></p>
+
+<a id="lesson-20-4-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Opportunity date (UTC) | Earlier contacts (count) | Planned channel | Outcome released (UTC) |
+|---|---|---|---|---|
+| call-0-00-0 | 2025-01-01 | blank | phone | 2025-01-11 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 2025-01-18 |
+
+The label is released ten days after each call. Duration is recorded after contact begins.
+
+**Miniature example.**
+
 ![Input query — 1. Fitting and representation — Trace attention with and without a future mask. Checked result — [0.3302, 0.6698].](../../assets/figures/20-natural-language-processing-nlp/04-neural-and-transformer-nlp/figures/20-4.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the program’s final output line. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-20-4-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 20.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>1</code> |
+| Line 3 · <code>vectors</code> | <code>[[1, 0], [0, 1], [1, 1]]</code> |
+| Line 7 · <code>causal</code> | <code>[0.330238, 0.669762, 0]</code> |
+| Terminal · final line | <code>[0.3302, 0.6698]</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -65,6 +137,73 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 The causal mask blocks future positions. The attention weights are mechanism values and do not by themselves establish a faithful or causal explanation. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · timing</summary>
+
+**Hand check on the call records.** Start at January 1. Its seven-day outcome is recorded on January 11. At prediction time pass only earlier contact count and planned channel, then join the eventual answer using the event ID.
+
+From the course folder run `python projects/pre-call/course_cases.py timing`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (timing)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `outcome_available_after_days` = `10`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    from datetime import datetime
+    row = train[0]
+    start = datetime.fromisoformat(row["prediction_time_utc"])
+    available = datetime.fromisoformat(row["label_available_at_utc"])
+    print((available - start).days)
+
+</details>
+
+<a id="lesson-20-4-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 20.4 / Steps 6–7 · Can a future mask rescue a transcript recorded after prediction time?</strong></p>
+
+<a id="lesson-20-4-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A language representation of the current event cannot include a transcript created after the call. A future mask cannot fix late source data.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-20-4-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+A future mask cannot fix late source data.
+
+Submit the request before contact begins. The browser has no field for eventual duration or subscription, and the backend rejects extra fields.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-20-4"></a>
 
 ## Practical quiz
@@ -83,6 +222,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-20-4-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A language representation of the current event cannot include a transcript created after the call. A future mask cannot fix late source data.
+
+**Check your understanding.** Can a future mask rescue a transcript recorded after prediction time?
+
+**Try it.** In a causal language model processing “will call tomorrow,” may the representation at “will” attend to “tomorrow”?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-4)
+
+**Continue.** [20.5 · Specify the output contract of a language task](../05-core-tasks/README.md#specify-the-output-contract-of-a-language-task). Subscription is a scalar probability. Translation, text generation and span extraction each need a different definition of a successful response.
+
 <!-- learning-navigation: start 20.4 bottom -->
 
 > [!TIP]

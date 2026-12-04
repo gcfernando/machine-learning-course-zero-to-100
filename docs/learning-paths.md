@@ -1,5 +1,9 @@
 # 🗺️ Optional learning paths
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Course / Learning map</strong></p>
+
 > [!TIP]
 > **Optional path for a first project**
 > **[Open the first beginner-path lesson · Open and save a course project](../32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project)**
@@ -32,3 +36,10 @@ Use §39.1 at the end of each phase. A required safety or validity check must pa
 - **Deep learning and domain ML.** Finish Phase 5, then choose Chapter 20 (text), 21 (vision), 37 (audio, with §33.4), §18.7 (graphs), or Chapter 24 (reinforcement learning).
 - **Search, recommendations, and generative AI.** Take §20.2 and Chapter 36 before §23.3.3, and §22.5 before the recommendations project. Finish core attention in §18.5 before advanced generation.
 - **Research.** Take §33.5 and Chapter 38 after Phase 4. Add uncertainty in Chapter 34 and one domain to support a reproducible study.
+
+
+## Connection to the shared call project
+
+Choose a specialization after inspecting which field types it needs. Text, audio and image miniatures supply measurements absent from the shared event table.
+
+From the course folder, run `python projects/pre-call/course_cases.py metadata`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

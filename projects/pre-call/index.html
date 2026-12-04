@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subscription estimate · Pre-call lab</title>
+  <style>
+    * { box-sizing: border-box }
+    body { font: 1.1rem/1.55 system-ui, sans-serif; color: #19333b; background: #f2f6f5; margin: 0 }
+    main { max-width: 41rem; margin: 3rem auto; padding: 1.5rem; border-top: .4rem solid #00796b; background: white }
+    h1 { line-height: 1.15; margin-top: 0 }
+    label { display: block; font-weight: 650; margin-top: 1rem }
+    input, select, button { font: inherit; padding: .5rem; max-width: 100% }
+    button { display: block; margin: 1.5rem 0; background: #155666; color: white; border: 0; padding: .6rem 1rem }
+    output { display: block; font-variant-numeric: tabular-nums }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Estimate a seven-day subscription</h1>
+  <p>This learning demo uses fictional calls. Enter what you know before the call begins.</p>
+  <form id="form">
+    <label for="contacts">Prior contacts</label>
+    <input id="contacts" type="number" min="0" max="1000000" step="1" value="3" aria-describedby="hint">
+    <small id="hint">Leave blank for an unknown count.</small>
+    <label for="channel">Contact channel</label>
+    <input id="channel" list="channels" required maxlength="80" value="phone">
+    <datalist id="channels"><option value="phone"></option><option value="email"></option></datalist>
+    <button id="submit">Estimate</button>
+    <output id="result" aria-live="polite"></output>
+  </form>
+</main>
+<script>
+  const form = document.querySelector("#form");
+  const result = document.querySelector("#result");
+  form.addEventListener("input", () => { result.textContent = ""; });
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const count = document.querySelector("#contacts");
+    const fields = {schema: "pre-call-v1",
+      prior_contacts: count.value === "" ? null : count.valueAsNumber,
+      channel: document.querySelector("#channel").value};
+    const controls = Array.from(form.querySelectorAll("input, button"));
+    controls.forEach(control => { control.disabled = true; });
+    result.textContent = "Calculating…";
+    try {
+      const response = await fetch("/predict", {method: "POST",
+        headers: {"Content-Type": "application/json"}, body: JSON.stringify(fields),
+        signal: AbortSignal.timeout(10000)});
+      const data = await response.json();
+      if (!response.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Check the request fields.");
+      const percent = (100 * data.probability_subscribed).toFixed(1);
+      const action = data.contact ? "contact" : "skip";
+      result.textContent = percent + "% estimated chance. Demo action: " + action + ". Model: " + data.version + "." +
+        (data.unknown_channel ? " This channel was absent from training." : "");
+    } catch (error) {
+      result.textContent = "Estimate unavailable. " + error.message;
+    } finally {
+      controls.forEach(control => { control.disabled = false; });
+    }
+  });
+</script>
+</body>
+</html>
+

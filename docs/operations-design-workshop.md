@@ -1,5 +1,11 @@
 # 🛠 Operations and research design workshop
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** Who can identify and recover the exact model and schema behind a deployed decision? Use [the data in lesson 26](../26-mlops-and-machine-learning-engineering/README.md#lesson-26-step-4) and [its worked reasoning](../26-mlops-and-machine-learning-engineering/README.md#lesson-26-step-5) to make a prediction. After the lab, [trace the application response](../26-mlops-and-machine-learning-engineering/README.md#lesson-26-step-7) and [try the lesson exercise](../26-mlops-and-machine-learning-engineering/README.md#lesson-26-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -287,3 +293,10 @@ At d=0 every rank is 1/3 because all mass comes from uniform restarts. A symmetr
 Primary sources opened on 2026-12-03: [Airflow Dags](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html), [Dagster assets](https://dagster.io/docs/guides/build/assets), [Kubeflow Pipelines overview](https://www.kubeflow.org/docs/components/pipelines/overview/), [Prefect flows](https://www.prefect.io/docs/v3/concepts/flows), [Docker container concepts](https://docs.docker.com/learn/content/what-is-a-container/), [Kubernetes Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/), [Brin and Page 1998, Section 2.1.1](https://snap.stanford.edu/class/cs224w-readings/Brin98Anatomy.pdf), and [Pineau et al. 2021 abstract](https://jmlr.org/papers/v22/20-303.html).
 
 All code and fixtures above are original standard-library educational examples. The framework/cloud descriptions are conceptual, with no claimed vendor runtime execution. Distinct concrete labs cover [HTTP/gRPC](../27-model-deployment-and-serving/transport-contract.md), [DVC/MLflow](../26-mlops-and-machine-learning-engineering/local-tracking.md), [replay and recovery](../projects/operations/README.md), and [real worker processes](../29-distributed-and-scalable-machine-learning/distributed-training-lab.md).
+
+
+## Connection to the shared call project
+
+Reconstruct which version served a request by checking its artifact digest and response version. A fresh request never learns new preprocessing constants.
+
+From the course folder, run `python projects/pre-call/course_cases.py reload`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

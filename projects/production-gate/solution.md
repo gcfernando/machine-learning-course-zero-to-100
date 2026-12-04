@@ -1,5 +1,9 @@
 ﻿# Production pilot answer and retry
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Worked solutions</strong></p>
+
 <!-- reader-cue: solution -->
 
 > [!NOTE]
@@ -44,3 +48,10 @@ The valid probability is 0.09591744980641183 within 0.000000000001. Review is fa
 </details>
 
 Demonstrate both valid results and describe the rejection before moving on. Revisit [the pilot](README.md) if the expected behavior differs.
+
+
+## Connection to the shared call project
+
+An artifact integrity check and an ordinary request replay establish limited facts about the release. They cannot establish real-world predictive benefit without an appropriate evaluation population.
+
+From the course folder, run `python projects/pre-call/course_cases.py reload`. [Experiment code](../pre-call/course_cases.py) · [Setup, data and client walkthrough](../pre-call/lesson.md)

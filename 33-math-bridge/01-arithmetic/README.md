@@ -1,5 +1,24 @@
 <!-- node-id: 33.1; role: topic -->
 # Count the parcels
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → 33.1 Arithmetic, Measurement and Rates
+
+**Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → 33.1 · Arithmetic, Measurement and Rates. [Full numbered map](../../docs/seven-step-coverage.md)
+
+1. **33.1.st01** [Read a change on a number line](README.md#read-a-change-on-a-number-line)
+2. **33.1.1** [Compare numbers with meaningful units](01-compare-units.md#compare-numbers-with-meaningful-units)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Count the parcels](#lesson-33-1-part-1) · [2. Work through the example](#lesson-33-1-part-2) · [3. Follow the prediction to the client](#lesson-33-1-part-3) · [Practice and answers](#lesson-33-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 33.1 top -->
 
 > [!NOTE]
@@ -14,6 +33,60 @@
 > 🧪 [Jump to practical quiz](#%71uiz-33-1)
 
 <!-- learning-navigation: end 33.1 top -->
+
+</details>
+
+<a id="lesson-33-1-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 33.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-33-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Imagine moving a bead each time you read a yes. A no leaves the bead in place. By the end you can count positives without accidentally counting every row as a yes.
+
+<a id="lesson-33-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+Counting visits each intended object once. Addition combines those counts. The target uses 1 for yes and 0 for no, so adding targets counts positives. Counting a call and counting a customer are different operations.
+
+<a id="lesson-33-1-step-3"></a>
+
+## 3. When and where to use it
+
+Count event IDs to describe historical opportunities and customer IDs to describe distinct people. An exact replay in the raw table needs cleaning before either total supports training.
+
+<a id="lesson-33-1-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 33.1 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-33-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The first two records have the same customer and different event IDs. One outcome is positive. Both events count toward the denominator, even when the prior count is missing. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-33-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+For outcomes 1, 0, 0, 1, move the bead to positions 1, 1, 1, 2. Compare each intermediate position, then compare the final 2 with the program’s running list. Starting at 1 would count an imaginary earlier positive.
+
+Run `python projects/pre-call/math_bridge.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/math_bridge.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    running = [sum(labels[:end]) for end in range(1, len(labels) + 1)]
+    print("33.1 running subscriptions:", running)
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 How many parcels will the driver collect? You only need to be able to point at one object at a time. Point to these marks and say a number for each one. Tray A has ● ●. Say “one, two.” Tray B has ● ● ●. Say “one, two, three.” The last number you say tells you how many parcels are on that tray. An empty tray holds zero parcels.
 
@@ -40,6 +113,42 @@ Your screen should show
 ```
 
 Each of the first two lines gives a number a name. The underscore joins words in a name. In Python the equals sign stores a value. The word `print` displays what is inside the round brackets. The plus sign adds the two counts. If Python reports an unknown name, compare its spelling with the first two lines. Try replacing 2 by 1. The total becomes 4.
+
+**Follow the worked program for 33.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>tray_a</code> | <code>2</code> |
+| Line 2 · <code>tray_b</code> | <code>3</code> |
+| Terminal · final line | <code>5</code> |
+
+<a id="lesson-33-1-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 33.1 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-33-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The baseline numerator is a count of positive training outcomes. Repeated customers belong together when assigning groups, but distinct opportunities remain separate observations inside a group. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-33-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Each form submission asks about one opportunity. Sending the same request twice makes no change to the training count. You can compare the returned version and probability to check the scorer stayed fixed. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-33-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Counting visits each intended object once.
+
+**Check your understanding.** What does a zero contribute to the numerator and denominator?
+
+**Try it.** For the first three calls only, count positive outcomes, total events and distinct customers.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-33-1)
 
 <a id="quiz-33-1"></a>
 
@@ -70,6 +179,8 @@ The first line is 0. The total is 5 parcels because everything is on the second 
 
 </details>
 
+Continue to [33.1.st01 · Read a change on a number line](README.md#read-a-change-on-a-number-line).
+
 <!-- learning-navigation: start 33.1 bottom -->
 
 > [!TIP]
@@ -87,6 +198,20 @@ The first line is 0. The total is 5 parcels because everything is on the second 
 <!-- learning-navigation: end 33.1 bottom -->
 <!-- node-id: 33.1.st01; role: subtopic -->
 ## Read a change on a number line
+**Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.1 Arithmetic, Measurement and Rates](README.md#count-the-parcels) → 33.1.st01 Read a change on a number line
+
+**Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → [33.1 · Count the parcels](README.md#count-the-parcels) → 33.1.st01 · Read a change on a number line. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Read a change on a number line](#lesson-33-1-st01-part-1) · [2. Work through the example](#lesson-33-1-st01-part-2) · [3. Follow the prediction to the client](#lesson-33-1-st01-part-3) · [Practice and answers](#lesson-33-1-st01-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 33.1.st01 top -->
 
 > [!NOTE]
@@ -101,6 +226,70 @@ The first line is 0. The total is 5 parcels because everything is on the second 
 > 🧪 [Jump to practical quiz](#%71uiz-33-1-st01)
 
 <!-- learning-navigation: end 33.1.st01 top -->
+
+</details>
+
+<a id="lesson-33-1-st01-part-1"></a>
+
+<p class="lesson-band"><strong>Subtopic 33.1.st01 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-33-1-st01-step-1"></a>
+
+### 1. Introduction: build intuition
+
+Imagine moving your finger on a number line from the displayed chance for a phone call with no earlier contacts to the chance at three earlier contacts. The estimate moves left. You’ll put a sign and a unit on that motion.
+
+<a id="lesson-33-1-st01-step-2"></a>
+
+### 2. What it is and why it matters
+
+A signed change is the later or second quantity minus the starting quantity. A difference between percentages is measured in percentage points. A negative change describes a decrease; the final probability itself can still be positive.
+
+<a id="lesson-33-1-st01-step-3"></a>
+
+### 3. When and where to use it
+
+Use percentage points when comparing two probabilities displayed as percentages. Use a relative percentage change only when the question specifies the starting quantity as a reference. A change across constructed inputs describes model behavior and cannot establish the effect of contacting a real person.
+
+<a id="lesson-33-1-st01-part-2"></a>
+
+<p class="lesson-band"><strong>Subtopic 33.1.st01 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-33-1-st01-step-4"></a>
+
+### 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The raw phone count on the first row is blank. Testing a known zero and a known three requires two deliberate probes. Treating the blank as an observed zero would blur the comparison. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+![Four constructed phone probes give about 34.84%, 33.00%, 31.22% and 29.49% for counts 0 to 3.](../../assets/figures/pre-call/phone-probes.png)
+
+These four marks are model outputs for constructed requests. Counts 0 and 1 reach the dashed exercise line at 32%. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-33-1-st01-step-5"></a>
+
+### 5. Show how to fix or correctly handle the problem
+
+Hold channel at phone. Score known counts 0 and 3. The starting estimate is 34.8396% and the ending estimate is 29.4899%. Subtract the former from the latter to get about −5.35 percentage points. Compute the difference before rounding individual displays.
+
+Run `python projects/pre-call/math_bridge.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/math_bridge.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    model = trusted_load(ROOT / "evidence/approved-model.json", TRUSTED_SHA256)
+
+    def phone_probability(count):
+        request = dict(schema=SCHEMA, prior_contacts=count, channel="phone")
+        return predict(model, request)["probability_subscribed"]
+
+    percent = [100 * phone_probability(i) for i in range(4)]
+    print("33.1.st01 percentage-point change, 0 to 3 contacts:", round(percent[3] - percent[0], 2))
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 Did the shelf gain or lose parcels? Read the middle mark first. Zero means no change. Marks to its left describe a loss. If five parcels were present before a pickup and three are present afterward, count two steps down. The change is minus two parcels. The shelf still holds three.
 
@@ -121,6 +310,42 @@ It prints
 ```
 
 The minus sign between names asks for subtraction. The minus sign in the output tells you the count went down. Swapping the two names would report the change in the opposite direction. Try changing after to 6. The output becomes 1.
+
+**Follow the worked program for 33.1.st01.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>before</code> | <code>5</code> |
+| Line 2 · <code>after</code> | <code>3</code> |
+| Terminal · final line | <code>-2</code> |
+
+<a id="lesson-33-1-st01-part-3"></a>
+
+<p class="lesson-band"><strong>Subtopic 33.1.st01 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-33-1-st01-step-6"></a>
+
+### 6. Show how to apply the concept to a model
+
+The two probes reuse one model and the same fitted scale. Neither changes a fitted coefficient. The signed difference summarizes these two evaluations. The calibration and action threshold are also fixed. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-33-1-st01-step-7"></a>
+
+### 7. Show the complete client-application-to-model flow
+
+The browser shows 34.8% and 29.5% respectively. Subtracting these rounded labels gives about −5.3 points. The larger-precision calculation in the program explains the slight difference. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-33-1-st01-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A signed change is the later or second quantity minus the starting quantity.
+
+**Check your understanding.** Does −5.35 percentage points mean that the second probability is negative?
+
+**Try it.** Reverse the order of the two probes. Give the sign, magnitude and unit of the change.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-33-1-st01)
 
 <a id="quiz-33-1-st01"></a>
 
@@ -150,6 +375,9 @@ Four remain. The change is −2 parcels.
 </details>
 
 [Chapter](../README.md) · [Home](../../README.md)
+
+Continue to [33.1.1 · Compare numbers with meaningful units](01-compare-units.md#compare-numbers-with-meaningful-units).
+
 <!-- learning-navigation: start 33.1.st01 bottom -->
 
 > [!TIP]

@@ -1,18 +1,17 @@
 # Worked answer for 0.2
 
-<!-- reader-cue: solution -->
+<link rel="stylesheet" href="../../../assets/lesson-pages.css">
 
-> [!NOTE]
-> 🟦 ✅ **Compare, then retry.** Compare the assumptions, steps and result with your attempt. Close the answer and try the fresh case before moving on.
->
-> **Primary next action · After comparing your attempt**
-> **[Try the fresh retry — 0.2](../practice/retry.md)**
->
-> - [↩ Back to lesson 0.2 · Choose the next required step](../README.md#choose-the-next-required-step)
-> - [📚 Chapter 00–40 route](../../../docs/course-route.md)
-> - [🏠 Course home](../../../README.md)
+<p class="lesson-band"><strong>Appendix / Worked solution / Unit 0.2</strong></p>
 
-<!-- /reader-cue -->
+## Shared-project answers
+
+Both rows carry `customer-0-01`. The next bridge is 32.2.1, verifying the interpreter and running a saved script. One of the two calls has `subscribed_within_7d` equal to 1.
+
+## Miniature practice solution
+
+
+**Worked answer.** Choose the next required step. [Open the lesson question](../README.md#lesson-0-2-practice).
 
 > [!NOTE]
 > Open 32.2.1 and run `python --version` in the terminal. The interpreter must be available before it can read the prediction script. Counting the prediction results becomes meaningful after that setup succeeds.
@@ -40,3 +39,21 @@ Reserve evaluation rows until the rule is fixed
 ```
 
 Explain the unit or destination as well as reproducing the output.
+
+<details markdown="1" class="course-navigation"><summary>Return to the course</summary>
+
+<!-- reader-cue: solution -->
+
+> [!NOTE]
+> 🟦 ✅ **Compare, then retry.** Compare the assumptions, steps and result with your attempt. Close the answer and try the fresh case before moving on.
+>
+> **Primary next action · After comparing your attempt**
+> **[Try the fresh retry — 0.2](../practice/retry.md)**
+>
+> - [↩ Back to lesson 0.2 · Choose the next required step](../README.md#choose-the-next-required-step)
+> - [📚 Chapter 00–40 route](../../../docs/course-route.md)
+> - [🏠 Course home](../../../README.md)
+
+<!-- /reader-cue -->
+
+</details>

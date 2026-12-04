@@ -1,5 +1,31 @@
 <!-- node-id: 5.1; role: topic -->
 # Define the decision before fitting a model
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → 5.1 Problem Definition
+
+**Numbered learning map**
+
+| Unit | Level | What you will learn |
+|---|---|---|
+| 5.1.1 | Section | [Understand the use case and its baseline](01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) |
+| 5.1.2 | Section | [Choose a task, target and observation unit](02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit) |
+| 5.1.3 | Section | [Connect model errors to decision costs](03-connect-model-errors-to-decision-costs.md#connect-model-errors-to-decision-costs) |
+| 5.1.4 | Section | [Make constraints measurable](04-make-constraints-measurable.md#make-constraints-measurable) |
+| 5.1.5 | Section | [Draw the prediction and label timeline](05-draw-the-prediction-and-label-timeline.md#draw-the-prediction-and-label-timeline) |
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Define the decision before fitting a model](#lesson-5-1-part-1) · [2. Define the decision before fitting a model](#lesson-5-1-part-2) · [3. Does “contact” mean that a subscription was observed?](#lesson-5-1-part-3) · [Practice and answers](#lesson-5-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 5.1 top -->
 
 > [!NOTE]
@@ -15,15 +41,73 @@
 
 <!-- learning-navigation: end 5.1 top -->
 
-[Chapter](../README.md) · [Home](../../README.md)
+</details>
 
-Who will act on a delay prediction? A dispatcher can call at most two customers before departure. The useful output is an ordered queue of orders likely to need attention. Record who decides, what they can change and when. A score has value only through a permitted action and its consequences. Calling everyone would violate the capacity limit even if it found every delayed order.
+<a id="lesson-5-1-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 5.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-5-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Who will act on a delay prediction?
+
+Separate the decision to make contact from the uncertainty about a future subscription. In the worked program, start with <code>scores</code> at <code>[[&#x27;A&#x27;, 0.2], [&#x27;B&#x27;, 0.8], [&#x27;C&#x27;, 0.5]]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-5-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+A dispatcher can call at most two customers before departure. The useful output is an ordered queue of orders likely to need attention. Record who decides, what they can change and when. A score has value only through a permitted action and its consequences. Calling everyone would violate the capacity limit even if it found every delayed order.
 
 Our fictional project predicts whether an order arrives more than one day after its promise. Item count is known when the order is submitted. Actual delivery time is learned later. Begin with the current process as a comparison. We will separate describing a risk from proving that a call prevents a delay.
+
+**In the shared project.** The observation is one contact opportunity. The prediction time is the moment a decision must be made. A data contract describes exactly which facts can be used then, their units and what counts as an answer.
+
+<a id="lesson-5-1-step-3"></a>
+
+## 3. When and where to use it
+
+Specify who acts, when and under what capacity before optimizing any score.
+
+<a id="lesson-5-1-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 5.1 / Steps 4–5 · Define the decision before fitting a model</strong></p>
+
+<a id="lesson-5-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+An email after one prior contact led to two different outcomes in these rows. Probability can express that uncertainty.
+
+**Miniature example.**
 
 ![Decision owner: dispatcher. Capacity: 2 calls. Scores A .2, B .8, C .5. Queue B, C.](../../assets/figures/05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.png)
 
 Read the boxes from top to bottom. Start with the inputs and follow the calculation. The labels give a complete text equivalent.
+
+<a id="lesson-5-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 5.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>scores</code> | <code>[[&#x27;A&#x27;, 0.2], [&#x27;B&#x27;, 0.8], [&#x27;C&#x27;, 0.5]]</code> |
+| Line 2 · <code>capacity</code> | <code>2</code> |
+| Line 3 · <code>queue</code> | <code>[[&#x27;B&#x27;, 0.8], [&#x27;C&#x27;, 0.5]]</code> |
+| Terminal · final line | <code>[&#x27;B&#x27;, &#x27;C&#x27;]</code> |
+
+**Run the miniature calculation.**
 
 ## Run the calculation
 
@@ -42,9 +126,68 @@ Expected output
 ['B', 'C']
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** B and C are the two records selected for action. A list of names is already a decision rule you can compare with a future model.
 
 **Experimentation.** Freeze the comparison before collecting outcomes. If a new dispatch rule is tested on all busy Mondays and the old rule on quiet Tuesdays, weekday and rule are confounded. Randomize comparable units when feasible.
+
+<details markdown="1"><summary>Shared project comparison · probability</summary>
+
+**Hand check on the call records.** For this input the model returns about 0.330067. Multiply by 100 for 33.0% at one decimal place. If the answer is zero its squared probability error is about 0.108944; if one it is about 0.448811.
+
+From the course folder run `python projects/pre-call/course_cases.py probability`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (probability)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `p` = `0.330067`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    p = run(["probability"])["probability"]["p"]
+    print(round(100 * p, 1), round((p - 0) ** 2, 4), round((p - 1) ** 2, 4))
+
+</details>
+
+<a id="lesson-5-1-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 5.1 / Steps 6–7 · Does “contact” mean that a subscription was observed?</strong></p>
+
+<a id="lesson-5-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+It means the model’s estimate reached the stored cutoff. A later observation supplies the target.
+
+On the final 96 opportunities the fitted probabilities scored 0.215159 versus 0.210938 for the constant baseline. Both policies marked all 96 calls for contact. A measured difference in probability error can coexist with identical actions.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-5-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Separate the decision to make contact from the uncertainty about a future subscription.
+
+The browser rounds only for display. The backend compares the unrounded probability to the saved cutoff before returning the action.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-5-1"></a>
 
@@ -72,6 +215,21 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 - [5.1.3 Connect model errors to decision costs](03-connect-model-errors-to-decision-costs.md)
 - [5.1.4 Make constraints measurable](04-make-constraints-measurable.md)
 - [5.1.5 Draw the prediction and label timeline](05-draw-the-prediction-and-label-timeline.md)
+
+<a id="lesson-5-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Separate the decision to make contact from the uncertainty about a future subscription.
+
+**Check your understanding.** Does “contact” mean that a subscription was observed?
+
+**Try it.** Who uses the pre-call estimate, what can they do with it, and by when must it arrive?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-1)
+
+**Continue.** [5.1.1 · Understand the use case and its baseline](01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline). Ask whether a constant rate or existing rule already meets the stated need before adding an estimator.
+
 <!-- learning-navigation: start 5.1 bottom -->
 
 > [!TIP]

@@ -1,5 +1,21 @@
 <!-- node-id: 0.1; role: topic -->
 # Find the page that teaches your next skill
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.1 How the Course Is Organized
+
+**Learning map** · [0 · Orientation](../README.md) → 0.1 · How the Course Is Organized. [All planned units and step coverage](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Find the page that teaches your next skill](#lesson-0-1-part-1) · [2. Work through the example](#lesson-0-1-part-2) · [3. Follow the prediction to the client](#lesson-0-1-part-3) · [Practice and answers](#lesson-0-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 0.1 top -->
 
 > [!NOTE]
@@ -15,25 +31,56 @@
 
 <!-- learning-navigation: end 0.1 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Where should you click when a lesson asks you to learn a smaller step? You need ordinary reading skills for this orientation. Allow about 10 minutes for reading and 10 for practice. These are study estimates. The small script completes in under a second after Python starts on the build machine.
+<a id="lesson-0-1-part-1"></a>
 
-A **chapter** gathers a broad subject. A **topic** teaches part of that subject. A **section** teaches a smaller step on its own page. Subtopics stay on their topic page and subsections stay on their section page. A practical quiz follows each of these teaching units. Try it before opening the worked answer.
+<p class="lesson-band"><strong>Topic 0.1 / Steps 1–3 · Understand the idea</strong></p>
 
-Use these Chapter 32 links as an example of a chapter, topic and section. [Chapter 32](../../32-getting-started-from-zero/README.md) contains [Files and folders](../../32-getting-started-from-zero/01-files-and-folders/README.md). That topic contains [Open and save a course project](../../32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md). Read the title at each stop and use the parent or chapter link to move back. The root [course home](../../README.md) and [glossary](../../docs/glossary.md) remain available throughout.
+<a id="lesson-0-1-step-1"></a>
 
-A file ending in `.md` is a Markdown document. Open it in your editor's preview to see links, tables and pictures. A folder's README is its opening page. A path such as `examples/hello.py` tells you to enter the examples folder and find hello.py there. Chapter numbers keep references stable. The optional beginner path starts with Chapter 32 because its file skills make the later material usable. The main route starts at Chapter 00, and its **Next** controls follow Chapters 00–40 in order. The [chapter directory](../../docs/chapters.md) records current delivery status.
+## 1. Introduction: build intuition
 
-Each unit gives an outcome, starting skills, a hand example, a matching picture and Python example, then a quiz, optional hint, separate answer and retry. A study-time estimate describes reading and practice. Computer runtime measures how long code runs. Allow more study time when a skill is new.
+A classmate asks where the 1 beside the first phone call came from. You can point to the lesson that explains the question, the record that contains the answer, or the file that runs a prediction. Learning to choose the right one saves a lot of searching.
+
+<a id="lesson-0-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+A chapter covers a broad subject. A topic narrows the question, and a section takes one operation apart. Some topics and sections contain a smaller unit on the same page. Its numbered ID and heading still identify it. A folder groups files. Its README is the page to open first. A path gives directions from one folder to a file. Here the raw table lives at `projects/pre-call/data/raw.csv`.
+
+<a id="lesson-0-1-step-3"></a>
+
+## 3. When and where to use it
+
+Use the numbered map when you know what you want to understand. Use a file path when you need the exact record or program. A list of chapter titles can help you choose a subject, but it cannot tell you what happened to this particular customer. For that you need a row and a column.
+
+<a id="lesson-0-1-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 0.1 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-0-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| CSV line | Call ID | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes, 0 = no) |
+|---|---|---|---|---|
+| 2 | call-0-00-0 | blank | phone | 1 |
+| 3 | call-0-00-1 | blank | phone | 0 |
+
+Looking up only “phone” finds both calls. The final digit of the call identifier tells these two records apart. On the first record the 1 is in the outcome column. The blank count is in a different column. These are actual rows from the fictional call table. [Source CSV](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-0-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Read across the header before reading down the numbers. Find `call-0-00-0`, follow it to `subscribed_within_7d`, and read 1 as yes. Now follow it to `prior_contacts` and read the empty cell as unknown. Write your source as “raw.csv, call-0-00-0, subscribed_within_7d”. A classmate can repeat this lookup even if the table has been sorted.
+
+**Miniature practice.** Follow one chapter, topic and section before locating the pre-call program.
 
 ![Read from the top box to the bottom. Each step opens a more specific page in the same chapter.](../../assets/figures/00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/figures/example.png)
 
 Read from the top box to the bottom. Each step opens a more specific page in the same chapter.
-
-## Run the matching example
-
-Read the example now or return after [Python setup](../../32-getting-started-from-zero/02-python-setup/01-verify-and-run.md). Python is a program that follows the instructions saved in a file. This example needs Python 3 and its standard library. The course was checked with Python 3.12.10 on Windows. The supplied [worked.py](examples/worked.py) contains the following lines. If you type them yourself, save that file as plain text with the `.py` ending.
 
 ```python
 print("Chapter 32")
@@ -41,7 +88,7 @@ print("Topic 32.1")
 print("Section 32.1.1")
 ```
 
-Open a terminal in the course folder containing the main README.md. Enter this command there, then press Enter.
+Run the miniature from the course folder.
 
 ```text
 python 00-start-here-and-choose-a-learning-path/01-how-the-course-is-organized/examples/worked.py
@@ -55,7 +102,34 @@ Topic 32.1
 Section 32.1.1
 ```
 
-Each print line displays text between quotation marks. Parentheses enclose that text. The three lines reproduce the same order as the diagram. Change the final line to name the next page you intend to open. If Python reports that the file cannot be found, check the current folder and the spelling of its path. If it reports SyntaxError, compare the quotation marks and round brackets with the supplied file. The shell's command prompt is supplied by the terminal. Type only the command above.
+[Complete miniature program](examples/worked.py)
+
+**At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(rows[0]["subscribed_within_7d"])`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
+
+**Follow the worked program for 0.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · first line | <code>Chapter 32</code> |
+| Terminal · final line | <code>Section 32.1.1</code> |
+
+<a id="lesson-0-1-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 0.1 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-0-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Different files answer different questions about the same call. `contract.py` identifies valid records before the split. `evaluate.py` selects the two input columns and trains on the first group. `service.py` reads saved parameters and calculates a new estimate. Look up the column selection before concluding that every column in the CSV feeds the model. [Complete training, split, evaluation and frozen export](../../projects/pre-call/evaluate.py) · [Worked model comparison](../../projects/pre-call/lesson.md#training-and-evaluation)
+
+<a id="lesson-0-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+![Browser sends a request. Validation precedes saved preprocessing and prediction. A response carries the result back to the display.](../../assets/figures/pre-call/request-flow.png)
+
+Use the diagram as an index. The blank first contact count originates in the CSV, becomes `null` in the request from `index.html`, and becomes 3 inside `service.predict`. The response displays 29.5%. If the number drawn on the page is wrong, compare the response and the display formatting before inspecting training. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-1"></a>
 
@@ -70,11 +144,26 @@ The chapter index lists setup after files and folders. A section ID has one more
 
 </details>
 
-[Worked answer](solutions/answer.md) · [Fresh retry](practice/retry.md)
+[Worked answer](solutions/answer.md#miniature-practice-solution) · [Fresh retry](practice/retry.md)
 
 **Readiness check.** You are ready when your result agrees with the evidence in the answer and you can explain it using the declared inputs. If you need help, revisit this worked example, close the answer, and complete the linked fresh retry. Keep normal navigation available while you practice.
 
 [Sources](../sources.md)
+
+<a id="lesson-0-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A curriculum ID locates an explanation. A path, record identifier and field name locate evidence.
+
+**Check your understanding.** Which reference identifies the first customer’s eventual answer more precisely, “phone” or a call ID plus a column?
+
+**Try it.** Find the outcome for call-0-00-1. Name the source file and the two columns you used.
+
+[Check your answers](solutions/answer.md)
+
+Next, choose a study order that lets you reproduce a lookup yourself.
+
 <!-- learning-navigation: start 0.1 bottom -->
 
 > [!TIP]

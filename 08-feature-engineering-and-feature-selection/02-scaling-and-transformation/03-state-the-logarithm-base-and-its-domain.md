@@ -1,5 +1,21 @@
 <!-- node-id: 8.2.3; role: section -->
 # State the logarithm base and its domain
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.2 Feature Scaling and Transformation](README.md#choose-a-scale-in-the-fitting-partition) → 8.2.3 Log Transformation (Log Scaling)
+
+**Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. State the logarithm base and its domain](#lesson-8-2-3-part-1) · [2. Make small count changes visible](#lesson-8-2-3-part-2) · [3. Follow the prediction to the client](#lesson-8-2-3-part-3) · [Practice and answers](#lesson-8-2-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 8.2.3 top -->
 
 > [!NOTE]
@@ -15,17 +31,95 @@
 
 <!-- learning-navigation: end 8.2.3 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-8-2-3-part-1"></a>
 
-Which operation produces zero,one,two,three from 1,10,100,1000? Base-ten log without an offset does. Adding one changes those values. Natural log of one plus x is called log1p and uses base e. Natural log1p at zero gives zero and is defined for x greater than negative one.
+<p class="lesson-band"><strong>Section 8.2.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-8-2-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Would you describe the move from no previous contact to one the same way as the move from five contacts to six? Each adds one, yet the second is a much smaller relative change.
+
+<a id="lesson-8-2-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+A logarithm reverses exponentiation. The natural logarithm uses the base e, about 2.718. The rule here computes the logarithm of one plus the count, written ln(1 + count). The added one gives a defined result for zero contacts.
+
+For zero contacts, ln(1 + 0) = 0. For one contact, ln(2) ≈ 0.693147. For three, ln(4) ≈ 1.386294. Doubling the quantity inside the logarithm adds the same distance. The model still learns its missing-count replacement on training customers.
+
+**Miniature example.** Which operation produces zero,one,two,three from 1,10,100,1000? Base-ten log without an offset does. Adding one changes those values. Natural log of one plus x is called log1p and uses base e. Natural log1p at zero gives zero and is defined for x greater than negative one.
 
 For counts or positive prices, a log can compress a long right tail and express multiplicative differences more gently. It need not make a distribution normal. Match base, offset and units across a figure and model. A model fitted to log targets needs inverse transformation and evaluation in original units when the project asks about currency errors; exponentiating a mean log prediction is not automatically an unbiased original-scale mean.
+
+<a id="lesson-8-2-3-step-3"></a>
+
+## 3. When and where to use it
+
+Use this fixed transformation when you want smaller gaps at larger counts and the raw domain permits it. Choosing a logarithm is a modeling decision. The observed contact counts run only from zero to five, so measure whether it helps.
+
+<a id="lesson-8-2-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 8.2.3 / Steps 4–5 · Make small count changes visible</strong></p>
+
+<a id="lesson-8-2-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** These two events are in the earliest training cohort of the shared synthetic CSV. The counts and eventual outcomes were recorded for different customers. Neither row tells us the outcome of an invented request. [Data and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Source event | Earlier contacts (count) | Planned channel | Subscribed within 7 days |
+|---|---:|---|---|
+| call-0-01-0 | 1 | email | No |
+| call-0-05-0 | 5 | email | Yes |
+
+**Constructed probes.** In the boundary check, the training minimum is 0 and the maximum is 5. Six is a valid whole count beyond the maximum. A raw count of −1 would fail validation before any transformation.
+
+**Miniature example.**
 
 ![Input query → 100. Fitting and representation → State the logarithm base and its domain. Checked result → 4.615.](../../assets/figures/08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-3.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching result in the program output. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-8-2-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Work the calculation in step 2 before running the code. Fit the median replacement on the earliest 96 calls and reuse it wherever the count is blank. The experiment then applies the selected transformation to counts while preserving the ordered channel indicators.
+
+**Executed before and after.** The third column lets you check whether this operation changes other positions in the input vector.
+
+| Constructed request (email) | Transformed count coordinate | Email indicator after transformation |
+|---|---|---|
+| 0 earlier contacts | 0 | 1 |
+| 1 earlier contacts | 0.693147 | 1 |
+| 3 earlier contacts | 1.386294 | 1 |
+| 5 earlier contacts | 1.791759 | 1 |
+| 6 earlier contacts | 1.94591 | 1 |
+
+Run `python projects/pre-call/scaling_lab.py` from the course folder. For the shorter excerpt below, start Python in `projects/pre-call`. Each output row pairs one probe with its numerical model inputs. [Complete experiment and plotting code](../../projects/pre-call/scaling_lab.py)
+
+    from scaling_lab import experiment
+
+    results = experiment()
+    counts = results["probe_counts"]
+    vectors = results["methods"]["log1p"]["probe_vectors"]
+    for count, values in zip(counts, vectors):
+        print(count, values)
+
+**Follow the worked program for 8.2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>100</code> |
+| Terminal · final line | <code>100.0</code> |
+
+**Run the miniature calculation.**
+
+
 
 ## Run and inspect
 
@@ -60,6 +154,48 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 Natural and base-ten logs differ. expm1 inverts log1p for this exact deterministic value; prediction bias is a separate question. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<a id="lesson-8-2-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 8.2.3 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-8-2-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Fit the same logistic classifier on the same 96 training calls for each ruler. A logistic classifier estimates a probability for a yes-or-no outcome. Evaluate each candidate on the next 96 calls from different customers. The Brier score averages squared differences between the estimated probabilities and the observed zeros or ones. For a probability of 0.3 and a subscription, one error term is (0.3 − 1)² = 0.49. Smaller averages mean estimates closer to the observed outcomes.
+
+| Executed comparison | Development Brier score |
+|---|---|
+| Raw count and channel indicators | 0.222200 |
+| Log1p representation | 0.220948 |
+
+These uncalibrated candidates answer a development question on fictional calls. The browser continues to use its separately calibrated, saved model with the training median, standardization constants and channel order stored together. [Candidate fits](../../projects/pre-call/scaling_lab.py) · [Training and final evaluation](../../projects/pre-call/evaluate.py) · [Saved model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-8-2-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The form sends 0 prior contacts and the name email. The log1p experiment runs offline. The browser backend always validates the raw values and applies its own stored standardization before predicting.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 0,
+      "channel": "email"
+    }
+
+**Executed frozen scorer response**
+
+    {
+      "probability_subscribed": 0.34841506798386157,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+**Expected display from this response.** 34.8% estimated chance. The client also shows the contact action and the model version. A negative integer sent directly to the API returns HTTP 400. On a network failure the form clears the old estimate. [Architecture diagram](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py)
+
 <a id="quiz-8-2-3"></a>
 
 ## Practical quiz
@@ -78,6 +214,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-8-2-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Adding one makes the logarithm’s input one when the count is zero. Its logarithm is zero.
+
+**Check your understanding.** Why does a recorded zero work with log1p?
+
+**Try it.** Calculate the gap from zero to one and the gap from five to six using the displayed coordinates.
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-2-3)
+
+**Continue.** [8.2.4 · Measure robust scaling with an explicit quartile rule](04-measure-robust-scaling-with-an-explicit-quartile-rule.md#measure-robust-scaling-with-an-explicit-quartile-rule). If extremes matter, compare median and interquartile range with mean and standard deviation.
+
 <!-- learning-navigation: start 8.2.3 bottom -->
 
 > [!TIP]

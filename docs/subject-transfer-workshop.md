@@ -1,5 +1,11 @@
 # Subject transfer workshop: 19 introductory requirements
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** How would you recognize the same scalar or vector in a differently named example? Use [the data in lesson 2.1.1](../02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md#lesson-2-1-1-step-4) and [its worked reasoning](../02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md#lesson-2-1-1-step-5) to make a prediction. After the lab, [trace the application response](../02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md#lesson-2-1-1-step-7) and [try the lesson exercise](../02-mathematical-foundations/01-linear-algebra/01-vectors-and-matrices.md#lesson-2-1-1-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -1002,3 +1008,10 @@ The adopted label is replicable. The universal causal/accuracy claim goes beyond
 Run results establish the stated computations and file/process behaviors. A completed exercise also needs your interpretation. This companion keeps the earlier inventory and source-unit fingerprints intact; it does not retroactively label the original introductory units substantial. The lead reviewed the 19 transfer solutions, replayed their changed-input calculations and checked the paper terminology against Section 2.1. [Independent solution checks](../tools/check_transfer_solutions.py)
 
 [Return to the traceability review](traceability-cross-review.md) · [Chapter directory](chapters.md) · [Accessibility review](accessibility-release-review.md)
+
+
+## Connection to the shared call project
+
+When moving a method to another subject, identify one observation the method requires and one combination the available sample never shows. State the resulting limit on the inference.
+
+From the course folder, run `python projects/pre-call/course_cases.py support`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

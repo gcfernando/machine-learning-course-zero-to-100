@@ -1,5 +1,21 @@
 <!-- node-id: 6.1.1; role: section -->
 # Profile a permitted fitting cohort
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [6 Exploratory Data Analysis (EDA)](../README.md#exploratory-data-analysis) → [6.1 Goals of EDA](README.md#ask-questions-of-the-training-records) → 6.1.1 Profile Development Data
+
+**Before you begin.** [1.2.2 · Filter a DataFrame and preserve row identity](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/02-pandas-and-polars.md#select-rows-from-a-named-table) · [5.1.1 · Understand the use case and its baseline](../../05-problem-framing-and-data-collection/01-problem-definition/01-understand-the-use-case-and-its-baseline.md#understand-the-use-case-and-its-baseline) · [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Profile a permitted fitting cohort](#lesson-6-1-1-part-1) · [2. Profile a permitted fitting cohort](#lesson-6-1-1-part-2) · [3. Why avoid inspecting final outcomes when choosing an exploratory feature?](#lesson-6-1-1-part-3) · [Practice and answers](#lesson-6-1-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 6.1.1 top -->
 
 > [!NOTE]
@@ -15,13 +31,72 @@
 
 <!-- learning-navigation: end 6.1.1 top -->
 
-Does the difference between two channel groups justify changing a delivery policy? Start with counts and a declared split. Both groups here contain six training orders.
+</details>
+
+<a id="lesson-6-1-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 6.1.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-6-1-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Does the difference between two channel groups justify changing a delivery policy?
+
+Freeze which rows may inform exploration before looking for useful patterns. In the worked program, start with <code>intervals</code> at <code>[[0.299988, 0.903231], [0, 0.390343]]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-6-1-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+Start with counts and a declared split. Both groups here contain six training orders.
 
 Count the late orders in each channel. Web has zero late orders out of six and phone has four out of six. Divide by six to get observed rates zero and about 0.667. A small sample leaves considerable uncertainty. The bars below add approximate 95% Wilson intervals under an independent Bernoulli sampling model. The real process may have group or time dependence, which would require a different uncertainty method.
+
+**In the shared project.** Exploring data means inspecting examples, counts, distributions and relationships before drawing conclusions. A distribution tells you which values occur and how often.
+
+<a id="lesson-6-1-1-step-3"></a>
+
+## 3. When and where to use it
+
+Declare the fitting cutoff and customer groups before calculating a profile that will inform preprocessing.
+
+<a id="lesson-6-1-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 6.1.1 / Steps 4–5 · Profile a permitted fitting cohort</strong></p>
+
+<a id="lesson-6-1-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Opportunity date (UTC) | Earlier contacts (count) | Planned channel | Outcome released (UTC) |
+|---|---|---|---|---|
+| call-0-00-0 | 2025-01-01 | blank | phone | 2025-01-11 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 2025-01-18 |
+| call-1-00-0 | 2025-02-05 | blank | phone | 2025-02-15 |
+
+Two events share one customer. The first call from the next cohort comes later and belongs to a different customer.
+
+**Miniature example.**
 
 ![Profile a permitted fitting cohort. Intervals describe the assumed sampling procedure.](../../assets/figures/06-exploratory-data-analysis-eda/01-goals-of-eda/figures/6.1.1.png)
 
 Intervals describe the assumed sampling procedure. They do not assign a probability that one observed order will be late. Channel and other features can be related, so association alone does not establish a causal channel effect. The synthetic rows deliberately place all late events in one channel. Keep the decision in the notebook's decision log as a hypothesis. Confirm which fields exist at submission before using them. Customer disjointness and label maturity are split integrity checks. Choosing a feature after viewing labels is a model decision and belongs inside development.
+
+<a id="lesson-6-1-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 6.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 12 · <code>intervals</code> | <code>[[0.299988, 0.903231], [0, 0.390343]]</code> |
+| Terminal · final line | <code>Wilson95 [[0.3, 0.903], [0.0, 0.39]]</code> |
+
+**Run the miniature calculation.**
 
 ## Run the matching profile
 
@@ -56,6 +131,66 @@ Wilson95 [[0.3, 0.903], [0.0, 0.39]]
 
 The loader reads only data/train.csv. Square brackets select named fields, a dot selects a library method, and parentheses supply its inputs. Read each displayed count with its stated denominator. If the file cannot be found, return to the folder containing the course README and rerun the documented command. A missing import means the selected interpreter needs the [chapter requirements](../requirements.txt). Install them using `python -m pip install -r 06-exploratory-data-analysis-eda/requirements.txt`.
 
+<details markdown="1"><summary>Shared project comparison · split</summary>
+
+**Hand check on the call records.** Keep each customer's events together. Compare the latest training label, January 27, with the first calibration call, February 5. All 96 training answers are available before calibration begins.
+
+From the course folder run `python projects/pre-call/course_cases.py split`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (split)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `sizes` = `[96, 96, 96, 96]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    split = run(["split"])["split"]
+    print(list(zip(split["roles"], split["sizes"])))
+    print(split["last_earliest_cohort_label"] < split["first_calibration_prediction"])
+
+</details>
+
+<a id="lesson-6-1-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 6.1.1 / Steps 6–7 · Why avoid inspecting final outcomes when choosing an exploratory feature?</strong></p>
+
+<a id="lesson-6-1-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A choice guided by those outcomes consumes the independence needed for the final estimate.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-6-1-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Freeze which rows may inform exploration before looking for useful patterns.
+
+The server loads parameters learned earlier. A new prediction request belongs to none of the fitting or calibration jobs and cannot update their constants.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-6-1-1"></a>
 
 ## Practical quiz
@@ -73,6 +208,21 @@ Start with a small table on paper. Keep every input row visible and write the un
 You are ready when your output matches your hand calculation and your explanation respects the split and observation unit. If you got stuck, revisit the figure and try the fresh retry.
 
 [Chapter and split contract](../README.md) · [Course home](../../README.md) · [Sources](../sources.md)
+
+<a id="lesson-6-1-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Freeze which rows may inform exploration before looking for useful patterns.
+
+**Check your understanding.** Why avoid inspecting final outcomes when choosing an exploratory feature?
+
+**Try it.** Why would using the final 96 calls to choose a missing-value rule invalidate a fitting-only profile?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-6-1-1)
+
+**Continue.** [6.2 · Give each field a meaning before converting it](../02-understanding-data-types/README.md#give-each-field-a-meaning-before-converting-it). Give each column a meaning and a time of availability before converting its type.
+
 <!-- learning-navigation: start 6.1.1 bottom -->
 
 > [!TIP]

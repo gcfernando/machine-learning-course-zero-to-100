@@ -1,5 +1,31 @@
 <!-- node-id: 8.3; role: topic -->
 # Build a feature that exists at prediction time
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → 8.3 Feature Construction
+
+**Numbered learning map**
+
+| Unit | Level | What you will learn |
+|---|---|---|
+| 8.3.1 | Section | [Declare bin edges and boundary inclusion](01-declare-bin-edges-and-boundary-inclusion.md#declare-bin-edges-and-boundary-inclusion) |
+| 8.3.2 | Section | [Inspect polynomial terms and interactions](02-inspect-polynomial-terms-and-interactions.md#inspect-polynomial-terms-and-interactions) |
+| 8.3.3 | Section | [Give domain features units and a cutoff](03-give-domain-features-units-and-a-cutoff.md#give-domain-features-units-and-a-cutoff) |
+| 8.3.4 | Section | [Bound automated feature generation](04-bound-automated-feature-generation.md#bound-automated-feature-generation) |
+| 8.3.5 | Section | [Check spline boundaries and historical windows](05-check-spline-boundaries-and-historical-windows.md#check-spline-boundaries-and-historical-windows) |
+
+**Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Build a feature that exists at prediction time](#lesson-8-3-part-1) · [2. Build a feature that exists at prediction time](#lesson-8-3-part-2) · [3. Why exclude a very predictive post-call duration?](#lesson-8-3-part-3) · [Practice and answers](#lesson-8-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 8.3 top -->
 
 > [!NOTE]
@@ -15,17 +41,73 @@
 
 <!-- learning-navigation: end 8.3 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-8-3-part-1"></a>
 
-Can a useful feature be computed when a prediction is needed? A feature is a representation of known input. From an order’s item count and total weight, derive weight per item if the count is positive. For three items weighing six kg, the ratio is two kg per item. Define what to do for zero count before dividing.
+<p class="lesson-band"><strong>Topic 8.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-8-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Can a useful feature be computed when a prediction is needed?
+
+Construct features only from records already available at prediction time. In the worked program, start with <code>query</code> at <code>[3, 6]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-8-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+A feature is a representation of known input. From an order’s item count and total weight, derive weight per item if the count is positive. For three items weighing six kg, the ratio is two kg per item. Define what to do for zero count before dividing.
 
 Construction includes bins, polynomial terms, domain ratios, text lengths, time lags, point-in-time aggregates and learned representations. The timestamp when a source becomes available matters as much as the event timestamp. Using a delivery's eventual duration in a feature for a submitted order leaks its answer. Record names, units, schema and missing-history rules, and evaluate whether the new representation helps a development baseline.
+
+**In the shared project.** Feature engineering builds useful inputs out of available measurements. Feature selection chooses which to keep. A transformation learned using later rows gives the model information it would not have had.
+
+<a id="lesson-8-3-step-3"></a>
+
+## 3. When and where to use it
+
+Construct a derived feature only from inputs whose values are available by the prediction instant.
+
+<a id="lesson-8-3-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 8.3 / Steps 4–5 · Build a feature that exists at prediction time</strong></p>
+
+<a id="lesson-8-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Opportunity date (UTC) | Earlier contacts (count) | Planned channel | Outcome released (UTC) |
+|---|---|---|---|---|
+| call-0-00-0 | 2025-01-01 | blank | phone | 2025-01-11 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 2025-01-18 |
+
+The label is released ten days after each call. Duration is recorded after contact begins.
+
+**Miniature example.**
 
 ![Input query → (3,6). Fitting and representation → Build a feature that exists at prediction time. Checked result → 2.0.](../../assets/figures/08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching result in the program output. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-8-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 8.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>query</code> | <code>[3, 6]</code> |
+| Line 2 · <code>items</code> | <code>3</code> |
+| Line 2 · <code>weight_kg</code> | <code>6</code> |
+| Terminal · final line | <code>kg per item</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -57,6 +139,73 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 A ratio needs valid numerator/denominator units and a declared zero policy. Inputs must be available at the prediction cutoff. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · timing</summary>
+
+**Hand check on the call records.** Start at January 1. Its seven-day outcome is recorded on January 11. At prediction time pass only earlier contact count and planned channel, then join the eventual answer using the event ID.
+
+From the course folder run `python projects/pre-call/course_cases.py timing`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (timing)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `outcome_available_after_days` = `10`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    from datetime import datetime
+    row = train[0]
+    start = datetime.fromisoformat(row["prediction_time_utc"])
+    available = datetime.fromisoformat(row["label_available_at_utc"])
+    print((available - start).days)
+
+</details>
+
+<a id="lesson-8-3-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 8.3 / Steps 6–7 · Why exclude a very predictive post-call duration?</strong></p>
+
+<a id="lesson-8-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+It reveals information from after the decision. An offline score using it cannot be reproduced before the call.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-8-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Construct features only from records already available at prediction time.
+
+Submit the request before contact begins. The browser has no field for eventual duration or subscription, and the backend rejects extra fields.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-8-3"></a>
 
 ## Practical quiz
@@ -83,6 +232,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 - [8.3.3 — Give domain features units and a cutoff](03-give-domain-features-units-and-a-cutoff.md)
 - [8.3.4 — Bound automated feature generation](04-bound-automated-feature-generation.md)
 - [8.3.5 — Check spline boundaries and historical windows](05-check-spline-boundaries-and-historical-windows.md)
+
+<a id="lesson-8-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Construct features only from records already available at prediction time.
+
+**Check your understanding.** Why exclude a very predictive post-call duration?
+
+**Try it.** Which derived input can be computed before contact: the square of prior_contacts or the eventual call duration per prior contact?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-3)
+
+**Continue.** [8.3.1 · Declare bin edges and boundary inclusion](01-declare-bin-edges-and-boundary-inclusion.md#declare-bin-edges-and-boundary-inclusion). Define interval edges and tell the learner where an exact boundary value goes.
+
 <!-- learning-navigation: start 8.3 bottom -->
 
 > [!TIP]

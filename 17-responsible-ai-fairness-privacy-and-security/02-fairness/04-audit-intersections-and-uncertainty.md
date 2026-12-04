@@ -1,5 +1,21 @@
 <!-- node-id: 17.2.4; role: section -->
 # Audit intersections and uncertainty
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [17 Responsible AI: Fairness, Privacy, and Security](../README.md#responsible-ai-fairness-privacy-and-security) → [17.2 Fairness and Bias](README.md#compare-harms-using-an-explicit-decision-policy) → 17.2.4 Fairness Auditing
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Audit intersections and uncertainty](#lesson-17-2-4-part-1) · [2. Audit intersections and uncertainty](#lesson-17-2-4-part-2) · [3. Why do uncertainty and group counts matter in an intersectional audit?](#lesson-17-2-4-part-3) · [Practice and answers](#lesson-17-2-4-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 17.2.4 top -->
 
 > [!NOTE]
@@ -15,15 +31,73 @@
 
 <!-- learning-navigation: end 17.2.4 top -->
 
-[Chapter](../README.md) · [Home](../../README.md)
+</details>
 
-Could a group average hide an intersection? Group A contains two region slices,each with different observation counts. Report the total and errors for each intersection before pooling. A zero error count in one observed case offers weak evidence about the population. Missing group values and missing outcomes need their own coverage report.
+<a id="lesson-17-2-4-part-1"></a>
+
+<p class="lesson-band"><strong>Section 17.2.4 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-17-2-4-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Could a group average hide an intersection?
+
+Slicing 48 customers into several intersections can leave very few independent observations.
+
+<a id="lesson-17-2-4-step-2"></a>
+
+## 2. What it is and why it matters
+
+Group A contains two region slices,each with different observation counts. Report the total and errors for each intersection before pooling. A zero error count in one observed case offers weak evidence about the population. Missing group values and missing outcomes need their own coverage report.
 
 Choose slices relevant to a plausible harm before inspecting final results, and record exploratory analyses separately. Many slice comparisons can produce chance extremes. Quantify uncertainty using an approach respecting dependencies and sampling. The small arithmetic below exposes denominators without pretending four tiny counts establish fairness.
+
+**In the shared project.** A policy maps a score to an action. A harm is an adverse consequence of an action or error. To evaluate harm across groups, specify whose decisions are counted and which outcomes are observable.
+
+<a id="lesson-17-2-4-step-3"></a>
+
+## 3. When and where to use it
+
+Inspect intersections when aggregate rates conceal differences, and flag estimates based on very few observations.
+
+<a id="lesson-17-2-4-part-2"></a>
+
+<p class="lesson-band"><strong>Section 17.2.4 / Steps 4–5 · Audit intersections and uncertainty</strong></p>
+
+<a id="lesson-17-2-4-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Customer ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|---|
+| call-0-00-0 | customer-0-00 | blank | phone | 1 |
+| call-0-00-1 | customer-0-00 | blank | phone | 0 |
+| call-0-01-0 | customer-0-01 | 1 | email | 0 |
+| call-0-01-1 | customer-0-01 | 1 | email | 1 |
+
+Two calls by one person can be related. There are fewer independently sampled people than call records.
+
+**Miniature example.**
 
 ![A/north errors0,total1. A/south errors3,total9. B/north errors1,total2. Show every slice denominator.](../../assets/figures/17-responsible-ai-fairness-privacy-and-security/02-fairness/figures/17.2.4.png)
 
 Read the boxes from top to bottom. Start with the inputs and follow the calculation. The labels give a complete text equivalent.
+
+<a id="lesson-17-2-4-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 17.2.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>slices</code> | <code>{&#x27;A/north&#x27;: [0, 1], &#x27;A/south&#x27;: [3, 9], &#x27;B/north&#x27;: [1, 2], &#x27;B/south&#x27;: [2, 8]}</code> |
+| Terminal · final line | <code>B/south 2 8 0.25</code> |
+
+**Run the miniature calculation.**
 
 ## Run the calculation
 
@@ -44,7 +118,66 @@ B/north 1 2 0.5
 B/south 2 8 0.25
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** A/north has zero selections in just one case. A/south has three in nine. Keep each denominator next to its rate so the least observed intersection is immediately visible.
+
+<details markdown="1"><summary>Shared project comparison · uncertainty</summary>
+
+**Hand check on the call records.** Draw 48 training customers with replacement, including both calls whenever a customer is picked. A draw still contains 96 events. Repeat 1,000 times with seed 42 and take the middle 95% of the resulting rates; the endpoints round to 0.2289 and 0.3646.
+
+From the course folder run `python projects/pre-call/course_cases.py uncertainty`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (uncertainty)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `percentile_interval` = `[0.2289, 0.3646]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    sample = run(["uncertainty"])["uncertainty"]
+    print(sample["customers"], sample["resamples"], sample["percentile_interval"])
+
+</details>
+
+<a id="lesson-17-2-4-part-3"></a>
+
+<p class="lesson-band"><strong>Section 17.2.4 / Steps 6–7 · Why do uncertainty and group counts matter in an intersectional audit?</strong></p>
+
+<a id="lesson-17-2-4-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Slicing 48 customers into several intersections can leave very few independent observations. Show counts and uncertainty alongside rates.
+
+On the final 96 opportunities the fitted probabilities scored 0.215159 versus 0.210938 for the constant baseline. Both policies marked all 96 calls for contact. A measured difference in probability error can coexist with identical actions.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-17-2-4-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Show counts and uncertainty alongside rates.
+
+The displayed number is a single calibrated estimate. The separate resampling interval measures uncertainty about a group rate and has no field in this response.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-17-2-4"></a>
 
@@ -64,6 +197,21 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+<a id="lesson-17-2-4-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Slicing 48 customers into several intersections can leave very few independent observations. Show counts and uncertainty alongside rates.
+
+**Check your understanding.** Why do uncertainty and group counts matter in an intersectional audit?
+
+**Try it.** One subgroup shows one positive out of one call and another shows 50 out of 100. What should accompany a comparison of their rates?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-17-2-4)
+
+**Continue.** [17.2.5 · Combine fairness evidence with recourse](05-combine-fairness-evidence-with-recourse.md#combine-fairness-evidence-with-recourse). A person cannot change a historical contact count after the fact. Separate a possible data correction from actionable recourse.
+
 <!-- learning-navigation: start 17.2.4 bottom -->
 
 > [!TIP]

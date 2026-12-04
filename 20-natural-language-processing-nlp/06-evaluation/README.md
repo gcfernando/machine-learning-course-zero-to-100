@@ -1,5 +1,27 @@
 <!-- node-id: 20.6; role: topic -->
 # Score complete entity spans separately from tokens
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.6 NLP Evaluation
+
+**Numbered learning map**
+
+| Unit | Level | What you will learn |
+|---|---|---|
+| 20.6.1 | Section | [Keep documents disjoint and align subwords to characters](01-keep-documents-disjoint-and-align-subwords-to-characters.md#keep-documents-disjoint-and-align-subwords-to-characters) |
+
+**Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Score complete entity spans separately from tokens](#lesson-20-6-part-1) · [2. Score complete entity spans separately from tokens](#lesson-20-6-part-2) · [3. What annotations are required for entity-span evaluation?](#lesson-20-6-part-3) · [Practice and answers](#lesson-20-6-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 20.6 top -->
 
 > [!NOTE]
@@ -15,19 +37,75 @@
 
 <!-- learning-navigation: end 20.6 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-20-6-part-1"></a>
 
-What counts as a correct entity? In “Ada Lane met Acme,” the gold person entity spans characters [0,8) with type PER. A prediction [0,3) recognizes only Ada and fails exact entity matching. At entity level there is one false positive and one false negative. Precision and recall are both zero. Token accuracy can still be high because outside tokens are easy or numerous.
+<p class="lesson-band"><strong>Topic 20.6 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-20-6-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What counts as a correct entity?
+
+Entity evaluation requires the original text plus labeled span boundaries. In the worked program, start with <code>query</code> at <code>[0, 3, &#x27;PER&#x27;]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-20-6-step-2"></a>
+
+## 2. What it is and why it matters
+
+In “Ada Lane met Acme,” the gold person entity spans characters [0,8) with type PER. A prediction [0,3) recognizes only Ada and fails exact entity matching. At entity level there is one false positive and one false negative. Precision and recall are both zero. Token accuracy can still be high because outside tokens are easy or numerous.
 
 This explicit local protocol requires matching start, end and type. CoNLL-style benchmark evaluation uses its annotation and boundary conventions; follow the selected protocol exactly rather than substituting a token score. State micro/macro aggregation and undefined denominators. An exact boundary with the wrong type also fails.
 
 BLEU compares modified n-gram precision with a brevity penalty under tokenization/reference conventions; chrF uses character n-grams and can be useful for inflection. ROUGE measures reference overlap, often recall-oriented, for summaries. BERTScore compares contextual token representations and depends on its encoder. None alone proves factual consistency, adequacy or utility. Perplexity depends on tokenizer, probability normalization and token count. Human evaluation needs a rubric and uncertainty; LLM judging needs leakage, bias and agreement checks in Chapter 23.5. Report language/length slices and use disjoint documents.
 
+**In the shared project.** Natural language processing works with human language. A document is one text example; a token is a piece of it used by a program. Token identity, order and the original text may all matter.
+
+<a id="lesson-20-6-step-3"></a>
+
+## 3. When and where to use it
+
+Evaluate complete entities when a partially correct span is unusable downstream.
+
+<a id="lesson-20-6-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 20.6 / Steps 4–5 · Score complete entity spans separately from tokens</strong></p>
+
+<a id="lesson-20-6-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The CSV stores identifiers, timestamps, two input features and eventual outcomes. A channel named phone supplies no audio recording.
+
+**Miniature example.**
+
 ![Input query (0, 3, "PER") predicts only part of the gold entity. Exact entity precision, recall and F1 are 0.0; token accuracy is 0.75.](../../assets/figures/20-natural-language-processing-nlp/06-evaluation/figures/20-6.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the program’s final output line. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-20-6-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 20.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>query</code> | <code>[0, 3, &#x27;PER&#x27;]</code> |
+| Line 4 · <code>tp</code> | <code>0</code> |
+| Line 12 · <code>kind</code> | <code>&#x27;PER&#x27;</code> |
+| Terminal · final line | <code>0.75</code> |
+
+**Run the miniature calculation.**
 
 ![The gold person span starts at index 0 and stops before index 8. The prediction stops before index 3 and misses Lane.](../../assets/figures/20-natural-language-processing-nlp/06-evaluation/figures/entity-boundary.png)
 
@@ -72,6 +150,74 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 An entity requires the exact span and type. Token accuracy is a diagnostic with a different unit and can obscure boundary errors. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · metadata</summary>
+
+**Hand check on the call records.** Count the model inputs available before the call: one earlier-contact count and one channel name. The target, duration and IDs are excluded. Compare these observed types with those required by the worked technique.
+
+From the course folder run `python projects/pre-call/course_cases.py metadata`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (metadata)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `request` = `{"schema": "pre-call-v1", "prior_contacts": 1, "channel": "email"}`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    from orientation import inputs
+    row = train[2]
+    print(sorted(row))
+    print(inputs(row))
+
+</details>
+
+<a id="lesson-20-6-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 20.6 / Steps 6–7 · What annotations are required for entity-span evaluation?</strong></p>
+
+<a id="lesson-20-6-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A model can use only measurements available under its prediction contract. Compare proposed inputs with the actual fields before attempting a new fit. Keep missing modalities out of the service.
+
+Entity evaluation requires the original text plus labeled span boundaries. The two word-like channel categories provide neither.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-20-6-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The two word-like channel categories provide neither.
+
+The two form inputs cannot carry a document, recording, image or later outcome. A technique requiring additional observations needs its own data and contract before it could enter this flow.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-20-6"></a>
 
 ## Practical quiz
@@ -94,6 +240,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 ## Sections
 
 - [20.6.1 — Keep documents disjoint and align subwords to characters](01-keep-documents-disjoint-and-align-subwords-to-characters.md)
+
+<a id="lesson-20-6-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Entity evaluation requires the original text plus labeled span boundaries. The two word-like channel categories provide neither.
+
+**Check your understanding.** What annotations are required for entity-span evaluation?
+
+**Try it.** A reference entity spans “North Road” but the model returns only “Road.” How does exact-span evaluation treat it?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-6)
+
+**Continue.** [20.6.1 · Keep documents disjoint and align subwords to characters](01-keep-documents-disjoint-and-align-subwords-to-characters.md#keep-documents-disjoint-and-align-subwords-to-characters). To assess entity extraction keep whole documents together, much as paired calls stay with their customer. Subwords need offsets into the original text.
+
 <!-- learning-navigation: start 20.6 bottom -->
 
 > [!TIP]

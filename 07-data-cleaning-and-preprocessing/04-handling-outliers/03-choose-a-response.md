@@ -1,5 +1,21 @@
 <!-- node-id: 7.4.3; role: section -->
 # Choose a robust response to an extreme value
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [7 Data Cleaning and Preprocessing](../README.md#data-cleaning-and-preprocessing) → [7.4 Handling Outliers](README.md#handling-outliers) → 7.4.3 Choose a Robust Response to an Extreme Value
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Choose a robust response to an extreme value](#lesson-7-4-3-part-1) · [2. Choose a robust response to an extreme value](#lesson-7-4-3-part-2) · [3. Why can one very large observed count move a mean more than a median?](#lesson-7-4-3-part-3) · [Practice and answers](#lesson-7-4-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 7.4.3 top -->
 
 > [!NOTE]
@@ -15,11 +31,74 @@
 
 <!-- learning-navigation: end 7.4.3 top -->
 
-How does 40 change a typical reading? Add 10, 12, 14, 16, 18 and 40 to get 110. Share across six readings to get about 18.33 units. The two middle readings are 14 and 16. Their equal share is 15 units, the median. Compare the mean with the median before choosing a summary for your question. These numbers alone cannot decide how a future prediction model should handle extremes. Estimate any learned rule inside its permitted training partition.
+</details>
+
+<a id="lesson-7-4-3-part-1"></a>
+
+<p class="lesson-band"><strong>Section 7.4.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-7-4-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+How does 40 change a typical reading?
+
+Compare a robust replacement with a mean on training data before changing the approved artifact. In the worked program, start with <code>readings</code> at <code>[10, 12, 14, 16, 18, 40]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-7-4-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+Add 10, 12, 14, 16, 18 and 40 to get 110. Share across six readings to get about 18.33 units. The two middle readings are 14 and 16. Their equal share is 15 units, the median. Compare the mean with the median before choosing a summary for your question. These numbers alone cannot decide how a future prediction model should handle extremes. Estimate any learned rule inside its permitted training partition.
+
+**In the shared project.** Cleaning repairs or flags records according to explicit rules. Preprocessing converts accepted inputs into the representation a model learned. Some rules are fixed by meaning; others must be learned from earlier examples.
+
+<a id="lesson-7-4-3-step-3"></a>
+
+## 3. When and where to use it
+
+Prefer a robust summary when a few large valid values dominate the center or spread. Document changes to the meaning of the feature.
+
+<a id="lesson-7-4-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 7.4.3 / Steps 4–5 · Choose a robust response to an extreme value</strong></p>
+
+<a id="lesson-7-4-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+
+The first two count cells are empty. A recorded count of one appears on the third row.
+
+![A blank and the fitted replacement give the same phone estimate](../../assets/figures/pre-call/phone-probes.png)
+
+*A blank and the fitted replacement give the same phone estimate.*
+
+**Miniature example.**
 
 ![Meter readings at 10, 12, 14, 16, 18 and 40 units. The gap from 18 to 40 is 22 units.](../../assets/figures/07-data-cleaning-and-preprocessing/04-handling-outliers/figures/7.4.3.png)
 
 Look first at the marks from 10 to 18, then follow the empty gap to 40. Each dot represents one reading. The horizontal axis starts at zero units. The marks share one scale.
+
+<a id="lesson-7-4-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 7.4.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>readings</code> | <code>[10, 12, 14, 16, 18, 40]</code> |
+| Terminal · final line | <code>15.0</code> |
+
+**Run the miniature calculation.**
 
 Work in the course folder. Run `python examples/cleaning/7.4.3.py` to execute these lines.
 
@@ -83,6 +162,71 @@ Zero spread: source review; no division
 
 `min` returns the smaller of a reading and the cap. `zip` visits each label with its matching prediction. A list comprehension computes one distance per development answer. `or` requires the protective branch if either scale is zero. Keep the candidate comparison distinct from the question of whether an observation is valid.
 
+<details markdown="1"><summary>Shared project comparison · missing</summary>
+
+**Hand check on the call records.** Count the known training inputs: 96 − 8 = 88. Sort those 88 and average the two middle entries, both 3. Replace an unknown count with that saved 3. Preserve a recorded zero as zero.
+
+From the course folder run `python projects/pre-call/course_cases.py missing`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (missing)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `stored_replacement` = `3.0`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    from statistics import median
+    known = [r["prior_contacts"] for r in train if r["prior_contacts"] is not None]
+    print(len(known), median(known))
+
+</details>
+
+<a id="lesson-7-4-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 7.4.3 / Steps 6–7 · Why can one very large observed count move a mean more than a median?</strong></p>
+
+<a id="lesson-7-4-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The mean includes its magnitude; the median depends on rank. Both still require valid data and a fixed training partition.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-7-4-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Compare a robust replacement with a mean on training data before changing the approved artifact.
+
+Leave the count empty in the form. It becomes JSON null and the backend substitutes the frozen training median. Typing zero deliberately tests a different request.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": null,
+      "channel": "phone"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.29489906679966865,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-7.4.3"></a>
 
 ## Practical quiz
@@ -101,6 +245,21 @@ Sort first and locate the third reading.
 **Ready?** Explain the result and the source check it supports. If you need help, revisit this worked example and try the linked fresh case. Change one value first, predict the output and run the code to check it.
 
 [Research record](../../docs/cleaning-sources.md) · [Home](../../README.md) · [Chapter](../README.md) · [Topic](README.md)
+
+<a id="lesson-7-4-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Compare a robust replacement with a mean on training data before changing the approved artifact.
+
+**Check your understanding.** Why can one very large observed count move a mean more than a median?
+
+**Try it.** For illustrative counts 1, 2, 3 and 30, which center changes less if 30 is corrected to 4?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-7-4-3)
+
+**Continue.** [7.5 · Give each field a contract](../05-cleaning-specific-data-types/README.md#give-each-field-a-contract). Specify the name, type, unit and time of availability for each field that crosses the app boundary.
+
 <!-- learning-navigation: start 7.4.3 bottom -->
 
 > [!TIP]

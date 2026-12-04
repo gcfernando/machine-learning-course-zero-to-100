@@ -1,5 +1,33 @@
 <!-- node-id: 22; role: chapter -->
 # Recommender systems
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+**Numbered learning map**
+
+| Unit | Level | What you will learn |
+|---|---|---|
+| 22.1 | Topic | [Distinguish a missing interaction from a rejection](01-fundamentals/README.md#distinguish-a-missing-interaction-from-a-rejection) |
+| 22.2 | Topic | [Compare a popularity score and content similarity](02-classical-approaches/README.md#compare-a-popularity-score-and-content-similarity) |
+| 22.3 | Topic | [Inspect a two-tower retrieval score](03-deep-learning-for-recommendations/README.md#inspect-a-two-tower-retrieval-score) |
+| 22.4 | Topic | [Measure what candidate generation leaves out](04-candidate-retrieval-and-vector-search/README.md#measure-what-candidate-generation-leaves-out) |
+| 22.5 | Topic | [State whether the objective scores items or orders](05-learning-to-rank/README.md#state-whether-the-objective-scores-items-or-orders) |
+| 22.6 | Topic | [Read a ranking metric with its denominator](06-evaluation/README.md#read-a-ranking-metric-with-its-denominator) |
+| 22.7 | Topic | [Declare an exploration probability](07-advanced-topics-optional/README.md#declare-an-exploration-probability) |
+
+[Companion files, figures and worked solutions](../docs/companion-files/22.md)
+
+**Reading the evidence.** Observed rows come from the shared synthetic dataset. Manual examples show the arithmetic. Executed results come from running the program. Probes are constructed inputs for testing a boundary.
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Recommender systems](#lesson-22-part-1) · [2. Recommender systems](#lesson-22-part-2) · [3. Why can't the two observed channels reveal what would have happened under every alternative?](#lesson-22-part-3) · [Practice and answers](#lesson-22-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 22 top -->
 
 > [!NOTE]
@@ -13,6 +41,28 @@
 > 📚 [Course index · 00–40](../docs/course-route.md#chapter-22) · 🧭 [Optional suggested routes](../docs/beginner-route.md)
 
 <!-- learning-navigation: end 22 top -->
+
+</details>
+
+<a id="lesson-22-part-1"></a>
+
+<p class="lesson-band"><strong>Chapter 22 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-22-step-1"></a>
+
+## 1. Introduction: build intuition
+
+A colleague wants to recommend email instead of phone. You know which channel was recorded but cannot observe both outcomes for the same opportunity.
+
+A score for calling one customer arrives. Can the client use it as a ranking of several products?
+
+<a id="lesson-22-step-2"></a>
+
+## 2. What it is and why it matters
+
+A recommender scores or orders candidate items for a user. An exposure means an item was shown. A missing interaction may mean the user never saw it.
+
+**Chapter guide and learning sequence**
 
 > [!NOTE]
 > Which items can you recommend, and what feedback do you actually observe? Complete the split, evaluation and representation lessons before this specialization. You will build a popularity baseline, inspect content and embedding scores, separate retrieval from ranking and evaluate a policy on declared exposure pairs. Estimated study time is three to five hours including fresh tasks.
@@ -49,6 +99,120 @@ The [metric-check report](metric-checks.json) records the exact calculations and
 Declare the prediction cutoff, eligible catalog, seen-item policy, observed-feedback mask and tie rule. Fit a training-only baseline. Evaluate the same candidate sets for every compared ranker and report user/item cold-start slices with counts. Separate retrieval quality, offline relevance and online utility. Explain one exposure limitation before proposing a randomized evaluation. Retry with a new eligible-item or user-history case without using future feedback to fit its score.
 
 [Sources](sources.md) ? [Verification and scope](review.md) ? [Course home](../README.md)
+
+<a id="lesson-22-step-3"></a>
+
+## 3. When and where to use it
+
+Use recommendation methods when a decision selects from a candidate set and exposure affects what feedback is observable.
+
+Imagine choosing a channel for a customer.
+
+Inspect whether relevant combinations occur before judging behavior on them. A frozen model may return a score for a valid but unseen combination, without empirical evidence for how good that score is.
+
+<a id="lesson-22-part-2"></a>
+
+<p class="lesson-band"><strong>Chapter 22 / Steps 4–5 · Recommender systems</strong></p>
+
+<a id="lesson-22-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-02-0 | 2 | phone | 0 |
+
+The recorded channel describes what happened. It supplies no probability for how that contact choice was assigned.
+
+![The zero cells identify input combinations absent from training](../assets/figures/pre-call/observed-inputs.png)
+
+*The zero cells identify input combinations absent from training.*
+
+<a id="lesson-22-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Work it through on paper.** A ranking needs a candidate set and comparable scores for those candidates. One subscription probability for one opportunity supplies neither the products nor their relative order.
+
+**Manual calculation or check.** Count training calls with one prior contact and email: 14. With one prior contact and phone: zero. A comparison of outcomes between these two observed groups has an empty denominator on the phone side.
+
+From the course folder run `python projects/pre-call/course_cases.py support`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (support)](../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `count1_phone` = `0`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    from collections import Counter
+    pairs = Counter((r["prior_contacts"], r["channel"]) for r in train)
+    print(pairs[1, "email"], pairs[1, "phone"])
+
+<a id="lesson-22-part-3"></a>
+
+<p class="lesson-band"><strong>Chapter 22 / Steps 6–7 · Why can't the two observed channels reveal what would have happened under every alternative?</strong></p>
+
+<a id="lesson-22-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Inspect whether relevant combinations occur before judging behavior on them. A frozen model may return a score for a valid but unseen combination, without empirical evidence for how good that score is.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../projects/pre-call/evaluate.py) · [saved preprocessing and model](../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-22-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The table shows channels that were recorded, without outcomes for channels never tried.
+
+A valid input can lie in an unobserved part of the training table. An unknown-channel warning checks the name only and cannot certify support for every count-channel combination.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../projects/pre-call/index.html) · [FastAPI handler](../projects/pre-call/browser_app.py) · [validator and frozen scorer](../projects/pre-call/service.py)
+
+<a id="lesson-22-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Imagine choosing a channel for a customer. The table shows channels that were recorded, without outcomes for channels never tried.
+
+**Check your understanding.** Why can't the two observed channels reveal what would have happened under every alternative?
+
+**Try it.** A customer never saw an item. Should the recommendation table record that missing interaction as rejection?
+
+[Check the worked solutions after your attempt](shared-project-answers.md#answer-22)
+
+**Continue.** [22.1 · Distinguish a missing interaction from a rejection](01-fundamentals/README.md#distinguish-a-missing-interaction-from-a-rejection). Zero recorded phone events at count one means missing evidence. Treating every unshown option as a rejection changes the learning problem.
+
 <!-- learning-navigation: start 22 bottom -->
 
 > [!TIP]

@@ -1,5 +1,23 @@
 <!-- node-id: 1.1.1; role: section -->
 # Language fundamentals
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.1 Python for Machine Learning](README.md#python-for-machine-learning) → 1.1.1 Language Fundamentals
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.1.1 · Language Fundamentals.
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Language fundamentals](#lesson-1-1-1-part-1) · [2. Work through the example](#lesson-1-1-1-part-2) · [3. Follow the prediction to the client](#lesson-1-1-1-part-3) · [Practice and answers](#lesson-1-1-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.1.1 top -->
 
 > [!NOTE]
@@ -14,6 +32,59 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-1-1)
 
 <!-- learning-navigation: end 1.1.1 top -->
+
+</details>
+
+<a id="lesson-1-1-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 1.1.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-1-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+A printed 1 could be a digit in a call ID, a contact count or a yes. Before adding it to anything, decide what kind of value it represents. You’ll convert one count while preserving its record identity.
+
+<a id="lesson-1-1-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+Python gives each value a type. A string holds text, an integer holds a whole number, and `None` represents an absent value. A dictionary stores named fields, so `row["prior_contacts"]` means the value under the contact-count key.
+
+<a id="lesson-1-1-1-step-3"></a>
+
+## 3. When and where to use it
+
+Convert a value when the field contract makes the conversion meaningful. Keep identifiers as text because their characters, including leading zeros, distinguish events. Use named fields for records and an ordered list when iterating over calls.
+
+<a id="lesson-1-1-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 1.1.1 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-1-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The first count is empty text. The third is the text digit 1. Both are strings when a CSV reader first returns them. Only the third can immediately become an integer. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-1-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Read the raw text and branch on whether it is empty. Empty becomes `None`; otherwise apply `int` to a validated whole-number token. `inputs` packages the result under the same field name. The third row changes representation from '1' to 1 without changing its count.
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.1.1**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    print("1.1.1 raw and typed:", repr(rows[2]["prior_contacts"]), inputs(rows[2])["prior_contacts"])
+
+### Miniature worked example and further practice
 
 How can you keep an order's identity beside its count and reuse a calculation? First complete the [running-total topic](README.md). A value has a type, which describes what operations apply to it. `2` is an integer, a whole number. `2.5` is a floating-point number, used for decimal approximations. `"P1"` is a string, a piece of text. `True` and `False` are Boolean answers. `None` represents an absent value. Text `"2"` keeps a character and needs conversion before arithmetic. Preserve identifiers as text even when they contain digits, such as `"001"`.
 
@@ -128,6 +199,42 @@ Conda can manage environments containing Python and packages including non-Pytho
 
 **Scope.** A name assigned inside a function normally belongs to that call. If `clean(x)` computes a local variable called `total`, return it explicitly for the caller to use. This avoids dependence on a global variable left over from an earlier notebook cell.
 
+**Follow the worked program for 1.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 7 · <code>counts</code> | <code>[2, 4, 6]</code> |
+| Line 8 · <code>record</code> | <code>{&#x27;order_id&#x27;: &#x27;P1&#x27;, &#x27;items&#x27;: 2}</code> |
+| Terminal · final line | <code>[4, 6]</code> |
+
+<a id="lesson-1-1-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 1.1.1 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-1-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The numerical column must reach the imputer as a number or a missing marker. The fitted encoder handles categorical channel text separately. Sorting or converting an entire row as if every field were numeric would destroy that distinction. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-1-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The form sends JSON number 1 for the third call. A direct request with the text string “1” fails the count validation. With a numeric 1 and email the browser displays 33.0%. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-1-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Read the raw text and branch on whether it is empty.
+
+**Check your understanding.** Why keep `call-0-01-0` as text?
+
+**Try it.** Write the Python and JSON representations of an unknown count, then explain how they differ from a count of zero.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-1-1)
+
 <a id="quiz-1-1-1"></a>
 
 ## Practical quiz
@@ -148,6 +255,9 @@ The dictionary holds a key for the count. The first list entry is at position ze
 [Topic](README.md) · [Chapter](../README.md) · [Home](../../README.md) · [Sources](sources.md)
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [measure the cost of repeating an operation](02-efficient-numerical-code.md#make-repeated-numerical-work-measurable).
+
 <!-- learning-navigation: start 1.1.1 bottom -->
 
 > [!TIP]

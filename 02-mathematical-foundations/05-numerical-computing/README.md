@@ -1,5 +1,23 @@
 <!-- node-id: 2.5; role: topic -->
 # Numerical computing: recognize finite precision
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → 2.5 Numerical Computing
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → 2.5 · Numerical Computing. [Full numbered map](../../docs/seven-step-coverage.md)
+
+1. **2.5.1** [Check stability against a reference](01-check-stability-against-a-reference.md#check-stability-against-a-reference)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Numerical computing: recognize finite precision](#lesson-2-5-part-1) · [2. Work through the example](#lesson-2-5-part-2) · [3. Follow the prediction to the client](#lesson-2-5-part-3) · [Practice and answers](#lesson-2-5-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.5 top -->
 
 > [!NOTE]
@@ -14,6 +32,60 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-5)
 
 <!-- learning-navigation: end 2.5 top -->
+
+</details>
+
+<a id="lesson-2-5-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 2.5 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-5-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Your calculator shows more digits than the browser. Which number should the model use to make its decision? You’ll keep internal computation and human-readable display distinct.
+
+<a id="lesson-2-5-step-2"></a>
+
+## 2. What it is and why it matters
+
+A floating-point number stores an approximation with finite precision. Rounding reduces the digits shown. A threshold comparison can change if someone rounds before comparing, especially when a value lies very near that threshold.
+
+<a id="lesson-2-5-step-3"></a>
+
+## 3. When and where to use it
+
+Round for display at the end. Use the actual numerical response for policy decisions and tolerance-based checks for independent numerical implementations. An exact identity check is appropriate for the same deterministic response in one runtime.
+
+<a id="lesson-2-5-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 2.5 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-5-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The two email calls have the same valid inputs, yielding about 0.3300667102. The browser has room for a concise percentage. A display of 33.0% cannot reconstruct every digit of the original score. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-2-5-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Use the full probability to compare with the stored threshold of 0.1, then multiply by 100 and round to one decimal place for the display. As a constructed boundary probe, 0.09996 rounds to 10.0% yet falls below 0.1. The order of operations matters.
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    print("2.5 displayed estimate and action:", round(100 * probability, 1),
+          probability >= model["threshold"])
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -51,6 +123,43 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+**Follow the worked program for 2.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>scores</code> | <code>[1000, 1001]</code> |
+| Line 3 · <code>shifted</code> | <code>[-1, 0]</code> |
+| Line 4 · <code>probability</code> | <code>[0.268941, 0.731059]</code> |
+| Terminal · final line | <code>False 0.0</code> |
+
+<a id="lesson-2-5-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 2.5 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-5-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The export checker compares scikit-learn and saved numerical scoring within 10⁻¹² and checks decisions. Such tolerances apply to this controlled exercise. Do not copy a tolerance to another dataset without considering scale and consequences. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-5-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The response contains both `probability_subscribed` and the Boolean `contact`. The browser formats the probability and displays the server’s action. It never recalculates the action from the rounded label. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-5-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A floating-point number stores an approximation with finite precision.
+
+**Check your understanding.** Could two identical printed percentages correspond to different policy decisions?
+
+**Try it.** Compare two constructed probabilities 0.09996 and 0.10004 at a threshold of 0.1, including their one-decimal percentage labels.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-5)
+
 <a id="quiz-2-5"></a>
 
 ## Practical quiz
@@ -73,6 +182,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 ## Sections
 
 - [2.5.1 Check stability against a reference](01-check-stability-against-a-reference.md)
+
+Continue to [2.5.1 · Check stability against a reference](01-check-stability-against-a-reference.md#check-stability-against-a-reference).
+
 <!-- learning-navigation: start 2.5 bottom -->
 
 > [!TIP]

@@ -1,5 +1,11 @@
 # Train across two real local CPU workers
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** After a worker exits, which saved state lets training resume at a known step? Use [the data in lesson 29.2](02-distributed-training/README.md#lesson-29-2-step-4) and [its worked reasoning](02-distributed-training/README.md#lesson-29-2-step-5) to make a prediction. After the lab, [trace the application response](02-distributed-training/README.md#lesson-29-2-step-7) and [try the lesson exercise](02-distributed-training/README.md#lesson-29-2-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -53,3 +59,10 @@ The global mean is `(20 * 1 + 60 * 3) / 80 = 2.5`. The next weight is 0.75. An u
 </details>
 
 [Python multiprocessing](https://docs.python.org/3.12/library/multiprocessing.html) | [PyTorch distributed concepts](https://docs.pytorch.org/docs/2.15/distributed.html) | [Chapter](README.md)
+
+
+## Connection to the shared call project
+
+Use the four-call chunk comparison to test the ordering of distributed results. For training, combine worker contributions with the number of examples each worker actually processed.
+
+From the course folder, run `python projects/pre-call/course_cases.py batch`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

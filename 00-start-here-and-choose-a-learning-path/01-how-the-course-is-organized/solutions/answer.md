@@ -1,18 +1,17 @@
 # Worked answer for 0.1
 
-<!-- reader-cue: solution -->
+<link rel="stylesheet" href="../../../assets/lesson-pages.css">
 
-> [!NOTE]
-> 🟦 ✅ **Compare, then retry.** Compare the assumptions, steps and result with your attempt. Close the answer and try the fresh case before moving on.
->
-> **Primary next action · After comparing your attempt**
-> **[Try the fresh retry — 0.1](../practice/retry.md)**
->
-> - [↩ Back to lesson 0.1 · Find the page that teaches your next skill](../README.md#find-the-page-that-teaches-your-next-skill)
-> - [📚 Chapter 00–40 route](../../../docs/course-route.md)
-> - [🏠 Course home](../../../README.md)
+<p class="lesson-band"><strong>Appendix / Worked solution / Unit 0.1</strong></p>
 
-<!-- /reader-cue -->
+## Shared-project answers
+
+Use the call ID plus the column. In `projects/pre-call/data/raw.csv`, find `call-0-00-1` in `call_id` and read 0 under `subscribed_within_7d`. The customer did not subscribe within seven days of that opportunity.
+
+## Miniature practice solution
+
+
+**Worked answer.** Find the page that teaches your next skill. [Open the lesson question](../README.md#lesson-0-1-practice).
 
 > [!NOTE]
 > The topic is 32.2, Python setup. The section is 32.2.1, at `32-getting-started-from-zero/02-python-setup/01-verify-and-run.md`. It teaches the specific action of checking the interpreter and running a file. The chapter provides the broader route. A path pointing only to the chapter stops before the requested section.
@@ -40,3 +39,21 @@ The [retry check](check-retry.py) prints
 ```
 
 Explain the unit or destination as well as reproducing the output.
+
+<details markdown="1" class="course-navigation"><summary>Return to the course</summary>
+
+<!-- reader-cue: solution -->
+
+> [!NOTE]
+> 🟦 ✅ **Compare, then retry.** Compare the assumptions, steps and result with your attempt. Close the answer and try the fresh case before moving on.
+>
+> **Primary next action · After comparing your attempt**
+> **[Try the fresh retry — 0.1](../practice/retry.md)**
+>
+> - [↩ Back to lesson 0.1 · Find the page that teaches your next skill](../README.md#find-the-page-that-teaches-your-next-skill)
+> - [📚 Chapter 00–40 route](../../../docs/course-route.md)
+> - [🏠 Course home](../../../README.md)
+
+<!-- /reader-cue -->
+
+</details>

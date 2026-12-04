@@ -1,5 +1,21 @@
 <!-- node-id: 10.6; role: topic -->
 # Fit a margin on a scaled feature
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → 10.6 Support Vector Machines (SVM)
+
+**Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Fit a margin on a scaled feature](#lesson-10-6-part-1) · [2. Fit a margin on a scaled feature](#lesson-10-6-part-2) · [3. Why scale counts before interpreting the margin?](#lesson-10-6-part-3) · [Practice and answers](#lesson-10-6-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 10.6 top -->
 
 > [!NOTE]
@@ -15,13 +31,73 @@
 
 <!-- learning-navigation: end 10.6 top -->
 
+</details>
+
+<a id="lesson-10-6-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 10.6 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-10-6-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Why scale counts before interpreting the margin?
+
+Distance to a separating boundary depends on feature units. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-10-6-step-2"></a>
+
+## 2. What it is and why it matters
+
 How does this method turn known inputs into a checked prediction? Complete the [chapter prediction contract](../README.md) before running it.
 
 An SVM chooses a separating boundary using a margin objective. Support vectors define critical constraints. A hard margin requires separability; a soft margin permits violations under C. The kernel substitutes inner products in a transformed representation. Linear, polynomial, RBF and sigmoid kernels impose different structures. RBF gamma controls locality. Scale numerical features before distance-based kernels. SVR uses an epsilon-insensitive tube for regression. Large kernel problems may require linear models or kernel approximations.
 
+**In the shared project.** Supervised learning uses examples with known answers. Regression predicts a number such as a duration. Classification predicts a category or its probability. Here the category is subscription within seven days.
+
+<a id="lesson-10-6-step-3"></a>
+
+## 3. When and where to use it
+
+Fit scaling with a margin model when features use differing numerical units.
+
+<a id="lesson-10-6-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 10.6 / Steps 4–5 · Fit a margin on a scaled feature</strong></p>
+
+<a id="lesson-10-6-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-05-0 | 5 | email | 1 |
+
+One earlier contact and five earlier contacts have the same unit. Their numerical distance depends on the scale chosen for analysis.
+
+**Miniature example.**
+
 ![Hollow circles show eight training observations. Crosses show the four frozen development predictions for 10.6.](../../assets/figures/10-supervised-learning/06-support-vector-machines-svm/figures/10.6.png)
 
 Look first at the hollow circles, then compare the four crosses. The horizontal axis carries the same known input at training and prediction. The vertical units name the output being assessed. Differences between a circle and a nearby cross are meaningful only after accounting for their different input locations.
+
+<a id="lesson-10-6-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 10.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 10 · <code>x</code> | <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code> |
+| Line 11 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
+| Line 19 · <code>query</code> | <code>[[3.5]]</code> |
+| Terminal · final line | <code>fresh input 3.5 [0]</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -62,6 +138,65 @@ fresh input 3.5 [0]
 
 `fit` chooses values from training x and y. `predict` applies that saved choice. Square brackets select feature rows, `[:,0]` selects the first feature column, and `reshape(-1,1)` makes one feature per row. A development score summarizes the declared four rows and uses the named units. Four synthetic checks do not establish population accuracy. A missing import is resolved by installing [the chapter requirements](../requirements.txt) into the same interpreter.
 
+<details markdown="1"><summary>Shared project comparison · scale</summary>
+
+**Hand check on the call records.** For count 1 subtract the saved mean 2.625, then divide by the saved scale 1.653595: about −0.982708. Separately, a min–max transformation fitted on 0 to 5 would turn the constructed probe 6 into 6/5 = 1.2.
+
+From the course folder run `python projects/pre-call/course_cases.py scale`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (scale)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `standardized_one` = `-0.982708`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    scale = run(["scale"])["scale"]
+    print(round((1 - scale["saved_mean"]) / scale["saved_scale"], 6))
+
+</details>
+
+<a id="lesson-10-6-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 10.6 / Steps 6–7 · Why scale counts before interpreting the margin?</strong></p>
+
+<a id="lesson-10-6-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Distance to a separating boundary depends on feature units. Preserve the training scale before interpreting any margin.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-10-6-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Preserve the training scale before interpreting any margin.
+
+The user enters a whole contact count. The backend performs the saved subtraction and division once. Sending a pre-scaled decimal breaches the raw-input contract.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-10-6"></a>
 
 ## Practical quiz
@@ -79,6 +214,21 @@ Locate the query among the training inputs, inspect the fitted rule, then compar
 You are ready when your prediction matches the frozen model's output and your explanation preserves the split. If you got stuck, inspect the fit/predict boundary and use the fresh retry.
 
 [Topic](README.md) · [Chapter](../README.md) · [Course home](../../README.md) · [Sources](../sources.md)
+
+<a id="lesson-10-6-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Distance to a separating boundary depends on feature units. Preserve the training scale before interpreting any margin.
+
+**Check your understanding.** Why scale counts before interpreting the margin?
+
+**Try it.** Why can changing a count from individual contacts to hundreds of contacts affect a margin model with a fixed penalty?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-6)
+
+**Continue.** [10.7 · Read a root split and its leaves](../07-decision-trees/README.md#read-a-root-split-and-its-leaves). A shallow tree splits the training calls and assigns one probability per leaf. Read its held-out error against the logistic rule.
+
 <!-- learning-navigation: start 10.6 bottom -->
 
 > [!TIP]

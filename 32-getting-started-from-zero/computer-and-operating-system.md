@@ -1,5 +1,11 @@
 # 🖥️ What happens when you run a saved program?
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** Which file will the interpreter find from your current folder? Use [the data in lesson 32.1](01-files-and-folders/README.md#lesson-32-1-step-4) and [its worked reasoning](01-files-and-folders/README.md#lesson-32-1-step-5) to make a prediction. After the lab, [trace the application response](01-files-and-folders/README.md#lesson-32-1-step-7) and [try the lesson exercise](01-files-and-folders/README.md#lesson-32-1-practice).
+
 <!-- reader-cue: guide -->
 
 > [!NOTE]
@@ -39,3 +45,10 @@ Both should display **I can run Python**. The first part identifies the interpre
 **Fresh retry.** Suppose a colleague saved the right file in another folder. Does restarting the computer make `examples/hello.py` resolve from your current folder? Explain before trying. **Answer.** A restart does not move the saved file. Change the working directory or supply the correct path.
 
 [See the actual file](../examples/hello.py) · [Files and folders](01-files-and-folders/README.md)
+
+
+## Connection to the shared call project
+
+Locate the course folder, then ask your Python interpreter to list the shared experiments. A successful command confirms that the program and its imports can be found before you open the browser.
+
+From the course folder, run `python projects/pre-call/course_cases.py schema`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

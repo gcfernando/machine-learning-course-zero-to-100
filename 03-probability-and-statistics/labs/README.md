@@ -1,5 +1,11 @@
 # Which quantity did the calculation estimate?
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** Which measurement and sampling rule justify the calculation? Use [the data in lesson 3](../README.md#lesson-3-step-4) and [its worked reasoning](../README.md#lesson-3-step-5) to make a prediction. After the lab, [trace the application response](../README.md#lesson-3-step-7) and [try the lesson exercise](../README.md#lesson-3-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -71,3 +77,10 @@ The changes are −8 and −5 points, a difference of −3 points. An untreated 
 Run [the two-chain experiment](bayesian-sampling.py) from the course folder with `python 03-probability-and-statistics/labs/bayesian-sampling.py`. A uniform prior and three successes in four trials yield a Beta(4,2) posterior, with mean 4/6. Compare two starting points using the same proposal scale. Then shrink the step and inspect both chains again.
 
 **Exercise.** Why can a chain accepting nearly every proposal still give an unreliable mean? **Solution.** Very small moves leave each chain close to its initial value within this run. Compare the two means with each other and with the analytic posterior mean. Acceptance alone cannot certify mixing.
+
+
+## Connection to the shared call project
+
+Compare the two denominators behind 15 subscribed emails. One asks about subscription among 48 emails; the other asks about email among 28 subscriptions.
+
+From the course folder, run `python projects/pre-call/course_cases.py conditional`. [Experiment code](../../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../../projects/pre-call/lesson.md)

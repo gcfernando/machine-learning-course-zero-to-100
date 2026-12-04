@@ -1,5 +1,11 @@
 # Restore a dataset with DVC and reload a run with MLflow
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** Which saved evidence lets another person identify the exact run behind a score? Use [the data in lesson 26](README.md#lesson-26-step-4) and [its worked reasoning](README.md#lesson-26-step-5) to make a prediction. After the lab, [trace the application response](README.md#lesson-26-step-7) and [try the lesson exercise](README.md#lesson-26-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -45,3 +51,10 @@ B predicts 5 and has errors 1 and 3, giving a mean of 2. A and B therefore tie o
 **Retry.** An imported archive contains 2, 4 and 9 but carries the original filename. Should its digest match A? Predict the fitted mean before running a checkout. The executable verifies that the two digests differ, the restored A yields 4, and the independently restored B yields 5.
 
 [Return to MLOps foundations](01-mlops-foundations/README.md)
+
+
+## Connection to the shared call project
+
+Record which inputs, feature order and model version produced the replayed probability. Matching a tracking run name alone cannot establish scoring parity.
+
+From the course folder, run `python projects/pre-call/course_cases.py reload`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

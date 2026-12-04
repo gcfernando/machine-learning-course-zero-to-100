@@ -1,5 +1,11 @@
 # Recognize a permitted speech fixture offline
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** Does changing the recording alter the reference words or the recognizer’s output? Use [the data in lesson 37.2.1](02-audio-tasks/01-classify-grouped-recordings-and-score-a-transcript.md#lesson-37-2-1-step-4) and [its worked reasoning](02-audio-tasks/01-classify-grouped-recordings-and-score-a-transcript.md#lesson-37-2-1-step-5) to make a prediction. After the lab, [trace the application response](02-audio-tasks/01-classify-grouped-recordings-and-score-a-transcript.md#lesson-37-2-1-step-7) and [try the lesson exercise](02-audio-tasks/01-classify-grouped-recordings-and-score-a-transcript.md#lesson-37-2-1-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -54,3 +60,10 @@ Deleting `ten` is one edit over four reference words, giving .25. The code also 
 </details>
 
 [PocketSphinx decoder API](https://pocketsphinx.readthedocs.io/en/latest/pocketsphinx.html) | [Pinned upstream source](asr-evidence/source.json) | [Chapter](README.md)
+
+
+## Connection to the shared call project
+
+The speech fixture contains measured samples. The main call dataset records a channel name and eventual duration only. Try identifying one measurement that the recognizer requires and the CSV cannot supply.
+
+From the course folder, run `python projects/pre-call/course_cases.py metadata`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

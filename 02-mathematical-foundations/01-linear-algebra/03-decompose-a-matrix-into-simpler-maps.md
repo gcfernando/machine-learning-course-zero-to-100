@@ -1,5 +1,21 @@
 <!-- node-id: 2.1.3; role: section -->
 # Decompose a matrix into simpler maps
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.1 Linear Algebra](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.3 Matrix Decompositions
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.1 · Linear algebra: calculate with ordered measurements](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.3 · Matrix Decompositions. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Decompose a matrix into simpler maps](#lesson-2-1-3-part-1) · [2. Work through the example](#lesson-2-1-3-part-2) · [3. Follow the prediction to the client](#lesson-2-1-3-part-3) · [Practice and answers](#lesson-2-1-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.1.3 top -->
 
 > [!NOTE]
@@ -14,6 +30,60 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-1-3)
 
 <!-- learning-navigation: end 2.1.3 top -->
+
+</details>
+
+<a id="lesson-2-1-3-part-1"></a>
+
+<p class="lesson-band"><strong>Section 2.1.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-1-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Imagine drawing the email and phone directions on two strips of paper. Neither overlaps the other, and each covers two calls. You’ll check whether one direction dominates enough to keep it alone.
+
+<a id="lesson-2-1-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+A singular value tells how strongly a matrix stretches a unit direction. Singular value decomposition factors a matrix into orthogonal directions, their nonnegative stretches and new directions. Rank counts independent directions with nonzero stretch.
+
+<a id="lesson-2-1-3-step-3"></a>
+
+## 3. When and where to use it
+
+Use a decomposition when studying redundancy or compression. A large gap between stretches can justify investigating a smaller representation. Equal stretches give no size-based preference for one direction.
+
+<a id="lesson-2-1-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 2.1.3 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-1-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+Each indicator column contains two ones and two zeros. The two columns never have a 1 in the same row. The missing counts in the other raw column play no part in this channel-only calculation. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-2-1-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Square and add a column’s entries: 1² + 1² = 2. Its length is √2, about 1.414214. The other column has the same length and the cross-product is zero. Consequently both singular values equal √2. NumPy checks this explicitly.
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    singular_values = np.linalg.svd(matrix, compute_uv=False)
+    print("2.1.3 singular values:", np.round(singular_values, 6).tolist())
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -56,6 +126,43 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+**Follow the worked program for 2.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 3 · <code>A</code> | <code>[[3, 0], [0, 1]]</code> |
+| Line 4 · <code>U</code> | <code>[[1, 0], [0, 1]]</code> |
+| Line 9 · <code>C</code> | <code>[[1.73205, 0], [0, 1]]</code> |
+| Terminal · final line | <code>[1.0, 3.0]</code> |
+
+<a id="lesson-2-1-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 2.1.3 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-1-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Dropping either of these two directions would discard channel information. Equal stretches alone do not pick a preferred rank-one representation. The approved pipeline preserves both indicators; the miniature matrix decomposition has no fitted role in it. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-1-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Both email and phone remain in the saved category list. A client gets no compression setting. A new string becomes an unknown-category warning through the established path, independent of the decomposition exercise. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-1-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A singular value tells how strongly a matrix stretches a unit direction.
+
+**Check your understanding.** What does the equality of the two stretches tell you here?
+
+**Try it.** If only the email column were kept, give the resulting single-number rows for phone and email and state one ambiguity.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-1-3)
+
 <a id="quiz-2-1-3"></a>
 
 ## Practical quiz
@@ -74,6 +181,9 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+Continue to [2.1.4 · Solve a small prediction system](04-solve-a-small-prediction-system.md#solve-a-small-prediction-system).
+
 <!-- learning-navigation: start 2.1.3 bottom -->
 
 > [!TIP]

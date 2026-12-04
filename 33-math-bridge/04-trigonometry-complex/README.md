@@ -1,5 +1,23 @@
 <!-- node-id: 33.4; role: topic -->
 # Use angles and complex coordinates
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → 33.4 Trigonometry and Complex Numbers
+
+**Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → 33.4 · Trigonometry and Complex Numbers. [Full numbered map](../../docs/seven-step-coverage.md)
+
+1. **33.4.1** [Read amplitude,frequency and phase](01-read-amplitude-frequency-and-phase.md#read-amplitudefrequency-and-phase)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Use angles and complex coordinates](#lesson-33-4-part-1) · [2. Work through the example](#lesson-33-4-part-2) · [3. Follow the prediction to the client](#lesson-33-4-part-3) · [Practice and answers](#lesson-33-4-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 33.4 top -->
 
 > [!NOTE]
@@ -14,6 +32,60 @@
 > 🧪 [Jump to practical quiz](#%71uiz-33-4)
 
 <!-- learning-navigation: end 33.4 top -->
+
+</details>
+
+<a id="lesson-33-4-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 33.4 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-33-4-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Think of a weekly wall clock. Two appointments a week apart sit in the same position on its circle even though the calendar dates differ. You’ll represent a repeating position with two numbers.
+
+<a id="lesson-33-4-step-2"></a>
+
+## 2. What it is and why it matters
+
+An angle measures a turn. In radians, one full turn is 2π, where π is the ratio of a circle’s circumference to its diameter. On a circle of radius one, cosine gives the horizontal coordinate and sine gives the vertical coordinate. A complex number can store the same pair as x + iy, where i² = −1.
+
+<a id="lesson-33-4-step-3"></a>
+
+## 3. When and where to use it
+
+Use a circular representation for a genuinely periodic variable such as weekday. It places Sunday next to Monday. An ID or a count of prior contacts has no such wraparound. A timestamp can still be valuable for splitting even when weekday is excluded from a model.
+
+<a id="lesson-33-4-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 33.4 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-33-4-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+
+The first two prediction timestamps are January 1 and 8, 2025, both Wednesdays. Their dates are different, but a proposed day-of-week encoding would give the same point for both. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-33-4-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Number weekdays from Monday = 0 through Sunday = 6. Wednesday is 2/7 of a turn from Monday. Its angle is 2π × 2/7. The code computes (cosine, sine), about (−0.2225, 0.9749), for each Wednesday. At Monday the angle is 0 and the point is (1, 0).
+
+Run `python projects/pre-call/math_bridge.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/math_bridge.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    weekdays = [time.weekday() for time in timestamps[:2]]
+    angles = [2 * math.pi * day / 7 for day in weekdays]
+    print("33.4 weekday indices:", weekdays, "cycle coordinates:",
+          [(round(math.cos(a), 4), round(math.sin(a), 4)) for a in angles])
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -45,7 +117,42 @@ Expected output
 5.0 (-4+3j)
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** The complex point with components 3 and 4 lies five units from the origin. A quarter turn preserves that distance and moves the coordinates to −4 and 3.
+
+**Follow the worked program for 33.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>angle</code> | <code>1.5708</code> |
+| Terminal · final line | <code>5.0 (-4+3j)</code> |
+
+<a id="lesson-33-4-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 33.4 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-33-4-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+This is an offline exploration using a field available in the source. The frozen model has columns for count and channel only. To evaluate weekday as an additional feature you would need a new training pipeline and a later evaluation design. These two equal points supply no evidence of an improvement. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-33-4-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The current form has no weekday input. Sending an extra weekday field fails validation; putting a weekday number in the count field would change its meaning. The two Wednesday rows can already be scored from their permitted fields. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-33-4-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** An angle measures a turn.
+
+**Check your understanding.** Why can two different dates have identical circle coordinates?
+
+**Try it.** Find the circle coordinates for Monday, then predict whether next Monday changes the pair.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-33-4)
 
 <a id="quiz-33-4"></a>
 
@@ -69,6 +176,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 ## Sections
 
 - [33.4.1 Read amplitude,frequency and phase](01-read-amplitude-frequency-and-phase.md)
+
+Continue to [33.4.1 · Read amplitude,frequency and phase](01-read-amplitude-frequency-and-phase.md#read-amplitudefrequency-and-phase).
+
 <!-- learning-navigation: start 33.4 bottom -->
 
 > [!TIP]

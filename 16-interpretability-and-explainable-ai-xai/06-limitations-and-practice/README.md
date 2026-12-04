@@ -1,5 +1,27 @@
 <!-- node-id: 16.6; role: topic -->
 # Test the limits before communicating an explanation
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [16 Interpretability and Explainable AI (XAI)](../README.md#interpretability-and-explainable-ai) → 16.6 Limitations and Good Practice
+
+**Numbered learning map**
+
+| Unit | Level | What you will learn |
+|---|---|---|
+| 16.6.1 | Section | [Publish a versioned stability report](01-publish-a-versioned-stability-report.md#publish-a-versioned-stability-report) |
+
+**Before you begin.** [4.4.5 · Choose an action using expected loss](../../04-machine-learning-fundamentals/04-core-concepts/05-risk-and-decisions.md#choose-an-action-using-expected-loss) · [8.5.4 · Measure importance on a held-out development set](../../08-feature-engineering-and-feature-selection/05-feature-selection/04-measure-importance-on-a-held-out-development-set.md#measure-importance-on-a-held-out-development-set)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Test the limits before communicating an explanation](#lesson-16-6-part-1) · [2. Test the limits before communicating an explanation](#lesson-16-6-part-2) · [3. Can identical model explanations explain two different observed outcomes?](#lesson-16-6-part-3) · [Practice and answers](#lesson-16-6-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 16.6 top -->
 
 > [!NOTE]
@@ -15,19 +37,79 @@
 
 <!-- learning-navigation: end 16.6 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-16-6-part-1"></a>
 
-Can two accurate models disagree about importance? If two inputs are perfect copies, either can carry the same predictive information. A tree may choose one as its first split depending on its seed. A coefficient model may divide weight between them. Shuffling one copy can produce combinations never observed in the real population. Reporting one feature as the unique cause of the outcome would exceed that evidence.
+<p class="lesson-band"><strong>Topic 16.6 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-16-6-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Can two accurate models disagree about importance?
+
+Identical requests receive identical model explanations despite different eventual outcomes. In the worked program, start with <code>query</code> at <code>[2, 2]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-16-6-step-2"></a>
+
+## 2. What it is and why it matters
+
+If two inputs are perfect copies, either can carry the same predictive information. A tree may choose one as its first split depending on its seed. A coefficient model may divide weight between them. Shuffling one copy can produce combinations never observed in the real population. Reporting one feature as the unique cause of the outcome would exceed that evidence.
 
 Explanations can vary with sample, seed, background, correlation assumptions and approximation settings. They can also be manipulated by a model that behaves differently on the explainer’s synthetic neighborhood. Explanations describe a selected fitted system and output, so data leakage in the model can be faithfully explained while the model remains invalid. Check the original prediction workflow first.
 
 SHAP, LIME, InterpretML, Captum, Alibi and sklearn.inspection provide different interfaces and assumptions. Choose tools for the explanation question, publish model/version/background details and assess fidelity and stability. A regulator- or user-facing account also needs the decision context, permitted actions and relevant rights; this technical lesson does not establish jurisdiction-specific compliance.
 
+**In the shared project.** An explanation connects the model's output to inputs, a reference value or its fitted parameters. The interpretation depends on the output scale, comparison and assumptions.
+
+<a id="lesson-16-6-step-3"></a>
+
+## 3. When and where to use it
+
+Test feasibility and sensitivity before presenting counterfactual changes as actionable advice.
+
+<a id="lesson-16-6-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 16.6 / Steps 4–5 · Test the limits before communicating an explanation</strong></p>
+
+<a id="lesson-16-6-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Customer ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|---|
+| call-0-01-0 | customer-0-01 | 1 | email | 0 |
+| call-0-01-1 | customer-0-01 | 1 | email | 1 |
+
+The same customer appears twice with equal inputs and different outcomes. The event IDs distinguish the opportunities.
+
+![Two events share inputs and have different outcomes](../../assets/figures/pre-call/two-calls.png)
+
+*Two events share inputs and have different outcomes.*
+
+**Miniature example.**
+
 ![Input query — [2,2]. Fitting and representation — Test the limits before communicating an explanation. Checked result — 3 model seeds; copied features can share predictive information.](../../assets/figures/16-interpretability-and-explainable-ai-xai/06-limitations-and-practice/figures/16-6.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the program’s final output line. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-16-6-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 16.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>[2, 2]</code> |
+| Line 3 · <code>X</code> | <code>[[0, 0], [1, 1], [2, 2], [3, 3]]</code> |
+| Line 3 · <code>y</code> | <code>[0, 2, 4, 6]</code> |
+| Terminal · final line | <code>2 [1.0, 0.0] [5.0]</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -60,6 +142,71 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 Equal predictive information in copied features can give different individual importance allocations. This supports a correlation/stability caveat, not a causal ranking. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · identity</summary>
+
+**Hand check on the call records.** Compare the two dates and event IDs before removing anything. Preserve both opportunities, keep them together in the split, and score both from their identical inputs.
+
+From the course folder run `python projects/pre-call/course_cases.py identity`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (identity)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `observed_outcomes` = `[0, 1]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    for row in train[2:4]:
+        print(row["call_id"], row["customer_id"], row["prior_contacts"],
+              row["channel"], row["subscribed_within_7d"])
+
+</details>
+
+<a id="lesson-16-6-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 16.6 / Steps 6–7 · Can identical model explanations explain two different observed outcomes?</strong></p>
+
+<a id="lesson-16-6-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Identical requests receive identical model explanations despite different eventual outcomes. Feature attribution cannot explain an individual's actual decision.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-16-6-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Feature attribution cannot explain an individual's actual decision.
+
+Two users can send the same model inputs for separate events. Their identical scores remain valid responses even if their later answers differ.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-16-6"></a>
 
 ## Practical quiz
@@ -82,6 +229,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 ## Sections
 
 - [16.6.1 — Publish a versioned stability report](01-publish-a-versioned-stability-report.md)
+
+<a id="lesson-16-6-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Identical requests receive identical model explanations despite different eventual outcomes. Feature attribution cannot explain an individual's actual decision.
+
+**Check your understanding.** Can identical model explanations explain two different observed outcomes?
+
+**Try it.** A suggested counterfactual reduces a caller’s historical contact count. Why might it be a poor action recommendation?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-16-6)
+
+**Continue.** [16.6.1 · Publish a versioned stability report](01-publish-a-versioned-stability-report.md#publish-a-versioned-stability-report). Attach the explanation to the exact model version and reference inputs. Recheck the numbers when a model artifact changes.
+
 <!-- learning-navigation: start 16.6 bottom -->
 
 > [!TIP]

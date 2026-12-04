@@ -1,5 +1,11 @@
 # 🧪 How well do survival predictions work on new machines?
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** At the chosen horizon, whose outcome can you already observe and whose is still unknown? Use [the data in lesson 35.3.1](03-evaluation-under-censoring/01-compare-models-at-a-declared-horizon.md#lesson-35-3-1-step-4) and [its worked reasoning](03-evaluation-under-censoring/01-compare-models-at-a-declared-horizon.md#lesson-35-3-1-step-5) to make a prediction. After the lab, [trace the application response](03-evaluation-under-censoring/01-compare-models-at-a-declared-horizon.md#lesson-35-3-1-step-7) and [try the lesson exercise](03-evaluation-under-censoring/01-compare-models-at-a-declared-horizon.md#lesson-35-3-1-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -64,3 +70,10 @@ Four training machines exit on days 1, 2, 3 and 4. Only the day 2 exit is a cens
 **Fresh retry.** Restore the first prediction to 0.2 and change the last from 0.8 to 0.6. **Solution.** Its contribution becomes 0.4² / (2/3) = 0.24. The total is 0.415, giving **0.10375**.
 
 [Evaluation guide](https://scikit-survival.readthedocs.io/en/stable/user_guide/evaluating-survival-models.html) · [IPCW Brier definition](https://scikit-survival.readthedocs.io/en/stable/api/generated/sksurv.metrics.brier_score.html) · [Dynamic AUC](https://scikit-survival.readthedocs.io/en/stable/api/generated/sksurv.metrics.cumulative_dynamic_auc.html) · [Return to the horizon lesson](03-evaluation-under-censoring/01-compare-models-at-a-declared-horizon.md)
+
+
+## Connection to the shared call project
+
+A label release date is an observation-system timestamp. The seven-day call label locates a subscription within a window; it does not supply the exact event time required by this survival miniature.
+
+From the course folder, run `python projects/pre-call/course_cases.py timing`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

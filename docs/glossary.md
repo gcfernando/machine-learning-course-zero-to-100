@@ -1,5 +1,9 @@
 # Beginner glossary
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
 <!-- reader-cue: glossary -->
 
 > [!TIP]
@@ -37,3 +41,10 @@ Search for a word using Ctrl+F. Section numbers refer to the [curriculum](refere
 | Threshold | A cutoff that turns a score into an action | Review a score at or above the chosen cutoff. [§15.1.4](../15-model-evaluation-selection-and-comparison/01-classification-metrics/04-decision-thresholds.md#decision-thresholds) |
 | Calibration | How well predicted probabilities match observed frequencies | Among similar predictions near 20%, check how many events occur. [§15.1.3](../15-model-evaluation-selection-and-comparison/01-classification-metrics/03-probability-calibration.md#probability-calibration) |
 | Drift | A change in the data or the conditions in which the model runs | New routes produce different trip times. [§28.1.2](../28-monitoring-and-maintenance/01-monitoring-signals/02-distinguish-observable-shift-from-its-cause.md#distinguish-observable-shift-from-its-cause) |
+
+
+## Connection to the shared call project
+
+A prior contact is an earlier interaction counted before this opportunity. The target is the later seven-day subscription flag. A score of 0.33 is displayed as 33%, while the action is selected separately.
+
+From the course folder, run `python projects/pre-call/course_cases.py probability`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

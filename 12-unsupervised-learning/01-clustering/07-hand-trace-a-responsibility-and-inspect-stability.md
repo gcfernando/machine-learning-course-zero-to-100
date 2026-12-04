@@ -1,5 +1,21 @@
 <!-- node-id: 12.1.7; role: section -->
 # Hand-trace a responsibility and inspect stability
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.1 Clustering](README.md#look-for-groups-without-outcome-labels) → 12.1.7 Inspect Soft Assignments and Clustering Stability
+
+**Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Hand-trace a responsibility and inspect stability](#lesson-12-1-7-part-1) · [2. Hand-trace a responsibility and inspect stability](#lesson-12-1-7-part-2) · [3. What should happen to identical inputs under a fixed mixture?](#lesson-12-1-7-part-3) · [Practice and answers](#lesson-12-1-7-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 12.1.7 top -->
 
 > [!NOTE]
@@ -15,7 +31,23 @@
 
 <!-- learning-navigation: end 12.1.7 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
+
+<a id="lesson-12-1-7-part-1"></a>
+
+<p class="lesson-band"><strong>Section 12.1.7 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-12-1-7-step-1"></a>
+
+## 1. Introduction: build intuition
+
+How does one EM update differ from a hard assignment?
+
+Duplicated indicator vectors give identical responsibilities under a fixed mixture. In the worked program, start with <code>query</code> at <code>5</code>. Follow that value to the result in step 5.
+
+<a id="lesson-12-1-7-step-2"></a>
+
+## 2. What it is and why it matters
 
 Begin after Chapter 8 transformations, model fitting, and the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
 
@@ -23,9 +55,57 @@ How does one EM update differ from a hard assignment? Take two one-dimensional G
 
 For observations two,five,eight, compute all responsibilities, then update each mean using its responsibility-weighted average. Hard assignment would put the midpoint wholly in one group. Fuzzy c-means also uses fractional memberships, based on a distance objective with a fuzziness parameter rather than a probabilistic generative mixture. Seed and resampling instability can expose overlapping or weakly defined groups. The script computes one EM M-step for means, weights and variances, then compares K-Means seeds and a small bootstrap resample. Later EM iterations recompute responsibilities from the updated model.
 
+**In the shared project.** Unsupervised learning looks for patterns in inputs without using the target. An assignment to a group says something about the representation and distance rule chosen for the analysis.
+
+<a id="lesson-12-1-7-step-3"></a>
+
+## 3. When and where to use it
+
+Inspect responsibilities and stability when different mixture fits explain the same data comparably well.
+
+<a id="lesson-12-1-7-part-2"></a>
+
+<p class="lesson-band"><strong>Section 12.1.7 / Steps 4–5 · Hand-trace a responsibility and inspect stability</strong></p>
+
+<a id="lesson-12-1-7-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+Four channel names occupy just two distinct positions when written as indicators. Equal positions do not imply equal outcomes.
+
+![Two distinct events coincide in feature space](../../assets/figures/pre-call/two-calls.png)
+
+*Two distinct events coincide in feature space.*
+
+**Miniature example.**
+
 ![Input or setting - 5. Method - Hand-trace a responsibility and inspect stability. Checked result - [3.0022, 6.9978].](../../assets/figures/12-unsupervised-learning/01-clustering/figures/12-1-7.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching output below. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-12-1-7-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 12.1.7.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 4 · <code>query</code> | <code>5</code> |
+| Line 5 · <code>points</code> | <code>[2, 5, 8]</code> |
+| Line 16 · <code>b</code> | <code>[0, 0, 1]</code> |
+| Terminal · final line | <code>1.0</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -75,6 +155,71 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 The weighted update follows soft memberships. A single seed comparison can show agreement on this fixture, while broader stability needs repeated seeds and samples. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema, neighborhood or component settings with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · representation</summary>
+
+**Hand check on the call records.** Write a row per call in email, phone order: (0,1), (0,1), (1,0), (1,0). Count four rows, two columns and two distinct row values. Each column has squared length two.
+
+From the course folder run `python projects/pre-call/course_cases.py representation`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (representation)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `shape` = `[4, 2]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    channels = ("email", "phone")
+    encoded = [tuple(int(r["channel"] == c) for c in channels) for r in train[:4]]
+    print(encoded, len(set(encoded)))
+
+</details>
+
+<a id="lesson-12-1-7-part-3"></a>
+
+<p class="lesson-band"><strong>Section 12.1.7 / Steps 6–7 · What should happen to identical inputs under a fixed mixture?</strong></p>
+
+<a id="lesson-12-1-7-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Duplicated indicator vectors give identical responsibilities under a fixed mixture. Refit on a resample to explore assignment stability.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-12-1-7-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Refit on a resample to explore assignment stability.
+
+The browser submits a raw count and a name. The model's numeric array is constructed on the server in saved order, so the user need not know which position denotes email.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-12-1-7"></a>
 
 ## Practical quiz
@@ -93,6 +238,21 @@ Keep the original fitting data and all settings except the declared query variat
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-12-1-7-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Duplicated indicator vectors give identical responsibilities under a fixed mixture. Refit on a resample to explore assignment stability.
+
+**Check your understanding.** What should happen to identical inputs under a fixed mixture?
+
+**Try it.** Two mixture components give equal feature likelihood for a call but have weights 0.8 and 0.2. What responsibilities result?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-1-7)
+
+**Continue.** [12.2 · Separate compression from grouping](../02-dimensionality-reduction/README.md#separate-compression-from-grouping). Encoding four rows as two repeated patterns compresses their descriptions. It leaves the number of customer segments undecided.
+
 <!-- learning-navigation: start 12.1.7 bottom -->
 
 > [!TIP]

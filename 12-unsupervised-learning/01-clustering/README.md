@@ -1,5 +1,33 @@
 <!-- node-id: 12.1; role: topic -->
 # Look for groups without outcome labels
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → 12.1 Clustering
+
+**Numbered learning map**
+
+| Unit | Level | What you will learn |
+|---|---|---|
+| 12.1.1 | Section | [Trace a K-Means assignment and center update](01-trace-a-k-means-assignment-and-center-update.md#trace-a-k-means-assignment-and-center-update) |
+| 12.1.2 | Section | [Inspect how a hierarchy joins nearby groups](02-inspect-how-a-hierarchy-joins-nearby-groups.md#inspect-how-a-hierarchy-joins-nearby-groups) |
+| 12.1.3 | Section | [Keep density noise distinct from a new-data decision](03-keep-density-noise-distinct-from-a-new-data-decision.md#keep-density-noise-distinct-from-a-new-data-decision) |
+| 12.1.4 | Section | [Read soft assignments from a mixture](04-read-soft-assignments-from-a-mixture.md#read-soft-assignments-from-a-mixture) |
+| 12.1.5 | Section | [Choose a clustering geometry before interpreting it](05-choose-a-clustering-geometry-before-interpreting-it.md#choose-a-clustering-geometry-before-interpreting-it) |
+| 12.1.6 | Section | [Measure separation and agreement without confusing them](06-measure-separation-and-agreement-without-confusing-them.md#measure-separation-and-agreement-without-confusing-them) |
+| 12.1.7 | Section | [Hand-trace a responsibility and inspect stability](07-hand-trace-a-responsibility-and-inspect-stability.md#hand-trace-a-responsibility-and-inspect-stability) |
+
+**Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Look for groups without outcome labels](#lesson-12-1-part-1) · [2. Look for groups without outcome labels](#lesson-12-1-part-2) · [3. What might clustering four channel vectors recover?](#lesson-12-1-part-3) · [Practice and answers](#lesson-12-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 12.1 top -->
 
 > [!NOTE]
@@ -15,7 +43,23 @@
 
 <!-- learning-navigation: end 12.1 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
+
+<a id="lesson-12-1-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 12.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-12-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What makes two records similar?
+
+The four calls occupy only two channel positions; grouping those points can recover channel without saying anything about subscription. In the worked program, start with <code>query</code> at <code>3</code>. Follow that value to the result in step 5.
+
+<a id="lesson-12-1-step-2"></a>
+
+## 2. What it is and why it matters
 
 Begin after Chapter 8 transformations, model fitting, and the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
 
@@ -23,9 +67,57 @@ What makes two records similar? Suppose six one-dimensional measurements are 0,1
 
 Clustering searches for similarity under a chosen representation, metric and model. It does not discover a guaranteed natural classification or causal explanation. Scale and missing-data policies must match the domain. Select settings on development data, inspect stability and ask a domain question before using a cluster for action. A group can be stable but irrelevant to the decision.
 
+**In the shared project.** Unsupervised learning looks for patterns in inputs without using the target. An assignment to a group says something about the representation and distance rule chosen for the analysis.
+
+<a id="lesson-12-1-step-3"></a>
+
+## 3. When and where to use it
+
+Seek groups when the chosen representation and distance have a defensible meaning for the observations.
+
+<a id="lesson-12-1-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 12.1 / Steps 4–5 · Look for groups without outcome labels</strong></p>
+
+<a id="lesson-12-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+Four channel names occupy just two distinct positions when written as indicators. Equal positions do not imply equal outcomes.
+
+![Two distinct events coincide in feature space](../../assets/figures/pre-call/two-calls.png)
+
+*Two distinct events coincide in feature space.*
+
+**Miniature example.**
+
 ![Input or setting - 3. Method - Look for groups without outcome labels. Checked result - 1.0.](../../assets/figures/12-unsupervised-learning/01-clustering/figures/12-1.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching output below. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-12-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 12.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 3 · <code>query</code> | <code>3</code> |
+| Line 5 · <code>centers</code> | <code>[9, 1]</code> |
+| Line 6 · <code>assigned</code> | <code>1</code> |
+| Terminal · final line | <code>1.0</code> |
+
+**Run the miniature calculation.**
 
 ![Measurements zero, one and two lie near center one. Measurements eight, nine and ten lie near center nine.](../../assets/figures/12-unsupervised-learning/01-clustering/figures/12-1-measurements.png)
 
@@ -64,6 +156,71 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 The nearest center gives a model-based assignment. At a tie, implementation details can choose a group, so a consequential action needs its own declared tie policy. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema, neighborhood or component settings with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · representation</summary>
+
+**Hand check on the call records.** Write a row per call in email, phone order: (0,1), (0,1), (1,0), (1,0). Count four rows, two columns and two distinct row values. Each column has squared length two.
+
+From the course folder run `python projects/pre-call/course_cases.py representation`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (representation)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `shape` = `[4, 2]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    channels = ("email", "phone")
+    encoded = [tuple(int(r["channel"] == c) for c in channels) for r in train[:4]]
+    print(encoded, len(set(encoded)))
+
+</details>
+
+<a id="lesson-12-1-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 12.1 / Steps 6–7 · What might clustering four channel vectors recover?</strong></p>
+
+<a id="lesson-12-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The four calls occupy only two channel positions; grouping those points can recover channel without saying anything about subscription.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-12-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The four calls occupy only two channel positions; grouping those points can recover channel without saying anything about subscription.
+
+The browser submits a raw count and a name. The model's numeric array is constructed on the server in saved order, so the user need not know which position denotes email.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-12-1"></a>
 
 ## Practical quiz
@@ -92,6 +249,21 @@ Keep the original fitting data and all settings except the declared query variat
 - [12.1.5 — Choose a clustering geometry before interpreting it](05-choose-a-clustering-geometry-before-interpreting-it.md)
 - [12.1.6 — Measure separation and agreement without confusing them](06-measure-separation-and-agreement-without-confusing-them.md)
 - [12.1.7 — Hand-trace a responsibility and inspect stability](07-hand-trace-a-responsibility-and-inspect-stability.md)
+
+<a id="lesson-12-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** The four calls occupy only two channel positions; grouping those points can recover channel without saying anything about subscription.
+
+**Check your understanding.** What might clustering four channel vectors recover?
+
+**Try it.** Two opportunities share count 1 and channel email but have opposite outcomes. Should their distinct outcomes force separate input-only clusters?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-1)
+
+**Continue.** [12.1.1 · Trace a K-Means assignment and center update](01-trace-a-k-means-assignment-and-center-update.md#trace-a-k-means-assignment-and-center-update). Compute distances after fixing the feature scale. Moving the count axis changes the nearest center even when no customer changes.
+
 <!-- learning-navigation: start 12.1 bottom -->
 
 > [!TIP]

@@ -1,5 +1,23 @@
 <!-- node-id: 1.3.3; role: section -->
 # Ask a small database for totals
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.3 Supporting Tools](README.md#move-a-record-between-representations) → 1.3.3 Data Access
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.3.3 · Data Access.
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Ask a small database for totals](#lesson-1-3-3-part-1) · [2. Work through the example](#lesson-1-3-3-part-2) · [3. Follow the prediction to the client](#lesson-1-3-3-part-3) · [Practice and answers](#lesson-1-3-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.3.3 top -->
 
 > [!NOTE]
@@ -14,6 +32,63 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-3-3)
 
 <!-- learning-navigation: end 1.3.3 top -->
+
+</details>
+
+<a id="lesson-1-3-3-part-1"></a>
+
+<p class="lesson-band"><strong>Section 1.3.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-3-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+You ask for “calls by channel” and receive the number 1 for email. Did that mean calls, customers or subscriptions? You’ll make a database report say which quantity each column counts.
+
+<a id="lesson-1-3-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+SQL is a language for asking questions of tables. Grouping collects rows with the same key. `COUNT(*)` counts events, and `SUM(outcome)` adds the 0/1 outcomes to count positives. SQLite runs this query locally.
+
+<a id="lesson-1-3-3-step-3"></a>
+
+## 3. When and where to use it
+
+Use a grouped query for one summary per channel. Keep event-level rows for an audit or a prediction request. Joining another table with more than one matching row per event could multiply records and inflate both counts.
+
+<a id="lesson-1-3-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 1.3.3 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-3-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The first four records are two phone calls followed by two email calls. In each channel the outcomes add to one. The channel totals are two calls each, even though several entries describe the same customer. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-3-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Write two tally lines by hand, one per channel. Add one event tick for every row and a positive tick only for outcome 1. The program inserts the four typed records into an in-memory SQLite table and groups by channel. The output is (email, 2, 1) and (phone, 2, 1).
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.3.3**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    with sqlite3.connect(":memory:") as db:
+        db.execute("CREATE TABLE calls (channel TEXT, outcome INTEGER)")
+        db.executemany("INSERT INTO calls VALUES (?, ?)", zip(channels, targets))
+        grouped = db.execute("SELECT channel, COUNT(*), SUM(outcome) FROM calls GROUP BY channel ORDER BY channel")
+        print("1.3.3 channel, events and positives:", grouped.fetchall())
+
+### Miniature worked example and further practice
 
 [Home](../../README.md) · [Chapter](../README.md) · [Topic](README.md)
 
@@ -84,6 +159,41 @@ print("Parquet and Avro round trips match")
 
 **Guided change.** Change A's second count to five. Predict the running totals and run. [Check your answer](solutions/sql_extensions.md).
 
+**Follow the worked program for 1.3.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 5 · <code>rows</code> | <code>[[&#x27;A&#x27;, 5], [&#x27;B&#x27;, 4]]</code> |
+| Terminal · final line | <code>[(&#x27;A&#x27;, 5), (&#x27;B&#x27;, 4)]</code> |
+
+<a id="lesson-1-3-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 1.3.3 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-3-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Use channel tallies to check which records enter an evaluation slice. The all-data aggregate cannot set training parameters. A model fitted on training calls still scores each new record separately; the SQL table summarizes evidence about those records. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-3-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The backend accepts one count and channel. Submitting the report’s two email calls as `prior_contacts=2` would mistake an event total for a person’s history. The correct request for either observed email row uses 1 and yields 33.0%. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-3-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Write two tally lines by hand, one per channel.
+
+**Check your understanding.** Why do COUNT and SUM give different answers in each group?
+
+**Try it.** For the two email rows calculate event count, positive count and positive fraction.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-3-3)
+
 <a id="quiz-1-3-3"></a>
 
 ## Practical quiz
@@ -107,6 +217,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [estimate the resources needed for a computation](04-compute-environments.md#estimate-a-computation-before-choosing-hardware).
+
 <!-- learning-navigation: start 1.3.3 bottom -->
 
 > [!TIP]

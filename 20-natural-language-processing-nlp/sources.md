@@ -1,5 +1,9 @@
 # Chapter 20 sources and local NLP contracts
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / References and provenance</strong></p>
+
 <!-- reader-cue: sources -->
 
 > [!NOTE]

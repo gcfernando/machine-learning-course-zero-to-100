@@ -1,0 +1,42 @@
+/* Typography for the course's three-part lessons and reference appendices. */
+.markdown-body .lesson-band,
+.lesson-band {
+  color: #086471;
+  margin: 2rem 0 .45rem;
+  padding-top: .8rem;
+  border-top: 1px solid #b2d0d2;
+  font: 700 .82rem/1.45 system-ui, sans-serif;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+}
+.markdown-body .lesson-band + :is(h2,h3,h4) { margin-top: .6rem; }
+.markdown-body .pause-heading, .pause-heading { color: #086471; font-weight: 700; }
+.markdown-body:has(.lesson-band) { color: #23384b; }
+.markdown-body:has(.lesson-band) h1 { color: #183b56; }
+.markdown-body:has(.lesson-band) :is(h2,h3,h4) { color: #086471; }
+.markdown-body:has(.lesson-band) table th { background: #d9edf0; color: #183b56; }
+.markdown-body:has(.lesson-band) table tr:nth-child(even) { background: #f3f8f8; }
+/* Keep the existing navigation and search close to the printed reading surface. */
+@media screen {
+  body:has(.lesson-band) .site-banner { background: #183b56; border-bottom: 3px solid #087e8b; }
+  body:has(.lesson-band) .banner-inner { padding-block: 14px; display: flow-root; }
+  body:has(.lesson-band) .banner-copy { display: none; }
+  body:has(.lesson-band) .page-shell { max-width: 1080px; margin-top: 16px; }
+  body:has(.lesson-band) .content-card { border-radius: 4px; box-shadow: none; }
+  .document-content:has(.lesson-band) { max-width: 84ch; margin-inline: auto; }
+}
+@page { size: A4; margin: 18mm 17mm; }
+@media print {
+  .site-banner, .site-footer, .breadcrumbs, .library-search, .skip-link { display: none; }
+  .content-card, .page-shell { margin: 0; padding: 0; box-shadow: none; border: 0; }
+  .markdown-body { font: 10.5pt/1.43 system-ui, sans-serif; color: #23384b; }
+  .markdown-body h1 { font-size: 23pt; }
+  .markdown-body h2 { font-size: 14pt; }
+  .lesson-band, .pause-heading, .markdown-body :is(h1,h2,h3,h4) { break-after: avoid; }
+  .markdown-body table { display: table; width: 100%; font-size: 8.5pt; print-color-adjust: exact; }
+  .markdown-body thead { display: table-header-group; }
+  .markdown-body tr { break-inside: avoid; }
+  .markdown-body pre, .markdown-body pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .markdown-body img { max-width: 100%; max-height: 78mm; object-fit: contain; }
+  .markdown-body:has(.lesson-band) h1 { color: #183b56; }
+}

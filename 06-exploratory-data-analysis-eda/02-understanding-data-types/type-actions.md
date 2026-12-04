@@ -1,5 +1,11 @@
 # Types and possible actions
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** What observation would distinguish a genuinely missing count from zero? Use [the data in lesson 6.2.2](02-issues-and-preprocessing.md#lesson-6-2-2-step-4) and [its worked reasoning](02-issues-and-preprocessing.md#lesson-6-2-2-step-5) to make a prediction. After the lab, [trace the application response](02-issues-and-preprocessing.md#lesson-6-2-2-step-7) and [try the lesson exercise](02-issues-and-preprocessing.md#lesson-6-2-2-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -28,3 +34,10 @@
 
 
 Choose an action from its objective and input contract, and fit learned transformations inside training folds. Preserve the source record. [Return to lesson](02-issues-and-preprocessing.md)
+
+
+## Connection to the shared call project
+
+A count supports arithmetic on contact units. A channel string identifies a category. Replacing email and phone with ranks would create an ordering the data dictionary never supplied.
+
+From the course folder, run `python projects/pre-call/course_cases.py category`. [Experiment code](../../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../../projects/pre-call/lesson.md)

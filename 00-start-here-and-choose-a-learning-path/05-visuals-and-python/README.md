@@ -1,5 +1,21 @@
 <!-- node-id: 0.5; role: topic -->
 # Match a picture with its calculation
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.5 Visuals and Python at Every Learning Level
+
+**Learning map** · [0 · Orientation](../README.md) → 0.5 · Visuals and Python at Every Learning Level. [All planned units and step coverage](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Match a picture with its calculation](#lesson-0-5-part-1) · [2. Work through the example](#lesson-0-5-part-2) · [3. Follow the prediction to the client](#lesson-0-5-part-3) · [Practice and answers](#lesson-0-5-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 0.5 top -->
 
 > [!NOTE]
@@ -15,30 +31,67 @@
 
 <!-- learning-navigation: end 0.5 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-What does a reading of 40 ask you to check beside readings from 10 to 18? You need ordinary reading skills for this orientation. Allow about 10 minutes for reading and 10 for practice. These are study estimates. The small script completes in under a second after Python starts on the build machine.
+<a id="lesson-0-5-part-1"></a>
 
-A useful figure lets you inspect the same inputs as the hand calculation and the program. In this example the readings are 10, 12, 14, 16, 18 and 40 meter units. Each ordinary step rises by two. Moving from 18 to 40 takes twenty-two units. Say that difference before running the code.
+<p class="lesson-band"><strong>Topic 0.5 / Steps 1–3 · Understand the idea</strong></p>
 
-The number line below uses one dot per reading, a labeled horizontal scale and the same units throughout. Read the dots between 10 and 18 first. Then look at the empty gap before 40. The gap makes 40 worth investigating. Check the original meter, timestamp, unit and operating context before deciding whether to keep, correct or flag it.
+<a id="lesson-0-5-step-1"></a>
 
-Every teaching unit has its own meaningful image and runnable example at its actual heading. The image's nearby text gives its important values for readers who cannot see the marks. A caption identifies what to inspect and what conclusion the values support. In statistical lessons the run record gives a seed or tolerance when results can vary. Labels, order, units and rounding should agree across text, image and code. Use the [outlier lesson](../../07-data-cleaning-and-preprocessing/04-handling-outliers/README.md) for the later investigation workflow.
+## 1. Introduction: build intuition
+
+Someone shows you two points on a chart and says the higher point means a customer had more prior contacts. Before accepting that reading, look at the axis labels. In this example the vertical positions simply name the calls. You’ll learn to check a visual against its numbers and code.
+
+<a id="lesson-0-5-step-2"></a>
+
+## 2. What it is and why it matters
+
+A **plot** assigns a position or mark to a value. A horizontal axis running from 0 to 2 can measure earlier contacts, while a vertical axis can list distinct events. If we label two events with the same category and position, one mark can hide the other. Giving each event a labeled row keeps both visible.
+
+<a id="lesson-0-5-step-3"></a>
+
+## 3. When and where to use it
+
+Use a table to look up an exact cell and a plot to notice a pattern across records. For just one value the table often suffices. Here the plot is useful because two different outcomes line up over the same count. Two observations cannot determine how common that pattern is in a population.
+
+<a id="lesson-0-5-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 0.5 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-0-5-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| CSV line | Call ID | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes, 0 = no) |
+|---|---|---|---|---|
+| 4 | call-0-01-0 | 1 | email | 0 |
+| 5 | call-0-01-1 | 1 | email | 1 |
+
+Both calls used email and have one recorded prior contact. One customer subscribed after the second opportunity. Distinct event IDs and different eventual outcomes explain why both marks belong on the chart. These are actual rows from the fictional call table. [Source CSV](../../projects/pre-call/data/raw.csv)
+
+![Both email opportunities had one prior contact. One led to a subscription and one did not.](../../assets/figures/pre-call/two-calls.png)
+
+Both email opportunities had one prior contact. One led to a subscription and one did not. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-0-5-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Place each event on its own labeled line. Move one step right for its recorded count. Use a square for the first event and a circle for the second, and write the observed outcome beside each. Read down the vertical line at 1. In `outcome_chart`, the source customer determines which records are plotted. In the check below, equality compares the two input messages field by field.
+
+**Miniature practice.** A miniature meter-reading example asks the same question about plotted gaps.
 
 ![Each dot marks one meter reading. The dots from 10 through 18 are close together. The next dot, at 40, is twenty-two units beyond 18.](../../assets/figures/00-start-here-and-choose-a-learning-path/05-visuals-and-python/figures/example.png)
 
 Each dot marks one meter reading. The dots from 10 through 18 are close together. The next dot, at 40, is twenty-two units beyond 18.
-
-## Run the matching example
-
-Read the example now or return after [Python setup](../../32-getting-started-from-zero/02-python-setup/01-verify-and-run.md). Python is a program that follows the instructions saved in a file. This example needs Python 3 and its standard library. The course was checked with Python 3.12.10 on Windows. The supplied [worked.py](examples/worked.py) contains the following lines. If you type them yourself, save that file as plain text with the `.py` ending.
 
 ```python
 print(12 - 10)
 print(40 - 18)
 ```
 
-Open a terminal in the course folder containing the main README.md. Enter this command there, then press Enter.
+Run the miniature from the course folder.
 
 ```text
 python 00-start-here-and-choose-a-learning-path/05-visuals-and-python/examples/worked.py
@@ -51,7 +104,32 @@ Expected output
 22
 ```
 
-The minus sign subtracts the earlier value from the later value. The first output is 2 units and the second is 22 units. A subtraction gives the size of the gap. A correction still needs evidence from the source. If Python reports that the file cannot be found, check the current folder and the spelling of its path. If it reports SyntaxError, compare the quotation marks and round brackets with the supplied file. The shell's command prompt is supplied by the terminal. Type only the command above.
+[Complete miniature program](examples/worked.py)
+
+**At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(inputs(pair[0]) == inputs(pair[1]), [r["subscribed_within_7d"] for r in pair])`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
+
+**Follow the worked program for 0.5.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · first line | <code>2</code> |
+| Terminal · final line | <code>22</code> |
+
+<a id="lesson-0-5-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 0.5 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-0-5-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A saved model using these two features must return the same estimate for these two requests. That observation checks consistency. A performance measure asks another question: how close are predictions to outcomes across held-out calls? Keep both calls, and keep the customer on one side of the training/test boundary. Changing a marker or a caption has no reason to change a score. [Complete training, split, evaluation and frozen export](../../projects/pre-call/evaluate.py) · [Worked model comparison](../../projects/pre-call/lesson.md#training-and-evaluation)
+
+<a id="lesson-0-5-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Enter 1 and email. Compare the 33.0% displayed in the browser with the two observed outcomes drawn in the chart. The form sends neither an event ID nor an eventual answer. The server applies the same saved transformation and returns one estimate for this input pair. The chart labels refer to past outcomes; the app label refers to an estimate. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-5"></a>
 
@@ -66,11 +144,26 @@ The final two values are fifteen and thirty-nine.
 
 </details>
 
-[Worked answer](solutions/answer.md) · [Fresh retry](practice/retry.md)
+[Worked answer](solutions/answer.md#miniature-practice-solution) · [Fresh retry](practice/retry.md)
 
 **Readiness check.** You are ready when your result agrees with the evidence in the answer and you can explain it using the declared inputs. If you need help, revisit this worked example, close the answer, and complete the linked fresh retry. Keep normal navigation available while you practice.
 
 [Sources](../sources.md)
+
+<a id="lesson-0-5-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** You can now reconstruct two marks from the source rows and explain why they line up horizontally.
+
+**Check your understanding.** Does the higher position of a square on this plot mean its contact count was greater?
+
+**Try it.** Read the two values on the horizontal axis under the marks. Predict what happens to the scores if you swap the plotting order.
+
+[Check your answers](solutions/answer.md)
+
+Next, turn the same two outcomes into a fraction you can explain in words.
+
 <!-- learning-navigation: start 0.5 bottom -->
 
 > [!TIP]

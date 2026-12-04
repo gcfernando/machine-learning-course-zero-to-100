@@ -1,5 +1,27 @@
 # 🧠 Machine Learning Zero to 100
 
+<link rel="stylesheet" href="assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Course / Numbered learning map</strong></p>
+
+## Numbered learning map
+
+**Read the offline workbook.** Open `_workbook/index.html` in a browser to read the lessons, visit a folder, inspect a figure or open a complete runnable file. Each nested unit has its own reading page. From the course folder, use the following commands to recreate the workbook with Python 3.12. Keep the generated folder beside the original course files so its links continue to work.
+
+    python -m pip install Markdown==3.9
+    python tools/build_workbook.py
+
+**Read the course like the sample lesson.** Each numbered unit moves through three groups: steps 1–3 explain the idea and when to use it; steps 4–5 inspect records and work the calculation; steps 6–7 follow the fitted model into the application. Attempt the check and exercise before opening the separate answers. [Browse companion files by chapter and folder](docs/companion-files/README.md)
+
+**Evidence key.** *Observed rows* come from the synthetic CSV. A *manual calculation* shows the arithmetic. An *executed result* comes from running the program. A *probe* is a deliberately constructed input whose outcome is unknown.
+
+1. [Start with Chapter 00](00-start-here-and-choose-a-learning-path/README.md). Follow one fictional call from a missing count in a CSV to a probability in a browser.
+2. [Continue with Chapter 01](01-prerequisites-programming-and-tooling/README.md). Learn the Python, tables, plots and tools that make the same calculation reproducible.
+3. [Read the mathematics bridge](33-math-bridge/README.md) for counting, units and symbols, then [open Chapter 02](02-mathematical-foundations/README.md) to work through the mathematics behind a prediction.
+4. [Follow the complete numbered map](docs/seven-step-coverage.md). All 579 units across Chapters 00–40 have seven teaching steps, a worked example, a learning check and separate answers. Follow the dotted numbers to move from a topic to its sections and subsections.
+
+Use the [shared project guide](projects/pre-call/lesson.md) to run the synthetic call dataset, fit the model and try a prediction in the browser. The [experiment index](projects/pre-call/lesson.md#experiments-across-the-course) connects the lessons to 25 runnable checks on the same calls.
+
 ## 🛤️ Main route · Chapter 00 → Chapter 40
 
 > [!TIP]

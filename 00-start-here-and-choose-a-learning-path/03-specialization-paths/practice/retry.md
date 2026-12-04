@@ -1,5 +1,18 @@
 # Fresh retry for 0.3
 
+<link rel="stylesheet" href="../../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Practice on a fresh input / Unit 0.3</strong></p>
+
+**Practice task.** Pick a specialization after its bridge. [Open the lesson question](../README.md#lesson-0-3-practice).
+
+> [!TIP]
+> You have finished Phase 6 and want a more reliable batch service. Which chapter range fits, and which concrete observation could guide your next decision?
+
+Write your answer and explanation before opening the [retry answer](../solutions/answer.md#retry-answer). If you are unsure, revisit the [worked example](../README.md). When you can do the action independently, use that page's next link.
+
+<details markdown="1" class="course-navigation"><summary>Return to the course</summary>
+
 <!-- reader-cue: practice -->
 
 > [!TIP]
@@ -13,7 +26,4 @@
 
 <!-- /reader-cue -->
 
-> [!TIP]
-> You have finished Phase 6 and want a more reliable batch service. Which chapter range fits, and which concrete observation could guide your next decision?
-
-Write your answer and explanation before opening the [retry answer](../solutions/answer.md#retry-answer). If you are unsure, revisit the [worked example](../README.md). When you can do the action independently, use that page's next link.
+</details>

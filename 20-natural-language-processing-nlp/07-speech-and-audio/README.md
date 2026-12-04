@@ -1,5 +1,21 @@
 <!-- node-id: 20.7; role: topic -->
 # Inspect the sampling contract before a speech model
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.7 Speech and Audio Processing (Optional)
+
+**Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Inspect the sampling contract before a speech model](#lesson-20-7-part-1) · [2. Inspect the sampling contract before a speech model](#lesson-20-7-part-2) · [3. Which two properties should you verify before interpreting a speech signal?](#lesson-20-7-part-3) · [Practice and answers](#lesson-20-7-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 20.7 top -->
 
 > [!NOTE]
@@ -15,19 +31,75 @@
 
 <!-- learning-navigation: end 20.7 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-20-7-part-1"></a>
 
-How many samples represent a tenth of a second? At 16,000 samples per second, 0.1 seconds contains 1,600 samples. A 440 Hz tone completes forty-four cycles in that interval. The Nyquist limit is half the sample rate; frequencies above it can alias without suitable filtering/resampling. A sample rate is part of the audio schema, not a plotting detail.
+<p class="lesson-band"><strong>Topic 20.7 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-20-7-step-1"></a>
+
+## 1. Introduction: build intuition
+
+How many samples represent a tenth of a second?
+
+A phone call record gives no sampling rate or waveform. In the worked program, start with <code>query</code> at <code>440</code>. Follow that value to the result in step 5.
+
+<a id="lesson-20-7-step-2"></a>
+
+## 2. What it is and why it matters
+
+At 16,000 samples per second, 0.1 seconds contains 1,600 samples. A 440 Hz tone completes forty-four cycles in that interval. The Nyquist limit is half the sample rate; frequencies above it can alias without suitable filtering/resampling. A sample rate is part of the audio schema, not a plotting detail.
 
 A waveform records amplitude over time. A Fourier spectrum describes frequency content over a window. A spectrogram repeats that calculation in local time windows. Mel bands combine frequencies on a perceptual scale, and MFCCs summarize a log-mel representation. Frame size, hop, window function and normalization affect the features. Preserve channel and amplitude conventions.
 
 Whisper/wav2vec-style systems perform speech recognition, text-to-speech systems synthesize audio and audio classifiers predict clip labels. Accent/language/noise, consent and recording conditions affect evaluation. librosa and torchaudio offer processing tools but this CPU fixture uses NumPy only and creates a synthetic tone with no human recording or model download. Chapter 37 develops the full speech/audio track.
 
+**In the shared project.** Natural language processing works with human language. A document is one text example; a token is a piece of it used by a program. Token identity, order and the original text may all matter.
+
+<a id="lesson-20-7-step-3"></a>
+
+## 3. When and where to use it
+
+Check sample rate, channels and duration before using speech features or comparing audio clips.
+
+<a id="lesson-20-7-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 20.7 / Steps 4–5 · Inspect the sampling contract before a speech model</strong></p>
+
+<a id="lesson-20-7-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The CSV stores identifiers, timestamps, two input features and eventual outcomes. A channel named phone supplies no audio recording.
+
+**Miniature example.**
+
 ![Input query — 440. Fitting and representation — Inspect the sampling contract before a speech model. Checked result — 440.0 8000.0.](../../assets/figures/20-natural-language-processing-nlp/07-speech-and-audio/figures/20-7.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the program’s final output line. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-20-7-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 20.7.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>440</code> |
+| Line 3 · <code>sample_rate</code> | <code>16000</code> |
+| Line 8 · <code>peak</code> | <code>440</code> |
+| Terminal · final line | <code>440.0 8000.0</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -64,6 +136,74 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 The peak is measured in hertz and limited by finite-window resolution. The synthetic FFT check establishes a representation contract, not recognition quality. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · metadata</summary>
+
+**Hand check on the call records.** Count the model inputs available before the call: one earlier-contact count and one channel name. The target, duration and IDs are excluded. Compare these observed types with those required by the worked technique.
+
+From the course folder run `python projects/pre-call/course_cases.py metadata`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (metadata)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `request` = `{"schema": "pre-call-v1", "prior_contacts": 1, "channel": "email"}`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    from orientation import inputs
+    row = train[2]
+    print(sorted(row))
+    print(inputs(row))
+
+</details>
+
+<a id="lesson-20-7-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 20.7 / Steps 6–7 · Which two properties should you verify before interpreting a speech signal?</strong></p>
+
+<a id="lesson-20-7-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A model can use only measurements available under its prediction contract. Compare proposed inputs with the actual fields before attempting a new fit. Keep missing modalities out of the service.
+
+A phone call record gives no sampling rate or waveform. Verify both before attempting to turn a recording into model inputs.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-20-7-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Verify both before attempting to turn a recording into model inputs.
+
+The two form inputs cannot carry a document, recording, image or later outcome. A technique requiring additional observations needs its own data and contract before it could enter this flow.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-20-7"></a>
 
 ## Practical quiz
@@ -82,6 +222,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-20-7-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A phone call record gives no sampling rate or waveform. Verify both before attempting to turn a recording into model inputs.
+
+**Check your understanding.** Which two properties should you verify before interpreting a speech signal?
+
+**Try it.** An audio clip has 8,000 samples. Can you infer its duration from that count alone?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-7)
+
+**Continue.** [20.8 · Choose a library by its task and artifact contract](../08-libraries/README.md#choose-a-library-by-its-task-and-artifact-contract). A saved tokenizer and vocabulary are part of a text model's serving contract, just as the channel order is part of this tabular artifact.
+
 <!-- learning-navigation: start 20.7 bottom -->
 
 > [!TIP]

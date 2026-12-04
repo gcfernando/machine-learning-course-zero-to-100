@@ -1,5 +1,9 @@
 # Extension answer
 
+<link rel="stylesheet" href="../../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Worked solutions</strong></p>
+
 <!-- reader-cue: solution -->
 
 > [!NOTE]

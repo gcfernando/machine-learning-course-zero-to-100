@@ -1,5 +1,21 @@
 <!-- node-id: 2.1.4; role: section -->
 # Solve a small prediction system
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.1 Linear Algebra](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.4 Linear Algebra in ML
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.1 · Linear algebra: calculate with ordered measurements](README.md#linear-algebra-calculate-with-ordered-measurements) → 2.1.4 · Linear Algebra in ML. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Solve a small prediction system](#lesson-2-1-4-part-1) · [2. Work through the example](#lesson-2-1-4-part-2) · [3. Follow the prediction to the client](#lesson-2-1-4-part-3) · [Practice and answers](#lesson-2-1-4-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.1.4 top -->
 
 > [!NOTE]
@@ -14,6 +30,60 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-1-4)
 
 <!-- learning-navigation: end 2.1.4 top -->
+
+</details>
+
+<a id="lesson-2-1-4-part-1"></a>
+
+<p class="lesson-band"><strong>Section 2.1.4 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-1-4-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Try assigning one fixed guess to phone and another to email. Which two guesses fit these four outcomes as closely as possible? You can solve the small system by hand.
+
+<a id="lesson-2-1-4-step-2"></a>
+
+## 2. What it is and why it matters
+
+Least squares chooses coefficients that minimize the sum of squared residuals. A residual is observed outcome minus fitted value. A channel-indicator matrix gives each channel its own prediction, so each coefficient is that channel’s observed mean in this miniature fit.
+
+<a id="lesson-2-1-4-step-3"></a>
+
+## 3. When and where to use it
+
+Use least squares for a numerical approximation when that error is appropriate. A linear model for binary outcomes can give values outside the probability range on new designs. The full course classifier uses logistic regression and separate calibration.
+
+<a id="lesson-2-1-4-part-2"></a>
+
+<p class="lesson-band"><strong>Section 2.1.4 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-1-4-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The phone pair has outcomes 1 and 0. The email pair has 0 and 1. Guessing one constant for either pair must leave some error. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-2-1-4-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+For phone, the two squared differences at guess 0.5 are 0.25 and 0.25. At guess 0 they are 1 and 0. The complete system has two nonoverlapping columns and the equations are 2 × email guess = 1 and 2 × phone guess = 1. Solve each to get 0.5. The script uses a numerical least-squares solver.
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    channel_means = np.linalg.lstsq(matrix, y, rcond=None)[0]
+    print("2.1.4 least-squares email, phone:", np.round(channel_means, 6).tolist())
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -55,6 +125,43 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 
 **Pseudoinverses.** If two identical columns require w₁ + w₂ = 2, both (2,0) and (1,1) fit. The Moore–Penrose solution picks (1,1), which has the smallest Euclidean norm. Try a target of four: the minimum-norm answer becomes (2,2).
 
+**Follow the worked program for 2.1.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>X</code> | <code>[[1, 1], [1, 2], [1, 3]]</code> |
+| Line 3 · <code>y</code> | <code>[3, 5, 7]</code> |
+| Line 7 · <code>rank2</code> | <code>2</code> |
+| Terminal · final line | <code>[1.0, 1.0, 1.0] 2</code> |
+
+<a id="lesson-2-1-4-part-3"></a>
+
+<p class="lesson-band"><strong>Section 2.1.4 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-1-4-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+This four-row training demonstration estimates channel means. The frozen pipeline also uses the contact count and a later calibration cohort. Compare methods only after defining the same training and evaluation sets; the two 0.5 values are not a performance result. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-1-4-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The miniature fit predicts 0.5 for email on this slice. Sending 1/email to the actual API gives about 0.330067 from the full model. The response version identifies which calculation produced the displayed number. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-1-4-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Least squares chooses coefficients that minimize the sum of squared residuals.
+
+**Check your understanding.** Why can each channel’s coefficient be solved independently in this matrix?
+
+**Try it.** Calculate the total squared residual across all four rows at the fitted miniature solution.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-1-4)
+
 <a id="quiz-2-1-4"></a>
 
 ## Practical quiz
@@ -73,6 +180,9 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+Continue to [2.2 · Calculus: measure how a small change matters](../02-calculus/README.md#calculus-measure-how-a-small-change-matters).
+
 <!-- learning-navigation: start 2.1.4 bottom -->
 
 > [!TIP]

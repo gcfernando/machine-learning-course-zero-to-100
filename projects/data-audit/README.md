@@ -1,5 +1,9 @@
 # Two audits before estimating an effect
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Run and reproduce</strong></p>
+
 <!-- reader-cue: guide -->
 
 > [!NOTE]
@@ -62,3 +66,10 @@ After probability and validation, run `python projects/data-audit/specialization
 **Ordered ratings (§15.3.1).** Two true ratings are both five. Predictions four and one both miss, giving zero correct out of two. Their distances are one and four steps. The mean is 2.5 steps. If missing a top rating by four steps incurs a 20-point escalation cost and missing by one incurs two, the mean cost is 11 points. The report gives the declared row of the cost table for true rating five. For other true classes a project must define the remaining rows before comparing decisions.
 
 Source records, accessed 2026-12-03: Bob Carpenter's 2016 case study explains pooled, separate and hierarchical binary-trial estimates. Stan User’s Guide 2.40 distinguishes the zero mechanisms. Angelopoulos and Bates (2022, v6) motivate split-conformal sets. [Hierarchical partial pooling](https://mc-stan.org/learn-stan/case-studies/pool-binary-trials.html) · [Finite mixtures](https://mc-stan.org/docs/stan-users-guide/finite-mixtures.html) · [Conformal prediction](https://arxiv.org/abs/2107.07511)
+
+
+## Connection to the shared call project
+
+Apply the input accounting to the main pre-call example. Every raw record needs a disposition, including repeated deliveries and malformed events.
+
+From the course folder, run `python projects/pre-call/course_cases.py intake`. [Experiment code](../pre-call/course_cases.py) · [Setup, data and client walkthrough](../pre-call/lesson.md)

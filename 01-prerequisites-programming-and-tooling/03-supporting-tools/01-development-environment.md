@@ -1,5 +1,23 @@
 <!-- node-id: 1.3.1; role: section -->
 # Record the environment that runs your code
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.3 Supporting Tools](README.md#move-a-record-between-representations) → 1.3.1 Development Environment
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.3.1 · Development Environment.
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Record the environment that runs your code](#lesson-1-3-1-part-1) · [2. Work through the example](#lesson-1-3-1-part-2) · [3. Follow the prediction to the client](#lesson-1-3-1-part-3) · [Practice and answers](#lesson-1-3-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.3.1 top -->
 
 > [!NOTE]
@@ -14,6 +32,59 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-3-1)
 
 <!-- learning-navigation: end 1.3.1 top -->
+
+</details>
+
+<a id="lesson-1-3-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 1.3.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-3-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Your classmate runs the right program and gets a missing-import error. You both have Python, but perhaps you are using different interpreters. You’ll collect enough environment information to distinguish a setup problem from a data problem.
+
+<a id="lesson-1-3-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+An interpreter runs Python code. A virtual environment gives a project its own interpreter entry point and installed packages. A working directory is the folder used to resolve relative paths.
+
+<a id="lesson-1-3-1-step-3"></a>
+
+## 3. When and where to use it
+
+Record versions and the command when reproducing a result. Use an isolated environment if projects require different packages. Changing the data to fix an import error confuses two unrelated causes.
+
+<a id="lesson-1-3-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 1.3.1 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-3-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+Reading the first four rows should yield [1, 0, 0, 1] regardless of the path from which you start a correctly configured script. Failure to find the CSV is different from finding it and reading the wrong field. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-3-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Run the setup commands in the shared project guide. In programming.py compare `platform.python_version()` and `Path.cwd()` with the instructions. The data path is anchored to the script’s project directory, so launching it from another folder can change the printed working directory without changing the CSV.
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.3.1**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    print("1.3.1 runtime:", platform.python_version(), "working folder:", Path.cwd())
+
+### Miniature worked example and further practice
 
 How can another learner run the same saved calculation? Complete the first-run setup first. A shell accepts operating-system commands, an editor changes files, and an interpreter executes Python.
 
@@ -60,6 +131,41 @@ environment recorded True
 
 `sys.executable` identifies the actual interpreter. Display it when an installed package cannot be imported. In VS Code or PyCharm select that interpreter before running. Jupyter is useful for exploration, but a scheduled job needs explicit inputs, orderly execution and error reporting. In PowerShell, `Get-Location` shows your folder, `Get-ChildItem` lists files and `Set-Location` changes folders. On a Unix shell the corresponding commands are pwd, ls and cd. Quotes protect a path containing spaces. SSH connects a shell to another machine using an account and host supplied by its owner. A remote shell has its own files and interpreter. Never infer that a local package is installed remotely. Run `python -m ruff check` with a script path for lint findings and `python -m black --check` with the path to check formatting after installing those optional tools. Review the suggested edits and rerun the program. A linter checks selected rules; its success does not establish a correct calculation.
 
+**Follow the worked program for 1.3.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · first line | <code>[2, 4, 6] 12</code> |
+| Terminal · final line | <code>12</code> |
+
+<a id="lesson-1-3-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 1.3.1 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-3-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Version differences can affect numerical fitting. The project rechecks the fresh fit against the approved model using declared numeric tolerances. An import or digest failure needs investigation before interpreting a model score. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-3-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Launch Uvicorn using the same interpreter as the requirements installation. If the server cannot start, the form cannot obtain predictions. Once ready, send 1/email and check the response’s model version as well as the displayed 33.0%. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-3-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Run the setup commands in the shared project guide.
+
+**Check your understanding.** Can the working directory change while the source CSV stays the same?
+
+**Try it.** Write down the interpreter version, current folder and complete training command you would give someone reproducing this lesson.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-3-1)
+
 <a id="quiz-1-3-1"></a>
 
 ## Practical quiz
@@ -79,6 +185,9 @@ You are ready when your changed program runs and you can explain its result. If 
 [Topic](README.md) · [Chapter](../README.md) · [Course home](../../README.md)
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [track which input or source file changed](02-version-control.md#inspect-a-saved-revision).
+
 <!-- learning-navigation: start 1.3.1 bottom -->
 
 > [!TIP]

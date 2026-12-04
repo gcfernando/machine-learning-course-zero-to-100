@@ -1,5 +1,21 @@
 <!-- node-id: 25.2; role: topic -->
 # Choose batch,online or streaming by the deadline
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [25 Machine Learning System Design](../README.md#machine-learning-system-design) → 25.2 Architectural Patterns
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Choose batch,online or streaming by the deadline](#lesson-25-2-part-1) · [2. Choose batch,online or streaming by the deadline](#lesson-25-2-part-2) · [3. Which task benefits from batching and which needs a timely single response?](#lesson-25-2-part-3) · [Practice and answers](#lesson-25-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 25.2 top -->
 
 > [!NOTE]
@@ -15,15 +31,75 @@
 
 <!-- learning-navigation: end 25.2 top -->
 
-[Chapter](../README.md) · [Home](../../README.md)
+</details>
 
-When must the feature and result be ready? Batch scoring processes a scheduled collection. Online scoring answers a request before a deadline. Streaming consumes an ongoing event log and maintains timely state. A recommendation system may retrieve candidates,rank them,then re-rank for policy constraints. Each stage trades recall,latency,cost and freshness.
+<a id="lesson-25-2-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 25.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-25-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+When must the feature and result be ready?
+
+Four calls can be scored together offline. In the worked program, start with <code>cache</code> at <code>{&#x27;value&#x27;: 0.7, &#x27;created&#x27;: 10, &#x27;model&#x27;: &#x27;v1&#x27;}</code>. Follow that value to the result in step 5.
+
+<a id="lesson-25-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+Batch scoring processes a scheduled collection. Online scoring answers a request before a deadline. Streaming consumes an ongoing event log and maintains timely state. A recommendation system may retrieve candidates,rank them,then re-rank for policy constraints. Each stage trades recall,latency,cost and freshness.
 
 Batch features can be stale for a fast-changing signal;on-demand computation can increase request latency. Lambda architectures combine batch and speed paths,creating reconciliation work. Kappa architectures emphasize a replayable stream path. Human review and a rule fallback need explicit capacity,queue and pending-state semantics. A cache must include feature/model versions and expire according to a declared freshness rule.
+
+**In the shared project.** System design specifies which component owns each step, the data each accepts or returns and the time available. Latency is elapsed time for one request; throughput counts requests completed per time unit.
+
+<a id="lesson-25-2-step-3"></a>
+
+## 3. When and where to use it
+
+Choose batch, request-time or streaming computation according to freshness and response deadlines.
+
+<a id="lesson-25-2-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 25.2 / Steps 4–5 · Choose batch,online or streaming by the deadline</strong></p>
+
+<a id="lesson-25-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Customer ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|---|
+| call-0-00-0 | customer-0-00 | blank | phone | 1 |
+| call-0-00-1 | customer-0-00 | blank | phone | 0 |
+| call-0-01-0 | customer-0-01 | 1 | email | 0 |
+| call-0-01-1 | customer-0-01 | 1 | email | 1 |
+
+Repeated inputs make an easy ordering check. The first two calls are phone, the next two email.
+
+**Miniature example.**
 
 ![Cached score.7 at time10. Now12;TTL3. Model version matchesv1. Age2:cache usable.](../../assets/figures/25-machine-learning-system-design/02-patterns/figures/25.2.png)
 
 Read the boxes from top to bottom. Start with the inputs and follow the calculation. The labels give a complete text equivalent.
+
+<a id="lesson-25-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 25.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>cache</code> | <code>{&#x27;value&#x27;: 0.7, &#x27;created&#x27;: 10, &#x27;model&#x27;: &#x27;v1&#x27;}</code> |
+| Line 2 · <code>now</code> | <code>12</code> |
+| Line 3 · <code>usable</code> | <code>True</code> |
+| Terminal · final line | <code>route cache</code> |
+
+**Run the miniature calculation.**
 
 ## Run the calculation
 
@@ -44,7 +120,67 @@ True
 route cache
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** The cached result is two time units old, within its lifetime of three, and its model version matches. Both tests must pass before the route can return the cached estimate.
+
+<details markdown="1"><summary>Shared project comparison · batch</summary>
+
+**Hand check on the call records.** Score the four inputs in order. Then form two chunks of two, score each and concatenate their results in the original order. Both runs yield approximately 0.294899, 0.294899, 0.330067 and 0.330067.
+
+From the course folder run `python projects/pre-call/course_cases.py batch`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (batch)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `same_ordered_outputs` = `true`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    batch = run(["batch"])["batch"]
+    print(batch["records"], batch["batches"], batch["same_ordered_outputs"])
+    print(batch["probabilities"])
+
+</details>
+
+<a id="lesson-25-2-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 25.2 / Steps 6–7 · Which task benefits from batching and which needs a timely single response?</strong></p>
+
+<a id="lesson-25-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Four calls can be scored together offline. An individual user needs a response before making the current contact decision.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-25-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+An individual user needs a response before making the current contact decision.
+
+The form exposes a single-request endpoint. The offline chunk experiment passes each request through the same scorer and keeps its result in event order.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-25-2"></a>
 
@@ -67,6 +203,19 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 ## Sections
 
+<a id="lesson-25-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Four calls can be scored together offline. An individual user needs a response before making the current contact decision.
+
+**Check your understanding.** Which task benefits from batching and which needs a timely single response?
+
+**Try it.** An otherwise fresh cached score was generated by a retired model version. Can it serve a request requiring the current version?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-25-2)
+
+**Continue.** [25.3 · Keep online and historical features consistent](../03-data-infrastructure/README.md#keep-online-and-historical-features-consistent). The training table and online request must map to the same scaled count and ordered indicators. Check parity using one named input.
 
 <!-- learning-navigation: start 25.2 bottom -->
 

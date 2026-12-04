@@ -1,5 +1,11 @@
 # Pre-call data contract
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Run and reproduce</strong></p>
+
+For a beginner walkthrough, follow one record from the CSV to the browser. The guide includes the runnable app, its saved model, rendered figures and measured results. [Start the shared project](lesson.md)
+
 <!-- reader-cue: guide -->
 
 > [!NOTE]
@@ -44,3 +50,10 @@ The raw fixture is written once. A rerun verifies its bytes against the frozen g
 The assertions verify 96 rows and 48 customer IDs in each cohort, both classes in every cohort, disjoint IDs across cohorts, strictly ordered prediction times and mature labels from an earlier cohort before the next starts. The intended roles are training, calibration, policy selection and final test, in chronological order. Within each cohort repeated customer identities are legitimate and dependent, so later uncertainty calculations must respect customer grouping.
 
 The final cohort represents future new customers under this generator. Inspecting its count for deterministic contract checks provides no license to select a classifier or policy using its outcomes. The [model activity](model.md) supplies a declared family and hyperparameters, training-only preprocessing, separate calibration, policy costs and ties, a baseline comparison and grouped uncertainty. The [local HTTP endpoint](serving.md) serves the exported model with parity checks and trusted reload. Complete integrated prediction logging and delayed outcomes, and full capstone teaching/review remain pending. The [small production gate](../production-gate/README.md) uses a separate seven-row fixture.
+
+
+## Connection to the shared call project
+
+Start the browser form with the shared lesson guide. Validate one recorded request and one deliberately invalid probe before exploring the full contract and audit programs.
+
+From the course folder, run `python projects/pre-call/course_cases.py schema`. [Experiment code](course_cases.py) · [Setup, data and client walkthrough](lesson.md)

@@ -1,5 +1,11 @@
 # 🔬 Advanced objective workshop
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** What does changing the penalty do when the training rows stay fixed? Use [the data in lesson 14.3](../14-model-training-and-optimization/03-regularization-techniques/README.md#lesson-14-3-step-4) and [its worked reasoning](../14-model-training-and-optimization/03-regularization-techniques/README.md#lesson-14-3-step-5) to make a prediction. After the lab, [trace the application response](../14-model-training-and-optimization/03-regularization-techniques/README.md#lesson-14-3-step-7) and [try the lesson exercise](../14-model-training-and-optimization/03-regularization-techniques/README.md#lesson-14-3-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -752,3 +758,10 @@ No. A partial derivative holds the other parameters fixed. Joint changes check a
 [Original GAN objectives](https://arxiv.org/abs/1406.2661)
 
 [Subject inventory](subject-inventory.md) · [Depth review](advanced-depth-review.md) · [Chapter directory](chapters.md)
+
+
+## Connection to the shared call project
+
+For each specialized miniature, first list its required measurements. Decide which exist before a call and which would require a separately collected dataset and a revised input contract.
+
+From the course folder, run `python projects/pre-call/course_cases.py metadata`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

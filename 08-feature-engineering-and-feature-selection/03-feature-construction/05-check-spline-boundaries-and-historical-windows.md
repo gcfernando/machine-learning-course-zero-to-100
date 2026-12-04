@@ -1,5 +1,21 @@
 <!-- node-id: 8.3.5; role: section -->
 # Check spline boundaries and historical windows
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.3 Feature Construction](README.md#build-a-feature-that-exists-at-prediction-time) → 8.3.5 Construct Spline and Point-in-Time Features
+
+**Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Check spline boundaries and historical windows](#lesson-8-3-5-part-1) · [2. Check spline boundaries and historical windows](#lesson-8-3-5-part-2) · [3. Why would a centered moving average be questionable at the moment of a call?](#lesson-8-3-5-part-3) · [Practice and answers](#lesson-8-3-5-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 8.3.5 top -->
 
 > [!NOTE]
@@ -15,17 +31,74 @@
 
 <!-- learning-navigation: end 8.3.5 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-8-3-5-part-1"></a>
 
-What happens between and beyond fitted knots? A linear spline joins straight segments at knots. The truncated-power basis x, max(x-2,0), max(x-4,0) changes slope at two and four. At x=3 the columns are [3,1,0]. This explicit basis extrapolates linearly beyond the final knot unless the model or input contract restricts it. A fitted B-spline basis such as SplineTransformer uses a different representation with a declared extrapolation policy.
+<p class="lesson-band"><strong>Section 8.3.5 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-8-3-5-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What happens between and beyond fitted knots?
+
+Fit spline knots on training values and compute historical windows using only earlier events. In the worked program, start with <code>query</code> at <code>3</code>. Follow that value to the result in step 5.
+
+<a id="lesson-8-3-5-step-2"></a>
+
+## 2. What it is and why it matters
+
+A linear spline joins straight segments at knots. The truncated-power basis x, max(x-2,0), max(x-4,0) changes slope at two and four. At x=3 the columns are [3,1,0]. This explicit basis extrapolates linearly beyond the final knot unless the model or input contract restricts it. A fitted B-spline basis such as SplineTransformer uses a different representation with a declared extrapolation policy.
 
 Time aggregates must use records known at the prediction cutoff and inside the declared historical window. Feature age is the time since the newest permitted event. Missing history should produce a named missing result or an agreed default. Knots and window lengths chosen from data belong to development. Freeze both before final use.
+
+**In the shared project.** Feature engineering builds useful inputs out of available measurements. Feature selection chooses which to keep. A transformation learned using later rows gives the model information it would not have had.
+
+<a id="lesson-8-3-5-step-3"></a>
+
+## 3. When and where to use it
+
+Use splines for smooth nonlinear responses within supported ranges, and history windows only where prior observations are available.
+
+<a id="lesson-8-3-5-part-2"></a>
+
+<p class="lesson-band"><strong>Section 8.3.5 / Steps 4–5 · Check spline boundaries and historical windows</strong></p>
+
+<a id="lesson-8-3-5-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Opportunity date (UTC) | Earlier contacts (count) | Planned channel | Outcome released (UTC) |
+|---|---|---|---|---|
+| call-0-00-0 | 2025-01-01 | blank | phone | 2025-01-11 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 2025-01-18 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 2025-01-12 |
+
+Rows are ordered by customer in the CSV. Reading down the file is different from sorting calls by time.
+
+**Miniature example.**
 
 ![Input query → 3. Fitting and representation → Check spline boundaries and historical windows. Checked result → [3, 1, 0].](../../assets/figures/08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-5.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching result in the program output. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-8-3-5-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 8.3.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>query</code> | <code>3</code> |
+| Line 2 · <code>knots</code> | <code>[2, 4]</code> |
+| Line 7 · <code>window</code> | <code>[4]</code> |
+| Terminal · final line | <code>[4] 4.0</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -60,6 +133,71 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 The hinge basis is explicit and extrapolates linearly. The historical mean excludes the event whose arrival is after the cutoff. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · timeline</summary>
+
+**Hand check on the call records.** Choose January 8 as the simulated date when a forecast is issued. Even the earliest answer is released January 11, so zero outcomes are available. Five calls occurred on January 1; counts of opportunities and known outcomes are different series.
+
+From the course folder run `python projects/pre-call/course_cases.py timeline`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (timeline)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `known_outcomes_at_origin` = `0`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    cutoff_day = "2025-01-08"
+    known = [r for r in train if r["label_available_at_utc"][:10] <= cutoff_day]
+    print(len(known), min(r["label_available_at_utc"][:10] for r in train))
+
+</details>
+
+<a id="lesson-8-3-5-part-3"></a>
+
+<p class="lesson-band"><strong>Section 8.3.5 / Steps 6–7 · Why would a centered moving average be questionable at the moment of a call?</strong></p>
+
+<a id="lesson-8-3-5-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Its future half could contain information that has not yet arrived.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-8-3-5-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Fit spline knots on training values and compute historical windows using only earlier events.
+
+Today's browser result is immediately available. Any report about its actual error must wait for the outcome window and reporting delay.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-8-3-5"></a>
 
 ## Practical quiz
@@ -78,6 +216,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-8-3-5-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Fit spline knots on training values and compute historical windows using only earlier events.
+
+**Check your understanding.** Why would a centered moving average be questionable at the moment of a call?
+
+**Try it.** A rolling contact count includes the current opportunity itself. How would you change the window for a pre-contact prediction?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-3-5)
+
+**Continue.** [8.4 · Select a transformation for the task contract](../04-choose-a-transformation/README.md#select-a-transformation-for-the-task-contract). Decide whether each operation changes a field’s meaning, type, availability or only its representation.
+
 <!-- learning-navigation: start 8.3.5 bottom -->
 
 > [!TIP]

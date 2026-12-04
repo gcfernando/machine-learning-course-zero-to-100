@@ -1,5 +1,9 @@
 # 🧭 Optional beginner path
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Course / Learning map</strong></p>
+
 > [!TIP]
 > **Optional path action**
 > **🟢 [Open the first optional-path lesson · Open and save a course project](../32-getting-started-from-zero/01-files-and-folders/01-open-and-save.md#open-and-save-a-course-project)**
@@ -309,3 +313,10 @@ After setting up the virtual environment in Lesson 2, use its interpreter from t
 |---|---|
 | Windows PowerShell | `.\.venv\Scripts\python.exe` |
 | Linux shell | `./.venv/bin/python` |
+
+
+## Connection to the shared call project
+
+For a first pass, count the four observed outcome flags by hand. Continue to the model only when you can identify the denominator and explain why it counts calls.
+
+From the course folder, run `python projects/pre-call/course_cases.py frequency`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

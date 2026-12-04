@@ -1,5 +1,19 @@
 <!-- node-id: 24.4.3; role: section -->
 # Actor–Critic Methods
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [24 Reinforcement Learning](../README.md#reinforcement-learning) → [24.4 Model-Free Methods](README.md#model-free-methods) → 24.4.3 Actor–Critic Methods
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Actor–Critic Methods](#lesson-24-4-3-part-1) · [2. Actor–Critic Methods](#lesson-24-4-3-part-2) · [3. Which two roles need distinct training evidence in an actor–critic model?](#lesson-24-4-3-part-3) · [Practice and answers](#lesson-24-4-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 24.4.3 top -->
 
 > [!NOTE]
@@ -15,11 +29,77 @@
 
 <!-- learning-navigation: end 24.4.3 top -->
 
-**What does the critic tell the actor?** A critic estimates state value. A one-step temporal-difference residual compares observed reward plus discounted successor value with the current prediction. An actor can use this as a noisy advantage estimate. Both function estimates change during learning.
+</details>
+
+<a id="lesson-24-4-3-part-1"></a>
+
+<p class="lesson-band"><strong>Section 24.4.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-24-4-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What does the critic tell the actor?
+
+An actor proposes an action while a critic estimates its return. In the worked program, start with <code>reward</code> at <code>2</code>. Follow that value to the result in step 5.
+
+<a id="lesson-24-4-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+A critic estimates state value. A one-step temporal-difference residual compares observed reward plus discounted successor value with the current prediction. An actor can use this as a noisy advantage estimate. Both function estimates change during learning.
+
+**In the shared project.** Reinforcement learning studies an agent choosing actions over time. Its state describes the situation, an action changes what happens, and a reward measures immediate value. A policy chooses actions from states.
+
+<a id="lesson-24-4-3-step-3"></a>
+
+## 3. When and where to use it
+
+Use a critic to estimate value when a policy update needs a less variable advantage signal.
+
+<a id="lesson-24-4-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 24.4.3 / Steps 4–5 · Actor–Critic Methods</strong></p>
+
+<a id="lesson-24-4-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The four labels include two zeros and two ones. A shared probability guess incurs different errors on those outcomes.
+
+![Four outcomes trace the error as the constant probability changes](../../assets/figures/pre-call/four-call-loss.png)
+
+*Four outcomes trace the error as the constant probability changes.*
+
+**Miniature example.**
 
 ![reward = 2 gives 1.0.](../../assets/figures/24-reinforcement-learning/04-model-free-methods/figures/24-4-3.png)
 
 Follow the input into the calculation. A zero residual on this transition says the current prediction matched its one-step target. It does not certify optimality.
+
+<a id="lesson-24-4-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 24.4.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>reward</code> | <code>2</code> |
+| Line 2 · <code>current</code> | <code>2</code> |
+| Line 3 · <code>next_value</code> | <code>2</code> |
+| Terminal · final line | <code>1.0</code> |
+
+**Run the miniature calculation.**
 
 From the course folder run `python 24-reinforcement-learning/04-model-free-methods/examples/24-4-3.py`. [Open the script](examples/24-4-3.py).
 
@@ -36,6 +116,72 @@ Expected output
 1.0
 ```
 
+<details markdown="1"><summary>Shared project comparison · loss</summary>
+
+**Hand check on the call records.** Start at 0.25. For the two ones the squared error is 0.5625 each; for the zeros it is 0.0625 each. The mean is 0.3125. A step of 0.25 against slope −0.5 raises the guess to 0.375 and lowers the mean to 0.265625.
+
+From the course folder run `python projects/pre-call/course_cases.py loss`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (loss)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `after` = `0.265625`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    flags = [r["subscribed_within_7d"] for r in train[:4]]
+    for guess in (0.25, 0.375, 0.5):
+        error = sum((guess - flag) ** 2 for flag in flags) / len(flags)
+        print(guess, error)
+
+</details>
+
+<a id="lesson-24-4-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 24.4.3 / Steps 6–7 · Which two roles need distinct training evidence in an actor–critic model?</strong></p>
+
+<a id="lesson-24-4-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The actor needs a signal about how proposed actions change expected return; the critic needs evidence about rewards and subsequent states. The binary subscription label on the observed channel alone supplies neither comparison.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-24-4-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Probability prediction loss alone cannot train both roles from these observations.
+
+Training updates happen offline. Pressing the prediction button computes a forward score with fixed parameters and does not compute a new gradient.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-24-4-3"></a>
 
 ## Practical quiz
@@ -51,6 +197,21 @@ Keep the other inputs fixed and work through the operation on the changed value.
 [Worked answer](solutions/24-4-3.md) · [Fresh retry](practice/24-4-3.md). Move on when you can justify your output on a new case.
 
 [Chapter](../README.md) · [Home](../../README.md) · [Parent](README.md)
+
+<a id="lesson-24-4-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** An actor proposes an action while a critic estimates its return. Probability prediction loss alone cannot train both roles from these observations.
+
+**Check your understanding.** Which two roles need distinct training evidence in an actor–critic model?
+
+**Try it.** What are the distinct roles of actor and critic in a contact-policy miniature?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-24-4-3)
+
+**Continue.** [24.4.4 · Verify a Tabular RL Experiment](04-verify-a-tabular-rl-experiment.md#verify-a-tabular-rl-experiment). Separate random seeds, training episodes and evaluation episodes in the miniature. Repeated customer calls illustrate why held-out identity also matters.
+
 <!-- learning-navigation: start 24.4.3 bottom -->
 
 > [!TIP]

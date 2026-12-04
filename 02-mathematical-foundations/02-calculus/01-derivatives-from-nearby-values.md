@@ -1,5 +1,21 @@
 <!-- node-id: 2.2.1; role: section -->
 # Derivatives from nearby values
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → [2.2 Calculus](README.md#calculus-measure-how-a-small-change-matters) → 2.2.1 Single-Variable Calculus
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → [2.2 · Calculus: measure how a small change matters](README.md#calculus-measure-how-a-small-change-matters) → 2.2.1 · Single-Variable Calculus. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Derivatives from nearby values](#lesson-2-2-1-part-1) · [2. Work through the example](#lesson-2-2-1-part-2) · [3. Follow the prediction to the client](#lesson-2-2-1-part-3) · [Practice and answers](#lesson-2-2-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.2.1 top -->
 
 > [!NOTE]
@@ -14,6 +30,63 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-2-1)
 
 <!-- learning-navigation: end 2.2.1 top -->
+
+</details>
+
+<a id="lesson-2-2-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 2.2.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-2-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+A hiking path can still slope downhill even if your current altitude is above zero. The same distinction holds between an error and the slope of that error. You’ll calculate both at one guess.
+
+<a id="lesson-2-2-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+A derivative is the local change in an output per unit change in a continuous input. For four calls with two yes outcomes, the mean squared loss expands to L(q) = q² − q + 0.5. Its derivative is 2q − 1. L is error, and q is a probability.
+
+<a id="lesson-2-2-1-step-3"></a>
+
+## 3. When and where to use it
+
+Use a derivative to choose a local direction for adjusting a parameter. A finite difference measures an average change over a stated interval. A slope at one point alone cannot describe arbitrary large changes.
+
+<a id="lesson-2-2-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 2.2.1 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-2-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The loss is positive at q = 0.25, yet a small increase in q reduces it. A negative slope is meaningful even though squared errors cannot be negative. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+![Mean squared error is 0.3125 at a guess of 0.25, falls to 0.265625 at 0.375 and reaches 0.25 at 0.5.](../../assets/figures/pre-call/four-call-loss.png)
+
+The curve evaluates constant guesses on these four observed outcomes. The square marks the starting guess, the triangle shows one downhill update, and the circle marks the minimum. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-2-2-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+At q = 0.25 substitute into 2q − 1 to get −0.5. A small increase of 0.01 predicts roughly a 0.005 decrease in loss. The exact change includes the small quadratic term, yielding −0.0049. The program averages the per-row slopes 2(q − y).
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    print("2.2.1 local slope:", slope(q, y))
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -51,6 +124,43 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+**Follow the worked program for 2.2.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>w</code> | <code>5</code> |
+| Line 2 · <code>h</code> | <code>0.1</code> |
+| Line 6 · <code>s</code> | <code>0.993307</code> |
+| Terminal · final line | <code>0.006648</code> |
+
+<a id="lesson-2-2-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 2.2.1 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-2-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Use slopes inside training. Optimizers for logistic regression use derivatives of their own objectives. The exercise’s derivative belongs to its constant-probability squared loss, so it must not be substituted into the real classifier as a new learned coefficient. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-2-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+A phone/count probe changes an input to a frozen model. It does not update q. Comparing two API scores answers a finite input-sensitivity question, while this derivative describes an offline training loss. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-2-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A derivative is the local change in an output per unit change in a continuous input.
+
+**Check your understanding.** At q = 0.25, does a slope of −0.5 mean the loss equals −0.5?
+
+**Try it.** Find the derivative at q = 0.75. Which small adjustment would initially reduce the loss?
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-2-1)
+
 <a id="quiz-2-2-1"></a>
 
 ## Practical quiz
@@ -69,6 +179,9 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+Continue to [2.2.2 · Gradients and second-order changes](02-gradients-and-second-order-changes.md#gradients-and-second-order-changes).
+
 <!-- learning-navigation: start 2.2.1 bottom -->
 
 > [!TIP]

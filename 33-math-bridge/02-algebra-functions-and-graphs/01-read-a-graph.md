@@ -1,5 +1,21 @@
 <!-- node-id: 33.2.1; role: section -->
 # Read a graph and evaluate a function
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.2 Algebra, Functions and Graphs](README.md#use-a-rule-with-a-changing-input) → 33.2.1 Read a Graph and Evaluate a Function
+
+**Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → [33.2 · Use a rule with a changing input](README.md#use-a-rule-with-a-changing-input) → 33.2.1 · Read a Graph and Evaluate a Function. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Read a graph and evaluate a function](#lesson-33-2-1-part-1) · [2. Work through the example](#lesson-33-2-1-part-2) · [3. Follow the prediction to the client](#lesson-33-2-1-part-3) · [Practice and answers](#lesson-33-2-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 33.2.1 top -->
 
 > [!NOTE]
@@ -14,6 +30,64 @@
 > 🧪 [Jump to practical quiz](#%71uiz-33-2-1)
 
 <!-- learning-navigation: end 33.2.1 top -->
+
+</details>
+
+<a id="lesson-33-2-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 33.2.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-33-2-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+A reader asks which plotted phone estimates reach 32%. You can answer by laying a horizontal ruler at 32 and looking for marks above it. You’ll read both a value and a condition from a graph.
+
+<a id="lesson-33-2-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+A graph places input values along one axis and outputs along another. A horizontal reference line lets you compare several outputs with the same threshold. Here the plotted marks represent constructed model probes. The reference line is a reading exercise.
+
+<a id="lesson-33-2-1-step-3"></a>
+
+## 3. When and where to use it
+
+Use discrete marks for whole-number contact counts. A connecting curve might invite a reader to submit half a contact. Use an exact response instead of a rounded mark for a decision very close to a threshold.
+
+<a id="lesson-33-2-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 33.2.1 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-33-2-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+Neither recorded phone row has a known count in this slice. The chart evaluates four clearly labeled probes so you can inspect the fitted function without altering those records. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+![Four constructed phone probes give about 34.84%, 33.00%, 31.22% and 29.49% for counts 0 to 3.](../../assets/figures/pre-call/phone-probes.png)
+
+These four marks are model outputs for constructed requests. Counts 0 and 1 reach the dashed exercise line at 32%. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-33-2-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Read left to right at counts 0, 1, 2, 3. The first two marks, 34.84% and 33.00%, lie above 32%. The other two lie below. The program uses the full-precision values for its comparison.
+
+Run `python projects/pre-call/math_bridge.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/math_bridge.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    print("33.2.1 count probes where the score reaches 32%:",
+          [i for i, value in enumerate(percent) if value >= 32])
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 Which orders fit into an eight-minute packing slot? Begin with the rule from [the topic](README.md). With three minutes of setup and two minutes per parcel, the outputs are 3, 5, 7 and 9 minutes for 0, 1, 2 and 3 parcels.
 
@@ -65,6 +139,41 @@ False
 
 A `for` loop repeats the indented lines once for each value in the square-bracketed list. The two names given to print are displayed on the same line. Read each line as parcel count followed by minutes. The last two lines check two claims. True confirms that two parcels give seven minutes. False shows that three parcels exceed eight minutes. If every row has the same time, check that the calculation is indented inside the loop. Try changing the slot from 8 to 9. The final comparison becomes True.
 
+**Follow the worked program for 33.2.1.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · first line | <code>0 3</code> |
+| Terminal · final line | <code>False</code> |
+
+<a id="lesson-33-2-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 33.2.1 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-33-2-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The graph’s 32% reference is separate from the model’s actual 10% action threshold chosen on the policy cohort. Drawing the reference line does not select a new production policy. Check the saved threshold to learn the real action. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-33-2-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+For count 2 and phone the estimate lies below the chart’s 32% line, yet the app still displays contact. Its probability about 0.3122 exceeds the stored 0.1 threshold. Both observations can be correct. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-33-2-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A graph places input values along one axis and outputs along another.
+
+**Check your understanding.** Why can a point below the chart’s dashed line still produce a contact action?
+
+**Try it.** Choose a reading line at 30%. List the plotted counts that reach it without changing the app.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-33-2-1)
+
 <a id="quiz-33-2-1"></a>
 
 ## Practical quiz
@@ -84,6 +193,9 @@ The output at zero gives setup time. Check each permitted count against seven.
 [Chapter](../README.md) · [Home](../../README.md)
 
 [Research record](../../docs/math-language-sources.md)
+
+Continue to [33.3 · Read a compact calculation](../03-notation-and-language/README.md#read-a-compact-calculation).
+
 <!-- learning-navigation: start 33.2.1 bottom -->
 
 > [!TIP]

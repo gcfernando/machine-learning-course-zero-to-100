@@ -1,5 +1,21 @@
 <!-- node-id: 8.4; role: topic -->
 # Select a transformation for the task contract
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → 8.4 Choosing a Transformation Technique
+
+**Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Select a transformation for the task contract](#lesson-8-4-part-1) · [2. Select a transformation for the task contract](#lesson-8-4-part-2) · [3. Can a new transformation be installed only in the JavaScript form?](#lesson-8-4-part-3) · [Practice and answers](#lesson-8-4-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 8.4 top -->
 
 > [!NOTE]
@@ -15,17 +31,72 @@
 
 <!-- learning-navigation: end 8.4 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-8-4-part-1"></a>
 
-Which representation fits both the algorithm and the domain? Begin with the raw baseline. Min-max suits a declared range, standardization supports many distance or regularized models, logs compress positive multiplicative variation, robust scaling uses median/IQR, power transforms fit a family, and quantile transforms change ranks. Bins discard within-bin detail and polynomials add interactions. None is automatically best.
+<p class="lesson-band"><strong>Topic 8.4 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-8-4-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Which representation fits both the algorithm and the domain?
+
+Decide whether each operation changes a field’s meaning, type, availability or only its representation. In the worked program, start with <code>query</code> at <code>120</code>. Follow that value to the result in step 5.
+
+<a id="lesson-8-4-step-2"></a>
+
+## 2. What it is and why it matters
+
+Begin with the raw baseline. Min-max suits a declared range, standardization supports many distance or regularized models, logs compress positive multiplicative variation, robust scaling uses median/IQR, power transforms fit a family, and quantile transforms change ranks. Bins discard within-bin detail and polynomials add interactions. None is automatically best.
 
 Suppose a downstream interface requires values in [0,1]. Training has values twenty and one hundred. Plain min-max extrapolates beyond this interval. A clipped version enforces the interface but loses tail magnitude. Record that loss, validate the policy on development cases and retain original values for audit. If a model requires exact original magnitudes, clipping is a conflicting requirement. Transform selection stays outside final-test outcome inspection.
+
+**In the shared project.** Feature engineering builds useful inputs out of available measurements. Feature selection chooses which to keep. A transformation learned using later rows gives the model information it would not have had.
+
+<a id="lesson-8-4-step-3"></a>
+
+## 3. When and where to use it
+
+Choose a transformation for the target, model and domain. A mathematically valid transform can still be unavailable at serving time.
+
+<a id="lesson-8-4-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 8.4 / Steps 4–5 · Select a transformation for the task contract</strong></p>
+
+<a id="lesson-8-4-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| malformed-2 | -3 | phone | 1 |
+
+A negative count in the file breaches a physical constraint. A valid row can still produce an invalid request if a required field is dropped.
+
+**Miniature example.**
 
 ![Input query → 120. Fitting and representation → Select a transformation for the task contract. Checked result → 1.0.](../../assets/figures/08-feature-engineering-and-feature-selection/04-choose-a-transformation/figures/8-4.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching result in the program output. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-8-4-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 8.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>120</code> |
+| Line 6 · <code>value</code> | <code>1</code> |
+| Terminal · final line | <code>1.0</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -59,6 +130,66 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 Clipping meets the range contract while preserving the original raw value in the audit. It must be chosen before final evaluation. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · schema</summary>
+
+**Hand check on the call records.** Use the integer 1 and the string email with schema pre-call-v1. As constructed probes, replace 1 with −3 or add a fourth field. Both are rejected before scoring.
+
+From the course folder run `python projects/pre-call/course_cases.py schema`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (schema)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `rejected` = `2`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    checks = run(["schema"])["schema"]
+    print(checks["valid"])
+    print(checks["rejected"], checks["reasons"])
+
+</details>
+
+<a id="lesson-8-4-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 8.4 / Steps 6–7 · Can a new transformation be installed only in the JavaScript form?</strong></p>
+
+<a id="lesson-8-4-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Doing so would disagree with direct API requests and training. A learned transform belongs with the model.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-8-4-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Decide whether each operation changes a field’s meaning, type, availability or only its representation.
+
+First submit the valid request. A negative count is stopped by the form; sending it directly to the API produces a validation error before scoring.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-8-4"></a>
 
 ## Practical quiz
@@ -77,6 +208,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-8-4-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Decide whether each operation changes a field’s meaning, type, availability or only its representation.
+
+**Check your understanding.** Can a new transformation be installed only in the JavaScript form?
+
+**Try it.** A transformation needs the future subscription flag to compute a new request. Can it be part of the serving pipeline?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-4)
+
+**Continue.** [8.5 · Keep a feature only for a stated reason](../05-feature-selection/README.md#keep-a-feature-only-for-a-stated-reason). Specify how keeping a feature would improve the intended decision before running many searches.
+
 <!-- learning-navigation: start 8.4 bottom -->
 
 > [!TIP]

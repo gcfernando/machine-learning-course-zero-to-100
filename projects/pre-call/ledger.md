@@ -1,5 +1,11 @@
 # 🧪 Recover a fitted model's prediction ledger
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Run and reproduce</strong></p>
+
+**Before you run the example.** How can you match a delayed outcome to the prediction made for that particular call? Use [the data in lesson 28.3.1](../../28-monitoring-and-maintenance/03-alert-response/01-triage-a-changed-cohort-while-labels-mature.md#lesson-28-3-1-step-4) and [its worked reasoning](../../28-monitoring-and-maintenance/03-alert-response/01-triage-a-changed-cohort-while-labels-mature.md#lesson-28-3-1-step-5) to make a prediction. After the lab, [trace the application response](../../28-monitoring-and-maintenance/03-alert-response/01-triage-a-changed-cohort-while-labels-mature.md#lesson-28-3-1-step-7) and [try the lesson exercise](../../28-monitoring-and-maintenance/03-alert-response/01-triage-a-changed-cohort-while-labels-mature.md#lesson-28-3-1-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -36,3 +42,10 @@ python projects/pre-call/ledger.py
 **Worked solution.** An identical replay increments the replay counter and leaves the unique prediction count unchanged. A changed channel fails the equality check and must be investigated. Neither case adds a new outcome label.
 
 **Fresh retry.** Suppose the first mature label arrives tomorrow. What Brier score should you report today? The denominator is zero, so the score is undefined. Report how many predictions are awaiting outcomes. [Recorded run](evidence/ledger-report.json) · [Prediction and monitoring walkthrough](serving.md) · [Capstone scorecard](../../39-mastery-assessments-and-capstones/scorecard.md)
+
+
+## Connection to the shared call project
+
+Use immutable call IDs when matching outcomes to previous predictions. Customer-level lookup can return two different events with the same model inputs.
+
+From the course folder, run `python projects/pre-call/course_cases.py retrieval`. [Experiment code](course_cases.py) · [Setup, data and client walkthrough](lesson.md)

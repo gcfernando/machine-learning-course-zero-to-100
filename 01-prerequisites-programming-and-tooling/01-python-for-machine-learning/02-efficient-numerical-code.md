@@ -1,5 +1,23 @@
 <!-- node-id: 1.1.2; role: section -->
 # Make repeated numerical work measurable
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.1 Python for Machine Learning](README.md#python-for-machine-learning) → 1.1.2 Writing Efficient Numerical Code
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.1.2 · Writing Efficient Numerical Code.
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Make repeated numerical work measurable](#lesson-1-1-2-part-1) · [2. Work through the example](#lesson-1-1-2-part-2) · [3. Follow the prediction to the client](#lesson-1-1-2-part-3) · [Practice and answers](#lesson-1-1-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.1.2 top -->
 
 > [!NOTE]
@@ -14,6 +32,63 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-1-2)
 
 <!-- learning-navigation: end 1.1.2 top -->
+
+</details>
+
+<a id="lesson-1-1-2-part-1"></a>
+
+<p class="lesson-band"><strong>Section 1.1.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-1-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Two people can count the same slips at different speeds. Would measuring one stopwatch tick tell you which method to use? You’ll compare a Python sum and an array sum while checking they answer the same question.
+
+<a id="lesson-1-1-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+Numerical efficiency concerns time and memory for a specified calculation. A vectorized operation asks a numerical library to work on a whole array. Converting a list to an array also costs time, so state whether conversion is part of the measurement.
+
+<a id="lesson-1-1-2-step-3"></a>
+
+## 3. When and where to use it
+
+For four outcomes use the clearest correct calculation. For many repeated calculations, time representative data and include conversion if the real workflow pays for it. Multiple workers can spend more time coordinating than computing on a tiny input.
+
+<a id="lesson-1-1-2-part-2"></a>
+
+<p class="lesson-band"><strong>Section 1.1.2 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-1-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The values are just four small integer outcomes. Timing two methods on different rows, or timing only one method’s data conversion, would confound the comparison. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-1-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+First add 1 + 0 + 0 + 1 = 2. The script constructs an integer array once, checks that both implementations give 2, and times 1,000 reductions three times. It reports the smallest time for each on your machine, in seconds. Treat it as a warm-input measurement. Changing array size can change the ranking.
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.1.2**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    values = np.array(targets, dtype=np.int64)
+    assert sum(targets) == values.sum() == 2
+    for name, operation in [("Python", lambda: sum(targets)), ("NumPy", values.sum)]:
+        timings = repeat(operation, number=1000, repeat=3)
+        print("1.1.2", name, "best seconds per 1000 sums:", min(timings))
+
+### Miniature worked example and further practice
 
 Can you double every count without writing a Python loop? Finish language fundamentals and [the NumPy grid lesson](../02-core-scientific-libraries/01-numpy.md) first. A numerical array stores values with a declared representation, called its dtype.
 
@@ -70,6 +145,40 @@ profile captured True
 
 `astype` converts the displayed values to integers. `nbytes` counts the array buffer. Contiguous means neighboring elements are stored together in this row. cProfile records calls and time by function. Run `python -m cProfile -s cumulative` followed by the script path to see its report. For line timing, open the example and add `from line_profiler import LineProfiler`. Replace the cProfile construction by `profiler = LineProfiler(double)`, call `profiler.runcall(double, 4)`, and use `profiler.print_stats()` to inspect calls by source line. See the [verified profiler example](examples/line_profile.py). Timing depends on the machine. Use repeated timeit measurements for a speed comparison. Thread workers can overlap waiting or compiled work that releases Python's interpreter lock. For CPU Python code, use joblib's process backend or multiprocessing with a main guard. Processes have separate memory and startup overhead. A shorter tiny job may become slower after parallelization. Compare measured time, memory and identical results before choosing.
 
+**Follow the worked program for 1.1.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · final line | <code>[2, 4, 6, 8]</code> |
+
+<a id="lesson-1-1-2-part-3"></a>
+
+<p class="lesson-band"><strong>Section 1.1.2 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-1-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Changing the implementation of a sum need not change baseline probabilities. Verify agreement on the training counts before timing. A speed result for this four-value reduction cannot tell you the latency of model fitting or of a full HTTP request. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-1-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The browser does no training-time aggregation. An identical payload must produce the same probability after an optimization. Compare the unrounded API response for 1/email before measuring end-to-end response time. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-1-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** First add 1 + 0 + 0 + 1 = 2.
+
+**Check your understanding.** Why compare the sums before comparing the times?
+
+**Try it.** Work out the expected sum after appending a constructed zero outcome. State one cost you would include if the real input arrived as CSV for every call.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-1-2)
+
 <a id="quiz-1-1-2"></a>
 
 ## Practical quiz
@@ -89,6 +198,9 @@ You are ready when your changed program runs and you can explain its result. If 
 [Topic](README.md) · [Chapter](../README.md) · [Course home](../../README.md)
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [locate the first operation that fails](03-trace-debug-test.md#trace-debug-and-test-a-python-program).
+
 <!-- learning-navigation: start 1.1.2 bottom -->
 
 > [!TIP]

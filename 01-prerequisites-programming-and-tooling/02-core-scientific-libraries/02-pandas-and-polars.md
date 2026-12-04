@@ -1,5 +1,23 @@
 <!-- node-id: 1.2.2; role: section -->
 # Select rows from a named table
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.2 Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) → 1.2.2 pandas and Polars
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.2.2 · pandas and Polars.
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Select rows from a named table](#lesson-1-2-2-part-1) · [2. Work through the example](#lesson-1-2-2-part-2) · [3. Follow the prediction to the client](#lesson-1-2-2-part-3) · [Practice and answers](#lesson-1-2-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.2.2 top -->
 
 > [!NOTE]
@@ -14,6 +32,60 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-2-2)
 
 <!-- learning-navigation: end 1.2.2 top -->
+
+</details>
+
+<a id="lesson-1-2-2-part-1"></a>
+
+<p class="lesson-band"><strong>Section 1.2.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-2-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+You want the two email calls from a mixed table and still need to tell which call got which outcome. You’ll select rows while preserving their identifiers.
+
+<a id="lesson-1-2-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+A DataFrame is a table with named columns. A filter applies a yes/no question to each row. Here the question is whether channel equals email. Both pandas and Polars can express the same condition.
+
+<a id="lesson-1-2-2-step-3"></a>
+
+## 3. When and where to use it
+
+Use a named table for filtering, grouping and combining records. A short list is fine for a few already identified values. Keep a stable event ID when sorting or filtering because a row’s position can change.
+
+<a id="lesson-1-2-2-part-2"></a>
+
+<p class="lesson-band"><strong>Section 1.2.2 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-2-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The two email calls share one customer and the same contact count, but have different call IDs and outcomes. Dropping repeated-looking feature pairs would erase one real event. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-2-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Mark the email condition false, false, true, true. Keep the final two full rows. In `frame.loc[frame["channel"] == "email", "call_id"]` the first expression selects rows and the second names the column to read. The check returns both event IDs in source order.
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.2.2**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    frame = pd.DataFrame(rows)
+    print("1.2.2 selected IDs:", frame.loc[frame["channel"] == "email", "call_id"].tolist())
+
+### Miniature worked example and further practice
 
 [Home](../../README.md) · [Chapter](../README.md) · [Topic](README.md)
 
@@ -75,6 +147,41 @@ print(result.to_dict(as_series=False))
 
 **Guided change.** Change the final count from 4 to 7 in both tables. Predict both grouped outputs. Add a second lookup row for A and explain the rejection. [Check your answer](solutions/table_extensions.md).
 
+**Follow the worked program for 1.2.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · first line | <code>(3, 2)</code> |
+| Terminal · final line | <code>9</code> |
+
+<a id="lesson-1-2-2-part-3"></a>
+
+<p class="lesson-band"><strong>Section 1.2.2 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-2-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A filtered slice can help audit model errors by channel. Keep the original customer grouping and split assignments. Selecting rows from all four cohorts and fitting a replacement on that pooled table would leak future information. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-2-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Filtering a review table changes what the reviewer sees. It introduces no filter in the serving route. Either email record sends the same 1/email request and both receive the same estimate, independent of their DataFrame positions. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-2-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Mark the email condition false, false, true, true.
+
+**Check your understanding.** Why keep call IDs after filtering?
+
+**Try it.** Name the retained call IDs and use them to recover the two outcomes from the CSV.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-2-2)
+
 <a id="quiz-1-2-2"></a>
 
 ## Practical quiz
@@ -98,6 +205,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [plot the selected rows without hiding either observation](03-visualization-libraries.md#save-a-labeled-parcel-plot).
+
 <!-- learning-navigation: start 1.2.2 bottom -->
 
 > [!TIP]

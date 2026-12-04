@@ -1,5 +1,9 @@
 # Chapter 1 completion sources and fixtures
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / References and provenance</strong></p>
+
 <!-- reader-cue: sources -->
 
 > [!NOTE]

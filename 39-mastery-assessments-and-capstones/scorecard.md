@@ -1,5 +1,11 @@
 # Submit two capstones and a specialization exercise
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** Which files let someone reproduce the score you submit for a capstone? Use [the data in lesson 39.3](03-required-capstones/README.md#lesson-39-3-step-4) and [its worked reasoning](03-required-capstones/README.md#lesson-39-3-step-5) to make a prediction. After the lab, [trace the application response](03-required-capstones/README.md#lesson-39-3-step-7) and [try the lesson exercise](03-required-capstones/README.md#lesson-39-3-practice).
+
 <!-- reader-cue: review -->
 
 > [!IMPORTANT]
@@ -63,3 +69,10 @@ As a practice threshold, require 8/10 and a resolved leakage and recovery review
 Score each curriculum criterion from 0 to 2. Award 0 for missing or incorrect work, 1 for partial or prompted work and 2 for an independent correct answer. The five criteria are selecting the right input or context, performing the task, explaining the output, handling a likely fault and transferring to new inputs. Require at least 8/10 and a pass on every critical validity check. For the pre-call project these include the pre-decision feature cutoff and a locked final test set. Reassess after a delay with a different input, recording any hint needed.
 
 For the recovery criterion, run the [durable HTTP ledger and process-interruption exercise](../projects/pre-call/ledger.md). Submit the count of recovered commits, rejected conflicting replays and mature outcomes.
+
+
+## Connection to the shared call project
+
+Include the constant baseline, the fitted model's larger final probability error and the equal contact actions in your capstone evidence. This separates a successful implementation from a claim of improved accuracy.
+
+From the course folder, run `python projects/pre-call/course_cases.py compare`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

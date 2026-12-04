@@ -1,5 +1,21 @@
 <!-- node-id: 0.4; role: topic -->
 # Keep evidence from each checkpoint
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.4 Connected Checkpoints and Projects
+
+**Learning map** · [0 · Orientation](../README.md) → 0.4 · Connected Checkpoints and Projects. [All planned units and step coverage](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Keep evidence from each checkpoint](#lesson-0-4-part-1) · [2. Work through the example](#lesson-0-4-part-2) · [3. Follow the prediction to the client](#lesson-0-4-part-3) · [Practice and answers](#lesson-0-4-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 0.4 top -->
 
 > [!NOTE]
@@ -15,11 +31,29 @@
 
 <!-- learning-navigation: end 0.4 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-When seven raw reports become five usable rows, what happened to the other two? You need ordinary reading skills for this orientation. Allow about 10 minutes for reading and 10 for practice. These are study estimates. The small script completes in under a second after Python starts on the build machine.
+<a id="lesson-0-4-part-1"></a>
 
-A **checkpoint** asks you to produce evidence that a group of skills works together. Keep the inputs, the command, the observed result and your explanation. In the first cleaning fixture, seven training reports produce five accepted rows, one duplicate report and one quarantined report. Count five plus one plus one to account for all seven. A duplicate is a repeated report under the stated identity rule. Quarantine preserves a row for review when it fails a contract.
+<p class="lesson-band"><strong>Topic 0.4 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-0-4-step-1"></a>
+
+## 1. Introduction: build intuition
+
+You open a file with 388 rows and a colleague gives you back 384. Four rows have gone somewhere. Before asking whether the model is any good, you need an account of those four. This unit teaches you how to leave enough evidence for someone else to check your work.
+
+<a id="lesson-0-4-step-2"></a>
+
+## 2. What it is and why it matters
+
+A **checkpoint** is a test of a claim at a particular stage. For the cleaning checkpoint, every source record must have a disposition, meaning a recorded decision about where it went. The cleaner accepts a valid first occurrence, records an exact copy as a replay, and sets aside an invalid record for review. A count alone cannot show whether two records describe the same call.
+
+<a id="lesson-0-4-step-3"></a>
+
+## 3. When and where to use it
+
+Use a checkpoint after importing data and before training. Use a saved prediction and its version after fitting. A screenshot is helpful for reviewing the display, but it does not let a colleague count the raw rows or rerun the model. Save the input, rule, command, and observed result together.
 
 | Checkpoint | Demonstration and location |
 |---|---|
@@ -30,24 +64,45 @@ A **checkpoint** asks you to produce evidence that a group of skills works toget
 | EXPLAIN | Scope an explanation and check an update in 16.6.1, 18.1.5 and 18.3.6. |
 | SERVE | Run the two capstones in 39.3, diagnose schema errors, reload trusted artifacts, reconcile later outcomes and rehearse rollback. |
 
-Chapter 40's small order table teaches cleaning. The separate pre-call fixture in Appendix D prepares the main decision and production capstones. Its rows have declared prediction times, delayed outcomes and separate training, calibration, policy-selection and final-test cohorts. These names are introduced in their lessons. Keep each cohort for its stated job. The cleaning table alone provides little evidence about how well a prediction model works.
+<a id="lesson-0-4-part-2"></a>
 
-For every checkpoint, record expected values and permitted alternatives before running. Add an independent fresh case, then compare what actually happened. Keep failed attempts with the recovery. A changed fixture needs new checks for every dependent output.
+<p class="lesson-band"><strong>Topic 0.4 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-0-4-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| CSV line | Call ID | Prediction time (UTC) | Prior contacts (count) | Channel |
+|---|---|---|---|---|
+| 2 | call-0-00-0 | 2025-01-01T00:00:00+00:00 | blank | phone |
+| 386 | call-0-00-0 | 2025-01-01T00:00:00+00:00 | blank | phone |
+| 388 | malformed-1 | yesterday | blank | phone |
+| 389 | malformed-2 | 2025-01-01T00:00:00+00:00 | -3 | phone |
+
+The first call is replayed later with an identical payload. The `yesterday` date lacks the required unambiguous timestamp. The last row contains −3 earlier contacts. Retain the reasons for these decisions so a reader can distinguish a copied record from a bad count. These are actual rows from the fictional call table. [Source CSV](../../projects/pre-call/data/raw.csv)
+
+![Of 388 raw rows, 384 were accepted, two repeated a call and two failed validation.](../../assets/figures/pre-call/intake.png)
+
+Of 388 raw rows, 384 were accepted, two repeated a call and two failed validation. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-0-4-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+For this four-row slice, mark the first row accepted, the second a replay and the final two for review. Count them by hand: 1 + 1 + 2 = 4. Across the complete input, the same procedure gives 384 + 2 + 2 = 388. In the program, `Counter` counts each disposition in the audit. Inspect the records behind a count if a total surprises you.
+
+**Miniature practice.** A seven-record miniature lets you check the accounting rule with small numbers.
 
 ![Count every raw report once. Five accepted, one duplicate and one quarantined report account for all seven inputs.](../../assets/figures/00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/figures/example.png)
 
 Count every raw report once. Five accepted, one duplicate and one quarantined report account for all seven inputs.
-
-## Run the matching example
-
-Read the example now or return after [Python setup](../../32-getting-started-from-zero/02-python-setup/01-verify-and-run.md). Python is a program that follows the instructions saved in a file. This example needs Python 3 and its standard library. The course was checked with Python 3.12.10 on Windows. The supplied [worked.py](examples/worked.py) contains the following lines. If you type them yourself, save that file as plain text with the `.py` ending.
 
 ```python
 print(5 + 1 + 1)
 print(7 == 5 + 1 + 1)
 ```
 
-Open a terminal in the course folder containing the main README.md. Enter this command there, then press Enter.
+Run the miniature from the course folder.
 
 ```text
 python 00-start-here-and-choose-a-learning-path/04-checkpoints-and-projects/examples/worked.py
@@ -60,7 +115,32 @@ Expected output
 True
 ```
 
-The plus signs add the counts. The two equals signs ask whether both sides have the same value. Python displays 7 and True. True means the equality holds. Change the quarantine count to two and see why the declared seven-report total would fail. If Python reports that the file cannot be found, check the current folder and the spelling of its path. If it reports SyntaxError, compare the quotation marks and round brackets with the supplied file. The shell's command prompt is supplied by the terminal. Type only the command above.
+[Complete miniature program](examples/worked.py)
+
+**At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(dict(Counter(entry["status"] for entry in audit)))`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
+
+**Follow the worked program for 0.4.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · first line | <code>7</code> |
+| Terminal · final line | <code>True</code> |
+
+<a id="lesson-0-4-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 0.4 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-0-4-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The split starts with 384 accepted calls. Four groups of 96 account for all of them. The 96 fitting rows set the missing-value replacement, and the final 96 measure the frozen model. This checkpoint prevents a copied observation from silently adding weight in training. Row accounting alone cannot establish predictive accuracy. [Complete training, split, evaluation and frozen export](../../projects/pre-call/evaluate.py) · [Worked model comparison](../../projects/pre-call/lesson.md#training-and-evaluation)
+
+<a id="lesson-0-4-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The offline audit and online validation share a practical question: can this number represent prior contacts? Send a constructed probe with −3 and phone directly to the endpoint. Validation returns HTTP 400 with a readable error before scoring. The browser prevents that submission locally. A rejected request creates no estimated chance or action. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-4"></a>
 
@@ -75,11 +155,26 @@ Count the three output categories and compare their sum with nine.
 
 </details>
 
-[Worked answer](solutions/answer.md) · [Fresh retry](practice/retry.md)
+[Worked answer](solutions/answer.md#miniature-practice-solution) · [Fresh retry](practice/retry.md)
 
 **Readiness check.** You are ready when your result agrees with the evidence in the answer and you can explain it using the declared inputs. If you need help, revisit this worked example, close the answer, and complete the linked fresh retry. Keep normal navigation available while you practice.
 
 [Sources](../sources.md)
+
+<a id="lesson-0-4-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A reproducible checkpoint accounts for every record and retains enough evidence to explain one decision.
+
+**Check your understanding.** Why would recording only “four rows removed” make a later investigation harder?
+
+**Try it.** Find both exact replays in the audit and give their source line numbers. Explain how you counted the header.
+
+[Check your answers](solutions/answer.md)
+
+Next, check whether a picture represents the exact same rows as your arithmetic.
+
 <!-- learning-navigation: start 0.4 bottom -->
 
 > [!TIP]

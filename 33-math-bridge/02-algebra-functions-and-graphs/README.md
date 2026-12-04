@@ -1,5 +1,23 @@
 <!-- node-id: 33.2; role: topic -->
 # Use a rule with a changing input
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → 33.2 Algebra, Functions and Graphs
+
+**Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → 33.2 · Algebra, Functions and Graphs. [Full numbered map](../../docs/seven-step-coverage.md)
+
+1. **33.2.1** [Read a graph and evaluate a function](01-read-a-graph.md#read-a-graph-and-evaluate-a-function)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Use a rule with a changing input](#lesson-33-2-part-1) · [2. Work through the example](#lesson-33-2-part-2) · [3. Follow the prediction to the client](#lesson-33-2-part-3) · [Practice and answers](#lesson-33-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 33.2 top -->
 
 > [!NOTE]
@@ -14,6 +32,63 @@
 > 🧪 [Jump to practical quiz](#%71uiz-33-2)
 
 <!-- learning-navigation: end 33.2 top -->
+
+</details>
+
+<a id="lesson-33-2-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 33.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-33-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Imagine setting a dial marked prior contacts and reading a number on a display. For the same channel and frozen model, returning the dial to its earlier position gives the same estimate. You’ll read that relationship as a function.
+
+<a id="lesson-33-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+A function is a rule that assigns one output to each allowed input. Let f(c) denote the model’s subscription probability for a phone call with c known prior contacts. Here c is a nonnegative whole count. Values of f are probabilities between 0 and 1.
+
+<a id="lesson-33-2-step-3"></a>
+
+## 3. When and where to use it
+
+Use a function to describe how a fixed rule responds to an input. Record the fixed conditions: here channel, model version and preprocessing. A deterministic prediction does not mean an individual customer’s eventual choice is determined.
+
+<a id="lesson-33-2-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 33.2 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-33-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The table has blank counts for both phone rows. A blank is handled by a missing-value rule. It is not a point at count zero. Construct separate known-count probes to explore the dial. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+![Four constructed phone probes give about 34.84%, 33.00%, 31.22% and 29.49% for counts 0 to 3.](../../assets/figures/pre-call/phone-probes.png)
+
+These four marks are model outputs for constructed requests. Counts 0 and 1 reach the dashed exercise line at 32%. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-33-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Hold phone fixed and evaluate at counts 0, 1, 2 and 3. The measured percentages rounded to two decimals are 34.84, 33.00, 31.22 and 29.49. The bridge program calls the saved scorer each time. Count 3 is an input and 29.49% is an output.
+
+Run `python projects/pre-call/math_bridge.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/math_bridge.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    print("33.2 function values for counts 0, 1, 2 and 3:", [round(x, 2) for x in percent])
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 How long might packing two parcels take? You need addition, multiplication and units from [the arithmetic bridge](../01-arithmetic/01-compare-units.md). A packing team proposes a rule with three minutes of setup and two more minutes per parcel. For two parcels, first multiply two minutes by two to get four minutes. Add three minutes of setup to get seven minutes.
 
@@ -43,6 +118,42 @@ Expected output
 
 The first line stores the input. The second calculates the time and stores it. A star is Python's multiplication sign. In Python a single equals sign stores a value. In a written mathematical equation it states equality. The last two lines display the input and calculated output. If Python reports an unknown name, run the assignment first and compare the spelling. Try changing the input to 1. The output time becomes 5 minutes.
 
+**Follow the worked program for 33.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>parcels</code> | <code>2</code> |
+| Line 2 · <code>minutes</code> | <code>7</code> |
+| Terminal · final line | <code>7</code> |
+
+<a id="lesson-33-2-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 33.2 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-33-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A complete model function includes preprocessing, classifier and calibration. These must stay fitted and fixed for the table to describe one rule. Comparing with a hand-drawn straight line across the four points would introduce a new approximation. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-33-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Try count 2 and phone. The client sends an integer, the backend validates and scores it, and the browser rounds the result to 31.2%. Returning to count 3 returns the earlier 29.5% display. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-33-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A function is a rule that assigns one output to each allowed input.
+
+**Check your understanding.** What must stay fixed for f(2) to have a single meaning here?
+
+**Try it.** Using the four measured probes, identify the largest estimate and give its count, channel and unit.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-33-2)
+
 <a id="quiz-33-2"></a>
 
 ## Practical quiz
@@ -62,6 +173,9 @@ Calculate the per-parcel work first, then add setup.
 [Chapter](../README.md) · [Home](../../README.md)
 
 [Research record](../../docs/math-language-sources.md)
+
+Continue to [33.2.1 · Read a graph and evaluate a function](01-read-a-graph.md#read-a-graph-and-evaluate-a-function).
+
 <!-- learning-navigation: start 33.2 bottom -->
 
 > [!TIP]

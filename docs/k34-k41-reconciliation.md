@@ -1,5 +1,9 @@
 # 🔍 K34 to K41 route reconciliation
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
 <!-- reader-cue: review -->
 
 > [!IMPORTANT]

@@ -1,5 +1,21 @@
 <!-- node-id: 12.1.3; role: section -->
 # Keep density noise distinct from a new-data decision
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.1 Clustering](README.md#look-for-groups-without-outcome-labels) → 12.1.3 Density-Based Clustering
+
+**Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Keep density noise distinct from a new-data decision](#lesson-12-1-3-part-1) · [2. Keep density noise distinct from a new-data decision](#lesson-12-1-3-part-2) · [3. Does a training noise label define what to do with a new channel?](#lesson-12-1-3-part-3) · [Practice and answers](#lesson-12-1-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 12.1.3 top -->
 
 > [!NOTE]
@@ -15,7 +31,23 @@
 
 <!-- learning-navigation: end 12.1.3 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
+
+<a id="lesson-12-1-3-part-1"></a>
+
+<p class="lesson-band"><strong>Section 12.1.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-12-1-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Which points have enough neighbors?
+
+An unseen channel needs an explicit serving policy. In the worked program, start with <code>query</code> at <code>0.25</code>. Follow that value to the result in step 5.
+
+<a id="lesson-12-1-3-step-2"></a>
+
+## 2. What it is and why it matters
 
 Begin after Chapter 8 transformations, model fitting, and the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
 
@@ -23,9 +55,50 @@ Which points have enough neighbors? In [0,0.1,0.2,3,3.1,3.2,9], a radius of 0.25
 
 Density clusters can have curved shapes, but a single global eps can miss varying densities. HDBSCAN studies a hierarchy of density-connected groups, OPTICS records a reachability ordering and Mean Shift follows density modes using a bandwidth. Noise is a model label for sparse regions under this setup. A rare but valid event may be noise. DBSCAN’s fitted labels concern the supplied sample and do not provide a standard future predict method. Investigate rather than deleting sparse observations automatically.
 
+**In the shared project.** Unsupervised learning looks for patterns in inputs without using the target. An assignment to a group says something about the representation and distance rule chosen for the analysis.
+
+<a id="lesson-12-1-3-step-3"></a>
+
+## 3. When and where to use it
+
+Use density clustering for irregular groups and sparse regions. Define a separate policy for new requests if needed.
+
+<a id="lesson-12-1-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 12.1.3 / Steps 4–5 · Keep density noise distinct from a new-data decision</strong></p>
+
+<a id="lesson-12-1-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-01-0 | 1 | email | 0 |
+
+The two recorded names identify categories. The letters in their names imply neither distance nor rank.
+
+**Miniature example.**
+
 ![Input or setting - .25. Method - Keep density noise distinct from a new-data decision. Checked result - noise 1.](../../assets/figures/12-unsupervised-learning/01-clustering/figures/12-1-3.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching output below. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-12-1-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 12.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>0.25</code> |
+| Line 3 · <code>points</code> | <code>[[0], [0.1], [0.2], [3], [3.1], [3.2], [9]]</code> |
+| Terminal · final line | <code>noise 1</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -58,6 +131,66 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 Changing the radius changes the definition of density. A noise count is a property of the settings and sample, not a confirmed count of bad records. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema, neighborhood or component settings with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · category</summary>
+
+**Hand check on the call records.** Make two columns in the saved order email, phone. Encode email as (1,0) and phone as (0,1). The deliberately unseen probe post receives (0,0) and raises the unknown-channel flag.
+
+From the course folder run `python projects/pre-call/course_cases.py category`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (category)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `vectors` = `{"email": [1, 0], "phone": [0, 1], "post": [0, 0]}`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    order = run(["category"])["category"]["fitted_order"]
+    for channel in ("email", "phone", "post"):
+        print(channel, [int(channel == category) for category in order])
+
+</details>
+
+<a id="lesson-12-1-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 12.1.3 / Steps 6–7 · Does a training noise label define what to do with a new channel?</strong></p>
+
+<a id="lesson-12-1-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+An unseen channel needs an explicit serving policy. A density algorithm's noise label on training data alone supplies none.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-12-1-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+A density algorithm's noise label on training data alone supplies none.
+
+Try the constructed channel post. The server keeps both fitted indicator positions at zero and the browser presents an unfamiliar-channel warning.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 3,
+      "channel": "post"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.2948506288508253,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": true
+    }
+
+The client displays **29.5%** and the contact decision. It also displays a warning about the unseen channel. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-12-1-3"></a>
 
 ## Practical quiz
@@ -76,6 +209,21 @@ Keep the original fitting data and all settings except the declared query variat
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-12-1-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** An unseen channel needs an explicit serving policy. A density algorithm's noise label on training data alone supplies none.
+
+**Check your understanding.** Does a training noise label define what to do with a new channel?
+
+**Try it.** A training call receives a density-clustering noise label. Does that define how a new browser request must be assigned?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-1-3)
+
+**Continue.** [12.1.4 · Read soft assignments from a mixture](04-read-soft-assignments-from-a-mixture.md#read-soft-assignments-from-a-mixture). A mixture component probability describes membership in a fitted group. Its denominator differs from the subscription probability in the browser.
+
 <!-- learning-navigation: start 12.1.3 bottom -->
 
 > [!TIP]

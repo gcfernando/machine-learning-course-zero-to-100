@@ -1,5 +1,21 @@
 <!-- node-id: 37.1.1; role: section -->
 # Read time and frequency representations
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [37 Audio and Speech ML](../README.md#audio-and-speech-machine-learning) → [37.1 Audio Signals and Representations](README.md#sample-a-waveform-with-units-and-an-identity) → 37.1.1 From Waveform to Spectrogram
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Read time and frequency representations](#lesson-37-1-1-part-1) · [2. Locate a known tone on the frequency axis](#lesson-37-1-1-part-2) · [3. Trace a recording and a contact record to their respective models](#lesson-37-1-1-part-3) · [Practice and answers](#lesson-37-1-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 37.1.1 top -->
 
 > [!NOTE]
@@ -15,15 +31,65 @@
 
 <!-- learning-navigation: end 37.1.1 top -->
 
-[Chapter](../README.md) · [Home](../../README.md)
+</details>
 
-Where does a tone appear in a spectrogram? A1second200Hz sine sampled at2000Hz repeats200times. A Fourier transform compares the waveform with frequency components. A short-time transform applies a window to overlapping frames so changes can be located in time. The Hann window reduces boundary discontinuities at the expense of spreading a tone across neighboring bins.
+<a id="lesson-37-1-1-part-1"></a>
 
-The code prints the dominant frequency and STFT dimensions. Frequency resolution depends on window duration;time resolution depends on frame hop and window. A mel representation pools spectral power through a perceptual frequency scale,then often logs energies. MFCC applies a cosine transform to log-mel energies. These emphasize different information and can discard phase. The companion lab constructs small original triangular bands and plots all representations without a model download.
+<p class="lesson-band"><strong>Section 37.1.1 / Steps 1–3 · Understand the idea</strong></p>
 
-![Rate2000Hz;duration1sec. Tone200Hz. Window200samples;hop100. STFT101bins x19frames.](../../assets/figures/37-audio-and-speech-ml/01-signals-representations/figures/37.1.1.png)
+<a id="lesson-37-1-1-step-1"></a>
 
-Read the boxes from top to bottom. Start with the inputs and follow the calculation. The labels give a complete text equivalent.
+## 1. Introduction: build intuition
+
+Hum a steady note, then hum a higher one. On a graph of air pressure against time, both wiggle up and down. A spectrogram gives you another view. It shows when each pitch is present. By the end you can locate a 200-hertz tone on that graph and explain which measurements the call table lacks.
+
+<a id="lesson-37-1-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+A microphone measures changes in pressure. The ordered measurements form a *waveform*. A sampling rate of 2,000 hertz (Hz) means 2,000 measurements per second. The interval between two samples is 1/2,000 second, or 0.5 milliseconds. A pure 200 Hz tone repeats once every 1/200 second, so the recorder captures ten measurements per cycle.
+
+To see whether the pitch changes, cut the waveform into short overlapping pieces called *frames*. A short-time Fourier transform (STFT) measures the strength of different frequencies in each frame. In a spectrogram, read time from left to right and frequency from bottom to top. A steady tone makes a horizontal band. The Hann window used here tapers each frame at the edges, spreading some energy over neighboring frequency bins.
+
+**In the shared project.** A waveform is a sequence of measured amplitudes. A sampling rate gives the number of measurements per second. A transcript records speech as text. A duration alone contains none of those amplitudes or words.
+
+<a id="lesson-37-1-1-step-3"></a>
+
+## 3. When and where to use it
+
+Use a waveform to locate the instant a sound begins. Use a spectrogram to see whether its pitch changes. A longer frame can distinguish closer frequencies, at the cost of averaging over a longer interval. The pre-call table records the dates of contact opportunities. It cannot answer either sound question.
+
+<a id="lesson-37-1-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 37.1.1 / Steps 4–5 · Locate a known tone on the frequency axis</strong></p>
+
+<a id="lesson-37-1-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Opportunity date (UTC) | Earlier contacts (count) | Planned channel | Outcome released (UTC) |
+|---|---|---|---|---|
+| call-0-00-0 | 2025-01-01 | blank | phone | 2025-01-11 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 2025-01-18 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 2025-01-12 |
+
+Read the dates in the first two rows. Seven days separate two *events*. An audio sampling interval measures the time between two microphone readings within one recording. None of these rows contains a microphone reading.
+
+**Miniature example.** The figure uses a synthetic one-second tone, generated with a sine function. At 2,000 samples per second, each 200-sample frame spans 0.1 second. Moving ahead 100 samples starts the next frame 0.05 second later.
+
+![The waveform repeats ten times in 0.05 seconds. The power spectrogram has a horizontal band at 200 Hz across all 19 time frames.](../../assets/figures/37-audio-and-speech-ml/evidence/audio-representations.png)
+
+Start with the two upper panels. The left shows ten cycles in 0.05 seconds, giving 10/0.05 = 200 cycles per second. The right shows the same pitch as a horizontal band, one column per time frame. The lower panels summarize frequency bands into fewer numbers for downstream models. [Reproduce the figure](../evidence/audio_lab.py) · [See the frame and bin calculation](../../assets/figures/37-audio-and-speech-ml/01-signals-representations/figures/37.1.1.png)
+
+<a id="lesson-37-1-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Manual calculation.** Number the samples from 0 to 1,999. A whole frame can start at 0, 100, 200, and so on through 1,800. That makes (2,000 − 200)/100 + 1 = 19 frames. A real-valued 200-sample frame has 200/2 + 1 = 101 nonnegative frequency bins, including zero and 1,000 Hz. Neighboring bins are 2,000/200 = 10 Hz apart. The tone falls at bin 200/10 = 20, counting from zero.
+
+The program below uses only complete frames. Padding the boundary with extra samples changes the number of frames. A signal shorter than one frame needs an explicit policy before you compare shapes.
 
 ## Run the calculation
 
@@ -47,7 +113,54 @@ Expected output
 200.0 (101, 19)
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+The first printed value, 200.0, is the frequency in hertz with the greatest average magnitude. The pair (101, 19) gives the measured array shape. Changing the pure tone while keeping the rate, duration and frame settings fixed moves the strongest bin and preserves the shape.
+
+**Follow the worked program for 37.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 3 · <code>sample_rate</code> | <code>2000</code> |
+| Line 7 · <code>dominant</code> | <code>200</code> |
+| Terminal · final line | <code>200.0 (101, 19)</code> |
+
+<a id="lesson-37-1-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 37.1.1 / Steps 6–7 · Trace a recording and a contact record to their respective models</strong></p>
+
+<a id="lesson-37-1-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+In the [audio laboratory](../evidence/audio_lab.py) a miniature classifier learns to distinguish two synthetic tones. Recordings generated in the same source group stay together when the lab separates training and evaluation. The [recorded run](../evidence/audio-lab-report.json) used eight training recordings and classified four of four held-out recordings correctly. Four synthetic tones give little information about performance on speech.
+
+The shared subscription model receives a contact count and a channel. Neither is an audio sample. Its saved preprocessing and coefficients use the existing tabular inputs. [Training and evaluation](../../projects/pre-call/evaluate.py) · [saved model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-37-1-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The client sends a count and a channel. The value `phone` describes the planned channel. Sending an extra field named `waveform` fails the backend’s exact-field check. The valid example below follows the tabular route from the form through validation, saved preprocessing and scoring, back to a displayed probability.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-37-1-1"></a>
 
@@ -69,6 +182,21 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 [Source record](../sources.md)
 
 [Run the synthetic representation and grouped-classification lab](../evidence/audio_lab.py). From the course root run `python 37-audio-and-speech-ml/evidence/audio_lab.py`;inspect its [report](../evidence/audio-lab-report.json) and [figure](../../assets/figures/37-audio-and-speech-ml/evidence/audio-representations.png).
+
+<a id="lesson-37-1-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Time and frequency representations need a sampling interval. A UTC timestamp identifies when an event occurred and cannot provide that interval.
+
+**Check your understanding.** What role does a sampling interval play in a frequency representation?
+
+**Try it.** If a 300 Hz tone is sampled at 2,000 Hz using the same 200-sample frames and 100-sample hop, which bin is strongest and how many frames remain?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-37-1-1)
+
+**Continue.** [37.2 · Match the audio task to its outputs](../02-audio-tasks/README.md#match-the-audio-task-to-its-outputs). Decide whether the output should be a transcript, a class or a timestamped event. The call app currently returns a probability and a decision.
+
 <!-- learning-navigation: start 37.1.1 bottom -->
 
 > [!TIP]

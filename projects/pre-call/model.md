@@ -1,5 +1,9 @@
 # Classical decision project
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Run and reproduce</strong></p>
+
 <!-- reader-cue: guide -->
 
 > [!NOTE]
@@ -72,3 +76,10 @@ The shipped approved JSON and its recorded digest are immutable release inputs. 
 Small floating-point differences can occur across native numerical runtimes. Before examining final outcomes, the independent refit must retain exactly the same schema, version, category order and threshold. Every numeric parameter must differ from the approved value by at most 1e-12 absolute, with finite values and identical shapes. Thirty fixed requests cover missing/zero contacts, ordinary and large counts, and known/unknown channels. Probabilities must differ by at most 1e-12 absolute and policy decisions must match exactly on that grid. These are predeclared educational tolerances, not a proof over all possible requests.
 
 `evidence/refit-portability.json` records every parameter difference, all grid probabilities/decisions, candidate and approved digests, byte identity, and the actual Python/library/platform versions. A matching candidate can be numerically reproducible while its serialized float bytes differ. The approved bytes and digest remain the reference served by the endpoint. Material differences stop evaluation; they are not automatically approved. Run `python projects/pre-call/check_portable_approval.py` to verify rejection of seven changed-parameter, schema, policy, nonfinite-value and trust failures, including unknown bytes with identical parsed predictions.
+
+
+## Connection to the shared call project
+
+The candidate comparison is a separate experiment restricted to the earliest training cohort. Its group-held-out scores answer a different question from the released calibrated model's later final score.
+
+From the course folder, run `python projects/pre-call/course_cases.py candidates`. [Experiment code](course_cases.py) · [Setup, data and client walkthrough](lesson.md)

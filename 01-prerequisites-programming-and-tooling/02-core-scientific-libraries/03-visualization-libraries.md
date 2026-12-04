@@ -1,5 +1,23 @@
 <!-- node-id: 1.2.3; role: section -->
 # Save a labeled parcel plot
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.2 Core Scientific Libraries](README.md#choose-a-tool-for-a-small-table) → 1.2.3 Visualization Libraries
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.2.3 · Visualization Libraries.
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Save a labeled parcel plot](#lesson-1-2-3-part-1) · [2. Work through the example](#lesson-1-2-3-part-2) · [3. Follow the prediction to the client](#lesson-1-2-3-part-3) · [Practice and answers](#lesson-1-2-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.2.3 top -->
 
 > [!NOTE]
@@ -14,6 +32,64 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-2-3)
 
 <!-- learning-navigation: end 1.2.3 top -->
+
+</details>
+
+<a id="lesson-1-2-3-part-1"></a>
+
+<p class="lesson-band"><strong>Section 1.2.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-2-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Two observations sit over the same x-coordinate. If one dot hides the other, your plot can turn two real calls into one apparent observation. You’ll choose marks that keep both visible.
+
+<a id="lesson-1-2-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+An axis gives a position meaning. Here horizontal distance measures prior contacts and the two vertical levels identify calls. Marker shapes, text and labels convey the observed outcome even if colors are hard to distinguish.
+
+<a id="lesson-1-2-3-step-3"></a>
+
+## 3. When and where to use it
+
+Use a labeled plot for comparing observations at a glance and a table to report precise values. For just two observations avoid a smoothed curve: it would suggest a trend the data cannot support.
+
+<a id="lesson-1-2-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 1.2.3 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-2-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+Both emails have count 1. Their eventual outcomes are 0 and 1. Two marks at the same x-position can share the scale while occupying separately labeled event rows. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+![Two different email calls are labeled at one prior contact, one with each outcome.](../../assets/figures/pre-call/two-calls.png)
+
+Read the count at the horizontal position and the outcome beside each mark. [Complete Matplotlib and Seaborn figure code](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-1-2-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+In `outcome_chart` each event receives its own horizontal line. Place both marks at x = 1, write the event ID at the left margin, and label the observed result beside each mark. The programming example prints the two source pairs (1, 0) and (1, 1).
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.2.3**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    print("1.2.3 points (prior count, outcome):",
+          [(int(r["prior_contacts"]), int(r["subscribed_within_7d"])) for r in rows if r["channel"] == "email"])
+
+### Miniature worked example and further practice
 
 [Home](../../README.md) · [Chapter](../README.md) · [Topic](README.md)
 
@@ -102,6 +178,41 @@ print("PNG and offline HTML saved")
 
 **Guided change.** Change B to six parcels, predict which bar will be tallest, and regenerate both files. [Check your answer](solutions/plot_extensions.md).
 
+**Follow the worked program for 1.2.3.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · first line | <code>A 2 parcels</code> |
+| Terminal · final line | <code>outputs/van-parcels.png</code> |
+
+<a id="lesson-1-2-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 1.2.3 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-2-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Use this plot to explain why identical features need not guarantee identical outcomes. Changing how the points are drawn leaves the fitted preprocessing and score intact. A model comparison still needs held-out predictions and a declared metric. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-2-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The chart in the lesson displays historical outcomes. The form’s 33.0% for 1/email is an estimate. Labeling it this way keeps the user from interpreting the result as an observed subscription. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-2-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** In `outcome_chart` each event receives its own horizontal line.
+
+**Check your understanding.** Which visual choice lets someone distinguish the observations without relying on color?
+
+**Try it.** Read both outcomes from the rendered plot and explain why drawing a trend line would be misleading.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-2-3)
+
 <a id="quiz-1-2-3"></a>
 
 ## Practical quiz
@@ -125,6 +236,9 @@ You are ready when your values agree with the answer and you can explain each un
 
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [connect fitted transformations with an estimator](04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface).
+
 <!-- learning-navigation: start 1.2.3 bottom -->
 
 > [!TIP]

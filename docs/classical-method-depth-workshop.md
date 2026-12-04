@@ -1,5 +1,11 @@
 # 🔬 Compare classical methods through their contracts
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** What evidence would distinguish a useful grouping from one that just looks tidy? Use [the data in lesson 12](../12-unsupervised-learning/README.md#lesson-12-step-4) and [its worked reasoning](../12-unsupervised-learning/README.md#lesson-12-step-5) to make a prediction. After the lab, [trace the application response](../12-unsupervised-learning/README.md#lesson-12-step-7) and [try the lesson exercise](../12-unsupervised-learning/README.md#lesson-12-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -342,3 +348,10 @@ Inputs zero and two have responses one and five, giving three minutes. The regre
 [scikit-learn nearest-neighbor regression](https://scikit-learn.org/1.6/modules/neighbors.html#nearest-neighbors-regression)
 
 [Foundation depth workshop](foundation-depth-workshop.md) · [Subject inventory](subject-inventory.md) · [Chapter directory](chapters.md)
+
+
+## Connection to the shared call project
+
+Evaluate nine candidate rules on the same held-out customers within the first cohort. Use the later cohorts only for the separately defined calibration, policy and final evaluation.
+
+From the course folder, run `python projects/pre-call/course_cases.py candidates`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

@@ -1,5 +1,21 @@
 <!-- node-id: 5.1.1; role: section -->
 # Understand the use case and its baseline
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [5 Problem Framing and Data Collection](../README.md#problem-framing-and-data-collection) → [5.1 Problem Definition](README.md#define-the-decision-before-fitting-a-model) → 5.1.1 Understanding the Problem
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Understand the use case and its baseline](#lesson-5-1-1-part-1) · [2. Understand the use case and its baseline](#lesson-5-1-1-part-2) · [3. Where does the constant probability come from?](#lesson-5-1-1-part-3) · [Practice and answers](#lesson-5-1-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 5.1.1 top -->
 
 > [!NOTE]
@@ -15,15 +31,73 @@
 
 <!-- learning-navigation: end 5.1.1 top -->
 
-[Chapter](../README.md) · [Home](../../README.md)
+</details>
 
-Could a simple checklist solve the problem? The warehouse already marks large orders for inspection. Keep this rule as the baseline before training a model. A baseline can be the current process, a constant prediction or a transparent heuristic. Ask a domain expert whether inspection happens early enough to change the outcome, whether workers can handle the queue and what harm a false alarm causes.
+<a id="lesson-5-1-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 5.1.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-5-1-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Could a simple checklist solve the problem?
+
+Ask whether a constant rate or existing rule already meets the stated need before adding an estimator. In the worked program, start with <code>orders</code> at <code>{&#x27;A&#x27;: 1, &#x27;B&#x27;: 4, &#x27;C&#x27;: 5}</code>. Follow that value to the result in step 5.
+
+<a id="lesson-5-1-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+The warehouse already marks large orders for inspection. Keep this rule as the baseline before training a model. A baseline can be the current process, a constant prediction or a transparent heuristic. Ask a domain expert whether inspection happens early enough to change the outcome, whether workers can handle the queue and what harm a false alarm causes.
 
 A machine learning project needs a recurring decision, usable historical examples and an evaluation that represents the intended use. A deterministic rule can remain the final solution when it meets the stated need. Count the baseline's proposed work on the same records and within the same capacity and observation window as later candidates.
+
+**In the shared project.** The observation is one contact opportunity. The prediction time is the moment a decision must be made. A data contract describes exactly which facts can be used then, their units and what counts as an answer.
+
+<a id="lesson-5-1-1-step-3"></a>
+
+## 3. When and where to use it
+
+Compare against the current process or a training-only constant before investing in a more complicated candidate.
+
+<a id="lesson-5-1-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 5.1.1 / Steps 4–5 · Understand the use case and its baseline</strong></p>
+
+<a id="lesson-5-1-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+| call-3-00-0 | blank | phone | 0 |
+
+The outcome can vary at the same inputs. A simple benchmark makes measurable what a more elaborate rule contributes.
+
+**Miniature example.**
 
 ![Current rule: items >= 4. Order counts 1,4,5. Review B and C. Baseline workload 2.](../../assets/figures/05-problem-framing-and-data-collection/01-problem-definition/figures/5.1.1.png)
 
 Read the boxes from top to bottom. Start with the inputs and follow the calculation. The labels give a complete text equivalent.
+
+<a id="lesson-5-1-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 5.1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>orders</code> | <code>{&#x27;A&#x27;: 1, &#x27;B&#x27;: 4, &#x27;C&#x27;: 5}</code> |
+| Line 2 · <code>flagged</code> | <code>[&#x27;B&#x27;, &#x27;C&#x27;]</code> |
+| Terminal · final line | <code>work items 2</code> |
+
+**Run the miniature calculation.**
 
 ## Run the calculation
 
@@ -43,7 +117,66 @@ Expected output
 work items 2
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** Count the identifiers in the result. B and C generate two work items. That count is the workload of the baseline and gives a new policy a concrete comparison.
+
+<details markdown="1"><summary>Shared project comparison · compare</summary>
+
+**Hand check on the call records.** Estimate the constant from training alone: 28/96 ≈ 0.291667. For each later call square the difference between the estimate and its zero-or-one outcome, then average the 96 errors. The model scores 0.215159 and the constant 0.210938.
+
+From the course folder run `python projects/pre-call/course_cases.py compare`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (compare)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `model_brier` = `0.215159`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    scores = run(["compare"])["compare"]
+    print(round(scores["model_brier"] - scores["baseline_brier"], 6))
+
+</details>
+
+<a id="lesson-5-1-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 5.1.1 / Steps 6–7 · Where does the constant probability come from?</strong></p>
+
+<a id="lesson-5-1-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Only the first 96 calls supply its 28 positives. Future outcomes may evaluate this baseline but cannot set it.
+
+On the final 96 opportunities the fitted probabilities scored 0.215159 versus 0.210938 for the constant baseline. Both policies marked all 96 calls for contact. A measured difference in probability error can coexist with identical actions.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-5-1-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Ask whether a constant rate or existing rule already meets the stated need before adding an estimator.
+
+The published form always uses the approved artifact. The baseline is an offline comparison and is documented beside the evaluated model.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-5-1-1"></a>
 
@@ -63,6 +196,21 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+<a id="lesson-5-1-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Ask whether a constant rate or existing rule already meets the stated need before adding an estimator.
+
+**Check your understanding.** Where does the constant probability come from?
+
+**Try it.** Propose a baseline that can score a new call with no customer details and explain how you would fit it.
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-5-1-1)
+
+**Continue.** [5.1.2 · Choose a task, target and observation unit](02-choose-a-task-target-and-observation-unit.md#choose-a-task-target-and-observation-unit). Fix the prediction unit before counting labels or splitting examples.
+
 <!-- learning-navigation: start 5.1.1 bottom -->
 
 > [!TIP]

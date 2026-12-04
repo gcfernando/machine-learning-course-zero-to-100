@@ -1,5 +1,21 @@
 <!-- node-id: 20.5; role: topic -->
 # Specify the output contract of a language task
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.5 Core NLP Tasks
+
+**Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Specify the output contract of a language task](#lesson-20-5-part-1) · [2. Specify the output contract of a language task](#lesson-20-5-part-2) · [3. How would a text-extraction response differ from the current API response?](#lesson-20-5-part-3) · [Practice and answers](#lesson-20-5-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 20.5 top -->
 
 > [!NOTE]
@@ -15,19 +31,73 @@
 
 <!-- learning-navigation: end 20.5 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-20-5-part-1"></a>
 
-What must a language system return? Classification returns labels or scores, while NER returns exact spans and types in the original text. Extraction can return relations or structured fields. Extractive QA selects a source span; generative QA produces text requiring grounding checks. Machine translation maps meaning between languages. Extractive summarization selects source material; abstractive summarization generates a new account whose factual consistency needs review.
+<p class="lesson-band"><strong>Topic 20.5 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-20-5-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What must a language system return?
+
+Subscription is a scalar probability. In the worked program, start with <code>query</code> at <code>&#x27;Ada Lane met Acme&#x27;</code>. Follow that value to the result in step 5.
+
+<a id="lesson-20-5-step-2"></a>
+
+## 2. What it is and why it matters
+
+Classification returns labels or scores, while NER returns exact spans and types in the original text. Extraction can return relations or structured fields. Extractive QA selects a source span; generative QA produces text requiring grounding checks. Machine translation maps meaning between languages. Extractive summarization selects source material; abstractive summarization generates a new account whose factual consistency needs review.
 
 Semantic similarity measures a representation-dependent relationship. Natural language inference asks entailment, contradiction or neutrality under a defined protocol. Generation/dialogue systems need conversational context, safe tool/permission boundaries and human utility checks. These output contracts require different datasets and metrics.
 
 This tiny rule extractor recognizes a capitalized two-word person followed by “met” and a capitalized organization. On “Ada Lane met Acme,” the person spans [0,8) and the organization [13,17). A half-open span includes its start and stops before its end. This is a bounded pattern demonstration, not a trained general NER model. Keeping offsets in original text lets a reviewer verify exactly what was returned.
 
+**In the shared project.** Natural language processing works with human language. A document is one text example; a token is a piece of it used by a program. Token identity, order and the original text may all matter.
+
+<a id="lesson-20-5-step-3"></a>
+
+## 3. When and where to use it
+
+Specify whether the client needs a class, text, spans or scores before choosing a language model.
+
+<a id="lesson-20-5-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 20.5 / Steps 4–5 · Specify the output contract of a language task</strong></p>
+
+<a id="lesson-20-5-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| malformed-2 | -3 | phone | 1 |
+
+A negative count in the file breaches a physical constraint. A valid row can still produce an invalid request if a required field is dropped.
+
+**Miniature example.**
+
 ![Input query — "Ada Lane met Acme". Fitting and representation — Specify the output contract of a language task. Checked result — ['Ada Lane', 'Acme'].](../../assets/figures/20-natural-language-processing-nlp/05-core-tasks/figures/20-5.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the program’s final output line. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-20-5-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 20.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>&#x27;Ada Lane met Acme&#x27;</code> |
+| Terminal · final line | <code>[&#x27;Ada Lane&#x27;, &#x27;Acme&#x27;]</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -64,6 +134,66 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 A rule can fail on lowercase names, new syntax or different languages. The output preserves exact original spans and a declared pattern scope. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · schema</summary>
+
+**Hand check on the call records.** Use the integer 1 and the string email with schema pre-call-v1. As constructed probes, replace 1 with −3 or add a fourth field. Both are rejected before scoring.
+
+From the course folder run `python projects/pre-call/course_cases.py schema`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (schema)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `rejected` = `2`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    checks = run(["schema"])["schema"]
+    print(checks["valid"])
+    print(checks["rejected"], checks["reasons"])
+
+</details>
+
+<a id="lesson-20-5-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 20.5 / Steps 6–7 · How would a text-extraction response differ from the current API response?</strong></p>
+
+<a id="lesson-20-5-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Subscription is a scalar probability. Translation, text generation and span extraction each need a different definition of a successful response.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-20-5-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Translation, text generation and span extraction each need a different definition of a successful response.
+
+First submit the valid request. A negative count is stopped by the form; sending it directly to the API produces a validation error before scoring.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-20-5"></a>
 
 ## Practical quiz
@@ -82,6 +212,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-20-5-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Subscription is a scalar probability. Translation, text generation and span extraction each need a different definition of a successful response.
+
+**Check your understanding.** How would a text-extraction response differ from the current API response?
+
+**Try it.** Would an endpoint returning one subscription probability be sufficient for a task that extracts names from a message?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-5)
+
+**Continue.** [20.6 · Score complete entity spans separately from tokens](../06-evaluation/README.md#score-complete-entity-spans-separately-from-tokens). Entity evaluation requires the original text plus labeled span boundaries. The two word-like channel categories provide neither.
+
 <!-- learning-navigation: start 20.5 bottom -->
 
 > [!TIP]

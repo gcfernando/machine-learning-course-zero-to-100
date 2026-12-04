@@ -16,8 +16,8 @@
       "retry_independent_solution": "One blue among ten equally likely tickets: 1/10.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/01-probability-theory/solutions/3-1.md": "f0ac2fb1d124bb8218c9647f40c75418f79d37c8141ad0298f18ad83d096141c",
-        "03-probability-and-statistics/01-probability-theory/practice/3-1.md": "e0bb1bcca54fef8b0cae3310f91a297e3dbbb06603c8d222954e69dbc05b4300",
+        "03-probability-and-statistics/01-probability-theory/solutions/3-1.md": "5af1d7500b72080788cafb86f2cc63d3b5b6521670aa8a3c29b99b86ca1e4919",
+        "03-probability-and-statistics/01-probability-theory/practice/3-1.md": "5b7260a9d8e08462f6291504e025ca208e764cc4eb183e7251888f0b70b7059b",
         "03-probability-and-statistics/01-probability-theory/examples/3-1.py": "f097459683d129439ee3ae6be4e731da8ad6e2d6e07b57f3490c5fdc3a6b2a54"
       },
       "reviewed_main_prompt": "Use A, B, B, B and C. Find the chance of B and explain the denominator. Try the change on paper before opening the answer."
@@ -32,8 +32,8 @@
       "retry_independent_solution": "2/(2+8)=.2; one of three damaged batches is missed.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/01-probability-theory/solutions/3-1-1.md": "72ffc5f28fee1f22b0f11ae143cd3e5c3482d6db6c5251f14dacd6018bb996b3",
-        "03-probability-and-statistics/01-probability-theory/practice/3-1-1.md": "392923cd318760b5981c668eec8f306dc4680dde952abc01d18a1254bb6697bf",
+        "03-probability-and-statistics/01-probability-theory/solutions/3-1-1.md": "6d07390aebf8c3609c02bac536d3c446956479ec1ae3b922c3ce8174b0eecfcd",
+        "03-probability-and-statistics/01-probability-theory/practice/3-1-1.md": "73229d41c4833921f018da6decaf594ddce83975235303bc2f5b114b290ba5af",
         "03-probability-and-statistics/01-probability-theory/examples/3-1-1.py": "b0ef90f1fca827ddcfe4291cb8a8ec277cbb4d8885c1046943472bb38b76d99b"
       },
       "reviewed_main_prompt": "Out of 40 batches, four are damaged, three of those alarm and six intact batches alarm. What share of alarms signal damage? How many damaged batches escaped detection? Try the change on paper before opening the answer."
@@ -48,8 +48,8 @@
       "retry_independent_solution": "Mean 2 and population variance 1; do not use sample n-1 variance.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/01-probability-theory/solutions/3-1-2.md": "b67aaf62fd36ece8d9566c4a18d2b7f43012378b72c1dfe82319b6da083f04c4",
-        "03-probability-and-statistics/01-probability-theory/practice/3-1-2.md": "ce85bdd96314e03144e27d679438e050899a5b40150288bcaebe7b0bd7365683",
+        "03-probability-and-statistics/01-probability-theory/solutions/3-1-2.md": "7e69e3988f88f48e56ff13dd011474427402ccfeaa87a666cc5dde5850bbf384",
+        "03-probability-and-statistics/01-probability-theory/practice/3-1-2.md": "229e0ac278d37c76c55cc9292503e1ea2d0ca5de57ea27f9b9aaaf454bc947c6",
         "03-probability-and-statistics/01-probability-theory/examples/3-1-2.py": "4a89635a81267aec95304ca7b5a6ac0c0212b493cc26f848b7e1f6d3e9e5f5d6"
       },
       "reviewed_main_prompt": "Use 0, 1, 1, 2. Report the mean, probability at one, cumulative probability through one and variance. Try the change on paper before opening the answer."
@@ -64,8 +64,8 @@
       "retry_independent_solution": "At least one red among two fair independent items has probability 3/4.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/01-probability-theory/solutions/3-1-3.md": "ffdc8b5de6ec0799d7ae257b06a7d39de4ec45ed0f00fe40ad534c65e0a7db17",
-        "03-probability-and-statistics/01-probability-theory/practice/3-1-3.md": "4d2b22cdd82db64d54dd89969992fb95a7cef4dbf39df54996194b6587a6afab",
+        "03-probability-and-statistics/01-probability-theory/solutions/3-1-3.md": "20ad6030c087ef97855fe2ffbd36edd4d844aaea2b05962143043f735ab4ec6f",
+        "03-probability-and-statistics/01-probability-theory/practice/3-1-3.md": "2897e24b2af73aeee21d82f7118decd96afa0535436df12f3155fcffa5271b63",
         "03-probability-and-statistics/01-probability-theory/examples/3-1-3.py": "b457f79f2d68fd664318d25c80ec132916486e1dc36d163b8676da17a3fdb8fa"
       },
       "reviewed_main_prompt": "Change to four items. Compute the chance of exactly two red labels. Explain when the binomial assumption could fail. Try the change on paper before opening the answer."
@@ -80,8 +80,8 @@
       "retry_independent_solution": "The mean of eight independent fair tosses has variance .25/8=.03125; sum variance would be 2.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/01-probability-theory/solutions/3-1-4.md": "2c8a5e1bdcfece9170b96eabf25a92947fd9ab0d9ec140282a649abb488e7422",
-        "03-probability-and-statistics/01-probability-theory/practice/3-1-4.md": "95cfca623d75fe4fc4f6bfe3cb1090ba5252c8dd3b9b6931ebde15f458d7343f",
+        "03-probability-and-statistics/01-probability-theory/solutions/3-1-4.md": "1be4cb478338d7ee7effab966b7ab6be5c7f14312a70e20631985e0ab011e3c8",
+        "03-probability-and-statistics/01-probability-theory/practice/3-1-4.md": "d90319638af699a334c4e51e7e62adc830443d5c2af3eb808d649514079b294e",
         "03-probability-and-statistics/01-probability-theory/examples/3-1-4.py": "6a0d375d3ebfbe09145c2cdc074b8c38253c67164913d9e489c9e6b2b9f4765c"
       },
       "reviewed_main_prompt": "Enumerate two tosses. Predict the variance of their mean before running. Try the change on paper before opening the answer."
@@ -96,8 +96,8 @@
       "retry_independent_solution": "Original centers 3 and 7 with .75/.25 weights give 4 minutes.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/01-probability-theory/solutions/3-1-5.md": "af0cfed9cfb99ed5ac18419058ebbb2b33ba27cefbb3ce21ecf15bec363a8f74",
-        "03-probability-and-statistics/01-probability-theory/practice/3-1-5.md": "b1fb63fdc262d48830841114bd239eb704ee7d31dcd7fbdec7a816e71eb677f4",
+        "03-probability-and-statistics/01-probability-theory/solutions/3-1-5.md": "b50f1caca2fb65f1c4800572bdbb566e671b72cfbe3779956c2f2166b23e1624",
+        "03-probability-and-statistics/01-probability-theory/practice/3-1-5.md": "6baf815dae689031ce5b8cb79fdcf97cd87e562d74f9d9d5d1ccf35ba446e520",
         "03-probability-and-statistics/01-probability-theory/examples/3-1-5.py": "ace3ec2c982a4c32dc0f678b12610d8900096e8e359b80353d801098fa7c4ec3"
       },
       "reviewed_main_prompt": "Replace the express times with 8 and 10. Report mean and both variance contributions. Try the change on paper before opening the answer."
@@ -112,8 +112,8 @@
       "retry_independent_solution": "Data 2,2,3,4,4 have two modes, 2 and 4; first-mode behavior is a library choice.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/02-descriptive-statistics/solutions/3-2.md": "920d407ea06fefa9e69f5e3b69a7fcfb41cf7aead0b977076e73333d43ba9372",
-        "03-probability-and-statistics/02-descriptive-statistics/practice/3-2.md": "9bdccc4b50f71c28b719c9c862c5708dd9e5d4fcf535c26e7ad27e8877f1d4f2",
+        "03-probability-and-statistics/02-descriptive-statistics/solutions/3-2.md": "1657b2a189f8c0692ed7145b02977faea6f918e75a7aefb884cfedecf57e2ec1",
+        "03-probability-and-statistics/02-descriptive-statistics/practice/3-2.md": "1d4b00ea9b771a5c3b580745c3b21633c626c17f24615fa199dddd4dfb828ca5",
         "03-probability-and-statistics/02-descriptive-statistics/examples/3-2.py": "770b168a15fb87259551678d9eb5f43413dd59d3bf12984e30b0353006cc72d6"
       },
       "reviewed_main_prompt": "Change 19 to 29. Which summaries change and by how much? Try the change on paper before opening the answer."
@@ -128,8 +128,8 @@
       "retry_independent_solution": "Reports within one shift are not independent shift assignments/outcomes.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3.md": "1b73ba8e39988a3832fec2630520f29f7633741abd0de6e1615a0c98e66026b8",
-        "03-probability-and-statistics/03-inferential-statistics/practice/3-3.md": "f25de9b672a6765b9bf5d6fc3e264678459ed38da437181a5b68f89ff79ab036",
+        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3.md": "5d1a5518e376ed89103217d98537298d2c1375bbf9283820e3176b637b67ac35",
+        "03-probability-and-statistics/03-inferential-statistics/practice/3-3.md": "84985bc3c0a31f3a7d88dab103d1997447ee4f61c907e38d81e80e591af75e0b",
         "03-probability-and-statistics/03-inferential-statistics/examples/3-3.py": "a570c1d08f57c0df863ed87a689f5c47309843e0e93bfa5500402e1ff60e9966"
       },
       "reviewed_main_prompt": "A sample of eight shifts contains two misses. Compare it with the worked sample. Try the change on paper before opening the answer."
@@ -144,8 +144,8 @@
       "retry_independent_solution": "All-weekday target gives .25.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-1.md": "4e9a289188c9b0ecaffb098d0b5ee889a79e460cb2aca494ec125c056f0ade0c",
-        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-1.md": "0df738ac8cd75a72530d7a5fcf177dd0d56401a11426a870c52ee72412bc825f",
+        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-1.md": "09ac827c1a16bb63aaab92d22a062cb805da05e8e284e01814f4b5ad563700f5",
+        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-1.md": "99a017ad31c02e420f6dd8c8f00c227d01bbe5d734f4695b8e1a724caa73a1a7",
         "03-probability-and-statistics/03-inferential-statistics/examples/3-3-1.py": "782e1614ba8d152c6288cba7a296af0d37749ee7ceeef968f29e5f32031100d7"
       },
       "reviewed_main_prompt": "Use a target schedule with 60% weekdays and 40% weekends. Calculate its predicted late fraction. Try the change on paper before opening the answer."
@@ -160,8 +160,8 @@
       "retry_independent_solution": "All six improve gives 1/64=.015625 under the prespecified fair-sign null.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-2.md": "42d6b844b3dd0a6dd9322d5bf2f2b5fc03c2e6d1ccf87e80304d55d4b98eb90d",
-        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-2.md": "1045d9245ff89d6bae3fbadc4f1ed99faf4db651edfdea0753995dc9f6dd29e7",
+        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-2.md": "d95a76e755795a2a11d23e8ac042a8d7c7de5b7dd9dc914b3f4a7ef6acdbee5f",
+        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-2.md": "3b3f2ff57d81d453cc13986283b0bbd9482856c5ddeba146a06b59aa19e5c42e",
         "03-probability-and-statistics/03-inferential-statistics/examples/3-3-2.py": "55963d4a2f97425ce8a3fdb1e9a89492c603515742add6ab8f0e9aa2b6b20ef9"
       },
       "reviewed_main_prompt": "Four of five pairs improve. Compute the one-sided p-value and compare with a prespecified 0.05 threshold. Try the change on paper before opening the answer."
@@ -176,8 +176,8 @@
       "retry_independent_solution": "B complaints 10/200 minus A 4/200 gives 3 percentage points.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-3.md": "f439d9ea8580628efb703f14b8f122cc008859b211dfc18396a17c254a26fa5d",
-        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-3.md": "52614385fffb4ecb925a4c40afa5c1a2752b4d857b1ca353ff262f1c2a4338d3",
+        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-3.md": "c3831500d4e13bf9ba7fbaf6a7364ab5f62c90bcaca86b3e6b3e83d7788dd09c",
+        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-3.md": "ae733d95d755b1e2bc6f1feca0414c79cc4a8ba1969547a019f68814d09ea914",
         "03-probability-and-statistics/03-inferential-statistics/examples/3-3-3.py": "189ef19880aecb1ab0f6131f06c991ba1e8e2517c65975663624ab1fa8534b42"
       },
       "reviewed_main_prompt": "With 200 per group, completions are 80 and 90. Complaints are four in each. Compute both changes. Try the change on paper before opening the answer."
@@ -192,8 +192,8 @@
       "retry_independent_solution": "Radius .5 covers all sixteen, with inclusive endpoints.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-4.md": "3df790de6c5f27fd5904dac7f29461d6f26cc0b5dfae1801312362164c7be6ed",
-        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-4.md": "55ab9f08ed23ce4474ac984b1cd2baa41f6044db85b7013c220246e1ded8aa7d",
+        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-4.md": "902e0537f23881baebda5020200a91987fe70e16244605e8afe974f58c6722d2",
+        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-4.md": "18725255fffaf90630bd6a08c7f632b6110d82187233af128b31b09d5a4d7e70",
         "03-probability-and-statistics/03-inferential-statistics/examples/3-3-4.py": "0d9393dd88eb2afb8be04fc875656a70ddb67761e8faf2ecee67fc0e34f1c0cf"
       },
       "reviewed_main_prompt": "Reduce the radius to zero. How many intervals still cover 0.5? Explain which samples count. Try the change on paper before opening the answer."
@@ -208,8 +208,8 @@
       "retry_independent_solution": "200 driver assignments if independent; depot outcome correlation can still persist.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-5.md": "2308a88d512e6f753786970dbad179ff695c51b8ec42e1cf40b3206bd816e57b",
-        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-5.md": "081c6f54f9653c1cdb004872257f94d1b80bae72f0a89d97e3eaedb2983283f0",
+        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-5.md": "054acc0e7280ff460a902c2a55a3e7ef684f9b9131f0c6b9240b27bb61afcdee",
+        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-5.md": "a198db52185c8d797284b41715e5e938f2ec3fe06d96e1eb4eb506c20fa35796",
         "03-probability-and-statistics/03-inferential-statistics/examples/3-3-5.py": "e048a3a27c1360b6145f4cc6f30b8c143dddb6d64b013d1a35c8581f7ee487ad"
       },
       "reviewed_main_prompt": "A four-depot experiment has 50 drivers per depot and assigns treatment by depot. Report the independent assignment count and one interference risk. Try the change on paper before opening the answer."
@@ -224,8 +224,8 @@
       "retry_independent_solution": "520/480 assignments yield Pearson statistic 1.6; this modest random imbalance alone proves no fault.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-6.md": "974d09e71c4bf665d29ea8572a0a1f2de42b4f37143af5b6001cdb21a3f14eff",
-        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-6.md": "9e25dc38d9955c46f4d0d35adecb57086eb3bd8e232777280567eb85373620f6",
+        "03-probability-and-statistics/03-inferential-statistics/solutions/3-3-6.md": "d0c4d11a12066f0b8eea449c305d5883c08addddd7ebce6c04b4b7566dc6a7fc",
+        "03-probability-and-statistics/03-inferential-statistics/practice/3-3-6.md": "590e2a86c07b79d821589d0a640adf6ce2d2a1e369a439bffd5090fc17ba881f",
         "03-probability-and-statistics/03-inferential-statistics/examples/3-3-6.py": "a693b088fd51feffbc294c52edc62512160d5ffed1131cf6bda096333c81fec3"
       },
       "reviewed_main_prompt": "If both groups receive 300 assignments but B logs only 285 exposures, what fails? Try the change on paper before opening the answer."
@@ -240,8 +240,8 @@
       "retry_independent_solution": "Adding two successes gives Beta(4,6), mean .4.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/04-bayesian-statistics/solutions/3-4.md": "10baa15091ac46696c558eb14a644bf8a8e6ab6de08a2c87fa1ac75d6250b359",
-        "03-probability-and-statistics/04-bayesian-statistics/practice/3-4.md": "72be7a3dab2f7813a8d513a4e96a0c3e6d9dda507d3f1685d74a46f0e52a5177",
+        "03-probability-and-statistics/04-bayesian-statistics/solutions/3-4.md": "bf015e0b452336edf67b8a0f122ff9c13a737da2fedd083d4a13974e47cfcade",
+        "03-probability-and-statistics/04-bayesian-statistics/practice/3-4.md": "ab5750bdf8219a55f4293298d554a8ba70f5d3075b75ccd39d773da86c75aa0b",
         "03-probability-and-statistics/04-bayesian-statistics/examples/3-4.py": "272043cee17a4a7d05c8ac79dbd6496aa097ed3967a641c43e35169988ec0c90"
       },
       "reviewed_main_prompt": "Start with beta(2,2). Observe four failures and no successes. Give the posterior and mean. Try the change on paper before opening the answer."
@@ -256,8 +256,8 @@
       "retry_independent_solution": "The untrained night rate lacks support; target night jobs cannot be adjusted directly without added assumptions/data.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/05-causal-inference-optional-advanced/solutions/3-5.md": "a0221a33b215f6e20fc9dc29ee13b0d41779b7008f9967d820dcdaba4d120667",
-        "03-probability-and-statistics/05-causal-inference-optional-advanced/practice/3-5.md": "73a7de5c68779d8791cd5183b79e24027211ec29f3e40ed01cd416c5104d9861",
+        "03-probability-and-statistics/05-causal-inference-optional-advanced/solutions/3-5.md": "bc113e0e0ff5eb9a4e457e4ee1f53cd3dfc9460b26c0639ca1dac7291b07d3c9",
+        "03-probability-and-statistics/05-causal-inference-optional-advanced/practice/3-5.md": "ef75021ad04907a254ac294c338927c10d22a6aebcac375b71cab7961d3f49e8",
         "03-probability-and-statistics/05-causal-inference-optional-advanced/examples/3-5.py": "367d64df3a696953a892164ffc8102217b95887c2c5fc0cd2e67baa50720c4ba"
       },
       "reviewed_main_prompt": "Use a target mix of 75% day and 25% night. Report the two expected error rates. Try the change on paper before opening the answer."
@@ -272,8 +272,8 @@
       "retry_independent_solution": "An offer affecting supervisor attention directly violates exclusion as an attendance instrument.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "03-probability-and-statistics/05-causal-inference-optional-advanced/solutions/3-5-1.md": "540a03330d901ce6dfb9b3a6852652daecb798d6fb97db11ae3e0bac53a0955a",
-        "03-probability-and-statistics/05-causal-inference-optional-advanced/practice/3-5-1.md": "4154ff7a789b856682f031d3652cd1b54356caccdf5653658ff9e18f08aeb2ad",
+        "03-probability-and-statistics/05-causal-inference-optional-advanced/solutions/3-5-1.md": "ad6901c0d11d6c74b0816012159af2712c7ae9f9d083678b33dc613b38070c34",
+        "03-probability-and-statistics/05-causal-inference-optional-advanced/practice/3-5-1.md": "6c3bf611f48661afd6bb9b6c4ac0aeb5024b1aaa886cf334ee10a644cd95c429",
         "03-probability-and-statistics/05-causal-inference-optional-advanced/examples/3-5-1.py": "71bb042aac3f8f2450234be559d7a071b61b59b2629d1d7ca37d092a204eb39e"
       },
       "reviewed_main_prompt": "Add one trained night shift only. Which comparison becomes possible? Which still lacks overlap? Try the change on paper before opening the answer."
@@ -288,8 +288,8 @@
       "retry_independent_solution": "Zero is observed; recorded mean of 0 and 6 is 3.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1.md": "6fff0aef5096f76a92ef5754f1eab10dd5849aed4bb7d1e12f39b1ac25001841",
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1.md": "61ea52077e7d218ba4dde85b1a3c8a5c82e27252116311d0735e307044b703cf",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1.md": "19670e7ae44f0f073a5e63cf77a4ce71684109e9c01f3e865b0a363be4031679",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1.md": "efdd54702b50966b0049a9dcc9455c183395af62c442e36ae2dd1427a28512c6",
         "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1.py": "bd768dc221d40461fc137b728f90c47c86c87364b22d47e855a36007719c8b38"
       },
       "reviewed_main_prompt": "For blank, 0, 0, 8, report the denominator and mean of recorded counts."
@@ -304,8 +304,8 @@
       "retry_independent_solution": "NA remains a valid category; blank alone is missing.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-1.md": "e326f0fea698a3052925329440a6d1da13ab887ca2ed39aa2dd68dde3dd58108",
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-1.md": "2df9e1b203ecfe7973d053e96c76c059ebe6b69a96418313083a942339e53c72",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-1.md": "eea3a1ddef826a66a35e419540d6d04f59e4c7335f6203c54e7370e6479545bb",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-1.md": "abc70e9d6c8e74864bb2791b443926c5c0ff4e7eef259f14a04d3a7b68ebdac1",
         "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-1.py": "e6689645b71098af11545dd9bc62d156ab0bbc25ab789a4baad5537278a304b9"
       },
       "reviewed_main_prompt": "A contract now allows a dash as missing. Parse dash, 0, ?, 8 and give the missing count."
@@ -320,8 +320,8 @@
       "retry_independent_solution": "Mean bounds for observed 8 plus one value in [0,10] are [4,9].",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-2.md": "e0d3ac5c8fcd57dfd60d6370ab0f2739a2eabd0ed5ca3e167d3e4d0137eb7efb",
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-2.md": "cdbcd8afcb8ef1c756602faf393c9d5f3c25b64f21f6a59f2d3029c50de1883f",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-2.md": "85cdf7fcb5ad148d30c826b8356e24cc22fd84ae57bf67f35bcb22d2970ef93a",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-2.md": "5a61d9112ef3a2eb4d4f7cc7db237594b4444fe80fed218865335d866aa36c75",
         "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-2.py": "114f9ef6ac7b0802631ae3993e1efbb267e7b84c4b8433a5cd6aab4a68b03d96"
       },
       "reviewed_main_prompt": "If all three blank night counts lie between 1 and 9 and the only observed night count is 5, bound the four-shift mean."
@@ -336,8 +336,8 @@
       "retry_independent_solution": "Median of training 2,6 is 4 and replaces the blank.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3.md": "486a7962c37a80bfca15376024411ba2304634ac62a376369cf72917426b7437",
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3.md": "c1989696fc9fc1ee48feb8615e827a8e1d105238cd85cb5d0f25ddd10e2bce7d",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3.md": "09f5430311a72c7a41200e18418bafbe557ef3bd9d541097c1f97b37c1030529",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3.md": "58c6c7d0c2b69ce6597679f277f334ea50a33640850b6746e54b619b7401e2a3",
         "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3.py": "daf2597d7831e71c06075ec69e37fd78e526e19ea50b9ca745ce931a10d2710b"
       },
       "reviewed_main_prompt": "Fit on 1, 5 and 7; apply to 90 and a blank. Which value may affect the saved number?"
@@ -352,8 +352,8 @@
       "retry_independent_solution": "Three rows contain price when only price is required.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3-1.md": "c37c23aaf0c68e34894ae0cc2f32e339709179f2294abf2b484e0d4d1b59844c",
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3-1.md": "d4d796d5b19a79583594393b98d4d9627871ba2c86eb5fcaba17eaa1748fe7a3",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3-1.md": "32180a85bdc0730fb0e6974b4ba327eeaff1eed4fd400b9bdfdbee2f508e196a",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3-1.md": "4aa80a11cb375d8130324ee2e96e21b8cdf8ab17e3c22547965bfa49a3a0935f",
         "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3-1.py": "464071bfcf7ef89f2e795804d774ec777a873aa267a5136b1eb93c1453ad9b45"
       },
       "reviewed_main_prompt": "Four rows have (2,1), (2,blank), (3,1), (blank,blank). How many remain?"
@@ -368,8 +368,8 @@
       "retry_independent_solution": "Reject stale carry-forward or use the declared fallback, preserving age and decision.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3-2.md": "711b66c038e5d6077890425c9bebca80bcfe4e7e061dacaa22b08b5dae9efa75",
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3-2.md": "4d198d7508bbb47ecc7013fda338ab01ab2b0ffae0db3ba880a4c7844b86a1cc",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3-2.md": "3f9a45c6f7692ccc69751c20359c85aab246c4851111f7ac6ebfb6070d49e784",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3-2.md": "fe5517fe60ad81b691b99f190576f40e64dd7dc403482e8817a4ff1d40eaaf57",
         "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3-2.py": "09c07dd2a8e8d0b3cb6adf4a1bc2b76c07e4f51b1a8c5cc2890ade6e5cce1e18"
       },
       "reviewed_main_prompt": "The endpoints are 8 and 20 at equal spacing. Which estimate can be made at the middle timestamp?"
@@ -384,8 +384,8 @@
       "retry_independent_solution": "At 2.5 distances tie: declare tie policy; averaging tied costs would give 6, while the existing one-neighbor code chooses the first.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3-3.md": "95dbcd2a8829a5193201ce87ec0c3dc55217c159b38a26e485d0a80fdf50b475",
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3-3.md": "bdf902de902de04f149d28dc0b53fa7be2cd3e21f52855920017d853bcaab143",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3-3.md": "fcc8ecb750260d5cced58051def0f129d736e6cd6583272897514936f2501766",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3-3.md": "d7d60317b8070a86f559fc29d63e53ff6f10a448d982db097b83fabba117545e",
         "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3-3.py": "1668d5d55d775d8f370ba693e7e88d2500f115bf6ac2f49f24e183cc422bcab0"
       },
       "reviewed_main_prompt": "Apply the frozen one-neighbor rule to weight 1.8 kg. Explain your choice."
@@ -400,8 +400,8 @@
       "retry_independent_solution": "Native missing handling may omit explicit filling if supported and validated; preserve raw missingness.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3-4.md": "dc38dac765a2689b801b309278315f6a02a39dacc92bcff335bd101314d01159",
-        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3-4.md": "77cd124f0907f4f3e27ae15570751670f300a663e0fc2d1106b635e91482f77c",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/solutions/7-1-3-4.md": "7c6825d22966b9e8773adc9fdf84b0965e1ce8d1965f9eb4d6c0634143fbf46e",
+        "07-data-cleaning-and-preprocessing/01-handling-missing-values/practice/7-1-3-4.md": "0d63827257242b129ee59d3fb10aebcd573ba9f1b62316a57bf158b381876153",
         "07-data-cleaning-and-preprocessing/01-handling-missing-values/examples/7-1-3-4.py": "9dbb315c6779e639916fffbcd2b355ae6ded881c51b512dce346bbe442457cbf"
       },
       "reviewed_main_prompt": "Using replacement 7, encode 7, blank and 2."
@@ -416,8 +416,8 @@
       "retry_independent_solution": "Same ID and changed quantity is a conflict/versioned correction, not an exact replay.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/02-removing-duplicates/solutions/7-2.md": "1921168c00a3e32ba3080bf46a89fb24dfdff2046eb552e39f8d1b6d7e78e409",
-        "07-data-cleaning-and-preprocessing/02-removing-duplicates/practice/7-2.md": "a6dde7d0386d0077340514fcfae086c774ee22961f8e1274907749fc9deb7db3",
+        "07-data-cleaning-and-preprocessing/02-removing-duplicates/solutions/7-2.md": "01732318e86b23677cad42f6b510fbbe81ca8abaa18ddf9ee1c5b69e59803632",
+        "07-data-cleaning-and-preprocessing/02-removing-duplicates/practice/7-2.md": "37aceedd0e6f5eb383fdc623651ec7409ef14afe9aaad34e1bbe795d51b11324",
         "07-data-cleaning-and-preprocessing/02-removing-duplicates/examples/7-2.py": "49302807cc7a26f0a86a1f3690936003e42f4febed72e2d9eea3713bae360370"
       },
       "reviewed_main_prompt": "Rows X,2; Y,2; X,2 arrive. Give accepted IDs and reason for the last row."
@@ -432,8 +432,8 @@
       "retry_independent_solution": "Equal quantities without stable identities cannot prove a replay.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/02-removing-duplicates/solutions/7-2-1.md": "541026b319c0c7f1e5e31483bebaec427fd79483abca993f069d9037cec82195",
-        "07-data-cleaning-and-preprocessing/02-removing-duplicates/practice/7-2-1.md": "acc7154b8e9dd82a0f992545b11c755bc1602b08974135c63621f94cca661490",
+        "07-data-cleaning-and-preprocessing/02-removing-duplicates/solutions/7-2-1.md": "465d27800b258465bf76043c49ff7b8644aca7d36ccf7acc4f935adf429f260c",
+        "07-data-cleaning-and-preprocessing/02-removing-duplicates/practice/7-2-1.md": "8f358e466fb580037bef4d3b3787fb172308aed40fe138cae4a1a044d268ffe6",
         "07-data-cleaning-and-preprocessing/02-removing-duplicates/examples/7-2-1.py": "4bdd6065957d07782837cf26372f429a15a683f9e7c6d66300ce0075a2be63a8"
       },
       "reviewed_main_prompt": "Load P3 twice with identical quantity and P4 once. How many accepted IDs and replay notices?"
@@ -448,8 +448,8 @@
       "retry_independent_solution": "Confirmed duplicate images must share a group before splitting, regardless of filename.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/02-removing-duplicates/solutions/7-2-2.md": "2a8389c6534c3650b91920aca9026fb52fa128f6333fbbe3e9f62fc3b76f8e5a",
-        "07-data-cleaning-and-preprocessing/02-removing-duplicates/practice/7-2-2.md": "8b6465172a8ff8782b1416f15354b81e6e28c3557120db997d8be3c83a329f8d",
+        "07-data-cleaning-and-preprocessing/02-removing-duplicates/solutions/7-2-2.md": "a5b0ea74a542edbddf7671d08f9d7e2adcb9118388f56c530d0559aa67244f58",
+        "07-data-cleaning-and-preprocessing/02-removing-duplicates/practice/7-2-2.md": "c26967ddbeb13711a519ab981becc559b5e479db2945c2b0de67ba0a22915774",
         "07-data-cleaning-and-preprocessing/02-removing-duplicates/examples/7-2-2.py": "7b477ef997282aa47a7596f7f77c0bfedf978fdd9789b6024548b9b0aa2db0cb"
       },
       "reviewed_main_prompt": "Two source rows normalize to river lane but have different postal codes. What would you compare before linking?"
@@ -464,8 +464,8 @@
       "retry_independent_solution": "Missing unit must be reviewed unless an explicit source-level default applies.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3.md": "7e505dbda6b69a8efe7863781e0c48cbcfb634f544c9912050f1d6894beb57be",
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3.md": "fcb596ee21f181e2bf8e05b19fd5ab6aa97fec992cf356bc5a1c2c5191995294",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3.md": "02d024e8b12537b72d16d748ded38881d5ad044884af7aae092a0392896fb4c8",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3.md": "17b0b10fd48c608d530dfd8a36ae667a90446d0eb38c1e44fde4d66189a85d5d",
         "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3.py": "b470f498e3e8e777c6a672fc3f09ef33fc05a70a5a02c391351ca15f14a37b1f"
       },
       "reviewed_main_prompt": "Convert 500 g and 3 kg; compute their mean in kg."
@@ -480,8 +480,8 @@
       "retry_independent_solution": "31/02/2025 is invalid under both day-first and month-first conventions.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3-1.md": "abcb2d6ed14c72daf50e2429723a8699b51e5a50a487dd62b496be5b6f8a5090",
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3-1.md": "f4556a36bc051825605b065900410a4aa80890ad2f779f1e42312ea982902352",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3-1.md": "766842b7d0799d2df2487c4d5190d5de37c07fca29db2a2bfb91485b4a65052d",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3-1.md": "3148fc678251dc45c40dd146507bcd20cd4f269997e907f5d9a640f7c1b7da99",
         "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3-1.py": "25f39ebd8df3f62d2ab9915a52133e494f35203581e982580d2c804b3b26f6fa"
       },
       "reviewed_main_prompt": "Parse 05/06/2025 as day-first. What if you lack any source format?"
@@ -496,8 +496,8 @@
       "retry_independent_solution": "Unknown decimal/thousands convention requires quarantine of original 1,234 token.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3-1-1.md": "e1b8693d5652c97951bfc6ce70bbce211e6dab5b6c8abf91c8728a3cbe065e1b",
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3-1-1.md": "6ddc15ac0afcd083762bc43c9a5b142121cf8e342f2095eba8f6e1511bfeab79",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3-1-1.md": "f240ae16aa5f1282c5532d173283db59ab92585745445ffe592a5f868af84bd4",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3-1-1.md": "c17682074b8861d20fc0925b28804e029ef814f0c72dab784f52cefe17f4ddb9",
         "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3-1-1.py": "19bac2241416db8a14eae02ba8afbdf950f504921b1d1718700ad1ab10a7a546"
       },
       "reviewed_main_prompt": "Interpret 00007, NA and blank amount under this same contract. Which field becomes missing?"
@@ -512,8 +512,8 @@
       "retry_independent_solution": "A versioned source dictionary or confirmed source-owner decision supports a new alias.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3-2.md": "7c76bf6bb0b3735b6b8acbea1acaff6efbe65bd2e591620ac084aa0ef81e51b4",
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3-2.md": "09d15575c597e900bb98771eb797f4a5cd462cc8a25db6f0973ef0e5383fe2e9",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3-2.md": "009f74985a0cc36e42e12c60d710550bf142578cede281e3109800e608a44fa7",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3-2.md": "b72c08b6631a1efcf9fac0634af69aa8ee6d3f23a6e051ba302a169036513e37",
         "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3-2.py": "6209bd9c077265fbf951ba99f42e2c075fb0f642dee749cfea37419fe5ad376e"
       },
       "reviewed_main_prompt": "Add the approved alias st. Parse ST and STA. Why should the second remain unresolved?"
@@ -528,8 +528,8 @@
       "retry_independent_solution": "Rollover requires date and time zone or another trustworthy duration representation.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3-3.md": "9d67099c3b843813a33eefaad4d046a3718448d7d3a53a6b8729dfec25261a4b",
-        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3-3.md": "35725131763011325862da03cb63e2edb2401afd2e19e363010b026df2fd0802",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/solutions/7-3-3.md": "5bd2291050f1d60518a3147488b477a3936a4c156efbc65b1e48f6923b064c16",
+        "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/practice/7-3-3.md": "b371698b90150ce35c650f6161c135b26a593f1f4d8b61a95d34df1ab528da9f",
         "07-data-cleaning-and-preprocessing/03-fixing-inconsistent-data/examples/7-3-3.py": "4d14245fd9c18483f4cb7b001d23eb0dd644aa5802a0a0c8aa1b2719a8607f2f"
       },
       "reviewed_main_prompt": "Under a contract allowing zero-duration jobs, classify (5,5) and (7,4)."
@@ -544,8 +544,8 @@
       "retry_independent_solution": "Undocumented active code 2 must be rejected/reviewed.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5.md": "4e894603bb28ebc50c936b0a714169f1e6864093d9ca6acefadfe77a1a5a2800",
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5.md": "99bedfde4b16944fc2710b09d5f8c7b5854ef485fafcc630533cca228c0d5103",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5.md": "3aa727327a459d9c5a16c6ddfdb050717a7a2dad40ab68886c590db284725c08",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5.md": "999bd9cf8e45df39b6cb9f41f06db751b626bb39e01df73b6ef7caabff51b135",
         "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5.py": "6bbf02622812f295e57f7f73a3a8168220d13f1de89cec791191fd84cc3425b8"
       },
       "reviewed_main_prompt": "Parse ID 000, count 2 and active code 0."
@@ -560,8 +560,8 @@
       "retry_independent_solution": "Case-sensitive product codes need a distinct parsing contract.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-1.md": "674143f2fe6cb69030940b8e62094edbbcf0bde994c4cae8b38bbd1089b90996",
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-1.md": "5aeca7171806b437b462f096b6985a65db1fae117f27af3ef798b236f4f1021a",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-1.md": "4edac2447cb85585267d21526db312a12894b6bdb92cafbd32888de136e67486",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-1.md": "de9f5979c11f7f7bff6dc621569341d1fa5016c19b81c7cabcc0f066151011a0",
         "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-1.py": "1629ca4e25cce35912e684128bb3e26c0160a9482738d4b9814e5269065182a8"
       },
       "reviewed_main_prompt": "Compare not damaged with damaged. Why would removing not be costly for a complaint classifier?"
@@ -576,8 +576,8 @@
       "retry_independent_solution": "Undocumented textual numeric aliases require review rather than guessed truthiness.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-2.md": "e7033ab5bb81590983c8f922212345e9f693cdb81686a48d0c1089e1cf638f8e",
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-2.md": "c9bbea4fc56d18b15883f1fb7e1cbc8cbd5b2261240dbdc63e89983ee030d8bb",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-2.md": "f1c70f22a1d694ee6dedc5129c2ca8ca3e7e8e16cc99964bfa3fcd297722ca60",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-2.md": "4185647980963e9ac6c8a9d18e6d18da233b8768bfe04c5b2c3897972d557e76",
         "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-2.py": "d8b6e752d8b8788e2c904af52ce47ed6de6f050a0b0cd40b341c0af6ee922332"
       },
       "reviewed_main_prompt": "Map yes, no and blank after adding the two full words. How many known positives are there?"
@@ -592,8 +592,8 @@
       "retry_independent_solution": "A local clock-change time needs date/zone and possibly explicit offset/fold disambiguation.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-3.md": "4bf7eb0edb1cc245bb51dca3f411863dac84f0c9a3809c84d488b59c773df330",
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-3.md": "b7a26d7e7f9df9b82946edb961e427b171e0a3734a66317fb089403303b67c46",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-3.md": "b2c4c39cae77c0807e97fae0e97d2663d59e60cbee038c9ced130ee8565d8cab",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-3.md": "478416e951312bfb01db93e030757593f60b268f78746948feb1fa06a2ec1c31",
         "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-3.py": "9372c82c2506a222262ff5298b26d600d003379b4e53f591e871a79de0bf7751"
       },
       "reviewed_main_prompt": "Departure is 14:00 +01 and arrival is 14:45 UTC. Compute elapsed time."
@@ -608,8 +608,8 @@
       "retry_independent_solution": "1e4 changes notation only; the mathematical quantity remains 10000.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-4.md": "699bfa3a3ea8db1947cb9153e24b2fe7fb1f9d821363af40d2937dfa52fce014",
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-4.md": "1f49ca4fba900a906235a24efa9dc067cd03bb5cd5902b380add3f0e78c83cf4",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-4.md": "1e180a76a90b3ab9c282fa5d8666be611ef1671578101241d21b09c7ba63b2e2",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-4.md": "c4669a053aeecf2f51d3e748d44ab557d9ceeb81b4eb9842bea626a0669ed7b0",
         "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-4.py": "597cd401df8571f49436c033826a0ee3abedf5ae28cbab9463819a249f748254"
       },
       "reviewed_main_prompt": "A rounded spreadsheet merges two IDs. Can casting its float column back to integer reconstruct both source IDs?"
@@ -624,8 +624,8 @@
       "retry_independent_solution": "Shape/range validity does not establish label correctness.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-5.md": "2b81b0c5b210297621153e98db97e72e7c305771acdbb0e26697bf3c7c53b44e",
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-5.md": "346391621ba04b9be8200b5617c8dd91999281b970382d6c680bf6259a8e911f",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-5.md": "76421a2568b9b6867764c62763c96ab6084bedb1f3913c713ee39e3df786cb41",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-5.md": "f901a604c71d0c515d731e623eed37232ee85c8053fc58ecc5dde72198687db8",
         "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-5.py": "54248980b7cb4223d58fa4965ef97cd7f5c311c33ce0f10123bf036070040969"
       },
       "reviewed_main_prompt": "Replace 255 with 300 under the same eight-bit contract. How should the importer respond?"
@@ -640,8 +640,8 @@
       "retry_independent_solution": "Preserve unresolved edge identity/endpoints for repeatable later reconciliation.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-6.md": "87734c369fb475c69848dd06e82a65976228a320953b11a6532599903b1ed0dc",
-        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-6.md": "8fc0a0553b6e76a589b5c31a7ebc0a4655d294830641f64bb0d19ec5fd4aa1df",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/solutions/7-5-6.md": "6dfcf39d0f8cbe04130730c85434b542d8254b38a6ae5a052afa32c07e33d19b",
+        "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/practice/7-5-6.md": "b11c39a54f7c05d06c82cebf49550ee2ed4ee1a3e6496d959d888dba2b0615b5",
         "07-data-cleaning-and-preprocessing/05-cleaning-specific-data-types/examples/7-5-6.py": "2afa528fb10c1b0cc0a12163ca94b0e9568c762ca7315845fd808e4e996fd569"
       },
       "reviewed_main_prompt": "A location reads (12,95). Does passing the range test establish that the axes and reference system were supplied correctly?"
@@ -656,8 +656,8 @@
       "retry_independent_solution": "All-negative predictions have zero recall despite .9 accuracy.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/solutions/7-6.md": "6a525e6e4e6581ccae71436cff50b22a221999655df0e502878452cd5f116c34",
-        "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/practice/7-6.md": "18994585e23ba67944534ccb69c8bd76f57ef5251e8559d65b588d25e95cfb31",
+        "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/solutions/7-6.md": "a553cf31c58fe1c6f10c3c34abecd4448949cc068d516e42bfb23b96396987ad",
+        "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/practice/7-6.md": "c8377f435fe6b41736174c356568babca1485447f35045af8f382fcba5300314",
         "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/examples/7-6.py": "b272abf4f3197622fadcc7bd51d7e769d566054a7d74fd06d2ed77c90620f828"
       },
       "reviewed_main_prompt": "One positive and nine negatives form a training fold. How many extra positive copies yield a 50/50 fitting set? Where should copying occur?"
@@ -672,8 +672,8 @@
       "retry_independent_solution": "Zero alerts make precision undefined, while recall is 0/10=0.",
       "manual_verdict": "agrees with key after explicitly stated wording fixes",
       "reviewed_files": {
-        "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/solutions/7-6-1.md": "4dc5c9e52b98e43ad83677870a38a975c906eb0e357985e42d8f2ef50963cc92",
-        "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/practice/7-6-1.md": "0e20266cd9fe1e4a9f1b31f97fd29d868cc19a934bf0c5adfa1d03f23f750604",
+        "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/solutions/7-6-1.md": "5e9854736aa450ad373f178e601e088f797123c168d8dee21ad67457a3d2f367",
+        "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/practice/7-6-1.md": "20f3f288fc83b0d98ac645f3ee4627f1bed3b759204f26d9a962ac4134924508",
         "07-data-cleaning-and-preprocessing/06-handling-imbalanced-data/examples/7-6-1.py": "1c22210b0dc10add8bff8c6598d5e0190b31e795a99d08cc8ea0b20aa71c98c2"
       },
       "reviewed_main_prompt": "Your final set has 10 positives among 100. At threshold 0.3 the uncalibrated 0.5 constant alerts on all 100. Find precision and recall."
@@ -683,5 +683,11 @@
     "baseline_archive_sha256": "150a46404a1e453b65abeb0f48290afa0e3fc3484842c96cf3b7edf1d43b39ba",
     "evidence": "evidence/checkpoint08/assessment-review-bindings.json",
     "basis": "All original assessed prompts unchanged; protected document bodies match checkpoint07 after declared presentation/navigation insertions"
-  }
+  },
+  "seven_step_course_extension": {
+    "appended_solution_and_retry_pages": 84,
+    "scope": "Verified the prior reviewed bytes and retained each full solution/retry body. Only an appended shared-project exercise or answer follows it. The original independent arithmetic and qualitative verdicts concern the original prompts."
+  },
+  "reference_layout_revision": "Restored and checked the complete pre-revision solution and retry text by removing only the unit-specific appendix heading and its presentation link. Original independent results and verdicts are preserved.",
+  "workbook_appendix_revision": "Before renewing the 42 exercise file bindings, the previous fingerprints were verified and the complete original solution and retry bodies were recovered by reversing the navigation move."
 }

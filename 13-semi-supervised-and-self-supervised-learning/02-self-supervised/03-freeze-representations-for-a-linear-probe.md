@@ -1,5 +1,21 @@
 <!-- node-id: 13.2.3; role: section -->
 # Freeze representations for a linear probe
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [13 Semi-Supervised and Self-Supervised Learning](../README.md#learn-with-scarce-labels-and-reusable-representations) → [13.2 Self-Supervised Learning](README.md#create-supervision-from-the-input-itself) → 13.2.3 Using Self-Supervised Representations
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Freeze representations for a linear probe](#lesson-13-2-3-part-1) · [2. Freeze representations for a linear probe](#lesson-13-2-3-part-2) · [3. When should a representation be frozen for a linear probe?](#lesson-13-2-3-part-3) · [Practice and answers](#lesson-13-2-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 13.2.3 top -->
 
 > [!NOTE]
@@ -15,15 +31,73 @@
 
 <!-- learning-navigation: end 13.2.3 top -->
 
-[Chapter](../README.md) · [Home](../../README.md)
+</details>
 
-What does a downstream classifier learn? A linear probe freezes a representation and fits only a simple linear head using labeled training data. Fine-tuning updates the representation too. Transfer learning reuses learned information for a new task. Compare these methods with the same label budget, fixed splits and declared training resources.
+<a id="lesson-13-2-3-part-1"></a>
+
+<p class="lesson-band"><strong>Section 13.2.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-13-2-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What does a downstream classifier learn?
+
+Freeze the representation before fitting a classifier on scarce labels. In the worked program, start with <code>features</code> at <code>[[0, 0], [1, 0], [0, 1], [1, 1]]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-13-2-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+A linear probe freezes a representation and fits only a simple linear head using labeled training data. Fine-tuning updates the representation too. Transfer learning reuses learned information for a new task. Compare these methods with the same label budget, fixed splits and declared training resources.
 
 A linear probe can reveal that a target is recoverable from a representation, but it does not prove a feature is causal or robust outside the evaluation population. The tiny regressor uses a fixed two-dimensional embedding. Only its output coefficients fit. Keep feature scaling inside the allowed training partition if it is learned.
+
+**In the shared project.** A label is a known target value. Semi-supervised learning uses labeled and unlabeled examples together. Self-supervised learning derives a practice target from the inputs, such as a deliberately hidden value.
+
+<a id="lesson-13-2-3-step-3"></a>
+
+## 3. When and where to use it
+
+Freeze an extractor when the aim is to evaluate information already present in its representation.
+
+<a id="lesson-13-2-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 13.2.3 / Steps 4–5 · Freeze representations for a linear probe</strong></p>
+
+<a id="lesson-13-2-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Opportunity date (UTC) | Earlier contacts (count) | Planned channel | Outcome released (UTC) |
+|---|---|---|---|---|
+| call-0-00-0 | 2025-01-01 | blank | phone | 2025-01-11 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 2025-01-18 |
+| call-1-00-0 | 2025-02-05 | blank | phone | 2025-02-15 |
+
+Two events share one customer. The first call from the next cohort comes later and belongs to a different customer.
+
+**Miniature example.**
 
 ![Frozen embedding coordinates. Labeled training outputs0,1,1,2. Linear head coefficients[1,1]. New[2,1] ->3.](../../assets/figures/13-semi-supervised-and-self-supervised-learning/02-self-supervised/figures/13.2.3.png)
 
 Read the boxes from top to bottom. Start with the inputs and follow the calculation. The labels give a complete text equivalent.
+
+<a id="lesson-13-2-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 13.2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>features</code> | <code>[[0, 0], [1, 0], [0, 1], [1, 1]]</code> |
+| Line 3 · <code>y</code> | <code>[0, 1, 1, 2]</code> |
+| Terminal · final line | <code>3.0</code> |
+
+**Run the miniature calculation.**
 
 ## Run the calculation
 
@@ -45,7 +119,67 @@ Expected output
 3.0
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** Keep the supplied representation fixed while fitting the final linear rule. The predicted 3 comes from that combination. Changing the representation would answer a different comparison.
+
+<details markdown="1"><summary>Shared project comparison · split</summary>
+
+**Hand check on the call records.** Keep each customer's events together. Compare the latest training label, January 27, with the first calibration call, February 5. All 96 training answers are available before calibration begins.
+
+From the course folder run `python projects/pre-call/course_cases.py split`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (split)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `sizes` = `[96, 96, 96, 96]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    split = run(["split"])["split"]
+    print(list(zip(split["roles"], split["sizes"])))
+    print(split["last_earliest_cohort_label"] < split["first_calibration_prediction"])
+
+</details>
+
+<a id="lesson-13-2-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 13.2.3 / Steps 6–7 · When should a representation be frozen for a linear probe?</strong></p>
+
+<a id="lesson-13-2-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Freeze the representation before fitting a classifier on scarce labels. Keep validation customers outside both fitting steps.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-13-2-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Keep validation customers outside both fitting steps.
+
+The server loads parameters learned earlier. A new prediction request belongs to none of the fitting or calibration jobs and cannot update their constants.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-13-2-3"></a>
 
@@ -65,6 +199,21 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+<a id="lesson-13-2-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Freeze the representation before fitting a classifier on scarce labels. Keep validation customers outside both fitting steps.
+
+**Check your understanding.** When should a representation be frozen for a linear probe?
+
+**Try it.** What should be allowed to change when testing a frozen representation with a linear probe?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-13-2-3)
+
+**Continue.** [13.3 · Decide which scarce labels to acquire](../03-related-settings/README.md#decide-which-scarce-labels-to-acquire). Choose which unknown labels would teach the model most, then evaluate on an independently labeled sample.
+
 <!-- learning-navigation: start 13.2.3 bottom -->
 
 > [!TIP]

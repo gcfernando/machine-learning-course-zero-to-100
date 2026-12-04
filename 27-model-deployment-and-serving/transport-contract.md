@@ -1,4 +1,10 @@
-﻿# Serve one estimate over HTTP and gRPC
+# Serve one estimate over HTTP and gRPC
+
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** How can the receiving service distinguish an invalid request from a valid low score? Use [the data in lesson 27.3](03-serving-models-via-apis/README.md#lesson-27-3-step-4) and [its worked reasoning](03-serving-models-via-apis/README.md#lesson-27-3-step-5) to make a prediction. After the lab, [trace the application response](03-serving-models-via-apis/README.md#lesson-27-3-step-7) and [try the lesson exercise](03-serving-models-via-apis/README.md#lesson-27-3-practice).
 
 <!-- reader-cue: workshop -->
 
@@ -46,3 +52,10 @@ The lab generates two short-lived credentials for the exercise. One represents a
 **Fresh retry.** Compare an empty order and a two-item order. The fixed three-minute cost still applies to an empty order, so the results are 3 and 6 minutes. Finally, send a valid four-item request after a rejected request. The test verifies a fresh success and leaves both services shut down.
 
 [Serving models via APIs](03-serving-models-via-apis/README.md)
+
+
+## Connection to the shared call project
+
+First compare valid input and output meanings across transports. The shared browser uses JSON over HTTP with a whole contact count or null and a string channel. Errors must also have a defined representation.
+
+From the course folder, run `python projects/pre-call/course_cases.py schema`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

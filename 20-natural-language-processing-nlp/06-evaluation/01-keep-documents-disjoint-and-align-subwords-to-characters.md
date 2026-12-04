@@ -1,5 +1,21 @@
 <!-- node-id: 20.6.1; role: section -->
 # Keep documents disjoint and align subwords to characters
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → [20.6 NLP Evaluation](README.md#score-complete-entity-spans-separately-from-tokens) → 20.6.1 Evaluate Multilingual and Document-Level NLP
+
+**Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Keep documents disjoint and align subwords to characters](#lesson-20-6-1-part-1) · [2. Keep documents disjoint and align subwords to characters](#lesson-20-6-1-part-2) · [3. Which unit should be kept together when assessing a span extractor on new documents?](#lesson-20-6-1-part-3) · [Practice and answers](#lesson-20-6-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 20.6.1 top -->
 
 > [!NOTE]
@@ -15,19 +31,76 @@
 
 <!-- learning-navigation: end 20.6.1 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-20-6-1-part-1"></a>
 
-Can pieces of the same document leak across partitions? Split at the unit of deployment: document, author, source group or time as appropriate. Repeated passages and translations can connect nominally different rows. Record the grouping rule, check cross-split overlap and use contamination audits before trusting a benchmark result.
+<p class="lesson-band"><strong>Section 20.6.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-20-6-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Can pieces of the same document leak across partitions?
+
+To assess entity extraction keep whole documents together, much as paired calls stay with their customer. In the worked program, start with <code>query</code> at <code>5</code>. Follow that value to the result in step 5.
+
+<a id="lesson-20-6-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+Split at the unit of deployment: document, author, source group or time as appropriate. Repeated passages and translations can connect nominally different rows. Record the grouping rule, check cross-split overlap and use contamination audits before trusting a benchmark result.
 
 Subword labels need alignment back to the original text. For “Ada Lane,” tokens Ada, La and ##ne correspond to character ranges [0,3),[4,6),[6,8). A person spanning all three pieces maps to [0,8), preserving the space in the original text. Special/padding tokens need an explicit ignore mask. Do not score a word several times merely because a tokenizer split it.
 
 The fixture checks disjoint source IDs and summarizes exact-span correctness by language and input-length bucket on four independent evaluation documents. Its correctness flags are supplied diagnostic outcomes, not a trained model's achievement. Real translation, summary and labeling tasks need their meaningful metrics and independent human checks. Translation adequacy, summary factuality and entity boundaries do not share one universal score. Report small denominators before comparing slices.
 
+**In the shared project.** Natural language processing works with human language. A document is one text example; a token is a piece of it used by a program. Token identity, order and the original text may all matter.
+
+<a id="lesson-20-6-1-step-3"></a>
+
+## 3. When and where to use it
+
+Keep source documents together during splitting and preserve character offsets when tokenization divides words.
+
+<a id="lesson-20-6-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 20.6.1 / Steps 4–5 · Keep documents disjoint and align subwords to characters</strong></p>
+
+<a id="lesson-20-6-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Opportunity date (UTC) | Earlier contacts (count) | Planned channel | Outcome released (UTC) |
+|---|---|---|---|---|
+| call-0-00-0 | 2025-01-01 | blank | phone | 2025-01-11 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 2025-01-18 |
+| call-1-00-0 | 2025-02-05 | blank | phone | 2025-02-15 |
+
+Two events share one customer. The first call from the next cohort comes later and belongs to a different customer.
+
+**Miniature example.**
+
 ![Input query — 5. Fitting and representation — Keep documents disjoint and align subwords to characters. Checked result — 0 8.](../../assets/figures/20-natural-language-processing-nlp/06-evaluation/figures/20-6-1.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the program’s final output line. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-20-6-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 20.6.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>query</code> | <code>5</code> |
+| Line 8 · <code>short</code> | <code>[[&#x27;eval-en-c&#x27;, &#x27;en&#x27;, 4, 1], [&#x27;eval-sv-e&#x27;, &#x27;sv&#x27;, 3, 1]]</code> |
+| Line 10 · <code>subword_offsets</code> | <code>[[0, 3], [4, 6], [6, 8]]</code> |
+| Terminal · final line | <code>0 8</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -66,6 +139,66 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 The length threshold is a predeclared reporting slice. Per-language and length denominators remain visible; they cannot establish broad multilingual fairness from four cases. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · split</summary>
+
+**Hand check on the call records.** Keep each customer's events together. Compare the latest training label, January 27, with the first calibration call, February 5. All 96 training answers are available before calibration begins.
+
+From the course folder run `python projects/pre-call/course_cases.py split`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (split)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `sizes` = `[96, 96, 96, 96]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    split = run(["split"])["split"]
+    print(list(zip(split["roles"], split["sizes"])))
+    print(split["last_earliest_cohort_label"] < split["first_calibration_prediction"])
+
+</details>
+
+<a id="lesson-20-6-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 20.6.1 / Steps 6–7 · Which unit should be kept together when assessing a span extractor on new documents?</strong></p>
+
+<a id="lesson-20-6-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Keep the entire document together. Track subword offsets in the original text so that predicted and actual entity spans can be compared on the same characters.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-20-6-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Subwords need offsets into the original text.
+
+The server loads parameters learned earlier. A new prediction request belongs to none of the fitting or calibration jobs and cannot update their constants.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-20-6-1"></a>
 
 ## Practical quiz
@@ -84,6 +217,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-20-6-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** To assess entity extraction keep whole documents together, much as paired calls stay with their customer. Subwords need offsets into the original text.
+
+**Check your understanding.** Which unit should be kept together when assessing a span extractor on new documents?
+
+**Try it.** One message is tokenized into ten overlapping chunks. How should those chunks be split across training and evaluation?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-6-1)
+
+**Continue.** [20.7 · Inspect the sampling contract before a speech model](../07-speech-and-audio/README.md#inspect-the-sampling-contract-before-a-speech-model). A phone call record gives no sampling rate or waveform. Verify both before attempting to turn a recording into model inputs.
+
 <!-- learning-navigation: start 20.6.1 bottom -->
 
 > [!TIP]

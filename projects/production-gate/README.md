@@ -1,5 +1,9 @@
 # Recover a local prediction pipeline
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Run and reproduce</strong></p>
+
 <!-- reader-cue: guide -->
 
 > [!NOTE]
@@ -71,3 +75,10 @@ Change only the number after `--item-count`. Compare the first field of each res
 You are ready when your valid request succeeds after the failed request and you can explain why recovery does not involve retraining. If you need help, revisit the paragraph describing the deliberate failures, then try the fresh case in the answer page. Continue to the course path from [the course home](../../README.md).
 
 This completes the small D.1 technical gate. HTTP transport, delayed labels, a real rollback drill and both complete capstones require further work. The 1,000-request timing records an in-process loop on this machine and provides no claim about API latency or production capacity.
+
+
+## Connection to the shared call project
+
+Use later customers for final evidence, compare the simple baseline and test user-visible errors before making a release recommendation. This project remains a local learning demo.
+
+From the course folder, run `python projects/pre-call/course_cases.py compare`. [Experiment code](../pre-call/course_cases.py) · [Setup, data and client walkthrough](../pre-call/lesson.md)

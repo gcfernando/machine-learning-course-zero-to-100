@@ -1,5 +1,9 @@
 # ✅ Verify an extracted course
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
 <!-- reader-cue: guide -->
 
 > [!NOTE]
@@ -60,3 +64,10 @@ The verifier makes a temporary copy before running projects that write evidence.
 > To investigate one chapter quickly, run `python tools/check_lessons.py --chapter 7` with the core interpreter. For a structural check alone, run `python tools/check_structure.py`. The separate command `python tools/check.py --release` also tests the recorded editorial acceptance decision.
 
 [Chapter directory](chapters.md) · [Release decision and limitations](continuation-review.md)
+
+
+## Connection to the shared call project
+
+Run the shared experiments and the FastAPI checks separately. A verified artifact, a successful HTTP response and a successful browser interaction support different claims.
+
+From the course folder, run `python projects/pre-call/course_cases.py reload`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

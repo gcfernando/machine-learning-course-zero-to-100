@@ -1,5 +1,9 @@
 # 🧭 Subject inventory and worked-lesson cross-reference
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
 <!-- reader-cue: navigation -->
 
 > [!NOTE]

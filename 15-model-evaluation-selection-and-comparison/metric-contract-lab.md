@@ -1,5 +1,11 @@
 # 📏 Metric contracts you can calculate and challenge
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** What is the denominator of the metric, and which mistakes does it count? Use [the data in lesson 15](README.md#lesson-15-step-4) and [its worked reasoning](README.md#lesson-15-step-5) to make a prediction. After the lab, [trace the application response](README.md#lesson-15-step-7) and [try the lesson exercise](README.md#lesson-15-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -127,3 +133,10 @@ Award four points per exercise, one each for correct denominators/data roles, ar
 The checker compares all 256 length-four binary truth/prediction pairs with the pinned library on defined cases, tests tied rankings and probabilities, and checks changed regression cases. Invalid lengths, labels and probabilities must fail, followed by a successful valid call. [Independent implementation checker](../tools/check_metric_contracts.py)
 
 [Chapter](README.md) · [Subject depth review](../docs/advanced-depth-review.md) · [Course directory](../docs/chapters.md)
+
+
+## Connection to the shared call project
+
+Use the actual contact flag to compute precision on the 96 final calls. Then inspect probability error for the same opportunities. A cost in fictional points and mean squared probability error answer different questions.
+
+From the course folder, run `python projects/pre-call/course_cases.py policy`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

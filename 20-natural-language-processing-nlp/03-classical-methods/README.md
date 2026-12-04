@@ -1,5 +1,21 @@
 <!-- node-id: 20.3; role: topic -->
 # Build a classical text baseline before adding scale
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.3 Classical NLP Methods
+
+**Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Build a classical text baseline before adding scale](#lesson-20-3-part-1) · [2. Build a classical text baseline before adding scale](#lesson-20-3-part-2) · [3. What would you need before comparing a text classifier with the two-feature model?](#lesson-20-3-part-3) · [Practice and answers](#lesson-20-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 20.3 top -->
 
 > [!NOTE]
@@ -15,19 +31,75 @@
 
 <!-- learning-navigation: end 20.3 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-20-3-part-1"></a>
 
-Can a small bag-of-words baseline answer the question? Naive Bayes combines class/token likelihood assumptions. Logistic regression and a linear SVM fit different discriminative objectives on TF-IDF features. A simple baseline is fast to inspect and can reveal mislabeled data, leakage from duplicate documents or tokenization errors.
+<p class="lesson-band"><strong>Topic 20.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-20-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Can a small bag-of-words baseline answer the question?
+
+A text model needs documents attached to opportunities and available before prediction. In the worked program, start with <code>query</code> at <code>&#x27;late parcel&#x27;</code>. Follow that value to the result in step 5.
+
+<a id="lesson-20-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+Naive Bayes combines class/token likelihood assumptions. Logistic regression and a linear SVM fit different discriminative objectives on TF-IDF features. A simple baseline is fast to inspect and can reveal mislabeled data, leakage from duplicate documents or tokenization errors.
 
 This fixture fits all three on four synthetic earlier documents. The labels say whether the message describes delay. The new query supplies no fitting outcome. Results are a smoke check, not an estimate of language understanding or future accuracy. Keep documents and source groups disjoint in real evaluation, and include challenging negation and distribution shifts.
 
 For sequence labeling, Hidden Markov Models represent latent state transitions and emissions, while Conditional Random Fields model label-sequence relationships conditional on input. Topic LDA is a generative document-topic model; NMF factorizes nonnegative term weights and BERTopic combines representations/clustering with topic descriptions. These are different from discriminant LDA. N-gram language models estimate token sequences; smoothing reserves probability for unseen events. Perplexity is the exponential of average negative log token probability under a stated tokenizer and denominator. Smoothing and tokenization affect it.
 
+**In the shared project.** Natural language processing works with human language. A document is one text example; a token is a piece of it used by a program. Token identity, order and the original text may all matter.
+
+<a id="lesson-20-3-step-3"></a>
+
+## 3. When and where to use it
+
+Start with a simple text baseline to learn which changes a more complex model must justify.
+
+<a id="lesson-20-3-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 20.3 / Steps 4–5 · Build a classical text baseline before adding scale</strong></p>
+
+<a id="lesson-20-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+| call-3-00-0 | blank | phone | 0 |
+
+The outcome can vary at the same inputs. A simple benchmark makes measurable what a more elaborate rule contributes.
+
+**Miniature example.**
+
 ![Input query — "late parcel". Fitting and representation — Build a classical text baseline before adding scale. Checked result — LinearSVC 1.](../../assets/figures/20-natural-language-processing-nlp/03-classical-methods/figures/20-3.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the program’s final output line. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-20-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 20.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 6 · <code>query</code> | <code>&#x27;late parcel&#x27;</code> |
+| Line 7 · <code>training</code> | <code>[&#x27;late parcel delay&#x27;, &#x27;delivery very late&#x27;, &#x27;on time parcel&#x27;, &#x27;arrived early today&#x27;]</code> |
+| Terminal · final line | <code>LinearSVC 1</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -65,6 +137,65 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 Inspect the negation query before claiming understanding. Four synthetic texts cannot validate general NLP performance; vocabulary and model are fitted only on the training documents. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · compare</summary>
+
+**Hand check on the call records.** Estimate the constant from training alone: 28/96 ≈ 0.291667. For each later call square the difference between the estimate and its zero-or-one outcome, then average the 96 errors. The model scores 0.215159 and the constant 0.210938.
+
+From the course folder run `python projects/pre-call/course_cases.py compare`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (compare)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `model_brier` = `0.215159`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    scores = run(["compare"])["compare"]
+    print(round(scores["model_brier"] - scores["baseline_brier"], 6))
+
+</details>
+
+<a id="lesson-20-3-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 20.3 / Steps 6–7 · What would you need before comparing a text classifier with the two-feature model?</strong></p>
+
+<a id="lesson-20-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A text model needs documents attached to opportunities and available before prediction. First measure the two-feature tabular baseline.
+
+On the final 96 opportunities the fitted probabilities scored 0.215159 versus 0.210938 for the constant baseline. Both policies marked all 96 calls for contact. A measured difference in probability error can coexist with identical actions.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-20-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+First measure the two-feature tabular baseline.
+
+The published form always uses the approved artifact. The baseline is an offline comparison and is documented beside the evaluated model.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-20-3"></a>
 
 ## Practical quiz
@@ -86,6 +217,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 
 > [!TIP]
 > [Enumerate an HMM and a globally normalized CRF](../../docs/advanced-depth-workshop.md#hmm) before treating sequence-model names as implemented methods.
+
+<a id="lesson-20-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A text model needs documents attached to opportunities and available before prediction. First measure the two-feature tabular baseline.
+
+**Check your understanding.** What would you need before comparing a text classifier with the two-feature model?
+
+**Try it.** How would you test whether a bag-of-words baseline misses negation before adopting a larger model?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-3)
+
+**Continue.** [20.4 · Trace attention with and without a future mask](../04-neural-and-transformer-nlp/README.md#trace-attention-with-and-without-a-future-mask). A language representation of the current event cannot include a transcript created after the call. A future mask cannot fix late source data.
+
 <!-- learning-navigation: start 20.3 bottom -->
 
 > [!TIP]

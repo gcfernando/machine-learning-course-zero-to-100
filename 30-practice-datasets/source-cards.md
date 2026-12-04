@@ -1,5 +1,9 @@
 # 📚 Choose a dataset and verify its contract
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / References and provenance</strong></p>
+
 <!-- reader-cue: sources -->
 
 > [!NOTE]
@@ -43,3 +47,10 @@ The checked member `bank.zip/bank-full.csv` contains **45,211 rows**, including 
 **Exercise.** Could this CSV alone prove that all test customers are unseen? Would call duration be usable at a pre-call cutoff?
 
 **Worked solution.** Inspect the recorded column list. There is no stable customer ID, so row separation cannot establish customer disjointness. Duration describes the call after it has taken place. Exclude it and check the availability of the other campaign fields at the chosen decision time. The course's synthetic capstone supplies explicit identities and timestamps to test the stronger split contract.
+
+
+## Connection to the shared call project
+
+The shared project has a local deterministic generator. Its documented raw rows, synthetic label rule, deliberately malformed records and seven-day target make its provenance inspectable without downloading another dataset.
+
+From the course folder, run `python projects/pre-call/course_cases.py metadata`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

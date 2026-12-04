@@ -1,5 +1,23 @@
 <!-- node-id: 33.5; role: topic -->
 # Check the logic behind a claim
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → 33.5 Reasoning and Proof
+
+**Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → 33.5 · Reasoning and Proof. [Full numbered map](../../docs/seven-step-coverage.md)
+
+1. **33.5.1** [State assumptions in a proof](01-state-assumptions-in-a-proof.md#state-assumptions-in-a-proof)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Check the logic behind a claim](#lesson-33-5-part-1) · [2. Work through the example](#lesson-33-5-part-2) · [3. Follow the prediction to the client](#lesson-33-5-part-3) · [Practice and answers](#lesson-33-5-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 33.5 top -->
 
 > [!NOTE]
@@ -14,6 +32,60 @@
 > 🧪 [Jump to practical quiz](#%71uiz-33-5)
 
 <!-- learning-navigation: end 33.5 top -->
+
+</details>
+
+<a id="lesson-33-5-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 33.5 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-33-5-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Someone sees a prediction and says customers with the same inputs always have the same outcome. You can test that strong claim using just two email calls. You’ll learn why one counterexample can settle a universal claim.
+
+<a id="lesson-33-5-step-2"></a>
+
+## 2. What it is and why it matters
+
+A universal claim says something holds in every case. A counterexample is one allowed case that contradicts it. Distinguish a claim about a fixed model’s returned number from a claim about what a customer eventually does.
+
+<a id="lesson-33-5-step-3"></a>
+
+## 3. When and where to use it
+
+Look for counterexamples when a claim says always or never. Use representative held-out data when the claim is about typical performance. One exception can disprove a universal claim, but it does not estimate how frequent exceptions are.
+
+<a id="lesson-33-5-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 33.5 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-33-5-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The two email calls have identical permitted input values: one prior contact and email. Their observed outcomes are 0 and 1. No single deterministic function of those two inputs can give the correct binary answer for both. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-33-5-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Write the three-field request for each event and compare the dictionaries. They match. Now compare their recorded targets: 0 differs from 1. This one pair contradicts the claim that identical inputs guarantee identical observed outcomes.
+
+Run `python projects/pre-call/math_bridge.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/math_bridge.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    pair = rows[2:4]
+    print("33.5 counterexample:", inputs(pair[0]) == inputs(pair[1]), labels[2:])
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -43,7 +115,42 @@ Expected output
 converse counterexample True False
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** One counterexample is enough to disprove a converse. Read the two Boolean results in order and name the implication that the counterexample actually tests.
+
+**Follow the worked program for 33.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>counterexamples</code> | <code>[1, 3, 5]</code> |
+| Terminal · final line | <code>converse counterexample True False</code> |
+
+<a id="lesson-33-5-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 33.5 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-33-5-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The model can still produce a consistent probability for both calls. The fitted scorer returns about 0.33007 for each. To assess the quality of such probabilities use the held-out Brier score, which reflects more than this one example. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-33-5-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Send the requests one after the other. The browser displays 33.0% both times because the saved scorer sees the same inputs. That repeated display is compatible with the observed historical difference. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-33-5-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A universal claim says something holds in every case.
+
+**Check your understanding.** Which universal claim do these two calls disprove?
+
+**Try it.** Give a separate claim about the saved scorer that the pair supports, and state why this pair alone does not prove it for every request.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-33-5)
 
 <a id="quiz-33-5"></a>
 
@@ -67,6 +174,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 ## Sections
 
 - [33.5.1 State assumptions in a proof](01-state-assumptions-in-a-proof.md)
+
+Continue to [33.5.1 · State assumptions in a proof](01-state-assumptions-in-a-proof.md#state-assumptions-in-a-proof).
+
 <!-- learning-navigation: start 33.5 bottom -->
 
 > [!TIP]

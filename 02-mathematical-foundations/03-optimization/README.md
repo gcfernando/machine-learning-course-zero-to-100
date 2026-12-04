@@ -1,5 +1,26 @@
 <!-- node-id: 2.3; role: topic -->
 # Optimization: choose a setting by a declared objective
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → 2.3 Optimization Foundations
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → 2.3 · Optimization Foundations. [Full numbered map](../../docs/seven-step-coverage.md)
+
+1. **2.3.1** [Minima, convexity and existence](01-minima-convexity-and-existence.md#minima-convexity-and-existence)
+2. **2.3.2** [Gradient steps and learning rates](02-gradient-steps-and-learning-rates.md#gradient-steps-and-learning-rates)
+3. **2.3.3** [Constraints and multipliers](03-constraints-and-multipliers.md#constraints-and-multipliers)
+4. **2.3.4** [Coordinate and proximal updates; when to stop](04-coordinate-and-proximal-updates-when-to-stop.md#coordinate-and-proximal-updates-when-to-stop)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Optimization: choose a setting by a declared objective](#lesson-2-3-part-1) · [2. Work through the example](#lesson-2-3-part-2) · [3. Follow the prediction to the client](#lesson-2-3-part-3) · [Practice and answers](#lesson-2-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.3 top -->
 
 > [!NOTE]
@@ -14,6 +35,64 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-3)
 
 <!-- learning-navigation: end 2.3 top -->
+
+</details>
+
+<a id="lesson-2-3-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 2.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Suppose you can tell every caller just one number. Which number would you choose, and how would you decide it was better? You’ll choose a setting using an explicit objective.
+
+<a id="lesson-2-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+Optimization means finding a setting that best satisfies a stated criterion. Here the setting is constant probability q in [0,1] and the criterion is minimum average squared error on four training calls. An action policy would use its own criterion and costs.
+
+<a id="lesson-2-3-step-3"></a>
+
+## 3. When and where to use it
+
+Optimize only after defining the target, allowed settings and data. A small grid is easy to inspect but can miss a good setting between grid points. An analytic solution is possible for this small squared-loss example.
+
+<a id="lesson-2-3-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 2.3 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The two positive and two negative outcomes pull the guess in opposite directions. A rule chosen just to match the first event would give q=1 and ignore the other three. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+![Mean squared error is 0.3125 at a guess of 0.25, falls to 0.265625 at 0.375 and reaches 0.25 at 0.5.](../../assets/figures/pre-call/four-call-loss.png)
+
+The curve evaluates constant guesses on these four observed outcomes. The square marks the starting guess, the triangle shows one downhill update, and the circle marks the minimum. [Rebuild the figure](../../projects/pre-call/lesson_figures.py)
+
+<a id="lesson-2-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Try q = 0.25, 0.5 and 0.75. Their mean squared errors are 0.3125, 0.25 and 0.3125. Among these candidates 0.5 wins. Expanding the formula gives L(q) = (q−0.5)² + 0.25, showing why that value is also best between the grid points.
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    choices = [0.25, 0.50, 0.75]
+    print("2.3 candidate and loss:", [(v, squared_loss(v, y)) for v in choices])
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -48,6 +127,43 @@ An `import` loads the named tools. `np.array` stores an ordered numerical array.
 
 Inspect the intermediate values before interpreting a disagreement. A missing NumPy or SciPy import means the command's Python environment needs the installation above. If the file cannot be found, return to the course root before rerunning. Numerical checks use float64. Small last-digit differences can arise between library builds.
 
+**Follow the worked program for 2.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>candidates</code> | <code>[1, 2, 3, 4]</code> |
+| Line 2 · <code>losses</code> | <code>[[1, 4], [2, 1], [3, 0], [4, 1]]</code> |
+| Line 4 · <code>feasible</code> | <code>[[1, 4], [2, 1]]</code> |
+| Terminal · final line | <code>(2.0, 1.0)</code> |
+
+<a id="lesson-2-3-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 2.3 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The actual project fits its classifier on training calls, calibrates later, then chooses a threshold using declared utility on the policy cohort. Fitting q and choosing an action threshold solve different problems. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+A browser user chooses count and channel. Neither the probability nor the threshold is re-optimized for that user. The server applies the fixed rule and returns both estimate and action. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Optimization means finding a setting that best satisfies a stated criterion.
+
+**Check your understanding.** Which object is varied in this exercise, the customer’s outcome or the constant guess?
+
+**Try it.** Compare q=0.25 and q=0.75. Explain the tie using the data.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-3)
+
 <a id="quiz-2-3"></a>
 
 ## Practical quiz
@@ -73,6 +189,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 - [2.3.2 Gradient steps and learning rates](02-gradient-steps-and-learning-rates.md)
 - [2.3.3 Constraints and multipliers](03-constraints-and-multipliers.md)
 - [2.3.4 Coordinate and proximal updates; when to stop](04-coordinate-and-proximal-updates-when-to-stop.md)
+
+Continue to [2.3.1 · Minima, convexity and existence](01-minima-convexity-and-existence.md#minima-convexity-and-existence).
+
 <!-- learning-navigation: start 2.3 bottom -->
 
 > [!TIP]

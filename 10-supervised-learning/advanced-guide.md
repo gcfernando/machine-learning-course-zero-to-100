@@ -1,5 +1,11 @@
 # Compare related methods with the declared split
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** What outcome do you want to predict, and in what units will you measure the error? Use [the data in lesson 10](README.md#lesson-10-step-4) and [its worked reasoning](README.md#lesson-10-step-5) to make a prediction. After the lab, [trace the application response](README.md#lesson-10-step-7) and [try the lesson exercise](README.md#lesson-10-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -52,3 +58,10 @@ The intercept and slope become [2,3]. The training mean is 12.5. Development res
 For a fresh retry, use one times input plus four. The coefficients are [4,1], the training mean is 7.5 and development baseline MAE is 2. Verify those values before examining a new candidate.
 
 [Chapter](README.md)
+
+
+## Connection to the shared call project
+
+The regression miniatures explain how method choices affect numerical responses. For the main binary call task, compare classifiers on identical held-out customers and report a probability error.
+
+From the course folder, run `python projects/pre-call/course_cases.py candidates`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

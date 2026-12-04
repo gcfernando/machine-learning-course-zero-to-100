@@ -1,5 +1,9 @@
 ﻿# Serve the frozen pre-call model locally
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Run and reproduce</strong></p>
+
 <!-- reader-cue: guide -->
 
 > [!NOTE]
@@ -75,3 +79,10 @@ python projects/pre-call/monitor.py
 [Worked interpretation and transfer exercise](../../39-mastery-assessments-and-capstones/scorecard.md)
 
 [🧪 Recover and replay the fitted HTTP prediction ledger](ledger.md)
+
+
+## Connection to the shared call project
+
+The FastAPI teaching form calls the same frozen scorer as the loopback HTTP example. Use a valid request, an unseen channel and a negative-count probe to compare their responses.
+
+From the course folder, run `python projects/pre-call/course_cases.py schema`. [Experiment code](course_cases.py) · [Setup, data and client walkthrough](lesson.md)

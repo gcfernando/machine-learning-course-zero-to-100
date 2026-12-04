@@ -1,5 +1,21 @@
 <!-- node-id: 20.8; role: topic -->
 # Choose a library by its task and artifact contract
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [20 Natural Language Processing (NLP)](../README.md#natural-language-processing) → 20.8 NLP Libraries
+
+**Before you begin.** [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference) · [18.5 · Carry a state through ordered inputs](../../18-deep-learning/05-sequence-models/README.md#carry-a-state-through-ordered-inputs)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Choose a library by its task and artifact contract](#lesson-20-8-part-1) · [2. Choose a library by its task and artifact contract](#lesson-20-8-part-2) · [3. What language-processing artifacts would need to accompany a saved text model?](#lesson-20-8-part-3) · [Practice and answers](#lesson-20-8-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 20.8 top -->
 
 > [!NOTE]
@@ -15,19 +31,73 @@
 
 <!-- learning-navigation: end 20.8 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-20-8-part-1"></a>
 
-What should a library provide for this project? NLTK supplies classical text resources and algorithms, spaCy emphasizes linguistic pipelines and annotations, Gensim supports distributional/topic representations, and Hugging Face transformers/datasets/tokenizers coordinate model, data and tokenization workflows. Sentence-Transformers focuses on sentence/document representation and related training objectives. These projects overlap and evolve; choose using the required task and current official documentation.
+<p class="lesson-band"><strong>Topic 20.8 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-20-8-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What should a library provide for this project?
+
+A saved tokenizer and vocabulary are part of a text model's serving contract, just as the channel order is part of this tabular artifact. In the worked program, start with <code>query</code> at <code>&#x27;scikit-learn&#x27;</code>. Follow that value to the result in step 5.
+
+<a id="lesson-20-8-step-2"></a>
+
+## 2. What it is and why it matters
+
+NLTK supplies classical text resources and algorithms, spaCy emphasizes linguistic pipelines and annotations, Gensim supports distributional/topic representations, and Hugging Face transformers/datasets/tokenizers coordinate model, data and tokenization workflows. Sentence-Transformers focuses on sentence/document representation and related training objectives. These projects overlap and evolve; choose using the required task and current official documentation.
 
 A reproducible NLP run records interpreter, package versions, tokenizer/checkpoint identifier and revision, dataset version/rights, split groups, preprocessing, label schema, seed and output/evaluation contract. Some language resources or pretrained weights require separate downloads. Do not assume that installing a library installs or licenses every model. The default local examples in this chapter use standard Python, NumPy and sklearn.
 
 This inspection example reports whether a named package distribution is available without importing a model or accessing a paid service. A missing optional package is an explicit result. It does not silently substitute a different tokenizer or checkpoint. Use the same interpreter for pip installation and the script, and verify any artifact source before loading it.
 
+**In the shared project.** Natural language processing works with human language. A document is one text example; a token is a piece of it used by a program. Token identity, order and the original text may all matter.
+
+<a id="lesson-20-8-step-3"></a>
+
+## 3. When and where to use it
+
+Choose a library whose tokenizer, model format and outputs can be reproduced at serving time.
+
+<a id="lesson-20-8-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 20.8 / Steps 4–5 · Choose a library by its task and artifact contract</strong></p>
+
+<a id="lesson-20-8-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-01-0 | 1 | email | 0 |
+
+The raw file names its features. A stored numeric array instead relies on position, so swapping two columns can silently change a result.
+
+**Miniature example.**
+
 ![Input query — "scikit-learn". Fitting and representation — Choose a library by its task and artifact contract. Checked result — available True.](../../assets/figures/20-natural-language-processing-nlp/08-libraries/figures/20-8.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the program’s final output line. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-20-8-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 20.8.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>&#x27;scikit-learn&#x27;</code> |
+| Terminal · final line | <code>available True</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -61,6 +131,65 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 Availability is environment evidence. It does not establish a model download, task quality, licensing permission or compatibility with every other package. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · reload</summary>
+
+**Hand check on the call records.** Verify the artifact digest, then load the median, scale, coefficients, calibration, cutoff and category order together. Score 1/email before and after reload. The experiment checks equality of the complete result.
+
+From the course folder run `python projects/pre-call/course_cases.py reload`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (reload)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `same_result` = `true`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    replay = run(["reload"])["reload"]
+    print(replay["digest_matches"], replay["numeric_input_order"], replay["same_result"])
+
+</details>
+
+<a id="lesson-20-8-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 20.8 / Steps 6–7 · What language-processing artifacts would need to accompany a saved text model?</strong></p>
+
+<a id="lesson-20-8-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A saved tokenizer and vocabulary are part of a text model's serving contract, just as the channel order is part of this tabular artifact.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-20-8-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+A saved tokenizer and vocabulary are part of a text model's serving contract, just as the channel order is part of this tabular artifact.
+
+The service verifies the saved model at startup. The version in a successful response identifies the approved artifact used for this request.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": null,
+      "channel": "phone"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.29489906679966865,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **29.5%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-20-8"></a>
 
 ## Practical quiz
@@ -79,6 +208,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-20-8-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** A saved tokenizer and vocabulary are part of a text model's serving contract, just as the channel order is part of this tabular artifact.
+
+**Check your understanding.** What language-processing artifacts would need to accompany a saved text model?
+
+**Try it.** Two libraries assign different token IDs to the same text. Which files need to accompany the trained text model?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-20-8)
+
+**Continue.** [21 · Computer vision from pixels to deployment contracts](../../21-computer-vision-cv/README.md#computer-vision-from-pixels-to-deployment-contracts). A caller can tell you the channel without giving you a picture. Identify the measured input before choosing a vision method.
+
 <!-- learning-navigation: start 20.8 bottom -->
 
 > [!TIP]

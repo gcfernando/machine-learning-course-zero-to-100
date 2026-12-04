@@ -1,5 +1,9 @@
 # Cleaning research record
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / References and provenance</strong></p>
+
 <!-- reader-cue: sources -->
 
 > [!NOTE]

@@ -1,0 +1,322 @@
+{
+  "intake": {
+    "records": 388,
+    "disposition": {
+      "accepted": 384,
+      "duplicate": 2,
+      "quarantine": 2
+    },
+    "quarantined": [
+      "malformed-1",
+      "malformed-2"
+    ],
+    "events": 384
+  },
+  "frequency": {
+    "outcomes": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "positives": 2,
+    "opportunities": 4,
+    "share": 0.5
+  },
+  "conditional": {
+    "email_positive": 15,
+    "emails": 48,
+    "positives": 28,
+    "positive_given_email": 0.3125,
+    "email_given_positive": 0.5357
+  },
+  "identity": {
+    "events": [
+      "call-0-01-0",
+      "call-0-01-1"
+    ],
+    "customers": 1,
+    "same_model_fields": true,
+    "observed_outcomes": [
+      0,
+      1
+    ]
+  },
+  "timing": {
+    "call": "call-0-00-0",
+    "prediction_day": "2025-01-01",
+    "target_window_days": 7,
+    "outcome_available_after_days": 10,
+    "permitted_fields": [
+      "schema",
+      "prior_contacts",
+      "channel"
+    ],
+    "excluded_after_call": "call_duration_seconds"
+  },
+  "missing": {
+    "training_rows": 96,
+    "known_counts": 88,
+    "unknown_counts": 8,
+    "observed_median": 3.0,
+    "stored_replacement": 3.0,
+    "blank_equals_three": true,
+    "blank_equals_zero": false
+  },
+  "scale": {
+    "train_min": 0,
+    "train_max": 5,
+    "probe": 6,
+    "minmax_probe": 1.2,
+    "saved_mean": 2.625,
+    "saved_scale": 1.653595,
+    "standardized_one": -0.982708
+  },
+  "category": {
+    "fitted_order": [
+      "email",
+      "phone"
+    ],
+    "vectors": {
+      "email": [
+        1,
+        0
+      ],
+      "phone": [
+        0,
+        1
+      ],
+      "post": [
+        0,
+        0
+      ]
+    },
+    "unknown_warning": true
+  },
+  "split": {
+    "roles": [
+      "fit",
+      "calibrate",
+      "choose policy",
+      "test"
+    ],
+    "sizes": [
+      96,
+      96,
+      96,
+      96
+    ],
+    "customers_in_first_two_groups": 0,
+    "last_earliest_cohort_label": "2025-01-27",
+    "first_calibration_prediction": "2025-02-05"
+  },
+  "probability": {
+    "p": 0.330067,
+    "percent": 33.0,
+    "cutoff": 0.1,
+    "action": true,
+    "error_if_yes": 0.448811,
+    "error_if_no": 0.108944
+  },
+  "policy": {
+    "final_calls": 96,
+    "marked_for_contact": 96,
+    "chosen_cutoff": 0.1,
+    "model": {
+      "calls": 96,
+      "positives": 29,
+      "confusion": {
+        "tn": 0,
+        "fp": 67,
+        "fn": 0,
+        "tp": 29
+      },
+      "roc_auc": 0.40735975295934124,
+      "average_precision": 0.26941707717569785,
+      "brier": 0.21515881873644224,
+      "utility_total": 11.0,
+      "utility_per_call": 0.11458333333333333
+    },
+    "baseline": {
+      "calls": 96,
+      "positives": 29,
+      "confusion": {
+        "tn": 0,
+        "fp": 67,
+        "fn": 0,
+        "tp": 29
+      },
+      "roc_auc": 0.5,
+      "average_precision": 0.3020833333333333,
+      "brier": 0.2109375,
+      "utility_total": 11.0,
+      "utility_per_call": 0.11458333333333333
+    }
+  },
+  "compare": {
+    "test_calls": 96,
+    "test_yes": 29,
+    "train_fraction": 0.291667,
+    "model_brier": 0.215159,
+    "baseline_brier": 0.210938
+  },
+  "groups": {
+    "email": {
+      "calls": 48,
+      "positives": 15,
+      "fraction": 0.3125
+    },
+    "phone": {
+      "calls": 48,
+      "positives": 13,
+      "fraction": 0.2708
+    }
+  },
+  "uncertainty": {
+    "customers": 48,
+    "calls": 96,
+    "resamples": 1000,
+    "mean": 0.2917,
+    "percentile_interval": [
+      0.2289,
+      0.3646
+    ]
+  },
+  "metadata": {
+    "record": "call-0-01-0",
+    "observed_columns": [
+      "call_id",
+      "customer_id",
+      "prediction_time_utc",
+      "prior_contacts",
+      "channel",
+      "subscribed_within_7d",
+      "label_available_at_utc",
+      "call_duration_seconds"
+    ],
+    "request": {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    },
+    "typed_feature_count": 2,
+    "evidence_of_media_or_transcript": false
+  },
+  "schema": {
+    "valid": {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    },
+    "rejected": 2,
+    "reasons": [
+      "prior_contacts must be an integer from zero to one million, or null",
+      "Expected pre-call-v1 schema, prior_contacts and channel"
+    ],
+    "version": "pre-call-model-1"
+  },
+  "reload": {
+    "version": "pre-call-model-1",
+    "digest_matches": true,
+    "same_result": true,
+    "numeric_input_order": [
+      "scaled count",
+      "email",
+      "phone"
+    ]
+  },
+  "loss": {
+    "initial": 0.25,
+    "slope": -0.5,
+    "next_guess": 0.375,
+    "before": 0.3125,
+    "after": 0.265625
+  },
+  "representation": {
+    "indicators": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "shape": [
+      4,
+      2
+    ],
+    "distinct_rows": 2,
+    "singular_values": [
+      1.41421,
+      1.41421
+    ]
+  },
+  "labels": {
+    "training_calls": 96,
+    "visible_labels": 48,
+    "withheld_labels": 48,
+    "visible_positives": 14,
+    "all_features_available": 96
+  },
+  "timeline": {
+    "first_day": "2025-01-01",
+    "first_day_calls": 5,
+    "forecast_origin": "2025-01-08",
+    "known_outcomes_at_origin": 0,
+    "first_known_outcome": "2025-01-11"
+  },
+  "retrieval": {
+    "exact_key": "call-0-01-0",
+    "actual_channel": "email",
+    "events_for_customer": [
+      "call-0-01-0",
+      "call-0-01-1"
+    ],
+    "matches_from_unknown_key": 0
+  },
+  "support": {
+    "training_items": 96,
+    "observed_pairs": 8,
+    "count1_email": 14,
+    "count1_phone": 0,
+    "observed_actions_field": "absent",
+    "selection_probability_field": "absent"
+  },
+  "batch": {
+    "records": 4,
+    "batches": 2,
+    "same_ordered_outputs": true,
+    "probabilities": [
+      0.294899,
+      0.294899,
+      0.330067,
+      0.330067
+    ]
+  },
+  "candidates": {
+    "customers": 48,
+    "folds": 3,
+    "held_out_predictions_each": 96,
+    "brier": {
+      "logistic": 0.210364,
+      "tree": 0.215851,
+      "gaussian_nb": 0.218857,
+      "neighbors": 0.220663,
+      "forest": 0.207995,
+      "bagging": 0.209746,
+      "boosting": 0.21457,
+      "soft_vote": 0.211773,
+      "neural": 0.228492
+    }
+  }
+}

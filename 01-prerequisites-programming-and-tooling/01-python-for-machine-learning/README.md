@@ -1,5 +1,27 @@
 <!-- node-id: 1.1; role: topic -->
 # Python for machine learning
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → 1.1 Python for Machine Learning
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.1 · Python for Machine Learning.
+
+1. **1.1.1** [Language Fundamentals](01-language-fundamentals.md)
+2. **1.1.2** [Writing Efficient Numerical Code](02-efficient-numerical-code.md)
+3. **1.1.3** [Trace, Debug and Test a Python Program](03-trace-debug-test.md)
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Python for machine learning](#lesson-1-1-part-1) · [2. Work through the example](#lesson-1-1-part-2) · [3. Follow the prediction to the client](#lesson-1-1-part-3) · [Practice and answers](#lesson-1-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.1 top -->
 
 > [!NOTE]
@@ -14,6 +36,64 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-1)
 
 <!-- learning-navigation: end 1.1 top -->
+
+</details>
+
+<a id="lesson-1-1-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 1.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Imagine ticking a counter as you read down the call sheet. A Python loop lets the computer make exactly one tick decision for each call. You’ll be able to predict the intermediate totals.
+
+<a id="lesson-1-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+A loop repeats a block of instructions. An accumulator is a variable that keeps a running value. Start it at zero before visiting any calls, then add each observed 0 or 1.
+
+<a id="lesson-1-1-step-3"></a>
+
+## 3. When and where to use it
+
+Use a loop when you want to inspect each step. Use a single sum when the only question is the final total. A count of rows answers how many opportunities were recorded, a different question from how many led to subscription.
+
+<a id="lesson-1-1-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 1.1 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The first and fourth rows contain 1. The middle two contain 0. A running count of opportunities would end at four even though just two were positive. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Manually start at 0. After the first row the total is 1. Adding 0 twice leaves it at 1. Adding the last 1 takes it to 2. In programming.py follow the indented lines under `for outcome in targets`. Resetting the accumulator inside the loop would erase the earlier evidence.
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.1**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    total = 0
+    trace = []
+    for outcome in targets:
+        total += outcome
+        trace.append(total)
+    print("1.1 running positives:", trace)
+
+### Miniature worked example and further practice
 
 How many parcels are in three orders? You need to run a saved script from Chapter 32 and add whole counts from the Chapter 33 bridge. Python repeats a written calculation so that you can check each stage of a data job.
 
@@ -47,6 +127,42 @@ Square brackets store an ordered list. A comma separates its entries. The first 
 
 Try changing only 6 to 8. Predict totals 2, 6 and 14, then run. If Python reports an indentation error, align both repeated actions four spaces after `for`. Keep the final print aligned with `for`.
 
+**Follow the worked program for 1.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>counts</code> | <code>[2, 4, 6]</code> |
+| Line 2 · <code>total</code> | <code>0</code> |
+| Terminal · final line | <code>parcels 12</code> |
+
+<a id="lesson-1-1-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 1.1 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A baseline probability uses the number of positives divided by the number of training calls. Counting once per accepted training row gives 28 divided by 96. Counting a replay twice changes the weight of an outcome. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The deployed app scores one call at a time. Clicking Estimate twice must not increment the training counter. Identical 1/email submissions use the frozen model and both return about 0.33007. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Manually start at 0.
+
+**Check your understanding.** Where should the accumulator be initialized?
+
+**Try it.** Write the list of running totals if you process the four rows in reverse order. Then omit the last row of the original sequence and compare.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-1)
+
 <a id="quiz-1-1"></a>
 
 ## Practical quiz
@@ -70,6 +186,9 @@ Carry the previous total into the next addition.
 [Efficient numerical code](02-efficient-numerical-code.md)
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [give each value a type and each field a name](01-language-fundamentals.md#language-fundamentals).
+
 <!-- learning-navigation: start 1.1 bottom -->
 
 > [!TIP]

@@ -1,5 +1,11 @@
 # Forecast from the information available today
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** Which observations and covariates could the forecaster actually know at the forecast origin? Use [the data in lesson 19.2](02-statistical-forecasting-methods/README.md#lesson-19-2-step-4) and [its worked reasoning](02-statistical-forecasting-methods/README.md#lesson-19-2-step-5) to make a prediction. After the lab, [trace the application response](02-statistical-forecasting-methods/README.md#lesson-19-2-step-7) and [try the lesson exercise](02-statistical-forecasting-methods/README.md#lesson-19-2-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -70,3 +76,10 @@ A VAR(1) predicts a vector from the preceding vector. Each series can depend on 
 
 > [!TIP]
 > You are ready to continue when you can identify the information at each origin, reproduce the four fresh cases, and distinguish a prior forecast from an estimate updated with the outcome. [Statistical forecasting methods](02-statistical-forecasting-methods/README.md) · [Time-series chapter](README.md)
+
+
+## Connection to the shared call project
+
+Use January 8 as a forecast origin on the call table. Even the earliest outcome is released on January 11. Identify the volumes already observed without treating unreleased outcomes as negatives.
+
+From the course folder, run `python projects/pre-call/course_cases.py timeline`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

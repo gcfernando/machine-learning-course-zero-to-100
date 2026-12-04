@@ -1,5 +1,21 @@
 <!-- node-id: 0.2; role: topic -->
 # Choose the next required step
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [0 Start Here and Choose a Learning Path](../README.md#start-here-and-choose-a-learning-path) → 0.2 Exact Default Path for Absolute Beginners
+
+**Learning map** · [0 · Orientation](../README.md) → 0.2 · Exact Default Path for Absolute Beginners. [All planned units and step coverage](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Choose the next required step](#lesson-0-2-part-1) · [2. Work through the example](#lesson-0-2-part-2) · [3. Follow the prediction to the client](#lesson-0-2-part-3) · [Practice and answers](#lesson-0-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 0.2 top -->
 
 > [!NOTE]
@@ -15,17 +31,29 @@
 
 <!-- learning-navigation: end 0.2 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-You can save a file, but you have never counted correct predictions. Where should you begin? You need ordinary reading skills for this orientation. Allow about 10 minutes for reading and 10 for practice. These are study estimates. The small script completes in under a second after Python starts on the build machine.
+<a id="lesson-0-2-part-1"></a>
 
-The main route follows Chapters 00–40 through the **Next** controls. The optional beginner sequence below shows a second way to group lessons by preparation. A **prerequisite** is something you need to be able to do before a lesson. A learner who can already demonstrate it can use the [entry diagnostic](../../32-getting-started-from-zero/04-entry-diagnostic/01-choose-a-starting-lesson.md). Record what you can actually do in your [progress log](../../32-getting-started-from-zero/04-entry-diagnostic/progress.csv).
+<p class="lesson-band"><strong>Topic 0.2 / Steps 1–3 · Understand the idea</strong></p>
 
-After saving a file, check your Python setup, then compare counts and units before making a first prediction. These three steps explain the chapter-number jumps in the picture. The first prediction lesson lets you count the five results and describe a false alarm. The next lesson chooses a rule with training rows, freezes it and checks separate evaluation rows.
+<a id="lesson-0-2-step-1"></a>
 
-The optional six-phase route below groups the curriculum sections by preparation. A reference such as 7.1 means the topic introduction. When an advanced extension appears inside a required section, complete its beginner example first. Return to a missing skill when a quiz or error reveals it. At each phase boundary use the readiness checkpoint in 39.1 and repeat a fresh case. All numbered chapter headings have worked pages. The [course index](../../docs/course-route.md) lists the main Chapter 00–40 order, and the chapter directory links to review evidence.
+## 1. Introduction: build intuition
 
-## Optional beginner route · Six phases in teaching order
+Suppose you can double-click a CSV and see numbers, but a lesson asks you to run a program. You already have the skill of reading a table. Your next useful step is to learn how to run a saved instruction. Finishing this unit means being able to choose that next step yourself.
+
+<a id="lesson-0-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+A **prerequisite** is a skill an activity assumes. Running a saved Python program needs a file, an interpreter (the program that reads Python), and the right folder. Counting customers needs a different prerequisite: knowing what one row represents. A correct program can give the wrong answer to your question if you count calls when you meant people.
+
+<a id="lesson-0-2-step-3"></a>
+
+## 3. When and where to use it
+
+Use the six-phase route below if you are starting from zero. The numbered main route is useful for systematic study or revisiting a subject. If you already perform a skill unaided, demonstrate it on a fresh row and move on. Keep the order when a later choice depends on an earlier one, particularly learning from past calls before testing on later ones.
 
 | Phase | Required teaching order | Evidence that the learner can continue |
 |---|---|---|
@@ -36,16 +64,32 @@ The optional six-phase route below groups the curriculum sections by preparation
 | 5. Explain and check a neural model | §§16.1, 16.3, 16.6.1, 17.1, 17.2.1, 17.2.5, 17.3, 2.2.1–2.2.2, 2.2.5, 2.3.2, 18.1.1–18.1.5, 18.3.6 | Read a small fairness slice, explain what a model explanation can support, trace one neural update, and verify that a saved model still gives the same prediction. |
 | 6. Serve and maintain a local model | §§25.1, 25.2, 25.4.1, 26.2.1, 26.3, 26.4, 26.4.1, 26.5.1, 27.1, 27.1.1, 27.2–27.3, 27.6, 27.7.1, 28.1.1–28.1.4, 28.3.1, 28.4; complete §39.3.2 | Run the local service, diagnose invalid input, check a schema change, reconcile a retried batch and its later labels, distinguish drift from a confirmed performance problem, and demonstrate rollback. |
 
-[Complete prerequisite route](../../docs/learning-paths.md) · [Current chapter status](../../docs/chapters.md)
+<a id="lesson-0-2-part-2"></a>
 
+<p class="lesson-band"><strong>Topic 0.2 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-0-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| CSV line | Call ID | Customer ID | Prior contacts (count) | Subscribed within 7 days (1 = yes, 0 = no) |
+|---|---|---|---|---|
+| 4 | call-0-01-0 | customer-0-01 | 1 | 0 |
+| 5 | call-0-01-1 | customer-0-01 | 1 | 1 |
+
+The same customer ID appears twice. There are two calls, one customer and one subscription outcome marked 1. Both event IDs are valid. Removing the second call because the customer repeats would remove a real opportunity. These are actual rows from the fictional call table. [Source CSV](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-0-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+First circle the two distinct call IDs on paper. Then underline the customer ID each time it appears and count different underlined names. The totals are 2 calls and 1 customer. When running the Python check, `len` counts entries and braces around the customer names form a set, which keeps each distinct name once. If you cannot run the check yet, follow the first phase below.
+
+**Miniature practice.** Print the first three prerequisites in the optional route.
 
 ![The optional beginner path goes from saving a file through Python setup to meaningful quantities, crossing chapter numbers.](../../assets/figures/00-start-here-and-choose-a-learning-path/02-exact-default-path/figures/example.png)
 
 The arrows illustrate the optional beginner path from saving a file through Python setup to meaningful quantities. Follow **Next** to continue the main route in chapter order.
-
-## Run the matching example
-
-Read the example now or return after [Python setup](../../32-getting-started-from-zero/02-python-setup/01-verify-and-run.md). Python is a program that follows the instructions saved in a file. This example needs Python 3 and its standard library. The course was checked with Python 3.12.10 on Windows. The supplied [worked.py](examples/worked.py) contains the following lines. If you type them yourself, save that file as plain text with the `.py` ending.
 
 ```python
 print("32.1.1 Save a file")
@@ -53,7 +97,7 @@ print("32.2.1 Run Python")
 print("33.1.1 Compare units")
 ```
 
-Open a terminal in the course folder containing the main README.md. Enter this command there, then press Enter.
+Run the miniature from the course folder.
 
 ```text
 python 00-start-here-and-choose-a-learning-path/02-exact-default-path/examples/worked.py
@@ -67,7 +111,32 @@ Expected output
 33.1.1 Compare units
 ```
 
-The strings are the same three steps as the figure. Python executes the lines from top to bottom. Running these lines checks the printed route. Demonstrating the skills requires the linked lessons. If Python reports that the file cannot be found, check the current folder and the spelling of its path. If it reports SyntaxError, compare the quotation marks and round brackets with the supplied file. The shell's command prompt is supplied by the terminal. Type only the command above.
+[Complete miniature program](examples/worked.py)
+
+**At the call table.** In [the complete orientation program](../../projects/pre-call/orientation.py), the corresponding Python check is `print(len(pair), len({r["customer_id"] for r in pair}))`. The program reads the CSV before the check. Run `python projects/pre-call/orientation.py` from the course root. [First-time setup](../../projects/pre-call/lesson.md)
+
+**Follow the worked program for 0.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · first line | <code>32.1.1 Save a file</code> |
+| Terminal · final line | <code>33.1.1 Compare units</code> |
+
+<a id="lesson-0-2-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 0.2 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-0-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Apply the same distinction when testing. The two calls come from one customer. If one call taught the model and the other tested it, the test would say less about a future *new* customer. The project keeps each customer together and reserves the latest group until the choices are fixed. The course path prepares you to explain this split before comparing scores. [Complete training, split, evaluation and frozen export](../../projects/pre-call/evaluate.py) · [Worked model comparison](../../projects/pre-call/lesson.md#training-and-evaluation)
+
+<a id="lesson-0-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Each form submission asks about one opportunity. Enter 1 and email for each of the two calls. Both requests validate, receive the same fitted preprocessing and score, and display 33.0%. The answers observed later differ. This is a question about prediction uncertainty even when your setup and application are working correctly. [Request and response, diagram and run commands](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser form](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
 
 <a id="quiz-0-2"></a>
 
@@ -82,11 +151,26 @@ Find 32.1.1 in the Phase 1 row and move one required step forward.
 
 </details>
 
-[Worked answer](solutions/answer.md) · [Fresh retry](practice/retry.md)
+[Worked answer](solutions/answer.md#miniature-practice-solution) · [Fresh retry](practice/retry.md)
 
 **Readiness check.** You are ready when your result agrees with the evidence in the answer and you can explain it using the declared inputs. If you need help, revisit this worked example, close the answer, and complete the linked fresh retry. Keep normal navigation available while you practice.
 
 [Sources](../sources.md)
+
+<a id="lesson-0-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Check the learning prerequisite and the unit being counted before you run the next exercise.
+
+**Check your understanding.** Why do two rows here count as only one customer?
+
+**Try it.** Choose the next prerequisite for someone who has saved a script but cannot run it. Then write how many of the two calls had a positive outcome.
+
+[Check your answers](solutions/answer.md)
+
+Next, use the same prerequisite test to decide whether a specialist branch fits a project.
+
 <!-- learning-navigation: start 0.2 bottom -->
 
 > [!TIP]

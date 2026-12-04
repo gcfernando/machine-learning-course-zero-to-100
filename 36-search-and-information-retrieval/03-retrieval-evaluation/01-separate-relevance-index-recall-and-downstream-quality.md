@@ -1,5 +1,19 @@
 <!-- node-id: 36.3.1; role: section -->
 # Separate Relevance, Index Recall and Downstream Quality
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [36 Search and Information Retrieval](../README.md#search-and-information-retrieval) → [36.3 Retrieval Evaluation](README.md#retrieval-evaluation) → 36.3.1 Separate Relevance, Index Recall and Downstream Quality
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Separate Relevance, Index Recall and Downstream Quality](#lesson-36-3-1-part-1) · [2. Separate Relevance, Index Recall and Downstream Quality](#lesson-36-3-1-part-2) · [3. Why check downstream answer quality separately from retrieval success?](#lesson-36-3-1-part-3) · [Practice and answers](#lesson-36-3-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 36.3.1 top -->
 
 > [!NOTE]
@@ -15,11 +29,69 @@
 
 <!-- learning-navigation: end 36.3.1 top -->
 
-**How much of the exact neighbor set did a fast index recover?** With an exact top-two set A,B, compare the approximate top-two IDs. This is index recall relative to the exact vector search. Separately compare the actual ranked documents with human relevance judgments, and check whether an answer is supported by a retrieved passage.
+</details>
+
+<a id="lesson-36-3-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 36.3.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-36-3-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+How much of the exact neighbor set did a fast index recover?
+
+Score retrieval of the right event separately from correctness of the final answer about its channel or subscription. In the worked program, start with <code>approx</code> at <code>[&#x27;A&#x27;, &#x27;C&#x27;]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-36-3-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+With an exact top-two set A,B, compare the approximate top-two IDs. This is index recall relative to the exact vector search. Separately compare the actual ranked documents with human relevance judgments, and check whether an answer is supported by a retrieved passage.
+
+**In the shared project.** Retrieval finds records relevant to a query. An index is a structure for looking up candidates efficiently. Ranking orders candidates; relevance is judged against the particular search question.
+
+<a id="lesson-36-3-1-step-3"></a>
+
+## 3. When and where to use it
+
+Assess retrieval and downstream answer quality separately when a response is generated from search results.
+
+<a id="lesson-36-3-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 36.3.1 / Steps 4–5 · Separate Relevance, Index Recall and Downstream Quality</strong></p>
+
+<a id="lesson-36-3-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Customer ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|---|
+| call-0-01-0 | customer-0-01 | 1 | email | 0 |
+| call-0-01-1 | customer-0-01 | 1 | email | 1 |
+
+Searching for a customer gives two matching events. A particular event has one call ID.
+
+**Miniature example.**
 
 ![approx = ['A', 'C'] gives 0.5.](../../assets/figures/36-search-and-information-retrieval/03-retrieval-evaluation/figures/36-3-1.png)
 
 Follow the input into the calculation. Matching exact neighbors verifies the search algorithm's fidelity. It says nothing about whether the encoder represents the user's intent well.
+
+<a id="lesson-36-3-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 36.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>approx</code> | <code>[&#x27;A&#x27;, &#x27;C&#x27;]</code> |
+| Terminal · final line | <code>0.5</code> |
+
+**Run the miniature calculation.**
 
 From the course folder run `python 36-search-and-information-retrieval/03-retrieval-evaluation/examples/36-3-1.py`. [Open the script](examples/36-3-1.py).
 
@@ -33,6 +105,71 @@ Expected output
 ```text
 0.5
 ```
+
+<details markdown="1"><summary>Shared project comparison · retrieval</summary>
+
+**Hand check on the call records.** Build a lookup with call_id as its key. Looking up call-0-01-0 returns email. Looking up the customer's ID in a customer-to-events index yields both event IDs. An invented missing ID matches zero records.
+
+From the course folder run `python projects/pre-call/course_cases.py retrieval`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (retrieval)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `events_for_customer` = `["call-0-01-0", "call-0-01-1"]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    by_event = {r["call_id"]: r for r in train}
+    row = by_event["call-0-01-0"]
+    print(row["channel"], [r["call_id"] for r in train if r["customer_id"] == row["customer_id"]])
+
+</details>
+
+<a id="lesson-36-3-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 36.3.1 / Steps 6–7 · Why check downstream answer quality separately from retrieval success?</strong></p>
+
+<a id="lesson-36-3-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Retrieval tests whether the identified event was returned, while downstream evaluation tests whether the answer accurately used its fields. A system can find the right row and still state the wrong channel.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-36-3-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Score retrieval of the right event separately from correctness of the final answer about its channel or subscription.
+
+The form estimates a new event using two features. A historical lookup would require the event ID; identical features can refer to several events.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-36-3-1"></a>
 
@@ -49,6 +186,21 @@ Keep the other inputs fixed and work through the operation on the changed value.
 [Worked answer](solutions/36-3-1.md) · [Fresh retry](practice/36-3-1.md). Move on when you can justify your output on a new case.
 
 [Chapter](../README.md) · [Home](../../README.md) · [Parent](README.md)
+
+<a id="lesson-36-3-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Score retrieval of the right event separately from correctness of the final answer about its channel or subscription.
+
+**Check your understanding.** Why check downstream answer quality separately from retrieval success?
+
+**Try it.** The correct document is retrieved, but the final explanation quotes the wrong channel. Which stage requires investigation?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-36-3-1)
+
+**Continue.** [37 · Audio and speech machine learning](../../37-audio-and-speech-ml/README.md#audio-and-speech-machine-learning). A call record says phone. To study speech you would also need the recording, its sampling rate and permission to use it.
+
 <!-- learning-navigation: start 36.3.1 bottom -->
 
 > [!TIP]

@@ -1,5 +1,21 @@
 <!-- node-id: 33.3.1; role: section -->
 # Read symbols and expand compact expressions
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [33 Elementary Mathematics for ML](../README.md#a-bridge-into-mathematics) → [33.3 Notation and Mathematical Language](README.md#read-a-compact-calculation) → 33.3.1 Read Symbols and Expand Compact Expressions
+
+**Learning map** · [33 · A bridge into mathematics](../README.md#a-bridge-into-mathematics) → [33.3 · Read a compact calculation](README.md#read-a-compact-calculation) → 33.3.1 · Read Symbols and Expand Compact Expressions. [Full numbered map](../../docs/seven-step-coverage.md)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Read symbols and expand compact expressions](#lesson-33-3-1-part-1) · [2. Work through the example](#lesson-33-3-1-part-2) · [3. Follow the prediction to the client](#lesson-33-3-1-part-3) · [Practice and answers](#lesson-33-3-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 33.3.1 top -->
 
 > [!NOTE]
@@ -14,6 +30,59 @@
 > 🧪 [Jump to practical quiz](#%71uiz-33-3-1)
 
 <!-- learning-navigation: end 33.3.1 top -->
+
+</details>
+
+<a id="lesson-33-3-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 33.3.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-33-3-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+You see a large Greek letter next to a list of outcomes. Imagine it as an instruction to walk from the first card to the last and add each value once. You’ll read the bounds and the denominator before calculating.
+
+<a id="lesson-33-3-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+Σ, called sigma, means sum. In (Σ yᵢ)/n, yᵢ is the outcome on call i, and n is the number of included calls. The sum runs from i = 1 to n. Division by n gives the arithmetic mean. With binary outcomes it equals the positive share.
+
+<a id="lesson-33-3-1-step-3"></a>
+
+## 3. When and where to use it
+
+Use a mean for a per-event summary. Use a sum for a total. A weighted mean would answer a different question if some calls had more influence. State how missing outcomes are handled before fixing n.
+
+<a id="lesson-33-3-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 33.3.1 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-33-3-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The first call has an unknown feature but a known outcome. It still belongs in this four-outcome mean. Dropping rows just because a feature is missing would change the index set. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-33-3-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Set n to 4, expand the numerator as 1 + 0 + 0 + 1 and divide 2 by 4, giving 0.5. The program uses `sum(labels) / len(labels)` so that the denominator follows the actual included list.
+
+Run `python projects/pre-call/math_bridge.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/math_bridge.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    print("33.3.1 observed mean:", sum(labels) / len(labels))
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 Can a short formula describe a whole list of values? Start after [compact calculations](README.md). Three boxes contain 2, 3 and 4 parcels. Put them in a sequence, an ordered list, and label their positions one, two and three. We write these values as `x₁ = 2`, `x₂ = 3`, `x₃ = 4`. A small lower number is a **subscript**. Read x₂ as “x sub two,” the value in position two. The position is an **index**.
 
@@ -79,6 +148,41 @@ Import makes Python's supplied math tools available. The list stores the values 
 
 **Exponents.** An exponent counts repeated multiplication for a positive whole-number power. Two to the third power is 2 × 2 × 2 = 8. In Python write `2**3`. The caret is a different operator.
 
+**Follow the worked program for 33.3.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>values</code> | <code>[2, 3, 4]</code> |
+| Terminal · final line | <code>[4]</code> |
+
+<a id="lesson-33-3-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 33.3.1 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-33-3-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+The Brier score uses another mean. Replace each yᵢ in the summand with the squared difference between that call’s predicted probability and its observed outcome. Use held-out calls to evaluate the frozen model. The same averaging operation now estimates prediction error. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-33-3-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The backend sends a single probability for a request. To compute a mean error you also need the eventual outcomes and a defined group of calls. The browser correctly displays an estimate without claiming to measure that error. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-33-3-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Σ, called sigma, means sum.
+
+**Check your understanding.** Which number changes if you sum over the first three calls rather than four?
+
+**Try it.** Calculate the mean on those three calls and explain the numerator and denominator separately.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-33-3-1)
+
 <a id="quiz-33-3-1"></a>
 
 ## Practical quiz
@@ -98,6 +202,9 @@ Change the explicit additions and multiplications along with the list. Ask which
 [Chapter](../README.md) · [Home](../../README.md)
 
 [Research record](../../docs/math-language-sources.md)
+
+Continue to [33.4 · Use angles and complex coordinates](../04-trigonometry-complex/README.md#use-angles-and-complex-coordinates).
+
 <!-- learning-navigation: start 33.3.1 bottom -->
 
 > [!TIP]

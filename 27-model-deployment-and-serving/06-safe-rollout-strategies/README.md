@@ -1,5 +1,19 @@
 <!-- node-id: 27.6; role: topic -->
 # Safe Rollout Strategies
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [27 Model Deployment and Serving](../README.md#model-deployment-and-serving) → 27.6 Safe Rollout Strategies
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Safe Rollout Strategies](#lesson-27-6-part-1) · [2. Safe Rollout Strategies](#lesson-27-6-part-2) · [3. Why run a candidate and the approved release on identical requests?](#lesson-27-6-part-3) · [Practice and answers](#lesson-27-6-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 27.6 top -->
 
 > [!NOTE]
@@ -15,11 +29,70 @@
 
 <!-- learning-navigation: end 27.6 top -->
 
-**When should a canary roll back?** Before rollout, define an error-rate threshold of 5% on a 100-request synthetic canary. If errors exceed five, return traffic to the approved version, log the event and compare outcomes on a frozen sample. A shadow deployment instead observes predictions without controlling traffic.
+</details>
+
+<a id="lesson-27-6-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 27.6 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-27-6-step-1"></a>
+
+## 1. Introduction: build intuition
+
+When should a canary roll back?
+
+Compare a candidate with the approved version on identical requests and outcomes before increasing live exposure. In the worked program, start with <code>errors</code> at <code>6</code>. Follow that value to the result in step 5.
+
+<a id="lesson-27-6-step-2"></a>
+
+## 2. What it is and why it matters
+
+Before rollout, define an error-rate threshold of 5% on a 100-request synthetic canary. If errors exceed five, return traffic to the approved version, log the event and compare outcomes on a frozen sample. A shadow deployment instead observes predictions without controlling traffic.
+
+**In the shared project.** Serving means applying an already fitted model to a new input. The client sends a request to a backend. Their application programming interface, or API, specifies the fields, response and error behavior.
+
+<a id="lesson-27-6-step-3"></a>
+
+## 3. When and where to use it
+
+Use shadowing for observation and controlled traffic exposure when a candidate may affect user decisions.
+
+<a id="lesson-27-6-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 27.6 / Steps 4–5 · Safe Rollout Strategies</strong></p>
+
+<a id="lesson-27-6-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+| call-3-00-0 | blank | phone | 0 |
+
+The outcome can vary at the same inputs. A simple benchmark makes measurable what a more elaborate rule contributes.
+
+**Miniature example.**
 
 ![errors = 6 gives rollback.](../../assets/figures/27-model-deployment-and-serving/06-safe-rollout-strategies/figures/27-6.png)
 
 Follow the input into the calculation. The boundary is strict in this fixture. In a real rollout predeclare statistical and operational evidence as well as a recovery path.
+
+<a id="lesson-27-6-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 27.6.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>errors</code> | <code>6</code> |
+| Terminal · final line | <code>rollback</code> |
+
+**Run the miniature calculation.**
 
 From the course folder run `python 27-model-deployment-and-serving/06-safe-rollout-strategies/examples/27-6.py`. [Open the script](examples/27-6.py).
 
@@ -36,6 +109,65 @@ rollback
 
 **Champion–challenger approaches.** Keep the approved model serving while scoring the candidate on the same permitted requests. Compare paired outcomes under declared criteria and verify rollback before promoting the candidate.
 
+<details markdown="1"><summary>Shared project comparison · compare</summary>
+
+**Hand check on the call records.** Estimate the constant from training alone: 28/96 ≈ 0.291667. For each later call square the difference between the estimate and its zero-or-one outcome, then average the 96 errors. The model scores 0.215159 and the constant 0.210938.
+
+From the course folder run `python projects/pre-call/course_cases.py compare`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (compare)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `model_brier` = `0.215159`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    scores = run(["compare"])["compare"]
+    print(round(scores["model_brier"] - scores["baseline_brier"], 6))
+
+</details>
+
+<a id="lesson-27-6-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 27.6 / Steps 6–7 · Why run a candidate and the approved release on identical requests?</strong></p>
+
+<a id="lesson-27-6-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Compare a candidate with the approved version on identical requests and outcomes before increasing live exposure.
+
+On the final 96 opportunities the fitted probabilities scored 0.215159 versus 0.210938 for the constant baseline. Both policies marked all 96 calls for contact. A measured difference in probability error can coexist with identical actions.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-27-6-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Compare a candidate with the approved version on identical requests and outcomes before increasing live exposure.
+
+The published form always uses the approved artifact. The baseline is an offline comparison and is documented beside the evaluated model.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-27-6"></a>
 
 ## Practical quiz
@@ -51,6 +183,21 @@ Keep the other inputs fixed and work through the operation on the changed value.
 [Worked answer](solutions/27-6.md) · [Fresh retry](practice/27-6.md). Move on when you can justify your output on a new case.
 
 [Chapter](../README.md) · [Home](../../README.md)
+
+<a id="lesson-27-6-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Compare a candidate with the approved version on identical requests and outcomes before increasing live exposure.
+
+**Check your understanding.** Why run a candidate and the approved release on identical requests?
+
+**Try it.** In a shadow rollout, should the candidate’s decision replace the active recommendation shown to the operator?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-27-6)
+
+**Continue.** [27.7 · Serving Concerns](../07-serving-concerns/README.md#serving-concerns). A new channel can arrive before labels do. Return its warning flag and continue to validate the input's basic type and length.
+
 <!-- learning-navigation: start 27.6 bottom -->
 
 > [!TIP]

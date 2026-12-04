@@ -1,5 +1,21 @@
 <!-- node-id: 8.3.2; role: section -->
 # Inspect polynomial terms and interactions
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.3 Feature Construction](README.md#build-a-feature-that-exists-at-prediction-time) → 8.3.2 Polynomial Features (Feature Expansion)
+
+**Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Inspect polynomial terms and interactions](#lesson-8-3-2-part-1) · [2. Inspect polynomial terms and interactions](#lesson-8-3-2-part-2) · [3. What does count multiplied by the email indicator represent?](#lesson-8-3-2-part-3) · [Practice and answers](#lesson-8-3-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 8.3.2 top -->
 
 > [!NOTE]
@@ -15,17 +31,78 @@
 
 <!-- learning-navigation: end 8.3.2 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-8-3-2-part-1"></a>
 
-How can a linear prediction use a curved representation? For input two, squared and cubed values are four and eight. For two inputs x1 and x2, degree two adds their squares and product. For [2,3], these are [2,3,4,6,9] when no bias column is included. A linear model on these columns can express curvature and interactions.
+<p class="lesson-band"><strong>Section 8.3.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-8-3-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+How can a linear prediction use a curved representation?
+
+Interaction terms can express different slopes across channels at the cost of more fitted terms. In the worked program, start with <code>query</code> at <code>[2, 3]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-8-3-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+For input two, squared and cubed values are four and eight. For two inputs x1 and x2, degree two adds their squares and product. For [2,3], these are [2,3,4,6,9] when no bias column is included. A linear model on these columns can express curvature and interactions.
 
 PolynomialFeatures expands the representation according to a declared degree. Feature counts grow quickly with inputs and degree. The product term assumes joint effects that differ from separate contributions. Standardize and regularize within a pipeline where appropriate, and compare the degree on development data. If a separate model already has an intercept, including a constant bias feature can be redundant.
+
+**In the shared project.** Feature engineering builds useful inputs out of available measurements. Feature selection chooses which to keep. A transformation learned using later rows gives the model information it would not have had.
+
+<a id="lesson-8-3-2-step-3"></a>
+
+## 3. When and where to use it
+
+Try interactions when one feature’s effect may depend on another. Evaluate added flexibility inside training folds.
+
+<a id="lesson-8-3-2-part-2"></a>
+
+<p class="lesson-band"><strong>Section 8.3.2 / Steps 4–5 · Inspect polynomial terms and interactions</strong></p>
+
+<a id="lesson-8-3-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+Four channel names occupy just two distinct positions when written as indicators. Equal positions do not imply equal outcomes.
+
+![Two distinct events coincide in feature space](../../assets/figures/pre-call/two-calls.png)
+
+*Two distinct events coincide in feature space.*
+
+**Miniature example.**
 
 ![Input query → [2,3]. Fitting and representation → Inspect polynomial terms and interactions. Checked result → [[2, 3, 4, 6, 9]].](../../assets/figures/08-feature-engineering-and-feature-selection/03-feature-construction/figures/8-3-2.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching result in the program output. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-8-3-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 8.3.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>[2, 3]</code> |
+| Line 4 · <code>row</code> | <code>[[2, 3, 4, 6, 9]]</code> |
+| Terminal · final line | <code>[[2, 3, 4, 6, 9]]</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -58,6 +135,71 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 The output order must travel with the model. The product column is an interaction, not an extra raw observation. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · representation</summary>
+
+**Hand check on the call records.** Write a row per call in email, phone order: (0,1), (0,1), (1,0), (1,0). Count four rows, two columns and two distinct row values. Each column has squared length two.
+
+From the course folder run `python projects/pre-call/course_cases.py representation`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (representation)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `shape` = `[4, 2]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    channels = ("email", "phone")
+    encoded = [tuple(int(r["channel"] == c) for c in channels) for r in train[:4]]
+    print(encoded, len(set(encoded)))
+
+</details>
+
+<a id="lesson-8-3-2-part-3"></a>
+
+<p class="lesson-band"><strong>Section 8.3.2 / Steps 6–7 · What does count multiplied by the email indicator represent?</strong></p>
+
+<a id="lesson-8-3-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+It preserves the count for an email and becomes zero for phone. A model using that term needs a corresponding coefficient.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-8-3-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Interaction terms can express different slopes across channels at the cost of more fitted terms.
+
+The browser submits a raw count and a name. The model's numeric array is constructed on the server in saved order, so the user need not know which position denotes email.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-8-3-2"></a>
 
 ## Practical quiz
@@ -76,6 +218,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-8-3-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Interaction terms can express different slopes across channels at the cost of more fitted terms.
+
+**Check your understanding.** What does count multiplied by the email indicator represent?
+
+**Try it.** For count 3 with email indicator 1, compute the squared count and their interaction. What happens to the interaction for phone?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-3-2)
+
+**Continue.** [8.3.3 · Give domain features units and a cutoff](03-give-domain-features-units-and-a-cutoff.md#give-domain-features-units-and-a-cutoff). Give a history-derived feature an explicit unit and cutoff.
+
 <!-- learning-navigation: start 8.3.2 bottom -->
 
 > [!TIP]

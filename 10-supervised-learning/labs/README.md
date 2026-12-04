@@ -1,5 +1,11 @@
 # Check the conditional count model and its residuals
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** Does the target describe a count, several outputs or uncertainty about an outcome? Use [the data in lesson 10.2.5](../02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md#lesson-10-2-5-step-4) and [its worked reasoning](../02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md#lesson-10-2-5-step-5) to make a prediction. After the lab, [trace the application response](../02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md#lesson-10-2-5-step-7) and [try the lesson exercise](../02-linear-models-for-regression/05-distinguish-count-responses-from-multiple-outputs.md#lesson-10-2-5-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -46,3 +52,10 @@ The distribution parameterization follows [NumPy 2.2 negative_binomial](https://
 [Return to Chapter 10](../README.md)
 
 [Predict a mean, an upper quantile or a structured sequence](target-and-sequence.md).
+
+
+## Connection to the shared call project
+
+Prior contacts is a count available before prediction. The subscription outcome is binary. A method for predicting a count needs a different target and should not be evaluated as if it estimated subscription probability.
+
+From the course folder, run `python projects/pre-call/course_cases.py support`. [Experiment code](../../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../../projects/pre-call/lesson.md)

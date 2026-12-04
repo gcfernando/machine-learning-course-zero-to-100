@@ -1,5 +1,21 @@
 <!-- node-id: 21.1; role: topic -->
 # Read pixels and channels before choosing features
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → 21.1 Image Fundamentals
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Read pixels and channels before choosing features](#lesson-21-1-part-1) · [2. Read pixels and channels before choosing features](#lesson-21-1-part-2) · [3. Which image measurements are absent from a channel name?](#lesson-21-1-part-3) · [Practice and answers](#lesson-21-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 21.1 top -->
 
 > [!NOTE]
@@ -15,15 +31,71 @@
 
 <!-- learning-navigation: end 21.1 top -->
 
-[Chapter](../README.md) · [Home](../../README.md)
+</details>
 
-What numbers make a picture? An 8-bit grayscale pixel stores one integer from0 to255. RGB stores three channels per pixel. An image array commonly has height,width,channels,while some model APIs expect channels,height,width. Check the layout explicitly. HSV separates hue,saturation and value; LAB offers another color representation. Conversions change interpretation,not the underlying scene.
+<a id="lesson-21-1-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 21.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-21-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What numbers make a picture?
+
+An image needs dimensions and pixel values. In the worked program, start with <code>image</code> at <code>[[0, 64], [128, 255]]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-21-1-step-2"></a>
+
+## 2. What it is and why it matters
+
+An 8-bit grayscale pixel stores one integer from0 to255. RGB stores three channels per pixel. An image array commonly has height,width,channels,while some model APIs expect channels,height,width. Check the layout explicitly. HSV separates hue,saturation and value; LAB offers another color representation. Conversions change interpretation,not the underlying scene.
 
 Filtering combines neighboring pixels; Sobel estimates directional intensity changes and Canny adds smoothing,edge selection and connectivity. Morphology expands or shrinks binary shapes. Histogram equalization redistributes intensity contrast. SIFT,HOG and ORB summarize local patterns for lightweight classical matching. OpenCV,Pillow and scikit-image provide these operations. The tiny image exposes shape and normalization before model training.
+
+**In the shared project.** Computer vision learns from images or video. A pixel is a measurement at one location. An annotation is a reference answer, such as an image label or an outline, used to train or assess a vision system.
+
+<a id="lesson-21-1-step-3"></a>
+
+## 3. When and where to use it
+
+Inspect image shape, channels and value range before computing visual features.
+
+<a id="lesson-21-1-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 21.1 / Steps 4–5 · Read pixels and channels before choosing features</strong></p>
+
+<a id="lesson-21-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The CSV stores identifiers, timestamps, two input features and eventual outcomes. A channel named phone supplies no audio recording.
+
+**Miniature example.**
 
 ![Grayscale2x2 pixels. Values0,64,128,255. float division by255. Normalized0,.25098,.501961,1.](../../assets/figures/21-computer-vision-cv/01-image-fundamentals/figures/21.1.png)
 
 Read the boxes from top to bottom. Start with the inputs and follow the calculation. The labels give a complete text equivalent.
+
+<a id="lesson-21-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 21.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>image</code> | <code>[[0, 64], [128, 255]]</code> |
+| Terminal · final line | <code>horizontal change [64, 127]</code> |
+
+**Run the miniature calculation.**
 
 ## Run the calculation
 
@@ -45,7 +117,75 @@ Expected output
 horizontal change [64, 127]
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** The shape (2, 2) describes four pixel locations. Dividing each unsigned 8-bit value by 255 maps the endpoints to 0 and 1 while preserving the grid.
+
+<details markdown="1"><summary>Shared project comparison · metadata</summary>
+
+**Hand check on the call records.** Count the model inputs available before the call: one earlier-contact count and one channel name. The target, duration and IDs are excluded. Compare these observed types with those required by the worked technique.
+
+From the course folder run `python projects/pre-call/course_cases.py metadata`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (metadata)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `request` = `{"schema": "pre-call-v1", "prior_contacts": 1, "channel": "email"}`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    from orientation import inputs
+    row = train[2]
+    print(sorted(row))
+    print(inputs(row))
+
+</details>
+
+<a id="lesson-21-1-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 21.1 / Steps 6–7 · Which image measurements are absent from a channel name?</strong></p>
+
+<a id="lesson-21-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A model can use only measurements available under its prediction contract. Compare proposed inputs with the actual fields before attempting a new fit. Keep missing modalities out of the service.
+
+An image needs dimensions and pixel values. Reading the word phone from a CSV reveals neither shape nor color.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-21-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Reading the word phone from a CSV reveals neither shape nor color.
+
+The two form inputs cannot carry a document, recording, image or later outcome. A technique requiring additional observations needs its own data and contract before it could enter this flow.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-21-1"></a>
 
@@ -68,6 +208,19 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 
 ## Sections
 
+<a id="lesson-21-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** An image needs dimensions and pixel values. Reading the word phone from a CSV reveals neither shape nor color.
+
+**Check your understanding.** Which image measurements are absent from a channel name?
+
+**Try it.** A two-by-two RGB image has how many channel values? How many would a single-channel version have?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-1)
+
+**Continue.** [21.2 · Transform images and annotations together](../02-preprocessing/README.md#transform-images-and-annotations-together). An image transform must move its annotations consistently. Here named channels are encoded without introducing a spatial coordinate system.
 
 <!-- learning-navigation: start 21.1 bottom -->
 

@@ -1,5 +1,11 @@
 # 🧮 Foundation depth workshop
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Work the example and check the result</strong></p>
+
+**Before you run the example.** Which numerical check would reveal a basis or matrix factorization error? Use [the data in lesson 2](../02-mathematical-foundations/README.md#lesson-2-step-4) and [its worked reasoning](../02-mathematical-foundations/README.md#lesson-2-step-5) to make a prediction. After the lab, [trace the application response](../02-mathematical-foundations/README.md#lesson-2-step-7) and [try the lesson exercise](../02-mathematical-foundations/README.md#lesson-2-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]
@@ -516,3 +522,10 @@ Correct row-count weighting preserves gradient -56/3 and weight 1.866667. The si
 PyTorch adds contributions to leaf gradients, which makes the accumulation explicit. [PyTorch autograd fundamentals](https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html)
 
 [Subject inventory](subject-inventory.md) · [Original transfer workshop](subject-transfer-workshop.md) · [Chapter directory](chapters.md)
+
+
+## Connection to the shared call project
+
+Start with four flags and a constant guess of 0.25. Calculate the loss for a subscribed event and an unsubscribed event before checking the update to 0.375.
+
+From the course folder, run `python projects/pre-call/course_cases.py loss`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

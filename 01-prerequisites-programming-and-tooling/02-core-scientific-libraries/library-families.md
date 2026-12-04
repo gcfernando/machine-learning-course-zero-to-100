@@ -1,5 +1,11 @@
 # Library families and a small CPU comparison
 
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
+**Before you run the example.** Which library fits the estimator and which one serves its prediction? Use [the data in lesson 1.2.4](04-machine-learning-libraries.md#lesson-1-2-4-step-4) and [its worked reasoning](04-machine-learning-libraries.md#lesson-1-2-4-step-5) to make a prediction. After the lab, [trace the application response](04-machine-learning-libraries.md#lesson-1-2-4-step-7) and [try the lesson exercise](04-machine-learning-libraries.md#lesson-1-2-4-practice).
+
 <!-- reader-cue: workshop -->
 
 > [!TIP]

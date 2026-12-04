@@ -1,5 +1,21 @@
 <!-- node-id: 8.2.5; role: section -->
 # Fit a power transform inside training
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [8 Feature Engineering and Feature Selection](../README.md#feature-engineering-and-feature-selection) → [8.2 Feature Scaling and Transformation](README.md#choose-a-scale-in-the-fitting-partition) → 8.2.5 Power Transformations (Box-Cox and Yeo-Johnson)
+
+**Before you begin.** [1.1.1 · Use Python values, containers and reusable calculations](../../01-prerequisites-programming-and-tooling/01-python-for-machine-learning/01-language-fundamentals.md#language-fundamentals) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column) · [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [40.3.1 · Apply the saved contract without fitting again](../../40-clean-your-first-dataset/03-use-the-same-rules-on-later-orders/01-apply-the-saved-contract-without-fitting-again.md#apply-the-saved-contract-without-fitting-again)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Fit a power transform inside training](#lesson-8-2-5-part-1) · [2. Learn the curve on earlier customers](#lesson-8-2-5-part-2) · [3. Follow the prediction to the client](#lesson-8-2-5-part-3) · [Practice and answers](#lesson-8-2-5-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 8.2.5 top -->
 
 > [!NOTE]
@@ -15,17 +31,97 @@
 
 <!-- learning-navigation: end 8.2.5 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
 
-Begin after Python arrays/tables, the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
+<a id="lesson-8-2-5-part-1"></a>
 
-Can a transform handle negative measurements? Box-Cox requires strictly positive inputs. Yeo-Johnson permits zero and negative values. Both use a parameter called lambda to select a power-family transformation from training data. Box-Cox at lambda zero becomes a log. The fitted parameter and any subsequent standardization belong to the training artifact.
+<p class="lesson-band"><strong>Section 8.2.5 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-8-2-5-step-1"></a>
+
+## 1. Introduction: build intuition
+
+A fixed log curve compresses large counts by a fixed amount. Could earlier customers help choose how strongly to bend the ruler?
+
+<a id="lesson-8-2-5-step-2"></a>
+
+## 2. What it is and why it matters
+
+A power transformation changes the spacing between numbers. Yeo–Johnson learns a parameter called lambda that sets the curvature. For a nonnegative count x and nonzero lambda its first operation is ((x + 1) raised to lambda − 1) divided by lambda. The library then standardizes those transformed training values by default.
+
+The fitted lambda is about 0.880933. At x = 0 the power stage gives (1 − 1)/0.880933 = 0. After the fitted centering and division by spread, this zero-count row has coordinate −1.632632. The two operations explain why their outputs differ.
+
+**Miniature example.** Can a transform handle negative measurements? Box-Cox requires strictly positive inputs. Yeo-Johnson permits zero and negative values. Both use a parameter called lambda to select a power-family transformation from training data. Box-Cox at lambda zero becomes a log. The fitted parameter and any subsequent standardization belong to the training artifact.
 
 The fixture fits Yeo-Johnson on [-2,-1,0,1,4,10]. Check inverse-transform parity on a new value using the same fitted object. A more Gaussian-looking marginal need not improve the task. Select transforms through development evidence and respect the domain. The model's transform output can be invertible within numerical tolerance without making its predictions unbiased.
+
+<a id="lesson-8-2-5-step-3"></a>
+
+## 3. When and where to use it
+
+Fit the curve inside each training partition if its shape is a candidate choice. Record lambda, the transformed mean and spread. Starting over on one incoming request would change its representation.
+
+<a id="lesson-8-2-5-part-2"></a>
+
+<p class="lesson-band"><strong>Section 8.2.5 / Steps 4–5 · Learn the curve on earlier customers</strong></p>
+
+<a id="lesson-8-2-5-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** These two events are in the earliest training cohort of the shared synthetic CSV. The counts and eventual outcomes were recorded for different customers. Neither row tells us the outcome of an invented request. [Data and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Source event | Earlier contacts (count) | Planned channel | Subscribed within 7 days |
+|---|---:|---|---|
+| call-0-01-0 | 1 | email | No |
+| call-0-05-0 | 5 | email | Yes |
+
+**Constructed probes.** In the boundary check, the training minimum is 0 and the maximum is 5. Six is a valid whole count beyond the maximum. A raw count of −1 would fail validation before any transformation.
+
+**Miniature example.**
 
 ![Input query → -1. Fitting and representation → Fit a power transform inside training. Checked result → -0.7614.](../../assets/figures/08-feature-engineering-and-feature-selection/02-scaling-and-transformation/figures/8-2-5.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching result in the program output. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-8-2-5-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Work the calculation in step 2 before running the code. Fit the median replacement on the earliest 96 calls and reuse it wherever the count is blank. The experiment then applies the selected transformation to counts while preserving the ordered channel indicators.
+
+**Executed before and after.** The third column lets you check whether this operation changes other positions in the input vector.
+
+| Constructed request (email) | Transformed count coordinate | Email indicator after transformation |
+|---|---|---|
+| 0 earlier contacts | -1.632632 | 1 |
+| 1 earlier contacts | -0.969306 | 1 |
+| 3 earlier contacts | 0.252253 | 1 |
+| 5 earlier contacts | 1.39982 | 1 |
+| 6 earlier contacts | 1.955529 | 1 |
+
+Run `python projects/pre-call/scaling_lab.py` from the course folder. For the shorter excerpt below, start Python in `projects/pre-call`. Each output row pairs one probe with its numerical model inputs. [Complete experiment and plotting code](../../projects/pre-call/scaling_lab.py)
+
+    from scaling_lab import experiment
+
+    results = experiment()
+    counts = results["probe_counts"]
+    vectors = results["methods"]["power"]["probe_vectors"]
+    for count, values in zip(counts, vectors):
+        print(count, values)
+
+**Follow the worked program for 8.2.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 3 · <code>query</code> | <code>-1</code> |
+| Line 5 · <code>encoded</code> | <code>[[-0.761375]]</code> |
+| Line 8 · <code>restored</code> | <code>[[-1]]</code> |
+| Terminal · final line | <code>-1.0</code> |
+
+**Run the miniature calculation.**
+
+
 
 ## Run and inspect
 
@@ -62,6 +158,48 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 The lambda is learned from the fixed training array. Inverse parity checks arithmetic, while task usefulness needs separate validation. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema with the declared example instead of silently reordering or dropping fields.
 
+<a id="lesson-8-2-5-part-3"></a>
+
+<p class="lesson-band"><strong>Section 8.2.5 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-8-2-5-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Fit the same logistic classifier on the same 96 training calls for each ruler. A logistic classifier estimates a probability for a yes-or-no outcome. Evaluate each candidate on the next 96 calls from different customers. The Brier score averages squared differences between the estimated probabilities and the observed zeros or ones. For a probability of 0.3 and a subscription, one error term is (0.3 − 1)² = 0.49. Smaller averages mean estimates closer to the observed outcomes.
+
+| Executed comparison | Development Brier score |
+|---|---|
+| Raw count and channel indicators | 0.222200 |
+| Power representation | 0.221880 |
+
+These uncalibrated candidates answer a development question on fictional calls. The browser continues to use its separately calibrated, saved model with the training median, standardization constants and channel order stored together. [Candidate fits](../../projects/pre-call/scaling_lab.py) · [Training and final evaluation](../../projects/pre-call/evaluate.py) · [Saved model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-8-2-5-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The form sends 0 prior contacts and the name email. The power experiment runs offline. The browser backend always validates the raw values and applies its own stored standardization before predicting.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 0,
+      "channel": "email"
+    }
+
+**Executed frozen scorer response**
+
+    {
+      "probability_subscribed": 0.34841506798386157,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+**Expected display from this response.** 34.8% estimated chance. The client also shows the contact action and the model version. A negative integer sent directly to the API returns HTTP 400. On a network failure the form clears the old estimate. [Architecture diagram](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [FastAPI backend](../../projects/pre-call/browser_app.py)
+
 <a id="quiz-8-2-5"></a>
 
 ## Practical quiz
@@ -80,6 +218,21 @@ Keep the original fitting data and declared settings. Trace the query through on
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-8-2-5-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** The power operation gives zero, then the fitted standardization centers and scales it using the transformed training distribution.
+
+**Check your understanding.** Why is the final coordinate of zero contacts different from zero?
+
+**Try it.** Use the executed table to find the difference between the coordinates for counts one and three.
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-8-2-5)
+
+**Continue.** [8.2.6 · Inspect rank mapping and boundary behavior](06-inspect-rank-mapping-and-boundary-behavior.md#inspect-rank-mapping-and-boundary-behavior). A rank transformation depends on the fitted empirical distribution. Inspect ties and boundary behavior.
+
 <!-- learning-navigation: start 8.2.5 bottom -->
 
 > [!TIP]

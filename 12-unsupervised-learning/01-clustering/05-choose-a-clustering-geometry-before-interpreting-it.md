@@ -1,5 +1,21 @@
 <!-- node-id: 12.1.5; role: section -->
 # Choose a clustering geometry before interpreting it
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [12 Unsupervised Learning](../README.md#unsupervised-learning) → [12.1 Clustering](README.md#look-for-groups-without-outcome-labels) → 12.1.5 Other Clustering Methods
+
+**Before you begin.** [4.5 · Put the evaluation boundary into the workflow](../../04-machine-learning-fundamentals/05-lifecycle/README.md#put-the-evaluation-boundary-into-the-workflow) · [8.7.1 · Trace feature names, unknowns and schema at inference](../../08-feature-engineering-and-feature-selection/07-pipelines/01-trace-feature-names-unknowns-and-schema-at-inference.md#trace-feature-names-unknowns-and-schema-at-inference)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Choose a clustering geometry before interpreting it](#lesson-12-1-5-part-1) · [2. Choose a clustering geometry before interpreting it](#lesson-12-1-5-part-2) · [3. Which trade-off defines the distance between two call records?](#lesson-12-1-5-part-3) · [Practice and answers](#lesson-12-1-5-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 12.1.5 top -->
 
 > [!NOTE]
@@ -15,7 +31,23 @@
 
 <!-- learning-navigation: end 12.1.5 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
+
+<a id="lesson-12-1-5-part-1"></a>
+
+<p class="lesson-band"><strong>Section 12.1.5 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-12-1-5-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Which similarity graph or summary should define a group?
+
+Choose whether two additional contacts should outweigh a change of channel before interpreting distance-based groups. In the worked program, start with <code>query</code> at <code>0.5</code>. Follow that value to the result in step 5.
+
+<a id="lesson-12-1-5-step-2"></a>
+
+## 2. What it is and why it matters
 
 Begin after Chapter 8 transformations, model fitting, and the [training-only cleaning project](../../40-clean-your-first-dataset/README.md) and [learning boundaries](../../04-machine-learning-fundamentals/05-lifecycle/README.md). Later fitting and validation chapters develop the model comparisons used in the advanced selection examples. Allow roughly 20 minutes to read and 20 to code and practice. These are estimates.
 
@@ -23,9 +55,49 @@ Which similarity graph or summary should define a group? Spectral clustering for
 
 The fixture runs BIRCH on the same six separated scalar measurements. The threshold is chosen before fitting. Inspect how many subcluster centers the summary retains as it changes, and compare the final grouping. Summaries reduce storage while approximating the structure. A compressed representation can lose distinctions that matter for a downstream domain decision.
 
+**In the shared project.** Unsupervised learning looks for patterns in inputs without using the target. An assignment to a group says something about the representation and distance rule chosen for the analysis.
+
+<a id="lesson-12-1-5-step-3"></a>
+
+## 3. When and where to use it
+
+Choose distance, scaling and categorical representation before interpreting cluster membership.
+
+<a id="lesson-12-1-5-part-2"></a>
+
+<p class="lesson-band"><strong>Section 12.1.5 / Steps 4–5 · Choose a clustering geometry before interpreting it</strong></p>
+
+<a id="lesson-12-1-5-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-05-0 | 5 | email | 1 |
+
+One earlier contact and five earlier contacts have the same unit. Their numerical distance depends on the scale chosen for analysis.
+
+**Miniature example.**
+
 ![Input or setting - .5. Method - Choose a clustering geometry before interpreting it. Checked result - 4.](../../assets/figures/12-unsupervised-learning/01-clustering/figures/12-1-5.png)
 
 Read the top box first. It names the query. Follow the fitted representation to the last box and compare it with the matching output below. The box sizes encode no magnitude. Full outputs and their units are given below.
+
+<a id="lesson-12-1-5-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 12.1.5.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>query</code> | <code>0.5</code> |
+| Terminal · final line | <code>4</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -57,6 +129,65 @@ The `query` assignment names this lesson’s fresh input. Fitting lines use the 
 
 Compression settings and final group count are separate choices. Inspect subclusters as well as final nominal tags. Before changing a fitting line, identify the partition from which it may learn. If an import fails, check `python --version` and install the requirements using that interpreter. If a column name or shape fails, compare the raw schema, neighborhood or component settings with the declared example instead of silently reordering or dropping fields.
 
+<details markdown="1"><summary>Shared project comparison · scale</summary>
+
+**Hand check on the call records.** For count 1 subtract the saved mean 2.625, then divide by the saved scale 1.653595: about −0.982708. Separately, a min–max transformation fitted on 0 to 5 would turn the constructed probe 6 into 6/5 = 1.2.
+
+From the course folder run `python projects/pre-call/course_cases.py scale`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (scale)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `standardized_one` = `-0.982708`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. Follow the printed values back to the hand calculation above.
+
+    from course_cases import run
+    scale = run(["scale"])["scale"]
+    print(round((1 - scale["saved_mean"]) / scale["saved_scale"], 6))
+
+</details>
+
+<a id="lesson-12-1-5-part-3"></a>
+
+<p class="lesson-band"><strong>Section 12.1.5 / Steps 6–7 · Which trade-off defines the distance between two call records?</strong></p>
+
+<a id="lesson-12-1-5-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Choose whether two additional contacts should outweigh a change of channel before interpreting distance-based groups.
+
+On reload the artifact must reproduce the score for one earlier contact and email, about 0.330067. This parity check tests the saved feature order and transformations. It does not measure generalization; the later test cohort serves that purpose.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-12-1-5-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Choose whether two additional contacts should outweigh a change of channel before interpreting distance-based groups.
+
+The user enters a whole contact count. The backend performs the saved subtraction and division once. Sending a pre-scaled decimal breaches the raw-input contract.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-12-1-5"></a>
 
 ## Practical quiz
@@ -75,6 +206,21 @@ Keep the original fitting data and all settings except the declared query variat
 **Readiness check.** Continue when you reproduce the output and can explain the input domain, fitted information boundary and a relevant limitation. If the result differs, revisit the hand example, verify package versions and try the fresh retry before opening its answer. Keep raw inputs alongside the transformed result for audit.
 
 [Sources](../sources.md)
+
+<a id="lesson-12-1-5-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Choose whether two additional contacts should outweigh a change of channel before interpreting distance-based groups.
+
+**Check your understanding.** Which trade-off defines the distance between two call records?
+
+**Try it.** You increase the weight of the channel mismatch in a distance function. Which call pairs can move farther apart?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-12-1-5)
+
+**Continue.** [12.1.6 · Measure separation and agreement without confusing them](06-measure-separation-and-agreement-without-confusing-them.md#measure-separation-and-agreement-without-confusing-them). Good separation between channels can coexist with both channels containing subscriptions and non-subscriptions. Compare the two questions separately.
+
 <!-- learning-navigation: start 12.1.5 bottom -->
 
 > [!TIP]

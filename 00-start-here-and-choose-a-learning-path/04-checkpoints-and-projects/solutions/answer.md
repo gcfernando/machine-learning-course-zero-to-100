@@ -1,18 +1,17 @@
 # Worked answer for 0.4
 
-<!-- reader-cue: solution -->
+<link rel="stylesheet" href="../../../assets/lesson-pages.css">
 
-> [!NOTE]
-> 🟦 ✅ **Compare, then retry.** Compare the assumptions, steps and result with your attempt. Close the answer and try the fresh case before moving on.
->
-> **Primary next action · After comparing your attempt**
-> **[Try the fresh retry — 0.4](../practice/retry.md)**
->
-> - [↩ Back to lesson 0.4 · Keep evidence from each checkpoint](../README.md#keep-evidence-from-each-checkpoint)
-> - [📚 Chapter 00–40 route](../../../docs/course-route.md)
-> - [🏠 Course home](../../../README.md)
+<p class="lesson-band"><strong>Appendix / Worked solution / Unit 0.4</strong></p>
 
-<!-- /reader-cue -->
+## Shared-project answers
+
+The summary hides which records were duplicates and which were invalid. In `data/audit.json` the two entries with status `duplicate` have `raw_line` 386 and 387. The CSV header is line 1, so the first data record is line 2. The two quarantined records are separate entries on lines 388 and 389.
+
+## Miniature practice solution
+
+
+**Worked answer.** Keep evidence from each checkpoint. [Open the lesson question](../README.md#lesson-0-4-practice).
 
 > [!NOTE]
 > Six plus two plus one equals nine. The code displays 9 and True after both totals are changed. Keep the raw file, identity/validation contract, saved replacement, command, clean/audit outputs and observed counts. A sum of nine alone cannot prove the identity or cleaning decisions were correct.
@@ -40,3 +39,21 @@ False
 ```
 
 Explain the unit or destination as well as reproducing the output.
+
+<details markdown="1" class="course-navigation"><summary>Return to the course</summary>
+
+<!-- reader-cue: solution -->
+
+> [!NOTE]
+> 🟦 ✅ **Compare, then retry.** Compare the assumptions, steps and result with your attempt. Close the answer and try the fresh case before moving on.
+>
+> **Primary next action · After comparing your attempt**
+> **[Try the fresh retry — 0.4](../practice/retry.md)**
+>
+> - [↩ Back to lesson 0.4 · Keep evidence from each checkpoint](../README.md#keep-evidence-from-each-checkpoint)
+> - [📚 Chapter 00–40 route](../../../docs/course-route.md)
+> - [🏠 Course home](../../../README.md)
+
+<!-- /reader-cue -->
+
+</details>

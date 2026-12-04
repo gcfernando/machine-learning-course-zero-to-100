@@ -1,5 +1,9 @@
 # 🛤️ Complete course route · Chapter 00 → Chapter 40
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Course / Learning map</strong></p>
+
 > [!TIP]
 > **[▶ Start with the Chapter 00 overview](../00-start-here-and-choose-a-learning-path/README.md#start-here-and-choose-a-learning-path)**
 >

@@ -1,5 +1,23 @@
 <!-- node-id: 1.1.3; role: section -->
 # Trace, debug and test a Python program
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → [1.1 Python for Machine Learning](README.md#python-for-machine-learning) → 1.1.3 Trace, Debug and Test a Python Program
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.1.3 · Trace, Debug and Test a Python Program.
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Trace, debug and test a Python program](#lesson-1-1-3-part-1) · [2. Work through the example](#lesson-1-1-3-part-2) · [3. Follow the prediction to the client](#lesson-1-1-3-part-3) · [Practice and answers](#lesson-1-1-3-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.1.3 top -->
 
 > [!NOTE]
@@ -14,6 +32,62 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-1-3)
 
 <!-- learning-navigation: end 1.1.3 top -->
+
+</details>
+
+<a id="lesson-1-1-3-part-1"></a>
+
+<p class="lesson-band"><strong>Section 1.1.3 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-1-3-step-1"></a>
+
+## 1. Introduction: build intuition
+
+An empty cell reaches `int` and the program stops. That failure has already narrowed the search: something tried to read missing text as a number. You’ll locate that first wrong assumption and check its repair.
+
+<a id="lesson-1-1-3-step-2"></a>
+
+## 2. What it is and why it matters
+
+Debugging means finding why observed behavior differs from expected behavior. A traceback identifies the failing operation. A regression test runs a specific case again to detect the same mistake later.
+
+<a id="lesson-1-1-3-step-3"></a>
+
+## 3. When and where to use it
+
+Use a tiny input that still triggers the error. A blank is useful for testing the missing-count path. A negative count tests an entirely different rule. Hiding every exception would make both cases look like ordinary missing data.
+
+<a id="lesson-1-1-3-part-2"></a>
+
+<p class="lesson-band"><strong>Section 1.1.3 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-1-3-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+On the first row the blank is valid under the data contract. The third row contains a normal count. Correct handling must accommodate both without replacing legitimate counts. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-1-3-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Predict the failing call: converting empty text with `int` raises `ValueError`. In programming.py the deliberate test catches that specific exception and checks the named `inputs` conversion instead. The expected before/after pair is empty text → `None`. The known text '1' becomes 1.
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.1.3**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    try:
+        int(rows[0]["prior_contacts"])
+    except ValueError:
+        print("1.1.3 blank count recovered as:", inputs(rows[0])["prior_contacts"])
+
+### Miniature worked example and further practice
 
 How do you find the first wrong step when a file calculation stops? Complete [language fundamentals](01-language-fundamentals.md) first. A traceback lists the calls and lines that led to a failure. Its last line names the exception and explains what went wrong. A minimal reproduction keeps the smallest input and code that still produce the problem. A test preserves a checked example so the same defect can be detected later.
 
@@ -124,6 +198,41 @@ For a rough resource estimate, let n mean the number of input rows. The reader v
 
 **Testing.** A regression test encodes the behavior you want to keep. After fixing a missing count that lost a valid zero, test both a blank value and zero so the original fault cannot silently return.
 
+**Follow the worked program for 1.1.3.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>text</code> | <code>&#x27;4&#x27;</code> |
+| Error and recovery | <code>TypeError before repair. After repair: total parcels 12</code> |
+
+<a id="lesson-1-1-3-part-3"></a>
+
+<p class="lesson-band"><strong>Section 1.1.3 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-1-3-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Put this check before the model. The real cleaner also rejects negative counts. The model learns its median from accepted training rows only. Swallowing a bad value and pretending it was missing could admit records the cleaning contract was meant to exclude. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-1-3-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Blank/phone succeeds with a 29.5% display. A direct −3/phone probe returns HTTP 400. Comparing these cases distinguishes a parsing bug from proper validation. The browser shows an error when the request fails. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-1-3-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Predict the failing call: converting empty text with `int` raises `ValueError`.
+
+**Check your understanding.** Why would catching every error and substituting zero be a poor repair?
+
+**Try it.** Give one accepted input and one rejected input that should be in a regression test for the count field.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-1-3)
+
 <a id="quiz-1-1-3"></a>
 
 ## Practical quiz
@@ -144,6 +253,9 @@ The input path follows the script path. Read the last traceback line, then the p
 [Topic](README.md) · [Chapter](../README.md) · [Home](../../README.md) · [Sources](sources.md)
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [choose a library for each calculation](../02-core-scientific-libraries/README.md#choose-a-tool-for-a-small-table).
+
 <!-- learning-navigation: start 1.1.3 bottom -->
 
 > [!TIP]

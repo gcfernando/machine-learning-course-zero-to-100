@@ -1,5 +1,23 @@
 <!-- node-id: 2.4; role: topic -->
 # Information as surprise and uncertainty
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [2 Mathematical Foundations](../README.md#mathematical-foundations) → 2.4 Information Theory
+
+**Learning map** · [2 · Mathematical foundations](../README.md#mathematical-foundations) → 2.4 · Information Theory. [Full numbered map](../../docs/seven-step-coverage.md)
+
+1. **2.4.1** [Read information from a joint table](01-read-information-from-a-joint-table.md#read-information-from-a-joint-table)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Information as surprise and uncertainty](#lesson-2-4-part-1) · [2. Work through the example](#lesson-2-4-part-2) · [3. Follow the prediction to the client](#lesson-2-4-part-3) · [Practice and answers](#lesson-2-4-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 2.4 top -->
 
 > [!NOTE]
@@ -14,6 +32,61 @@
 > 🧪 [Jump to practical quiz](#%71uiz-2-4)
 
 <!-- learning-navigation: end 2.4 top -->
+
+</details>
+
+<a id="lesson-2-4-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 2.4 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-2-4-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Before turning over a call card, how surprised would you be to see a subscription? A rare event conveys more surprise than an event you already knew would happen.
+
+<a id="lesson-2-4-step-2"></a>
+
+## 2. What it is and why it matters
+
+For an event with positive probability p, surprise in bits is −log₂(p). A base-two logarithm tells which power of two gives its argument. For p=1/2, log₂(1/2)=−1, so the surprise is 1 bit. Entropy is the average surprise weighted by event probabilities.
+
+<a id="lesson-2-4-step-3"></a>
+
+## 3. When and where to use it
+
+Use entropy to describe uncertainty in a distribution of outcomes. Use a probability-error metric to evaluate a particular predictor. A balanced tiny sample has high empirical binary entropy but gives limited evidence about a population.
+
+<a id="lesson-2-4-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 2.4 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-2-4-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | UTC date at midnight | Prior contacts (count) | Channel | Subscribed within 7 days (1 = yes) |
+|---|---|---:|---|---:|
+| call-0-00-0 | 2025-01-01 | blank | phone | 1 |
+| call-0-00-1 | 2025-01-08 | blank | phone | 0 |
+| call-0-01-0 | 2025-01-02 | 1 | email | 0 |
+| call-0-01-1 | 2025-01-09 | 1 | email | 1 |
+
+The first four outcomes split evenly into two yes and two no. Their empirical probabilities are both 1/2. Missing contact counts do not make those historical outcomes unknown. [Source CSV, original synthetic records](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-2-4-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Each observed outcome has surprise 1 bit, so the weighted average is 0.5×1 + 0.5×1 = 1 bit. For a certain event p=1, surprise is zero. When computing entropy, a zero-probability category contributes zero by a limit; do not evaluate log₂(0) directly.
+
+Run `python projects/pre-call/foundations.py` from the course root. The program loads the four observed rows once. Each printed line starts with its unit ID. [Complete setup and imports](../../projects/pre-call/foundations.py) · [Run instructions](../../projects/pre-call/lesson.md)
+
+    counts = Counter(y.tolist())
+    entropy = -sum((n / len(y)) * math.log2(n / len(y)) for n in counts.values())
+    print("2.4 outcome entropy in bits:", entropy)
+
+**Miniature worked example.** Use the following separate exercise to practice the underlying mathematics; then return to the call model in step 6.
 
 [Chapter](../README.md) · [Home](../../README.md)
 
@@ -50,6 +123,43 @@ Inspect the intermediate values before interpreting a disagreement. A missing Nu
 
 **Applications in generative modeling.** For one observed token, assigning probability 1/2 costs one bit of negative log probability. Assigning 1/4 costs two bits. Averaging this loss over held-out tokens rewards models that assign higher probability to the actual observations.
 
+**Follow the worked program for 2.4.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 2 · <code>p</code> | <code>[0.5, 0.5]</code> |
+| Line 3 · <code>q</code> | <code>[0.75, 0.25]</code> |
+| Line 5 · <code>cross</code> | <code>1.20752</code> |
+| Terminal · final line | <code>1.0 1.207519 0.207519</code> |
+
+<a id="lesson-2-4-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 2.4 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-2-4-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+One bit describes this slice’s observed class balance. It is not the classifier’s error. An estimator can produce the same probability for two calls even though each eventually contributes a different observed label. [Training split, model choice, evaluation and frozen export](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-2-4-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The browser returns an estimated probability, not bits. To discuss the surprise of a particular observed outcome you need both its eventual value and an assigned probability. The learner can do that offline without changing the app. [Sequence diagram and checked request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Browser](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Saved preprocessing and scoring](../../projects/pre-call/service.py)
+
+<a id="lesson-2-4-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** For an event with positive probability p, surprise in bits is −log₂(p).
+
+**Check your understanding.** What is the surprise of a certain event under its own distribution?
+
+**Try it.** Calculate the surprise of a hypothetical event with probability 1/4 and compare with probability 1/2.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-2-4)
+
 <a id="quiz-2-4"></a>
 
 ## Practical quiz
@@ -72,6 +182,9 @@ You are ready when your arithmetic, code output and explanation agree. Otherwise
 ## Sections
 
 - [2.4.1 Read information from a joint table](01-read-information-from-a-joint-table.md)
+
+Continue to [2.4.1 · Read information from a joint table](01-read-information-from-a-joint-table.md#read-information-from-a-joint-table).
+
 <!-- learning-navigation: start 2.4 bottom -->
 
 > [!TIP]

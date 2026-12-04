@@ -1,5 +1,9 @@
 # 🎨 Read and reproduce the course figures
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
 > [!TIP]
 > **Open a figure at full size** from the lesson, zoom in on a label, and use your reader’s Back command to return to the same place.
 
@@ -21,3 +25,10 @@ The [Chapter 01 visualization lesson](../01-prerequisites-programming-and-toolin
 The lesson programs and notebooks save their scientific outputs at the paths printed in their examples. The Markdown pages show the uniformly framed editions under `assets/figures/`. From an extracted course with the [verification dependencies](verify.md), run `python tools/publish_course_figures.py` to rebuild those editions from the course fixtures. Run `python tools/check_published_figures.py --replay-scientific` to check the frame geometry and the two rearranged multipanel charts.
 
 [🛤️ Return to the main route](course-route.md) · [🏠 Course home](../README.md)
+
+
+## Connection to the shared call project
+
+The observed-inputs heatmap places a written count in every cell, so an empty combination is visible even without color. The script for this chart and the candidate comparison is projects/pre-call/course_case_figures.py.
+
+From the course folder, run `python projects/pre-call/course_cases.py support`. [Experiment code](../projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](../projects/pre-call/lesson.md)

@@ -1,5 +1,21 @@
 <!-- node-id: 21.3.2; role: section -->
 # Evaluate boxes with the same coordinate convention
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [21 Computer Vision (CV)](../README.md#computer-vision-from-pixels-to-deployment-contracts) → [21.3 Core Vision Tasks](README.md#choose-outputs-for-the-vision-question) → 21.3.2 Object Detection
+
+**Before you begin.** [33.1.1 · Compare numbers with meaningful units](../../33-math-bridge/01-arithmetic/01-compare-units.md#compare-numbers-with-meaningful-units) · [33.2.1 · Read a graph and evaluate a function](../../33-math-bridge/02-algebra-functions-and-graphs/01-read-a-graph.md#read-a-graph-and-evaluate-a-function) · [33.3.1 · Read symbols and expand compact expressions](../../33-math-bridge/03-notation-and-language/01-expand-symbols.md#read-symbols-and-expand-compact-expressions) · [1.2.1 · Index a numerical array and interpret its shape](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/01-numpy.md#read-an-array-by-row-and-column)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Evaluate boxes with the same coordinate convention](#lesson-21-3-2-part-1) · [2. Evaluate boxes with the same coordinate convention](#lesson-21-3-2-part-2) · [3. Why is the coordinate convention essential when scoring boxes?](#lesson-21-3-2-part-3) · [Practice and answers](#lesson-21-3-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 21.3.2 top -->
 
 > [!NOTE]
@@ -15,15 +31,70 @@
 
 <!-- learning-navigation: end 21.3.2 top -->
 
-[Chapter](../README.md) · [Home](../../README.md)
+</details>
 
-How much do two boxes overlap? Use half-open coordinates[x1,y1,x2,y2]. A=[0,0,2,2] and B=[1,1,3,3] each have area4. Their intersection is the unit square[1,1,2,2],area1. Union4+4-1=7,so IoU is1/7. Match predictions to ground-truth objects by class and IoU before calculating precision/recall.
+<a id="lesson-21-3-2-part-1"></a>
+
+<p class="lesson-band"><strong>Section 21.3.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-21-3-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+How much do two boxes overlap?
+
+Bounding boxes require a coordinate convention and an image extent.
+
+<a id="lesson-21-3-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+Use half-open coordinates[x1,y1,x2,y2]. A=[0,0,2,2] and B=[1,1,3,3] each have area4. Their intersection is the unit square[1,1,2,2],area1. Union4+4-1=7,so IoU is1/7. Match predictions to ground-truth objects by class and IoU before calculating precision/recall.
 
 Anchors supply candidate box shapes; NMS removes overlapping candidate detections by a declared score order and threshold. Two-stage detectors propose then classify regions,one-stage families predict candidates densely,and DETR-family models formulate set prediction with matching. mAP aggregates precision-recall evidence under a specified benchmark convention,IoU thresholds and class averaging. A single IoU value is not mAP.
+
+**In the shared project.** Computer vision learns from images or video. A pixel is a measurement at one location. An annotation is a reference answer, such as an image label or an outline, used to train or assess a vision system.
+
+<a id="lesson-21-3-2-step-3"></a>
+
+## 3. When and where to use it
+
+Declare the box coordinate convention before comparing localization scores.
+
+<a id="lesson-21-3-2-part-2"></a>
+
+<p class="lesson-band"><strong>Section 21.3.2 / Steps 4–5 · Evaluate boxes with the same coordinate convention</strong></p>
+
+<a id="lesson-21-3-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The CSV stores identifiers, timestamps, two input features and eventual outcomes. A channel named phone supplies no audio recording.
+
+**Miniature example.**
 
 ![BoxA area4. BoxB area4. Intersection1;union7. IoU1/7=.142857.](../../assets/figures/21-computer-vision-cv/03-vision-tasks/figures/21.3.2.png)
 
 Read the boxes from top to bottom. Start with the inputs and follow the calculation. The labels give a complete text equivalent.
+
+<a id="lesson-21-3-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 21.3.2.** Read the displayed result in the order the example prints it. Compare it with your own run before changing the input.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Terminal · final line | <code>0.142857</code> |
+
+**Run the miniature calculation.**
 
 ## Run the calculation
 
@@ -46,7 +117,75 @@ Expected output
 0.142857
 ```
 
-Read each record in input order. A dictionary names fields, a list stores ordered records, and `for` repeats a check across them. `if` retains records meeting the stated condition. `assert` stops on a broken contract. Counts are synthetic educational examples. Check the original row whenever a count or category disagrees with the source. If an import is missing, install the stated dependency into the Python used by the command. If the file cannot be found, return to the course root and rerun.
+**Read the result.** The boxes overlap over one seventh of their union, about 0.143. Recalculate both areas with the same endpoint convention before comparing two implementations.
+
+<details markdown="1"><summary>Shared project comparison · metadata</summary>
+
+**Hand check on the call records.** Count the model inputs available before the call: one earlier-contact count and one channel name. The target, duration and IDs are excluded. Compare these observed types with those required by the worked technique.
+
+From the course folder run `python projects/pre-call/course_cases.py metadata`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (metadata)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `request` = `{"schema": "pre-call-v1", "prior_contacts": 1, "channel": "email"}`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    from orientation import inputs
+    row = train[2]
+    print(sorted(row))
+    print(inputs(row))
+
+</details>
+
+<a id="lesson-21-3-2-part-3"></a>
+
+<p class="lesson-band"><strong>Section 21.3.2 / Steps 6–7 · Why is the coordinate convention essential when scoring boxes?</strong></p>
+
+<a id="lesson-21-3-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+A model can use only measurements available under its prediction contract. Compare proposed inputs with the actual fields before attempting a new fit. Keep missing modalities out of the service.
+
+Bounding boxes require a coordinate convention and an image extent. No call-table field measures either.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-21-3-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+No call-table field measures either.
+
+The two form inputs cannot carry a document, recording, image or later outcome. A technique requiring additional observations needs its own data and contract before it could enter this flow.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-21-3-2"></a>
 
@@ -66,6 +205,21 @@ Keep the untouched inputs fixed. Trace one entry or operation before doing the w
 You are ready when your arithmetic, code output and explanation agree. Otherwise revisit the small example and use the fresh retry before continuing. Allow roughly 20–35 minutes including practice. The script runs in seconds or less on an ordinary CPU.
 
 [Source record](../sources.md)
+
+<a id="lesson-21-3-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Bounding boxes require a coordinate convention and an image extent. No call-table field measures either.
+
+**Check your understanding.** Why is the coordinate convention essential when scoring boxes?
+
+**Try it.** Two boxes cover four pixels each and share one. Calculate their intersection over union using consistent pixel boundaries.
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-21-3-2)
+
+**Continue.** [21.3.3 · Separate pixel classes and object instances](03-separate-pixel-classes-and-object-instances.md#separate-pixel-classes-and-object-instances). Pixel classes and distinct instances require spatial annotations. A single binary subscription outcome cannot supervise either task by itself.
+
 <!-- learning-navigation: start 21.3.2 bottom -->
 
 > [!TIP]

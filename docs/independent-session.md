@@ -1,5 +1,9 @@
 # Independent learner and screen-reader session
 
+<link rel="stylesheet" href="../assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
 <!-- reader-cue: guide -->
 
 > [!NOTE]

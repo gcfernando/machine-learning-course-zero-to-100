@@ -1,5 +1,21 @@
 <!-- node-id: 10.4.1; role: section -->
 # Inspect the nearest neighbors before trusting a prediction
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [10 Supervised Learning](../README.md#supervised-learning) → [10.4 Instance-Based Learning](README.md#use-stored-examples-as-the-prediction-rule) → 10.4.1 K-Nearest Neighbors (KNN)
+
+**Before you begin.** [9.1 · Give every split a declared job](../../09-data-splitting-validation-strategy-and-data-leakage/01-purpose-of-splits/README.md#give-every-split-a-declared-job) · [1.2.4 · Choose a library around a checked interface](../../01-prerequisites-programming-and-tooling/02-core-scientific-libraries/04-machine-learning-libraries.md#choose-a-library-around-a-checked-interface)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Inspect the nearest neighbors before trusting a prediction](#lesson-10-4-1-part-1) · [2. Inspect the nearest neighbors before trusting a prediction](#lesson-10-4-1-part-2) · [3. Can the closest training call have exactly the same inputs and a different label?](#lesson-10-4-1-part-3) · [Practice and answers](#lesson-10-4-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 10.4.1 top -->
 
 > [!NOTE]
@@ -15,13 +31,77 @@
 
 <!-- learning-navigation: end 10.4.1 top -->
 
+</details>
+
+<a id="lesson-10-4-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 10.4.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-10-4-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+Can the closest training call have exactly the same inputs and a different label?
+
+Both email rows carry identical inputs and different outcomes. In the worked program, start with <code>x</code> at <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code>. Follow that value to the result in step 5.
+
+<a id="lesson-10-4-1-step-2"></a>
+
+## 2. What it is and why it matters
+
 How does this method turn known inputs into a checked prediction? Complete the [chapter prediction contract](../README.md) before running it.
 
 For a query near the class boundary, choosing one versus three neighbors can change the vote. Euclidean distance squares coordinate differences, Manhattan adds their absolute values and Minkowski generalizes those norms. Cosine compares direction under a specified normalization. Distance-weighted votes emphasize closer examples. Tune k within training folds. KD-trees and ball trees organize exact searches; high dimensionality can erode their advantage. Approximate retrieval exchanges exactness for speed and needs its own recall check.
 
+**In the shared project.** Supervised learning uses examples with known answers. Regression predicts a number such as a duration. Classification predicts a category or its probability. Here the category is subscription within seven days.
+
+<a id="lesson-10-4-1-step-3"></a>
+
+## 3. When and where to use it
+
+Inspect nearby examples when distances tie, inputs are unfamiliar or labels disagree.
+
+<a id="lesson-10-4-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 10.4.1 / Steps 4–5 · Inspect the nearest neighbors before trusting a prediction</strong></p>
+
+<a id="lesson-10-4-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Customer ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|---|
+| call-0-01-0 | customer-0-01 | 1 | email | 0 |
+| call-0-01-1 | customer-0-01 | 1 | email | 1 |
+
+The same customer appears twice with equal inputs and different outcomes. The event IDs distinguish the opportunities.
+
+![Two events share inputs and have different outcomes](../../assets/figures/pre-call/two-calls.png)
+
+*Two events share inputs and have different outcomes.*
+
+**Miniature example.**
+
 ![Hollow circles show eight training observations. Crosses show the four frozen development predictions for 10.4.1.](../../assets/figures/10-supervised-learning/04-instance-based-learning/figures/10.4.1.png)
 
 Look first at the hollow circles, then compare the four crosses. The horizontal axis carries the same known input at training and prediction. The vertical units name the output being assessed. Differences between a circle and a nearby cross are meaningful only after accounting for their different input locations.
+
+<a id="lesson-10-4-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 10.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 10 · <code>x</code> | <code>[[0], [1], [2], [3], [4], [5], [6], [7]]</code> |
+| Line 11 · <code>y</code> | <code>[0, 0, 0, 0, 1, 1, 1, 1]</code> |
+| Line 19 · <code>query</code> | <code>[[3.5]]</code> |
+| Terminal · final line | <code>fresh input 3.5 [0]</code> |
+
+**Run the miniature calculation.**
 
 ## Run and inspect
 
@@ -62,6 +142,71 @@ fresh input 3.5 [0]
 
 `fit` chooses values from training x and y. `predict` applies that saved choice. Square brackets select feature rows, `[:,0]` selects the first feature column, and `reshape(-1,1)` makes one feature per row. A development score summarizes the declared four rows and uses the named units. Four synthetic checks do not establish population accuracy. A missing import is resolved by installing [the chapter requirements](../requirements.txt) into the same interpreter.
 
+<details markdown="1"><summary>Shared project comparison · identity</summary>
+
+**Hand check on the call records.** Compare the two dates and event IDs before removing anything. Preserve both opportunities, keep them together in the split, and score both from their identical inputs.
+
+From the course folder run `python projects/pre-call/course_cases.py identity`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (identity)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `observed_outcomes` = `[0, 1]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    for row in train[2:4]:
+        print(row["call_id"], row["customer_id"], row["prior_contacts"],
+              row["channel"], row["subscribed_within_7d"])
+
+</details>
+
+<a id="lesson-10-4-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 10.4.1 / Steps 6–7 · Can the closest training call have exactly the same inputs and a different label?</strong></p>
+
+<a id="lesson-10-4-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Both email rows carry identical inputs and different outcomes. A zero-distance neighbor supplies evidence without guaranteeing its label.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-10-4-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+A zero-distance neighbor supplies evidence without guaranteeing its label.
+
+Two users can send the same model inputs for separate events. Their identical scores remain valid responses even if their later answers differ.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
+
 <a id="quiz-10-4-1"></a>
 
 ## Practical quiz
@@ -79,6 +224,21 @@ Locate the query among the training inputs, inspect the fitted rule, then compar
 You are ready when your prediction matches the frozen model's output and your explanation preserves the split. If you got stuck, inspect the fit/predict boundary and use the fresh retry.
 
 [Topic](README.md) · [Chapter](../README.md) · [Course home](../../README.md) · [Sources](../sources.md)
+
+<a id="lesson-10-4-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Both email rows carry identical inputs and different outcomes. A zero-distance neighbor supplies evidence without guaranteeing its label.
+
+**Check your understanding.** Can the closest training call have exactly the same inputs and a different label?
+
+**Try it.** Two nearest training calls have identical inputs and opposite outcomes. What should you inspect before trusting a one-neighbor decision?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-10-4-1)
+
+**Continue.** [10.5 · Use a probability model for the observed features](../05-probabilistic-models/README.md#use-a-probability-model-for-the-observed-features). Separate the chance of subscription from the chance of observing a particular channel given subscription.
+
 <!-- learning-navigation: start 10.4.1 bottom -->
 
 > [!TIP]

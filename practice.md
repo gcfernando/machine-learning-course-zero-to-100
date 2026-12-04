@@ -1,5 +1,9 @@
 # Practice and retries
 
+<link rel="stylesheet" href="assets/lesson-pages.css">
+
+<p class="lesson-band"><strong>Appendix / Supporting material</strong></p>
+
 <!-- reader-cue: practice -->
 
 > [!TIP]
@@ -18,3 +22,9 @@
 4. [Record your attempt](32-getting-started-from-zero/04-entry-diagnostic/progress.csv). Tomorrow, use a fresh retry from the same lesson. In a week, explain your decision again without looking.
 
 [Home](README.md)
+
+## Connection to the shared call project
+
+Attempt the question on a unit page before opening its answer. The original miniature tests the method; the call-table exercise tests whether you can transfer it to a new setting. Use the chapter’s shared-project answer key after making both attempts.
+
+From the course folder, run `python projects/pre-call/course_cases.py identity`. [Experiment code](projects/pre-call/course_cases.py) · [Setup, data and client walkthrough](projects/pre-call/lesson.md)

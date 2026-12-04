@@ -1,5 +1,21 @@
 <!-- node-id: 40.4.1; role: section -->
 # Clean new stock records
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [40 Clean Your First Dataset](../README.md#clean-your-first-dataset) → [40.4 Try One Without Copying the Walkthrough](README.md#try-one-without-copying-the-walkthrough) → 40.4.1 Clean New Stock Records
+
+**Before you begin.** [32.3.1 · Predict with a threshold rule](../../32-getting-started-from-zero/03-first-prediction/01-threshold-rule.md#predict-with-a-threshold-rule)
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Clean new stock records](#lesson-40-4-1-part-1) · [2. Clean new stock records](#lesson-40-4-1-part-2) · [3. What distinguishes a repeated delivery of a stock record from another transaction on the same item?](#lesson-40-4-1-part-3) · [Practice and answers](#lesson-40-4-1-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 40.4.1 top -->
 
 > [!NOTE]
@@ -15,15 +31,76 @@
 
 <!-- learning-navigation: end 40.4.1 top -->
 
-[Home](../../README.md) · [Chapter](../README.md)
+</details>
+
+<a id="lesson-40-4-1-part-1"></a>
+
+<p class="lesson-band"><strong>Section 40.4.1 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-40-4-1-step-1"></a>
+
+## 1. Introduction: build intuition
+
+What distinguishes a repeated delivery of a stock record from another transaction on the same item?
+
+Transfer the difference between entity ID and event ID to stock records. In the worked program, start with <code>replacement</code> at <code>4</code>. Follow that value to the result in step 5.
+
+<a id="lesson-40-4-1-step-2"></a>
+
+## 2. What it is and why it matters
 
 What decision should you make about these records?
 
 One stock item can share a quantity with another and still be a separate record. Keep the identity when deciding duplicates. Write your own outputs including quantity_filled, high flag and original warehouse spelling. For a separate worked example, an approved count of 35 is above a review limit of 20. A flag asks for investigation. The original observation stays available.
 
+**In the shared project.** A duplicate is another delivery of the same event. A rejected record fails a stated rule. An unknown value can still be valid. A cleaning report should let you trace each incoming row to its outcome.
+
+<a id="lesson-40-4-1-step-3"></a>
+
+## 3. When and where to use it
+
+Preserve valid unusual stock quantities and record the reason for every imputation, rejection and flag.
+
+<a id="lesson-40-4-1-part-2"></a>
+
+<p class="lesson-band"><strong>Section 40.4.1 / Steps 4–5 · Clean new stock records</strong></p>
+
+<a id="lesson-40-4-1-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+**Observed rows.** Each row records a synthetic contact opportunity. A blank count means that the earlier contact history was unrecorded. [data dictionary and generation rule](../../projects/pre-call/lesson.md#where-the-records-came-from)
+
+| Call ID | Customer ID | Earlier contacts (count) | Planned channel | Subscribed in 7 days (1 = yes) |
+|---|---|---|---|---|
+| call-0-01-0 | customer-0-01 | 1 | email | 0 |
+| call-0-01-1 | customer-0-01 | 1 | email | 1 |
+
+The same customer appears twice with equal inputs and different outcomes. The event IDs distinguish the opportunities.
+
+![Two events share inputs and have different outcomes](../../assets/figures/pre-call/two-calls.png)
+
+*Two events share inputs and have different outcomes.*
+
+**Miniature example.**
+
 ![Clean new stock records. Practice replacement equals 4; Practice later quantity equals 35.](../../assets/figures/40-clean-your-first-dataset/04-try-one-without-copying-the-walkthrough/figures/40.4.1.png)
 
 Read each labeled card separately. The printed values describe the worked records; the card sizes do not encode quantities. Keep missingness and flags distinct from recorded item counts.
+
+<a id="lesson-40-4-1-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+**Follow the worked program for 40.4.1.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>replacement</code> | <code>4</code> |
+| Line 2 · <code>later</code> | <code>{&#x27;stock_id&#x27;: &#x27;DEMO&#x27;, &#x27;warehouse&#x27;: &#x27;south&#x27;, &#x27;quantity&#x27;: 35}</code> |
+| Terminal · final line | <code>True 4</code> |
+
+**Run the miniature calculation.**
 
 ## Run the matching example
 
@@ -46,6 +123,71 @@ True 4
 ```
 
 Square brackets select a field or list position. Quotes mark text. print shows a value. Imports make named Python tools available. A with block closes the opened file when its indented lines finish. If Python cannot find a file, check that your working folder contains data/cleaning and rerun the exact command.
+
+<details markdown="1"><summary>Shared project comparison · identity</summary>
+
+**Hand check on the call records.** Compare the two dates and event IDs before removing anything. Preserve both opportunities, keep them together in the split, and score both from their identical inputs.
+
+From the course folder run `python projects/pre-call/course_cases.py identity`. The command reads the shared CSV, prepares the accepted training rows and executes the calculation. [complete Python experiment (identity)](../../projects/pre-call/course_cases.py)
+
+**Executed on the synthetic records.** The output includes `observed_outcomes` = `[0, 1]`.
+
+To inspect the calculation in Python, run this snippet with `projects/pre-call` as the working directory. The first customer group is the training cohort. Selecting its rows before calculating anything keeps later evidence out of the result.
+
+    from contract import clean
+    from orientation import read_calls
+
+    accepted, _, _ = clean(read_calls())
+    train = [r for r in accepted if r["customer_id"].startswith("customer-0-")]
+
+    for row in train[2:4]:
+        print(row["call_id"], row["customer_id"], row["prior_contacts"],
+              row["channel"], row["subscribed_within_7d"])
+
+</details>
+
+<a id="lesson-40-4-1-part-3"></a>
+
+<p class="lesson-band"><strong>Section 40.4.1 / Steps 6–7 · What distinguishes a repeated delivery of a stock record from another transaction on the same item?</strong></p>
+
+<a id="lesson-40-4-1-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+Transfer the difference between entity ID and event ID to stock records. Two transactions on one item need not be duplicates.
+
+Check the boundary by comparing the last training label (January 27) with the first calibration opportunity (February 5). Only the earlier cohort selects the base coefficients. No later event supplies a replacement value or an additional input column.
+
+The saved classifier estimates subscription within seven days. The four successive customer groups supply fitting, calibration, cutoff selection and final evaluation. See the shared procedure for the worked probability-error calculation. [training and final evaluation](../../projects/pre-call/evaluate.py) · [saved preprocessing and model](../../projects/pre-call/evidence/approved-model.json)
+
+<a id="lesson-40-4-1-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+Two transactions on one item need not be duplicates.
+
+Two users can send the same model inputs for separate events. Their identical scores remain valid responses even if their later answers differ.
+
+**Request · POST /predict**
+
+    {
+      "schema": "pre-call-v1",
+      "prior_contacts": 1,
+      "channel": "email"
+    }
+
+The backend validates field names, types and units, fills and scales the count, encodes the channel in saved order and scores the request without refitting.
+
+**Response · successful prediction**
+
+    {
+      "probability_subscribed": 0.3300667101918393,
+      "contact": true,
+      "version": "pre-call-model-1",
+      "unknown_channel": false
+    }
+
+The client displays **33.0%** and the contact decision. A negative count sent directly returns HTTP 400. If the service is unreachable, the form clears the old estimate. This is a local learning demo using fictional customers. [request/response diagram and complete HTTP example](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [HTML and JavaScript form](../../projects/pre-call/index.html) · [FastAPI handler](../../projects/pre-call/browser_app.py) · [validator and frozen scorer](../../projects/pre-call/service.py)
 
 <a id="quiz-40.4.1"></a>
 ## Practical quiz
@@ -91,6 +233,21 @@ python stock.py apply data/cleaning/stock-boundaries.csv --output outputs/stock-
 
 X1 and X2 both have 99 units at the north warehouse. Distinct IDs identify two records. Keep both and flag their valid high quantities. X6 has a recorded zero. X7 has a blank filled from the training contract with five. Four records are accepted. X3 has a negative count, X4 has a fractional count and X5 contains text; all three enter review. Compare both output CSVs with your table.
 </details>
+
+<a id="lesson-40-4-1-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Transfer the difference between entity ID and event ID to stock records. Two transactions on one item need not be duplicates.
+
+**Check your understanding.** What distinguishes a repeated delivery of a stock record from another transaction on the same item?
+
+**Try it.** For a new training stock file with accepted measured counts 2, 7 and 11, how would you handle a later blank and an unusually large but permitted 88?
+
+[Check the worked solutions after your attempt](../shared-project-answers.md#answer-40-4-1)
+
+**Finish.** Trace one unfamiliar record through validation, scoring and display, then compare your account with the project guide.
+
 <!-- learning-navigation: start 40.4.1 bottom -->
 
 > [!TIP]

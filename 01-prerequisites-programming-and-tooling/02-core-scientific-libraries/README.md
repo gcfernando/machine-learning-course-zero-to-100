@@ -1,5 +1,29 @@
 <!-- node-id: 1.2; role: topic -->
 # Choose a tool for a small table
+<link rel="stylesheet" href="../../assets/lesson-pages.css">
+
+**Learning map.** [1 Prerequisites: Programming and Tooling](../README.md#programming-and-tooling) → 1.2 Core Scientific Libraries
+
+**Learning map** · [All seven-step lessons and planned units](../../docs/seven-step-coverage.md) → 1.2 · Core Scientific Libraries.
+
+1. **1.2.1** [NumPy](01-numpy.md)
+2. **1.2.2** [pandas and Polars](02-pandas-and-polars.md)
+3. **1.2.3** [Visualization Libraries](03-visualization-libraries.md)
+4. **1.2.4** [Machine Learning Libraries](04-machine-learning-libraries.md)
+5. **1.2.5** [Reason About Array and Table Operations](05-array-and-table-operations.md)
+
+Start after the [orientation](../../00-start-here-and-choose-a-learning-path/README.md). If running a script is new, use [the setup walkthrough](../../projects/pre-call/lesson.md#run-the-project).
+
+<!-- unit-reading-map -->
+
+**In this unit**
+
+[1. Choose a tool for a small table](#lesson-1-2-part-1) · [2. Work through the example](#lesson-1-2-part-2) · [3. Follow the prediction to the client](#lesson-1-2-part-3) · [Practice and answers](#lesson-1-2-practice)
+
+<!-- end-unit-reading-map -->
+
+<details markdown="1" class="course-navigation"><summary>Previous lesson, next lesson and course index</summary>
+
 <!-- learning-navigation: start 1.2 top -->
 
 > [!NOTE]
@@ -14,6 +38,59 @@
 > 🧪 [Jump to practical quiz](#%71uiz-1-2)
 
 <!-- learning-navigation: end 1.2 top -->
+
+</details>
+
+<a id="lesson-1-2-part-1"></a>
+
+<p class="lesson-band"><strong>Topic 1.2 / Steps 1–3 · Understand the idea</strong></p>
+
+<a id="lesson-1-2-step-1"></a>
+
+## 1. Introduction: build intuition
+
+You have a set of calls, a calculator and a drawing pad. In Python different libraries play those roles. You’ll decide which representation helps answer a particular question about the same four rows.
+
+<a id="lesson-1-2-step-2"></a>
+
+## 2. What it is and why it matters
+
+A library is reusable code. NumPy handles arrays of numbers, pandas and Polars handle named tables, Matplotlib and Seaborn draw figures, and scikit-learn fits and evaluates models. A mean is a sum divided by the number of included values.
+
+<a id="lesson-1-2-step-3"></a>
+
+## 3. When and where to use it
+
+Keep names attached while reading and filtering records. Extract an array for a numerical operation once you know what each position means. Plot the result when a pattern is easier to see than to read. A table lookup needs no model training.
+
+<a id="lesson-1-2-part-2"></a>
+
+<p class="lesson-band"><strong>Topic 1.2 / Steps 4–5 · Work through the shared example</strong></p>
+
+<a id="lesson-1-2-step-4"></a>
+
+## 4. Show the problem using the messy dataset
+
+| Call ID | Prior contacts (count) | Planned channel | Subscribed within 7 days (0 = no, 1 = yes) |
+|---|---:|---|---:|
+| call-0-00-0 | blank | phone | 1 |
+| call-0-00-1 | blank | phone | 0 |
+| call-0-01-0 | 1 | email | 0 |
+| call-0-01-1 | 1 | email | 1 |
+
+The four calls have different IDs, two channels and four known outcomes. Averaging the numeric target is meaningful. Averaging an ID or treating phone and email as magnitudes would have no interpretable unit. [Actual source rows, CSV lines 2–5](../../projects/pre-call/data/raw.csv)
+
+<a id="lesson-1-2-step-5"></a>
+
+## 5. Show how to fix or correctly handle the problem
+
+Select the target by name. Convert the four 0/1 strings into numbers, sum to 2 and divide by 4, giving 0.5. The script’s `values.mean()` reproduces this calculation. Keep the four call IDs nearby so that a later filter can be checked.
+
+The following lines come from the complete program. Run `python projects/pre-call/programming.py` from the course root and find the output beginning with **1.2**. Its setup loads the same four rows and imports the libraries used below. [Complete Python program](../../projects/pre-call/programming.py)
+
+    print("1.2 observed share:", values.mean())
+
+### Miniature worked example and further practice
 
 [Home](../../README.md) · [Chapter](../README.md) · [Topic](README.md)
 
@@ -43,6 +120,41 @@ The expected terminal output is
 ```
 
 len counts the entries and prints 2 vans. sum adds their values and prints 7 parcels. Change the second count from 5 to 6. The number of vans stays 2 and the total becomes 8. If you type Sum with a capital S, Python reports an unknown name. Built-in names use the spelling shown here.
+
+**Follow the worked program for 1.2.** Read each named value immediately after its assignment in the complete Python example. Line numbers start at the first line of that code block. Arrays and tuples appear as lists. Decimal measurements are rounded to six significant digits in the named rows.
+
+| Place in the worked program | Value from the executed example |
+|---|---|
+| Line 1 · <code>counts</code> | <code>[2, 5]</code> |
+| Terminal · final line | <code>7</code> |
+
+<a id="lesson-1-2-part-3"></a>
+
+<p class="lesson-band"><strong>Topic 1.2 / Steps 6–7 · From the model to the application</strong></p>
+
+<a id="lesson-1-2-step-6"></a>
+
+## 6. Show how to apply the concept to a model
+
+scikit-learn receives an ordered pair of features for each call. It learns the model on the first cohort. The four-row mean belongs to an inspection exercise; the baseline uses all 96 training outcomes. [Shared training, split, evaluation and persistence](../../projects/pre-call/lesson.md#training-and-evaluation) · [Complete fitting code](../../projects/pre-call/evaluate.py)
+
+<a id="lesson-1-2-step-7"></a>
+
+## 7. Show the complete client-application-to-model flow
+
+The server can read saved numbers without importing the entire training toolkit. For 1/email it returns the same learned probability that scikit-learn produced. The client needs only the JSON result to show 33.0%. [Sequence diagram and complete example request and response](../../projects/pre-call/lesson.md#one-request-from-start-to-finish) · [Client](../../projects/pre-call/index.html) · [Backend](../../projects/pre-call/browser_app.py) · [Preprocessing and prediction](../../projects/pre-call/service.py)
+
+<a id="lesson-1-2-practice"></a>
+
+<p class="pause-heading"><strong>Pause and try</strong></p>
+
+**Recap.** Select the target by name.
+
+**Check your understanding.** Which representation would you use to look up an event by column name?
+
+**Try it.** Choose a tool for each of three tasks: filter email rows, calculate the mean of an integer array, and plot the retained outcomes.
+
+[Check the shared-project answers](../shared-project-answers.md#answer-1-2)
 
 <a id="quiz-1-2"></a>
 
@@ -80,6 +192,9 @@ Run each section before continuing. This batch teaches array basics, table filte
 [Machine-learning library families](04-machine-learning-libraries.md) · [Array shape, ownership and memory](05-array-and-table-operations.md)
 
 [Chapter completion sources](../completion-sources.md)
+
+Next, [put named values into a fixed numerical grid](01-numpy.md#read-an-array-by-row-and-column).
+
 <!-- learning-navigation: start 1.2 bottom -->
 
 > [!TIP]
